@@ -83,17 +83,12 @@ note: '一帧 2007 年的影像：「蓝色弹珠」西半球版，源站著录�
   补充：画面为蓝色弹珠西半球版，一天的云与城市灯光构成主体；观看时先找云系分布，再看城市灯光的位置。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《Blue Marble Western Hemisphere》，作者或署名为NASA，年代著录为2007。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A frame from 2007: "Blue Marble" Western Hemisphere version, source site record states release date October
-  9, 2007, produced by Reto Stöckli of NASA''s Goddard Space Flight Center based on Terra satellite MODIS instrument and NOAA
-  data, record signed NASA, public domain. The description of the source site reads: The clouds of the day, the shape of the
-  land, the living ocean, the city lights as beacons of human existence - this is the fusion of science and art.
-
-  Unlike the "blue marble" casually photographed by Apollo 17 in 1972, this frame is a composite product: a day of Earth is
-  "spelled out"'
-why_here_zh: 《Blue Marble Western Hemisphere》（NASA，2007）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Blue Marble Western Hemisphere (NASA, 2007) adds a 航天影像 sample to the 太空 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: 太空的人间主题下收有街巷题材的航天影像作品Blue Marble Western Hemisphere（NASA，2007）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: 'Blue Marble Western Hemisphere (NASA, 2007) is executed in spaceflight image and belongs to the streets theme
+  of space. There is much to compare: the placing of the subject, the handling of empty space and the texture of the material.'
+why_here_zh: 给太空序列添上Blue Marble Western Hemisphere（NASA，2007），理由与航天影像和街巷有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: Placed in the space sequence, Blue Marble Western Hemisphere (NASA, 2007) adds a spaceflight image sample and
+  a reference point for the streets theme; read with works from the same region and beyond, the thread becomes fuller.
 story_routes:
 - faith-visualized
 technique_tags:
@@ -115,14 +110,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 2007, for comparison with related works across periods.
+purpose_en: Adds NASA's Blue Marble Western Hemisphere (2007) to the space sequence as a further spaceflight image sample
+  to read alongside related works.
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为2007，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 2007的太空航天影像参照：Blue Marble Western Hemisphere，可与相邻时段的作品并置阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Blue Marble Western Hemisphere](https://photo21c.chenhua.net/photos/2000s/auto-5f744d6c-f0837222.jpg)

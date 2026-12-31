@@ -82,17 +82,14 @@ note: '一张 1871 年的欧洲纪实照片：巴黎公社期间圣安托万郊�
   看这张照片先找街垒的封锁方式：材料、高度与街道宽度；再看周边建筑——工人街区的低层立面与作坊，是公社社会基础的证据。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Commune de Paris, barricade du faubourg Saint-Antoine》，作者或署名为作者不详（源站未著录），年代著录为1871。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A European documentary photo from 1871: Barricades on the rue Saint-Antoine, exit rue de Charonne, during
-  the Paris Commune. Author unknown (origin undocumented), public domain via Wikimedia Commons; used in the 2011 "Paris Commune"
-  exhibition at the Hôtel de Ville in Paris.
-
-  The original station record states: The barricade is located on Rue Faubourg Saint-Antoine, entering from the direction
-  of Rue Chalon; the photo is from the Library of History of the City of Paris. The rue Faubourg Saint-Antoine was a working-class
-  neighborhood in eastern Paris and one of the fiercest areas of the conflict'
-why_here_zh: 《Commune de Paris, barricade du faubourg Saint-Anto》（作者不详（源站未著录），1871）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Commune de Paris, barricade du faubourg Saint-Antoine (作者不详（源站未著录）, 1871) adds a 纪实照片 sample to the 欧洲 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: 作为欧洲的一件纪实照片，Commune de Paris, barricade du faubourg Saint-Antoine（佚名，1871）把战火题材放在世事主题里呈现。看画面时可先找到视线落点，再看纪实照片的材质怎样改变观看的节奏。
+description_en: Commune de Paris, barricade du faubourg Saint-Antoine (an unknown maker, 1871) — documentary photograph from
+  Europe, war theme, listed under human affairs. Composition, light and material can all serve as entry points for comparison
+  with other works in the sequence.
+why_here_zh: Commune de Paris, barricade du faubourg Saint-Antoine归入欧洲序列，着眼点在纪实照片与战火两个面向：1871的这件作品可与同序列跨时段条目对照，也让欧洲摄影的脉络多一个坐标。
+why_here_en: Commune de Paris, barricade du faubourg Saint-Antoine (an unknown maker, 1871) is in the Europe sequence because
+  it turns the war theme into a documentary photograph image; read with other entries, differences of period and medium come
+  to the fore.
 story_routes:
 - body
 technique_tags:
@@ -114,14 +111,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1871, for comparison with related works across periods.
+purpose_en: Adds an unknown maker's Commune de Paris, barricade du faubourg Saint-Antoine (1871) to the Europe sequence as
+  a further documentary photograph sample to read alongside related works.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1871，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Commune de Paris, barricade du faubourg Saint-Antoine为欧洲序列的纪实照片注脚：佚名，1871，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Commune de Paris, barricade du faubour](https://photo19c.chenhua.net/photos/1870s/auto-ae71f128-db31cd5f.jpg)

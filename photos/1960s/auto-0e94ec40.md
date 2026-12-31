@@ -79,17 +79,12 @@ note: '一张 1965 年 6 月 3 日至 7 日的航天档案影像：双子星 4 �
   看这张影像先看舱内空间：宇航员在座舱中的位置、仪表与窗的排布——四天轨道飞行的一天，就在这个两平方米的座舱里；舱外就是真空，舱内是全部的生活；怀特的座舱位置与指令长相邻，四天任务里两人始终同舱。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《Gemini 4 White aboard spacecraft》，作者或署名为NASA，年代著录为1965-06-03。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An archival spaceflight image from June 3 to 7, 1965: Gemini IV astronaut Edward H. White II in the Gemini-Titan
-  4 cabin, taken by the commander of the same ship during a four-day Earth orbit mission. Image number S65-30548, recorded
-  attribution NASA, available via Wikimedia Commons, public domain.
-
-  Gemini 4 was the United States'' first four-day orbital flight, orbiting the Earth 62 times for a total of 97 hours and
-  56 minutes; White completed the United States'' first extravehicular activity (spacewalk) during the mission. This cabin
-  portrait records the status of astronauts in orbit: white cab'
-why_here_zh: 《Gemini 4 White aboard spacecraft》（NASA，1965-06-03）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Gemini 4 White aboard spacecraft (NASA, 1965-06-03) adds a 航天影像 sample to the 太空 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: Gemini 4 White aboard spacecraft（NASA，1965-06-03）收在天地主题之下，太空，航天影像，远方题材。它可与同地区及跨年代的远方题材作品对照，看同一种题材怎样被不同的航天影像处理。
+description_en: Gemini 4 White aboard spacecraft (NASA, 1965-06-03) is a spaceflight image work from space on the distance
+  theme, set with the cosmos works of the sequence. Begin with the overall layout, then move to local detail and surface.
+why_here_zh: 在太空序列中，Gemini 4 White aboard spacecraft（NASA，1965-06-03）被当作航天影像与远方题材的样本使用；同地区与跨地域条目都可与它对照，摄影传统在不同年代的变化由此显形。
+why_here_en: The space sequence keeps Gemini 4 White aboard spacecraft (NASA, 1965-06-03) for its spaceflight image handling
+  of the distance theme; set beside neighbouring periods in the same sequence, both change and continuity come into view.
 story_routes:
 - fresco-mosaic-manuscript
 technique_tags:
@@ -111,14 +106,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1965-06-03, for comparison with related works across periods.
+purpose_en: Adds NASA's Gemini 4 White aboard spacecraft (1965-06-03) to the space sequence as a further spaceflight image
+  sample to read alongside related works.
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1965-06-03，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 在太空远方线索里加入Gemini 4 White aboard spacecraft（NASA，1965-06-03），作为航天影像的一例与同序列作品互证。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Gemini 4 White aboard spacecraft](https://photo20c.chenhua.net/photos/1960s/auto-0e94ec40-9662fda8.jpg)

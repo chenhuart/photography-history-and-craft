@@ -84,17 +84,12 @@ note: '一帧 2000 年的航天影像：国际空间站第 1 期长期考察乘�
   看这帧合影先找身后的模拟器：三个人站在「还没建成的空间站」旁边——合影拍的是计划的形状。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《The International Space Station's Expedition 1 crew》，作者或署名为NASA，年代著录为2000。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A space image from 2000: The International Space Station''s first long-term expedition crew took a group
-  photo during a training break at the Johnson Space Center''s System Integration Facility. The source station record states
-  that the three people are, from left to right, astronaut Sergey Krikalev, commander William Shepard and astronaut Yuri Ditchenko.
-  The record is signed NASA, public domain.
-
-  The first phase of the expedition crew was the "Genesis" lineup of the space station era: astronauts from Russia, the United
-  States, and Europe (crew background) took a group photo in the same training'
-why_here_zh: 《The International Space Station's Expedition 1 cre》（NASA，2000）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The International Space Station's Expedition 1 crew (NASA, 2000) adds a 航天影像 sample to the 太空 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: 太空的天地主题下收有远方题材的航天影像作品The International Space Station's Expedition 1 crew（NASA，2000）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: The space work The International Space Station's Expedition 1 crew (NASA, 2000) is made in spaceflight image.
+  Note the arrangement of the subject, the setting behind it, and the grain and marks particular to the spaceflight image.
+why_here_zh: The International Space Station's Expedition 1 crew（NASA，2000）被收进太空序列，看重的是它的航天影像质地与远方题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: The International Space Station's Expedition 1 crew (NASA, 2000) is in the space sequence because it turns the
+  distance theme into a spaceflight image image; read with other entries, differences of period and medium come to the fore.
 story_routes:
 - baroque-global
 technique_tags:
@@ -116,14 +111,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 2000, for comparison with related works across periods.
+purpose_en: Adds NASA's The International Space Station's Expedition 1 crew (2000) to the space sequence as a further spaceflight
+  image sample to read alongside related works.
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为2000，便于与同地区及跨时段条目对照阅读。
+purpose_zh: The International Space Station's Expedition 1 crew（NASA，2000）收入太空序列，让航天影像在这一段年代里有了可比对的一件。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![The International Space Station's Expe](https://photo21c.chenhua.net/photos/2000s/auto-eac1c1e1-f1c952c7.jpg)

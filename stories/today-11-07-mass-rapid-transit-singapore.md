@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Adi_Sumarmo_Arport_Line.png
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:(SGP-Singapore)_Sengkang_LRT_Line_Mitsubishi_Heavy_Industries_Crystal_Mover_C810_11_@_Cheng_Lim_2025-02-02.jpg
 chapters:
 - title: 缘起
   text: 截至2022年11月，新加坡地铁有134个车站（地铁换乘站不重复计算），203.8公里的标准轨距线路。全自动的东北线，环线，滨海市区线和汤申－东海岸线，总体成为世界最长的全自动地铁路线系统。地铁由陆路交通管理局负责建造，并为盈利公司SMRT和新捷运（SBS
@@ -44,9 +46,10 @@ chapters:
     caption: 新加坡地铁 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 82
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 新加坡地铁（英语：Mass Rapid Transit，简称：MRT；马来语：Sistem Pengangkutan Gerak Cepat；泰米尔语：சிங்கை பெருவிரைவு ரயில்），又名大众快速交通／大众捷运系统，是新加坡的城市轨道交通系统，由新加坡地铁公司及新捷运营运。 新加坡地铁是继马尼拉轻轨之后，东南亚地区第二个兴建的地铁系统。自1987年开通以来，新加坡地铁已经发展成有7条线路（包括机场地铁支线）的地铁系统。地铁最早的线路于1987年通车，位于杨厝港和大巴窑之间。新加坡地铁系统穿行整个新加坡，每天平均搭乘人数为340万。

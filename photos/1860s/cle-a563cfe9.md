@@ -77,17 +77,13 @@ note: '一帧摄于 1863 至 1870 年间的山站冬景照片：西姆拉，冬�
   看这张照片先找雪地与树影的反差：冬季照片的灰阶控制全在明暗之间；再看道路两旁的别墅在雪中的轮廓——季节如何改变一个地方的表情。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Shimla. View on the Mall in Winter》，作者或署名为Samuel Bourne，年代著录为1863–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph of a hill station in winter between 1863 and 1870: View on the Mall in Winter, Shimla. The record
-  is signed by Samuel Bourne (1834–1912, English). Currently in the collection of the Cleveland Museum of Art, accession number
-  2024.5.9, open under CC0.
-
-  The source site does not include a separate description of the scene; from the title, we can tell that the scene is a winter
-  scene at The Mall in Shimla: snow, trees and distant mountains constitute the winter scene of the mountain station. There
-  is snow in Shimla in winter, and the tree-lined avenues are photographed in the snow, cont'
-why_here_zh: 《Shimla. View on the Mall in Winter》（Samuel Bourne，1863–70）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Shimla. View on the Mall in Winter (Samuel Bourne, 1863–70) adds a 纪实照片 sample to the 南亚 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Shimla. View on the Mall in Winter（Samuel Bourne，1863–70）——南亚的纪实照片，街巷题材，列在人间主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: Shimla. View on the Mall in Winter (Samuel Bourne, 1863–70) — documentary photograph from South Asia, streets
+  theme, listed under the human world. Composition, light and material can all serve as entry points for comparison with other
+  works in the sequence.
+why_here_zh: 南亚序列收下Shimla. View on the Mall in Winter（Samuel Bourne，1863–70），看的是它以纪实照片处理街巷题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: Shimla. View on the Mall in Winter was chosen to give the South Asia sequence a documentary photograph work on
+  the streets theme (Samuel Bourne, 1863–70); it reads well against entries from the same region and from other periods.
 story_routes:
 - death-afterlife-dream
 technique_tags:
@@ -109,14 +105,17 @@ related:
 - aic-darjeeling-india-1860
 - cma-bullock-cart-delhi-1863
 - cma-shimla-and-the-taj-mahal-1860
-purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated 1863–70, for comparison with related works across periods.
+purpose_en: Shimla. View on the Mall in Winter (Samuel Bourne, 1863–70) takes a documentary photograph spot in the South Asia
+  sequence, linking works of the same region across periods.
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为1863–70，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Shimla. View on the Mall in Winter（Samuel Bourne，1863–70）补入南亚序列，用来观察纪实照片在同一地区不同年代的变化。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Shimla. View on the Mall in Winter](https://photo19c.chenhua.net/photos/1860s/cle-a563cfe9-202bb7ea.jpg)

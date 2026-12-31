@@ -84,17 +84,13 @@ note: '一帧 2002 年的影像：「蓝色弹珠」2002 版，源站著录写�
   看这帧影像先找云与陆地的接缝：无缝不是没有缝，是缝被算法藏起来了——合成图的美，建立在「被隐藏的工作量」上。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《Blue Marble 2002》，作者或署名为NASA，年代著录为2002。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An image from 2002: The 2002 version of "Blue Marbles". The source site record states that this was the most
-  detailed true-color image of the Earth at that time: scientists and visualization staff used satellite observation data
-  such as the Terra satellite MODIS to stitch together months of land, ocean, sea ice and cloud observations into a seamless
-  true-color mosaic for every square kilometer. The record is signed by NASA Goddard Space Flight Center, public domain.
-
-  "Months of observations put together into one day" is the core of this image: it is not a shooting, but a reconstruction
-  - using'
-why_here_zh: 《Blue Marble 2002》（NASA，2002）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Blue Marble 2002 (NASA, 2002) adds a 航天影像 sample to the 太空 sequence for comparison across periods, media and
-  visual conventions.
+description_zh: 太空的人间主题下收有街巷题材的航天影像作品Blue Marble 2002（NASA，2002）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: Blue Marble 2002 (NASA, 2002) is a spaceflight image work from space, belonging to the streets theme under
+  the human world. Look first at how the subject is arranged and how the surface of the spaceflight image is handled; title,
+  maker and date follow the source record.
+why_here_zh: 太空序列用Blue Marble 2002（NASA，2002）来代表航天影像在街巷题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。同序列的相邻年代条目都可以拿来与它对照。
+why_here_en: In the space sequence, Blue Marble 2002 (NASA, 2002) is used as a spaceflight image sample of the streets theme;
+  entries from the same region and from elsewhere can be set against it, making shifts in photography tradition visible.
 story_routes:
 - faces
 technique_tags:
@@ -116,14 +112,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 2002, for comparison with related works across periods.
+purpose_en: Adds a spaceflight image work to the space sequence — Blue Marble 2002 (NASA, 2002) — for comparison with related
+  entries.
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为2002，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为太空序列添一件航天影像：Blue Marble 2002，NASA，2002——可与跨年代条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Blue Marble 2002](https://photo21c.chenhua.net/photos/2000s/auto-f83edb0e-967e766a.png)

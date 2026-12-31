@@ -76,17 +76,12 @@ note: '一张约 1878 至 1880 年的蛋白印相照片，题名《Cabulese》�
   看这张照片先别急于找「情节」——源站没有提供画面说明——不妨先注意蛋白印相特有的柔和影调与纸纹质感，再把题名当作坐标：这是 1870 年代末南亚影像档案里的一格。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的蛋白印相文献《Cabulese》，作者或署名为John Burke，年代著录为1878–80。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An albumen print, circa 1878-1880, titled Cabulese, signed John Burke, with cross-regional attribution, now
-  in the collection of the Cleveland Museum of Art (Acquisition No. 2024.6.vv), open under CC0 1.0.
-
-  The source website does not provide a description of the scene, and the confirmed information focuses on the title and craftsmanship:
-  Burke was an Irish photographer based in India, and he took pictures with the army on many expeditions to Afghanistan in
-  the late 1870s; "Cabulese" is usually understood as the subject matter of people or groups related to the Kabul area, which
-  was a common na'
-why_here_zh: 《Cabulese》（John Burke，1878–80）为跨地域序列提供一件蛋白印相样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Cabulese (John Burke, 1878–80) adds a 蛋白印相 sample to the 跨地域 sequence for comparison across periods, media and
-  visual conventions.
+description_zh: Cabulese（John Burke，1878–80）为跨地域的蛋白印相作品，题材属街巷，与同序列的人间主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: Under the human world comes the albumen print work Cabulese (John Burke, 1878–80) from a transregional context,
+  on the streets theme. Watch how the eye is led, how light and dark are spread, and how the surface of the material reads.
+why_here_zh: John Burke的Cabulese（1878–80）出现在跨地域序列，凭的是蛋白印相的质地与街巷的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。
+why_here_en: In the transregional sequence, Cabulese (John Burke, 1878–80) is used as an albumen print sample of the streets
+  theme; entries from the same region and from elsewhere can be set against it, making shifts in photography tradition visible.
 story_routes:
 - continuous-narrative
 technique_tags:
@@ -108,14 +103,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 蛋白印相 sample to the 跨地域 sequence, dated 1878–80, for comparison with related works across periods.
+purpose_en: 'An albumen print entry for the transregional sequence: Cabulese (John Burke, 1878–80), set beside works of the
+  same region and period.'
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件蛋白印相样本，年代著录为1878–80，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 1878–80的跨地域蛋白印相参照：Cabulese，可与相邻时段的作品并置阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Cabulese](https://photo19c.chenhua.net/photos/1870s/cle-afed50bc-d9753119.jpg)

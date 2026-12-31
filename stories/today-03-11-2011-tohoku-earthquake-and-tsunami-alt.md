@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:2011TsunamiFireVehicles.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:2011_Earthquake_and_Tsunami_near_Sendai,_Japan.jpg
 chapters:
 - title: 缘起
   title_en: Origins
@@ -78,9 +80,10 @@ chapters:
 today_rank: 2
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 83
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 东北地方太平洋近海地震（日语：东北地方太平洋冲地震／とうほくちほうたいへいようおきじしん，罗马化：Tōhokuchihō Taiheiyōoki Jishin）是指日本标准时间（UTC+9）2011年3月11日14时46分发生于日本东北地方外海三陆冲的矩震级为9.0的大型逆冲区地震。震央位于在宫城县首府仙台市以东的太平洋海域，震源深度测得数据为24公里（14.9英里），最大震度达到了日本气象厅震度等级中的震度7，并且引发最大溯上高40.1公尺的巨大海啸。 这场地震是日本有观测纪录到以来第一个震级超过9的地震，也是世界地震史上第四大地震，其引发的巨大海啸也最为严重，更引发了一系列灾害（包括福岛核灾），导致了大规模的地方机能瘫痪和经济活动停止，在东北地区，部份城市更遭受毁灭性破坏。该地震引起的一系列灾害由日本政府统称为「东日本大震灾」，为日本本土战后以来最严重的自然灾害。

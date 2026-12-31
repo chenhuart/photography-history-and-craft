@@ -75,17 +75,14 @@ note: '一张约 1852 至 1853 年的照片：题名「亨利埃特·罗贝尔�
   看这张照片先找背景与光：私人影像里的「不表演」最动人——亨利埃特·罗贝尔没有面对镜头的紧张，这说明拍摄者与她之间有足够的熟悉，熟悉本身就是另一种布光。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Henriette Robert》，作者或署名为Louis-Rémy Robert，年代著录为1852–1853。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph circa 1852-53: titled Henriette Robert, the subject has the same name as the photographer -
-  most likely a member of the photographer''s family, Louis-Rémy Robert. Record signed Louis-Rémy Robert (1811–1882), French
-  photographer and painter, now in the Cleveland Museum of Art, No. 1999.214, open to CC0; the source site is not attached.
-
-  Robert is a versatile figure in the history of French photography: his training in painting made him particularly sensitive
-  to composition and light, and his portraits and landscapes were frequently exhibited at the French Salons of the 1850s.
-  Taking'
-why_here_zh: 《Henriette Robert》（Louis-Rémy Robert，1852–1853）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Henriette Robert (Louis-Rémy Robert, 1852–1853) adds a 纪实照片 sample to the 跨地域 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: Louis-Rémy Robert的Henriette Robert（1852–1853）以纪实照片呈现街巷题材，属于跨地域的人间一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: Louis-Rémy Robert's Henriette Robert (1852–1853) renders the streets theme in documentary photograph, within
+  the human world line of transregional. Note how the view is framed, what is kept and what is left out, and the marks the
+  material leaves.
+why_here_zh: 在跨地域的街巷题材条目之间，Henriette Robert（Louis-Rémy Robert，1852–1853）以纪实照片的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: In the transregional sequence, Henriette Robert (Louis-Rémy Robert, 1852–1853) serves as an example of documentary
+  photograph and streets imagery; set against works from the same region and elsewhere, it shows how photography conventions
+  carried on and changed over time.
 story_routes:
 - baroque-global
 technique_tags:
@@ -107,14 +104,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1852–1853, for comparison with related works across periods.
+purpose_en: Henriette Robert (Louis-Rémy Robert, 1852–1853) joins the transregional sequence as a documentary photograph point
+  of reference on the streets theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1852–1853，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 作为跨地域的纪实照片例证，Henriette Robert（1852–1853）可与本序列人间主题下的作品并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Henriette Robert](https://photo19c.chenhua.net/photos/1850s/cle-dd3b4a27-a637735f.jpg)

@@ -67,16 +67,14 @@ note: '一张 1969 年 10 月布朗大学超文本编辑系统控制台的照片
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: f76ff5b31a7030734ab5293b053c7c3126cbc32e86a029512109242b250f0d26
-description_zh: 本页是一件收录于北美图像序列的彩色照片文献《超文本编辑系统控制台》，作者或署名为Gregory Lloyd，年代著录为1969-10。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo of the Hypertext Editing System console at Brown University in October 1969: Recorded attribution
-  to Gregory Lloyd, via Wikimedia Commons, licensed under CC BY 2.0. The screen shows the console of an early hypertext editing
-  system - buttons, indicator lights and input and output devices are lined up; early editing machines solidified parameters
-  and operations into processes: the concept of presets is thirty years earlier than the graphical interface - editors do
-  not drag sliders, but enter instructions and parameters, and the system executes according to the established process; the
-  es'
-why_here_zh: 《超文本编辑系统控制台》（Gregory Lloyd，1969-10）为北美序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: HypertextEditingSystemConsoleBrownUniv1969.jpg (Gregory Lloyd, 1969-10) adds a 彩色照片 sample to the 北美 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Gregory Lloyd的HypertextEditingSystemConsoleBrownUniv1969.jpg（1969-10）以彩色照片呈现历史题材，属于北美的历史一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: Gregory Lloyd's HypertextEditingSystemConsoleBrownUniv1969.jpg (1969-10) renders the history theme in colour
+  photograph, within the history line of North America. Note how the view is framed, what is kept and what is left out, and
+  the marks the material leaves.
+why_here_zh: 选入HypertextEditingSystemConsoleBrownUniv1969.jpg，是为了给北美序列的历史题材补一件彩色照片（Gregory Lloyd，1969-10）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: Placed in the North America sequence, HypertextEditingSystemConsoleBrownUniv1969.jpg (Gregory Lloyd, 1969-10)
+  adds a colour photograph sample and a reference point for the history theme; read with works from the same region and beyond,
+  the thread becomes fuller.
 story_routes:
 - material
 technique_tags:
@@ -98,7 +96,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 北美 sequence, dated 1969-10, for comparison with related works across periods.
+purpose_en: HypertextEditingSystemConsoleBrownUniv1969.jpg (Gregory Lloyd, 1969-10) fills a colour photograph place in the
+  North America sequence, allowing comparison of composition and materials.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 20century
@@ -109,10 +108,12 @@ image_bytes: 273997
 image_original_sha256: 2720d2662f7e80965cea8453cd45206532b205d451bb2abbf002040a2fa276ef
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件彩色照片样本，年代著录为1969-10，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看北美彩色照片在这一时期的样子，可以把HypertextEditingSystemConsoleBrownUniv1969.jpg（Gregory Lloyd，1969-10）与同序列作品对照着读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

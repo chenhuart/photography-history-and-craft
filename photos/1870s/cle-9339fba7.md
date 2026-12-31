@@ -75,16 +75,13 @@ note: '一张 1878–80 年间的蛋白印相照片：「Shergai Heights, Lookin
   看这张照片先辨方向：从高地望去，阿里清真寺在视野的哪个位置——瞰视影像的看点是「距离与高差」：画面里每一道山脊都是行军的界碑；再看前景的坡地，那是拍摄者立足的代价。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的蛋白印相文献《Shergai Heights, Looking Towards Ali Musjid》，作者或署名为John Burke，年代著录为1878–80。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An albumen print from 1878–80: “Shergai Heights, Looking Towards Ali Musjid.” Record signed as John Burke
-  (Irish, 1845–1915), Source Cleveland Museum of Art, Collection No. 2024.6.l, Open CC0 1.0. The source station is recorded
-  in a simplified form, and the pictures are described in accordance with the title and the conventions of this batch of images.
-
-  Most of these photos are records of the march of the British Indian Army in the northwest frontier between 1878 and 1880:
-  Sergei Heights and the Ali Mosque are in the same Khyber area. The camera of this photo is from a high place, with the line'
-why_here_zh: 《Shergai Heights, Looking Towards Ali Musjid》（John Burke，1878–80）为跨地域序列提供一件蛋白印相样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Shergai Heights, Looking Towards Ali Musjid (John Burke, 1878–80) adds a 蛋白印相 sample to the 跨地域 sequence for
-  comparison across periods, media and visual conventions.
+description_zh: John Burke的Shergai Heights, Looking Towards Ali Musjid（1878–80）以蛋白印相呈现战火题材，属于跨地域的世事一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: The transregional work Shergai Heights, Looking Towards Ali Musjid (John Burke, 1878–80) is made in albumen
+  print. Note the arrangement of the subject, the setting behind it, and the grain and marks particular to the albumen print.
+why_here_zh: Shergai Heights, Looking Towards Ali Musjid归入跨地域序列，着眼点在蛋白印相与战火两个面向：1878–80的这件作品可与同序列跨时段条目对照，也让跨地域摄影的脉络多一个坐标。
+why_here_en: In the transregional sequence, Shergai Heights, Looking Towards Ali Musjid (John Burke, 1878–80) is used as an
+  albumen print sample of the war theme; entries from the same region and from elsewhere can be set against it, making shifts
+  in photography tradition visible.
 story_routes:
 - pilgrimage-trade-court
 technique_tags:
@@ -106,14 +103,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 蛋白印相 sample to the 跨地域 sequence, dated 1878–80, for comparison with related works across periods.
+purpose_en: Adds John Burke's Shergai Heights, Looking Towards Ali Musjid (1878–80) to the transregional sequence as a further
+  albumen print sample to read alongside related works.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件蛋白印相样本，年代著录为1878–80，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 作为跨地域的蛋白印相例证，Shergai Heights, Looking Towards Ali Musjid（1878–80）可与本序列世事主题下的作品并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Shergai Heights, Looking Towards Ali Musjid](https://photo19c.chenhua.net/photos/1870s/cle-9339fba7-e6f2d9b3.jpg)

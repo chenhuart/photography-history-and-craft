@@ -55,19 +55,13 @@ event_group_topic: 亞當航空574號班機空難
 event_group_size: 6
 event_audit_review_status: ai_heuristic
 image_sha256: 314320765e518c567a17f8dec89390e08c85a252568520691ade7a877150159f
-description_zh: 本页是一件收录于世界图像序列的摄影文献《亞當航空574號班機空難 · 影像 6》，作者或署名为ItalianAirForce，年代著录为2007-01-01。它来自Commons，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Historical images related to the Adam Air Flight 574 crash. Source: Wikimedia Commons. Second theme: Another
-  historical clue from the same day.
-
-  This is an image directly related to the theme of "Adam Air Flight 574 crash" on January 1, 2007: from the file name, it
-  is inferred that it is a map titled "Adam Air Flight 574 Debris Distribution" - recording the location of aircraft debris
-  found during search and rescue operations. Attribution of record to ItalianAirForce, sourced from Wikimedia Commons, licensed
-  under CC BY-SA 4.0.
-
-  At noon on January 1, 2007, a Boeing 737-400 took off from Surabaya'
-why_here_zh: 《亞當航空574號班機空難 · 影像 6》（ItalianAirForce，2007-01-01）为世界序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 亞當航空574號班機空難 · 影像 6 (ItalianAirForce, 2007-01-01) adds a 摄影 sample to the 世界 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: 世界的历史主题下收有事件题材的摄影作品亞當航空574號班機空難 · 影像 6（ItalianAirForce，2007-01-01）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: 亞當航空574號班機空難 · 影像 6, made by ItalianAirForce in 2007-01-01, is from around the world, in photography, on the
+  events theme. It sits within history and the worldwide sequence, to be read beside works of the same region and of other
+  periods; details follow the source page.
+why_here_zh: 亞當航空574號班機空難 · 影像 6（ItalianAirForce，2007-01-01）被收进世界序列，看重的是它的摄影质地与事件题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: Placed in the worldwide sequence, 亞當航空574號班機空難 · 影像 6 (ItalianAirForce, 2007-01-01) adds a photography sample
+  and a reference point for the events theme; read with works from the same region and beyond, the thread becomes fuller.
 story_routes:
 - myth-epic-fable
 technique_tags:
@@ -89,7 +83,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 摄影 sample to the 世界 sequence, dated 2007-01-01, for comparison with related works across periods.
+purpose_en: Adds 亞當航空574號班機空難 · 影像 6 (ItalianAirForce, 2007-01-01) to the worldwide sequence as a photography sample for comparison
+  across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -100,10 +95,12 @@ image_bytes: 95233
 image_original_sha256: ac75ac44d5763fd3f41cf9efa5ad2b1b3f2fcf1c93612454b69b8df5e1c20e3f
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为世界图像序列补充一件摄影样本，年代著录为2007-01-01，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 在世界事件线索里加入亞當航空574號班機空難 · 影像 6（ItalianAirForce，2007-01-01），作为摄影的一例与同序列作品互证。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 与「亞當航空574號班機空難」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。

@@ -47,18 +47,12 @@ event_group_topic: 纽约三角内衣工厂火灾
 event_group_size: 6
 event_audit_review_status: ai_heuristic
 image_sha256: df5e31bab631d29923594cfcbb15b780c03aaf214cd9d86aff4407b9e54c058e
-description_zh: 本页是一件收录于世界图像序列的摄影文献《纽约三角内衣工厂火灾 · 影像 4》，作者或署名为Brown Brothers，年代著录为1934-03-25。它来自Commons，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Historical images related to the "New York Triangle Bra Factory Fire". Source: Wikimedia Commons. Second
-  theme: Another historical clue from the same day.
-
-  This is a related historical image on the theme of "New York''s Triangle Bra Factory Fire" on March 25, 1934. Judging from
-  the file name, it is a scene of the remains on the sidewalk after the Triangle Fire 25March1911 Bodies On Sidewalk on March
-  25, 1911; the record is signed Brown Brothers (Brown Brothers Gallery), sourced from Wikimedia Commons, public domain.
-
-  The image is directly related to the subject and has the same date: This photo r'
-why_here_zh: 《纽约三角内衣工厂火灾 · 影像 4》（Brown Brothers，1934-03-25）为世界序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 纽约三角内衣工厂火灾 · 影像 4 (Brown Brothers, 1934-03-25) adds a 摄影 sample to the 世界 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: Brown Brothers的纽约三角内衣工厂火灾 · 影像 4（1934-03-25）以摄影呈现事件题材，属于世界的历史一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: '纽约三角内衣工厂火灾 · 影像 4 (Brown Brothers, 1934-03-25) is executed in photography and belongs to the events theme
+  of worldwide. There is much to compare: the placing of the subject, the handling of empty space and the texture of the material.'
+why_here_zh: 世界序列用纽约三角内衣工厂火灾 · 影像 4（Brown Brothers，1934-03-25）来代表摄影在事件题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: 'Two things secure 纽约三角内衣工厂火灾 · 影像 4 (Brown Brothers, 1934-03-25) its place in the worldwide sequence: its photography
+  medium and its comparability on the events theme; set with works from elsewhere, photography traditions can be seen in flux.'
 story_routes:
 - workshop-workshop-collector
 technique_tags:
@@ -80,7 +74,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 摄影 sample to the 世界 sequence, dated 1934-03-25, for comparison with related works across periods.
+purpose_en: 纽约三角内衣工厂火灾 · 影像 4 (Brown Brothers, 1934-03-25) is added to the worldwide sequence for its photography treatment
+  of the events theme.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 20century
@@ -91,10 +86,12 @@ image_bytes: 338658
 image_original_sha256: 52f9e55f678cc90e2d1eeec0fffbb6609a26cd437bbce127944f45c6938f1e9b
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为世界图像序列补充一件摄影样本，年代著录为1934-03-25，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Brown Brothers的纽约三角内衣工厂火灾 · 影像 4（1934-03-25）为世界序列补上一件摄影，可与同代及后世的同类作品对看。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 与「纽约三角内衣工厂火灾」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。

@@ -54,19 +54,13 @@ event_group_topic: 亞當航空574號班機空難
 event_group_size: 6
 event_audit_review_status: ai_heuristic
 image_sha256: f1fec74237210b42096c680fd399fb86493e6721d9025c2675912b06dc5d4892
-description_zh: 本页是一件收录于世界图像序列的摄影文献《亞當航空574號班機空難 · 影像 4》，作者或署名为Pete Macklin，年代著录为2007-01-01。它来自Commons，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Historical images related to the Adam Air Flight 574 crash. Source: Wikimedia Commons. Second theme: Another
-  historical clue from the same day.
-
-  This is a related historical image on the subject of the "Adam Air Flight 574 crash" on January 1, 2007, but the image itself
-  has nothing to do with the air crash: inferring from the file name, it was of an Adam Air Boeing 737-400 - registration
-  number PK-KKW - in Jakarta (CGK) on March 23, 2006. Credited to Pete Macklin, sourced from Wikimedia Commons, licensed under
-  CC BY 2.0.
-
-  The relationship between the image and the theme is on the "Fleet and Regi'
-why_here_zh: 《亞當航空574號班機空難 · 影像 4》（Pete Macklin，2007-01-01）为世界序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 亞當航空574號班機空難 · 影像 4 (Pete Macklin, 2007-01-01) adds a 摄影 sample to the 世界 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: 世界的事件题材作品亞當航空574號班機空難 · 影像 4（Pete Macklin，2007-01-01）以摄影完成。读这张图时不妨留意主体的安排、背景的衬托，以及摄影特有的质感与痕迹。
+description_en: 亞當航空574號班機空難 · 影像 4, made by Pete Macklin in 2007-01-01, is from around the world, in photography, on the
+  events theme. It sits within history and the worldwide sequence, to be read beside works of the same region and of other
+  periods; details follow the source page.
+why_here_zh: 在世界序列中，亞當航空574號班機空難 · 影像 4（Pete Macklin，2007-01-01）被当作摄影与事件题材的样本使用；同地区与跨地域条目都可与它对照，摄影传统在不同年代的变化由此显形。
+why_here_en: 'Adding 亞當航空574號班機空難 · 影像 4 (Pete Macklin, 2007-01-01) to the worldwide sequence has to do with photography and
+  events: it gives this thread one more comparable work and gives transregional comparison a foothold.'
 story_routes:
 - faith-visualized
 technique_tags:
@@ -88,7 +82,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 摄影 sample to the 世界 sequence, dated 2007-01-01, for comparison with related works across periods.
+purpose_en: Adds Pete Macklin's 亞當航空574號班機空難 · 影像 4 (2007-01-01) to the worldwide sequence as a further photography sample
+  to read alongside related works.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -99,10 +94,12 @@ image_bytes: 231166
 image_original_sha256: dc710f3533451c23e169753841e36d2258fdd5d3217374bf0a31e656c7644095
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为世界图像序列补充一件摄影样本，年代著录为2007-01-01，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 亞當航空574號班機空難 · 影像 4（Pete Macklin，2007-01-01）收入世界序列，让摄影在这一段年代里有了可比对的一件。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 与「亞當航空574號班機空難」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。

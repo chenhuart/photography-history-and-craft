@@ -74,17 +74,14 @@ note: '一张 1849–52 年的照片：源站题名「Pathway in the Forest of F
   看这张照片先找小径的透视线：树影与路面如何把视线引进森林深处——画意摄影的起点，就是先把风景当画来构图，再谈曝光。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Pathway in the Forest of Fontainebleau》，作者或署名为Gustave Le Gray，年代著录为1849–52。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph from 1849–52: Source title "Pathway in the Forest of Fontainebleau" - a path in the Forest of
-  Fontainebleau. Record signed Gustave Le Gray (French, 1820–1884), a representative figure of French pictorial photography
-  in the 1850s, famous for his wet plate processing of sky and seascapes, now in the collection of the Cleveland Museum of
-  Art (No. 1988.64), open to CC0.
-
-  In the 1840s and 1850s, the Fontainebleau Forest was an outing for Parisian artists and writers, and the Barbizon School
-  sketched here - photographers followed the forest with their cameras, turning "landscape" into a'
-why_here_zh: 《Pathway in the Forest of Fontainebleau》（Gustave Le Gray，1849–52）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Pathway in the Forest of Fontainebleau (Gustave Le Gray, 1849–52) adds a 纪实照片 sample to the 欧洲 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Pathway in the Forest of Fontainebleau（Gustave Le Gray，1849–52）收在天地主题之下，欧洲，纪实照片，风景题材。它可与同地区及跨年代的风景题材作品对照，看同一种题材怎样被不同的纪实照片处理。
+description_en: Pathway in the Forest of Fontainebleau (Gustave Le Gray, 1849–52) comes from Europe and is made in documentary
+  photograph. It belongs to the landscape theme under the cosmos; read with other entries for differences in composition,
+  light and material.
+why_here_zh: 选入Pathway in the Forest of Fontainebleau，是为了给欧洲序列的风景题材补一件纪实照片（Gustave Le Gray，1849–52）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: The Europe sequence keeps Pathway in the Forest of Fontainebleau (Gustave Le Gray, 1849–52) for its documentary
+  photograph handling of the landscape theme; set beside neighbouring periods in the same sequence, both change and continuity
+  come into view.
 story_routes:
 - nature
 technique_tags:
@@ -106,14 +103,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1849–52, for comparison with related works across periods.
+purpose_en: Within the Europe sequence, Pathway in the Forest of Fontainebleau (Gustave Le Gray, 1849–52) provides a documentary
+  photograph point of comparison on the landscape theme.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1849–52，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Pathway in the Forest of Fontainebleau（Gustave Le Gray，1849–52）在欧洲序列中占一个纪实照片的位置，便于比较同题材作品的构图与材料。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Pathway in the Forest of Fontainebleau](https://photo19c.chenhua.net/photos/1840s/cle-1cc45b11-90304b37.jpg)

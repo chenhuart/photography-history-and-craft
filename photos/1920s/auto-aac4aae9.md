@@ -83,17 +83,14 @@ note: '一张约 1920 年的纪实照片：沙龙平原（Sharon）犹太复国�
   看这张照片先看孩子们的游戏与场地：游戏的日常性与移民事业的历史性在同一画面里叠加，照片的朴素，恰是档案的价值所在。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Zionist colonies on Sharon. Ben Shemen》，作者或署名为Matson Collection，年代著录为1920。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo, circa 1920, of children playing in the kindergarten of Ben Shemen, a Zionist agricultural
-  settlement in Sharon. Photograph from the Matson Photography Collection of G. Eric and Edith Matson (Library of Congress,
-  no. matpc.15197, negatives are glass dry plates), open to the public domain via Wikimedia Commons.
-
-  The picture records the scene of children''s play in the kindergarten: children are playing in the facility, with the venue
-  and facilities forming the background; the photo was published in the catalog of the U.S. Library of Congress and is part
-  of the Systematic Image'
-why_here_zh: 《Zionist colonies on Sharon. Ben Shemen》（Matson Collection，1920）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Zionist colonies on Sharon. Ben Shemen (Matson Collection, 1920) adds a 纪实照片 sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Zionist colonies on Sharon. Ben Shemen（Matson Collection，1920）为跨地域的纪实照片作品，题材属面孔，与同序列的人间主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: Zionist colonies on Sharon. Ben Shemen (Matson Collection, 1920) is a work from a transregional context in
+  documentary photograph on the faces theme. Composition, light and the handling of the material all reward a close look;
+  catalogue details follow the source page.
+why_here_zh: 在跨地域的面孔题材条目之间，Zionist colonies on Sharon. Ben Shemen（Matson Collection，1920）以纪实照片的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: Matson Collection's Zionist colonies on Sharon. Ben Shemen (1920) appears in the transregional sequence for the
+  texture of its documentary photograph and its handling of the faces theme; placed with works from other periods, lines of
+  continuity and break become clearer.
 story_routes:
 - body
 technique_tags:
@@ -115,14 +112,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1920, for comparison with related works across periods.
+purpose_en: Brings Zionist colonies on Sharon. Ben Shemen (Matson Collection, 1920) into the transregional sequence as a documentary
+  photograph reference point for the faces theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1920，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进跨地域序列的纪实照片：Zionist colonies on Sharon. Ben Shemen（Matson Collection，1920），与同一脉络的其他条目互相参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Zionist colonies on Sharon. Ben Shemen](https://photo20c.chenhua.net/photos/1920s/auto-aac4aae9-23f4a599.jpg)

@@ -84,17 +84,15 @@ note: '一张 1944 年 8 月 26 日的巴黎纪实照片：自由法国名将菲
   看这张肖像先注意军装与徽章：第 2 装甲师的标识、肩章的样式——一位将军的肖像，在 1944 年的巴黎就是解放本身的注脚。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Liberation de paris - 26 aout 1944 - portrait du general jacques-philippe lecler》，作者或署名为作者不详（源站未著录），年代著录为1944。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo of Paris on August 26, 1944: portrait of Free French general Jacques-Philippe Leclerc
-  de Hauteclocque (1902–1947). The author of the record is unknown (the source site is not documented). The image belongs
-  to the collection of the Carnavalet Museum in Paris and is open through Wikimedia Commons, CC0 1.0.
-
-  Leclerc was the commander of the French 2nd Armored Division (2e DB) at the time. In August 1944, he led his troops into
-  Paris and passed the Arc de Triomphe. He was a key figure in the liberation of Paris. This portrait came from wartime documentary
-  photography and was lat'
-why_here_zh: 《Liberation de paris - 26 aout 1944 - portrait du g》（作者不详（源站未著录），1944）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Liberation de paris - 26 aout 1944 - portrait du general jacques-phili (作者不详（源站未著录）, 1944) adds a 纪实照片 sample
-  to the 欧洲 sequence for comparison across periods, media and visual conventions.
+description_zh: Liberation de paris - 26 aout 1944 - portrait du general jacques-philippe leclerc de hautecl 427563（佚名，1944）是欧洲的一件纪实照片作品，题材属面孔，归在人间主题之下。看的时候可留意它怎样安排画面主体、如何处理纪实照片的表面与层次；题名、作者与年代均依来源页著录。
+description_en: Liberation de paris - 26 aout 1944 - portrait du general jacques-philippe leclerc de hautecl 427563 (an unknown
+  maker, 1944) is a documentary photograph work from Europe, belonging to the faces theme under the human world. Look first
+  at how the subject is arranged and how the surface of the documentary photograph is handled; title, maker and date follow
+  the source record.
+why_here_zh: 把Liberation de paris - 26 aout 1944 - portrait du general jacques-philippe leclerc de hautecl 427563（佚名，1944）放进欧洲序列，既补纪实照片样本，也给面孔题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: The Europe sequence keeps Liberation de paris - 26 aout 1944 - portrait du general jacques-philippe leclerc de
+  hautecl 427563 (an unknown maker, 1944) for its documentary photograph handling of the faces theme; set beside neighbouring
+  periods in the same sequence, both change and continuity come into view.
 story_routes:
 - faith-visualized
 technique_tags:
@@ -116,14 +114,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1944, for comparison with related works across periods.
+purpose_en: Liberation de paris - 26 aout 1944 - portrait du general jacques-philippe leclerc de hautecl 427563 (an unknown
+  maker, 1944) fills a documentary photograph place in the Europe sequence, allowing comparison of composition and materials.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1944，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为欧洲序列添一件纪实照片：Liberation de paris - 26 aout 1944 - portrait du general jacques-philippe leclerc de hautecl 427563，佚名，1944——可与跨年代条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Liberation de paris - 26 aout 1944 - p](https://photo20c.chenhua.net/photos/1940s/auto-36abd231-f4d0087b.jpg)

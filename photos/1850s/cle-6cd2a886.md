@@ -74,17 +74,14 @@ note: '一张约 1857 年的照片：题名「着运动装的青年」（Young M
   看这张照片先看衣褶与姿态：服装的剪裁如何被镜头记录，以及摄影师如何用一个姿势定义「运动的人」——姿势本身就是时代观念。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Young Man in Athletic Outfit》，作者或署名为Oliver H. Willard，年代著录为c.1857。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo from about 1857: titled "Young Man in Athletic Outfit", the subject of the picture is a young man
-  wearing athletic clothing. Recorded as Oliver H. Willard (1828–1875), New York photographer, now in the collection of the
-  Cleveland Museum of Art, No. 2003.304, open under CC0; the source site is not attached.
-
-  In 1850s America, "sportswear" itself was new: gymnastics, walking and ball games were reinvented as middle-class fitness
-  methods in the mid-Victorian era, and specialized clothing emerged. Portrait photography just provides an archive of this
-  new identity - a piece of clothing enter'
-why_here_zh: 《Young Man in Athletic Outfit》（Oliver H. Willard，c.1857）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Young Man in Athletic Outfit (Oliver H. Willard, c.1857) adds a 纪实照片 sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Young Man in Athletic Outfit（Oliver H. Willard，c.1857）是一件跨地域纪实照片作品，题材为面孔。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: Oliver H. Willard's Young Man in Athletic Outfit (c.1857) renders the faces theme in documentary photograph,
+  within the human world line of transregional. Note how the view is framed, what is kept and what is left out, and the marks
+  the material leaves.
+why_here_zh: 在跨地域的面孔题材条目之间，Young Man in Athletic Outfit（Oliver H. Willard，c.1857）以纪实照片的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: The transregional sequence keeps Young Man in Athletic Outfit (Oliver H. Willard, c.1857) for its documentary
+  photograph handling of the faces theme; set beside neighbouring periods in the same sequence, both change and continuity
+  come into view.
 story_routes:
 - light
 technique_tags:
@@ -106,14 +103,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated c.1857, for comparison with related works across periods.
+purpose_en: Adds Young Man in Athletic Outfit (Oliver H. Willard, c.1857) to the transregional sequence as a documentary photograph
+  sample for comparison across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为c.1857，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 跨地域序列的一件纪实照片样本：Young Man in Athletic Outfit，c.1857，可与同地区及跨时段的面孔题材作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Young Man in Athletic Outfit](https://photo19c.chenhua.net/photos/1850s/cle-6cd2a886-b03d309a.jpg)

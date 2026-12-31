@@ -81,17 +81,14 @@ note: '一张 1906 年 4 月 20 日的黑白纪实照片：旧金山旧市政厅
   看这张照片先找残墙与瓦砾的层次：一场地震加一场大火之后，城市的记忆就压在这几层断壁之间。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《San Francisco City Hall 1906-04-20》，作者或署名为Walter Curran Mendenhall，年代著录为1906。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A black-and-white documentary photograph of the ruins of San Francisco City Hall, April 20, 1906, attributed
-  to Walter Curran Mendenhall, from the U.S. Geological Survey (USGS) Photographic Library, No. Mendenhall, W.C. 707 (digital
-  file mwc00707), public domain. The source website notes: The photo was taken on April 20, just after the San Francisco earthquake
-  on April 18; the digital file has been processed for perspective correction, noise reduction, and sharpening.
-
-  The San Francisco Earthquake of April 18, 1906, one of the worst natural disasters in American history, was followed by
-  fires t'
-why_here_zh: 《San Francisco City Hall 1906-04-20》（Walter Curran Mendenhall，1906）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: San Francisco City Hall 1906-04-20 (Walter Curran Mendenhall, 1906) adds a 纪实照片 sample to the 北美 sequence for
-  comparison across periods, media and visual conventions.
+description_zh: 北美的世事主题下收有灾变题材的纪实照片作品San Francisco City Hall 1906-04-20（Walter Curran Mendenhall，1906）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: San Francisco City Hall 1906-04-20 (Walter Curran Mendenhall, 1906) is a work from North America in documentary
+  photograph on the disasters theme. Composition, light and the handling of the material all reward a close look; catalogue
+  details follow the source page.
+why_here_zh: Walter Curran Mendenhall的San Francisco City Hall 1906-04-20（1906）出现在北美序列，凭的是纪实照片的质地与灾变的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。
+why_here_en: Placed in the North America sequence, San Francisco City Hall 1906-04-20 (Walter Curran Mendenhall, 1906) adds
+  a documentary photograph sample and a reference point for the disasters theme; read with works from the same region and
+  beyond, the thread becomes fuller.
 story_routes:
 - baroque-global
 technique_tags:
@@ -113,14 +110,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1906, for comparison with related works across periods.
+purpose_en: Adds a documentary photograph work to the North America sequence — San Francisco City Hall 1906-04-20 (Walter
+  Curran Mendenhall, 1906) — for comparison with related entries.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1906，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把San Francisco City Hall 1906-04-20（1906）放在北美世事主题下，作为纪实照片样本与同序列作品互参。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![San Francisco City Hall 1906-04-20](https://photo20c.chenhua.net/photos/1900s/auto-571a4b0f-1735374c.jpg)

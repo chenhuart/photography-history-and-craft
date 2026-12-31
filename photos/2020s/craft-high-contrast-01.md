@@ -70,17 +70,14 @@ note: '一张 2025 年 8 月 23 日傍晚拍摄的照片：阿尔比大教堂的
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: d6858c4dabaa1bc1a0195fd4a349e9ce8fdd2bb8795cc831e7c026485d25f11d
-description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《阿尔比大教堂剪影》，作者或署名为Marc-Julien-Photography，年代著录为2025-08-23 17:49:46。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo taken on the evening of August 23, 2025: the silhouette of Albi Cathedral, photographed by Marc-Julien-Photography,
-  licensed under CC0; the title of the source site is "Albi Cathedral Silhouette, Figures and Sun".
-
-  The original note reads "the definition of a high-contrast scene": strong backlight suppresses characters and buildings
-  into pure black outlines, and the huge difference between highlights and shadows is the definition of a high-contrast scene.
-  Silhouette is an extreme simplification of tone: details are removed, leaving only shapes; the same is true for the silhouette
-  of a b'
-why_here_zh: 《阿尔比大教堂剪影》（Marc-Julien-Photography，2025-08-23 17:49:46）为欧洲序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Albi-cathedral-silhouette-people-sun.jpg (Marc-Julien-Photography, 2025-08-23 17:49:46) adds a 彩色照片 sample to
-  the 欧洲 sequence for comparison across periods, media and visual conventions.
+description_zh: Albi-cathedral-silhouette-people-sun.jpg（Marc-Julien-Photography，2025-08-23 17:49:46）出自Marc-Julien-Photography之手，欧洲，彩色照片。它属于技艺题材，归在技艺主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: A colour photograph work from Europe, Albi-cathedral-silhouette-people-sun.jpg (Marc-Julien-Photography, 2025-08-23
+  17:49:46) presents the 技艺 theme under craft. Find where the eye settles first, then see how the colour photograph surface
+  changes the pace of looking.
+why_here_zh: Marc-Julien-Photography的Albi-cathedral-silhouette-people-sun.jpg（2025-08-23 17:49:46）出现在欧洲序列，凭的是彩色照片的质地与技艺的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。
+why_here_en: 'Two things secure Albi-cathedral-silhouette-people-sun.jpg (Marc-Julien-Photography, 2025-08-23 17:49:46) its
+  place in the Europe sequence: its colour photograph medium and its comparability on the 技艺 theme; set with works from elsewhere,
+  photography traditions can be seen in flux.'
 story_routes:
 - sky-sea-mountain-sublime
 technique_tags:
@@ -102,7 +99,8 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated 2025-08-23 17:49:46, for comparison with related works across periods.
+purpose_en: Within the Europe sequence, Albi-cathedral-silhouette-people-sun.jpg (Marc-Julien-Photography, 2025-08-23 17:49:46)
+  provides a colour photograph point of comparison on the 技艺 theme.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -113,10 +111,12 @@ image_bytes: 135950
 image_original_sha256: 9c970805502bccc0789f1defaf23ae92d8e678cee85d587b8f56013926600cdb
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件彩色照片样本，年代著录为2025-08-23 17:49:46，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Albi-cathedral-silhouette-people-sun.jpg（Marc-Julien-Photography，2025-08-23 17:49:46）是欧洲序列新收的彩色照片样本，可与技艺主题下的其他作品互看。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

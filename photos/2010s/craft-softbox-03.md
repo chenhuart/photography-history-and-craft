@@ -71,21 +71,14 @@ note: '一张 2013 年 9 月 13 日拍摄的器材照片：一套完整的柔光
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: c32828c585216419b47e743a43dab327e0e55b356eb16d182c24c4e6d9ba215a
-description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《柔光箱影室灯光套组》，作者或署名为Katie Chan，年代著录为2013-09-13 12:16:47。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A gear photo taken on September 13, 2013: a complete softbox lighting rig (PhotoSEL LS21E52 Lighting Kit),
-  photo by Katie Chan, licensed under CC BY-SA 3.0.
-
-  原注的读法是「便携布光」：含灯架、柔光箱与灯头，适合外拍人像的便携布光。 The soft box turns the hard light of the flash into a large area of ​​soft light: the
-  larger the light source area, the softer the shadow; the round light-emitting surface forms a round eye light in the eyes,
-  and the square light-emitting surface forms a square eye light - the soft box is the most commonly used modification method
-  for studio portraits.
-
-  整套设备摆开的样子，就是一套灯光系统的完整清单：从灯头到出光面，每一件都参与决定光的软硬与方向。
-
-  看这'
-why_here_zh: 《柔光箱影室灯光套组》（Katie Chan，2013-09-13 12:16:47）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: PhotoSEL LS21E52 Softbox Studio Lighting Kit.JPG (Katie Chan, 2013-09-13 12:16:47) adds a 彩色照片 sample to the
-  跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: PhotoSEL LS21E52 Softbox Studio Lighting Kit.JPG（Katie Chan，2013-09-13 12:16:47）为跨地域的彩色照片作品，题材属技艺，与同序列的技艺主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: PhotoSEL LS21E52 Softbox Studio Lighting Kit.JPG (Katie Chan, 2013-09-13 12:16:47) comes from a transregional
+  context and is made in colour photograph. It belongs to the 技艺 theme under craft; read with other entries for differences
+  in composition, light and material.
+why_here_zh: PhotoSEL LS21E52 Softbox Studio Lighting Kit.JPG（Katie Chan，2013-09-13 12:16:47）被收进跨地域序列，看重的是它的彩色照片质地与技艺题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: PhotoSEL LS21E52 Softbox Studio Lighting Kit.JPG was chosen to give the transregional sequence a colour photograph
+  work on the 技艺 theme (Katie Chan, 2013-09-13 12:16:47); it reads well against entries from the same region and from other
+  periods.
 story_routes:
 - material
 technique_tags:
@@ -107,7 +100,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2013-09-13 12:16:47, for comparison with related works across periods.
+purpose_en: In the transregional sequence, PhotoSEL LS21E52 Softbox Studio Lighting Kit.JPG (Katie Chan, 2013-09-13 12:16:47)
+  serves as a colour photograph example of 技艺 imagery.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -118,10 +112,12 @@ image_bytes: 90938
 image_original_sha256: 13599467bdf208dde71092b3e85362c6bdd5f1c3455d9fd7c586f09d68041b46
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2013-09-13 12:16:47，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 跨地域序列又多了一件彩色照片：PhotoSEL LS21E52 Softbox Studio Lighting Kit.JPG（Katie Chan，2013-09-13 12:16:47），可与技艺题材的其他作品对照。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

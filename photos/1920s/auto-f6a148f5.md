@@ -82,18 +82,14 @@ note: '一张 1920 年的玻璃干版照片：降落伞跳跃（Parachute jumpin
   看这张照片先找伞衣张开的瞬间——玻璃干版快门有限，能留下空中姿态的照片，都是运气与技术的双重成果；一秒钟的成败，凝固在玻璃上百年。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Parachute jumping LCCN2016827566》，作者或署名为National Photo Company Collection，年代著录为1920。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1920 glass dry plate photograph of Parachute jumping. From the National Photographic Company Collection
-  (Library of Congress No. LCCN2016827566), dry glass plate 4 × 5 inches or smaller, public domain via Wikimedia Commons.
-
-  The picture records the moment of skydiving: the open state of the parachute and the posture of the jumper form the main
-  body; the shutter and photosensitivity limitations of the glass drying process make the capture of aerial images particularly
-  precious. This photo is a successful record under the technical conditions of that era.
-
-  Together with other parachute test phot'
-why_here_zh: 《Parachute jumping LCCN2016827566》（National Photo Company Colle，1920）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Parachute jumping LCCN2016827566 (National Photo Company Collection, 1920) adds a 纪实照片 sample to the 跨地域 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Parachute jumping LCCN2016827566（National Photo Company Collection，1920）出自National Photo Company Collection之手，跨地域，纪实照片。它属于街巷题材，归在人间主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: Parachute jumping LCCN2016827566 (National Photo Company Collection, 1920) comes from a transregional context
+  and is made in documentary photograph. It belongs to the streets theme under the human world; read with other entries for
+  differences in composition, light and material.
+why_here_zh: Parachute jumping LCCN2016827566（National Photo Company Collection，1920）在跨地域序列中的位置由两点决定：纪实照片的媒材身份，以及街巷题材上的可比性；与跨地区作品并置，可见摄影传统的流变。
+why_here_en: Placed in the transregional sequence, Parachute jumping LCCN2016827566 (National Photo Company Collection, 1920)
+  adds a documentary photograph sample and a reference point for the streets theme; read with works from the same region and
+  beyond, the thread becomes fuller.
 story_routes:
 - workshop-workshop-collector
 technique_tags:
@@ -115,14 +111,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1920, for comparison with related works across periods.
+purpose_en: Parachute jumping LCCN2016827566 (National Photo Company Collection, 1920) takes a documentary photograph spot
+  in the transregional sequence, linking works of the same region across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1920，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Parachute jumping LCCN2016827566（National Photo Company Collection，1920）放进跨地域摄影的街巷线索，与同序列的纪实照片作品互相参看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Parachute jumping LCCN2016827566](https://photo20c.chenhua.net/photos/1920s/auto-f6a148f5-91cd31e5.jpg)

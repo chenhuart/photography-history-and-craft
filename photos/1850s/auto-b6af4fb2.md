@@ -80,16 +80,14 @@ note: '一张约 1850 年的银版肖像，源站题名「Lorichon Daguerreotype
   年的西班牙已不算寻常。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的银版文献《Lorichon Daguerreotype ca. 1850》，作者或署名为Enrique Lorichón，年代著录为1850。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A daguerreotype portrait circa 1850, original title "Lorichon Daguerreotype ca. 1850": author unknown, subject
-  unknown; recorded as photographer Enrique Lorichón (real name Henri Lorichon Jompy, circa 1798–1861). Source cited and cited
-  in Publio López Mondéjar, 150 Years of Photography in Spain (1999, p. 25); image is in the public domain via Wikimedia Commons.
-
-  Lorichón was one of the names in early Spanish photography in the 19th century: after photography was introduced to Spain
-  in 1839, the first photography studios soon appeared in Madrid and Barcelona, ​​and Lorichón was one of its practi'
-why_here_zh: 《Lorichon Daguerreotype ca. 1850》（Enrique Lorichón，1850）为跨地域序列提供一件银版样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Lorichon Daguerreotype ca. 1850 (Enrique Lorichón, 1850) adds a 银版 sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Lorichon Daguerreotype ca. 1850由Enrique Lorichón作于1850，跨地域，银版，面孔题材。它被放进人间主题与跨地域序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: 'Lorichon Daguerreotype ca. 1850 (Enrique Lorichón, 1850) is executed in daguerreotype plate and belongs to
+  the faces theme of transregional. There is much to compare: the placing of the subject, the handling of empty space and
+  the texture of the material.'
+why_here_zh: Lorichon Daguerreotype ca. 1850（Enrique Lorichón，1850）之所以在跨地域序列里，是因为它把面孔题材做成了银版的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: In the transregional sequence, Lorichon Daguerreotype ca. 1850 (Enrique Lorichón, 1850) is used as a daguerreotype
+  plate sample of the faces theme; entries from the same region and from elsewhere can be set against it, making shifts in
+  photography tradition visible.
 story_routes:
 - workshop-workshop-collector
 technique_tags:
@@ -111,14 +109,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 银版 sample to the 跨地域 sequence, dated 1850, for comparison with related works across periods.
+purpose_en: Lorichon Daguerreotype ca. 1850 (Enrique Lorichón, 1850) enters the transregional sequence as a daguerreotype
+  plate specimen for comparison across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件银版样本，年代著录为1850，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 作为跨地域的银版例证，Lorichon Daguerreotype ca. 1850（1850）可与本序列人间主题下的作品并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Lorichon Daguerreotype ca. 1850](https://photo19c.chenhua.net/photos/1850s/auto-b6af4fb2-019d8141.jpg)

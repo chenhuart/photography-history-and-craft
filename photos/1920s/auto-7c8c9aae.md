@@ -78,17 +78,14 @@ note: '一张约 1920 至 40 年代的照片：上海外滩怡和洋行大楼（
   来源为维基共享资源，公有领域。看这张照片先注意建筑立面与街道尺度的关系：西洋古典主义立面与亚洲城市街道的并置，说明外滩作为租界空间的特殊性——照片拍下的是一栋楼，也是半殖民城市的历史地层；注意街道上的交通工具与行人，那是 1920 年代上海的日常。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于中国图像序列的纪实照片文献《Jardine Matheson Building The Bund Old》，作者或署名为作者不详（源站未著录），年代著录为1920。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo of the Jardine Matheson Building on the Bund in Shanghai, circa 1920s-1940s. Record without author,
-  from the archives of the Shanghai historical image website virtualshanghai.net, open through Wikimedia Commons, public domain;
-  source site records: Jardine Matheson Building on the Bund during the Republic of China.
-
-  Jardine Matheson & Co. is one of the oldest British-owned trading companies in China, and its building is an early addition
-  to the Shanghai Bund skyline; in the 1920s and 1930s, Shanghai was the largest city in the Far East, and the images of the
-  Bund buildings record the urb'
-why_here_zh: 《Jardine Matheson Building The Bund Old》（作者不详（源站未著录），1920）为中国序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Jardine Matheson Building The Bund Old (作者不详（源站未著录）, 1920) adds a 纪实照片 sample to the 中国 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Jardine Matheson Building The Bund Old（佚名，1920）以纪实照片完成，属于中国的街巷题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: Jardine Matheson Building The Bund Old (an unknown maker, 1920) — documentary photograph from China, streets
+  theme, listed under the human world. Composition, light and material can all serve as entry points for comparison with other
+  works in the sequence.
+why_here_zh: 在中国序列中，Jardine Matheson Building The Bund Old（佚名，1920）被当作纪实照片与街巷题材的样本使用；同地区与跨地域条目都可与它对照，摄影传统在不同年代的变化由此显形。
+why_here_en: In the China sequence, Jardine Matheson Building The Bund Old (an unknown maker, 1920) serves as an example of
+  documentary photograph and streets imagery; set against works from the same region and elsewhere, it shows how photography
+  conventions carried on and changed over time.
 story_routes:
 - body-fashion-gaze
 technique_tags:
@@ -110,14 +107,17 @@ related:
 - curated-chn-1900-a-cantonese-boat-girl-john-thoms-649d5c
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
-purpose_en: Adds a 纪实照片 sample to the 中国 sequence, dated 1920, for comparison with related works across periods.
+purpose_en: Jardine Matheson Building The Bund Old (an unknown maker, 1920) enters the China sequence as a documentary photograph
+  specimen for comparison across periods.
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件纪实照片样本，年代著录为1920，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为中国序列添一件纪实照片：Jardine Matheson Building The Bund Old，佚名，1920——可与跨年代条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Jardine Matheson Building The Bund Old](https://photo20c.chenhua.net/photos/1920s/auto-7c8c9aae-642231db.jpg)

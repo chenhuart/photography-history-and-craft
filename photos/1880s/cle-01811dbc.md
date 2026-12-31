@@ -71,17 +71,14 @@ note: '一张约 1882 至 1887 年间的纪实照片：印度占西（Jhansi）�
   1880 年代的英属印度驻军里，马匹既是坐骑也是身份；为军官记录坐骑是工作室面向顾客最常见的订单之一，贝沃德上尉之马即属此类。这类影像多以画室背景布完成，人物或马匹居中，背景经简化以突出主体。看这张照片先注意马匹的姿态与装束：鞍具、辔头的细节是马匹影像的价值所在，一匹马的站姿、毛色与品相，比任何文字描述都更可靠——这也是「动物摄影」在殖民驻地语境里的功能。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Captain Bailward's horse, Jhansi (verso, right)》，作者或署名为Raja Deen Dayal，年代著录为c. 1882–87。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photograph from about 1882 to 1887 of Captain Bailward''s horse "Jhansi" in Jhansi, India,
-  shown on the back right side of a multi-frame photomontage. Record signed by Raja Deen Dayal (1844–1905), one of the most
-  important photographers in South Asia in the 19th century. His Hyderabad studio is famous for photographing palaces, military
-  police, horses and architecture. It is now in the collection of the Cleveland Museum of Art (No. 2023.121.13.3), open to
-  CC0.
-
-  In the British Indian garrison of the 1880s, horses were both mounts and status; recording mounts for officers was one of'
-why_here_zh: 《Captain Bailward's horse, Jhansi (verso, right)》（Raja Deen Dayal，c. 1882–87）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Captain Bailward's horse, Jhansi (verso, right) (Raja Deen Dayal, c. 1882–87) adds a 纪实照片 sample to the 南亚 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Captain Bailward's horse, Jhansi (verso, right)（Raja Deen Dayal，c. 1882–87）以纪实照片完成，属于南亚的战火题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: Captain Bailward's horse, Jhansi (verso, right), made by Raja Deen Dayal in c. 1882–87, is from South Asia,
+  in documentary photograph, on the war theme. It sits within human affairs and the South Asia sequence, to be read beside
+  works of the same region and of other periods; details follow the source page.
+why_here_zh: Captain Bailward's horse, Jhansi (verso, right)（Raja Deen Dayal，c. 1882–87）之所以在南亚序列里，是因为它把战火题材做成了纪实照片的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: 'Adding Captain Bailward''s horse, Jhansi (verso, right) (Raja Deen Dayal, c. 1882–87) to the South Asia sequence
+  has to do with documentary photograph and war: it gives this thread one more comparable work and gives transregional comparison
+  a foothold.'
 story_routes:
 - renaissance-world
 technique_tags:
@@ -103,14 +100,17 @@ related:
 - aic-darjeeling-india-1860
 - cma-bullock-cart-delhi-1863
 - cma-shimla-and-the-taj-mahal-1860
-purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated c. 1882–87, for comparison with related works across periods.
+purpose_en: Captain Bailward's horse, Jhansi (verso, right) (Raja Deen Dayal, c. 1882–87) takes a documentary photograph spot
+  in the South Asia sequence, linking works of the same region across periods.
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为c. 1882–87，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Captain Bailward's horse, Jhansi (verso, right)（Raja Deen Dayal，c. 1882–87）是南亚序列新收的纪实照片样本，可与世事主题下的其他作品互看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Captain Bailward's horse, Jhansi (verso, right)](https://photo19c.chenhua.net/photos/1880s/cle-01811dbc-08d15e17.jpg)

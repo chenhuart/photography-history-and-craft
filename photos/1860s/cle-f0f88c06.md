@@ -74,17 +74,13 @@ note: '一张约 1865 年的欧洲纪实照片：法国杜菲尼河（Doufine）
   看这张照片先找桥的结构：拱的数量、桥墩与水流的关系；再看两岸——1860 年代的法国乡村桥照片，往往藏着最具体的生活痕迹：道路、房屋、过河的人。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Pont-de-Buis, on the Doufine, France》，作者或署名为Jules DuClos，年代著录为c. 1865。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A European documentary photo circa 1865: Pont-de-Buis on the Doufine River in France. Attributed to French
-  photographer Jules DuClos (1824–1879), now in the collection of the Cleveland Museum of Art (No. 1996.242), open under CC0.
-
-  The source station description only gives the title, and the details of the picture need to be verified. In France in the
-  1860s, bridges and rivers were the most classic subjects of landscape photography: bridges are man-made order, and rivers
-  are natural flows. The two in the same frame create tension in the picture - the bridge connects the two banks, and the
-  river'
-why_here_zh: 《Pont-de-Buis, on the Doufine, France》（Jules DuClos，c. 1865）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Pont-de-Buis, on the Doufine, France (Jules DuClos, c. 1865) adds a 纪实照片 sample to the 欧洲 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Pont-de-Buis, on the Doufine, France（Jules DuClos，c. 1865）以纪实照片完成，属于欧洲的街巷题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: A documentary photograph work from Europe, Pont-de-Buis, on the Doufine, France (Jules DuClos, c. 1865) presents
+  the streets theme under the human world. Find where the eye settles first, then see how the documentary photograph surface
+  changes the pace of looking.
+why_here_zh: Pont-de-Buis, on the Doufine, France（Jules DuClos，c. 1865）进入欧洲序列，补的是纪实照片与街巷题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: Pont-de-Buis, on the Doufine, France was chosen to give the Europe sequence a documentary photograph work on
+  the streets theme (Jules DuClos, c. 1865); it reads well against entries from the same region and from other periods.
 story_routes:
 - faith-visualized
 technique_tags:
@@ -106,14 +102,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated c. 1865, for comparison with related works across periods.
+purpose_en: Pont-de-Buis, on the Doufine, France (Jules DuClos, c. 1865) joins the Europe sequence as a documentary photograph
+  point of reference on the streets theme.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为c. 1865，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 在欧洲街巷线索里加入Pont-de-Buis, on the Doufine, France（Jules DuClos，c. 1865），作为纪实照片的一例与同序列作品互证。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Pont-de-Buis, on the Doufine, France](https://photo19c.chenhua.net/photos/1860s/cle-f0f88c06-7d6b4d9f.jpg)

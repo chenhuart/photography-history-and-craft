@@ -81,17 +81,14 @@ note: '一张 1878 至 1880 年的蛋白印相照片，题名《View in the Larg
   看这张照片先找园林的布局——树列、路径与水法；再看有没有人物入镜，贾拉拉巴德的花园景里，行军与驻防的痕迹可能就在画面边缘。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的蛋白印相文献《View in the Large Garden, Jellalabad》，作者或署名为John Burke，年代著录为1878–80。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1878-1880 albumen print titled View in the Large Garden, Jellalabad, recorded attribution to John Burke;
-  sourced from the Cleveland Museum of Art (Collection 2024.6.ii), open to CC0 1.0.
-
-  The source site does not provide a description of the scene, and the confirmable information comes from the title and the
-  background of the photographer: Burke is an Irish photographer based in India, and these photos belong to the records he
-  took with the British army during the second Anglo-Afghan War; Jellalabad is an important town in eastern Afghanistan. It
-  has been a gathering place for British troops'
-why_here_zh: 《View in the Large Garden, Jellalabad》（John Burke，1878–80）为跨地域序列提供一件蛋白印相样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: View in the Large Garden, Jellalabad (John Burke, 1878–80) adds a 蛋白印相 sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: 跨地域的街巷题材作品View in the Large Garden, Jellalabad（John Burke，1878–80）以蛋白印相完成。读这张图时不妨留意主体的安排、背景的衬托，以及蛋白印相特有的质感与痕迹。
+description_en: 'View in the Large Garden, Jellalabad (John Burke, 1878–80) is executed in albumen print and belongs to the
+  streets theme of transregional. There is much to compare: the placing of the subject, the handling of empty space and the
+  texture of the material.'
+why_here_zh: 在跨地域的街巷题材条目之间，View in the Large Garden, Jellalabad（John Burke，1878–80）以蛋白印相的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: Placed in the transregional sequence, View in the Large Garden, Jellalabad (John Burke, 1878–80) adds an albumen
+  print sample and a reference point for the streets theme; read with works from the same region and beyond, the thread becomes
+  fuller.
 story_routes:
 - rock-to-canvas
 technique_tags:
@@ -113,14 +110,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 蛋白印相 sample to the 跨地域 sequence, dated 1878–80, for comparison with related works across periods.
+purpose_en: View in the Large Garden, Jellalabad (John Burke, 1878–80) joins the transregional sequence as an albumen print
+  point of reference on the streets theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件蛋白印相样本，年代著录为1878–80，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 作为跨地域的蛋白印相例证，View in the Large Garden, Jellalabad（1878–80）可与本序列人间主题下的作品并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![View in the Large Garden, Jellalabad](https://photo19c.chenhua.net/photos/1870s/cle-dd69f00c-e1cce1fa.jpg)

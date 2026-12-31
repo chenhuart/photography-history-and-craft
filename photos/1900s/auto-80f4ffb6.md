@@ -84,16 +84,14 @@ note: '一张约 1900 年的纪实照片：瓜德罗普（Guadeloupe）皮特尔
   看这张照片先找建筑立面与电信设施的元素，再想一张电报纸如何从皮特尔角城发出——岛屿与大陆的距离，被电报线压缩成了一分钟的等待。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于中南美图像序列的纪实照片文献《Telegraph Station, Pointe-a-Pitre, Guadeloupe 3307226191》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo circa 1900: the Telegraph Station at Pointe-a-Pitre, Guadeloupe, from the "Phos Guadeloupe/Martinique
-  album ca 1900" image collection, author unknown, image open to the public domain via Wikimedia Commons.
-
-  Pointe-à-Pitre is the main port and commercial center of Guadeloupe. The Telecommunications Bureau was the hub facility
-  for colonial administrative and commercial communications at the turn of the century: telegraph lines connected the Caribbean
-  islands to mainland France and all parts of the Americas. The value of such architectural images lies in recording the implement'
-why_here_zh: 《Telegraph Station, Pointe-a-Pitre, Guadeloupe 3307》（作者不详（源站未著录），1900）为中南美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Telegraph Station, Pointe-a-Pitre, Guadeloupe 3307226191 (作者不详（源站未著录）, 1900) adds a 纪实照片 sample to the 中南美 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: 作为中南美的一件纪实照片，Telegraph Station, Pointe-a-Pitre, Guadeloupe 3307226191（佚名，1900）把劳作题材放在人间主题里呈现。看画面时可先找到视线落点，再看纪实照片的材质怎样改变观看的节奏。
+description_en: A documentary photograph work from Central and South America, Telegraph Station, Pointe-a-Pitre, Guadeloupe
+  3307226191 (an unknown maker, 1900) presents the labour theme under the human world. Find where the eye settles first, then
+  see how the documentary photograph surface changes the pace of looking.
+why_here_zh: 在中南美序列中，Telegraph Station, Pointe-a-Pitre, Guadeloupe 3307226191（佚名，1900）被当作纪实照片与劳作题材的样本使用；同地区与跨地域条目都可与它对照，摄影传统在不同年代的变化由此显形。
+why_here_en: an unknown maker's Telegraph Station, Pointe-a-Pitre, Guadeloupe 3307226191 (1900) appears in the Central and
+  South America sequence for the texture of its documentary photograph and its handling of the labour theme; placed with works
+  from other periods, lines of continuity and break become clearer.
 story_routes:
 - war-disaster-witness
 technique_tags:
@@ -115,14 +113,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 中南美 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Telegraph Station, Pointe-a-Pitre, Guadeloupe 3307226191 (an unknown maker, 1900) joins the Central and South
+  America sequence as a documentary photograph point of reference on the labour theme.
 collection_tier: core
-purpose_zh: 为中南美图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 中南美序列又多了一件纪实照片：Telegraph Station, Pointe-a-Pitre, Guadeloupe 3307226191（佚名，1900），可与劳作题材的其他作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Telegraph Station, Pointe-a-Pitre, Gua](https://photo20c.chenhua.net/photos/1900s/auto-80f4ffb6-d94033b1.jpg)

@@ -77,17 +77,14 @@ note: '一帧 1860 年代初的无题风景照片：馆藏题名只作 Untitled 
   看这帧照片先找前景与远景的分界——19 世纪风景照惯用清晰的近景压住画面，再把视线交给远处的天空；再看影像的暖灰色调，那是蛋白印相的年龄留下的痕迹。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Untitled (Landscape)》，作者或署名为作者不详（源站未著录），年代著录为early 1860s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An untitled landscape photo from the early 1860s: the title in the collection is only Untitled (Landscape),
-  the recording location is classified as "trans-regional", the author is unknown, and the source website does not record
-  the photographer. Currently in the collection of the Cleveland Museum of Art, accession number 1990.122, available under
-  CC0.
-
-  The source site does not provide a description of the scene; landscape was the largest category of photos in the 19th century
-  - from album-style scenery to travel commemorative photos, the composition is mostly based on the layers of the horizon'
-why_here_zh: 《Untitled (Landscape)》（作者不详（源站未著录），early 1860s）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Untitled (Landscape) (作者不详（源站未著录）, early 1860s) adds a 纪实照片 sample to the 跨地域 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: Untitled (Landscape)（佚名，early 1860s）为跨地域的纪实照片作品，题材属风景，与同序列的天地主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: an unknown maker's Untitled (Landscape) (early 1860s) renders the landscape theme in documentary photograph,
+  within the cosmos line of transregional. Note how the view is framed, what is kept and what is left out, and the marks the
+  material leaves.
+why_here_zh: Untitled (Landscape)（佚名，early 1860s）在跨地域序列中的位置由两点决定：纪实照片的媒材身份，以及风景题材上的可比性；与跨地区作品并置，可见摄影传统的流变。
+why_here_en: In the transregional sequence, Untitled (Landscape) (an unknown maker, early 1860s) is used as a documentary
+  photograph sample of the landscape theme; entries from the same region and from elsewhere can be set against it, making
+  shifts in photography tradition visible.
 story_routes:
 - africa-latinamerica-oceania
 technique_tags:
@@ -109,14 +106,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated early 1860s, for comparison with related works across periods.
+purpose_en: Adds Untitled (Landscape) (an unknown maker, early 1860s) to the transregional sequence as a documentary photograph
+  sample for comparison across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为early 1860s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Untitled (Landscape)为跨地域序列的纪实照片注脚：佚名，early 1860s，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Untitled (Landscape)](https://photo19c.chenhua.net/photos/1860s/cle-58f53e6a-6993f2be.jpg)

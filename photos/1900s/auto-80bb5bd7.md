@@ -83,17 +83,13 @@ note: '一张约 1909 年的纪实照片：一名男子在店铺门前 sleeping�
   看这张照片先看人物与店铺门面的空间关系，再想 1909 年的多伦多：一个 sleeping 的背影，可能比任何统计数字都更接近这座城市的历史。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Man sleeping in front of shop》，作者或署名为William James，年代著录为1909。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo circa 1909 of a man sleeping in front of a shop in The Ward, Toronto, Canada, from the
-  City of Toronto Archives, reference number Fonds 1244, Item 2547, signed William James, open to the public domain via Wikimedia
-  Commons.
-
-  The Ward is a historic district in downtown Toronto. At the turn of the century, it was an area where immigrants and low-income
-  workers lived. The streets are densely packed with commercial and residential functions. This photo records not an event
-  but daily life: a person falls asleep in front of a shop. Therefore, the picture has social historical valu'
-why_here_zh: 《Man sleeping in front of shop》（William James，1909）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Man sleeping in front of shop (William James, 1909) adds a 纪实照片 sample to the 跨地域 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: Man sleeping in front of shop（William James，1909）以纪实照片完成，属于跨地域的街巷题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: William James's Man sleeping in front of shop (1909) renders the streets theme in documentary photograph,
+  within the human world line of transregional. Note how the view is framed, what is kept and what is left out, and the marks
+  the material leaves.
+why_here_zh: 把Man sleeping in front of shop（William James，1909）放进跨地域序列，既补纪实照片样本，也给街巷题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: 'Man sleeping in front of shop (William James, 1909) joins the transregional sequence because it pairs documentary
+  photograph with the streets theme: it can be read against entries from other periods and other regions alike.'
 story_routes:
 - who-paints-anonymous-women
 technique_tags:
@@ -115,14 +111,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1909, for comparison with related works across periods.
+purpose_en: Man sleeping in front of shop (William James, 1909) joins the transregional sequence as a documentary photograph
+  point of reference on the streets theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1909，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 1909的跨地域纪实照片参照：Man sleeping in front of shop，可与相邻时段的作品并置阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Man sleeping in front of shop](https://photo20c.chenhua.net/photos/1900s/auto-80bb5bd7-f04d61d2.jpg)

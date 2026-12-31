@@ -79,16 +79,13 @@ note: '一张 1889 年的纪实照片「Eiffel tower at Exposition Universelle�
   1889 年是巴黎世博会之年，埃菲尔铁塔为世博会而建造，落成之初毁誉参半，是当时最著名的争议建筑；从气球上俯拍会场，正是那个年代记录盛事的典型视角——系留气球是早期航空摄影的常用平台，这张照片把铁塔、会场与塞纳河收进同一帧，等于给世博会做了一张全景名片。看这张照片先找前景的桥与河——它们交代了俯瞰的方位，再顺着视线找铁塔塔身：施工刚结束不久的钢铁巨构，在照片里还带着脚手架时代的生涩，而它日后成了城市最知名的轮廓。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Eiffel tower at Exposition Universelle》，作者或署名为Neurdein，年代著录为1889。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1889 documentary photo "Eiffel tower at Exposition Universelle": a bird''s-eye view of the Paris World''s
-  Fair, with the Seine River and the Jena Bridge across the screen in the foreground, and the newly completed Eiffel Tower
-  and Champ de Mars campus in the distance. The record is signed Neurdein, and the source website description states that
-  this photo is suspected to have been taken from a tethered balloon over Trocadéro. The digital image with the same number
-  is now in the collection of the Photographic Prints Division of the Library of Congress. It is open to the public domain
-  through W'
-why_here_zh: 《Eiffel tower at Exposition Universelle》（Neurdein，1889）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Eiffel tower at Exposition Universelle (Neurdein, 1889) adds a 纪实照片 sample to the 欧洲 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Eiffel tower at Exposition Universelle（Neurdein，1889）收在人间主题之下，欧洲，纪实照片，街巷题材。它可与同地区及跨年代的街巷题材作品对照，看同一种题材怎样被不同的纪实照片处理。
+description_en: 'Eiffel tower at Exposition Universelle (Neurdein, 1889) is executed in documentary photograph and belongs
+  to the streets theme of Europe. There is much to compare: the placing of the subject, the handling of empty space and the
+  texture of the material.'
+why_here_zh: 选入Eiffel tower at Exposition Universelle，是为了给欧洲序列的街巷题材补一件纪实照片（Neurdein，1889）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: 'Adding Eiffel tower at Exposition Universelle (Neurdein, 1889) to the Europe sequence has to do with documentary
+  photograph and streets: it gives this thread one more comparable work and gives transregional comparison a foothold.'
 story_routes:
 - fresco-mosaic-manuscript
 technique_tags:
@@ -110,14 +107,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1889, for comparison with related works across periods.
+purpose_en: 'A documentary photograph entry for the Europe sequence: Eiffel tower at Exposition Universelle (Neurdein, 1889),
+  set beside works of the same region and period.'
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1889，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 欧洲序列的纪实照片一栏里添上Eiffel tower at Exposition Universelle（Neurdein，1889），供同题材作品交错参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Eiffel tower at Exposition Universelle](https://photo19c.chenhua.net/photos/1880s/auto-fd19f903-3164202d.jpg)

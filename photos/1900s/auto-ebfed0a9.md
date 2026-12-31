@@ -81,17 +81,14 @@ note: '一张 1900 年代的影像记录：题为「Mauresque」（穆斯林女�
   看这张照片先找服饰与人物：头巾、长袍与饰品是画面信息的主体；再想出版者的分类逻辑——为什么是「Mauresque」，而不是别的标题。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于西亚·北非图像序列的纪实照片文献《P. Cousin et Cie - Mauresque》，作者或署名为P. Cousin et Cie，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An image record from the 1900s: a photo titled "Mauresque" (Muslim woman/Moorish style), signed P. Cousin
-  et Cie, sourced from Wikimedia Commons, public domain; the source website only has one sentence: P. Cousin et Cie postcard,
-  with Delcampe link.
-
-  P. Cousin et Cie was a French publishing house at the turn of the century that published postcards and photos of North Africa
-  and the Near East. "Mauresque" was a common French title for images of Muslim women in the Maghreb at the time. Such images
-  mostly appeared in publications in a colonial context. When looking at this photo, first pay attenti'
-why_here_zh: 《P. Cousin et Cie - Mauresque》（P. Cousin et Cie，1900）为西亚·北非序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: P. Cousin et Cie - Mauresque (P. Cousin et Cie, 1900) adds a 纪实照片 sample to the 西亚·北非 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: 西亚·北非的街巷题材作品P. Cousin et Cie - Mauresque（P. Cousin et Cie，1900）以纪实照片完成。读这张图时不妨留意主体的安排、背景的衬托，以及纪实照片特有的质感与痕迹。
+description_en: The West Asia and North Africa work P. Cousin et Cie - Mauresque (P. Cousin et Cie, 1900) is made in documentary
+  photograph. Note the arrangement of the subject, the setting behind it, and the grain and marks particular to the documentary
+  photograph.
+why_here_zh: P. Cousin et Cie的P. Cousin et Cie - Mauresque（1900）出现在西亚·北非序列，凭的是纪实照片的质地与街巷的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。
+why_here_en: In the West Asia and North Africa sequence, P. Cousin et Cie - Mauresque (P. Cousin et Cie, 1900) is used as
+  a documentary photograph sample of the streets theme; entries from the same region and from elsewhere can be set against
+  it, making shifts in photography tradition visible.
 story_routes:
 - sky-sea-mountain-sublime
 technique_tags:
@@ -113,14 +110,17 @@ related:
 - aic-ibsamboul-colosse-medial-enfoui-du-speos-d-1849
 - aic-karnak-propylone-du-temple-de-khons-thebes-1849
 - aic-le-sphynx-vu-de-face-egypte-moyenne-plate-1849
-purpose_en: Adds a 纪实照片 sample to the 西亚·北非 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: P. Cousin et Cie - Mauresque (P. Cousin et Cie, 1900) fills a documentary photograph place in the West Asia and
+  North Africa sequence, allowing comparison of composition and materials.
 collection_tier: core
-purpose_zh: 为西亚·北非图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 1900的西亚·北非纪实照片参照：P. Cousin et Cie - Mauresque，可与相邻时段的作品并置阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![P. Cousin et Cie - Mauresque](https://photo20c.chenhua.net/photos/1900s/auto-ebfed0a9-b25aac46.jpg)

@@ -69,17 +69,14 @@ note: '一张 2026 年 2 月 26 日拍摄的影室照片：影室里的产品摄
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: a264d27808e01f65e88dda45c6e85b1af1af58b70122429da700585d6de09b7f
-description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《影室产品布光》，作者或署名为Klaus Ohlenschläger，年代著录为26.Februar 2026。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A studio photo taken on February 26, 2026: product photography scene in the studio, photographed by Klaus
-  Ohlenschläger, licensed under CC BY-SA 4.0; the title of the source site is "Professional product photography in the studio".
-
-  The reading of the original note is "coordination of light area and output": the light area enclosed by the softbox and
-  reflector, the combination of flash output and aperture determine the light and dark distribution on the product surface.
-  Flash exposure relies not on estimation but on measurement: the incident flash meter reads the amount of flash received
-  by the'
-why_here_zh: 《影室产品布光》（Klaus Ohlenschläger，26.Februar 2026）为欧洲序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Professionelle Produktfotografie im Fotostudio.jpg (Klaus Ohlenschläger, 26.Februar 2026) adds a 彩色照片 sample
-  to the 欧洲 sequence for comparison across periods, media and visual conventions.
+description_zh: Professionelle Produktfotografie im Fotostudio.jpg（Klaus Ohlenschläger，26.Februar 2026）以彩色照片完成，属于欧洲的技艺题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: 'Professionelle Produktfotografie im Fotostudio.jpg (Klaus Ohlenschläger, 26.Februar 2026) sits under craft:
+  Europe, colour photograph, 技艺 theme. It can be set against works on the 技艺 theme from other periods to see how a different
+  colour photograph treats the same subject.'
+why_here_zh: 给欧洲序列添上Professionelle Produktfotografie im Fotostudio.jpg（Klaus Ohlenschläger，26.Februar 2026），理由与彩色照片和技艺有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: 'Adding Professionelle Produktfotografie im Fotostudio.jpg (Klaus Ohlenschläger, 26.Februar 2026) to the Europe
+  sequence has to do with colour photograph and 技艺: it gives this thread one more comparable work and gives transregional
+  comparison a foothold.'
 story_routes:
 - nature
 technique_tags:
@@ -101,7 +98,8 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated 26.Februar 2026, for comparison with related works across periods.
+purpose_en: In the Europe sequence, Professionelle Produktfotografie im Fotostudio.jpg (Klaus Ohlenschläger, 26.Februar 2026)
+  serves as a colour photograph example of 技艺 imagery.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -112,10 +110,12 @@ image_bytes: 340254
 image_original_sha256: 9df401a9d3941f5e4bd5c7f2083db4c44f09d1854001ab0257c5dc5d7d86878c
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件彩色照片样本，年代著录为26.Februar 2026，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Professionelle Produktfotografie im Fotostudio.jpg为欧洲序列的彩色照片注脚：Klaus Ohlenschläger，26.Februar 2026，可与同地区及跨地域条目并读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

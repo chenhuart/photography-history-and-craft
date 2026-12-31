@@ -77,17 +77,14 @@ note: '一帧约 1860 年的罗马建筑照片：拉特朗的圣若望大殿（S
   看这张照片先找立面的双层结构与顶部雕像的排列：巴洛克立面的节奏感；再看广场的空旷与教堂的体量对比——城市广场如何放大一座教堂的威严。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《St. Jean de Lateran, Rome》，作者或署名为Tommaso Cuccioni，年代著录为c. 1860。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph of Roman architecture circa 1860: St. Jean de Lateran, Rome. The record is signed by Tommaso
-  Cuccioni (Italian) - a photographer in Rome in the 19th century who was famous for his images of ancient cities and churches.
-  Currently in the collection of the Cleveland Museum of Art, accession number 2012.438, available under CC0.
-
-  The source site does not include a separate description of the scene; from the title, we can tell that the scene is the
-  appearance of the Basilica of St. John Lateran: This church is the oldest Catholic church in Rome and is known as the "mother
-  of all churche'
-why_here_zh: 《St. Jean de Lateran, Rome》（Tommaso Cuccioni，c. 1860）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: St. Jean de Lateran, Rome (Tommaso Cuccioni, c. 1860) adds a 纪实照片 sample to the 欧洲 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: St. Jean de Lateran, Rome（Tommaso Cuccioni，c. 1860）——欧洲的纪实照片，街巷题材，列在人间主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: St. Jean de Lateran, Rome (Tommaso Cuccioni, c. 1860) is a documentary photograph work from Europe on the
+  streets theme, set with the human world works of the sequence. Begin with the overall layout, then move to local detail
+  and surface.
+why_here_zh: 在欧洲的街巷题材条目之间，St. Jean de Lateran, Rome（Tommaso Cuccioni，c. 1860）以纪实照片的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: Placed in the Europe sequence, St. Jean de Lateran, Rome (Tommaso Cuccioni, c. 1860) adds a documentary photograph
+  sample and a reference point for the streets theme; read with works from the same region and beyond, the thread becomes
+  fuller.
 story_routes:
 - war-disaster-witness
 technique_tags:
@@ -109,14 +106,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated c. 1860, for comparison with related works across periods.
+purpose_en: Adds a documentary photograph work to the Europe sequence — St. Jean de Lateran, Rome (Tommaso Cuccioni, c. 1860)
+  — for comparison with related entries.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为c. 1860，便于与同地区及跨时段条目对照阅读。
+purpose_zh: St. Jean de Lateran, Rome——欧洲序列中的纪实照片条目（c. 1860），供与同地区及跨区域的街巷题材作品对读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![St. Jean de Lateran, Rome](https://photo19c.chenhua.net/photos/1860s/cle-a6aeb575-4b04c329.jpg)

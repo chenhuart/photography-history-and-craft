@@ -85,18 +85,16 @@ note: '一张约 1912 年 3 月的照片：南极大陆阿德利地，奥 austra
   来源为维基共享资源，公有领域。看这张照片先找雪堆与门框的关系：积雪已高过回廊台阶，人须『push』而入——照片没有渲染危险，却让危险自己显形，这正是它的纪实力量；注意门缝里漏出的光，那是棚屋内部与外部暴风的分界线。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于极地图像序列的纪实照片文献《An incident in March soon after completion of the hut, Adelie Land Australasian 》，作者或署名为Australasian
-  Antarctic Expedition，年代著录为1911。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo circa March 1912: Adélie Land, Antarctic continent, Australasian Antarctic Expedition (1911–1914)
-  An incident shortly after the hut was built: Hodgeman, the night watchman, pushes open the cloister door and returns through
-  a sharp accumulation of blowing snow. The records are from the expedition''s image collection and are in the public domain
-  via Wikimedia Commons; the identity of the characters is uncertain.
-
-  This expedition, led by Douglas Mawson, built the main hut in Adélie Land in 1912, and the team members maintained meteorological
-  and geomagnetic observations during polar nights'
-why_here_zh: 《An incident in March soon after completion of the 》（Australasian Antarctic Exped，1911）为极地序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: An incident in March soon after completion of the hut, Adelie Land Aus (Australasian Antarctic Expedition, 1911)
-  adds a 纪实照片 sample to the 极地 sequence for comparison across periods, media and visual conventions.
+description_zh: An incident in March soon after completion of the hut, Adelie Land Australasian Antarctic Expedition, 1911-1914（Australasian
+  Antarctic Expedition，1911）是极地的一件纪实照片作品，题材属街巷，归在人间主题之下。看的时候可留意它怎样安排画面主体、如何处理纪实照片的表面与层次；题名、作者与年代均依来源页著录。
+description_en: Australasian Antarctic Expedition's An incident in March soon after completion of the hut, Adelie Land Australasian
+  Antarctic Expedition, 1911-1914 (1911) renders the streets theme in documentary photograph, within the human world line
+  of polar. Note how the view is framed, what is kept and what is left out, and the marks the material leaves.
+why_here_zh: An incident in March soon after completion of the hut, Adelie Land Australasian Antarctic Expedition, 1911-1914（Australasian
+  Antarctic Expedition，1911）进入极地序列，补的是纪实照片与街巷题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: In the polar sequence, An incident in March soon after completion of the hut, Adelie Land Australasian Antarctic
+  Expedition, 1911-1914 (Australasian Antarctic Expedition, 1911) is used as a documentary photograph sample of the streets
+  theme; entries from the same region and from elsewhere can be set against it, making shifts in photography tradition visible.
 story_routes:
 - garden-still-life-seasons
 technique_tags:
@@ -118,14 +116,19 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 极地 sequence, dated 1911, for comparison with related works across periods.
+purpose_en: An incident in March soon after completion of the hut, Adelie Land Australasian Antarctic Expedition, 1911-1914
+  (Australasian Antarctic Expedition, 1911) is added to the polar sequence for its documentary photograph treatment of the
+  streets theme.
 collection_tier: core
-purpose_zh: 为极地图像序列补充一件纪实照片样本，年代著录为1911，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 1911的极地纪实照片参照：An incident in March soon after completion of the hut, Adelie Land Australasian Antarctic Expedition,
+  1911-1914，可与相邻时段的作品并置阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![An incident in March soon after comple](https://photo20c.chenhua.net/photos/1910s/auto-9ba332e8-0538c9c4.jpg)

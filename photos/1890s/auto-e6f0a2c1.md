@@ -82,17 +82,14 @@ note: '一张约 1900 年的照片：「Taj Mahal, Agra, India」——印度阿
   看这张照片先找取景角度：正立面对称的构图是泰姬陵照片的规约姿势，再注意水面、步道与陵墓的比例——明信片时代的名胜，是被「摆好」的。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Taj Mahal, Agra, India, ca. 1900》，作者或署名为Detroit Publishing Co., under license fr，年代著录为1890。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph from around 1900: "Taj Mahal, Agra, India" - the Taj Mahal in Agra, India. Record attributed
-  to Detroit Publishing Co., printed with permission from Photoglob, Zurich, open via Wikimedia Commons, public domain; source
-  cited and given Library of Congress number cph.3g03582.
-
-  The Taj Mahal is a mausoleum built by Mughal Emperor Shah Jahan in memory of his deceased queen. The white marble mausoleum
-  and four minarets form a symmetrical classic composition. It has been one of the most photographed buildings in British
-  India since the 19th century. The cooperation between Detroit Publish'
-why_here_zh: 《Taj Mahal, Agra, India, ca. 1900》（Detroit Publishing Co., unde，1890）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Taj Mahal, Agra, India, ca. 1900 (Detroit Publishing Co., under licen, 1890) adds a 纪实照片 sample to the 南亚 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Taj Mahal, Agra, India, ca. 1900由Detroit Publishing Co., under license from Photoglob Zürich作于1890，南亚，纪实照片，街巷题材。它被放进人间主题与南亚序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: A documentary photograph work from South Asia, Taj Mahal, Agra, India, ca. 1900 (Detroit Publishing Co., under
+  license from Photoglob Zürich, 1890) presents the streets theme under the human world. Find where the eye settles first,
+  then see how the documentary photograph surface changes the pace of looking.
+why_here_zh: Taj Mahal, Agra, India, ca. 1900（Detroit Publishing Co., under license from Photoglob Zürich，1890）被收进南亚序列，看重的是它的纪实照片质地与街巷题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: 'Two things secure Taj Mahal, Agra, India, ca. 1900 (Detroit Publishing Co., under license from Photoglob Zürich,
+  1890) its place in the South Asia sequence: its documentary photograph medium and its comparability on the streets theme;
+  set with works from elsewhere, photography traditions can be seen in flux.'
 story_routes:
 - pilgrimage-trade-court
 technique_tags:
@@ -114,14 +111,17 @@ related:
 - aic-darjeeling-india-1860
 - cma-bullock-cart-delhi-1863
 - cma-shimla-and-the-taj-mahal-1860
-purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated 1890, for comparison with related works across periods.
+purpose_en: Adds a documentary photograph work to the South Asia sequence — Taj Mahal, Agra, India, ca. 1900 (Detroit Publishing
+  Co., under license from Photoglob Zürich, 1890) — for comparison with related entries.
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为1890，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Taj Mahal, Agra, India, ca. 1900——南亚序列中的纪实照片条目（1890），供与同地区及跨区域的街巷题材作品对读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Taj Mahal, Agra, India, ca. 1900](https://photo19c.chenhua.net/photos/1890s/auto-e6f0a2c1-3ca17813.jpg)

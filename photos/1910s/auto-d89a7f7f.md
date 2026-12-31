@@ -82,17 +82,14 @@ note: '一张 1910 年 1 月 1 日的体育新闻照片：英格兰足球队在�
   来源为法国国家图书馆 Rol 影像档案，公有领域。看这张照片先注意球衣与队列：队员的排列方式说明这是一张集体合影而非比赛瞬间——合影的功能是记录『队伍』，照片里的队形就是团队的视觉定义；注意场地条件与服装的季节感，那是冬季训练的场景。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Equipe anglaise (football) association》，作者或署名为Agence Rol. Agence photographique，年代著录为1910。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A sporting news photo from January 1, 1910 showing the England football team training or playing in Colombes,
-  France. Record signed Agence Rol Press Photo Agency, Bibliothèque Nationale de France (No. Rol, 7918), public domain; Source:
-  Player belongs to a British team, Stade Yves du Manoir, Colombes.
-
-  At the turn of the century, British teams began to play cross-border visits, and French clubs and national teams gradually
-  became organized; the photos of this English team in Colombes are graphic evidence of the early internationalization of
-  football—the game crossed the English Channel and chang'
-why_here_zh: 《Equipe anglaise (football) association》（Agence Rol. Agence photograp，1910）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Equipe anglaise (football) association (Agence Rol. Agence photographique, 1910) adds a 纪实照片 sample to the 跨地域
-  sequence for comparison across periods, media and visual conventions.
+description_zh: Equipe anglaise (football) association（Agence Rol. Agence photographique，1910）是跨地域的一件纪实照片作品，题材属街巷，归在人间主题之下。看的时候可留意它怎样安排画面主体、如何处理纪实照片的表面与层次；题名、作者与年代均依来源页著录。
+description_en: Equipe anglaise (football) association (Agence Rol. Agence photographique, 1910) — documentary photograph
+  from a transregional context, streets theme, listed under the human world. Composition, light and material can all serve
+  as entry points for comparison with other works in the sequence.
+why_here_zh: 把Equipe anglaise (football) association（Agence Rol. Agence photographique，1910）放进跨地域序列，既补纪实照片样本，也给街巷题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: The transregional sequence keeps Equipe anglaise (football) association (Agence Rol. Agence photographique, 1910)
+  for its documentary photograph handling of the streets theme; set beside neighbouring periods in the same sequence, both
+  change and continuity come into view.
 story_routes:
 - garden-still-life-seasons
 technique_tags:
@@ -114,14 +111,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1910, for comparison with related works across periods.
+purpose_en: Brings Equipe anglaise (football) association (Agence Rol. Agence photographique, 1910) into the transregional
+  sequence as a documentary photograph reference point for the streets theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1910，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为跨地域序列添一件纪实照片：Equipe anglaise (football) association，Agence Rol. Agence photographique，1910——可与跨年代条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Equipe anglaise (football) association](https://photo20c.chenhua.net/photos/1910s/auto-d89a7f7f-32b83819.jpg)

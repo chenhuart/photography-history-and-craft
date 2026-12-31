@@ -73,17 +73,14 @@ note: '一张约 1897 年的照片：「Julia Hall McCune」——朱莉娅·霍
   看这张照片先注意人物的姿态与背景的处理：怀特的肖像是「室内光+简背景」的配方，人物靠光而不是靠布景被立起来——这张照片的看点，就是光如何把一位普通女士拍成画面中心。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Julia Hall McCune》，作者或署名为Clarence H. White，年代著录为c. 1897。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo circa 1897: "Julia Hall McCune". Attributed to Clarence H. White, Cleveland Museum of Art, no. 1980.135,
-  open CC0 1.0. The source station is recorded in a simplified form, and the pictures are described in accordance with the
-  title and the conventions of this batch of images.
-
-  White is a representative figure in American pictorial photography. His portraits mostly feature indoor soft lighting and
-  restrained postures. Photos of people often include the names of the subjects in their titles. These "name portraits" belong
-  to his studio tradition. The Julia Hall McCune in the title should b'
-why_here_zh: 《Julia Hall McCune》（Clarence H. White，c. 1897）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Julia Hall McCune (Clarence H. White, c. 1897) adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: Julia Hall McCune（Clarence H. White，c. 1897）是一件跨地域纪实照片作品，题材为街巷。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: 'Julia Hall McCune (Clarence H. White, c. 1897) sits under the human world: transregional, documentary photograph,
+  streets theme. It can be set against works on the streets theme from other periods to see how a different documentary photograph
+  treats the same subject.'
+why_here_zh: 给跨地域序列添上Julia Hall McCune（Clarence H. White，c. 1897），理由与纪实照片和街巷有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: Placed in the transregional sequence, Julia Hall McCune (Clarence H. White, c. 1897) adds a documentary photograph
+  sample and a reference point for the streets theme; read with works from the same region and beyond, the thread becomes
+  fuller.
 story_routes:
 - gold-screen-decoration
 technique_tags:
@@ -105,14 +102,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated c. 1897, for comparison with related works across periods.
+purpose_en: Adds Julia Hall McCune (Clarence H. White, c. 1897) to the transregional sequence as a documentary photograph
+  sample for comparison across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为c. 1897，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 作为跨地域的纪实照片例证，Julia Hall McCune（c. 1897）可与本序列人间主题下的作品并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Julia Hall McCune](https://photo19c.chenhua.net/photos/1890s/cle-99d2a31a-a8b9c494.jpg)

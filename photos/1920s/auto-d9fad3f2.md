@@ -83,17 +83,14 @@ note: '一张 1925 年 7 月 5 日的新闻照片：纽约最新广播电台 WRN
   看这张照片先找大厦顶部与发射设施的关联——在摩天楼顶装发射机，是二十年代城市技术的浪漫想象，也是真实的工程挑战；一张照片里的天线，撑起了一个行业的开局。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《WRNY, New York's Latest Broadcaster, 1925》，作者或署名为The New York Times，年代著录为1925。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A press photo from July 5, 1925: New York''s newest radio station, WRNY. The New York Times reported that
-  day: The 500-watt transmitter is located on top of the Roosevelt Building and has a wavelength of 258.5 meters. Image is
-  in the public domain via Wikimedia Commons.
-
-  The picture records the connection between the launch facility and the building: the photo was published in the Times, and
-  the image and accompanying text bear witness to each other, forming a complete news archive unit; the technical parameters
-  (500 watts, 258.5 meters) are completed by the newspaper text, so the photo is an ea'
-why_here_zh: 《WRNY, New York's Latest Broadcaster, 1925》（The New York Times，1925）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: WRNY, New York's Latest Broadcaster, 1925 (The New York Times, 1925) adds a 纪实照片 sample to the 北美 sequence for
-  comparison across periods, media and visual conventions.
+description_zh: WRNY, New York's Latest Broadcaster, 1925（The New York Times，1925）——北美的纪实照片，面孔题材，列在人间主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: 'WRNY, New York''s Latest Broadcaster, 1925 (The New York Times, 1925) sits under the human world: North America,
+  documentary photograph, faces theme. It can be set against works on the faces theme from other periods to see how a different
+  documentary photograph treats the same subject.'
+why_here_zh: The New York Times的WRNY, New York's Latest Broadcaster, 1925（1925）出现在北美序列，凭的是纪实照片的质地与面孔的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。
+why_here_en: The New York Times's WRNY, New York's Latest Broadcaster, 1925 (1925) appears in the North America sequence for
+  the texture of its documentary photograph and its handling of the faces theme; placed with works from other periods, lines
+  of continuity and break become clearer.
 story_routes:
 - pilgrimage-trade-colonization
 technique_tags:
@@ -115,14 +112,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1925, for comparison with related works across periods.
+purpose_en: In the North America sequence, WRNY, New York's Latest Broadcaster, 1925 (The New York Times, 1925) serves as
+  a documentary photograph example of faces imagery.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1925，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为北美序列添一件纪实照片：WRNY, New York's Latest Broadcaster, 1925，The New York Times，1925——可与跨年代条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![WRNY, New York's Latest Broadcaster, 1](https://photo20c.chenhua.net/photos/1920s/auto-d9fad3f2-79536b1e.jpg)

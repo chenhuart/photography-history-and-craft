@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Cyclone_Catarina_from_the_ISS_on_March_26_2004.JPG
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:A_tornado_near_Anadarko,_Oklahoma,_on_May_3,_1999.jpg
 chapters:
 - title: 缘起
   text: 虽然除南极洲外的每块大陆都有龙卷风，但美国遭受的龙卷风比任何国家或地区都多。除此之外，龙卷风在加拿大南部、亚洲中南部和东部、南美洲中东部、非洲南部、欧洲西北部和东南部、澳大利亚西部和东南部以及新西兰等地区皆常出现。 龙卷风往来自于雷暴、超级单体、飑和飓风，许多龙卷风在中气旋的末端出现。通常认为龙卷风在冷空气穿过热空气层令暖空气急速上升时产生。在雷达回波图上，一个“钩状回波”往往代表龙卷风的区域。
@@ -41,9 +43,10 @@ chapters:
     caption: 龙卷风 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 83
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 龙卷风，又称龙卷、卷风，是一种猛烈的天气现象，由直立中空管状的强烈旋转气流构成。龙卷风常发生于积雨云或是积雨云以下，并通常形成上大下小的漏斗状，延伸至地面，并且常被尘土或碎片残骸等包围。极少数情况下龙卷风也可能从积云发起。无论是陆地上的“陆龙卷”或是海面上的“水龙卷”，发生条件均基本上需要极不稳定的空气扰动，或高温高湿空气与冷空气的剧烈辐合作用。因此，龙卷风常发生于中纬度温带气旋及强烈对流雷雨附近。龙卷风漏斗状的云称为“漏斗云”或“管状云”。通常形成于超级单体，雷雨云被冷空气从底部切断。 通常，龙卷风的直径约在75米（246英尺）左右，风速通常在64千米每小时（18米每秒）到177千米每小时（49米每秒）之间，总移动距离约在数公里。一些大型龙卷风风速可超过480千米每小时（130米每秒），直径达1.6千米（1.0英里），移动路径超过100公里。

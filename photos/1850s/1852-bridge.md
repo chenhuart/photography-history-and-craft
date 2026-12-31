@@ -77,17 +77,12 @@ note: '一张 1851–52 年的盐纸照片，源站题名「帕拉尔达的桥�
   看这张照片先找桥的结构与两岸的地形：一座不出名的桥被拍下来，本身就是 19 世纪摄影的一个态度——凡是入镜的，都值得被留下来；这张照片因此是「无名之物」的档案，而不是名物的复制。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的盐纸文献《帕拉尔达的桥》，作者或署名为作者不详（源站未著录），年代著录为1851–52。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph of salt paper from 1851–52, originally titled "The Bridge of Parralda": an unknown bridge captured
-  by the camera, author unknown, now in the collection of the Cleveland Museum of Art, open to CC0.
-
-  Salt paper printing and wax paper negatives were a common combination in the early 1850s: the photographer had to sensitize,
-  expose, and develop the paper on site, and could only exchange a few negatives during a trip, so every time he clicked the
-  shutter, he had to ask whether it was worth it—this photo of the bridge gives the answer. Most of the things that could
-  be so solemnly photogr'
-why_here_zh: 《帕拉尔达的桥》（作者不详（源站未著录），1851–52）为欧洲序列提供一件盐纸样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: 帕拉尔达的桥 (作者不详（源站未著录）, 1851–52) adds a 盐纸 sample to the 欧洲 sequence for comparison across periods, media and visual
-  conventions.
+description_zh: 帕拉尔达的桥（佚名，1851–52）——欧洲的盐纸，风景题材，列在天地主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: an unknown maker's 帕拉尔达的桥 (1851–52) renders the landscape theme in salted paper, within the cosmos line of
+  Europe. Note how the view is framed, what is kept and what is left out, and the marks the material leaves.
+why_here_zh: 欧洲序列用帕拉尔达的桥（佚名，1851–52）来代表盐纸在风景题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。把它放回这一脉络，能看出材料与观看方式上的差别。
+why_here_en: an unknown maker's 帕拉尔达的桥 (1851–52) appears in the Europe sequence for the texture of its salted paper and its
+  handling of the landscape theme; placed with works from other periods, lines of continuity and break become clearer.
 story_routes:
 - nature
 technique_tags:
@@ -109,14 +104,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 盐纸 sample to the 欧洲 sequence, dated 1851–52, for comparison with related works across periods.
+purpose_en: Adds 帕拉尔达的桥 (an unknown maker, 1851–52) to the Europe sequence as a salted paper sample for comparison across
+  periods.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件盐纸样本，年代著录为1851–52，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 1851–52的欧洲盐纸参照：帕拉尔达的桥，可与相邻时段的作品并置阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![帕拉尔达的桥](https://photo19c.chenhua.net/photos/1850s/1852-bridge-e036e7f7.jpg)

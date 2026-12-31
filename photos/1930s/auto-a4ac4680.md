@@ -82,17 +82,13 @@ note: '一张约 1930 年的时尚摄影照片：无题时尚模特。摄影出�
   看这张照片先找道具与姿态的关系——靠垫、台灯如何服务时尚叙事；一张照片里的影室，是时尚摄影的布景学。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《O027261 Untitled fashion model Te Papa》，作者或署名为Gordon Burt (，年代著录为1930。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A fashion photography photo circa 1930: Untitled Fashion Model. Photography by Gordon Burt; image from the
-  collection of Te Papa, New Zealand (No. O027261/592853). Open domain via Wikimedia Commons.
-
-  The main subject of the picture is a model: Source Station Recording - a woman is posing in a studio scene, leaning back
-  to the left, arms raised, hands close to shoulders; there is a low stool on the left side of the background with two cushions
-  on top; there is a table lamp in the center and right side. These recorded details recreate the studio setting: the cushions,
-  lamps and poses of the model'
-why_here_zh: 《O027261 Untitled fashion model Te Papa》（Gordon Burt (，1930）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: O027261 Untitled fashion model Te Papa (Gordon Burt (, 1930) adds a 纪实照片 sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: 作为跨地域的一件纪实照片，O027261 Untitled fashion model Te Papa（Gordon Burt (，1930）把街巷题材放在人间主题里呈现。看画面时可先找到视线落点，再看纪实照片的材质怎样改变观看的节奏。
+description_en: O027261 Untitled fashion model Te Papa (Gordon Burt (, 1930) is a documentary photograph work from a transregional
+  context on the streets theme, set with the human world works of the sequence. Begin with the overall layout, then move to
+  local detail and surface.
+why_here_zh: 在跨地域序列里，O027261 Untitled fashion model Te Papa（Gordon Burt (，1930）是纪实照片与街巷题材的一件样本；与同地区及跨地域的作品对读，可看出跨地域摄影在年代与媒介上的延续。
+why_here_en: O027261 Untitled fashion model Te Papa was chosen to give the transregional sequence a documentary photograph
+  work on the streets theme (Gordon Burt (, 1930); it reads well against entries from the same region and from other periods.
 story_routes:
 - feast-chess-market
 technique_tags:
@@ -114,14 +110,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1930, for comparison with related works across periods.
+purpose_en: O027261 Untitled fashion model Te Papa (Gordon Burt (, 1930) is added to the transregional sequence for its documentary
+  photograph treatment of the streets theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1930，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 跨地域序列又多了一件纪实照片：O027261 Untitled fashion model Te Papa（Gordon Burt (，1930），可与街巷题材的其他作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![O027261 Untitled fashion model Te Papa](https://photo20c.chenhua.net/photos/1930s/auto-a4ac4680-eb04a18d.jpg)

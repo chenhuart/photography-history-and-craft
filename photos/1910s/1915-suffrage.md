@@ -72,15 +72,12 @@ note: 一张 1915 年的明信片：妇女选举权运动的宣传图像，作�
   CC0 开放这张明信片，意味着它可以被随意复制、修改与商业使用。看这张明信片先看正面的图像内容，再看背面的印制信息——出版商、系列名与印制地点往往能追溯它的来源。
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的明信片文献《一张妇女选举权明信片》，作者或署名为作者不详（源站未著录），年代著录为1915。它来自史密森尼 美国国家历史博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1915 Postcard: Propaganda Image of the Women’s Suffrage Movement, author unknown, from the Smithsonian
-  National Museum of American History, open under CC0. 1915 was one of the key years for the American women''s suffrage movement:
-  states such as Wyoming and Utah had granted women the right to vote, and the National Woman''s Party and others began more
-  public street propaganda and petitions in the mid-1910s. This postcard was the physical object of the movement''s dissemination
-  of images. Postcards were the "instant communication" of that era: printed images and a few lines of handwritten words'
-why_here_zh: 《一张妇女选举权明信片》（作者不详（源站未著录），1915）为北美序列提供一件明信片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 一张妇女选举权明信片 (作者不详（源站未著录）, 1915) adds a 明信片 sample to the 北美 sequence for comparison across periods, media and
-  visual conventions.
+description_zh: 一张妇女选举权明信片（佚名，1915）是北美的一件明信片作品，题材属权利，归在世事主题之下。看的时候可留意它怎样安排画面主体、如何处理明信片的表面与层次；题名、作者与年代均依来源页著录。
+description_en: 一张妇女选举权明信片 (an unknown maker, 1915) comes from North America and is made in postcard. It belongs to the rights
+  theme under human affairs; read with other entries for differences in composition, light and material.
+why_here_zh: 一张妇女选举权明信片（佚名，1915）进入北美序列，补的是明信片与权利题材交叉处的位置；它可与同序列的相邻年代作品相互印证。同地区与跨年代的作品都可以与它并读。
+why_here_en: In the North America sequence, 一张妇女选举权明信片 (an unknown maker, 1915) is used as a postcard sample of the rights
+  theme; entries from the same region and from elsewhere can be set against it, making shifts in photography tradition visible.
 story_routes:
 - garden-still-life-seasons
 technique_tags:
@@ -102,14 +99,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 明信片 sample to the 北美 sequence, dated 1915, for comparison with related works across periods.
+purpose_en: Adds a postcard work to the North America sequence — 一张妇女选举权明信片 (an unknown maker, 1915) — for comparison with
+  related entries.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件明信片样本，年代著录为1915，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 1915的北美明信片参照：一张妇女选举权明信片，可与相邻时段的作品并置阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![一张妇女选举权明信片](https://photo20c.chenhua.net/photos/1910s/1915-suffrage-a1c43070.jpg)

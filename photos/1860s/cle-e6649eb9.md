@@ -73,17 +73,14 @@ note: '一张约 1860 年的中国纪实照片：万里长城的全景。作者�
   看这张照片先找墙与山脊的关系：长城的走向如何被地形决定；再看有没有人——1860 年代的长城上，行人往往是最能说明「墙还在用」的细节。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于中国图像序列的纪实照片文献《Great Wall of China Panorama》，作者或署名为作者不详（源站未著录），年代著录为c. 1860。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photograph of China circa 1860: panoramic view of the Great Wall. Author unknown (original
-  site undocumented), now in the collection of the Cleveland Museum of Art (no. 2026.55), open under CC0.
-
-  The 1860s was the year when images of the Great Wall began to appear in batches: before and after the Second Opium War,
-  foreign travelers and photographers entered northern China with missions and armies, and the Great Wall, as the "border
-  of the empire," became one of the most popular subjects for lenses. Local photography also started at this time, and for
-  the first time, city walls and'
-why_here_zh: 《Great Wall of China Panorama》（作者不详（源站未著录），c. 1860）为中国序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Great Wall of China Panorama (作者不详（源站未著录）, c. 1860) adds a 纪实照片 sample to the 中国 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: Great Wall of China Panorama（佚名，c. 1860）为中国的纪实照片作品，题材属街巷，与同序列的人间主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: Great Wall of China Panorama (an unknown maker, c. 1860) is a documentary photograph work from China, belonging
+  to the streets theme under the human world. Look first at how the subject is arranged and how the surface of the documentary
+  photograph is handled; title, maker and date follow the source record.
+why_here_zh: 中国序列用Great Wall of China Panorama（佚名，c. 1860）来代表纪实照片在街巷题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: In the China sequence, Great Wall of China Panorama (an unknown maker, c. 1860) is used as a documentary photograph
+  sample of the streets theme; entries from the same region and from elsewhere can be set against it, making shifts in photography
+  tradition visible.
 story_routes:
 - nature
 technique_tags:
@@ -105,14 +102,17 @@ related:
 - curated-chn-1900-a-cantonese-boat-girl-john-thoms-649d5c
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
-purpose_en: Adds a 纪实照片 sample to the 中国 sequence, dated c. 1860, for comparison with related works across periods.
+purpose_en: Great Wall of China Panorama (an unknown maker, c. 1860) enters the China sequence as a documentary photograph
+  specimen for comparison across periods.
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件纪实照片样本，年代著录为c. 1860，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Great Wall of China Panorama——中国序列中的纪实照片条目（c. 1860），供与同地区及跨区域的街巷题材作品对读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Great Wall of China Panorama](https://photo19c.chenhua.net/photos/1860s/cle-e6649eb9-eb915d31.jpg)

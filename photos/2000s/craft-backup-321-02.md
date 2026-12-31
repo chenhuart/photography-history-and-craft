@@ -68,15 +68,13 @@ note: '一张 2007 年 3 月 18 日由 Hämmerle S 拍摄的网络存储设备�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 8e019edc4dc9f38e7648b20f90ad64e83e8fafdfa8854946cccb67e6a164aa90
-description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《网络存储设备（NAS）》，作者或署名为Hämmerle S，年代著录为2007-03-18。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo of a network storage device (NAS) taken by Hämmerle S on March 18, 2007: Record source Wikimedia
-  Commons, licensed under CC BY-SA 2.5. The picture shows a studio-level NAS: multi-disk chassis, indicator lights and network
-  connections - multiple disks are mutually backed up and can be accessed remotely, which is a common location for off-site
-  copies in the 3-2-1 principle; the value of NAS is not in speed, but in the "always-on copy": multiple hard drives are RAID
-  redundant, and data will not be lost if one is broken. Remote access allows photos to be retrieved when going out, and data'
-why_here_zh: 《网络存储设备（NAS）》（Hämmerle S，2007-03-18）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Network Attached Storage.jpg (Hämmerle S, 2007-03-18) adds a 彩色照片 sample to the 跨地域 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: Network Attached Storage.jpg（Hämmerle S，2007-03-18）以彩色照片完成，属于跨地域的技艺题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: Under craft comes the colour photograph work Network Attached Storage.jpg (Hämmerle S, 2007-03-18) from a
+  transregional context, on the 技艺 theme. Watch how the eye is led, how light and dark are spread, and how the surface of
+  the material reads.
+why_here_zh: 给跨地域序列添上Network Attached Storage.jpg（Hämmerle S，2007-03-18），理由与彩色照片和技艺有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: Network Attached Storage.jpg (Hämmerle S, 2007-03-18) is in the transregional sequence because it turns the 技艺
+  theme into a colour photograph image; read with other entries, differences of period and medium come to the fore.
 story_routes:
 - rock-to-canvas
 technique_tags:
@@ -98,7 +96,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2007-03-18, for comparison with related works across periods.
+purpose_en: Adds Network Attached Storage.jpg (Hämmerle S, 2007-03-18) to the transregional sequence as a colour photograph
+  sample for comparison across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -109,10 +108,12 @@ image_bytes: 286924
 image_original_sha256: e06b279204924f089dc128eb3e74b5b449230a9e09604705f45c8b8ed9909442
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2007-03-18，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 2007-03-18的跨地域彩色照片参照：Network Attached Storage.jpg，可与相邻时段的作品并置阅读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

@@ -64,19 +64,18 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Colored boys playing on top of Coca Cola stand. Little Rock, Arkansas.jpg；Public domain；数字复制件。
-description_zh: 在美洲的美洲历史摄影脉络里，《Colored boys playing on top of Coca Cola stand. Little Rock, Arkansas》（Dorothea Lange，约1938年）是一件以纪实摄影完成的日常题材作品。读图时可以把它当作一次视觉选择的记录：画面保留了哪些细节、舍弃了哪些信息，纪实摄影的材质又如何改变观看节奏，都可以与来源页的档案说明互相印证。
-description_en: 'Colored boys playing on top of Coca Cola stand. Little Rock, Arkansas by Dorothea Lange (c. 1938) is a Documentary
-  photograph work in the Historical photography of The Americas tradition of the Americas. The image opens a everyday life
-  theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents
-  the object.'
-note: 在美洲的美洲历史摄影脉络里，《Colored boys playing on top of Coca Cola stand. Little Rock, Arkansas》（Dorothea Lange，约1938年）是一件以纪实摄影完成的日常题材作品。读图时可以把它当作一次视觉选择的记录：画面保留了哪些细节、舍弃了哪些信息，纪实摄影的材质又如何改变观看节奏，都可以与来源页的档案说明互相印证。
-purpose_zh: 为美洲序列补充一件纪实摄影样本，扩展该地区在1938年前后的图像脉络，并与相关作品形成对读。
-purpose_en: Adds a Documentary photograph sample to the the Americas sequence, broadening the region's visual record around
-  1938 and supporting comparison with related works.
-why_here_zh: 《Colored boys playing on top of Coca Cola stand. Little Rock,》（Dorothea Lange，约1938年）纳入美洲图像序列，作为纪实摄影与日常题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察美洲历史摄影在不同年代与媒介条件下的延续与变化。
-why_here_en: In the the Americas sequence, Colored boys playing on top of Coca Cola stand. Little Rock, Arkansas (Dorothea
-  Lange, 1938) serves as a Documentary photograph example of everyday life imagery and a point of comparison with related
-  works from the same region and across regions.
+description_zh: 美洲的日常题材作品《Colored boys playing on top of Coca Cola stand. Little Rock, Arkansas》（Dorothea Lange，1938）以纪实摄影完成。读这张图时不妨留意主体的安排、背景的衬托，以及纪实摄影特有的质感与痕迹。
+description_en: Under the human world comes the documentary photography work Colored boys playing on top of Coca Cola stand.
+  Little Rock, Arkansas (Dorothea Lange, 1938) from the Americas, on the daily life theme. Watch how the eye is led, how light
+  and dark are spread, and how the surface of the material reads.
+note: 美洲的日常题材作品《Colored boys playing on top of Coca Cola stand. Little Rock, Arkansas》（Dorothea Lange，1938）以纪实摄影完成。读这张图时不妨留意主体的安排、背景的衬托，以及纪实摄影特有的质感与痕迹。
+purpose_zh: 《Colored boys playing on top of Coca Cola stand. Little Rock, Arkansas》（Dorothea Lange，1938）是美洲序列新收的纪实摄影样本，可与人间主题下的其他作品互看。
+purpose_en: 'A documentary photography entry for the Americas sequence: Colored boys playing on top of Coca Cola stand. Little
+  Rock, Arkansas (Dorothea Lange, 1938), set beside works of the same region and period.'
+why_here_zh: 《Colored boys playing on top of Coca Cola stand. Little Rock, Arkansas》（Dorothea Lange，1938）之所以在美洲序列里，是因为它把日常题材做成了纪实摄影的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: 'Colored boys playing on top of Coca Cola stand. Little Rock, Arkansas (Dorothea Lange, 1938) joins the Americas
+  sequence because it pairs documentary photography with the daily life theme: it can be read against entries from other periods
+  and other regions alike.'
 story_routes:
 - landscape-empire-survey
 - social-documentary
@@ -152,26 +151,31 @@ commons_verification:
   license: Public domain
   object_name: Colored boys playing on top of Coca Cola stand. Little Rock, Arkansas
   description: 'TMS ID: 23811 TMS Object Number: 018259-C Universal Unique Identifier (UUID): 4130c340-8d02-0136-5e78-139ee5b1ca68'
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+year_audit_round: 45
+year_audit_class: matched_creation_year
+year_audit_note: 年份与 Commons 文件页著的 1938-06 一致。
 ---
 
 ## 中文
 
 ![《Colored boys playing on top of Coca Cola stand. Little Rock, Arkansas》](https://photo20c.chenhua.net/photos/1930s/curated-ame-1938-colored-boys-playing-on-top-of-c-e12b67-38c0dc71.jpg)
 
-在美洲的美洲历史摄影脉络里，《Colored boys playing on top of Coca Cola stand. Little Rock, Arkansas》（Dorothea Lange，约1938年）是一件以纪实摄影完成的日常题材作品。读图时可以把它当作一次视觉选择的记录：画面保留了哪些细节、舍弃了哪些信息，纪实摄影的材质又如何改变观看节奏，都可以与来源页的档案说明互相印证。
+美洲的日常题材作品《Colored boys playing on top of Coca Cola stand. Little Rock, Arkansas》（Dorothea Lange，1938）以纪实摄影完成。读这张图时不妨留意主体的安排、背景的衬托，以及纪实摄影特有的质感与痕迹。
 
 美洲的图像历史跨越多种媒介、语言与政治共同体。纪实摄影作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 美洲图像史横跨原住民、欧洲殖民、非洲移民与独立后的多民族社会：从殖民时期宗教画、种姓图与风景画，到19世纪以来的历史画、现代主义与摄影。阅读时需关注殖民权力、奴隶制与土地掠夺如何进入图像，同时辨认本地画家与社群自身的观看方式。
 
-本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入美洲的纪实摄影样本，用于扩展该地区在1938年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先看取景、人物姿态、服饰与环境细节，再核对来源页所记摄影者、年代、工艺与收藏信息，并注意摄影者与被摄者之间的观看关系。
+本页依据维基共享资源文件页及其许可元数据整理（2026-12-29 核对）；原作的版权状态以来源页为准。本页不主张对公版或开放许可原作的新版权，也不把图像视为真伪、断代或归属的最终鉴定。
 
 ## English
 
 ![Colored boys playing on top of Coca Cola stand. Little Rock, Arkansas](https://photo20c.chenhua.net/photos/1930s/curated-ame-1938-colored-boys-playing-on-top-of-c-e12b67-38c0dc71.jpg)
 
-Colored boys playing on top of Coca Cola stand. Little Rock, Arkansas by Dorothea Lange (c. 1938) is a Documentary photograph work in the Historical photography of The Americas tradition of the Americas. The image opens a everyday life theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+Under the human world comes the documentary photography work Colored boys playing on top of Coca Cola stand. Little Rock, Arkansas (Dorothea Lange, 1938) from the Americas, on the daily life theme. Watch how the eye is led, how light and dark are spread, and how the surface of the material reads.
 
 The visual history of The Americas spans many media, languages and political communities. Documentary photograph works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 
-The record was added in the 29 December 2026 curated regional-top-up batch to address the relative absence of 美洲 in recent museum selections. It is compiled from the Wikimedia Commons file page and its license metadata (checked 29 December 2026); image rights follow the source page's public-domain/CC0 marking. The record does not claim a new copyright in the underlying public-domain work and is not a final attribution or dating judgement. Look first at framing, pose, dress and setting, then verify photographer, date, process and collection on the source page, attending to the relation between photographer and sitter.
+Compiled from the Wikimedia Commons file page and its licence metadata (checked 29 December 2026). Catalogue details follow that page; the underlying work's rights status is as marked at the source. This page claims no new copyright in the public-domain or openly licensed work and offers no final attribution or dating judgement.

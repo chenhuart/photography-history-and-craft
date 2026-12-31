@@ -48,17 +48,12 @@ event_group_topic: 所羅門·古根漢美術館
 event_group_size: 6
 event_audit_review_status: ai_heuristic
 image_sha256: 6abf32f7a65cc3eac0d61ae3510645a57a137676943a6667be6271e333c5244a
-description_zh: 本页是一件收录于世界图像序列的摄影文献《所羅門·古根漢美術館 · 影像 3》，作者或署名为Claude Monet，年代著录为1994-10-21。它来自Commons，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Historical images related to the Solomon R. Guggenheim Museum. Source: Wikimedia Commons. Second theme: Another
-  historical clue from the same day.
-
-  This is a related historical image of the theme of "Solomon Guggenheim Museum" on October 21, 1994, but the image itself
-  does not belong to 1994: inferring from the file name, it is a photograph of Claude Monet''s 1908 work "Doge''s Palace,
-  View from San Giorgio Maggiore" - a depiction of the Doge''s Palace in Venice from the direction of San Giorgio Maggiore
-  during the painter''s second visit to Venice in his later years. Record attribution Claude Mone'
-why_here_zh: 《所羅門·古根漢美術館 · 影像 3》（Claude Monet，1994-10-21）为世界序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 所羅門·古根漢美術館 · 影像 3 (Claude Monet, 1994-10-21) adds a 摄影 sample to the 世界 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: Claude Monet的所羅門·古根漢美術館 · 影像 3（1994-10-21）以摄影呈现事件题材，属于世界的历史一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: '所羅門·古根漢美術館 · 影像 3 (Claude Monet, 1994-10-21) sits under history: worldwide, photography, events theme. It
+  can be set against works on the events theme from other periods to see how a different photography treats the same subject.'
+why_here_zh: 所羅門·古根漢美術館 · 影像 3归入世界序列，着眼点在摄影与事件两个面向：1994-10-21的这件作品可与同序列跨时段条目对照，也让世界摄影的脉络多一个坐标。
+why_here_en: 所羅門·古根漢美術館 · 影像 3 was chosen to give the worldwide sequence a photography work on the events theme (Claude Monet,
+  1994-10-21); it reads well against entries from the same region and from other periods.
 story_routes:
 - mountains-landscape
 technique_tags:
@@ -80,7 +75,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 摄影 sample to the 世界 sequence, dated 1994-10-21, for comparison with related works across periods.
+purpose_en: 所羅門·古根漢美術館 · 影像 3 (Claude Monet, 1994-10-21) is added to the worldwide sequence for its photography treatment
+  of the events theme.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 20century
@@ -91,10 +87,12 @@ image_bytes: 317068
 image_original_sha256: 31834c205cc32515efbfdf8fb07c7f32dac0c94cb5225c273e137613492b64ad
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为世界图像序列补充一件摄影样本，年代著录为1994-10-21，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进世界序列的摄影：所羅門·古根漢美術館 · 影像 3（Claude Monet，1994-10-21），与同一脉络的其他条目互相参照。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 与「所羅門·古根漢美術館」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。

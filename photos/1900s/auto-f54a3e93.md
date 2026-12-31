@@ -86,17 +86,14 @@ note: '一张约 1900 年的纪实照片：纽约帕克大道（Park Avenue）�
   看这张照片先找晒衣绳与衣物：后院生活的日常证据；再看建筑密度——公寓后院的拥挤程度就是城市住房压力的注脚。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Yard of a tenement at Park Ave. LOC det.4a28182》，作者或署名为Detroit Publishing Co., copyright
-  claima，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo, circa 1900, of the backyard of an apartment building at Park Avenue and East 107th Street
-  in New York City. The record is signed by Detroit Publishing Co., sourced from Wikimedia Commons, public domain, and stored
-  in the Library of Congress (no. det. 4a28182); the source website notes that the scene is a yard of a tenement.
-
-  At the turn of the century in New York, Park Avenue was an area of ​​rapid urbanization: tenements and later high-end residential
-  buildings appeared alternately; what this photo records is the backyard of the apartment—a private space for laundry lines,'
-why_here_zh: 《Yard of a tenement at Park Ave. LOC det.4a28182》（Detroit Publishing Co., copy，1900）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Yard of a tenement at Park Ave. LOC det.4a28182 (Detroit Publishing Co., copyright c, 1900) adds a 纪实照片 sample
-  to the 北美 sequence for comparison across periods, media and visual conventions.
+description_zh: 作为北美的一件纪实照片，Yard of a tenement at Park Ave. LOC det.4a28182（Detroit Publishing Co., copyright claimant, publisher.，1900）把街巷题材放在人间主题里呈现。看画面时可先找到视线落点，再看纪实照片的材质怎样改变观看的节奏。
+description_en: Yard of a tenement at Park Ave. LOC det.4a28182 (Detroit Publishing Co., copyright claimant, publisher., 1900)
+  is a work from North America in documentary photograph on the streets theme. Composition, light and the handling of the
+  material all reward a close look; catalogue details follow the source page.
+why_here_zh: Detroit Publishing Co., copyright claimant, publisher.的Yard of a tenement at Park Ave. LOC det.4a28182（1900）出现在北美序列，凭的是纪实照片的质地与街巷的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。
+why_here_en: Yard of a tenement at Park Ave. LOC det.4a28182 (Detroit Publishing Co., copyright claimant, publisher., 1900)
+  is in the North America sequence because it turns the streets theme into a documentary photograph image; read with other
+  entries, differences of period and medium come to the fore.
 story_routes:
 - gold-screen-decoration
 technique_tags:
@@ -118,14 +115,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Adds Detroit Publishing Co., copyright claimant, publisher.'s Yard of a tenement at Park Ave. LOC det.4a28182
+  (1900) to the North America sequence as a further documentary photograph sample to read alongside related works.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Yard of a tenement at Park Ave. LOC det.4a28182——北美序列中的纪实照片条目（1900），供与同地区及跨区域的街巷题材作品对读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Yard of a tenement at Park Ave. LOC de](https://photo20c.chenhua.net/photos/1900s/auto-f54a3e93-9ebc1987.jpg)

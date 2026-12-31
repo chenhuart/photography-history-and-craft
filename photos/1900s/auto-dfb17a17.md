@@ -79,17 +79,13 @@ note: '一张约 1900 年的纪实照片：加拿大新斯科舍省悉尼（Sydn
   这张照片经 1903 年的地方出版物翻印，属于布雷顿角工业史的图像档案；它记录的是加拿大钢铁工业早期的现场。看这张照片先找轧辊与传动机构：那是「Rolling Mill」名称的由来；再看厂房的采光——世纪之交的重工业车间靠天窗与火炬照明。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《SydneySteel(Rolling)MillCa1900》，作者或署名为C. W. Vernon，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo circa 1900 of the Rolling Mill in Sydney, Nova Scotia, Canada. Attribution to C. W. Vernon,
-  from Wikimedia Commons, Public Domain; the source site notes that the image is reproduced from Cape Breton at the Beginning
-  of the Twentieth Century, 1903, Nation Publishing, Toronto.
-
-  Sydney, Nova Scotia, is the industrial center of Cape Breton Island: coal, steel and railways supported the city''s economy
-  at the turn of the century. The steel rolling mill is the core facility of the steel industry: billets are rolled between
-  rollers into plates and profiles. High temperatures, heavy'
-why_here_zh: 《SydneySteel(Rolling)MillCa1900》（C. W. Vernon，1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: SydneySteel(Rolling)MillCa1900 (C. W. Vernon, 1900) adds a 纪实照片 sample to the 跨地域 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: SydneySteel(Rolling)MillCa1900（C. W. Vernon，1900）为跨地域的纪实照片作品，题材属劳作，与同序列的人间主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: 'SydneySteel(Rolling)MillCa1900 (C. W. Vernon, 1900) is executed in documentary photograph and belongs to
+  the labour theme of transregional. There is much to compare: the placing of the subject, the handling of empty space and
+  the texture of the material.'
+why_here_zh: C. W. Vernon的SydneySteel(Rolling)MillCa1900（1900）出现在跨地域序列，凭的是纪实照片的质地与劳作的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。
+why_here_en: SydneySteel(Rolling)MillCa1900 was chosen to give the transregional sequence a documentary photograph work on
+  the labour theme (C. W. Vernon, 1900); it reads well against entries from the same region and from other periods.
 story_routes:
 - material
 technique_tags:
@@ -111,14 +107,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: SydneySteel(Rolling)MillCa1900 (C. W. Vernon, 1900) enters the transregional sequence as a documentary photograph
+  specimen for comparison across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 在跨地域劳作线索里加入SydneySteel(Rolling)MillCa1900（C. W. Vernon，1900），作为纪实照片的一例与同序列作品互证。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![SydneySteel(Rolling)MillCa1900](https://photo20c.chenhua.net/photos/1900s/auto-dfb17a17-798b7401.jpg)

@@ -84,18 +84,15 @@ note: '一张 1910 年的纪实照片：阿拉斯加蒸汽船『Farallon』号�
   来源为维基共享资源，公有领域。看这张照片先注意卸载现场的环境：冬季湾岸、船只残骸与人力搬运同框——这批照片没有专业摄影的构图，但正是这种仓促与寒冷，让它成为海难现场最可信的记录；注意人物衣着与工具，那是求生的全部家当。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Wreck of Farallon, Iliamna Bay- unloading from the wreck, 1910 (THWAITES 127)》，作者或署名为John
-  E. Thwaites，年代著录为1910。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1910 documentary photo of crew unloading supplies from the Alaskan steamship Farallon after it crashed
-  in Iliamna Bay. Record signed John E. Thwaites, collected by the University of Washington Library (PH Coll 247.52), open
-  to the public domain via Wikimedia Commons; the source site records: Thwaites himself was one of the passengers who died.
-
-  The Farallon, a coastal steamer of the Alaska Steamship Company serving Southeast Alaska, was wrecked in Iliamna Bay on
-  January 5, 1910; Thwaites was a passenger in the shipwreck and took these photos—his triple identity as victim, recorder,
-  and archiv'
-why_here_zh: 《Wreck of Farallon, Iliamna Bay- unloading from the》（John E. Thwaites，1910）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Wreck of Farallon, Iliamna Bay- unloading from the wreck, 1910 (THWAIT (John E. Thwaites, 1910) adds a 纪实照片 sample
-  to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: Wreck of Farallon, Iliamna Bay- unloading from the wreck, 1910 (THWAITES 127)（John E. Thwaites，1910）收在世事主题之下，跨地域，纪实照片，灾变题材。它可与同地区及跨年代的灾变题材作品对照，看同一种题材怎样被不同的纪实照片处理。
+description_en: Wreck of Farallon, Iliamna Bay- unloading from the wreck, 1910 (THWAITES 127) (John E. Thwaites, 1910) is
+  a work from a transregional context in documentary photograph on the disasters theme. Composition, light and the handling
+  of the material all reward a close look; catalogue details follow the source page.
+why_here_zh: 选入Wreck of Farallon, Iliamna Bay- unloading from the wreck, 1910 (THWAITES 127)，是为了给跨地域序列的灾变题材补一件纪实照片（John E.
+  Thwaites，1910）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: In the transregional sequence, Wreck of Farallon, Iliamna Bay- unloading from the wreck, 1910 (THWAITES 127)
+  (John E. Thwaites, 1910) is used as a documentary photograph sample of the disasters theme; entries from the same region
+  and from elsewhere can be set against it, making shifts in photography tradition visible.
 story_routes:
 - nature
 technique_tags:
@@ -117,14 +114,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1910, for comparison with related works across periods.
+purpose_en: Wreck of Farallon, Iliamna Bay- unloading from the wreck, 1910 (THWAITES 127) (John E. Thwaites, 1910) is added
+  to the transregional sequence for its documentary photograph treatment of the disasters theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1910，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 作为跨地域的纪实照片例证，Wreck of Farallon, Iliamna Bay- unloading from the wreck, 1910 (THWAITES 127)（1910）可与本序列世事主题下的作品并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Wreck of Farallon, Iliamna Bay- unload](https://photo20c.chenhua.net/photos/1910s/auto-e590fdf7-b20922a1.jpg)

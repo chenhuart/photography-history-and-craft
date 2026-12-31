@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:00DI0943_-_Flickr_-_USDAgov.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Big_waves_on_Devils_Island_shoreline_(e99f5cd1-548c-439d-962d-0c03204c2bf8).jpg
 chapters:
 - title: 缘起
   text: 该地区的经济以重工业和农业为主，大面积地区则构成美国玉米带的一部分。金融以及医药、教育等服务业变得越来越重要。由于位于中心位置，这里成为河船、铁路、汽车、卡车和飞机的交通枢纽。在政治上，该地区由摇摆州组成，因此竞争激烈，往往在选举中起决定性作用。
@@ -43,9 +45,10 @@ chapters:
     caption: 美国中西部 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 82
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 美国中西部（英语：Midwest）通常指的是美国地理上中北部的地区，根据美国人口普查局的定义，其包括美国中北部的12个州：伊利诺伊州、印第安纳州、艾奥瓦州、堪萨斯州、密歇根州、明尼苏达州、密苏里州、内布拉斯加州、北达科他州、俄亥俄州、南达科他州和威斯康星州。该地区通常位于阿巴拉契亚山脉各州与落基山脉各州之间的广阔内陆平原上。该地区的主要河流从东到西包括俄亥俄河、密西西比河上游和密苏里河。 2020年美国人口普查显示，中西部人口为68,995,685人。美国人口调查局将这个区域再细分为中北部东方（基本上指的是五大湖地区）及中北部西方（基本上指的是大平原区）。它位于美国东北部和美国西部之间，北边是加拿大，南边是美国南部。 芝加哥是美国中西部人口最多的城市，也是美国人口第三多的城市。芝加哥及其郊区，俗称芝加哥地区（Chicagoland），形成了最大的都会区，该都会区拥有1,000 万人口，是北美第四大都会区，仅次于大墨西哥城、纽约大都会区和大洛杉矶。其他中西部大城市包括哥伦布、印第安纳波利斯、底特律、密尔沃基、堪萨斯城、奥马哈、明尼阿波利斯、威奇托、克利夫兰、辛辛那提、圣保罗和圣路易斯。中西部大型都会区包括底特律大都会区、明尼阿波利斯-圣保罗都会区、印第安纳波利斯大都会区、大圣路易斯、大辛辛那提、堪萨斯城大都会区、哥伦布大都会区和大克利夫兰。

@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Bill_Clinton_1978.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Bill_Clinton,_Yitzhak_Rabin,_Yasser_Arafat_at_the_White_House_1993-09-13.jpg
 chapters:
 - title: 缘起
   text: 克林顿执政期间，美国经历了历史上最长的和平时期经济扩张。他签署了《北美自由贸易协定》、《布雷迪手枪暴力预防法案》，但未能通过其全国医改方案，并接受了一项颇具争议的妥协政策，允许同性恋军人公开服役。1990年代中期，民主党在1994年的中期选举惨败后，克林顿的意识形态开始转变，国内政策变得更加保守，他支持并签署了《个人责任和工作机会法案》以及共和党主导的金融放松管制措施，同时仍然支持诸如州儿童健康保险计划等自由主义政策。他任命露丝·巴德·金斯伯格和斯蒂芬·布雷耶为美国最高法院大法官。在外交政策方面，克林顿下令美国军事干预波斯尼亚战争和科索沃战争，最终签署了《代顿和平协议》。他还呼吁北约在东欧扩张，许多前华沙条约成员国在他的总统任期内加入了北约。克林顿的中东外交政策包括签署《伊拉克解放法案》
@@ -45,9 +47,10 @@ chapters:
     caption: 比尔·克林顿 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 83
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 威廉·杰斐逊·克林顿（英语：William Jefferson Clinton；1946年8月19日—），通称比尔·克林顿（英语：Bill Clinton），是美国律师及政治人物，民主党籍，曾长期担任阿肯色州州长（1979年－1981年、1983年－1992年）和第42任美国总统（1993年－2001年）。妻子为前国务卿希拉里·克林顿，于1975年结婚，育有一女切尔西·克林顿。 克林顿出生于阿肯色州，并在那里长大。他于1968年毕业于乔治城大学，之后进入耶鲁大学法学院深造，并在那里结识了未来的妻子希拉里·罗德姆。法学院毕业后，克林顿回到阿肯色州，当选为州检察长，随后又两度担任阿肯色州州长（任期不连续）。担任州长期间，他改革了该州的教育体系，并担任全国州长协会主席。1992年，克林顿代表“新民主党”候选人的身份当选总统，击败了时任共和党总统乔治·H·W·布什和独立候选人罗斯·佩罗。他成为首位出生于婴儿潮一代的总统，也是最年轻的两届总统。

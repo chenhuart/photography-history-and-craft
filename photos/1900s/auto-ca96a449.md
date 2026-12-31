@@ -82,17 +82,14 @@ note: '一张约 1900 年的纪实照片：佐治亚州一家杂货店的内部�
   Murray 是非裔美国律师与收藏家，其收藏为国会图书馆提供了大量黑人生活影像。杜波依斯编辑的相册则把这些照片组织成一部视觉社会志——杂货店是社区经济的最小单元。杜波依斯相册的组织方式本身就是一份文献：他把照片按主题编号、配说明词，用图像构建黑人生活的完整叙事。这间杂货店在相册里的编号与位置，说明它在整体叙事中的角色。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Interior view of grocery store in Georgia》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo, circa 1900, of the interior of a Georgia grocery store. Record from the Daniel Murray
-  Collection of the Library of Congress, No. LCCN90706967, part of the "Photographs of African Americans compiled for the
-  Paris Exposition of 1900" series, public domain; the source site notes that it is included in the album "Negro life in Georgia,
-  U.S.A." edited by W.E.B. Du Bois, Volume 3, No. 236.
-
-  The photographs are part of a visual archive compiled by Du Bois for the American Negro exhibit at the 1900 Paris Exposition:
-  the interior of a grocery store is a direct record of the commerci'
-why_here_zh: 《Interior view of grocery store in Georgia》（作者不详（源站未著录），1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Interior view of grocery store in Georgia (作者不详（源站未著录）, 1900) adds a 纪实照片 sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: 作为跨地域的一件纪实照片，Interior view of grocery store in Georgia（佚名，1900）把街巷题材放在人间主题里呈现。看画面时可先找到视线落点，再看纪实照片的材质怎样改变观看的节奏。
+description_en: A documentary photograph work from a transregional context, Interior view of grocery store in Georgia (an
+  unknown maker, 1900) presents the streets theme under the human world. Find where the eye settles first, then see how the
+  documentary photograph surface changes the pace of looking.
+why_here_zh: 把Interior view of grocery store in Georgia（佚名，1900）放进跨地域序列，既补纪实照片样本，也给街巷题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: The transregional sequence keeps Interior view of grocery store in Georgia (an unknown maker, 1900) for its documentary
+  photograph handling of the streets theme; set beside neighbouring periods in the same sequence, both change and continuity
+  come into view.
 story_routes:
 - light
 technique_tags:
@@ -114,14 +111,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Interior view of grocery store in Georgia (an unknown maker, 1900) takes a documentary photograph spot in the
+  transregional sequence, linking works of the same region across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Interior view of grocery store in Georgia——跨地域序列中的纪实照片条目（1900），供与同地区及跨区域的街巷题材作品对读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Interior view of grocery store in Geor](https://photo20c.chenhua.net/photos/1900s/auto-ca96a449-08c2c59f.jpg)

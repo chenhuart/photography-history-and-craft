@@ -74,17 +74,14 @@ note: '一张 1854 年的照片：题名「耶路撒冷阿拉伯街区街道」�
   看这张照片先看街道的纵深与两侧建筑：石墙的质感与阴影的分布——萨尔茨曼拍生活也拍石材，两个耶路撒冷在同一帧里。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于西亚·北非图像序列的纪实照片文献《Street in the Arab Quarter, Jerusalem》，作者或署名为Auguste Salzmann，年代著录为1854。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1854 photo titled "Street in the Arab Quarter, Jerusalem" shows a street in the Arab Quarter of Jerusalem.
-  Attribution to Auguste Salzmann (1824–1872), French photographer. Cleveland Museum of Art, no. 1990.120, open to CC0.
-
-  Around 1854, Saltzman systematically photographed in the Holy Land as a member of an official French expedition and was
-  one of the founders of the history of photography in Jerusalem. His lens focuses not only on stones and ruins, but also
-  on daily life: the streets, markets and residents of the Arab Quarter constitute a "living ancient city" - complementing
-  the grim ru'
-why_here_zh: 《Street in the Arab Quarter, Jerusalem》（Auguste Salzmann，1854）为西亚·北非序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Street in the Arab Quarter, Jerusalem (Auguste Salzmann, 1854) adds a 纪实照片 sample to the 西亚·北非 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Street in the Arab Quarter, Jerusalem由Auguste Salzmann作于1854，西亚·北非，纪实照片，街巷题材。它被放进人间主题与西亚·北非序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: Street in the Arab Quarter, Jerusalem (Auguste Salzmann, 1854) is a documentary photograph work from West
+  Asia and North Africa on the streets theme, set with the human world works of the sequence. Begin with the overall layout,
+  then move to local detail and surface.
+why_here_zh: Street in the Arab Quarter, Jerusalem归入西亚·北非序列，着眼点在纪实照片与街巷两个面向：1854的这件作品可与同序列跨时段条目对照，也让西亚·北非摄影的脉络多一个坐标。
+why_here_en: In the West Asia and North Africa sequence, Street in the Arab Quarter, Jerusalem (Auguste Salzmann, 1854) is
+  used as a documentary photograph sample of the streets theme; entries from the same region and from elsewhere can be set
+  against it, making shifts in photography tradition visible.
 story_routes:
 - mountains-landscape
 technique_tags:
@@ -106,14 +103,17 @@ related:
 - aic-ibsamboul-colosse-medial-enfoui-du-speos-d-1849
 - aic-karnak-propylone-du-temple-de-khons-thebes-1849
 - aic-le-sphynx-vu-de-face-egypte-moyenne-plate-1849
-purpose_en: Adds a 纪实照片 sample to the 西亚·北非 sequence, dated 1854, for comparison with related works across periods.
+purpose_en: Brings Street in the Arab Quarter, Jerusalem (Auguste Salzmann, 1854) into the West Asia and North Africa sequence
+  as a documentary photograph reference point for the streets theme.
 collection_tier: core
-purpose_zh: 为西亚·北非图像序列补充一件纪实照片样本，年代著录为1854，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Street in the Arab Quarter, Jerusalem（Auguste Salzmann，1854）补入西亚·北非序列，用来观察纪实照片在同一地区不同年代的变化。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Street in the Arab Quarter, Jerusalem](https://photo19c.chenhua.net/photos/1850s/cle-e95e47a1-639686cd.jpg)

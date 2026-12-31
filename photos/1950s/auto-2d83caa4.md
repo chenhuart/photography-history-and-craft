@@ -79,17 +79,13 @@ note: '一张 1953 年 10 月 13 日的东京纪实照片：法国指挥家让·
   看这张照片先看舞台：指挥的姿态、乐团席位的排布——一场 1953 年的音乐会，就是战后东京文化生活的切片，指挥台上的背影就是焦点，1953 年的东京第一次这样近距离接触欧洲指挥。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于东亚图像序列的纪实照片文献《Jean Martinon Conducts in NHK Symphony》，作者或署名为作者不详（源站未著录），年代著录为1953。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo of Tokyo on October 13, 1953: French conductor Jean Martinon conducts the NHK Symphony
-  Orchestra to perform in Tokyo. The author of the record is unknown (the source site is not recorded). The image comes from
-  the oral illustration page of "Fifty Years of the NHK Symphony Orchestra" (1977) compiled by the NHK Symphony Orchestra.
-  It is open to the public domain through Wikimedia Commons.
-
-  Tokyo in 1953 was in the midst of postwar reconstruction, and classical music performances were an important part of cultural
-  reconstruction: the NHK Symphony Orchestra (founded in 1926) was'
-why_here_zh: 《Jean Martinon Conducts in NHK Symphony》（作者不详（源站未著录），1953）为东亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Jean Martinon Conducts in NHK Symphony (作者不详（源站未著录）, 1953) adds a 纪实照片 sample to the 东亚 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: 东亚的人间主题下收有街巷题材的纪实照片作品Jean Martinon Conducts in NHK Symphony（佚名，1953）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: 'Jean Martinon Conducts in NHK Symphony (an unknown maker, 1953) is executed in documentary photograph and
+  belongs to the streets theme of East Asia. There is much to compare: the placing of the subject, the handling of empty space
+  and the texture of the material.'
+why_here_zh: 选入Jean Martinon Conducts in NHK Symphony，是为了给东亚序列的街巷题材补一件纪实照片（佚名，1953）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: 'Adding Jean Martinon Conducts in NHK Symphony (an unknown maker, 1953) to the East Asia sequence has to do with
+  documentary photograph and streets: it gives this thread one more comparable work and gives transregional comparison a foothold.'
 story_routes:
 - light
 technique_tags:
@@ -111,14 +107,17 @@ related:
 - aic-articles-of-china-1843
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
-purpose_en: Adds a 纪实照片 sample to the 东亚 sequence, dated 1953, for comparison with related works across periods.
+purpose_en: Jean Martinon Conducts in NHK Symphony (an unknown maker, 1953) takes a documentary photograph spot in the East
+  Asia sequence, linking works of the same region across periods.
 collection_tier: core
-purpose_zh: 为东亚图像序列补充一件纪实照片样本，年代著录为1953，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 作为东亚的纪实照片例证，Jean Martinon Conducts in NHK Symphony（1953）可与本序列人间主题下的作品并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Jean Martinon Conducts in NHK Symphony](https://photo20c.chenhua.net/photos/1950s/auto-2d83caa4-1a51f9bc.jpg)

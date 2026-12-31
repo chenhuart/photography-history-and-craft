@@ -70,17 +70,15 @@ note: '一张 2021 年 2 月 19 日下午拍摄的照片：索尼 A7R IV 背面�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 1262f9cbe133735ebc4799a106fbecb07e7d7ca520a754bf0184f87c67edc5c4
-description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《索尼 A7R IV 背面视图》，作者或署名为Franz van Duns，年代著录为2021-02-19 15:23:40。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo taken on the afternoon of February 19, 2021: Back view of Sony A7R IV, flip screen unfolded - photo
-  by Franz van Duns, licensed under CC BY-SA 4.0; the title of the source site is "Back view of A7R IV raised and overlooked,
-  screen unfolded".
-
-  The original note reads "the standard posture for reading histograms in the digital age": call up the histogram to check
-  exposure during playback. The histogram is an objective reading of exposure: the left end is the shadow, the right end is
-  the highlight, and the peak to the right indicates adequate exposure (under the premise of not overexposing'
-why_here_zh: 《索尼 A7R IV 背面视图》（Franz van Duns，2021-02-19 15:23:40）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Sony Alpha 7R IV rear view from elevated position, display extended.jp (Franz van Duns, 2021-02-19 15:23:40)
-  adds a 彩色照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: 作为跨地域的一件彩色照片，Sony Alpha 7R IV rear view from elevated position, display extended.jpg（Franz van Duns，2021-02-19
+  15:23:40）把技艺题材放在技艺主题里呈现。看画面时可先找到视线落点，再看彩色照片的材质怎样改变观看的节奏。
+description_en: Sony Alpha 7R IV rear view from elevated position, display extended.jpg (Franz van Duns, 2021-02-19 15:23:40)
+  is a work from a transregional context in colour photograph on the 技艺 theme. Composition, light and the handling of the
+  material all reward a close look; catalogue details follow the source page.
+why_here_zh: Franz van Duns的Sony Alpha 7R IV rear view from elevated position, display extended.jpg（2021-02-19 15:23:40）出现在跨地域序列，凭的是彩色照片的质地与技艺的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。
+why_here_en: Sony Alpha 7R IV rear view from elevated position, display extended.jpg was chosen to give the transregional
+  sequence a colour photograph work on the 技艺 theme (Franz van Duns, 2021-02-19 15:23:40); it reads well against entries from
+  the same region and from other periods.
 story_routes:
 - faith-visualized
 technique_tags:
@@ -102,7 +100,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2021-02-19 15:23:40, for comparison with related works across periods.
+purpose_en: Sony Alpha 7R IV rear view from elevated position, display extended.jpg (Franz van Duns, 2021-02-19 15:23:40)
+  takes a colour photograph spot in the transregional sequence, linking works of the same region across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -113,10 +112,12 @@ image_bytes: 213420
 image_original_sha256: 7e6c57f539715cb661653551b1e57504125e3fe220393db96ea41ecfe2c155ce
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2021-02-19 15:23:40，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Sony Alpha 7R IV rear view from elevated position, display extended.jpg（Franz van Duns，2021-02-19 15:23:40）在跨地域序列中占一个彩色照片的位置，便于比较同题材作品的构图与材料。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

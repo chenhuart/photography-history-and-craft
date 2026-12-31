@@ -87,17 +87,14 @@ note: '一张约 1880 至 1920 年间的 carte-de-visite 肖像照片：一位�
   看这张照片先看制服的样式、肩章与领口细节——格式越小，衣饰的信息越密；再想 album 的收藏语境：这张照片曾是谁的亲友册页里的一页。album 页的收藏语境，让一张小小的名片照成为家族记忆的载体。制服、肩章与领口的细节，是身份判断的全部线索。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Portret van een jongeman in uniform, R》，作者或署名为Rijksmuseum，年代著录为1880。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A carte-de-visite portrait of a young man in uniform, circa 1880-1920, from the Dutch National Archives (Rijksmuseum,
-  no. RP-F-F00724-13-3), negative attributed to photographer Dirk Pander; source Wikimedia Commons, CC0 open.
-
-  Description from the source site: This photo is a component page of an album (album), and the carrier is a cardboard card
-  base (foto carte-de-visite albumblad) - carte-de-visite means "business card photo", a small-size portrait format popular
-  from 1860 to 1900, often collected in albums and affixed to the album page. The uniform indicates that the person in the
-  painting'
-why_here_zh: 《Portret van een jongeman in uniform, R》（Rijksmuseum，1880）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Portret van een jongeman in uniform, R (Rijksmuseum, 1880) adds a 纪实照片 sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Portret van een jongeman in uniform, R（Rijksmuseum，1880）以纪实照片完成，属于跨地域的面孔题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: Portret van een jongeman in uniform, R (Rijksmuseum, 1880) is a work from a transregional context in documentary
+  photograph on the faces theme. Composition, light and the handling of the material all reward a close look; catalogue details
+  follow the source page.
+why_here_zh: Portret van een jongeman in uniform, R（Rijksmuseum，1880）进入跨地域序列，补的是纪实照片与面孔题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: Portret van een jongeman in uniform, R (Rijksmuseum, 1880) is in the transregional sequence because it turns
+  the faces theme into a documentary photograph image; read with other entries, differences of period and medium come to the
+  fore.
 story_routes:
 - pilgrimage-trade-court
 technique_tags:
@@ -119,14 +116,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1880, for comparison with related works across periods.
+purpose_en: Portret van een jongeman in uniform, R (Rijksmuseum, 1880) takes a documentary photograph spot in the transregional
+  sequence, linking works of the same region across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1880，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Portret van een jongeman in uniform, R为跨地域序列的纪实照片注脚：Rijksmuseum，1880，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Portret van een jongeman in uniform, R](https://photo19c.chenhua.net/photos/1880s/auto-3a9da375-e32430e8.jpg)

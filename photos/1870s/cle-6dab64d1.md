@@ -74,17 +74,13 @@ note: '一张 1873 年的纪实照片：「Yuen Fu Monastery」——圆福寺�
   看这张照片先读建筑的序列：山门、殿宇与院落如何层层递进——中国寺院影像的看点是「进深」：空间沿中轴线展开的节奏；再看殿前有没有人与器物，那让建筑有了尺度与生机。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Yuen Fu Monastery》，作者或署名为John Thomson，年代著录为1873。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo from 1873: "Yuen Fu Monastery" - Enfu Temple. Record signed as John Thomson (Scotland,
-  1837–1921), Source Cleveland Museum of Art, Collection No. 2026.63, Open CC0 1.0. The source station is recorded in a simplified
-  form, and the pictures are described in accordance with the title and the conventions of this batch of photos.
-
-  Thomson was a pioneer of Scottish photography. From 1871 to 1877, he was commissioned to systematically photograph China,
-  the Straits Settlements and Japan. In 1873, he was on a trip to China. Temples were an important category of his East Asian
-  images'
-why_here_zh: 《Yuen Fu Monastery》（John Thomson，1873）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Yuen Fu Monastery (John Thomson, 1873) adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: Yuen Fu Monastery（John Thomson，1873）为跨地域的纪实照片作品，题材属街巷，与同序列的人间主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: Yuen Fu Monastery (John Thomson, 1873) is a documentary photograph work from a transregional context, belonging
+  to the streets theme under the human world. Look first at how the subject is arranged and how the surface of the documentary
+  photograph is handled; title, maker and date follow the source record.
+why_here_zh: Yuen Fu Monastery（John Thomson，1873）被收进跨地域序列，看重的是它的纪实照片质地与街巷题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: 'Adding Yuen Fu Monastery (John Thomson, 1873) to the transregional sequence has to do with documentary photograph
+  and streets: it gives this thread one more comparable work and gives transregional comparison a foothold.'
 story_routes:
 - pilgrimage-trade-colonization
 technique_tags:
@@ -106,14 +102,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1873, for comparison with related works across periods.
+purpose_en: Yuen Fu Monastery (John Thomson, 1873) takes a documentary photograph spot in the transregional sequence, linking
+  works of the same region across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1873，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Yuen Fu Monastery（John Thomson，1873）是跨地域序列新收的纪实照片样本，可与人间主题下的其他作品互看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Yuen Fu Monastery](https://photo19c.chenhua.net/photos/1870s/cle-6dab64d1-213e2bd5.jpg)

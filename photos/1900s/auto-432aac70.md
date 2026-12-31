@@ -80,18 +80,15 @@ note: '一张约 1900 年的纪实照片：昆士兰州汤斯维尔（Townsville
   看这张照片先读立面的对称与招牌：哪部分是邮局、哪部分是电报报房；再看门前的人与车：一栈建筑门口，就是小镇信息与物流的集散点。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《StateLibQld 1 258201 Post and Telegraph offices, Townsville, ca. 1900》，作者或署名为State
-  Library of Queensland，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo circa 1900 of the Post and Telegraph offices in Townsville, Queensland. Record from the
-  John Oxley Library, State Library of Queensland, public domain via Wikimedia Commons.
-
-  The integration of postal and telegraph services was the standard form of public communications at the turn of the century:
-  a single stack of buildings simultaneously handled letter, parcel and telegraph services and was the "information heart"
-  of the town. Townsville is the most important port and town in northern Queensland, where railways, sugar industry and shipping
-  meet; the scale of communication'
-why_here_zh: 《StateLibQld 1 258201 Post and Telegraph offices, T》（State Library of Queensland，1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: StateLibQld 1 258201 Post and Telegraph offices, Townsville, ca. 1900 (State Library of Queensland, 1900) adds
-  a 纪实照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: StateLibQld 1 258201 Post and Telegraph offices, Townsville, ca. 1900（State Library of Queensland，1900）出自State
+  Library of Queensland之手，跨地域，纪实照片。它属于劳作题材，归在人间主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: The transregional work StateLibQld 1 258201 Post and Telegraph offices, Townsville, ca. 1900 (State Library
+  of Queensland, 1900) is made in documentary photograph. Note the arrangement of the subject, the setting behind it, and
+  the grain and marks particular to the documentary photograph.
+why_here_zh: 跨地域序列用StateLibQld 1 258201 Post and Telegraph offices, Townsville, ca. 1900（State Library of Queensland，1900）来代表纪实照片在劳作题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: 'Adding StateLibQld 1 258201 Post and Telegraph offices, Townsville, ca. 1900 (State Library of Queensland, 1900)
+  to the transregional sequence has to do with documentary photograph and labour: it gives this thread one more comparable
+  work and gives transregional comparison a foothold.'
 story_routes:
 - sky-sea-mountain-sublime
 technique_tags:
@@ -113,14 +110,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: StateLibQld 1 258201 Post and Telegraph offices, Townsville, ca. 1900 (State Library of Queensland, 1900) joins
+  the transregional sequence as a documentary photograph point of reference on the labour theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进跨地域序列的纪实照片：StateLibQld 1 258201 Post and Telegraph offices, Townsville, ca. 1900（State Library of Queensland，1900），与同一脉络的其他条目互相参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![StateLibQld 1 258201 Post and Telegrap](https://photo20c.chenhua.net/photos/1900s/auto-432aac70-a73b79fc.jpg)

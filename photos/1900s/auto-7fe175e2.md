@@ -86,17 +86,14 @@ note: '一张二十世纪初摄于耶路撒冷的全景照片：从东南方向�
   看这张照片先按著录的方位找城墙与两座清真寺的相对位置，再数城墙内的建筑密度——一张全景图就是一座城市的剖面说明书。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于西亚·北非图像序列的纪实照片文献《Jerusalem panorama early twentieth century2》，作者或署名为American Colony，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A panoramic photo of Jerusalem taken in the early 20th century: looking across the city from the southeast,
-  with the city walls, Dome of the Rock and Al-Aqsa Mosque visible in the picture, from the Jerusalem Photographic Division
-  of the American Colony (American Colony), collected by the Library of Congress, number ppmsca.18901, open to the public
-  domain via Wikimedia Commons.
-
-  The American Colony Photography Department systematically photographed the urban and religious landscapes of the Holy Land
-  from the 1870s to the 1930s. This type of panoramic photo is the most representative type: the en'
-why_here_zh: 《Jerusalem panorama early twentieth century2》（American Colony，1900）为西亚·北非序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Jerusalem panorama early twentieth century2 (American Colony, 1900) adds a 纪实照片 sample to the 西亚·北非 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Jerusalem panorama early twentieth century2（American Colony，1900）收在人间主题之下，西亚·北非，纪实照片，街巷题材。它可与同地区及跨年代的街巷题材作品对照，看同一种题材怎样被不同的纪实照片处理。
+description_en: 'Jerusalem panorama early twentieth century2 (American Colony, 1900) sits under the human world: West Asia
+  and North Africa, documentary photograph, streets theme. It can be set against works on the streets theme from other periods
+  to see how a different documentary photograph treats the same subject.'
+why_here_zh: Jerusalem panorama early twentieth century2（American Colony，1900）被收进西亚·北非序列，看重的是它的纪实照片质地与街巷题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: 'Two things secure Jerusalem panorama early twentieth century2 (American Colony, 1900) its place in the West
+  Asia and North Africa sequence: its documentary photograph medium and its comparability on the streets theme; set with works
+  from elsewhere, photography traditions can be seen in flux.'
 story_routes:
 - workshop-workshop-collector
 technique_tags:
@@ -118,14 +115,17 @@ related:
 - aic-ibsamboul-colosse-medial-enfoui-du-speos-d-1849
 - aic-karnak-propylone-du-temple-de-khons-thebes-1849
 - aic-le-sphynx-vu-de-face-egypte-moyenne-plate-1849
-purpose_en: Adds a 纪实照片 sample to the 西亚·北非 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Adds American Colony's Jerusalem panorama early twentieth century2 (1900) to the West Asia and North Africa sequence
+  as a further documentary photograph sample to read alongside related works.
 collection_tier: core
-purpose_zh: 为西亚·北非图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Jerusalem panorama early twentieth century2（1900）放在西亚·北非人间主题下，作为纪实照片样本与同序列作品互参。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Jerusalem panorama early twentieth cen](https://photo20c.chenhua.net/photos/1900s/auto-7fe175e2-4b605bd7.jpg)

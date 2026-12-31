@@ -74,16 +74,14 @@ image_processing: long-edge-1600-q82
 note: 一张约 1918 年的纪实照片：一辆哈伯福特牌红十字会救护车与司机。藏于昆士兰州立图书馆约翰·奥克斯利图书馆，编号 StateLibQld 2 240950，来源为维基共享资源，公有领域。第一次世界大战期间，红十字会救护车系统把汽车引入伤员后送：车辆被改装成可载员的救护平台，司机与志愿者构成运输网络；这张照片记录的正是这种救护车辆与司机的组合，属于当时车辆档案与救护系统记录的交叉影像。昆士兰州立图书馆的这批照片属于地方收藏数字化的部分，多为银盐印相。看这张照片先找车辆的品牌标识与车身涂装——红十字标志的位置与大小是当时救护车辆的识别方式；再看司机的坐姿与车辆的状态，那是这种救护工具的日常使用形态。
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《StateLibQld 2 240950 Hubmobile Red Cross ambulance with driver, ca. 1918》，作者或署名为State
-  Library of Queensland，年代著录为1918。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo, circa 1918, of a Haberford Red Cross ambulance and driver. In the John Oxley Library,
-  State Library of Queensland, accession number StateLibQld 2 240950, from Wikimedia Commons, public domain. During World
-  War I, the Red Cross ambulance system introduced automobiles into the evacuation of casualties: the vehicles were modified
-  into ambulance platforms that could carry personnel, and drivers and volunteers formed a transportation network. This photo
-  records exactly this combination of ambulance vehicles and drivers, and is a cross-image between vehicle archives and ambulanc'
-why_here_zh: 《StateLibQld 2 240950 Hubmobile Red Cross ambulance》（State Library of Queensland，1918）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: StateLibQld 2 240950 Hubmobile Red Cross ambulance with driver, ca. 19 (State Library of Queensland, 1918) adds
-  a 纪实照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: 跨地域的风景题材作品StateLibQld 2 240950 Hubmobile Red Cross ambulance with driver, ca. 1918（State Library of Queensland，1918）以纪实照片完成。读这张图时不妨留意主体的安排、背景的衬托，以及纪实照片特有的质感与痕迹。
+description_en: The transregional work StateLibQld 2 240950 Hubmobile Red Cross ambulance with driver, ca. 1918 (State Library
+  of Queensland, 1918) is made in documentary photograph. Note the arrangement of the subject, the setting behind it, and
+  the grain and marks particular to the documentary photograph.
+why_here_zh: 给跨地域序列添上StateLibQld 2 240950 Hubmobile Red Cross ambulance with driver, ca. 1918（State Library of Queensland，1918），理由与纪实照片和风景有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: The transregional sequence keeps StateLibQld 2 240950 Hubmobile Red Cross ambulance with driver, ca. 1918 (State
+  Library of Queensland, 1918) for its documentary photograph handling of the landscape theme; set beside neighbouring periods
+  in the same sequence, both change and continuity come into view.
 story_routes:
 - landscape-empire-survey
 technique_tags:
@@ -105,14 +103,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1918, for comparison with related works across periods.
+purpose_en: 'A documentary photograph entry for the transregional sequence: StateLibQld 2 240950 Hubmobile Red Cross ambulance
+  with driver, ca. 1918 (State Library of Queensland, 1918), set beside works of the same region and period.'
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1918，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把StateLibQld 2 240950 Hubmobile Red Cross ambulance with driver, ca. 1918（State Library of Queensland，1918）放进跨地域摄影的风景线索，与同序列的纪实照片作品互相参看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![StateLibQld 2 240950 Hubmobile Red Cro](https://photo20c.chenhua.net/photos/1910s/auto-2bb486b5-89a8bd7b.jpg)

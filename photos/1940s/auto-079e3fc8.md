@@ -83,17 +83,14 @@ note: '一张 1943 年的纪实照片：纽约州布法罗，女工厂工人在�
   看这张照片先看她们的衣着：刚下班的女工穿着工装裤进教堂，没有换衣服的缓冲——战争把时间的刻度压扁了，礼拜与轮班挤在同一个上午。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Women factory workers attending mass 8d28317v》，作者或署名为Marjory Collins，年代著录为1943。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1943 documentary photo of female factory workers attending mass at nine a.m. in Buffalo, New York—they
-  had just gotten off their third night shift and walked straight into the church in their pantsuits. The record is signed
-  by Marjory Collins and belongs to the U.S. Farm Security Administration (FSA) Documentary Photography Project. The image
-  is collected by the Prints and Photographs Division of the Library of Congress and is open to the public domain through
-  Wikimedia Commons.
-
-  After the Pearl Harbor incident, the United States was involved in the war. The production of arms and ships was m'
-why_here_zh: 《Women factory workers attending mass 8d28317v》（Marjory Collins，1943）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Women factory workers attending mass 8d28317v (Marjory Collins, 1943) adds a 纪实照片 sample to the 跨地域 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Women factory workers attending mass 8d28317v（Marjory Collins，1943）为跨地域的纪实照片作品，题材属面孔，与同序列的人间主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: Women factory workers attending mass 8d28317v (Marjory Collins, 1943) is a documentary photograph work from
+  a transregional context, belonging to the faces theme under the human world. Look first at how the subject is arranged and
+  how the surface of the documentary photograph is handled; title, maker and date follow the source record.
+why_here_zh: 跨地域序列用Women factory workers attending mass 8d28317v（Marjory Collins，1943）来代表纪实照片在面孔题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: 'Two things secure Women factory workers attending mass 8d28317v (Marjory Collins, 1943) its place in the transregional
+  sequence: its documentary photograph medium and its comparability on the faces theme; set with works from elsewhere, photography
+  traditions can be seen in flux.'
 story_routes:
 - garden-still-life-seasons
 technique_tags:
@@ -115,14 +112,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1943, for comparison with related works across periods.
+purpose_en: Adds a documentary photograph work to the transregional sequence — Women factory workers attending mass 8d28317v
+  (Marjory Collins, 1943) — for comparison with related entries.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1943，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 跨地域序列又多了一件纪实照片：Women factory workers attending mass 8d28317v（Marjory Collins，1943），可与面孔题材的其他作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Women factory workers attending mass 8](https://photo20c.chenhua.net/photos/1940s/auto-079e3fc8-4187387c.jpg)

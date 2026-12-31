@@ -15,10 +15,12 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Secretary_Kerry_Watches_on_as_Russian_Foreign_Minister_Lavrov_Lays_a_Bouquet_of_Flowers_at_a_Memorial_in_Moscow_(28247853071).jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Lahouaiej_Bouhlel.jpg
 chapters:
 - title: 缘起
   text: 当地时间22时10分许，即事发前30分钟，一辆白色大货车被看见驶近盎格鲁海滨大道，开车不正常。之后货车转向海滨大道，冲向朝西南方冲过去。 烟火表演刚在当地时间22点40分结束时，货车撞坏伦瓦尔（Lenval）儿童医院对面的路障。一名摩托车手试着超过货车，并打开驾驶员一侧的车门，但倒在了货车车轮底下。附近两位警察目睹这一幕随即向货车开枪。此时，司机加速，驶向东北方，猛冲向长廊的人群，突然转向撞到行人。警方尝试开枪阻止他，司机向警方和人流开火还击。货车继续行驶两千米，撞死或弄伤行人。目击者埃里克·塔蒂表示，有人曾跳向货车，分散并吸引司机的火力，同时警方在地中海宫酒店附近包围车辆。车子最终被枪火扫射，司机被毙。
-    警方在货车上搜获一枚弹匣、一枚手榴弹、翻版卡拉什尼科夫步枪和M16步枪。
+    警方在货车上搜获一枚弹匣、一枚手榴弹、翻版卡拉什尼科夫步枪和M16步枪。袭击造成86人死亡，数百人受伤。
   items:
   - id: today-07-14-img1
     caption: 2016年尼斯袭击事件 · 影像 1
@@ -42,9 +44,10 @@ chapters:
     caption: 2016年尼斯袭击事件 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 79
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 2016年尼斯袭击，是2016年7月14日在法国尼斯的一场恐怖袭击事件。突尼斯裔法国人穆罕默德·拉豪杰·布赫莱勒蓄意驾驶一辆货车撞向在法国尼斯盎格鲁街庆祝国庆日的人群，随后又向民众开枪，造成至少86人丧生。袭击者一边以Z字形驾驶货车向人群冲撞，一边高喊“真主至大”。最终他被警方击毙。这是自2015年1月7日的查理周刊总部枪击案和2015年11月13日的2015年11月巴黎袭击事件之后法国发生的第三起较大型的恐怖袭击。 袭击当天上午，法国总统弗朗索瓦·奥朗德重申2015年11月巴黎袭击事件后实施的紧急状态将于2016年7月26日环法自行车赛后结束。法国刚办完2016年欧洲足球锦标赛，期间该国落实了广泛的措施，并部署了众多军人。事件接续了包括2014年第戎袭击和2014年南特袭击在内的一连串针对平民的驾车袭击，伊斯兰国和基地组织都鼓励生活在西方国家的同情者实施这样的袭击。

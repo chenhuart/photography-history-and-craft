@@ -48,19 +48,13 @@ event_group_topic: 所羅門·古根漢美術館
 event_group_size: 6
 event_audit_review_status: ai_heuristic
 image_sha256: c83b216c19e21493244c4db428004ff76a9712d657cb19447d56d521e9576505
-description_zh: 本页是一件收录于世界图像序列的摄影文献《所羅門·古根漢美術館 · 影像 2》，作者或署名为Piet Mondrian，年代著录为1994-10-21。它来自Commons，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Historical images related to the Solomon R. Guggenheim Museum. Source: Wikimedia Commons. Second theme: Another
-  historical clue from the same day.
-
-  This is a related historical image of the theme of "Solomon Guggenheim Museum" on October 21, 1994, but the image itself
-  has nothing to do with 1994: judging from the file name, it is of Piet Mondrian''s 1929 "Composition" - an abstract painting
-  composed of horizontal and vertical lines and primary colors - taken inside the museum. Recorded as Piet Mondrian, Source
-  Wikimedia Commons, Public Domain.
-
-  Mondrian was a representative of the De Stijl moveme'
-why_here_zh: 《所羅門·古根漢美術館 · 影像 2》（Piet Mondrian，1994-10-21）为世界序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 所羅門·古根漢美術館 · 影像 2 (Piet Mondrian, 1994-10-21) adds a 摄影 sample to the 世界 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: 所羅門·古根漢美術館 · 影像 2（Piet Mondrian，1994-10-21）——世界的摄影，事件题材，列在历史主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: 所羅門·古根漢美術館 · 影像 2 (Piet Mondrian, 1994-10-21) is a photography work from around the world, belonging to the
+  events theme under history. Look first at how the subject is arranged and how the surface of the photography is handled;
+  title, maker and date follow the source record.
+why_here_zh: 世界序列用所羅門·古根漢美術館 · 影像 2（Piet Mondrian，1994-10-21）来代表摄影在事件题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: The worldwide sequence keeps 所羅門·古根漢美術館 · 影像 2 (Piet Mondrian, 1994-10-21) for its photography handling of the
+  events theme; set beside neighbouring periods in the same sequence, both change and continuity come into view.
 story_routes:
 - faces
 technique_tags:
@@ -82,7 +76,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 摄影 sample to the 世界 sequence, dated 1994-10-21, for comparison with related works across periods.
+purpose_en: Brings 所羅門·古根漢美術館 · 影像 2 (Piet Mondrian, 1994-10-21) into the worldwide sequence as a photography reference point
+  for the events theme.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 20century
@@ -93,10 +88,12 @@ image_bytes: 174898
 image_original_sha256: b686d9c2fa70abe5c480e2680eee49bdb68087e9c93015e2bc9200caa955f869
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为世界图像序列补充一件摄影样本，年代著录为1994-10-21，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 所羅門·古根漢美術館 · 影像 2——世界序列中的摄影条目（1994-10-21），供与同地区及跨区域的事件题材作品对读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 与「所羅門·古根漢美術館」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。

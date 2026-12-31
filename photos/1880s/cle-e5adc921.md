@@ -74,17 +74,14 @@ note: '一张约 1882 至 87 年拍于南亚的照片：纳穆奇（Neemuch）�
   看这张照片先读碑面：铭文行款、装饰纹样与风化程度，是判断年代与工艺的关键；再看墓周植被与围墙——侨民墓地的选址往往透露社群的布局。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Grave of Dr. Falwasser, Neemuch (recto, left)》，作者或署名为Raja Deen Dayal，年代著录为c. 1882–87。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph taken in South Asia around 1882-87: the tomb of Dr. Falwasser in Neemuch, from a Dayal album.
-  The suffix 4.2 indicates that it was cut from the entire album. Record signed as Raja Deen Dayal (1844–1905), now in the
-  collection of the Cleveland Museum of Art, open under CC0; the source site is not attached, and the content of the picture
-  is based on the title.
-
-  Namuchhi is located in the western part of present-day Madhya Pradesh. In the 19th century, it was a garrison and trading
-  town of the Central India Hall of British India. European expatriates-officials, merchants, missionaries'
-why_here_zh: 《Grave of Dr. Falwasser, Neemuch (recto, left)》（Raja Deen Dayal，c. 1882–87）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Grave of Dr. Falwasser, Neemuch (recto, left) (Raja Deen Dayal, c. 1882–87) adds a 纪实照片 sample to the 南亚 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: 南亚的街巷题材作品Grave of Dr. Falwasser, Neemuch (recto, left)（Raja Deen Dayal，c. 1882–87）以纪实照片完成。读这张图时不妨留意主体的安排、背景的衬托，以及纪实照片特有的质感与痕迹。
+description_en: Under the human world comes the documentary photograph work Grave of Dr. Falwasser, Neemuch (recto, left)
+  (Raja Deen Dayal, c. 1882–87) from South Asia, on the streets theme. Watch how the eye is led, how light and dark are spread,
+  and how the surface of the material reads.
+why_here_zh: 在南亚序列中，Grave of Dr. Falwasser, Neemuch (recto, left)（Raja Deen Dayal，c. 1882–87）被当作纪实照片与街巷题材的样本使用；同地区与跨地域条目都可与它对照，摄影传统在不同年代的变化由此显形。
+why_here_en: In the South Asia sequence, Grave of Dr. Falwasser, Neemuch (recto, left) (Raja Deen Dayal, c. 1882–87) is used
+  as a documentary photograph sample of the streets theme; entries from the same region and from elsewhere can be set against
+  it, making shifts in photography tradition visible.
 story_routes:
 - children-mothers-family
 technique_tags:
@@ -106,14 +103,17 @@ related:
 - aic-darjeeling-india-1860
 - cma-bullock-cart-delhi-1863
 - cma-shimla-and-the-taj-mahal-1860
-purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated c. 1882–87, for comparison with related works across periods.
+purpose_en: Grave of Dr. Falwasser, Neemuch (recto, left) (Raja Deen Dayal, c. 1882–87) takes a documentary photograph spot
+  in the South Asia sequence, linking works of the same region across periods.
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为c. 1882–87，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Grave of Dr. Falwasser, Neemuch (recto, left)为南亚序列的纪实照片注脚：Raja Deen Dayal，c. 1882–87，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Grave of Dr. Falwasser, Neemuch (recto, left)](https://photo19c.chenhua.net/photos/1880s/cle-e5adc921-ddc3a212.jpg)

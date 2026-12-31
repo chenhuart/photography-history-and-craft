@@ -80,17 +80,14 @@ note: '一张 1960 年 3 月的纪实照片：南斯拉夫（今斯洛文尼亚�
   补充：画面中横幅与人群环绕幼儿园建筑，社区集会场面可见；帧编号 230425，出自当地报纸存档影像。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Odprtje otroškega vrtca v Ulici heroja》，作者或署名为Dragiša Modrinjak，年代著录为1960。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo from March 1960: the opening ceremony of a kindergarten on Hero Nandet Street in the
-  village of Tezne, Yugoslavia (now Slovenia). The scene should be a community rally. Record signed Dragiša Modrinjak, photo
-  archived by local newspaper Večer under number 230425, public domain via Wikimedia Commons.
-
-  The source site also reminds: This file tag does not represent the copyright status of the work, and normal use still requires
-  verification of authorization. In the social construction of post-war Yugoslavia, community facilities such as kindergartens
-  and nurseries were the basic'
-why_here_zh: 《Odprtje otroškega vrtca v Ulici heroja》（Dragiša Modrinjak，1960）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Odprtje otroškega vrtca v Ulici heroja (Dragiša Modrinjak, 1960) adds a 纪实照片 sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: 跨地域的街巷题材作品Odprtje otroškega vrtca v Ulici heroja（Dragiša Modrinjak，1960）以纪实照片完成。读这张图时不妨留意主体的安排、背景的衬托，以及纪实照片特有的质感与痕迹。
+description_en: Dragiša Modrinjak's Odprtje otroškega vrtca v Ulici heroja (1960) renders the streets theme in documentary
+  photograph, within the human world line of transregional. Note how the view is framed, what is kept and what is left out,
+  and the marks the material leaves.
+why_here_zh: 选入Odprtje otroškega vrtca v Ulici heroja，是为了给跨地域序列的街巷题材补一件纪实照片（Dragiša Modrinjak，1960）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: In the transregional sequence, Odprtje otroškega vrtca v Ulici heroja (Dragiša Modrinjak, 1960) is used as a
+  documentary photograph sample of the streets theme; entries from the same region and from elsewhere can be set against it,
+  making shifts in photography tradition visible.
 story_routes:
 - mountains-landscape
 technique_tags:
@@ -112,14 +109,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1960, for comparison with related works across periods.
+purpose_en: Adds a documentary photograph work to the transregional sequence — Odprtje otroškega vrtca v Ulici heroja (Dragiša
+  Modrinjak, 1960) — for comparison with related entries.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1960，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Dragiša Modrinjak的Odprtje otroškega vrtca v Ulici heroja（1960）为跨地域序列补上一件纪实照片，可与同代及后世的同类作品对看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Odprtje otroškega vrtca v Ulici heroja](https://photo20c.chenhua.net/photos/1960s/auto-fe1a5274-b4660349.jpg)

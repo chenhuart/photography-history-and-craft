@@ -67,15 +67,14 @@ note: '一张 2015 年 3 月 12 日由 Paxtons Camera Video Digital 拍摄的尼
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: a46836c2848b826bd067ed7a91a144492fcd4f9093f8e5104037df181736d744
-description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《尼康相机顶视图》，作者或署名为Paxtons Camera Video Digital，年代著录为2015-03-12。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A top view photo of a Nikon camera taken by Paxtons Camera Video Digital on March 12, 2015: Record source
-  Wikimedia Commons, licensed under CC BY 2.0. The picture shows a top-down view of the Nikon camera: the mode dial, exposure
-  compensation and shutter speed are all in place - familiarity with the top cover layout is the first step in blind exposure
-  practice; the layout of the Nikon camera top is a "mechanical order" inherited from the film era: the mode dial, shutter
-  speed dial, exposure compensation dial each occupy a position, and you can touch it without looking at it with your fingers.'
-why_here_zh: 《尼康相机顶视图》（Paxtons Camera Video Digital，2015-03-12）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Nikon camera top angle.jpg (Paxtons Camera Video Digital, 2015-03-12) adds a 彩色照片 sample to the 跨地域 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: 作为跨地域的一件彩色照片，Nikon camera top angle.jpg（Paxtons Camera Video Digital，2015-03-12）把技艺题材放在技艺主题里呈现。看画面时可先找到视线落点，再看彩色照片的材质怎样改变观看的节奏。
+description_en: 'Nikon camera top angle.jpg (Paxtons Camera Video Digital, 2015-03-12) is executed in colour photograph and
+  belongs to the 技艺 theme of transregional. There is much to compare: the placing of the subject, the handling of empty space
+  and the texture of the material.'
+why_here_zh: Nikon camera top angle.jpg归入跨地域序列，着眼点在彩色照片与技艺两个面向：2015-03-12的这件作品可与同序列跨时段条目对照，也让跨地域摄影的脉络多一个坐标。
+why_here_en: The transregional sequence keeps Nikon camera top angle.jpg (Paxtons Camera Video Digital, 2015-03-12) for its
+  colour photograph handling of the 技艺 theme; set beside neighbouring periods in the same sequence, both change and continuity
+  come into view.
 story_routes:
 - city-streets
 technique_tags:
@@ -97,7 +96,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2015-03-12, for comparison with related works across periods.
+purpose_en: Nikon camera top angle.jpg (Paxtons Camera Video Digital, 2015-03-12) takes a colour photograph spot in the transregional
+  sequence, linking works of the same region across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -108,10 +108,12 @@ image_bytes: 49764
 image_original_sha256: e4b4d141a5082370650e3a6e22fc0ec5ccd8e3b15d23c2d593e7d18d85e0063e
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2015-03-12，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看跨地域彩色照片在这一时期的样子，可以把Nikon camera top angle.jpg（Paxtons Camera Video Digital，2015-03-12）与同序列作品对照着读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

@@ -68,15 +68,13 @@ note: 一张 1904 年拍摄的纪实照片：法国凡尔赛的「凯旋法国�
   1985.114，以 CC0 开放。阿杰特的工作方法是把古迹当作研究对象逐件记录——正面、细节、不同角度——这些照片后来成为 20 世纪摄影艺术的重要源头，被许多现代摄影师奉为先驱。凡尔赛喷泉是宫殿轴线上的雕塑景观，承载着路易十四时代的王权象征。看这张照片先看喷泉雕塑与花园几何秩序的关系——凡尔赛的园林是人工秩序的舞台，雕塑立在轴线与对称之中，阿杰特记录的正是这种被精心安排过的景观。
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Versailles, Fountain of Triumphant France》，作者或署名为Eugène Atget，年代著录为1904。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo taken in 1904: the "Triumph of France Fountain" in Versailles, France, recording a sculptural
-  landscape in the palace garden. The author is Eugène Atget, a pioneer of French documentary photography. He has systematically
-  photographed buildings, gardens and sculptures in Paris and surrounding areas since 1898, providing image archives for artists
-  and institutions; this photo is now in the Cleveland Museum of Art, collection number 1985.114, open under CC0. Atget''s
-  working method was to treat ancient monuments as objects of study and record them one by one - front views, deta'
-why_here_zh: 《Versailles, Fountain of Triumphant France》（Eugène Atget，1904）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Versailles, Fountain of Triumphant France (Eugène Atget, 1904) adds a 纪实照片 sample to the 欧洲 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Versailles, Fountain of Triumphant France（Eugène Atget，1904）以纪实照片完成，属于欧洲的街巷题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: The Europe work Versailles, Fountain of Triumphant France (Eugène Atget, 1904) is made in documentary photograph.
+  Note the arrangement of the subject, the setting behind it, and the grain and marks particular to the documentary photograph.
+why_here_zh: 选入Versailles, Fountain of Triumphant France，是为了给欧洲序列的街巷题材补一件纪实照片（Eugène Atget，1904）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: Versailles, Fountain of Triumphant France (Eugène Atget, 1904) is in the Europe sequence because it turns the
+  streets theme into a documentary photograph image; read with other entries, differences of period and medium come to the
+  fore.
 story_routes:
 - sky-sea-mountain-sublime
 technique_tags:
@@ -98,14 +96,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1904, for comparison with related works across periods.
+purpose_en: Adds a documentary photograph work to the Europe sequence — Versailles, Fountain of Triumphant France (Eugène
+  Atget, 1904) — for comparison with related entries.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1904，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Versailles, Fountain of Triumphant France（1904）放在欧洲人间主题下，作为纪实照片样本与同序列作品互参。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Versailles, Fountain of Triumphant France](https://photo20c.chenhua.net/photos/1900s/cle-cb871d41-9812fcc1.jpg)

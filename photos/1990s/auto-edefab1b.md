@@ -78,17 +78,13 @@ note: '一帧 1998 年 12 月的航天影像：俄罗斯制造的曙光号控制
   补充：画面中两舱对接环咬合处近景，舱体表面工艺差异可见，背景为货舱内壁；帧出自 NASA 档案影像，摄于货舱内。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《Zarya and Unity mated in Endeavour cargo bay》，作者或署名为NASA，年代著录为1998-12。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A space image from December 1998: The Russian-made Zarya control module and the American-made Unity connection
-  module are docked in the cargo bay of Endeavour, just a few feet away from the camera lens. STS-88 mission, record signed
-  NASA, public domain.
-
-  The two cabin segments were joined together in the orbiter''s cargo bay. It was the first "live wedding" on the International
-  Space Station: the cabins were less than a few meters apart, and the docking rings had just engaged. The close range of
-  this image was deliberate - the mission required recording every detail of the docking, and the camer'
-why_here_zh: 《Zarya and Unity mated in Endeavour cargo bay》（NASA，1998-12）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Zarya and Unity mated in Endeavour cargo bay (NASA, 1998-12) adds a 航天影像 sample to the 太空 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: 作为太空的一件航天影像，Zarya and Unity mated in Endeavour cargo bay（NASA，1998-12）把远方题材放在天地主题里呈现。看画面时可先找到视线落点，再看航天影像的材质怎样改变观看的节奏。
+description_en: A spaceflight image work from space, Zarya and Unity mated in Endeavour cargo bay (NASA, 1998-12) presents
+  the distance theme under the cosmos. Find where the eye settles first, then see how the spaceflight image surface changes
+  the pace of looking.
+why_here_zh: 在太空的远方题材条目之间，Zarya and Unity mated in Endeavour cargo bay（NASA，1998-12）以航天影像的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: 'Adding Zarya and Unity mated in Endeavour cargo bay (NASA, 1998-12) to the space sequence has to do with spaceflight
+  image and distance: it gives this thread one more comparable work and gives transregional comparison a foothold.'
 story_routes:
 - nature
 technique_tags:
@@ -110,14 +106,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1998-12, for comparison with related works across periods.
+purpose_en: Zarya and Unity mated in Endeavour cargo bay (NASA, 1998-12) joins the space sequence as a spaceflight image point
+  of reference on the distance theme.
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1998-12，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 太空序列的航天影像一栏里添上Zarya and Unity mated in Endeavour cargo bay（NASA，1998-12），供同题材作品交错参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Zarya and Unity mated in Endeavour cargo bay](https://photo20c.chenhua.net/photos/1990s/auto-edefab1b-e4d9c54f.jpg)

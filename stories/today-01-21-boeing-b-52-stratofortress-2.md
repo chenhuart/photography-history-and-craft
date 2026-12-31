@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:B-52H_Bomb_Bay_-_1984_at_Ellsworth_AFB.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:A_Boeing_B-52H_Stratofortress_in_flight_over_the_Persian_Gulf_(190521-F-XN348-9173).jpg
 chapters:
 - title: 缘起
   text: 美国战后的重型战略轰炸机开发计划最早可以追溯至1945年6月，当时二战尚未结束，日本还在太平洋极力抵抗盟军的步步进迫。当时航空装备司令部（AMC）接到美国陆军航空军（USAAF）的指示，着手策划新一代战略轰炸机的研究与开发。 根据美军在二战时期对德、日执行战略轰炸时普遍采用的B-17、B-29等旧式轰炸机，在实战环境下存在着航程不足、飞行升限较低，对前线机场的依赖过高、容易遭受敌方防空火炮甚至新式地对空导弹的打击（纳粹德国在二战末期研发出世界第一种用于实战的防空导弹——“莱茵女儿”）等种种问题，美国军方认为有必要研发巡航速度更快、升限更高以及作战半径更长的战略轰炸机以配合新时代洲际战略轰炸的需求。
@@ -46,9 +48,10 @@ chapters:
     caption: B-52同温层堡垒战略轰炸机 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 83
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 B-52“同温层堡垒”（英语：B-52 Stratofortress）是美国波音公司研发的八发动机远程战略轰炸机，用于替换B-36和平缔造者轰炸机执行战略轰炸任务。1948年提出设计方案，1952年第一架原型机首飞，1955年批量生产型开始交付使用，先后衍生了B-52A、B、C、D、E、F、G、H等8种型号，1962年停止生产，总共生产了744架。1990年代是B-52战略轰炸机使用的鼎盛时期，有600多架B-52的各衍生型战略轰炸机在美国战略空军服役，之后大多数早期型先被退役。 美国空军现在预算让B-52一直服役至2050年，届时其服役时间将高达90年。由于B-52是具有发射巡航导弹能力的美国战略轰炸机中，维护和使用费用最低之机种，因此美军选择让B-52继续服役。

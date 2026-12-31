@@ -82,17 +82,14 @@ note: '一张 1900 年的新闻照片：蒂莫西·德怀特（Timothy Dwight）
   看这张照片先找报纸版式与肖像的制版痕迹，再想 1900 年的新闻摄影——一张肖像从相机到报馆，中间隔着制版与印刷两道工序。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Photograph of Timothy Dwight (1900)》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1900 press photo: Portrait of Timothy Dwight, from a newspaper clipping from The Courier-Journal, January
-  14, 1900, in the public domain via Wikimedia Commons. The source site record gives a link to the newspaper (newspapers.com
-  clip), and the title context involves "Yale University: Old and New."
-
-  Timothy Dwight was the president of Yale University from 1886 to 1917. This photo is a portrait of him that appeared in
-  newspapers during his tenure. Newspaper portraits were the main form of circulation of images of public figures at the turn
-  of the century: news photos were printed in newspapers'
-why_here_zh: 《Photograph of Timothy Dwight (1900)》（作者不详（源站未著录），1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Photograph of Timothy Dwight (1900) (作者不详（源站未著录）, 1900) adds a 纪实照片 sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Photograph of Timothy Dwight (1900)（佚名，1900）出自佚名之手，跨地域，纪实照片。它属于街巷题材，归在人间主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: Photograph of Timothy Dwight (1900) (an unknown maker, 1900) comes from a transregional context and is made
+  in documentary photograph. It belongs to the streets theme under the human world; read with other entries for differences
+  in composition, light and material.
+why_here_zh: 在跨地域的街巷题材条目之间，Photograph of Timothy Dwight (1900)（佚名，1900）以纪实照片的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: 'Adding Photograph of Timothy Dwight (1900) (an unknown maker, 1900) to the transregional sequence has to do
+  with documentary photograph and streets: it gives this thread one more comparable work and gives transregional comparison
+  a foothold.'
 story_routes:
 - city-streets
 technique_tags:
@@ -114,14 +111,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Adds a documentary photograph work to the transregional sequence — Photograph of Timothy Dwight (1900) (an unknown
+  maker, 1900) — for comparison with related entries.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Photograph of Timothy Dwight (1900)为跨地域序列的纪实照片注脚：佚名，1900，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Photograph of Timothy Dwight (1900)](https://photo20c.chenhua.net/photos/1900s/auto-983dbae2-5ccfeeec.png)

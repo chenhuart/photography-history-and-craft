@@ -80,17 +80,14 @@ note: '一帧 1965 年 6 月的航天影像：从双子座 4 号飞船上望出�
   补充：画面中佛罗里达海岸线与发射场可见，陆海之间界线分明；帧编号 S65-33249，出自 NASA 档案影像。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《Florida from Gemini 4 spacecraft》，作者或署名为NASA，年代著录为1965-06-03。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A June 1965 spaceflight image of the Florida coastline and Cape Kennedy seen from the Gemini 4 spacecraft
-  during the mission''s flyover of the United States, S65-33249, NASA work, public domain. The spacecraft was captured with
-  a manual Hasselblad camera and signed by NASA.
-
-  Gemini 4 was a four-day, 62-circle mission crewed by Commander McDivitt and pilot White, who later became the first American
-  astronaut to conduct extravehicular activities. This image was taken of the spacecraft passing through the window over the
-  homeland - looking back at the launch site from orbit, the homeland shows the'
-why_here_zh: 《Florida from Gemini 4 spacecraft》（NASA，1965-06-03）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Florida from Gemini 4 spacecraft (NASA, 1965-06-03) adds a 航天影像 sample to the 太空 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: 太空的天地主题下收有远方题材的航天影像作品Florida from Gemini 4 spacecraft（NASA，1965-06-03）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: 'Florida from Gemini 4 spacecraft (NASA, 1965-06-03) sits under the cosmos: space, spaceflight image, distance
+  theme. It can be set against works on the distance theme from other periods to see how a different spaceflight image treats
+  the same subject.'
+why_here_zh: Florida from Gemini 4 spacecraft归入太空序列，着眼点在航天影像与远方两个面向：1965-06-03的这件作品可与同序列跨时段条目对照，也让太空摄影的脉络多一个坐标。
+why_here_en: In the space sequence, Florida from Gemini 4 spacecraft (NASA, 1965-06-03) serves as an example of spaceflight
+  image and distance imagery; set against works from the same region and elsewhere, it shows how photography conventions carried
+  on and changed over time.
 story_routes:
 - feast-chess-market
 technique_tags:
@@ -112,14 +109,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1965-06-03, for comparison with related works across periods.
+purpose_en: Florida from Gemini 4 spacecraft (NASA, 1965-06-03) is added to the space sequence for its spaceflight image treatment
+  of the distance theme.
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1965-06-03，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Florida from Gemini 4 spacecraft（1965-06-03）放在太空天地主题下，作为航天影像样本与同序列作品互参。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Florida from Gemini 4 spacecraft](https://photo20c.chenhua.net/photos/1960s/auto-f75a4d9f-c3fa25e2.jpg)

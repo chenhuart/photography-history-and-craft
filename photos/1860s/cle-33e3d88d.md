@@ -74,17 +74,13 @@ note: '一张约 1865–69 年的照片：《阿里吉的巨石墓（Dolmen）�
   补充：画面为阿里吉的巨石墓，石块与地貌构成主体；观看时先找巨石墓的结构，再看周围地貌。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Dolmen, Cap del Puetch, Ariège, France》，作者或署名为Arthur A. Taylor，年代著录为c. 1865–69。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph circa 1865–69: The Dolmen of Arrighi, Kader del Puéchi. Attributed to French photographer Arthur
-  A. Taylor (active 1850 – died 1873), Cleveland Museum of Art (No. 1995.237), open CC0. There is no description attached
-  to the source site, and the picture is based on the title.
-
-  Dolmen (dolmen) are the relics of prehistoric megalithic culture: standing stone capstones constitute primitive stone chambers
-  and are widely distributed in European countryside. In the mid-19th century, archeology and romanticism jointly promoted
-  "prehistoric archaeological photography". French photographers'
-why_here_zh: 《Dolmen, Cap del Puetch, Ariège, France》（Arthur A. Taylor，c. 1865–69）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Dolmen, Cap del Puetch, Ariège, France (Arthur A. Taylor, c. 1865–69) adds a 纪实照片 sample to the 欧洲 sequence for
-  comparison across periods, media and visual conventions.
+description_zh: Dolmen, Cap del Puetch, Ariège, France（Arthur A. Taylor，c. 1865–69）——欧洲的纪实照片，面孔题材，列在人间主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: 'Dolmen, Cap del Puetch, Ariège, France (Arthur A. Taylor, c. 1865–69) sits under the human world: Europe,
+  documentary photograph, faces theme. It can be set against works on the faces theme from other periods to see how a different
+  documentary photograph treats the same subject.'
+why_here_zh: 欧洲序列收下Dolmen, Cap del Puetch, Ariège, France（Arthur A. Taylor，c. 1865–69），看的是它以纪实照片处理面孔题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: 'Dolmen, Cap del Puetch, Ariège, France (Arthur A. Taylor, c. 1865–69) joins the Europe sequence because it pairs
+  documentary photograph with the faces theme: it can be read against entries from other periods and other regions alike.'
 story_routes:
 - feast-chess-market
 technique_tags:
@@ -106,14 +102,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated c. 1865–69, for comparison with related works across periods.
+purpose_en: 'A documentary photograph entry for the Europe sequence: Dolmen, Cap del Puetch, Ariège, France (Arthur A. Taylor,
+  c. 1865–69), set beside works of the same region and period.'
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为c. 1865–69，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Arthur A. Taylor的Dolmen, Cap del Puetch, Ariège, France（c. 1865–69）为欧洲序列补上一件纪实照片，可与同代及后世的同类作品对看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Dolmen, Cap del Puetch, Ariège, France](https://photo19c.chenhua.net/photos/1860s/cle-33e3d88d-f2358689.jpg)

@@ -84,17 +84,14 @@ note: '一帧 2025 年 5 月的航天影像：从国际空间站拍摄的埃及�
   补充：画面为从空间站拍摄的索哈杰市，凌晨的城市灯光与尼罗河构成主体；观看时先找城市灯光，再看河流的走向。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《Sohag, Egypt, on the River Nile's fertile plain, pictured from the International》，作者或署名为NASA，年代著录为2025。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A frame of aerospace image in May 2025: the city of Sohag, Egypt, taken from the International Space Station.
-  The source station record states that it was taken around 12:17 local time. The space station passed the top at an altitude
-  of about 417 kilometers. The city has a population of about 270,000. It is located on the fertile plains of the Nile River.
-  No. iss073e0134645. The record is signed by NASA Johnson Space Center, public domain.
-
-  Photographing a city in the early morning is the "dark side perspective" of astronaut photography: without sunlight, only
-  the outline of the city remains. S'
-why_here_zh: 《Sohag, Egypt, on the River Nile's fertile plain, p》（NASA，2025）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Sohag, Egypt, on the River Nile's fertile plain, pictured from the Int (NASA, 2025) adds a 航天影像 sample to the
-  太空 sequence for comparison across periods, media and visual conventions.
+description_zh: Sohag, Egypt, on the River Nile's fertile plain, pictured from the International Space Station (iss073e0134645)（NASA，2025）是一件太空航天影像作品，题材为远方。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: Under the cosmos comes the spaceflight image work Sohag, Egypt, on the River Nile's fertile plain, pictured
+  from the International Space Station (iss073e0134645) (NASA, 2025) from space, on the distance theme. Watch how the eye
+  is led, how light and dark are spread, and how the surface of the material reads.
+why_here_zh: 太空序列用Sohag, Egypt, on the River Nile's fertile plain, pictured from the International Space Station (iss073e0134645)（NASA，2025）来代表航天影像在远方题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: NASA's Sohag, Egypt, on the River Nile's fertile plain, pictured from the International Space Station (iss073e0134645)
+  (2025) appears in the space sequence for the texture of its spaceflight image and its handling of the distance theme; placed
+  with works from other periods, lines of continuity and break become clearer.
 story_routes:
 - landscape-empire-survey
 technique_tags:
@@ -116,14 +113,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 2025, for comparison with related works across periods.
+purpose_en: Adds Sohag, Egypt, on the River Nile's fertile plain, pictured from the International Space Station (iss073e0134645)
+  (NASA, 2025) to the space sequence as a spaceflight image sample for comparison across periods.
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为2025，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Sohag, Egypt, on the River Nile's fertile plain, pictured from the International Space Station (iss073e0134645)（NASA，2025）收入太空序列，让航天影像在这一段年代里有了可比对的一件。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Sohag, Egypt, on the River Nile's fert](https://photo21c.chenhua.net/photos/2020s/auto-5c93da91-ea543ae2.jpg)

@@ -73,17 +73,14 @@ note: '一张 1854 年的照片：题名「波城的房子」（House in Pau）�
   看这张照片先看住宅的立面与植被：比利牛斯山麓的房子有什么「地方性」——屋顶形式、百叶窗与花园布局，都是地理写进建筑的方式。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《House in Pau》，作者或署名为W.H.G，年代著录为1854。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo from 1854: titled "House in Pau", the subject of the picture is a residence in Pau, France. Record
-  signed "W.H.G." (French photographer, full name unknown), now in the collection of the Cleveland Museum of Art, number 2001.4,
-  open to CC0.
-
-  Pau is located at the foothills of the French Pyrenees. In the mid-19th century, it became a European resort and winter
-  social destination due to its mild climate. British exiled aristocrats, French patients, and tourists made this small town
-  Southern European, and houses, gardens, and tree-lined avenues were built accordingly. A photograph of a “hous'
-why_here_zh: 《House in Pau》（W.H.G，1854）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: House in Pau (W.H.G, 1854) adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods, media and visual
-  conventions.
+description_zh: House in Pau（W.H.G，1854）——跨地域的纪实照片，街巷题材，列在人间主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: House in Pau (W.H.G, 1854) is a work from a transregional context in documentary photograph on the streets
+  theme. Composition, light and the handling of the material all reward a close look; catalogue details follow the source
+  page.
+why_here_zh: W.H.G的House in Pau（1854）出现在跨地域序列，凭的是纪实照片的质地与街巷的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。把它放回这一脉络，能看出材料与观看方式上的差别。
+why_here_en: 'Two things secure House in Pau (W.H.G, 1854) its place in the transregional sequence: its documentary photograph
+  medium and its comparability on the streets theme; set with works from elsewhere, photography traditions can be seen in
+  flux.'
 story_routes:
 - city-architecture
 technique_tags:
@@ -105,14 +102,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1854, for comparison with related works across periods.
+purpose_en: House in Pau (W.H.G, 1854) is added to the transregional sequence for its documentary photograph treatment of
+  the streets theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1854，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 作为跨地域的纪实照片例证，House in Pau（1854）可与本序列人间主题下的作品并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![House in Pau](https://photo19c.chenhua.net/photos/1850s/cle-e3273aae-ff00fb98.jpg)

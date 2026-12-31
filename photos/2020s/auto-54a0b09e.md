@@ -85,17 +85,14 @@ note: '一帧 2022 年 2 月的影像：NASA 副局长帕姆·梅尔罗伊、代
   补充：画面为 NASA 官员观看早期镜面校准影像的场景；观看时先找屏幕位置，再看官员的位置。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《James Webb Space Telescope Alignment Image (NHQ202202070003)》，作者或署名为Bill Ingalls，年代著录为2022。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A February 2022 image: NASA Associate Administrator Pam Melroy, Acting Administrator Bob Cabana, and Administrator
-  Bill Nelson view an early mirror alignment image of the Webb Space Telescope, presented by Lee Feinberg, Webb Optical Telescope
-  Element Manager, dated February 2022, record attribution Bill Ingalls, NASA work, public domain.
-
-  "Looking at early calibration images" is the acceptance moment in the deployment chain: mirror calibration determines the
-  imaging quality of the telescope, and the clarity of early images is the "report card" of the system. This image captures
-  the classic comp'
-why_here_zh: 《James Webb Space Telescope Alignment Image (NHQ202》（Bill Ingalls，2022）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: James Webb Space Telescope Alignment Image (NHQ202202070003) (Bill Ingalls, 2022) adds a 航天影像 sample to the 太空
-  sequence for comparison across periods, media and visual conventions.
+description_zh: James Webb Space Telescope Alignment Image (NHQ202202070003)（Bill Ingalls，2022）——太空的航天影像，远方题材，列在天地主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: 'James Webb Space Telescope Alignment Image (NHQ202202070003) (Bill Ingalls, 2022) sits under the cosmos:
+  space, spaceflight image, distance theme. It can be set against works on the distance theme from other periods to see how
+  a different spaceflight image treats the same subject.'
+why_here_zh: James Webb Space Telescope Alignment Image (NHQ202202070003)归入太空序列，着眼点在航天影像与远方两个面向：2022的这件作品可与同序列跨时段条目对照，也让太空摄影的脉络多一个坐标。
+why_here_en: 'James Webb Space Telescope Alignment Image (NHQ202202070003) (Bill Ingalls, 2022) joins the space sequence because
+  it pairs spaceflight image with the distance theme: it can be read against entries from other periods and other regions
+  alike.'
 story_routes:
 - faith-visualized
 technique_tags:
@@ -117,14 +114,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 2022, for comparison with related works across periods.
+purpose_en: In the space sequence, James Webb Space Telescope Alignment Image (NHQ202202070003) (Bill Ingalls, 2022) serves
+  as a spaceflight image example of distance imagery.
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为2022，便于与同地区及跨时段条目对照阅读。
+purpose_zh: James Webb Space Telescope Alignment Image (NHQ202202070003)（Bill Ingalls，2022）收入太空序列，让航天影像在这一段年代里有了可比对的一件。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![James Webb Space Telescope Alignment I](https://photo21c.chenhua.net/photos/2020s/auto-54a0b09e-fa72115b.jpg)

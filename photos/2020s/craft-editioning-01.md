@@ -70,17 +70,13 @@ note: '一张 2025 年上传的限量微喷照片：概念艺术项目《光与�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: af839891e8ff73b76b4f20450ed693a8fb3d169b445acd1aa8ae27c95ac752eb
-description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《限量艺术微喷 1/3》，作者或署名为SebastianBlumeArt，年代著录为2025。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A limited edition giclee photo uploaded in 2025: a limited edition giclee print from the conceptual art project
-  "Light and Relic", photographed by Sebastian BlumeArt, licensed under CC BY 4.0; the title of the source site is "Fine Art
-  Print 1-3 - Light and Relic".
-
-  The original annotation reads "The three-piece set of collectible identities": handwritten mark of number 1/3 - edition,
-  number and signature. The significance of limited edition prints lies in numbering and signature: 1/3 of the handwritten
-  mark promises scarcity and author responsibility; once the edition is sold out, it will not b'
-why_here_zh: 《限量艺术微喷 1/3》（SebastianBlumeArt，2025）为欧洲序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Fine Art Print 1-3 — Light and Relic.jpg (SebastianBlumeArt, 2025) adds a 彩色照片 sample to the 欧洲 sequence for
-  comparison across periods, media and visual conventions.
+description_zh: Fine Art Print 1-3 — Light and Relic.jpg（SebastianBlumeArt，2025）以彩色照片完成，属于欧洲的技艺题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: A colour photograph work from Europe, Fine Art Print 1-3 — Light and Relic.jpg (SebastianBlumeArt, 2025) presents
+  the 技艺 theme under craft. Find where the eye settles first, then see how the colour photograph surface changes the pace
+  of looking.
+why_here_zh: 在欧洲序列里，Fine Art Print 1-3 — Light and Relic.jpg（SebastianBlumeArt，2025）是彩色照片与技艺题材的一件样本；与同地区及跨地域的作品对读，可看出欧洲摄影在年代与媒介上的延续。
+why_here_en: Fine Art Print 1-3 — Light and Relic.jpg (SebastianBlumeArt, 2025) is in the Europe sequence because it turns
+  the 技艺 theme into a colour photograph image; read with other entries, differences of period and medium come to the fore.
 story_routes:
 - pilgrimage-trade-colonization
 technique_tags:
@@ -102,7 +98,8 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated 2025, for comparison with related works across periods.
+purpose_en: Fine Art Print 1-3 — Light and Relic.jpg (SebastianBlumeArt, 2025) enters the Europe sequence as a colour photograph
+  specimen for comparison across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -113,10 +110,12 @@ image_bytes: 127779
 image_original_sha256: c241c57f0a65fbf1d821f3b8ab2523772ecb6b88d837d5a3a0213d8bb28201c5
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件彩色照片样本，年代著录为2025，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Fine Art Print 1-3 — Light and Relic.jpg为欧洲序列的彩色照片注脚：SebastianBlumeArt，2025，可与同地区及跨地域条目并读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

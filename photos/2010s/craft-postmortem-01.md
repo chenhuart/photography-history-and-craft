@@ -71,17 +71,14 @@ note: '一张 2017 年 7 月 11 日拍摄的素描本照片：大都会艺术博
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 3e46d887ed26681dd2b17fc0c88a8b2542cb44aae48ce602d9caa8202bef543a
-description_zh: 本页是一件收录于欧洲图像序列的摄影文献《素描与笔记本》，作者或署名为Félicien Rops，年代著录为2017-07-11 17:34:29。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo of a sketchbook taken on July 11, 2017: The sketchbook of painter Félicien Rops in the collection
-  of the Metropolitan Museum of Art, licensed under CC0; the source site number DP802756 is the collection number.
-
-  The pronunciation of the original annotation is "the record of the replay": the pages where corrections, annotations and
-  sketches coexist - what the replay requires is this kind of rough and true record. The corrections and annotations in the
-  sketchbook, the planning and overturning in the manuscript are all records of "what was thought at the time"; the painter''s
-  notes and the'
-why_here_zh: 《素描与笔记本》（Félicien Rops，2017-07-11 17:34:29）为欧洲序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Notebook with sketches and notes MET DP802756.jpg (Félicien Rops, 2017-07-11 17:34:29) adds a 摄影 sample to the
-  欧洲 sequence for comparison across periods, media and visual conventions.
+description_zh: Notebook with sketches and notes MET DP802756.jpg（Félicien Rops，2017-07-11 17:34:29）是欧洲的一件摄影作品，题材属历史，归在历史主题之下。看的时候可留意它怎样安排画面主体、如何处理摄影的表面与层次；题名、作者与年代均依来源页著录。
+description_en: A photography work from Europe, Notebook with sketches and notes MET DP802756.jpg (Félicien Rops, 2017-07-11
+  17:34:29) presents the history theme under history. Find where the eye settles first, then see how the photography surface
+  changes the pace of looking.
+why_here_zh: 选入Notebook with sketches and notes MET DP802756.jpg，是为了给欧洲序列的历史题材补一件摄影（Félicien Rops，2017-07-11 17:34:29）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: 'Adding Notebook with sketches and notes MET DP802756.jpg (Félicien Rops, 2017-07-11 17:34:29) to the Europe
+  sequence has to do with photography and history: it gives this thread one more comparable work and gives transregional comparison
+  a foothold.'
 story_routes:
 - who-paints-anonymous-women
 technique_tags:
@@ -103,7 +100,8 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 摄影 sample to the 欧洲 sequence, dated 2017-07-11 17:34:29, for comparison with related works across periods.
+purpose_en: Notebook with sketches and notes MET DP802756.jpg (Félicien Rops, 2017-07-11 17:34:29) fills a photography place
+  in the Europe sequence, allowing comparison of composition and materials.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -114,10 +112,12 @@ image_bytes: 478903
 image_original_sha256: 22741e7b3eab192230749639e0ee63501a9e6f31900fa22eb90a7207b2aaffb5
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件摄影样本，年代著录为2017-07-11 17:34:29，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Notebook with sketches and notes MET DP802756.jpg（Félicien Rops，2017-07-11 17:34:29）放进欧洲摄影的历史线索，与同序列的摄影作品互相参看。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

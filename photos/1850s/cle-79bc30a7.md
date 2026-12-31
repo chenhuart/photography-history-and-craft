@@ -74,17 +74,14 @@ note: '一张 1854 年的照片：题名「圣母之墓，耶路撒冷」（Tomb
   看这张照片先找石材的接缝与风化：萨尔茨曼的看点在于把圣地拍成「可读的建筑」——你能分辨出砌块，就能分辨出他看世界的方式。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于西亚·北非图像序列的纪实照片文献《Tomb of the Virgin, Jerusalem》，作者或署名为Auguste Salzmann，年代著录为1854。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1854 photo titled "Tomb of the Virgin, Jerusalem" shows a holy site in Jerusalem. Attribution to Auguste
-  Salzmann (1824–1872), French photographer, Cleveland Museum of Art, catalog 1996.10, open CC0.
-
-  Saltzman is a pioneer in the history of photography in Jerusalem: around 1854, he was sent by French officials to systematically
-  photograph the Holy Land, and was one of the first photographers to treat the stones of the Holy City in an almost archaeological
-  record. His photographs are not just for pilgrims and tourists, but also for archaeology - Jerusalem''s walls, tombs and
-  churches were simu'
-why_here_zh: 《Tomb of the Virgin, Jerusalem》（Auguste Salzmann，1854）为西亚·北非序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Tomb of the Virgin, Jerusalem (Auguste Salzmann, 1854) adds a 纪实照片 sample to the 西亚·北非 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: 作为西亚·北非的一件纪实照片，Tomb of the Virgin, Jerusalem（Auguste Salzmann，1854）把街巷题材放在人间主题里呈现。看画面时可先找到视线落点，再看纪实照片的材质怎样改变观看的节奏。
+description_en: Tomb of the Virgin, Jerusalem, made by Auguste Salzmann in 1854, is from West Asia and North Africa, in documentary
+  photograph, on the streets theme. It sits within the human world and the West Asia and North Africa sequence, to be read
+  beside works of the same region and of other periods; details follow the source page.
+why_here_zh: 给西亚·北非序列添上Tomb of the Virgin, Jerusalem（Auguste Salzmann，1854），理由与纪实照片和街巷有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: Auguste Salzmann's Tomb of the Virgin, Jerusalem (1854) appears in the West Asia and North Africa sequence for
+  the texture of its documentary photograph and its handling of the streets theme; placed with works from other periods, lines
+  of continuity and break become clearer.
 story_routes:
 - orientalism-countergaze
 technique_tags:
@@ -106,14 +103,17 @@ related:
 - aic-ibsamboul-colosse-medial-enfoui-du-speos-d-1849
 - aic-karnak-propylone-du-temple-de-khons-thebes-1849
 - aic-le-sphynx-vu-de-face-egypte-moyenne-plate-1849
-purpose_en: Adds a 纪实照片 sample to the 西亚·北非 sequence, dated 1854, for comparison with related works across periods.
+purpose_en: 'A documentary photograph entry for the West Asia and North Africa sequence: Tomb of the Virgin, Jerusalem (Auguste
+  Salzmann, 1854), set beside works of the same region and period.'
 collection_tier: core
-purpose_zh: 为西亚·北非图像序列补充一件纪实照片样本，年代著录为1854，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进西亚·北非序列的纪实照片：Tomb of the Virgin, Jerusalem（Auguste Salzmann，1854），与同一脉络的其他条目互相参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Tomb of the Virgin, Jerusalem](https://photo19c.chenhua.net/photos/1850s/cle-79bc30a7-2d135077.jpg)

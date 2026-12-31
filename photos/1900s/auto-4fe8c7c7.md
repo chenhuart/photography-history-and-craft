@@ -82,18 +82,14 @@ note: '一张约 1900 年的上色纪实照片：俄亥俄州代顿（Defiance�
   看这张照片先找船闸的闸门与水位差：运河船过闸，靠的是水的重力——这是前铁路时代工程最直观的一课。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Miami and Erie Canal, Defiance, Ohio (approximately 1900) - DPLA - 0deb840b88941》，作者或署名为File
-  URL IIIF manifest Catalog record，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A circa 1900 colorized documentary photograph of a canal boat passing through Lock 13 of the Miami and Erie
-  Canal in Dayton, Ohio, public domain via Digital Public Library (DPLA). The keywords given in the source station description
-  are: lock, canal boat, Miami-Erie Canal (Dayton).
-
-  The Miami-Erie Canal was the most important transportation artery in the early days of Ohio, connecting the Ohio River and
-  Lake Erie. The locks were its engineering language to overcome the terrain height difference. At the turn of the century,
-  the canal''s passenger and freight transportation gradually gave way to r'
-why_here_zh: 《Miami and Erie Canal, Defiance, Ohio (approximatel》（File URL IIIF manifest Catal，1900）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Miami and Erie Canal, Defiance, Ohio (approximately 1900) - DPLA - 0de (File URL IIIF manifest Catalog reco,
-  1900) adds a 纪实照片 sample to the 北美 sequence for comparison across periods, media and visual conventions.
+description_zh: Miami and Erie Canal, Defiance, Ohio (approximately 1900) - DPLA - 0deb840b88941ed4f532bc0170b2b6a3（佚名，1900）——北美的纪实照片，劳作题材，列在人间主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: A documentary photograph work from North America, Miami and Erie Canal, Defiance, Ohio (approximately 1900)
+  - DPLA - 0deb840b88941ed4f532bc0170b2b6a3 (an unknown maker, 1900) presents the labour theme under the human world. Find
+  where the eye settles first, then see how the documentary photograph surface changes the pace of looking.
+why_here_zh: 北美序列用Miami and Erie Canal, Defiance, Ohio (approximately 1900) - DPLA - 0deb840b88941ed4f532bc0170b2b6a3（佚名，1900）来代表纪实照片在劳作题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: In the North America sequence, Miami and Erie Canal, Defiance, Ohio (approximately 1900) - DPLA - 0deb840b88941ed4f532bc0170b2b6a3
+  (an unknown maker, 1900) is used as a documentary photograph sample of the labour theme; entries from the same region and
+  from elsewhere can be set against it, making shifts in photography tradition visible.
 story_routes:
 - city-architecture
 technique_tags:
@@ -115,14 +111,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Adds an unknown maker's Miami and Erie Canal, Defiance, Ohio (approximately 1900) - DPLA - 0deb840b88941ed4f532bc0170b2b6a3
+  (1900) to the North America sequence as a further documentary photograph sample to read alongside related works.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Miami and Erie Canal, Defiance, Ohio (approximately 1900) - DPLA - 0deb840b88941ed4f532bc0170b2b6a3（佚名，1900）在北美序列中占一个纪实照片的位置，便于比较同题材作品的构图与材料。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Miami and Erie Canal, Defiance, Ohio (approximately 1900) - DPLA - 0deb840b88941ed4f532bc0170b2b6a3](https://photo20c.chenhua.net/photos/1900s/auto-4fe8c7c7-7ba5949f.jpg)

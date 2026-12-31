@@ -87,18 +87,14 @@ note: '一张约 1900 年的纪实照片： Cleveland 市政厅内景——市�
   看这张照片先找讲台、楼座与议员桌册子的空间关系，再想「临时市政厅」这个细节——一座城市的权力空间，也有自己的搬家史。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Cleveland City Hall, 1900-Interior, CP00517 - DPLA - e2eea20d2b75114b5251054ec2e》，作者或署名为File
-  URL IIIF manifest Catalog record，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photograph circa 1900: Interior of Cleveland City Hall - City Council meeting in progress,
-  from Digital Public Library (DPLA) Union Catalog, CP00517, in the public domain via Wikimedia Commons. Source station description:
-  The main floor and balcony were filled with men in suits, facing the speakers on the podium; thick brochures were placed
-  on the desks of legislators; City Hall was located in the Case Building at East 3rd Street and Superior Avenue.
-
-  This photo records the daily scenes of American city administration at the turn of the century: parliamentary meetings,
-  male legisl'
-why_here_zh: 《Cleveland City Hall, 1900-Interior, CP00517 - DPLA》（File URL IIIF manifest Catal，1900）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Cleveland City Hall, 1900-Interior, CP00517 - DPLA - e2eea20d2b75114b5 (File URL IIIF manifest Catalog reco,
-  1900) adds a 纪实照片 sample to the 北美 sequence for comparison across periods, media and visual conventions.
+description_zh: Cleveland City Hall, 1900-Interior, CP00517 - DPLA - e2eea20d2b75114b5251054ec2e06271（佚名，1900）是北美的一件纪实照片作品，题材属街巷，归在人间主题之下。看的时候可留意它怎样安排画面主体、如何处理纪实照片的表面与层次；题名、作者与年代均依来源页著录。
+description_en: Cleveland City Hall, 1900-Interior, CP00517 - DPLA - e2eea20d2b75114b5251054ec2e06271, made by an unknown
+  maker in 1900, is from North America, in documentary photograph, on the streets theme. It sits within the human world and
+  the North America sequence, to be read beside works of the same region and of other periods; details follow the source page.
+why_here_zh: 选入Cleveland City Hall, 1900-Interior, CP00517 - DPLA - e2eea20d2b75114b5251054ec2e06271，是为了给北美序列的街巷题材补一件纪实照片（佚名，1900）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: 'Two things secure Cleveland City Hall, 1900-Interior, CP00517 - DPLA - e2eea20d2b75114b5251054ec2e06271 (an
+  unknown maker, 1900) its place in the North America sequence: its documentary photograph medium and its comparability on
+  the streets theme; set with works from elsewhere, photography traditions can be seen in flux.'
 story_routes:
 - feast-chess-market
 technique_tags:
@@ -120,14 +116,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: 'A documentary photograph entry for the North America sequence: Cleveland City Hall, 1900-Interior, CP00517 -
+  DPLA - e2eea20d2b75114b5251054ec2e06271 (an unknown maker, 1900), set beside works of the same region and period.'
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 北美序列又多了一件纪实照片：Cleveland City Hall, 1900-Interior, CP00517 - DPLA - e2eea20d2b75114b5251054ec2e06271（佚名，1900），可与街巷题材的其他作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Cleveland City Hall, 1900-Interior, CP](https://photo20c.chenhua.net/photos/1900s/auto-96efaa79-dae6c402.jpg)

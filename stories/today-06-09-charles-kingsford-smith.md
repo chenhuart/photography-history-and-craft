@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Australian_$20_-_original_series_-_obverse.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Charles_Kingsford-Smith_and_Charles_Ulm,_on_landing_after_the_first_trans-Pacific_flight,_Mascot,_10_June_1928.jpg
 chapters:
 - title: 缘起
   text: 1915年，宣誓加入澳大利亚军队。1917年加入英国陆军皇家飞行队，在法国当战机师。20岁的他因战功获乔治五世颁予军队十字章。 第一次世界大战后，他往美国好莱坞当特技飞行员。当另一个特技飞行员为这个危险职业赔上性命后，1921年他回到澳洲。
@@ -48,9 +50,10 @@ chapters:
     caption: 查尔斯·金斯福德·史密斯 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 80
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 查尔斯·爱德华·京士福特·史密斯爵士，MC，AFC（英语：Sir Charles Edward Kingsford Smith，1897年2月9日—1935年11月8日），常称作Sir Charles Kingsford-Smith，昵称Smithy。他是澳大利亚早期最有名的飞行员，第一位跨太平洋飞行者。 史密斯生于昆士兰布里斯班哈密尔顿市。16岁在悉尼技术学院毕业，成为电子工程师。

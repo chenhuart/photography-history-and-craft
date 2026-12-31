@@ -68,15 +68,14 @@ note: '一张 1993 年由 Dmitry Makeev 拍摄、后人扫描的相纸样品照�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 4e6e1105be559b2037a1e80cf531c2a8d4200b7be831b9c3521886ed194f0075
-description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《相纸样品扫描件》，作者或署名为Dmitry Makeev，年代著录为1993。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo of a photographic paper sample taken by Dmitry Makeev in 1993 and later scanned: Record titled "Photographic
-  Paper Sample", hosted on Wikimedia Commons, licensed under CC BY-SA 4.0. The picture shows a stack of 300×210 mm paper samples
-  - photo paper samples are the selection tool in the darkroom: each sample prints the effect of the same image on different
-  papers, and the contrast and texture differences of glossy, matte, suede, and fiber-based surfaces can be seen side by side;
-  the differences in paper must be compared under the same paper and the same light. The sample is the startin'
-why_here_zh: 《相纸样品扫描件》（Dmitry Makeev，1993）为欧洲序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Elektrostal. Street Bolnichny proezd. Photographic papers.jpg (Dmitry Makeev, 1993) adds a 彩色照片 sample to the
-  欧洲 sequence for comparison across periods, media and visual conventions.
+description_zh: Elektrostal. Street Bolnichny proezd. Photographic papers.jpg由Dmitry Makeev作于1993，欧洲，彩色照片，技艺题材。它被放进技艺主题与欧洲序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: Elektrostal. Street Bolnichny proezd. Photographic papers.jpg (Dmitry Makeev, 1993) is a colour photograph
+  work from Europe, belonging to the 技艺 theme under craft. Look first at how the subject is arranged and how the surface of
+  the colour photograph is handled; title, maker and date follow the source record.
+why_here_zh: Elektrostal. Street Bolnichny proezd. Photographic papers.jpg（Dmitry Makeev，1993）被收进欧洲序列，看重的是它的彩色照片质地与技艺题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: 'Two things secure Elektrostal. Street Bolnichny proezd. Photographic papers.jpg (Dmitry Makeev, 1993) its place
+  in the Europe sequence: its colour photograph medium and its comparability on the 技艺 theme; set with works from elsewhere,
+  photography traditions can be seen in flux.'
 story_routes:
 - body-fashion-gaze
 technique_tags:
@@ -98,7 +97,8 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated 1993, for comparison with related works across periods.
+purpose_en: Brings Elektrostal. Street Bolnichny proezd. Photographic papers.jpg (Dmitry Makeev, 1993) into the Europe sequence
+  as a colour photograph reference point for the 技艺 theme.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 20century
@@ -109,10 +109,12 @@ image_bytes: 421237
 image_original_sha256: 240ec3767b23c908bde79754a5c168eeeccb071ca02851aeee06c705edca9af6
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件彩色照片样本，年代著录为1993，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Elektrostal. Street Bolnichny proezd. Photographic papers.jpg——欧洲序列中的彩色照片条目（1993），供与同地区及跨区域的技艺题材作品对读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

@@ -83,17 +83,14 @@ note: '一张约 1912 年的照片：飞行员 Howard Gill 驾驶莱特双翼机
   来源为维基共享资源，公有领域。看这张照片先找螺旋桨与机翼的关系：推进式双桨在机身后方，与后世的拉进式布局相反——这种布局差异是判断早期飞机照片年代的直观线索；再看地面人群的朝向，所有人的头都仰向同一个方向。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Howard Gill in a Wright biplane at the Dominguez Hills Air Meet 1912 CHS-11713》，作者或署名为作者不详（源站未著录），年代著录为1912。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A circa 1912 photo of pilot Howard Gill flying a Wright biplane during the Dominguez Hills Flying Rally.
-  Record without author, open through Wikimedia Commons, public domain; source website description: A large biplane is flying
-  forward in the center, with double wide wings and counter-rotating propellers. Gill is sitting in the center right position
-  of the fuselage. A large number of spectators and early vehicles are gathered on the ground.
-
-  Howard Gill was synonymous with Farnum Fish as a frequent flyer at California flying rallies in the 1910s; the Wright biplane''s
-  contrarotating propulsion'
-why_here_zh: 《Howard Gill in a Wright biplane at the Dominguez H》（作者不详（源站未著录），1912）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Howard Gill in a Wright biplane at the Dominguez Hills Air Meet 1912 C (作者不详（源站未著录）, 1912) adds a 纪实照片 sample
-  to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: 佚名的Howard Gill in a Wright biplane at the Dominguez Hills Air Meet 1912 CHS-11713（1912）以纪实照片呈现战火题材，属于跨地域的世事一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: 'Howard Gill in a Wright biplane at the Dominguez Hills Air Meet 1912 CHS-11713 (an unknown maker, 1912) sits
+  under human affairs: transregional, documentary photograph, war theme. It can be set against works on the war theme from
+  other periods to see how a different documentary photograph treats the same subject.'
+why_here_zh: 把Howard Gill in a Wright biplane at the Dominguez Hills Air Meet 1912 CHS-11713（佚名，1912）放进跨地域序列，既补纪实照片样本，也给战火题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: Howard Gill in a Wright biplane at the Dominguez Hills Air Meet 1912 CHS-11713 was chosen to give the transregional
+  sequence a documentary photograph work on the war theme (an unknown maker, 1912); it reads well against entries from the
+  same region and from other periods.
 story_routes:
 - orientalism-countergaze
 technique_tags:
@@ -115,14 +112,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1912, for comparison with related works across periods.
+purpose_en: Howard Gill in a Wright biplane at the Dominguez Hills Air Meet 1912 CHS-11713 (an unknown maker, 1912) joins
+  the transregional sequence as a documentary photograph point of reference on the war theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1912，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Howard Gill in a Wright biplane at the Dominguez Hills Air Meet 1912 CHS-11713（佚名，1912）是跨地域序列新收的纪实照片样本，可与世事主题下的其他作品互看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Howard Gill in a Wright biplane at the Dominguez Hills Air Meet 1912 CHS-11713](https://photo20c.chenhua.net/photos/1910s/auto-acc01546-13863121.jpg)

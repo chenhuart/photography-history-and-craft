@@ -79,18 +79,15 @@ note: '一张约 1870 年代末的立体照片：布鲁克林大桥施工中桥�
   看这张照片先找桥塔的结构：石砌塔身与钢索的接口；再看立体卡的双影像——左右两帧的偏移，正是桥塔深度的来源。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的立体照片文献《Brooklyn Bridge tower in construction, from Robert N. Dennis collection of stere》，作者或署名为佚名，年代著录为约
-  1870s。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A stereographic photograph, circa late 1870s, of the Brooklyn Bridge towers during construction, from the
-  Robert N. Dennis Stereoscopic Collection. Author unknown, released via Wikimedia Commons, public domain.
-
-  The 1870s were the period of construction of the Brooklyn Bridge: towers were erected on both sides of the East River, and
-  steel cables spanned the water. The project itself was the most important "news": the bridge was the longest suspension
-  bridge in the world at the time, and the construction process itself was an ongoing news event. The Dennis Collection is
-  the largest published arc'
-why_here_zh: 《Brooklyn Bridge tower in construction, from Robert》（佚名，约 1870s）为北美序列提供一件立体照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Brooklyn Bridge tower in construction, from Robert N. Dennis collectio (Anonymous, 约 1870s) adds a 立体照片 sample
-  to the 北美 sequence for comparison across periods, media and visual conventions.
+description_zh: Brooklyn Bridge tower in construction, from Robert N. Dennis collection of stereoscopic views（佚名，约 1870s）收在人间主题之下，北美，立体照片，街巷题材。它可与同地区及跨年代的街巷题材作品对照，看同一种题材怎样被不同的立体照片处理。
+description_en: Under the human world comes the stereograph work Brooklyn Bridge tower in construction, from Robert N. Dennis
+  collection of stereoscopic views (an unknown maker, 约 1870s) from North America, on the streets theme. Watch how the eye
+  is led, how light and dark are spread, and how the surface of the material reads.
+why_here_zh: 选入Brooklyn Bridge tower in construction, from Robert N. Dennis collection of stereoscopic views，是为了给北美序列的街巷题材补一件立体照片（佚名，约
+  1870s）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: an unknown maker's Brooklyn Bridge tower in construction, from Robert N. Dennis collection of stereoscopic views
+  (约 1870s) appears in the North America sequence for the texture of its stereograph and its handling of the streets theme;
+  placed with works from other periods, lines of continuity and break become clearer.
 story_routes:
 - city-streets
 technique_tags:
@@ -112,14 +109,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 立体照片 sample to the 北美 sequence, dated 约 1870s, for comparison with related works across periods.
+purpose_en: Adds a stereograph work to the North America sequence — Brooklyn Bridge tower in construction, from Robert N.
+  Dennis collection of stereoscopic views (an unknown maker, 约 1870s) — for comparison with related entries.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件立体照片样本，年代著录为约 1870s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Brooklyn Bridge tower in construction, from Robert N. Dennis collection of stereoscopic views（佚名，约 1870s）放进北美摄影的街巷线索，与同序列的立体照片作品互相参看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Brooklyn Bridge tower in construction, from Robert N. Dennis collection of stereoscopic views](https://photo19c.chenhua.net/photos/1870s/auto-9e41a7ee-9e13d885.jpg)

@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Mickey_Mouse_in_Plane_Crazy_(1928).jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:1950_is_the_Cinderella_year.jpg
 chapters:
 - title: 缘起
   text: 自成立以来，该工作室已制作共64部动画长片，从首部手绘动画长片、亦为全球最早的全长动画电影之一《白雪公主》（1937），至《疯狂动物城2》（2025），并制作了数百部动画短片。 来自堪萨斯城的华特·迪士尼与洛伊·O·迪士尼于1923年在洛杉矶创立迪士尼兄弟卡通工作室（Disney
@@ -45,9 +47,10 @@ chapters:
     caption: 华特迪士尼动画工作室 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 83
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 华特迪士尼动画工作室（英语：Walt Disney Animation Studios）是一个总部位于美国加州伯班克的动画工作室。它以此名义成立于1923年，并于1929年重新建立成为迪士尼兄弟动画工作室，隶属于华特迪士尼公司。该工作室主要制作动画长片与动画短片。其现行的片头标志取材自工作室首部同步录音卡通作品《汽船威利号》（1928）。 本工作室于1923年10月16日由华特·迪士尼与洛伊·O·迪士尼兄弟在笑声动画工作室关闭后创立，为全球历史最悠久、持续运作中的动画工作室。现为华特迪士尼影业旗下事业部门，总部设于伯班克华特迪士尼影城园区内之罗伊·E·迪士尼动画大楼。

@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Beyonce_-_The_Formation_World_Tour,_at_Wembley_Stadium_in_London,_England.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Beyonc%C3%A9_-_Tottenham_Hotspur_Stadium_-_1st_June_2023_(10_of_118)_(52946364598)_(best_crop).jpg
 chapters:
 - title: 缘起
   text: 在碧昂丝的个人生涯中，她在全球已经销售了超过1亿张唱片，成为世界上最畅销的音乐艺人之一。她是历史上获得最多格莱美奖的纪录保持人，共赢得了33项奖项。她也获得了包括音乐录像带先锋奖在内的24项MTV音乐录影带大奖，是该奖项的最多获奖者。美国唱片工业协会认证碧昂丝是2000年代美国的顶级认证艺人。2009年，《公告牌》提名碧昂丝为十年内最多电台播放歌曲艺人和2000年代最佳女艺人，并在2011年颁给碧昂丝“千禧大奖”
@@ -51,9 +53,10 @@ chapters:
     caption: 碧昂丝 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 83
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 碧昂丝·吉赛尔·诺尔斯-卡特（英语：Beyoncé Giselle Knowles-Carter，/biːˈjɒnseɪ/，1981年9月4日—），美国女歌手、词曲作家、音乐制作人、舞者及演员，出生并成长于美国得克萨斯州休斯敦，幼时便以在歌舞方面的才能参加了各种选秀表演。她在20世纪90年代末以R&B女子组合“天命真女”的主唱成名，她的父亲马修·诺尔斯作为组合的经纪人。在组合休止活动后，碧昂丝在2002年的电影《王牌大贱谍3》中实现了萤幕首秀，并于2003年发行了首张个人专辑《危险爱情》，这张专辑确立了她作为独唱歌手在世界音乐界上的地位，并获得了五项格莱美奖，专辑歌曲《Crazy in Love》和《Baby Boy》在《公告牌》百强单曲榜上夺得冠军。 紧随着天命真女在2006年解散，碧昂丝发行了她的第二张个人专辑《B’Day》，其中包含了排行榜前十名的热门单曲《似曾相识》、《绝无仅有》和《Beautiful Liar》。同时，碧昂丝也继续着她的演艺事业，出演了《粉红豹》（2006年）、《追梦女郎》（2006年）和《致命孽缘》（2009年）。她与说唱歌手Jay-Z的婚姻经历和她在电影2008年《蓝调传奇》饰演埃塔·詹姆丝的经历影响了她2008年发行的第三张专辑《双面碧昂丝》，专辑以萨莎·费尔斯之名展示了另一面的碧昂丝，其在2010年获得了破纪录的六项格莱美奖，歌曲《单身女士（给它戴上戒指）》获得了“格莱美奖年度歌曲”奖项。

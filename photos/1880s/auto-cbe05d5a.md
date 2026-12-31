@@ -84,17 +84,14 @@ note: '一张 1888 年的摄影影像：埃菲尔铁塔施工工地上的 Decauv
   看这张照片先找轻便铁路的轨道与机车位置，再看它与塔身钢架的关系——工地的「血管」，就藏在这些细轨里。工地的「血管」，就藏在这些细轨里，它们是工程史的另一半。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Decauville railway on the construction site of the Eiffel Tower》，作者或署名为作者不详（源站未著录），年代著录为1888。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1888 photographic image of the Decauville Light Railway at the Eiffel Tower construction site, Paris,
-  author unknown; Source Wikimedia Commons, public domain.
-
-  The source station description explains the main subject of the picture: Decauville railway is the standard gauge light
-  railway system invented by French engineer Decauville. It was widely used in construction sites, plantations and temporary
-  lines in the second half of the 19th century. It is detachable and can be quickly laid, and is a powerful tool for engineering
-  transportation. It is used at the tower construction site to transpo'
-why_here_zh: 《Decauville railway on the construction site of the》（作者不详（源站未著录），1888）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Decauville railway on the construction site of the Eiffel Tower (作者不详（源站未著录）, 1888) adds a 纪实照片 sample to the
-  欧洲 sequence for comparison across periods, media and visual conventions.
+description_zh: 作为欧洲的一件纪实照片，Decauville railway on the construction site of the Eiffel Tower（佚名，1888）把街巷题材放在人间主题里呈现。看画面时可先找到视线落点，再看纪实照片的材质怎样改变观看的节奏。
+description_en: A documentary photograph work from Europe, Decauville railway on the construction site of the Eiffel Tower
+  (an unknown maker, 1888) presents the streets theme under the human world. Find where the eye settles first, then see how
+  the documentary photograph surface changes the pace of looking.
+why_here_zh: Decauville railway on the construction site of the Eiffel Tower归入欧洲序列，着眼点在纪实照片与街巷两个面向：1888的这件作品可与同序列跨时段条目对照，也让欧洲摄影的脉络多一个坐标。
+why_here_en: Decauville railway on the construction site of the Eiffel Tower was chosen to give the Europe sequence a documentary
+  photograph work on the streets theme (an unknown maker, 1888); it reads well against entries from the same region and from
+  other periods.
 story_routes:
 - africa-latinamerica-oceania
 technique_tags:
@@ -116,14 +113,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1888, for comparison with related works across periods.
+purpose_en: Adds an unknown maker's Decauville railway on the construction site of the Eiffel Tower (1888) to the Europe sequence
+  as a further documentary photograph sample to read alongside related works.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1888，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Decauville railway on the construction site of the Eiffel Tower（佚名，1888）收入欧洲序列，让纪实照片在这一段年代里有了可比对的一件。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Decauville railway on the construction site of the Eiffel Tower](https://photo19c.chenhua.net/photos/1880s/auto-cbe05d5a-9bca85e0.jpg)

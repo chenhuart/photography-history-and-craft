@@ -90,17 +90,13 @@ note: '一幅 1883 年的彩色石版画：《Currier and Ives Brooklyn Bridge�
   看这幅版画先找桥身的单跨结构与缆索的弧线，再对照原说明的数字——1595 英尺的单跨，在画面里的比例就是它的震撼来源。彩色石印让工程数据与图像一起进入大众视野。原说明的数字在画面里的比例，就是大桥震撼的来源。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的彩色石版画文献《Currier and Ives Brooklyn Bridge2》，作者或署名为Currier and Ives，年代著录为1883。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1883 chromolithograph: Currier and Ives Brooklyn Bridge, attributed to Currier and Ives, New York; source
-  Wikimedia Commons, public domain.
-
-  The source station records provide images and data: looking westward at the bridge from Brooklyn; the original description
-  stated that the bridge spanned the river with a single span of 1,595 feet, suspended by four main cables 15½ inches in diameter,
-  each composed of 5,434 parallel steel wires. Currier and Ives was the most famous printmaker and printing house in the United
-  States in the 19th century. Its lithographic prints of landscapes, cities, and'
-why_here_zh: 《Currier and Ives Brooklyn Bridge2》（Currier and Ives，1883）为北美序列提供一件彩色石版画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Currier and Ives Brooklyn Bridge2 (Currier and Ives, 1883) adds a 彩色石版画 sample to the 北美 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Currier and Ives Brooklyn Bridge2（Currier and Ives，1883）是一件北美彩色石版画作品，题材为街巷。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: The North America work Currier and Ives Brooklyn Bridge2 (Currier and Ives, 1883) is made in colour lithograph.
+  Note the arrangement of the subject, the setting behind it, and the grain and marks particular to the colour lithograph.
+why_here_zh: Currier and Ives Brooklyn Bridge2（Currier and Ives，1883）在北美序列中的位置由两点决定：彩色石版画的媒材身份，以及街巷题材上的可比性；与跨地区作品并置，可见摄影传统的流变。
+why_here_en: The North America sequence keeps Currier and Ives Brooklyn Bridge2 (Currier and Ives, 1883) for its colour lithograph
+  handling of the streets theme; set beside neighbouring periods in the same sequence, both change and continuity come into
+  view.
 story_routes:
 - city-architecture
 technique_tags:
@@ -122,14 +118,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色石版画 sample to the 北美 sequence, dated 1883, for comparison with related works across periods.
+purpose_en: Adds Currier and Ives Brooklyn Bridge2 (Currier and Ives, 1883) to the North America sequence as a colour lithograph
+  sample for comparison across periods.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件彩色石版画样本，年代著录为1883，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 在北美街巷线索里加入Currier and Ives Brooklyn Bridge2（Currier and Ives，1883），作为彩色石版画的一例与同序列作品互证。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Currier and Ives Brooklyn Bridge2](https://photo19c.chenhua.net/photos/1880s/auto-c804a5a8-38153dab.jpg)

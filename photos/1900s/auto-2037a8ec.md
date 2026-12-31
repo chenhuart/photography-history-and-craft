@@ -80,18 +80,15 @@ note: '一张约 1900 年的纪实照片：一组室内合影。记录出自数�
   看这张照片先读衣饰与道具：谁的服装最正式、谁的年纪最小；再想无名合影的命运——它从某个家庭的相册流入公共档案，成为任何人都能检索的「1900 年左右」。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Group portrait (approximately 1900) - DPLA - 8a41e182a6527b39aa6055a1eb25d561》，作者或署名为File
-  URL IIIF manifest Catalog record，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo circa 1900: an indoor group photo. Record from the Digital Public Library Alliance (DPLA)
-  catalog archive, Wikimedia Commons Open, Public Domain. The description on the source site only contains subject words:
-  man, woman, girl, portrait, interior, residence - no name, place or photographer, and even the year is only "about 1900".
-
-  This is a family photo with sparse information: according to the convention of that era, it is most likely from the studio
-  set-up of a photo studio - the curtain, furniture and plant props create a "home" where the whole family gathers for an
-  impor'
-why_here_zh: 《Group portrait (approximately 1900) - DPLA - 8a41e》（File URL IIIF manifest Catal，1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Group portrait (approximately 1900) - DPLA - 8a41e182a6527b39aa6055a1e (File URL IIIF manifest Catalog reco,
-  1900) adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: 作为跨地域的一件纪实照片，Group portrait (approximately 1900) - DPLA - 8a41e182a6527b39aa6055a1eb25d561（佚名，1900）把面孔题材放在人间主题里呈现。看画面时可先找到视线落点，再看纪实照片的材质怎样改变观看的节奏。
+description_en: Group portrait (approximately 1900) - DPLA - 8a41e182a6527b39aa6055a1eb25d561 (an unknown maker, 1900) is
+  a documentary photograph work from a transregional context, belonging to the faces theme under the human world. Look first
+  at how the subject is arranged and how the surface of the documentary photograph is handled; title, maker and date follow
+  the source record.
+why_here_zh: 在跨地域序列中，Group portrait (approximately 1900) - DPLA - 8a41e182a6527b39aa6055a1eb25d561（佚名，1900）被当作纪实照片与面孔题材的样本使用；同地区与跨地域条目都可与它对照，摄影传统在不同年代的变化由此显形。
+why_here_en: 'Group portrait (approximately 1900) - DPLA - 8a41e182a6527b39aa6055a1eb25d561 (an unknown maker, 1900) joins
+  the transregional sequence because it pairs documentary photograph with the faces theme: it can be read against entries
+  from other periods and other regions alike.'
 story_routes:
 - mountains-landscape
 technique_tags:
@@ -113,14 +110,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Group portrait (approximately 1900) - DPLA - 8a41e182a6527b39aa6055a1eb25d561 (an unknown maker, 1900) enters
+  the transregional sequence as a documentary photograph specimen for comparison across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 跨地域序列的纪实照片一栏里添上Group portrait (approximately 1900) - DPLA - 8a41e182a6527b39aa6055a1eb25d561（佚名，1900），供同题材作品交错参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Group portrait (approximately 1900) - DPLA - 8a41e182a6527b39aa6055a1eb25d561](https://photo20c.chenhua.net/photos/1900s/auto-2037a8ec-ace6a817.jpg)

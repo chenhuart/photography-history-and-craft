@@ -79,16 +79,14 @@ note: '一张 1910 年 4 月 5 日的纪实照片：日本神户电铁第一条�
   来源为维基共享资源，公有领域。看这张照片先找列车与站台的形制：20 世纪初的电气铁道车辆仍带着蒸汽时代的轮廓，但供电弓与轨道已宣告了新的动力时代——一张开通照，拍下的正是两种交通世代的交界。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于东亚图像序列的纪实照片文献《Koube Electric Railway 1910》，作者或署名为作者不详（源站未著录），年代著录为1910。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo from April 5, 1910: the opening day of the first Kobe Electric Railway line in Japan.
-  The record is unattributed and is in the public domain via Wikimedia Commons. Source: The line was later taken over by the
-  City of Kobe and became the Jinying Transportation Bureau. The image was scanned from page 11 of "The Railway Road".
-
-  In the 1910s, private railways and local railways were intensively opened to traffic across Japan. The opening of Kobe Electric
-  Railway was a node in the rail transit of the Kansai metropolitan area. Photography on the opening day recorded the ceremonial'
-why_here_zh: 《Koube Electric Railway 1910》（作者不详（源站未著录），1910）为东亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Koube Electric Railway 1910 (作者不详（源站未著录）, 1910) adds a 纪实照片 sample to the 东亚 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: Koube Electric Railway 1910（佚名，1910）出自佚名之手，东亚，纪实照片。它属于街巷题材，归在人间主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: 'Koube Electric Railway 1910 (an unknown maker, 1910) sits under the human world: East Asia, documentary photograph,
+  streets theme. It can be set against works on the streets theme from other periods to see how a different documentary photograph
+  treats the same subject.'
+why_here_zh: 在东亚的街巷题材条目之间，Koube Electric Railway 1910（佚名，1910）以纪实照片的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: In the East Asia sequence, Koube Electric Railway 1910 (an unknown maker, 1910) is used as a documentary photograph
+  sample of the streets theme; entries from the same region and from elsewhere can be set against it, making shifts in photography
+  tradition visible.
 story_routes:
 - faith
 technique_tags:
@@ -110,14 +108,17 @@ related:
 - aic-articles-of-china-1843
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
-purpose_en: Adds a 纪实照片 sample to the 东亚 sequence, dated 1910, for comparison with related works across periods.
+purpose_en: Koube Electric Railway 1910 (an unknown maker, 1910) joins the East Asia sequence as a documentary photograph
+  point of reference on the streets theme.
 collection_tier: core
-purpose_zh: 为东亚图像序列补充一件纪实照片样本，年代著录为1910，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进东亚序列的纪实照片：Koube Electric Railway 1910（佚名，1910），与同一脉络的其他条目互相参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Koube Electric Railway 1910](https://photo20c.chenhua.net/photos/1910s/auto-a7b3088e-38f66672.jpg)

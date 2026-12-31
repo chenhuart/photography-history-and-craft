@@ -84,18 +84,17 @@ note: '一张 1900 年的纪实照片：Francisco Ctibor 与 Rosa Zeis 在塔博
   and Voseček 是塔博尔的老牌照相馆，捷克移民把这张婚礼照带到阿根廷，成为家族记忆的一部分。移民影像的流通史往往就是一部家庭史。婚礼照在移民史里的角色很特别：它是出发前的最后定格，也是抵达后重建生活的参照。这张照片从塔博尔到拉普拉塔的流转，本身就是一段移民故事的物证。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Image from the wedding day of Francisco Ctibor and Rosa Zeis in Tábor before tra》，作者或署名为pressumably
-  Šechtl and Voseček，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo from 1900: Francisco Ctibor and Rosa Zeis on their wedding day in Tábor, before they
-  moved to La Plata to settle permanently. Record attribution may be attributed to Šechtl and Voseček Photo Studio, available
-  via Wikimedia Commons, in the public domain.
-
-  The source account explains the background: This is a photo from the wedding day, taken before the couple settled in La
-  Plata. The immigration of the Czechoslovak community to Argentina at the end of the 19th century is an important chapter
-  in the history of Latin American immigration, and the wedding image is an emotional n'
-why_here_zh: 《Image from the wedding day of Francisco Ctibor and》（pressumably Šechtl and Voseč，1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Image from the wedding day of Francisco Ctibor and Rosa Zeis in Tábor  (pressumably Šechtl and Voseček, 1900)
-  adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: Image from the wedding day of Francisco Ctibor and Rosa Zeis in Tábor before traveling to settle permanently
+  in La Plata, 1900（pressumably Šechtl and Voseček，1900）——跨地域的纪实照片，面孔题材，列在人间主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: Under the human world comes the documentary photograph work Image from the wedding day of Francisco Ctibor
+  and Rosa Zeis in Tábor before traveling to settle permanently in La Plata, 1900 (pressumably Šechtl and Voseček, 1900) from
+  a transregional context, on the faces theme. Watch how the eye is led, how light and dark are spread, and how the surface
+  of the material reads.
+why_here_zh: 在跨地域序列里，Image from the wedding day of Francisco Ctibor and Rosa Zeis in Tábor before traveling to settle permanently
+  in La Plata, 1900（pressumably Šechtl and Voseček，1900）是纪实照片与面孔题材的一件样本；与同地区及跨地域的作品对读，可看出跨地域摄影在年代与媒介上的延续。
+why_here_en: 'Adding Image from the wedding day of Francisco Ctibor and Rosa Zeis in Tábor before traveling to settle permanently
+  in La Plata, 1900 (pressumably Šechtl and Voseček, 1900) to the transregional sequence has to do with documentary photograph
+  and faces: it gives this thread one more comparable work and gives transregional comparison a foothold.'
 story_routes:
 - pilgrimage-trade-court
 technique_tags:
@@ -117,14 +116,19 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Brings Image from the wedding day of Francisco Ctibor and Rosa Zeis in Tábor before traveling to settle permanently
+  in La Plata, 1900 (pressumably Šechtl and Voseček, 1900) into the transregional sequence as a documentary photograph reference
+  point for the faces theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进跨地域序列的纪实照片：Image from the wedding day of Francisco Ctibor and Rosa Zeis in Tábor before traveling to settle
+  permanently in La Plata, 1900（pressumably Šechtl and Voseček，1900），与同一脉络的其他条目互相参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Image from the wedding day of Francisc](https://photo20c.chenhua.net/photos/1900s/auto-b03b65c9-5e5267cb.jpg)

@@ -83,17 +83,15 @@ note: '一张 1851 年的卡洛法照片（ mounted calotype），源站题名�
   看这张照片先找农具的排列与说明牌的位置：机器被当作「展品」陈列，本身就是一个时代宣言——农业从手工变成了可以被拍照的对象，这在 1851 年值得记录下来。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Great Exhibition, Agricutlural Implements, HF Talbot, 1851》，作者或署名为William Henry Fox
-  Talbot，年代著录为1851。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1851 photo of Calotype (mounted calotype), titled "Great Exhibition, Agricutlural Implements, HF Talbot,
-  1851" on the source site: the picture records the agricultural implements exhibition area at the 1851 World Industrial Exhibition
-  in London. The record is signed by William Henry Fox Talbot, and the source notes that the photo is from Talbot''s report,
-  bound by Spicer Brothers and printed by W. Clowes & Sons, 1852; image is in the public domain via Wikimedia Commons.
-
-  The 1851 Crystal Palace Exhibition displayed agricultural machinery side by side with industrial machinery – the mechanizat'
-why_here_zh: 《Great Exhibition, Agricutlural Implements, HF Talb》（William Henry Fox Talbot，1851）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Great Exhibition, Agricutlural Implements, HF Talbot, 1851 (William Henry Fox Talbot, 1851) adds a 纪实照片 sample
-  to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: Great Exhibition, Agricutlural Implements, HF Talbot, 1851（William Henry Fox Talbot，1851）出自William Henry Fox
+  Talbot之手，跨地域，纪实照片。它属于街巷题材，归在人间主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: A documentary photograph work from a transregional context, Great Exhibition, Agricutlural Implements, HF
+  Talbot, 1851 (William Henry Fox Talbot, 1851) presents the streets theme under the human world. Find where the eye settles
+  first, then see how the documentary photograph surface changes the pace of looking.
+why_here_zh: Great Exhibition, Agricutlural Implements, HF Talbot, 1851（William Henry Fox Talbot，1851）被收进跨地域序列，看重的是它的纪实照片质地与街巷题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: William Henry Fox Talbot's Great Exhibition, Agricutlural Implements, HF Talbot, 1851 (1851) appears in the transregional
+  sequence for the texture of its documentary photograph and its handling of the streets theme; placed with works from other
+  periods, lines of continuity and break become clearer.
 story_routes:
 - workshop-workshop-collector
 technique_tags:
@@ -115,14 +113,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1851, for comparison with related works across periods.
+purpose_en: Great Exhibition, Agricutlural Implements, HF Talbot, 1851 (William Henry Fox Talbot, 1851) joins the transregional
+  sequence as a documentary photograph point of reference on the streets theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1851，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 跨地域序列的一件纪实照片样本：Great Exhibition, Agricutlural Implements, HF Talbot, 1851，1851，可与同地区及跨时段的街巷题材作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Great Exhibition, Agricutlural Impleme](https://photo19c.chenhua.net/photos/1850s/auto-6b6f71a7-17806c32.jpg)

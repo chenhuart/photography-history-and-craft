@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Aviacionavion.png
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Cenotaph_of_the_japan_air_flight_123_at_osutaka_Ridge.JPG
 chapters:
 - title: 缘起
   text: 事后，日本航空、铁道事故调查委员会在美国国家运输安全委员会的协助下，调查得出结论认为，结构故障源自七年前波音技术人员对机尾擦地事件的维修不当。导致事发快速减压时撕裂了大部分尾翼，并使所有机载液压系统失效，进而使飞机的飞行控制装置失灵。这起事故引发了加强航空安全和事故对策的运动，包括建立安全推广中心，同时被认为是航空安全措施的重要教训。
@@ -41,9 +43,10 @@ chapters:
     caption: 日本航空123号班机空难 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 79
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 日本航空123号班机是一趟由东京国际机场飞往大阪国际机场的日本国内线航班，1985年8月12日，一架执行该航班的波音747客机（注册编号：JA8119）在起飞12分钟后发生严重结构失效和爆炸性减压。飞机在完全失控状态下勉强飞行32分钟后，最终坠毁在距离东京以西100公里（62英里；54海里）的群马县高天原山地区。 该飞机采用高密度座位配置，共载有524人。此次事故导致机上509名乘客和15名机组人员中，除4名乘客外全部罹难。据估计，最初的事故中有20至50名乘客幸存，但大部分因伤势严重在等待救援数小时后死亡。这起事故是历史上涉及单一飞机的空难中死伤人数最多者，也是航空史上第三大严重空难。

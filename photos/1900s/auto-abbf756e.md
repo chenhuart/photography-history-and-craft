@@ -81,17 +81,14 @@ note: '一张约 1900 年的纪实照片：工程师 Salvador Toscano 的肖像�
   1900 年代墨西哥知识精英的标准形象；再想他从工程师到电影人的转身，那是拉美早期电影史的重要一页。Toscano 从工程师转向电影，是拉美早期电影史的经典路径；他拍摄的革命片段如今是墨西哥革命影像的核心档案。这张约 1900 年的肖像正处在他人生转轨的前夜。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Salvador Toscano, 22-3-1872 - 14-4-1947 (~1900)》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo circa 1900: Portrait of engineer Salvador Toscano. The record is attributed to an unknown
-  author, released via Wikimedia Commons, and is in the public domain.
-
-  The source station records describe the characters: Toscano (1872–1947) was a Mexican film pioneer, born in Guadalajara,
-  Jalisco, who shot a large number of scenes in the early 20th century, including many segments of the Mexican Revolution.
-  This photo captures the early stages of his career. Images from the turn of the century were self-documents of emerging
-  professions: engineers, photographers, filmmakers, whose po'
-why_here_zh: 《Salvador Toscano, 22-3-1872 - 14-4-1947 (~1900)》（作者不详（源站未著录），1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Salvador Toscano, 22-3-1872 - 14-4-1947 (~1900) (作者不详（源站未著录）, 1900) adds a 纪实照片 sample to the 跨地域 sequence for
-  comparison across periods, media and visual conventions.
+description_zh: Salvador Toscano, 22-3-1872 - 14-4-1947 (~1900)由佚名作于1900，跨地域，纪实照片，街巷题材。它被放进人间主题与跨地域序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: Under the human world comes the documentary photograph work Salvador Toscano, 22-3-1872 - 14-4-1947 (~1900)
+  (an unknown maker, 1900) from a transregional context, on the streets theme. Watch how the eye is led, how light and dark
+  are spread, and how the surface of the material reads.
+why_here_zh: Salvador Toscano, 22-3-1872 - 14-4-1947 (~1900)（佚名，1900）在跨地域序列中的位置由两点决定：纪实照片的媒材身份，以及街巷题材上的可比性；与跨地区作品并置，可见摄影传统的流变。
+why_here_en: an unknown maker's Salvador Toscano, 22-3-1872 - 14-4-1947 (~1900) (1900) appears in the transregional sequence
+  for the texture of its documentary photograph and its handling of the streets theme; placed with works from other periods,
+  lines of continuity and break become clearer.
 story_routes:
 - myth-epic-fable
 technique_tags:
@@ -113,14 +110,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Within the transregional sequence, Salvador Toscano, 22-3-1872 - 14-4-1947 (~1900) (an unknown maker, 1900) provides
+  a documentary photograph point of comparison on the streets theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进跨地域序列的纪实照片：Salvador Toscano, 22-3-1872 - 14-4-1947 (~1900)（佚名，1900），与同一脉络的其他条目互相参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Salvador Toscano, 22-3-1872 - 14-4-1947 (~1900)](https://photo20c.chenhua.net/photos/1900s/auto-abbf756e-dfc9d2ce.jpg)

@@ -79,17 +79,14 @@ note: '一张拍摄于 1900 至 1910 年间的纪实照片：一个大家庭为�
   看这张照片先数人头与排布，再看衣料的纹样——格纹的重复与画面的秩序互相呼应；最后想无名者的分量：一张没有姓名的全家福，恰恰是时代日常生活最诚实的样本。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《StateLibQld 1 200935 Family posing for》，作者或署名为State Library of Queensland，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo taken between 1900 and 1910: a large family poses for a photo - most of the members are
-  girls, many wearing tartan clothes. Record attributed to the State Library of Queensland, held in the John Oxley Library,
-  available through Wikimedia Commons, in the public domain.
-
-  Most of these family photos were taken from urban photo studios: the exposure time at that time still required the subjects
-  to maintain their posture for a long time, so the whole family lined up in a fixed formation—the adults in the middle, the
-  children in front, with a solemn expression. The source account'
-why_here_zh: 《StateLibQld 1 200935 Family posing for》（State Library of Queensland，1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: StateLibQld 1 200935 Family posing for (State Library of Queensland, 1900) adds a 纪实照片 sample to the 跨地域 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: StateLibQld 1 200935 Family posing for（State Library of Queensland，1900）——跨地域的纪实照片，面孔题材，列在人间主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: State Library of Queensland's StateLibQld 1 200935 Family posing for (1900) renders the faces theme in documentary
+  photograph, within the human world line of transregional. Note how the view is framed, what is kept and what is left out,
+  and the marks the material leaves.
+why_here_zh: StateLibQld 1 200935 Family posing for（State Library of Queensland，1900）在跨地域序列中的位置由两点决定：纪实照片的媒材身份，以及面孔题材上的可比性；与跨地区作品并置，可见摄影传统的流变。
+why_here_en: The transregional sequence keeps StateLibQld 1 200935 Family posing for (State Library of Queensland, 1900) for
+  its documentary photograph handling of the faces theme; set beside neighbouring periods in the same sequence, both change
+  and continuity come into view.
 story_routes:
 - baroque-global
 technique_tags:
@@ -111,14 +108,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Brings StateLibQld 1 200935 Family posing for (State Library of Queensland, 1900) into the transregional sequence
+  as a documentary photograph reference point for the faces theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: StateLibQld 1 200935 Family posing for（State Library of Queensland，1900）是跨地域序列新收的纪实照片样本，可与人间主题下的其他作品互看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![StateLibQld 1 200935 Family posing for](https://photo20c.chenhua.net/photos/1900s/auto-18b380fb-9e3baedb.jpg)

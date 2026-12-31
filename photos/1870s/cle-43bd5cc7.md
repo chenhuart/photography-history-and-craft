@@ -73,18 +73,14 @@ note: '一张约 1870 年代的照片：「未题名：置于一盒中的一男�
   看这张照片先看「盒」：肖像与发饰在盒中的摆放关系——这类影像的看点不是单张照片，而是照片作为「物」的收藏方式；再看男女肖像的并置：他们是否是同一对人物、何种关系的线索只剩画面本身。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Untitled (Case with portraits of a man and woman and hair ornaments)》，作者或署名为作者不详（源站未著录），年代著录为c.
-  1870s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph circa 1870s: "Untitled: Portrait of a man and woman in a box with hair accessories" - untitled
-  image. The author of the record is unknown (the source site is not documented), sourced from the Cleveland Museum of Art,
-  collection number 2017.9, open to CC0 1.0. The source station is recorded in a simplified form, and the pictures are described
-  in a condensed manner according to the title.
-
-  The title describes the content of a group of still life photos: a box contains portraits of men and women and hair accessories
-  - this may be a fragment of a personal memorial album, a photographer'
-why_here_zh: 《Untitled (Case with portraits of a man and woman a》（作者不详（源站未著录），c. 1870s）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Untitled (Case with portraits of a man and woman and hair ornaments) (作者不详（源站未著录）, c. 1870s) adds a 纪实照片 sample
-  to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: Untitled (Case with portraits of a man and woman and hair ornaments)由佚名作于c. 1870s，跨地域，纪实照片，面孔题材。它被放进人间主题与跨地域序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: Untitled (Case with portraits of a man and woman and hair ornaments) (an unknown maker, c. 1870s) — documentary
+  photograph from a transregional context, faces theme, listed under the human world. Composition, light and material can
+  all serve as entry points for comparison with other works in the sequence.
+why_here_zh: 在跨地域的面孔题材条目之间，Untitled (Case with portraits of a man and woman and hair ornaments)（佚名，c. 1870s）以纪实照片的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: 'Two things secure Untitled (Case with portraits of a man and woman and hair ornaments) (an unknown maker, c.
+  1870s) its place in the transregional sequence: its documentary photograph medium and its comparability on the faces theme;
+  set with works from elsewhere, photography traditions can be seen in flux.'
 story_routes:
 - faces
 technique_tags:
@@ -106,14 +102,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated c. 1870s, for comparison with related works across periods.
+purpose_en: Untitled (Case with portraits of a man and woman and hair ornaments) (an unknown maker, c. 1870s) fills a documentary
+  photograph place in the transregional sequence, allowing comparison of composition and materials.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为c. 1870s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Untitled (Case with portraits of a man and woman and hair ornaments)为跨地域序列的纪实照片注脚：佚名，c. 1870s，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Untitled (Case with portraits of a man and woman and hair ornaments)](https://photo19c.chenhua.net/photos/1870s/cle-43bd5cc7-01aa45fc.jpg)

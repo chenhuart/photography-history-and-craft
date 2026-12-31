@@ -74,17 +74,14 @@ note: '一张约 1855 年的照片：题名「站在椅子上持花的孩子，�
   看这张照片先找椅子的边缘：孩子为什么要站上椅子——为了与镜头平视，也为了更像「大人」。摄影里的仰视与俯视，从来都是权力的语法。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Child Standing on a Chair Holding Flowers, with Mother》，作者或署名为作者不详（源站未著录），年代著录为c. 1855。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo from about 1855: titled "Child Standing on a Chair Holding Flowers, with Mother", the main subject
-  of the picture is a child holding flowers, standing on a chair with the mother beside him. Recorded without authorship,
-  now in the collection of the Cleveland Museum of Art, numbered 1999.23, open to CC0.
-
-  Family images entered photography in the 1850s: wet plates and albumen prints allowed "photography" to move from the studio
-  to the living room. Mother and child are the most common combination - chairs, flowers and interior furnishings form the
-  standard setting of "home portraits". The c'
-why_here_zh: 《Child Standing on a Chair Holding Flowers, with Mo》（作者不详（源站未著录），c. 1855）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Child Standing on a Chair Holding Flowers, with Mother (作者不详（源站未著录）, c. 1855) adds a 纪实照片 sample to the 跨地域 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Child Standing on a Chair Holding Flowers, with Mother（佚名，c. 1855）为跨地域的纪实照片作品，题材属面孔，与同序列的人间主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: Child Standing on a Chair Holding Flowers, with Mother (an unknown maker, c. 1855) — documentary photograph
+  from a transregional context, faces theme, listed under the human world. Composition, light and material can all serve as
+  entry points for comparison with other works in the sequence.
+why_here_zh: Child Standing on a Chair Holding Flowers, with Mother（佚名，c. 1855）进入跨地域序列，补的是纪实照片与面孔题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: In the transregional sequence, Child Standing on a Chair Holding Flowers, with Mother (an unknown maker, c. 1855)
+  serves as an example of documentary photograph and faces imagery; set against works from the same region and elsewhere,
+  it shows how photography conventions carried on and changed over time.
 story_routes:
 - renaissance-world
 technique_tags:
@@ -106,14 +103,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated c. 1855, for comparison with related works across periods.
+purpose_en: Adds Child Standing on a Chair Holding Flowers, with Mother (an unknown maker, c. 1855) to the transregional sequence
+  as a documentary photograph sample for comparison across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为c. 1855，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 跨地域序列的一件纪实照片样本：Child Standing on a Chair Holding Flowers, with Mother，c. 1855，可与同地区及跨时段的面孔题材作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Child Standing on a Chair Holding Flowers, with Mother](https://photo19c.chenhua.net/photos/1850s/cle-d4d021c4-f365ec30.jpg)

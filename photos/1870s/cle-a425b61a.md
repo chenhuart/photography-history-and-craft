@@ -74,17 +74,13 @@ note: '一张 1878–80 年间的蛋白印相照片：「未题名：一组男�
   看这张照片先读站位与姿态：人物的排列是刻意的队列还是偶然的聚集——无题群像的看点恰在「没有标题」：位置、衣着与视线是仅剩的线索；不要替他们编造身份，让画面自己说话。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的蛋白印相文献《Untitled (Group of Men)》，作者或署名为John Burke，年代著录为1878–80。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An albumen print from 1878–80: "Untitled: Group of Men." Recorded signed as John Burke (Irish, 1845–1915),
-  Source Cleveland Museum of Art, Accession No. 2024.6.ddd, Open CC0 1.0. The source station is recorded in a simplified form,
-  and the pictures are described in accordance with the title and the conventions of this batch of images.
-
-  Most of these photos are records of the march of the British Indian Army in the northwest frontier between 1878 and 1880.
-  There is no more detailed description of this frame of "a group of men": inferred from the series, the picture may be a
-  group portrait of sol'
-why_here_zh: 《Untitled (Group of Men)》（John Burke，1878–80）为跨地域序列提供一件蛋白印相样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Untitled (Group of Men) (John Burke, 1878–80) adds a 蛋白印相 sample to the 跨地域 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: 跨地域的面孔题材作品Untitled (Group of Men)（John Burke，1878–80）以蛋白印相完成。读这张图时不妨留意主体的安排、背景的衬托，以及蛋白印相特有的质感与痕迹。
+description_en: Untitled (Group of Men) (John Burke, 1878–80) is a work from a transregional context in albumen print on the
+  faces theme. Composition, light and the handling of the material all reward a close look; catalogue details follow the source
+  page.
+why_here_zh: Untitled (Group of Men)归入跨地域序列，着眼点在蛋白印相与面孔两个面向：1878–80的这件作品可与同序列跨时段条目对照，也让跨地域摄影的脉络多一个坐标。
+why_here_en: The transregional sequence keeps Untitled (Group of Men) (John Burke, 1878–80) for its albumen print handling
+  of the faces theme; set beside neighbouring periods in the same sequence, both change and continuity come into view.
 story_routes:
 - sky-sea-mountain-sublime
 technique_tags:
@@ -106,14 +102,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 蛋白印相 sample to the 跨地域 sequence, dated 1878–80, for comparison with related works across periods.
+purpose_en: Untitled (Group of Men) (John Burke, 1878–80) joins the transregional sequence as an albumen print point of reference
+  on the faces theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件蛋白印相样本，年代著录为1878–80，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 跨地域序列的蛋白印相一栏里添上Untitled (Group of Men)（John Burke，1878–80），供同题材作品交错参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Untitled (Group of Men)](https://photo19c.chenhua.net/photos/1870s/cle-a425b61a-bad345c2.jpg)

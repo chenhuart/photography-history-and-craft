@@ -76,16 +76,15 @@ title_note: 按源站描述补全题名
 note: 一张 1912 年拍摄的新闻照片：1912 年奥运会的一百十米跨栏比赛，玻璃干版底片，尺寸 5×7 英寸或更小，出版者为贝恩新闻社，来源为美国国会图书馆，编号 LCCN2014691330，经维基共享资源开放，公有领域。1912 年斯德哥尔摩奥运会是第五届现代奥运会，田径是其中的核心项目；一百十米跨栏是当时的短跑跨栏项目。贝恩新闻社是二十世纪初主要的新闻图片社，为各国报纸供应新闻照片；奥运会这类国际赛事正是新闻图片社的重点采集对象，这类照片通过电报与胶版快速传向各地。看这张照片先找赛道与栏架的布局，再看选手的奔跑姿态——那是二十世纪初田径技术形态的记录，也是这项运动被新闻摄影记录的早期时刻之一；玻璃底片的颗粒感反而强化了现场的动感。
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《110 metre race - Olympic Games - 1912 LCCN2014691330》，作者或署名为Bain News Service, publisher，年代著录为1912。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A press photo taken in 1912: 100-meter hurdle race at the 1912 Olympic Games, glass dry plate negative, 5
-  × 7 inches or smaller, Published by Bain News Service, Source: Library of Congress, No. LCCN2014691330, Public Domain via
-  Wikimedia Commons. The 1912 Stockholm Olympics was the fifth modern Olympic Games, in which track and field was the core
-  event; the 100-meter hurdles was the sprint hurdle event at that time. Bain News Agency was a major news photo agency in
-  the early 20th century, supplying news photos to newspapers from various countries. International events such as the Olympic
-  Games'
-why_here_zh: 《110 metre race - Olympic Games - 1912 LCCN20146913》（Bain News Service, publisher，1912）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 110 metre race - Olympic Games - 1912 LCCN2014691330 (Bain News Service, publisher, 1912) adds a 纪实照片 sample
-  to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: 110 metre race - Olympic Games - 1912 LCCN2014691330（Bain News Service, publisher，1912）出自Bain News Service,
+  publisher之手，跨地域，纪实照片。它属于街巷题材，归在人间主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: '110 metre race - Olympic Games - 1912 LCCN2014691330 (Bain News Service, publisher, 1912) sits under the
+  human world: transregional, documentary photograph, streets theme. It can be set against works on the streets theme from
+  other periods to see how a different documentary photograph treats the same subject.'
+why_here_zh: 给跨地域序列添上110 metre race - Olympic Games - 1912 LCCN2014691330（Bain News Service, publisher，1912），理由与纪实照片和街巷有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: Bain News Service, publisher's 110 metre race - Olympic Games - 1912 LCCN2014691330 (1912) appears in the transregional
+  sequence for the texture of its documentary photograph and its handling of the streets theme; placed with works from other
+  periods, lines of continuity and break become clearer.
 story_routes:
 - rock-to-canvas
 technique_tags:
@@ -107,14 +106,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1912, for comparison with related works across periods.
+purpose_en: Adds a documentary photograph work to the transregional sequence — 110 metre race - Olympic Games - 1912 LCCN2014691330
+  (Bain News Service, publisher, 1912) — for comparison with related entries.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1912，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 110 metre race - Olympic Games - 1912 LCCN2014691330——跨地域序列中的纪实照片条目（1912），供与同地区及跨区域的街巷题材作品对读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![110 metre race - Olympic Games - 1912 LCCN2014691330](https://photo20c.chenhua.net/photos/1910s/auto-5ee1e936-016608e6.jpg)

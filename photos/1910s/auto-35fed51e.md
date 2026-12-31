@@ -78,15 +78,14 @@ note: 一张约 1912 年拍摄的纪实照片：航空先驱格伦·柯蒂斯坐
   年前后他与莱特兄弟的专利纠纷也正在进行。这类照片属于当时人物与机械并置的档案摄影，多为银盐印相。看这张照片先找人物与机器的位置关系——人与操纵轮的姿态暗示着驾驶的操作方式；再看柯蒂斯的服装，那是把飞行员当作「绅士运动员」来呈现的时代眼光。
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Glenn Curtiss with his biplane at Dominguez Field 1912 CHS-11691》，作者或署名为作者不详（源站未著录），年代著录为1912。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo taken around 1912: Aviation pioneer Glenn Curtiss is sitting in the driver''s seat of
-  an airplane at Domingos Field, holding the metal control wheel on the right side with both hands. He is wearing a pinstriped
-  suit, tie, dark hat, and a thick dark mustache. Author unknown, source from Southern California Historical Society collection,
-  open via Wikimedia Commons, public domain. The Monbu wing is visible at the top of the frame. Curtis is a key figure in
-  the history of American aviation: he started with motorcycle engines, introduced horsepower to early aircraft, and his comp'
-why_here_zh: 《Glenn Curtiss with his biplane at Dominguez Field 》（作者不详（源站未著录），1912）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Glenn Curtiss with his biplane at Dominguez Field 1912 CHS-11691 (作者不详（源站未著录）, 1912) adds a 纪实照片 sample to the
-  跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: 跨地域的街巷题材作品Glenn Curtiss with his biplane at Dominguez Field 1912 CHS-11691（佚名，1912）以纪实照片完成。读这张图时不妨留意主体的安排、背景的衬托，以及纪实照片特有的质感与痕迹。
+description_en: an unknown maker's Glenn Curtiss with his biplane at Dominguez Field 1912 CHS-11691 (1912) renders the streets
+  theme in documentary photograph, within the human world line of transregional. Note how the view is framed, what is kept
+  and what is left out, and the marks the material leaves.
+why_here_zh: 在跨地域的街巷题材条目之间，Glenn Curtiss with his biplane at Dominguez Field 1912 CHS-11691（佚名，1912）以纪实照片的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: 'Two things secure Glenn Curtiss with his biplane at Dominguez Field 1912 CHS-11691 (an unknown maker, 1912)
+  its place in the transregional sequence: its documentary photograph medium and its comparability on the streets theme; set
+  with works from elsewhere, photography traditions can be seen in flux.'
 story_routes:
 - feast-chess-market
 technique_tags:
@@ -108,14 +107,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1912, for comparison with related works across periods.
+purpose_en: Glenn Curtiss with his biplane at Dominguez Field 1912 CHS-11691 (an unknown maker, 1912) fills a documentary
+  photograph place in the transregional sequence, allowing comparison of composition and materials.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1912，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Glenn Curtiss with his biplane at Dominguez Field 1912 CHS-11691（佚名，1912）放进跨地域摄影的街巷线索，与同序列的纪实照片作品互相参看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Glenn Curtiss with his biplane at Domi](https://photo20c.chenhua.net/photos/1910s/auto-35fed51e-34dc7a1f.jpg)

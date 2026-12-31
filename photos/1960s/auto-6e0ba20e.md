@@ -84,17 +84,14 @@ note: '一张 1961 年 4 月 26 日的航天档案影像：水星飞船模拟舱
   看这张影像先看悬吊的模拟舱：舱体在水面上的位置、船的连接——一次溅落回收的保险，是从训练里的每一次悬吊开始的；模拟舱与真舱的唯一区别，是里面没有人——训练用的正是这种区别，溅落保险在训练里先走一遍，悬吊即预演。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《Mercury capsule mock-up suspended from ship during water egress training (s61-03》，作者或署名为NASA，年代著录为1961。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An archival space flight image from April 26, 1961: A Mercury spacecraft simulator is suspended from the
-  ship for water evacuation training - Photo shows the spacecraft performing emergency water evacuation training: the ship
-  that transported astronauts Grissom and Glenn to the training ground. Image number S61-03941, recorded attribution NASA
-  Johnson Space Center, available via Wikimedia Commons, in the public domain.
-
-  The recovery method of the Mercury spacecraft is scheduled to be a splashdown at sea, and astronauts must practice water
-  evacuation: the simulation cabin is suspended from the s'
-why_here_zh: 《Mercury capsule mock-up suspended from ship during》（NASA，1961）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Mercury capsule mock-up suspended from ship during water egress traini (NASA, 1961) adds a 航天影像 sample to the
-  太空 sequence for comparison across periods, media and visual conventions.
+description_zh: Mercury capsule mock-up suspended from ship during water egress training (s61-03941)（NASA，1961）——太空的航天影像，街巷题材，列在人间主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: 'Mercury capsule mock-up suspended from ship during water egress training (s61-03941) (NASA, 1961) sits under
+  the human world: space, spaceflight image, streets theme. It can be set against works on the streets theme from other periods
+  to see how a different spaceflight image treats the same subject.'
+why_here_zh: 把Mercury capsule mock-up suspended from ship during water egress training (s61-03941)（NASA，1961）放进太空序列，既补航天影像样本，也给街巷题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: In the space sequence, Mercury capsule mock-up suspended from ship during water egress training (s61-03941) (NASA,
+  1961) serves as an example of spaceflight image and streets imagery; set against works from the same region and elsewhere,
+  it shows how photography conventions carried on and changed over time.
 story_routes:
 - war-disaster-witness
 technique_tags:
@@ -116,14 +113,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1961, for comparison with related works across periods.
+purpose_en: Mercury capsule mock-up suspended from ship during water egress training (s61-03941) (NASA, 1961) is added to
+  the space sequence for its spaceflight image treatment of the streets theme.
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1961，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Mercury capsule mock-up suspended from ship during water egress training (s61-03941)（NASA，1961）放进太空摄影的街巷线索，与同序列的航天影像作品互相参看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Mercury capsule mock-up suspended from ship during water egress training (s61-03941)](https://photo20c.chenhua.net/photos/1960s/auto-6e0ba20e-43a91e92.jpg)

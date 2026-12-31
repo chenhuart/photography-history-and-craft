@@ -80,18 +80,16 @@ note: '一帧摄于 1863 或 1866 年的喜马拉雅照片：《上喜马拉雅�
   看这张照片先找道路的走向：它如何在山岭之间穿行；再看远山的雪线位置——「远处的中国雪山」在照片里的样子，是 19 世纪地理想象的实物证据。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《The Upper Himmalayahs. View on the New Road between India and China. Mt. Pangi w》，作者或署名为Samuel
-  Bourne，年代著录为1863 or 1866。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph of the Himalayas taken in 1863 or 1866: "Upper Himalayas." The landscape on the new road is
-  somewhere between India and China. Mount Bangui and the snow-capped peaks in the distance." The record is signed by Samuel
-  Bourne (1834–1912, English). Currently in the collection of the Cleveland Museum of Art, accession number 2024.5.19, open
-  under CC0.
-
-  The source site does not include a separate description of the scene; from the title, we can tell that the scene is a distant
-  view of a mountain pass: the road passes between the mountains, and in the distance are the snow-capped peaks mar'
-why_here_zh: 《The Upper Himmalayahs. View on the New Road betwee》（Samuel Bourne，1863 or 1866）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The Upper Himmalayahs. View on the New Road between India and China. M (Samuel Bourne, 1863 or 1866) adds a 纪实照片
-  sample to the 南亚 sequence for comparison across periods, media and visual conventions.
+description_zh: The Upper Himmalayahs. View on the New Road between India and China. Mt. Pangi with the Snowy Peaks of China
+  in the Distance（Samuel Bourne，1863 or 1866）以纪实照片完成，属于南亚的街巷题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: 'The Upper Himmalayahs. View on the New Road between India and China. Mt. Pangi with the Snowy Peaks of China
+  in the Distance (Samuel Bourne, 1863 or 1866) is executed in documentary photograph and belongs to the streets theme of
+  South Asia. There is much to compare: the placing of the subject, the handling of empty space and the texture of the material.'
+why_here_zh: 在南亚的街巷题材条目之间，The Upper Himmalayahs. View on the New Road between India and China. Mt. Pangi with the Snowy Peaks
+  of China in the Distance（Samuel Bourne，1863 or 1866）以纪实照片的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: Samuel Bourne's The Upper Himmalayahs. View on the New Road between India and China. Mt. Pangi with the Snowy
+  Peaks of China in the Distance (1863 or 1866) appears in the South Asia sequence for the texture of its documentary photograph
+  and its handling of the streets theme; placed with works from other periods, lines of continuity and break become clearer.
 story_routes:
 - faith
 technique_tags:
@@ -113,14 +111,19 @@ related:
 - aic-darjeeling-india-1860
 - cma-bullock-cart-delhi-1863
 - cma-shimla-and-the-taj-mahal-1860
-purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated 1863 or 1866, for comparison with related works across periods.
+purpose_en: Within the South Asia sequence, The Upper Himmalayahs. View on the New Road between India and China. Mt. Pangi
+  with the Snowy Peaks of China in the Distance (Samuel Bourne, 1863 or 1866) provides a documentary photograph point of comparison
+  on the streets theme.
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为1863 or 1866，便于与同地区及跨时段条目对照阅读。
+purpose_zh: The Upper Himmalayahs. View on the New Road between India and China. Mt. Pangi with the Snowy Peaks of China in
+  the Distance（Samuel Bourne，1863 or 1866）是南亚序列新收的纪实照片样本，可与人间主题下的其他作品互看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![The Upper Himmalayahs. View on the New Road between India and China. M](https://photo19c.chenhua.net/photos/1860s/cle-8a1e2b00-9f113b5a.jpg)

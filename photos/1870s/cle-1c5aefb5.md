@@ -74,17 +74,14 @@ note: '一张 1879 年的纪实照片：「Untitled (Pair of Portraits)」——
   看这对肖像先比两张脸：两人的光位与背景是否一致、视线是否交汇——成对肖像的看点在「对」：并列本身就是关系；再看饰物与衣领，那是人物身份仅有的线索。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Untitled (Pair of Portraits)》，作者或署名为Etienne Carjat，年代著录为1879。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1879 documentary photograph: "Untitled (Pair of Portraits)" - a pair of untitled portraits. Recorded as
-  Etienne Carjat (French, 1828–1906), Source: Cleveland Museum of Art, Accession No. 2017.8, Open CC0 1.0. The source station
-  is recorded in a simplified form, and the pictures are described in accordance with the title and the conventions of this
-  batch of photos.
-
-  Carjat was a famous portrait photographer and cartoonist in Paris who specialized in both celebrity portraits and literary
-  cartoons. His studio photos were printed and published in large numbers in newspapers and periodicals. He w'
-why_here_zh: 《Untitled (Pair of Portraits)》（Etienne Carjat，1879）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Untitled (Pair of Portraits) (Etienne Carjat, 1879) adds a 纪实照片 sample to the 跨地域 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: Untitled (Pair of Portraits)（Etienne Carjat，1879）是跨地域的一件纪实照片作品，题材属面孔，归在人间主题之下。看的时候可留意它怎样安排画面主体、如何处理纪实照片的表面与层次；题名、作者与年代均依来源页著录。
+description_en: Under the human world comes the documentary photograph work Untitled (Pair of Portraits) (Etienne Carjat,
+  1879) from a transregional context, on the faces theme. Watch how the eye is led, how light and dark are spread, and how
+  the surface of the material reads.
+why_here_zh: Untitled (Pair of Portraits)（Etienne Carjat，1879）进入跨地域序列，补的是纪实照片与面孔题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: Etienne Carjat's Untitled (Pair of Portraits) (1879) appears in the transregional sequence for the texture of
+  its documentary photograph and its handling of the faces theme; placed with works from other periods, lines of continuity
+  and break become clearer.
 story_routes:
 - baroque-global
 technique_tags:
@@ -106,14 +103,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1879, for comparison with related works across periods.
+purpose_en: Untitled (Pair of Portraits) (Etienne Carjat, 1879) joins the transregional sequence as a documentary photograph
+  point of reference on the faces theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1879，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 在跨地域面孔线索里加入Untitled (Pair of Portraits)（Etienne Carjat，1879），作为纪实照片的一例与同序列作品互证。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Untitled (Pair of Portraits)](https://photo19c.chenhua.net/photos/1870s/cle-1c5aefb5-718f4198.jpg)

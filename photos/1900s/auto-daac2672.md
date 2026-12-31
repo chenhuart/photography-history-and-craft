@@ -86,17 +86,14 @@ note: '一张约 1900 年的纪实照片：巴黎马德莱娜教堂（Church of 
   看这张照片先数柱子：新古典主义立面的秩序感来自柱廊的节奏；再看山花上的雕刻群——那是石头上的圣经故事；最后找铭文行：D.O.M. 是「奉神」的缩写。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Maison Braun & Cie, Church of the Madeleine, ca. 1900》，作者或署名为Maison Ad Braun & Cie，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo of the Church of the Madeleine in Paris, circa 1900. Record signature Maison Ad Braun
-  & Cie - French company Braun & Sons, a famous publishing photography agency at the time, source Wikimedia Commons, public
-  domain; the source site record completely records the scene: a neoclassical style church facade, a colonnade supporting
-  a pediment, a pediment carving (tympanum) showing the biblical scene of Mary Magdalene and Christ, and the inscription D.O.M.
-  SVB. INVOC. S.M. MAGDALENAE is engraved below the carving.
-
-  The Brown Company was a representative agency of French publication'
-why_here_zh: 《Maison Braun & Cie, Church of the Madeleine, ca. 1》（Maison Ad Braun & Cie，1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Maison Braun & Cie, Church of the Madeleine, ca. 1900 (Maison Ad Braun & Cie, 1900) adds a 纪实照片 sample to the
-  跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: Maison Braun & Cie, Church of the Madeleine, ca. 1900（Maison Ad Braun & Cie，1900）是跨地域的一件纪实照片作品，题材属街巷，归在人间主题之下。看的时候可留意它怎样安排画面主体、如何处理纪实照片的表面与层次；题名、作者与年代均依来源页著录。
+description_en: The transregional work Maison Braun & Cie, Church of the Madeleine, ca. 1900 (Maison Ad Braun & Cie, 1900)
+  is made in documentary photograph. Note the arrangement of the subject, the setting behind it, and the grain and marks particular
+  to the documentary photograph.
+why_here_zh: Maison Braun & Cie, Church of the Madeleine, ca. 1900（Maison Ad Braun & Cie，1900）被收进跨地域序列，看重的是它的纪实照片质地与街巷题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: In the transregional sequence, Maison Braun & Cie, Church of the Madeleine, ca. 1900 (Maison Ad Braun & Cie,
+  1900) is used as a documentary photograph sample of the streets theme; entries from the same region and from elsewhere can
+  be set against it, making shifts in photography tradition visible.
 story_routes:
 - city-streets
 technique_tags:
@@ -118,14 +115,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Adds a documentary photograph work to the transregional sequence — Maison Braun & Cie, Church of the Madeleine,
+  ca. 1900 (Maison Ad Braun & Cie, 1900) — for comparison with related entries.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Maison Braun & Cie, Church of the Madeleine, ca. 1900（Maison Ad Braun & Cie，1900）是跨地域序列新收的纪实照片样本，可与人间主题下的其他作品互看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Maison Braun & Cie, Church of the Made](https://photo20c.chenhua.net/photos/1900s/auto-daac2672-4fe629dd.jpg)

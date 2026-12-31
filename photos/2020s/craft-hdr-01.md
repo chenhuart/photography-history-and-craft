@@ -71,17 +71,14 @@ note: '一张 2020 年 1 月 15 日早晨 7 时 40 分拍摄的照片：瑞士 F
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: fca3b215e8ac44ac63f0fdc88925afc50a53bd729aaac69439a9bc3fd692a2d6
-description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《Felsenegg 日出 HDR》，作者或署名为Daniel Kraft，年代著录为Taken on 15 January 2020, 07:40:24。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo taken at 7:40 in the morning on January 15, 2020: Felsenegg sunrise HDR, Switzerland, photographed
-  by Daniel Kraft, licensed under CC BY-SA 3.0; the title of the source site is "Felsenegg sunrise HDR 20200115".
-
-  The original note reads "the light ratio cannot be fully captured in a single frame": the details of both the sky and the
-  ground are obtained after using a bracketed exposure sequence. High dynamic range synthesis: The light ratio that cannot
-  be captured in a single frame is synthesized using a bracketed exposure sequence; the sky and the ground are suppressed
-  at the same time,'
-why_here_zh: 《Felsenegg 日出 HDR》（Daniel Kraft，Taken on 15 January 2020, 07:40:24）为欧洲序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Felsenegg sunrise HDR 20200115.jpg (Daniel Kraft, Taken on 15 January 2020, 07:40:24) adds a 彩色照片 sample to the
-  欧洲 sequence for comparison across periods, media and visual conventions.
+description_zh: Felsenegg sunrise HDR 20200115.jpg由Daniel Kraft作于Taken on 15 January 2020, 07:40:24，欧洲，彩色照片，风景题材。它被放进技艺主题与欧洲序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: The Europe work Felsenegg sunrise HDR 20200115.jpg (Daniel Kraft, Taken on 15 January 2020, 07:40:24) is made
+  in colour photograph. Note the arrangement of the subject, the setting behind it, and the grain and marks particular to
+  the colour photograph.
+why_here_zh: 给欧洲序列添上Felsenegg sunrise HDR 20200115.jpg（Daniel Kraft，Taken on 15 January 2020, 07:40:24），理由与彩色照片和风景有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: Felsenegg sunrise HDR 20200115.jpg was chosen to give the Europe sequence a colour photograph work on the landscape
+  theme (Daniel Kraft, Taken on 15 January 2020, 07:40:24); it reads well against entries from the same region and from other
+  periods.
 story_routes:
 - material
 technique_tags:
@@ -103,8 +100,8 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated Taken on 15 January 2020, 07:40:24, for comparison with related works
-  across periods.
+purpose_en: Within the Europe sequence, Felsenegg sunrise HDR 20200115.jpg (Daniel Kraft, Taken on 15 January 2020, 07:40:24)
+  provides a colour photograph point of comparison on the landscape theme.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -115,10 +112,12 @@ image_bytes: 150568
 image_original_sha256: 0cf5c7c64619f8b1ea404d9a4f62f620bad24d505b4b2d191ab1145fe1683575
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件彩色照片样本，年代著录为Taken on 15 January 2020, 07:40:24，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 欧洲序列又多了一件彩色照片：Felsenegg sunrise HDR 20200115.jpg（Daniel Kraft，Taken on 15 January 2020, 07:40:24），可与风景题材的其他作品对照。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

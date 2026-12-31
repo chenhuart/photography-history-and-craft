@@ -77,17 +77,13 @@ note: '一张约 1900 年的照片：波士顿街头一辆会分拣信件的邮�
   我们收它，是因为「现代生活」最早的形状，常常藏在这种不起眼的设施里。看这张照片先找车厢上的邮政标识与轨道，再想那年的城市邮件流：城市的速度，就是这样一格一格被运走的。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的官方档案文献《波士顿的邮政有轨车》，作者或署名为作者不详（源站未著录），年代著录为约 1900。它来自史密森尼 国家邮政博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo circa 1900 of a postal rail car sorting letters on the streets of Boston. Records from the Smithsonian
-  National Postal Museum, available through Smithsonian Open Access, CC0 1.0, author unknown. In the picture, letters are
-  stamped and compartmentalized on the car, and the car moves forward along the track - how a city operates is often more
-  honest than any declaration.
-
-  Railcars were the backbone of transportation in Boston at that time, and this car body also had a second job: sorting and
-  transportation were completed on the same train, and the mail flow followed the rail flow. The val'
-why_here_zh: 《波士顿的邮政有轨车》（作者不详（源站未著录），约 1900）为北美序列提供一件官方档案样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 波士顿的邮政有轨车 (作者不详（源站未著录）, 约 1900) adds a 官方档案 sample to the 北美 sequence for comparison across periods, media and
-  visual conventions.
+description_zh: 波士顿的邮政有轨车由佚名作于约 1900，北美，官方档案，街巷题材。它被放进人间主题与北美序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: an unknown maker's 波士顿的邮政有轨车 (约 1900) renders the streets theme in official record, within the human world
+  line of North America. Note how the view is framed, what is kept and what is left out, and the marks the material leaves.
+why_here_zh: 波士顿的邮政有轨车（佚名，约 1900）之所以在北美序列里，是因为它把街巷题材做成了官方档案的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。与跨地域的条目并置时，年代与媒介造成的差异更清楚。
+why_here_en: 'Two things secure 波士顿的邮政有轨车 (an unknown maker, 约 1900) its place in the North America sequence: its official
+  record medium and its comparability on the streets theme; set with works from elsewhere, photography traditions can be seen
+  in flux.'
 story_routes:
 - city-streets
 technique_tags:
@@ -109,14 +105,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 官方档案 sample to the 北美 sequence, dated 约 1900, for comparison with related works across periods.
+purpose_en: 波士顿的邮政有轨车 (an unknown maker, 约 1900) enters the North America sequence as an official record specimen for comparison
+  across periods.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件官方档案样本，年代著录为约 1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把波士顿的邮政有轨车（佚名，约 1900）放进北美摄影的街巷线索，与同序列的官方档案作品互相参看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![波士顿的邮政有轨车](https://photo20c.chenhua.net/photos/1900s/1900-mailcar-671827ea.jpg)

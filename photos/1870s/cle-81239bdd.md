@@ -75,17 +75,14 @@ note: '一张 1878–80 年间的蛋白印相照片：「Ali Musjid and Surround
   看这张照片先画关系图：要塞、营地与周边村落在画面里的方位——全景影像的看点是「整体格局」：单看要塞是一帧，合看周边才是地形；再看山径的走向，它串起所有点位。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的蛋白印相文献《Ali Musjid and Surroundings》，作者或署名为John Burke，年代著录为1878–80。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An albumen print from 1878–80: "Ali Musjid and Surroundings" - Ali Mosque and Surroundings. Record signed
-  as John Burke (Irish, 1845–1915), Source Cleveland Museum of Art, Collection No. 2024.6.p, Open CC0 1.0. The source station
-  is recorded in a simplified form, and the pictures are described in accordance with the title and the conventions of this
-  batch of images.
-
-  Most of these photos are records of the march of the British Indian Army in the northwest frontier between 1878 and 1880:
-  the Ali Mosque is a fortress on the top of the northern section of the Khyber Pass, and the Burke series reco'
-why_here_zh: 《Ali Musjid and Surroundings》（John Burke，1878–80）为跨地域序列提供一件蛋白印相样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Ali Musjid and Surroundings (John Burke, 1878–80) adds a 蛋白印相 sample to the 跨地域 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: Ali Musjid and Surroundings（John Burke，1878–80）出自John Burke之手，跨地域，蛋白印相。它属于街巷题材，归在人间主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: 'Ali Musjid and Surroundings (John Burke, 1878–80) is executed in albumen print and belongs to the streets
+  theme of transregional. There is much to compare: the placing of the subject, the handling of empty space and the texture
+  of the material.'
+why_here_zh: 给跨地域序列添上Ali Musjid and Surroundings（John Burke，1878–80），理由与蛋白印相和街巷有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: 'Two things secure Ali Musjid and Surroundings (John Burke, 1878–80) its place in the transregional sequence:
+  its albumen print medium and its comparability on the streets theme; set with works from elsewhere, photography traditions
+  can be seen in flux.'
 story_routes:
 - pilgrimage-trade-colonization
 technique_tags:
@@ -107,14 +104,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 蛋白印相 sample to the 跨地域 sequence, dated 1878–80, for comparison with related works across periods.
+purpose_en: Ali Musjid and Surroundings (John Burke, 1878–80) takes an albumen print spot in the transregional sequence, linking
+  works of the same region across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件蛋白印相样本，年代著录为1878–80，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看跨地域蛋白印相在这一时期的样子，可以把Ali Musjid and Surroundings（John Burke，1878–80）与同序列作品对照着读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Ali Musjid and Surroundings](https://photo19c.chenhua.net/photos/1870s/cle-81239bdd-78f5ff2f.jpg)

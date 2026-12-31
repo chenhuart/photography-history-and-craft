@@ -75,17 +75,14 @@ note: '一张 1878–80 年间的蛋白印相照片：「Jellalabad, Pipers Hill
   看这张照片先读地形：山体的坡向、山脚城镇的分布如何交代杰洛拉巴德的格局——地名只是入口，地形才是这类影像真正记录的东西；再看光的方向，它决定了山脊的明暗边界。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的蛋白印相文献《Jellalabad, Pipers Hill》，作者或署名为John Burke，年代著录为1878–80。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An albumen print from 1878–80: "Jellalabad, Pipers Hill" - Pipers Hill, Jellalabad. Recorded signed as John
-  Burke (Irish, 1845–1915), from Cleveland Museum of Art, collection number 2024.6.kk, open CC0 1.0. The source station is
-  recorded in a simplified form, and the pictures are described in accordance with the title and the conventions of this batch
-  of images.
-
-  Most of these photos are records of the march of the British Indian Army in the northwest frontier between 1878 and 1880:
-  Jalalabad is an important town in eastern Afghanistan. The British army crossed the Khyber Pass here after their'
-why_here_zh: 《Jellalabad, Pipers Hill》（John Burke，1878–80）为跨地域序列提供一件蛋白印相样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Jellalabad, Pipers Hill (John Burke, 1878–80) adds a 蛋白印相 sample to the 跨地域 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: Jellalabad, Pipers Hill（John Burke，1878–80）——跨地域的蛋白印相，街巷题材，列在人间主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: Jellalabad, Pipers Hill (John Burke, 1878–80) comes from a transregional context and is made in albumen print.
+  It belongs to the streets theme under the human world; read with other entries for differences in composition, light and
+  material.
+why_here_zh: 跨地域序列收下Jellalabad, Pipers Hill（John Burke，1878–80），看的是它以蛋白印相处理街巷题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: In the transregional sequence, Jellalabad, Pipers Hill (John Burke, 1878–80) is used as an albumen print sample
+  of the streets theme; entries from the same region and from elsewhere can be set against it, making shifts in photography
+  tradition visible.
 story_routes:
 - baroque-global
 technique_tags:
@@ -107,14 +104,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 蛋白印相 sample to the 跨地域 sequence, dated 1878–80, for comparison with related works across periods.
+purpose_en: Adds Jellalabad, Pipers Hill (John Burke, 1878–80) to the transregional sequence as an albumen print sample for
+  comparison across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件蛋白印相样本，年代著录为1878–80，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为跨地域序列添一件蛋白印相：Jellalabad, Pipers Hill，John Burke，1878–80——可与跨年代条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Jellalabad, Pipers Hill](https://photo19c.chenhua.net/photos/1870s/cle-297f8ec9-e585593f.jpg)

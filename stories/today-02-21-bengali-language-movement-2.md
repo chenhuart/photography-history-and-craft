@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Bengal._(to_accompany)_The_Cerographic_Missionary_Atlas._Published_By_Sidney_E._Morse_%26_Co..._1848,_(IA_dr_bengal-to-accompany-the-cerographic-missionary-atlas-published-by-sidne-4685013).jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:21feb1956_Shaheed_Minar_Dhaka.png
 chapters:
 - title: 缘起
   text: 语言运动在孟加拉产生了重大的影响，它促进了孟加拉语在文学与文化上的发展，同时也建立了孟加拉的民族认同，成为孟加拉民族主义运动的先行者，其后的六点运动、孟加拉解放战争及1987年孟加拉语施行法案都深受其影响。在孟加拉国，2月21日被定为语言运动日，为国定假期。达卡烈塔纪念碑建在达卡医学院附近，用来纪念这场运动及受害者。1999年，联合国教科文组织宣布2月21日为国际母语日。
@@ -46,9 +48,10 @@ chapters:
     caption: 孟加拉语言运动 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 83
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 孟加拉语言运动（孟加拉语：ভাষা আন্দোলন，罗马化：Bhasha Andolon），是印巴分治后发生于巴基斯坦自治领东孟加拉邦（后更名为东巴基斯坦，今孟加拉国）的一场政治运动，主张承认孟加拉语为巴基斯坦的官方语言，以允许孟加拉语在媒体、货币、邮票、教育及政府事务中使用。 1947年由各不同种族群组成的巴基斯坦独立，地理上不相邻的东巴基斯坦地区主要民族是孟加拉人，他们与西巴基斯坦在文化、地理和语言上都不相同。1948年，巴基斯坦政府宣布把乌尔都语定为该国唯一的官方语言，这在东巴基斯坦引发了广泛的抗议。面对日益加剧的宗派紧张和民众对新法的不满，政府宣布公开集会为非法行为。1952年2月21日，达卡大学的学生违抗法令组织了一场游行抗议活动，那天警察枪杀了数位学生，这引发了更广泛的内乱及多年的冲突，最终中央政府让步，在1956年授予孟加拉语官方地位。

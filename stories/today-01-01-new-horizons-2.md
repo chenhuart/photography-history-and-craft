@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:2012_HE85_by_New_Horizons.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Atlas_V_551_at_Launch_Pad_41.jpg
 chapters:
 - title: 缘起
   text: 在与小行星(132524) APL短暂相遇后，新视野号前往木星，于2007年2月28日最接近时的距离为2.3 × 106千米（1.4 × 106英里）。飞越木星提供了重力助推，提高了新视野号的速度；这次飞越还对新视野号的科学仪器的功能进行了全面测试，传送回关于木星大气层、卫星和磁层的数据。
@@ -44,9 +46,10 @@ chapters:
     caption: 新视野号 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 83
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 新视野号（英语：New Horizons），是美国国家航空航天局发射前往冥王星的星际探测器，为新疆界计划之一部分。这艘星际探测器是约翰·霍普金斯大学应用物理实验室（APL）和美国西南研究院（SwRI）设计，由阿兰·斯特恩领导的团队执行的任务。该空间探测器于2006年发射，主要任务是在2015年飞越冥王星系统进行研究，次要任务是在接下来的十年中飞越并研究一个或多个其它柯伊伯带天体，这成为对(486958) 天空的任务。它是第五个已达到离开太阳系所需逃逸速度发射的空间探测器。 2006年1月19日，新视野号由阿特拉斯V火箭从卡纳维拉角太空军基地发射，速度约为16.26 km/s（10.10 mi/s；58,500 km/h；36,400 mph）直接进入地球和太阳逃逸轨迹。这是有史以来从地球发射的最快（相对于地球的平均速度）的人造物体。但这并不是空间探测器有记录以来的最快速度，截至2023年，派克太阳探测器的速度才是最快的。

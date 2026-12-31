@@ -84,16 +84,13 @@ note: '一帧 1975 年 7 月 17 日的航天影像：太空握手的原始记录
   补充：画面中两舱口打开，两人隔着适配器舱口握手，舱内设备可见；帧编号 GPN-2000-001052，出自 NASA 档案影像。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《Historic Handshake - GPN-2000-001052》，作者或署名为NASA，年代著录为1975-07-17。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A spaceflight image from July 17, 1975: Original record of a handshake in space - Apollo Commander Stafford
-  and Soyuz Commander Leonov shaking hands after the Universal Docking Adapter (UDA) hatch opens, No. GPN-2000-001052, NASA
-  work, public domain. The source station log states: Stafford was in the UDA and Leonov was in the Soyuz orbital module.
-
-  The moment the hatch opened, for the first time the Cold War technological competition gave way to a demonstration of cooperation:
-  the two countries'' hatches opened for each other, and the two men completed a handshake at an altitude of 300 kilometer'
-why_here_zh: 《Historic Handshake - GPN-2000-001052》（NASA，1975-07-17）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Historic Handshake - GPN-2000-001052 (NASA, 1975-07-17) adds a 航天影像 sample to the 太空 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Historic Handshake - GPN-2000-001052由NASA作于1975-07-17，太空，航天影像，远方题材。它被放进天地主题与太空序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: Under the cosmos comes the spaceflight image work Historic Handshake - GPN-2000-001052 (NASA, 1975-07-17)
+  from space, on the distance theme. Watch how the eye is led, how light and dark are spread, and how the surface of the material
+  reads.
+why_here_zh: Historic Handshake - GPN-2000-001052归入太空序列，着眼点在航天影像与远方两个面向：1975-07-17的这件作品可与同序列跨时段条目对照，也让太空摄影的脉络多一个坐标。
+why_here_en: 'Historic Handshake - GPN-2000-001052 (NASA, 1975-07-17) joins the space sequence because it pairs spaceflight
+  image with the distance theme: it can be read against entries from other periods and other regions alike.'
 story_routes:
 - feast-chess-market
 technique_tags:
@@ -115,14 +112,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1975-07-17, for comparison with related works across periods.
+purpose_en: In the space sequence, Historic Handshake - GPN-2000-001052 (NASA, 1975-07-17) serves as a spaceflight image example
+  of distance imagery.
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1975-07-17，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Historic Handshake - GPN-2000-001052（1975-07-17）放在太空天地主题下，作为航天影像样本与同序列作品互参。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Historic Handshake - GPN-2000-001052](https://photo20c.chenhua.net/photos/1970s/auto-e2652ba3-c308ea90.jpg)

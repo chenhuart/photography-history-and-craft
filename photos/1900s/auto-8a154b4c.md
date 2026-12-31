@@ -87,18 +87,18 @@ note: '一张约 1900 年代的照片：户外玩耍的儿童（Barn som leker u
   看这张照片先找儿童与棚屋的位置关系，再想「玩耍」在 1900 年成为拍摄主题的意义——儿童不再是缩小的大人，而是被单独注视的生命阶段。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Helga Marie Ring Reusch - Children Playing Outdoor - NG.K&H.B.07385 - National M》，作者或署名为Helga
-  Marie Ring Reusch，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Barn som leker ute / Children Playing Outdoor (Barn som leker ute / Children Playing Outdoor), circa 1900s,
-  by Helga Marie Ring Reusch, from the collection of the National Museum of Norway (Nasjonalmuseet for kunst, arkitektur og
-  design), NG.K&H.B.07385, in the public domain via Wikimedia Commons. The source site is recorded as "presumably 1900s" (presumably
-  1900s), and the title is bilingual in Norwegian and English, indicating its arrangement after it was collected.
-
-  Children playing outdoors was an increasingly common subject in photography at the turn of the century: with the popularity
-  of'
-why_here_zh: 《Helga Marie Ring Reusch - Children Playing Outdoor》（Helga Marie Ring Reusch，1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Helga Marie Ring Reusch - Children Playing Outdoor - NG.K&H.B.07385 -  (Helga Marie Ring Reusch, 1900) adds a
-  纪实照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: Helga Marie Ring Reusch - Children Playing Outdoor - NG.K&H.B.07385 - National Museum of Art, Architecture
+  and Design（Helga Marie Ring Reusch，1900）是跨地域的一件纪实照片作品，题材属面孔，归在人间主题之下。看的时候可留意它怎样安排画面主体、如何处理纪实照片的表面与层次；题名、作者与年代均依来源页著录。
+description_en: Helga Marie Ring Reusch - Children Playing Outdoor - NG.K&H.B.07385 - National Museum of Art, Architecture
+  and Design, made by Helga Marie Ring Reusch in 1900, is from a transregional context, in documentary photograph, on the
+  faces theme. It sits within the human world and the transregional sequence, to be read beside works of the same region and
+  of other periods; details follow the source page.
+why_here_zh: 跨地域序列收下Helga Marie Ring Reusch - Children Playing Outdoor - NG.K&H.B.07385 - National Museum of Art, Architecture
+  and Design（Helga Marie Ring Reusch，1900），看的是它以纪实照片处理面孔题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: In the transregional sequence, Helga Marie Ring Reusch - Children Playing Outdoor - NG.K&H.B.07385 - National
+  Museum of Art, Architecture and Design (Helga Marie Ring Reusch, 1900) is used as a documentary photograph sample of the
+  faces theme; entries from the same region and from elsewhere can be set against it, making shifts in photography tradition
+  visible.
 story_routes:
 - war-disaster-witness
 technique_tags:
@@ -120,14 +120,19 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Helga Marie Ring Reusch - Children Playing Outdoor - NG.K&H.B.07385 - National Museum of Art, Architecture and
+  Design (Helga Marie Ring Reusch, 1900) enters the transregional sequence as a documentary photograph specimen for comparison
+  across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 作为跨地域的纪实照片例证，Helga Marie Ring Reusch - Children Playing Outdoor - NG.K&H.B.07385 - National Museum of Art, Architecture
+  and Design（1900）可与本序列人间主题下的作品并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Helga Marie Ring Reusch - Children Pla](https://photo20c.chenhua.net/photos/1900s/auto-8a154b4c-837adf19.jpg)

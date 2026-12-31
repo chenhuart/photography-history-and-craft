@@ -79,17 +79,14 @@ note: '一张约 1913 年的照片：刊于《To the South Pole》书中的第 1
   来源为 Biodiversity Heritage Library 图书页扫描，公有领域。看这张照片先注意画面内容与页码语境：第 122 页的插图对应日记中的哪个阶段，需要对照原文才能读出图像的叙事位置——图书插图的阅读永远不能脱离书页顺序；插图与文字的互文关系，是这类出版物的核心结构，也是它的阅读方法。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于极地图像序列的纪实照片文献《To the South Pole. Captain Scott's own》，作者或署名为Edward Ratcliffe Garth Russell Evans，年代著录为1913。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo circa 1913: Illustration on page 122 of the book To the South Pole. Record association Edward Evans,
-  Collator Leonard Huxley, Photographer Herbert Ponting and Captain Robert Falcon Scott, Biodiversity Heritage Library scan
-  (no. BHL48505310), public domain.
-
-  This book, based on Captain Scott''s diary, compiled by Huxley and photographed by Ponting, was published in 1913; the illustrations
-  in the book record the expedition''s Antarctic camps, dog teams and ice marches. The death of all members of the expedition
-  gave these images a commemorative nature - the book is a monument and the photo'
-why_here_zh: 《To the South Pole. Captain Scott's own》（Edward Ratcliffe Garth Russe，1913）为极地序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: To the South Pole. Captain Scott's own (Edward Ratcliffe Garth Russell Evan, 1913) adds a 纪实照片 sample to the
-  极地 sequence for comparison across periods, media and visual conventions.
+description_zh: 作为极地的一件纪实照片，To the South Pole. Captain Scott's own（Edward Ratcliffe Garth Russell Evans，1913）把街巷题材放在人间主题里呈现。看画面时可先找到视线落点，再看纪实照片的材质怎样改变观看的节奏。
+description_en: Under the human world comes the documentary photograph work To the South Pole. Captain Scott's own (Edward
+  Ratcliffe Garth Russell Evans, 1913) from the polar regions, on the streets theme. Watch how the eye is led, how light and
+  dark are spread, and how the surface of the material reads.
+why_here_zh: To the South Pole. Captain Scott's own（Edward Ratcliffe Garth Russell Evans，1913）之所以在极地序列里，是因为它把街巷题材做成了纪实照片的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: In the polar sequence, To the South Pole. Captain Scott's own (Edward Ratcliffe Garth Russell Evans, 1913) is
+  used as a documentary photograph sample of the streets theme; entries from the same region and from elsewhere can be set
+  against it, making shifts in photography tradition visible.
 story_routes:
 - continuous-narrative
 technique_tags:
@@ -111,14 +108,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 极地 sequence, dated 1913, for comparison with related works across periods.
+purpose_en: 'A documentary photograph entry for the polar sequence: To the South Pole. Captain Scott''s own (Edward Ratcliffe
+  Garth Russell Evans, 1913), set beside works of the same region and period.'
 collection_tier: core
-purpose_zh: 为极地图像序列补充一件纪实照片样本，年代著录为1913，便于与同地区及跨时段条目对照阅读。
+purpose_zh: To the South Pole. Captain Scott's own——极地序列中的纪实照片条目（1913），供与同地区及跨区域的街巷题材作品对读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![To the South Pole. Captain Scott's own](https://photo20c.chenhua.net/photos/1910s/auto-d6cc09ce-0a70aeae.jpg)

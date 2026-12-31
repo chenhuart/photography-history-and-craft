@@ -68,16 +68,16 @@ note: '一张 1831 年的铜版画照片：宾夕法尼亚美术学院建筑，�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 1feeecbc51acdfea96fc1156cf9c17b5962a6aa8937b9051d295f1f1215bdaa5
-description_zh: 本页是一件收录于北美图像序列的摄影文献《美术学院铜版画》，作者或署名为Childs, Cephas Grier, 1793-1871, engrave，年代著录为1831。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: An 1831 etching of the Pennsylvania Academy of the Fine Arts Building, by the American engraver Cephas Greer
-  Childs (1793–1871), from the Library of Congress (LCCN2015650311), public domain. Copper engraving is a process in which
-  an image is carved on a copper plate with a carving knife and then printed with ink. In the era of engraving, the number
-  of prints was controlled by limited editions and signatures - the plates wear out with printing, and the later the printing,
-  the lighter the lines. "The earlier, the better" is an endogenous market rule. Collectors pursue early printings just like
-  l
-why_here_zh: 《美术学院铜版画》（Childs, Cephas Grier, 1793-1，1831）为北美序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Pennsylvania Academy of the Fine Arts - engd. by C.G. Childs. LCCN2015 (Childs, Cephas Grier, 1793-1871, en,
-  1831) adds a 摄影 sample to the 北美 sequence for comparison across periods, media and visual conventions.
+description_zh: Pennsylvania Academy of the Fine Arts - engd. by C.G. Childs. LCCN2015650311.jpg（Childs, Cephas Grier, 1793-1871,
+  engraver，1831）收在历史主题之下，北美，摄影，历史题材。它可与同地区及跨年代的历史题材作品对照，看同一种题材怎样被不同的摄影处理。
+description_en: Pennsylvania Academy of the Fine Arts - engd. by C.G. Childs. LCCN2015650311.jpg (Childs, Cephas Grier, 1793-1871,
+  engraver, 1831) comes from North America and is made in photography. It belongs to the history theme under history; read
+  with other entries for differences in composition, light and material.
+why_here_zh: Pennsylvania Academy of the Fine Arts - engd. by C.G. Childs. LCCN2015650311.jpg（Childs, Cephas Grier, 1793-1871,
+  engraver，1831）之所以在北美序列里，是因为它把历史题材做成了摄影的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: Pennsylvania Academy of the Fine Arts - engd. by C.G. Childs. LCCN2015650311.jpg was chosen to give the North
+  America sequence a photography work on the history theme (Childs, Cephas Grier, 1793-1871, engraver, 1831); it reads well
+  against entries from the same region and from other periods.
 story_routes:
 - pilgrimage-trade-court
 technique_tags:
@@ -99,7 +99,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 摄影 sample to the 北美 sequence, dated 1831, for comparison with related works across periods.
+purpose_en: Adds a photography work to the North America sequence — Pennsylvania Academy of the Fine Arts - engd. by C.G.
+  Childs. LCCN2015650311.jpg (Childs, Cephas Grier, 1793-1871, engraver, 1831) — for comparison with related entries.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 19century
@@ -110,10 +111,13 @@ image_bytes: 366990
 image_original_sha256: d505ae28d05cdc204ffada9ff9881b043610285cd07e4d12e2eb5da520e79bdf
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件摄影样本，年代著录为1831，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Pennsylvania Academy of the Fine Arts - engd. by C.G. Childs. LCCN2015650311.jpg为北美序列的摄影注脚：Childs, Cephas Grier,
+  1793-1871, engraver，1831，可与同地区及跨地域条目并读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![美术学院铜版画](https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Pennsylvania_Academy_of_the_Fine_Arts_-_engd._by_C.G._Childs._LCCN2015650311.jpg/1920px-Pennsylvania_Academy_of_the_Fine_Arts_-_engd._by_C.G._Childs._LCCN2015650311.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)

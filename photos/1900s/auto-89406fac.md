@@ -85,18 +85,14 @@ note: '一张约 1900 年的室内纪实照片：一位手持小册子的女子�
   看这张照片先找吉他、谱架与书架的组合，再想「起居室」这个词——1900 年的客厅既是接待空间，也是家庭文化的舞台。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《1900 Interior View (approximately 1900) - DPLA - 9b38df3cab7f3b9edd646a43179591c》，作者或署名为File
-  URL IIIF manifest Catalog record，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photograph of an interior, circa 1900, of a woman holding a brochure standing at a table and
-  bookshelf in a room with a guitar, a music stand, and an upholstered armchair, from the Digital Public Library of America
-  (DPLA) Union Catalog, No. 9b38df3cab7f3b9edd646a43179591c6, unknown author, in the public domain via Wikimedia Commons.
-  The source site description labels the subject of the photo as "residence" and "living room."
-
-  This is a picture of the living room of a middle-class family at the turn of the century: bookshelves, musical instruments
-  and upholstered furniture were the'
-why_here_zh: 《1900 Interior View (approximately 1900) - DPLA - 9》（File URL IIIF manifest Catal，1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 1900 Interior View (approximately 1900) - DPLA - 9b38df3cab7f3b9edd646 (File URL IIIF manifest Catalog reco,
-  1900) adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: 佚名的1900 Interior View (approximately 1900) - DPLA - 9b38df3cab7f3b9edd646a43179591c6（1900）以纪实照片呈现街巷题材，属于跨地域的人间一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: an unknown maker's 1900 Interior View (approximately 1900) - DPLA - 9b38df3cab7f3b9edd646a43179591c6 (1900)
+  renders the streets theme in documentary photograph, within the human world line of transregional. Note how the view is
+  framed, what is kept and what is left out, and the marks the material leaves.
+why_here_zh: 1900 Interior View (approximately 1900) - DPLA - 9b38df3cab7f3b9edd646a43179591c6（佚名，1900）在跨地域序列中的位置由两点决定：纪实照片的媒材身份，以及街巷题材上的可比性；与跨地区作品并置，可见摄影传统的流变。
+why_here_en: 1900 Interior View (approximately 1900) - DPLA - 9b38df3cab7f3b9edd646a43179591c6 was chosen to give the transregional
+  sequence a documentary photograph work on the streets theme (an unknown maker, 1900); it reads well against entries from
+  the same region and from other periods.
 story_routes:
 - children-mothers-family
 technique_tags:
@@ -118,14 +114,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Adds a documentary photograph work to the transregional sequence — 1900 Interior View (approximately 1900) - DPLA
+  - 9b38df3cab7f3b9edd646a43179591c6 (an unknown maker, 1900) — for comparison with related entries.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 跨地域序列的纪实照片一栏里添上1900 Interior View (approximately 1900) - DPLA - 9b38df3cab7f3b9edd646a43179591c6（佚名，1900），供同题材作品交错参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![1900 Interior View (approximately 1900) - DPLA - 9b38df3cab7f3b9edd646a43179591c6](https://photo20c.chenhua.net/photos/1900s/auto-89406fac-f65cc760.jpg)

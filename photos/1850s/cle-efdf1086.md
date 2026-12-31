@@ -74,17 +74,14 @@ note: '一张 1855 年的盐纸照片：题名「大仲马（1802–1870）」�
   看这张照片先找面部与姿态的「表演性」：给小说家拍照，本质上是一次文学形象的定稿——纳达尔的镜头与大仲马的笔都在经营同一个「作者神话」。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的盐纸文献《Alexandre Dumas père (1802–1870)》，作者或署名为Nadar，年代著录为1855。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1855 salt paper photo: titled "Alexandre Dumas (1802–1870)" (Alexandre Dumas père), the person in the
-  picture is the master of French popular novels and the author of "The Count of Monte Cristo" and "The Three Musketeers".
-  Recorded as Nadar (1820–1910), now in the collection of the Cleveland Museum of Art, no. 1983.198, open to CC0.
-
-  Nadar''s portrait library is the core archive of the cultural history of Paris during the Second Empire: Hugo, Balzac, Baudelaire,
-  and Alexandre Dumas are included one by one. Taking photos of novelists was a part of literary production in the 1850s—newspapers
-  an'
-why_here_zh: 《Alexandre Dumas père (1802–1870)》（Nadar，1855）为跨地域序列提供一件盐纸样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Alexandre Dumas père (1802–1870) (Nadar, 1855) adds a 盐纸 sample to the 跨地域 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: 跨地域的人间主题下收有街巷题材的盐纸作品Alexandre Dumas père (1802–1870)（Nadar，1855）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: Alexandre Dumas père (1802–1870) (Nadar, 1855) is a salted paper work from a transregional context, belonging
+  to the streets theme under the human world. Look first at how the subject is arranged and how the surface of the salted
+  paper is handled; title, maker and date follow the source record.
+why_here_zh: 跨地域序列用Alexandre Dumas père (1802–1870)（Nadar，1855）来代表盐纸在街巷题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: 'Two things secure Alexandre Dumas père (1802–1870) (Nadar, 1855) its place in the transregional sequence: its
+  salted paper medium and its comparability on the streets theme; set with works from elsewhere, photography traditions can
+  be seen in flux.'
 story_routes:
 - garden-still-life-seasons
 technique_tags:
@@ -106,14 +103,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 盐纸 sample to the 跨地域 sequence, dated 1855, for comparison with related works across periods.
+purpose_en: Alexandre Dumas père (1802–1870) (Nadar, 1855) enters the transregional sequence as a salted paper specimen for
+  comparison across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件盐纸样本，年代著录为1855，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Alexandre Dumas père (1802–1870)为跨地域序列的盐纸注脚：Nadar，1855，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Alexandre Dumas père (1802–1870)](https://photo19c.chenhua.net/photos/1850s/cle-efdf1086-1b23ba51.jpg)

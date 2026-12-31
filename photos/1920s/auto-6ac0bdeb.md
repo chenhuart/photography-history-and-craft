@@ -80,17 +80,14 @@ note: '一张约 1920 年的纪实照片：古巴圣安东尼奥（Oriente 省�
   来源为维基共享资源，公有领域。看这张照片先注意屋顶的茅草层次与建筑结构：这种屋顶工艺适应热带气候，照片的记录目的虽是档案性的，却也意外保存了一种正在消失的建筑传统；注意房屋与植被的关系，那是乡村生活的生态语境。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《SanAntonioCubaCasaTecho1920》，作者或署名为O. E. Meinzer，年代著录为1920。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo circa 1920 of a thatched farmhouse in San Antonio (Oriente Province), Cuba. Record signed
-  O. E. Meinzer, from the U.S. Geological Survey photo collection, open to the public domain via Wikimedia Commons; source
-  text: "Typical house in San Antonio, Province of Oriente, Cuba".
-
-  The U.S. Geological Survey conducted geological and resource surveys in Latin America at the beginning of the 20th century,
-  and the team took a large number of photos of local scenery; these photos recorded the rural architecture and lifestyle
-  of eastern Cuba in the name of scientific expedition. Thatch'
-why_here_zh: 《SanAntonioCubaCasaTecho1920》（O. E. Meinzer，1920）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: SanAntonioCubaCasaTecho1920 (O. E. Meinzer, 1920) adds a 纪实照片 sample to the 跨地域 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: 跨地域的人间主题下收有街巷题材的纪实照片作品SanAntonioCubaCasaTecho1920（O. E. Meinzer，1920）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: 'SanAntonioCubaCasaTecho1920 (O. E. Meinzer, 1920) sits under the human world: transregional, documentary
+  photograph, streets theme. It can be set against works on the streets theme from other periods to see how a different documentary
+  photograph treats the same subject.'
+why_here_zh: SanAntonioCubaCasaTecho1920（O. E. Meinzer，1920）被收进跨地域序列，看重的是它的纪实照片质地与街巷题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: In the transregional sequence, SanAntonioCubaCasaTecho1920 (O. E. Meinzer, 1920) serves as an example of documentary
+  photograph and streets imagery; set against works from the same region and elsewhere, it shows how photography conventions
+  carried on and changed over time.
 story_routes:
 - pilgrimage-trade-colonization
 technique_tags:
@@ -112,14 +109,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1920, for comparison with related works across periods.
+purpose_en: SanAntonioCubaCasaTecho1920 (O. E. Meinzer, 1920) is added to the transregional sequence for its documentary photograph
+  treatment of the streets theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1920，便于与同地区及跨时段条目对照阅读。
+purpose_zh: O. E. Meinzer的SanAntonioCubaCasaTecho1920（1920）为跨地域序列补上一件纪实照片，可与同代及后世的同类作品对看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![SanAntonioCubaCasaTecho1920](https://photo20c.chenhua.net/photos/1920s/auto-6ac0bdeb-60756613.jpg)

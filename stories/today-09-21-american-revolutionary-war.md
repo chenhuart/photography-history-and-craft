@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Evacuation_Day_and_Washington%27s_Triumphal_Entry.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Battle_of_Guilford_Courthouse_15_March_1781.jpg
 chapters:
 - title: 缘起
   text: 法国参战后，亦鼓舞了和英国有利益冲突的西班牙和荷兰站在美国一边对抗英国，随着法国海军在切萨皮克海战大捷夺得制海权，英军于1781年的约克镇之围城战役中惨败投降，并于1783年被迫签订《巴黎条约》承认美国独立。 自哥伦布发现美洲以来，北美洲逐渐成为欧洲的殖民地，吸引着许多向往自由、摆脱欧洲制度的开拓者前来。1763年，随着法国印第安人战争（七年战争）的结束，英国成为北美洲的霸主。
@@ -42,9 +44,10 @@ chapters:
     caption: 美国独立战争 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 83
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 美国独立战争（英语：American War of Independence 或 American Revolution War；1775年—1783年），或称美国革命战争（American Revolutionary War），是大英帝国与准备独立的美利坚及欧洲强国法国之间的一场战争。 这场战争主要始于北美十三个殖民地就经济与政治问题与英国本土产生矛盾，从而决定以武装革命寻求独立，但后来却因为法国加入战争对抗英国，而使战争的范围远远超过英属北美洲之外。同时，英国与当地的印地安人结盟，以增加势力。在独立战争初期，英国尚能够充分利用皇家海军船坚炮利的优势控制十三个殖民地的沿海城市，但对于如何控制内陆地区、及应对盘据内陆、熟悉地形、骁勇善战的殖民地民兵却束手无策，这直接导致了英国陆军在萨拉托加战役的失败，这场战役成为战争转折点，鼓励了法国参战协助美国，同时也是为了报七年战争战败之仇。

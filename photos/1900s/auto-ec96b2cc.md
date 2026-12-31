@@ -81,17 +81,14 @@ note: '一张约 1900 年的纪实照片：印第安纳州一个家庭的合影�
   看这张照片先数人数：家庭的规模与构成；再找马车的细节——车厢里的姿势与服饰，是照片时代的仪式感。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Indiana family photo, c. 1900》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo circa 1900: a family portrait in Indiana. The author of the record is unknown, the source
-  is Wikimedia Commons, and it is in the public domain; the source website record only has one sentence: An Indiana family
-  posing, c. 1900, and is accompanied by a link to an old photo sale webpage, which shows a family posing in a wagon.
-
-  In the American Midwest at the turn of the century, family photos were a common business between photo studios and itinerant
-  photographers; the horse-drawn carriage was used as a background prop or shooting scene, hinting at the shooting location
-  and ru'
-why_here_zh: 《Indiana family photo, c. 1900》（作者不详（源站未著录），1900）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Indiana family photo, c. 1900 (作者不详（源站未著录）, 1900) adds a 纪实照片 sample to the 北美 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: Indiana family photo, c. 1900（佚名，1900）——北美的纪实照片，面孔题材，列在人间主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: an unknown maker's Indiana family photo, c. 1900 (1900) renders the faces theme in documentary photograph,
+  within the human world line of North America. Note how the view is framed, what is kept and what is left out, and the marks
+  the material leaves.
+why_here_zh: 北美序列用Indiana family photo, c. 1900（佚名，1900）来代表纪实照片在面孔题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: an unknown maker's Indiana family photo, c. 1900 (1900) appears in the North America sequence for the texture
+  of its documentary photograph and its handling of the faces theme; placed with works from other periods, lines of continuity
+  and break become clearer.
 story_routes:
 - rock-to-canvas
 technique_tags:
@@ -113,14 +110,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Indiana family photo, c. 1900 (an unknown maker, 1900) enters the North America sequence as a documentary photograph
+  specimen for comparison across periods.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 在北美面孔线索里加入Indiana family photo, c. 1900（佚名，1900），作为纪实照片的一例与同序列作品互证。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Indiana family photo, c. 1900](https://photo20c.chenhua.net/photos/1900s/auto-ec96b2cc-f3938cd3.jpg)

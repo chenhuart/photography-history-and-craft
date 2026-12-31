@@ -83,18 +83,14 @@ note: '一张 1936 年的巴勒斯坦纪实照片：身着婚纱的基督徒女�
   1936 年巴勒斯坦处于英国托管后期，阿拉伯大起义正在发生；Donald McLeish 等摄影师记录了当地多元社群的生活，婚礼是动荡年代里少数稳定的仪式，照片因此珍贵。看这张照片先看婚纱的样式与人物神态——战地年代的婚礼影像；一张照片里的婚纱，是动荡地区里日常的坚韧。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于西亚·北非图像序列的纪实照片文献《Christian woman in a wedding dress, Palestine, 1936》，作者或署名为Donald McLeish，年代著录为1936。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1936 Palestinian documentary photo of a Christian woman in a wedding dress. Photography by Donald McLeish;
-  image distributed through meisterdrucke et al. Unattributed record, released via Wikimedia Commons, public domain.
-
-  The main subject of the picture is a woman in a wedding dress: the wedding dress, headdress and possible church or wedding
-  environment constitute the scene; the description of "Christian women" illustrates the ethnic context of the photo - in
-  Palestine in 1936, the wedding of the Christian community was part of a pluralistic society.
-
-  In 1936, Palestine was in the late stage'
-why_here_zh: 《Christian woman in a wedding dress, Palestine, 193》（Donald McLeish，1936）为西亚·北非序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Christian woman in a wedding dress, Palestine, 1936 (Donald McLeish, 1936) adds a 纪实照片 sample to the 西亚·北非 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: 作为西亚·北非的一件纪实照片，Christian woman in a wedding dress, Palestine, 1936（Donald McLeish，1936）把面孔题材放在人间主题里呈现。看画面时可先找到视线落点，再看纪实照片的材质怎样改变观看的节奏。
+description_en: Christian woman in a wedding dress, Palestine, 1936 (Donald McLeish, 1936) — documentary photograph from West
+  Asia and North Africa, faces theme, listed under the human world. Composition, light and material can all serve as entry
+  points for comparison with other works in the sequence.
+why_here_zh: 选入Christian woman in a wedding dress, Palestine, 1936，是为了给西亚·北非序列的面孔题材补一件纪实照片（Donald McLeish，1936）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: 'Christian woman in a wedding dress, Palestine, 1936 (Donald McLeish, 1936) joins the West Asia and North Africa
+  sequence because it pairs documentary photograph with the faces theme: it can be read against entries from other periods
+  and other regions alike.'
 story_routes:
 - sky-sea-mountain-sublime
 technique_tags:
@@ -116,14 +112,17 @@ related:
 - aic-ibsamboul-colosse-medial-enfoui-du-speos-d-1849
 - aic-karnak-propylone-du-temple-de-khons-thebes-1849
 - aic-le-sphynx-vu-de-face-egypte-moyenne-plate-1849
-purpose_en: Adds a 纪实照片 sample to the 西亚·北非 sequence, dated 1936, for comparison with related works across periods.
+purpose_en: Within the West Asia and North Africa sequence, Christian woman in a wedding dress, Palestine, 1936 (Donald McLeish,
+  1936) provides a documentary photograph point of comparison on the faces theme.
 collection_tier: core
-purpose_zh: 为西亚·北非图像序列补充一件纪实照片样本，年代著录为1936，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Christian woman in a wedding dress, Palestine, 1936（Donald McLeish，1936）放进西亚·北非摄影的面孔线索，与同序列的纪实照片作品互相参看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Christian woman in a wedding dress, Pa](https://photo20c.chenhua.net/photos/1930s/auto-8be229b5-5b01bd0f.jpg)

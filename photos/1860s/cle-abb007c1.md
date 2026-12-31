@@ -80,18 +80,16 @@ note: '一帧摄于 1863 至 1870 年间的德里遗址照片：旧德里废墟�
   看这张照片先找陵墓与周围废墟的关系：残存的墙体如何围合墓室；再看建筑表面的风化痕迹——遗址照片的价值，正在于记录那一刻的时间层。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Delhi. Tomb of the Emperor Shums ooo deen Allomsh, Builder of the Kootub Minar i》，作者或署名为Samuel
-  Bourne，年代著录为1863–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph of the ruins of Delhi taken between 1863 and 1870: a mausoleum in the ruins of Old Delhi - "Delhi.
-  Shums ooo deen Allomsh Tomb of the Emperor Shums ooo deen Allomsh, Builder of the Kootub Minar in the Ruins of Old Delhi.
-  The record is signed by Samuel Bourne (1834–1912, English). Currently in the collection of the Cleveland Museum of Art,
-  accession number 2024.5.33, open under CC0.
-
-  The source site does not attach a separate description of the scene; from the title, we know that the scene is a mausoleum
-  in the ruins of Old Delhi: the spelling in the title has a 19th-century transli'
-why_here_zh: 《Delhi. Tomb of the Emperor Shums ooo deen Allomsh,》（Samuel Bourne，1863–70）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Delhi. Tomb of the Emperor Shums ooo deen Allomsh, Builder of the Koot (Samuel Bourne, 1863–70) adds a 纪实照片 sample
-  to the 南亚 sequence for comparison across periods, media and visual conventions.
+description_zh: Delhi. Tomb of the Emperor Shums ooo deen Allomsh, Builder of the Kootub Minar in the Ruins of Old Delhi（Samuel
+  Bourne，1863–70）是一件南亚纪实照片作品，题材为街巷。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: Delhi. Tomb of the Emperor Shums ooo deen Allomsh, Builder of the Kootub Minar in the Ruins of Old Delhi (Samuel
+  Bourne, 1863–70) is a documentary photograph work from South Asia on the streets theme, set with the human world works of
+  the sequence. Begin with the overall layout, then move to local detail and surface.
+why_here_zh: Delhi. Tomb of the Emperor Shums ooo deen Allomsh, Builder of the Kootub Minar in the Ruins of Old Delhi（Samuel
+  Bourne，1863–70）之所以在南亚序列里，是因为它把街巷题材做成了纪实照片的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: 'Two things secure Delhi. Tomb of the Emperor Shums ooo deen Allomsh, Builder of the Kootub Minar in the Ruins
+  of Old Delhi (Samuel Bourne, 1863–70) its place in the South Asia sequence: its documentary photograph medium and its comparability
+  on the streets theme; set with works from elsewhere, photography traditions can be seen in flux.'
 story_routes:
 - renaissance-world
 technique_tags:
@@ -113,14 +111,18 @@ related:
 - aic-darjeeling-india-1860
 - cma-bullock-cart-delhi-1863
 - cma-shimla-and-the-taj-mahal-1860
-purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated 1863–70, for comparison with related works across periods.
+purpose_en: Delhi. Tomb of the Emperor Shums ooo deen Allomsh, Builder of the Kootub Minar in the Ruins of Old Delhi (Samuel
+  Bourne, 1863–70) is added to the South Asia sequence for its documentary photograph treatment of the streets theme.
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为1863–70，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 作为南亚的纪实照片例证，Delhi. Tomb of the Emperor Shums ooo deen Allomsh, Builder of the Kootub Minar in the Ruins of Old
+  Delhi（1863–70）可与本序列人间主题下的作品并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Delhi. Tomb of the Emperor Shums ooo deen Allomsh, Builder of the Koot](https://photo19c.chenhua.net/photos/1860s/cle-abb007c1-15755728.jpg)

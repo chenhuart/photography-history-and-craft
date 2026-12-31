@@ -69,15 +69,14 @@ note: '一张 1923 年 5 月塞尔达·菲茨杰拉德肖像的修复版照片�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 70f7c21a4031b0b36f5ab11993dad823b853e5593902f65710e01cdee49c5c8f
-description_zh: 本页是一件收录于北美图像序列的摄影文献《菲茨杰拉德肖像（修复版）》，作者或署名为Alfred Cheney Johnston，年代著录为1923-05。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A restored photograph of a May 1923 portrait of Zelda Fitzgerald: Photographed by Alfred Chaney Johnston,
-  Record Source Wikimedia Commons, Public Domain. The picture shows a portrait of Zelda: a restored version of an old photo
-  - the restorer removed mold spots, creases and chemical discoloration, making the image readable again. Zelda is an iconic
-  figure of the "Jazz Age", and her portrait has been restored and disseminated, which itself is part of the life of the image.
-  Whether the restoration of old photos is restoration or rewriting, the boundary is determined by the purpose and informatio'
-why_here_zh: 《菲茨杰拉德肖像（修复版）》（Alfred Cheney Johnston，1923-05）为北美序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Zelda Fitzgerald (1923 Portrait) Retouched.jpg (Alfred Cheney Johnston, 1923-05) adds a 摄影 sample to the 北美 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Zelda Fitzgerald (1923 Portrait) Retouched.jpg（Alfred Cheney Johnston，1923-05）是北美的一件摄影作品，题材属面孔，归在历史主题之下。看的时候可留意它怎样安排画面主体、如何处理摄影的表面与层次；题名、作者与年代均依来源页著录。
+description_en: A photography work from North America, Zelda Fitzgerald (1923 Portrait) Retouched.jpg (Alfred Cheney Johnston,
+  1923-05) presents the faces theme under history. Find where the eye settles first, then see how the photography surface
+  changes the pace of looking.
+why_here_zh: Alfred Cheney Johnston的Zelda Fitzgerald (1923 Portrait) Retouched.jpg（1923-05）出现在北美序列，凭的是摄影的质地与面孔的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。
+why_here_en: 'Two things secure Zelda Fitzgerald (1923 Portrait) Retouched.jpg (Alfred Cheney Johnston, 1923-05) its place
+  in the North America sequence: its photography medium and its comparability on the faces theme; set with works from elsewhere,
+  photography traditions can be seen in flux.'
 story_routes:
 - gold-screen-decoration
 technique_tags:
@@ -99,7 +98,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 摄影 sample to the 北美 sequence, dated 1923-05, for comparison with related works across periods.
+purpose_en: Zelda Fitzgerald (1923 Portrait) Retouched.jpg (Alfred Cheney Johnston, 1923-05) joins the North America sequence
+  as a photography point of reference on the faces theme.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 20century
@@ -110,10 +110,12 @@ image_bytes: 110845
 image_original_sha256: 6027454fb17e4308cc9508dde8a29793885d0e7312101a0fb75b215cb3dae33c
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件摄影样本，年代著录为1923-05，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Zelda Fitzgerald (1923 Portrait) Retouched.jpg——北美序列中的摄影条目（1923-05），供与同地区及跨区域的面孔题材作品对读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

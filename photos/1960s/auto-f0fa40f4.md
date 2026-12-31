@@ -78,17 +78,13 @@ note: '一张 1965 年 6 月 3 日的航天影像：鱼眼镜头下的双子星 
   看这张影像先看鱼眼畸变：座舱的环形空间、两人的位置——一颗鱼眼镜头，装下了双子星飞船的全部内部；畸变让舱壁变成了包围两人的圆，鱼眼是座舱全景的常用工具，一帧装下双子星的全部内部，模拟演练因此可复核。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《Gemini 4 McDivitt and White fisheye view》，作者或署名为NASA，年代著录为1965-06-03。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A June 3, 1965 aerospace image: fisheye lens of the Gemini 4 cockpit - astronauts James A. McDivitt and Edward
-  H. White II inside the spacecraft, conducting a simulation exercise at Launch Pad 19 (Cape Canaveral, Florida). Record attribution
-  NASA, image available via Wikimedia Commons, public domain.
-
-  The fisheye lens is a commonly used tool to record the panoramic view of the cockpit: the distorted picture brings the entire
-  cabin space into one frame, and the relationship between the astronauts, instruments and the bulkhead is clear at a glance.
-  Photos of the simulation drill before the launch'
-why_here_zh: 《Gemini 4 McDivitt and White fisheye view》（NASA，1965-06-03）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Gemini 4 McDivitt and White fisheye view (NASA, 1965-06-03) adds a 航天影像 sample to the 太空 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Gemini 4 McDivitt and White fisheye view（NASA，1965-06-03）以航天影像完成，属于太空的远方题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: Gemini 4 McDivitt and White fisheye view (NASA, 1965-06-03) — spaceflight image from space, distance theme,
+  listed under the cosmos. Composition, light and material can all serve as entry points for comparison with other works in
+  the sequence.
+why_here_zh: 把Gemini 4 McDivitt and White fisheye view（NASA，1965-06-03）放进太空序列，既补航天影像样本，也给远方题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: 'Adding Gemini 4 McDivitt and White fisheye view (NASA, 1965-06-03) to the space sequence has to do with spaceflight
+  image and distance: it gives this thread one more comparable work and gives transregional comparison a foothold.'
 story_routes:
 - body
 technique_tags:
@@ -110,14 +106,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1965-06-03, for comparison with related works across periods.
+purpose_en: Adds NASA's Gemini 4 McDivitt and White fisheye view (1965-06-03) to the space sequence as a further spaceflight
+  image sample to read alongside related works.
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1965-06-03，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Gemini 4 McDivitt and White fisheye view（1965-06-03）放在太空天地主题下，作为航天影像样本与同序列作品互参。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Gemini 4 McDivitt and White fisheye view](https://photo20c.chenhua.net/photos/1960s/auto-f0fa40f4-5273ed7c.jpg)

@@ -67,15 +67,14 @@ note: '一张 1864 年威士忌贸易卡片校样版的照片：题为「第 101
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 89252bc0ef0470fe64c2a6a52824cf4a1a1ff0bbf220af03246cd91b141538c0
-description_zh: 本页是一件收录于北美图像序列的摄影文献《威士忌酒卡片校样版》，作者或署名为Popular Graphic Arts，年代著录为1864。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph of a proof of an 1864 whiskey trade card: entitled "Plate No. 101," a proof of an entire edition
-  of commercial trade cards from the Library of Congress (LCCN2003654189), public domain. A trade card is a promotional card
-  that comes with a product or is posted on the front of a store. It was a common advertising carrier for wine merchants in
-  the 19th century; a proof plate is a verification version that is printed before official printing - check the color, check
-  the version, and check the layout. After confirming that it is correct, it is put into mass production. Proofs are verifi'
-why_here_zh: 《威士忌酒卡片校样版》（Popular Graphic Arts，1864）为北美序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Sheet no. 101 (proof sheet of trade cards for whiskey) LCCN2003654189. (Popular Graphic Arts, 1864) adds a 摄影
-  sample to the 北美 sequence for comparison across periods, media and visual conventions.
+description_zh: Popular Graphic Arts的Sheet no. 101 (proof sheet of trade cards for whiskey) LCCN2003654189.jpg（1864）以摄影呈现历史题材，属于北美的历史一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: 'Sheet no. 101 (proof sheet of trade cards for whiskey) LCCN2003654189.jpg (Popular Graphic Arts, 1864) is
+  executed in photography and belongs to the history theme of North America. There is much to compare: the placing of the
+  subject, the handling of empty space and the texture of the material.'
+why_here_zh: 在北美序列里，Sheet no. 101 (proof sheet of trade cards for whiskey) LCCN2003654189.jpg（Popular Graphic Arts，1864）是摄影与历史题材的一件样本；与同地区及跨地域的作品对读，可看出北美摄影在年代与媒介上的延续。
+why_here_en: Placed in the North America sequence, Sheet no. 101 (proof sheet of trade cards for whiskey) LCCN2003654189.jpg
+  (Popular Graphic Arts, 1864) adds a photography sample and a reference point for the history theme; read with works from
+  the same region and beyond, the thread becomes fuller.
 story_routes:
 - africa-latinamerica-oceania
 technique_tags:
@@ -97,7 +96,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 摄影 sample to the 北美 sequence, dated 1864, for comparison with related works across periods.
+purpose_en: Brings Sheet no. 101 (proof sheet of trade cards for whiskey) LCCN2003654189.jpg (Popular Graphic Arts, 1864)
+  into the North America sequence as a photography reference point for the history theme.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 19century
@@ -108,10 +108,12 @@ image_bytes: 622676
 image_original_sha256: d481955415bfc2b0e60e441f43afea2ee47f6a013be84e953ccd0b7e169d4d1a
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件摄影样本，年代著录为1864，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 北美序列的一件摄影样本：Sheet no. 101 (proof sheet of trade cards for whiskey) LCCN2003654189.jpg，1864，可与同地区及跨时段的历史题材作品对照。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

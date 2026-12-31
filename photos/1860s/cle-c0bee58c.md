@@ -77,17 +77,14 @@ note: '一帧摄于 1863 至 1870 年间的喜马拉雅 风景照片：《上喜
   看这张照片先找谷地的开口与村落的分布：房屋在哪里聚集、田地在哪里展开；再看山脊的层叠——高山谷地照片的纵深，是一层一层山脊叠出来的。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《The Upper Himmalayahs. View in the Buspa Valley from Sangla》，作者或署名为Samuel Bourne，年代著录为1863–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A Himalayan landscape photograph taken between 1863 and 1870: "Upper Himalayas." The Upper Himmalayahs. View
-  in the Buspa Valley from Sangla. The record is signed by Samuel Bourne (1834–1912, English). Currently in the collection
-  of the Cleveland Museum of Art, accession number 2024.5.22, open under CC0.
-
-  The source site does not attach a separate description of the scene; from the title, we can tell that the scene is a view
-  of the Buspa Valley from Sangla Village: the valley, villages and ridges form the depth of the Himalayas. The Sangla and
-  Buspa valleys are both located in the Kimbali regio'
-why_here_zh: 《The Upper Himmalayahs. View in the Buspa Valley fr》（Samuel Bourne，1863–70）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The Upper Himmalayahs. View in the Buspa Valley from Sangla (Samuel Bourne, 1863–70) adds a 纪实照片 sample to the
-  跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: The Upper Himmalayahs. View in the Buspa Valley from Sangla（Samuel Bourne，1863–70）出自Samuel Bourne之手，跨地域，纪实照片。它属于风景题材，归在天地主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: The Upper Himmalayahs. View in the Buspa Valley from Sangla (Samuel Bourne, 1863–70) comes from a transregional
+  context and is made in documentary photograph. It belongs to the landscape theme under the cosmos; read with other entries
+  for differences in composition, light and material.
+why_here_zh: Samuel Bourne的The Upper Himmalayahs. View in the Buspa Valley from Sangla（1863–70）出现在跨地域序列，凭的是纪实照片的质地与风景的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。
+why_here_en: The transregional sequence keeps The Upper Himmalayahs. View in the Buspa Valley from Sangla (Samuel Bourne,
+  1863–70) for its documentary photograph handling of the landscape theme; set beside neighbouring periods in the same sequence,
+  both change and continuity come into view.
 story_routes:
 - rock-to-canvas
 technique_tags:
@@ -109,14 +106,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1863–70, for comparison with related works across periods.
+purpose_en: The Upper Himmalayahs. View in the Buspa Valley from Sangla (Samuel Bourne, 1863–70) enters the transregional
+  sequence as a documentary photograph specimen for comparison across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1863–70，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以The Upper Himmalayahs. View in the Buspa Valley from Sangla为跨地域序列的纪实照片注脚：Samuel Bourne，1863–70，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![The Upper Himmalayahs. View in the Buspa Valley from Sangla](https://photo19c.chenhua.net/photos/1860s/cle-c0bee58c-b3749803.jpg)

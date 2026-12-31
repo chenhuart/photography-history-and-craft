@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:USS_Ranger_(CV-4)_flight_deck_Torch.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:German_freighter_La_Plata_being_attacked_off_Bod%C3%B8_in_October_1944.jpg
 chapters:
 - title: 缘起
   text: 早在美国第一艘航空母舰兰利号于1922年服役时，美国海军就在规划下一代的新型航空母舰。但是在1922年时，美国国会批准了华盛顿海军条约，于是美国海军一方面把两艘战斗巡洋舰改装成为航空母舰，即列克星敦号与萨拉托加号，另一方面也延缓了这级航舰的建造时程，以方便进行更多的研究。
@@ -44,9 +46,10 @@ chapters:
     caption: 游骑兵号航空母舰 (CV-4) · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 83
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 游骑兵号（英文：USS Ranger，CV-4）为美国海军第一艘以航空母舰为目的而设计并制造的军舰 ，也是美国海军在航母开发黎明期的尝试作品。由于其较小的吨位与舰岛，狭窄的飞行甲板以及耐波性的问题，使得该舰型并未成为主流，后续的建造计划也被取消。但该舰在设计与操作中所产生的问题，为后续航舰的设计上提供了许多宝贵的经验。 在第二次世界大战初期，游骑兵号是美国大西洋舰队里唯一的航空母舰。1944年转为训练航空母舰，负责训练夜间战斗机飞行员，以及其它战斗训练任务，大战结束之后就很快退役，并被拆解。美国在战前服役的六艘航母里，游骑兵号、萨拉托加号与企业号三艘存活到战后，而且游骑兵号是唯一没有跟日本海军交战的航母。

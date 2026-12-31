@@ -71,17 +71,14 @@ note: '一张约 1887 年的照片「Hong Lim Green, Singapore」：新加坡（
   19 世纪后期的新加坡是海峡殖民地的贸易枢纽，伦敦立体摄影公司是当时世界上最大的立体照片出版商，以幻灯片形式在全球分发风景照，把「帝国的角落」视觉化并批量卖给英国家庭——这张绿地影像正是这一出版工程的产物。看这张照片先找绿地与周边建筑的边界：殖民城市的规划感在绿地影像里最明显——公园是谁的公园，城市空间的归属写在布局里；绿地是帝国的客厅，而客厅的布置从来不是自然形成的。绿地是帝国的客厅，而客厅的布置从来不是自然形成的——规划感即归属。把帝国的角落视觉化，是立体照片出版工程的核心生意。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于东南亚图像序列的纪实照片文献《Hong Lim Green, Singapore》，作者或署名为London Stereoscopic and Photographic Com，年代著录为c. 1887。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo of Hong Lim Green, Singapore, circa 1887: a view of Telok Ayer (Hong Lim) green space in Singapore.
-  Attribution to London Stereoscopic and Photographic Company (active 1854–1922), Cleveland Museum of Art (No. 2022.340),
-  open to CC0.
-
-  In the late 19th century, Singapore was a trading hub for the Straits Settlements. The London Stereoscopic Company was the
-  largest publisher of stereoscopic photographs in the world at the time. It distributed landscape photos around the world
-  in the form of slides, visualizing "corners of the empire" and selling them in bulk to British families. This green'
-why_here_zh: 《Hong Lim Green, Singapore》（London Stereoscopic and Phot，c. 1887）为东南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Hong Lim Green, Singapore (London Stereoscopic and Photographi, c. 1887) adds a 纪实照片 sample to the 东南亚 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: 东南亚的人间主题下收有街巷题材的纪实照片作品Hong Lim Green, Singapore（London Stereoscopic and Photographic Company，c. 1887）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: Hong Lim Green, Singapore, made by London Stereoscopic and Photographic Company in c. 1887, is from Southeast
+  Asia, in documentary photograph, on the streets theme. It sits within the human world and the Southeast Asia sequence, to
+  be read beside works of the same region and of other periods; details follow the source page.
+why_here_zh: Hong Lim Green, Singapore（London Stereoscopic and Photographic Company，c. 1887）被收进东南亚序列，看重的是它的纪实照片质地与街巷题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: Hong Lim Green, Singapore was chosen to give the Southeast Asia sequence a documentary photograph work on the
+  streets theme (London Stereoscopic and Photographic Company, c. 1887); it reads well against entries from the same region
+  and from other periods.
 story_routes:
 - city-architecture
 technique_tags:
@@ -103,14 +100,17 @@ related:
 - curated-sea-1860-samurai-with-sword-e86821
 - curated-sea-1890-burmese-paddy-boat-photograph-by-980b33
 - curated-sea-1895-burmese-man-fbe393
-purpose_en: Adds a 纪实照片 sample to the 东南亚 sequence, dated c. 1887, for comparison with related works across periods.
+purpose_en: Adds a documentary photograph work to the Southeast Asia sequence — Hong Lim Green, Singapore (London Stereoscopic
+  and Photographic Company, c. 1887) — for comparison with related entries.
 collection_tier: core
-purpose_zh: 为东南亚图像序列补充一件纪实照片样本，年代著录为c. 1887，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Hong Lim Green, Singapore（London Stereoscopic and Photographic Company，c. 1887）在东南亚序列中占一个纪实照片的位置，便于比较同题材作品的构图与材料。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Hong Lim Green, Singapore](https://photo19c.chenhua.net/photos/1880s/cle-c8ac3fda-ed6b07b3.jpg)

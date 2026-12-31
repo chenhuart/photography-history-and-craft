@@ -81,17 +81,14 @@ note: '一张 1945 年 8 月 10 日的长崎纪实照片：长崎市岩川町，
   看这张照片先找神社的构件：鸟居、石阶与参道两旁的屋舍损毁程度——一座神社的残骸，是长崎废墟里最沉默的证词——信仰的空间也被卷入爆炸。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于东亚图像序列的纪实照片文献《Near Sandō of San'nō Jinja in Iwakawa-machi, Nagasaki City - 10 August 1945 - Ya》，作者或署名为Yamahata
-  Yōsuke，年代著录为1945。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo of Nagasaki on August 10, 1945: Street scene around the San’nō Jinja approach in Iwakawa-cho,
-  Nagasaki City. The record is signed by Yamahata Yōsuke, and the source is quoted from Iwanami Shoten''s "Japanese Photographer
-  23 Yamahata Yōsuke" (July 28, 1998, ISBN 4-00-008363-5). The image is open to the public domain through Wikimedia Commons.
-
-  After the atomic bomb exploded in Nagasaki, Yamahata Yusuke walked into the city the day after the bombing to record the
-  disaster. This set of photos comes from that batch: the shrine approach is the spatial coordinate of Nagasaki’s reli'
-why_here_zh: 《Near Sandō of San'nō Jinja in Iwakawa-machi, Nagas》（Yamahata Yōsuke，1945）为东亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Near Sandō of San'nō Jinja in Iwakawa-machi, Nagasaki City - 10 August (Yamahata Yōsuke, 1945) adds a 纪实照片 sample
-  to the 东亚 sequence for comparison across periods, media and visual conventions.
+description_zh: Near Sandō of San'nō Jinja in Iwakawa-machi, Nagasaki City - 10 August 1945 - Yamahata Yōsuke（Yamahata Yōsuke，1945）——东亚的纪实照片，街巷题材，列在人间主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: Near Sandō of San'nō Jinja in Iwakawa-machi, Nagasaki City - 10 August 1945 - Yamahata Yōsuke (Yamahata Yōsuke,
+  1945) is a documentary photograph work from East Asia on the streets theme, set with the human world works of the sequence.
+  Begin with the overall layout, then move to local detail and surface.
+why_here_zh: 把Near Sandō of San'nō Jinja in Iwakawa-machi, Nagasaki City - 10 August 1945 - Yamahata Yōsuke（Yamahata Yōsuke，1945）放进东亚序列，既补纪实照片样本，也给街巷题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: 'Two things secure Near Sandō of San''nō Jinja in Iwakawa-machi, Nagasaki City - 10 August 1945 - Yamahata Yōsuke
+  (Yamahata Yōsuke, 1945) its place in the East Asia sequence: its documentary photograph medium and its comparability on
+  the streets theme; set with works from elsewhere, photography traditions can be seen in flux.'
 story_routes:
 - faith-visualized
 technique_tags:
@@ -113,14 +110,17 @@ related:
 - aic-articles-of-china-1843
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
-purpose_en: Adds a 纪实照片 sample to the 东亚 sequence, dated 1945, for comparison with related works across periods.
+purpose_en: Within the East Asia sequence, Near Sandō of San'nō Jinja in Iwakawa-machi, Nagasaki City - 10 August 1945 - Yamahata
+  Yōsuke (Yamahata Yōsuke, 1945) provides a documentary photograph point of comparison on the streets theme.
 collection_tier: core
-purpose_zh: 为东亚图像序列补充一件纪实照片样本，年代著录为1945，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 东亚序列的一件纪实照片样本：Near Sandō of San'nō Jinja in Iwakawa-machi, Nagasaki City - 10 August 1945 - Yamahata Yōsuke，1945，可与同地区及跨时段的街巷题材作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Near Sandō of San'nō Jinja in Iwakawa-](https://photo20c.chenhua.net/photos/1940s/auto-70b9fdc1-375dbb7b.png)

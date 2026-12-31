@@ -47,19 +47,13 @@ event_group_topic: 英法海底隧道
 event_group_size: 6
 event_audit_review_status: ai_heuristic
 image_sha256: 1e4b4ad44a17532610e86a4fdfe1e178829d4792e4399d39c6444de614d47fe5
-description_zh: 本页是一件收录于世界图像序列的摄影文献《英法海底隧道 · 影像 3》，作者或署名为Florian Pépellin，年代著录为1994-05-06。它来自Commons，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Historical images related to the Channel Tunnel. Source: Wikimedia Commons. Second theme: Another historical
-  clue from the same day.
-
-  This is a related historical image on the theme of the "Channel Tunnel" on May 6, 1994. The image itself is not directly
-  related to the theme: from the file name, it is inferred that it is a landscape of Antibes, France - recorded signed by
-  Florian Pépellin, sourced from Wikimedia Commons, licensed CC BY-SA 2.5.
-
-  The theme tells about the Channel Tunnel opened in 1994, connecting the UK and northern France; judging from the file name,
-  the place name recorded in th'
-why_here_zh: 《英法海底隧道 · 影像 3》（Florian Pépellin，1994-05-06）为世界序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 英法海底隧道 · 影像 3 (Florian Pépellin, 1994-05-06) adds a 摄影 sample to the 世界 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: 英法海底隧道 · 影像 3（Florian Pépellin，1994-05-06）是世界的一件摄影作品，题材属事件，归在历史主题之下。看的时候可留意它怎样安排画面主体、如何处理摄影的表面与层次；题名、作者与年代均依来源页著录。
+description_en: 英法海底隧道 · 影像 3 (Florian Pépellin, 1994-05-06) is a photography work from around the world, belonging to the
+  events theme under history. Look first at how the subject is arranged and how the surface of the photography is handled;
+  title, maker and date follow the source record.
+why_here_zh: 在世界的事件题材条目之间，英法海底隧道 · 影像 3（Florian Pépellin，1994-05-06）以摄影的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: 'Adding 英法海底隧道 · 影像 3 (Florian Pépellin, 1994-05-06) to the worldwide sequence has to do with photography and
+  events: it gives this thread one more comparable work and gives transregional comparison a foothold.'
 story_routes:
 - pilgrimage-trade-court
 technique_tags:
@@ -81,7 +75,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 摄影 sample to the 世界 sequence, dated 1994-05-06, for comparison with related works across periods.
+purpose_en: Adds Florian Pépellin's 英法海底隧道 · 影像 3 (1994-05-06) to the worldwide sequence as a further photography sample to
+  read alongside related works.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 20century
@@ -92,10 +87,12 @@ image_bytes: 362407
 image_original_sha256: d4a9266daf038910064665614df318ea3fd0318b6ac4f71ffd75659bec1afd9c
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为世界图像序列补充一件摄影样本，年代著录为1994-05-06，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 世界序列的一件摄影样本：英法海底隧道 · 影像 3，1994-05-06，可与同地区及跨时段的事件题材作品对照。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 与「英法海底隧道」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。

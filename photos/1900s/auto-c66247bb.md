@@ -78,18 +78,15 @@ note: '一张约 1900 年的纪实照片：伊普斯维奇（Ipswich）附近的
   源站著录交代了作物背景：谷类高粱（grain sorghum，又名 milo）是类似玉米的草本植物，主要用作牲畜饲料。昆士兰的粮食作物收割影像是农业史的基层记录：收割方式、人力与畜力的配比，都是研究农业史的实证材料。看这张照片先注意收割的工具与动作，再找田地里作物的排布——高粱收割的场景在今天的农业影像里已难再见。高粱收割是昆士兰谷物的基层记录：镰刀、捆扎与堆垛，每一步都是人力密集的作业。这类照片在农业史研究里常与气象记录配合使用，重建作物的年景。谷物收割的影像在农业史里常与气象记录配合使用：收割的早晚与作物的长势对应着当年的雨水。这张照片里的高粱与工具，为重建世纪之交昆士兰的农业年景提供了物证。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《StateLibQld 1 252421 Harvesting a sorghum crop near Ipswich ca. 1900》，作者或署名为State Library
-  of Queensland，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photograph circa 1900 of a sorghum crop harvesting near Ipswich. Record from the John Oxley
-  Library, State Library of Queensland, public domain via Wikimedia Commons, accession number StateLibQld 1 252421.
-
-  The source station records explain the background of the crop: grain sorghum (also known as milo) is a herb similar to corn
-  and is mainly used as livestock feed. Images of grain crop harvests in Queensland are grassroots records of agricultural
-  history: harvesting methods and the ratio of human and animal power are all empirical materials for studying agricultural
-  history. When'
-why_here_zh: 《StateLibQld 1 252421 Harvesting a sorghum crop nea》（State Library of Queensland，1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: StateLibQld 1 252421 Harvesting a sorghum crop near Ipswich ca. 1900 (State Library of Queensland, 1900) adds
-  a 纪实照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: StateLibQld 1 252421 Harvesting a sorghum crop near Ipswich ca. 1900（State Library of Queensland，1900）出自State
+  Library of Queensland之手，跨地域，纪实照片。它属于劳作题材，归在人间主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: 'StateLibQld 1 252421 Harvesting a sorghum crop near Ipswich ca. 1900 (State Library of Queensland, 1900)
+  sits under the human world: transregional, documentary photograph, labour theme. It can be set against works on the labour
+  theme from other periods to see how a different documentary photograph treats the same subject.'
+why_here_zh: 在跨地域的劳作题材条目之间，StateLibQld 1 252421 Harvesting a sorghum crop near Ipswich ca. 1900（State Library of Queensland，1900）以纪实照片的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: Placed in the transregional sequence, StateLibQld 1 252421 Harvesting a sorghum crop near Ipswich ca. 1900 (State
+  Library of Queensland, 1900) adds a documentary photograph sample and a reference point for the labour theme; read with
+  works from the same region and beyond, the thread becomes fuller.
 story_routes:
 - gold-screen-decoration
 technique_tags:
@@ -111,14 +108,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: StateLibQld 1 252421 Harvesting a sorghum crop near Ipswich ca. 1900 (State Library of Queensland, 1900) takes
+  a documentary photograph spot in the transregional sequence, linking works of the same region across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 1900的跨地域纪实照片参照：StateLibQld 1 252421 Harvesting a sorghum crop near Ipswich ca. 1900，可与相邻时段的作品并置阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![StateLibQld 1 252421 Harvesting a sorg](https://photo20c.chenhua.net/photos/1900s/auto-c66247bb-45579358.jpg)

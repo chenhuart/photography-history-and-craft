@@ -88,18 +88,14 @@ note: '一张约 1900 年的纪实照片：巴黎查理五街（rue Charles V）
   看这张照片先找楼梯的曲线与铁艺栏杆，再读著录里那句「仅存的美好」——阿特杰拍的不是建筑的美，是时间经过建筑的痕迹。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Eugène Atget, Staircase, Hôtel de Brinvilliers, rue Charles V - Getty Museum》，作者或署名为Eugène
-  Atget，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photograph of the staircase of the Hôtel de Brinvilliers, rue Charles V, Paris, circa 1900,
-  by Eugène Atget, now in the Getty Museum, in the public domain via Wikimedia Commons. Source description: This elegant staircase
-  winds down into the foyer of a house built in 1630; by the time Atje photographed, the neglected building was obviously
-  in dilapidation - the stucco and stonework were badly stained, the tiles were worn and dirty, and the ornate wrought iron
-  railings were the only remaining beauty.
-
-  Atgeter (1857-1927) was the founder of images of the old city of Paris: he began s'
-why_here_zh: 《Eugène Atget, Staircase, Hôtel de Brinvilliers, ru》（Eugène Atget，1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Eugène Atget, Staircase, Hôtel de Brinvilliers, rue Charles V - Getty  (Eugène Atget, 1900) adds a 纪实照片 sample
-  to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: Eugène Atget, Staircase, Hôtel de Brinvilliers, rue Charles V - Getty Museum（Eugène Atget，1900）以纪实照片完成，属于跨地域的街巷题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: Eugène Atget, Staircase, Hôtel de Brinvilliers, rue Charles V - Getty Museum (Eugène Atget, 1900) comes from
+  a transregional context and is made in documentary photograph. It belongs to the streets theme under the human world; read
+  with other entries for differences in composition, light and material.
+why_here_zh: 跨地域序列收下Eugène Atget, Staircase, Hôtel de Brinvilliers, rue Charles V - Getty Museum（Eugène Atget，1900），看的是它以纪实照片处理街巷题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: Placed in the transregional sequence, Eugène Atget, Staircase, Hôtel de Brinvilliers, rue Charles V - Getty Museum
+  (Eugène Atget, 1900) adds a documentary photograph sample and a reference point for the streets theme; read with works from
+  the same region and beyond, the thread becomes fuller.
 story_routes:
 - garden-still-life-seasons
 technique_tags:
@@ -121,14 +117,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Within the transregional sequence, Eugène Atget, Staircase, Hôtel de Brinvilliers, rue Charles V - Getty Museum
+  (Eugène Atget, 1900) provides a documentary photograph point of comparison on the streets theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Eugène Atget, Staircase, Hôtel de Brinvilliers, rue Charles V - Getty Museum（Eugène Atget，1900）放进跨地域摄影的街巷线索，与同序列的纪实照片作品互相参看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Eugène Atget, Staircase, Hôtel de Brin](https://photo20c.chenhua.net/photos/1900s/auto-9565ffef-e126c7ac.jpg)

@@ -83,17 +83,14 @@ note: '一张 1903 年的黑白纪实照片：莱特兄弟「飞行者号」（W
   看这张照片先找两个人：一个俯卧操纵、一个奔跑平衡——第一次飞行不是坐在机器里，而是人用身体去配平它。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《First flight3》，作者或署名为John T. Daniels，年代著录为1903。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1903 black-and-white documentary photo of the first successful flight of the Wright Brothers'' Wright Flyer
-  over Kitty Hawk, attributed to John T. Daniels, public domain. The source station account gives the full figures of the
-  flight: At 10:35 a.m. on December 17, 1903, the machine flew 120 feet (36.6 meters) in 12 seconds; Orville Wright was prone
-  on the lower wing, operating the wing-tilt mechanism, and Wilbur Wright ran beside him to maintain balance.
-
-  It was the first powered, sustained, controlled flight in human history - a distance of 120 feet, which later became the
-  starting unit of a'
-why_here_zh: 《First flight3》（John T. Daniels，1903）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: First flight3 (John T. Daniels, 1903) adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods, media
-  and visual conventions.
+description_zh: First flight3（John T. Daniels，1903）出自John T. Daniels之手，跨地域，纪实照片。它属于街巷题材，归在人间主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: First flight3 (John T. Daniels, 1903) comes from a transregional context and is made in documentary photograph.
+  It belongs to the streets theme under the human world; read with other entries for differences in composition, light and
+  material.
+why_here_zh: 给跨地域序列添上First flight3（John T. Daniels，1903），理由与纪实照片和街巷有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: John T. Daniels's First flight3 (1903) appears in the transregional sequence for the texture of its documentary
+  photograph and its handling of the streets theme; placed with works from other periods, lines of continuity and break become
+  clearer.
 story_routes:
 - who-paints-anonymous-women
 technique_tags:
@@ -115,14 +112,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1903, for comparison with related works across periods.
+purpose_en: First flight3 (John T. Daniels, 1903) enters the transregional sequence as a documentary photograph specimen for
+  comparison across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1903，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为跨地域序列添一件纪实照片：First flight3，John T. Daniels，1903——可与跨年代条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![First flight3](https://photo20c.chenhua.net/photos/1900s/auto-4e7fa37a-e81bc93b.jpg)

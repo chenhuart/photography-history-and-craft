@@ -83,17 +83,14 @@ note: '一张约 1912 年的照片：开罗、耶路撒冷与大马士革旅行�
   来源为 Internet Archive 图书扫描影像，公有领域。看这张照片先注意扫描图像的版本特征：图书数字化后的插图带有原书的制版痕迹与纸张底色——数字保存没有消除介质，只是换了一种存在方式；注意扫描的边角与页码，那是纸本书的物理痕迹在数字空间的残留。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于西亚·北非图像序列的纪实照片文献《Cairo, Jerusalem, and Damascus- (1912)》，作者或署名为Internet Archive Book Images，年代著录为1912。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph circa 1912: a frame from a travel guide to Cairo, Jerusalem and Damascus. Attribution of record
-  Internet Archive Book Images (book scan), text by D. S. Margoliouth, illustrations by W. S. S. Tyrwhitt, published by Dodd,
-  Mead, New York, 1912, public domain.
-
-  This illustrated book is one of the representative works of "Oriental themes" in the Western publishing industry at the
-  turn of the century: the author based on the textual research of Oriental scholars and the observations of travelers, combined
-  with Tyrwhitt''s illustrations, to export knowledge of Egypt and the Levant to the p'
-why_here_zh: 《Cairo, Jerusalem, and Damascus- (1912)》（Internet Archive Book Images，1912）为西亚·北非序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Cairo, Jerusalem, and Damascus- (1912) (Internet Archive Book Images, 1912) adds a 纪实照片 sample to the 西亚·北非 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Cairo, Jerusalem, and Damascus- (1912)（Internet Archive Book Images，1912）为西亚·北非的纪实照片作品，题材属街巷，与同序列的人间主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: The West Asia and North Africa work Cairo, Jerusalem, and Damascus- (1912) (Internet Archive Book Images,
+  1912) is made in documentary photograph. Note the arrangement of the subject, the setting behind it, and the grain and marks
+  particular to the documentary photograph.
+why_here_zh: 西亚·北非序列用Cairo, Jerusalem, and Damascus- (1912)（Internet Archive Book Images，1912）来代表纪实照片在街巷题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: The West Asia and North Africa sequence keeps Cairo, Jerusalem, and Damascus- (1912) (Internet Archive Book Images,
+  1912) for its documentary photograph handling of the streets theme; set beside neighbouring periods in the same sequence,
+  both change and continuity come into view.
 story_routes:
 - myth-epic-fable
 technique_tags:
@@ -115,14 +112,17 @@ related:
 - aic-ibsamboul-colosse-medial-enfoui-du-speos-d-1849
 - aic-karnak-propylone-du-temple-de-khons-thebes-1849
 - aic-le-sphynx-vu-de-face-egypte-moyenne-plate-1849
-purpose_en: Adds a 纪实照片 sample to the 西亚·北非 sequence, dated 1912, for comparison with related works across periods.
+purpose_en: Cairo, Jerusalem, and Damascus- (1912) (Internet Archive Book Images, 1912) takes a documentary photograph spot
+  in the West Asia and North Africa sequence, linking works of the same region across periods.
 collection_tier: core
-purpose_zh: 为西亚·北非图像序列补充一件纪实照片样本，年代著录为1912，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为西亚·北非序列添一件纪实照片：Cairo, Jerusalem, and Damascus- (1912)，Internet Archive Book Images，1912——可与跨年代条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Cairo, Jerusalem, and Damascus- (1912)](https://photo20c.chenhua.net/photos/1910s/auto-e1cb536d-39739e9e.jpg)

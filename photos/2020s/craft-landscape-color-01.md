@@ -71,17 +71,16 @@ note: '一张 2020 年 6 月 22 日清晨 5 时 57 分拍摄的照片：老挝�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 48847628207cb0722f11a7a816e9c933a62e9977542789a74e6030e580b4c3c9
-description_zh: 本页是一件收录于东亚图像序列的彩色照片文献《琅勃拉邦喀斯特日出》，作者或署名为Basile Morin，年代著录为2020-06-22 05:57:38。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo taken at 5:57 a.m. on June 22, 2020: sunrise in the karst mountains at the top of Namsingwang, Vang
-  Vieng, Laos, photo by Basile Morin, licensed under CC BY-SA 4.0; the source site title fully describes the location and
-  theme.
-
-  The reading of the original note is "color is waiting to come out": the morning fog, colorful clouds and mountain layers,
-  the most colorful scenery is often only half an hour after sunrise. The key to the color of the scenery lies in the light
-  period: the low color temperature of sunrise and sunset warms the sky, and the fog and temperature of the karst landform'
-why_here_zh: 《琅勃拉邦喀斯特日出》（Basile Morin，2020-06-22 05:57:38）为东亚序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Karst mountains colorful clouds and mist at sunrise from the top of Mo (Basile Morin, 2020-06-22 05:57:38) adds
-  a 彩色照片 sample to the 东亚 sequence for comparison across periods, media and visual conventions.
+description_zh: Karst mountains colorful clouds and mist at sunrise from the top of Mount Nam Xay Vang Vieng Laos.jpg由Basile
+  Morin作于2020-06-22 05:57:38，东亚，彩色照片，风景题材。它被放进技艺主题与东亚序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: A colour photograph work from East Asia, Karst mountains colorful clouds and mist at sunrise from the top
+  of Mount Nam Xay Vang Vieng Laos.jpg (Basile Morin, 2020-06-22 05:57:38) presents the landscape theme under craft. Find
+  where the eye settles first, then see how the colour photograph surface changes the pace of looking.
+why_here_zh: Karst mountains colorful clouds and mist at sunrise from the top of Mount Nam Xay Vang Vieng Laos.jpg（Basile
+  Morin，2020-06-22 05:57:38）被收进东亚序列，看重的是它的彩色照片质地与风景题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: 'Two things secure Karst mountains colorful clouds and mist at sunrise from the top of Mount Nam Xay Vang Vieng
+  Laos.jpg (Basile Morin, 2020-06-22 05:57:38) its place in the East Asia sequence: its colour photograph medium and its comparability
+  on the landscape theme; set with works from elsewhere, photography traditions can be seen in flux.'
 story_routes:
 - city-streets
 technique_tags:
@@ -103,7 +102,9 @@ related:
 - aic-articles-of-china-1843
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
-purpose_en: Adds a 彩色照片 sample to the 东亚 sequence, dated 2020-06-22 05:57:38, for comparison with related works across periods.
+purpose_en: Karst mountains colorful clouds and mist at sunrise from the top of Mount Nam Xay Vang Vieng Laos.jpg (Basile
+  Morin, 2020-06-22 05:57:38) takes a colour photograph spot in the East Asia sequence, linking works of the same region across
+  periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -114,10 +115,13 @@ image_bytes: 331674
 image_original_sha256: cbadbdb6233ad12c1cb83b40a6c1e9f422f579fc1a5a9063f9b97480ec907841
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为东亚图像序列补充一件彩色照片样本，年代著录为2020-06-22 05:57:38，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Karst mountains colorful clouds and mist at sunrise from the top of Mount Nam Xay Vang Vieng Laos.jpg（Basile
+  Morin，2020-06-22 05:57:38）补入东亚序列，用来观察彩色照片在同一地区不同年代的变化。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

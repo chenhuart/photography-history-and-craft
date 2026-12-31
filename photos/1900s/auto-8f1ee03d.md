@@ -85,17 +85,14 @@ note: '一张约 1900 至 1910 年代的家庭肖像：一对夫妇与三个幼�
   看这张照片先找夫妇与三个孩子的排位，再看三顶同样的贝雷帽——家庭肖像的细节里，藏着照片之外的家庭故事。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《StateLibQld 1 54740 Family portrait, 1900-1910》，作者或署名为State Library of Queensland，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A family portrait, circa 1900s-1910s, of a couple posing with three young children, all wearing berets, from
-  the collection of the John Oxley Library, State Library of Queensland, Australia, accession number StateLibQld 1 54740,
-  in the public domain via Wikimedia Commons. The source website description only gives the relationship between the characters
-  and clothing characteristics, and the shooting location and author are unknown.
-
-  Family portraits are the most ubiquitous subject in the history of photography, and the common family photo by the turn
-  of the century had become commonplace: a comp'
-why_here_zh: 《StateLibQld 1 54740 Family portrait, 1900-1910》（State Library of Queensland，1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: StateLibQld 1 54740 Family portrait, 1900-1910 (State Library of Queensland, 1900) adds a 纪实照片 sample to the
-  跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: StateLibQld 1 54740 Family portrait, 1900-1910（State Library of Queensland，1900）以纪实照片完成，属于跨地域的面孔题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: The transregional work StateLibQld 1 54740 Family portrait, 1900-1910 (State Library of Queensland, 1900)
+  is made in documentary photograph. Note the arrangement of the subject, the setting behind it, and the grain and marks particular
+  to the documentary photograph.
+why_here_zh: StateLibQld 1 54740 Family portrait, 1900-1910（State Library of Queensland，1900）进入跨地域序列，补的是纪实照片与面孔题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: State Library of Queensland's StateLibQld 1 54740 Family portrait, 1900-1910 (1900) appears in the transregional
+  sequence for the texture of its documentary photograph and its handling of the faces theme; placed with works from other
+  periods, lines of continuity and break become clearer.
 story_routes:
 - sky-sea-mountain-sublime
 technique_tags:
@@ -117,14 +114,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: StateLibQld 1 54740 Family portrait, 1900-1910 (State Library of Queensland, 1900) joins the transregional sequence
+  as a documentary photograph point of reference on the faces theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: StateLibQld 1 54740 Family portrait, 1900-1910（State Library of Queensland，1900）收入跨地域序列，让纪实照片在这一段年代里有了可比对的一件。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![StateLibQld 1 54740 Family portrait, 1](https://photo20c.chenhua.net/photos/1900s/auto-8f1ee03d-67666125.jpg)

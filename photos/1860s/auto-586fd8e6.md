@@ -83,18 +83,16 @@ note: '一帧 1867 年出版的非洲南岸海图影像：从桌湾（今开普�
   补充：画面为桌湾到厄加勒斯角的海图，海岸线与水深标注构成主体；观看时先找海岸线走向，再看等深线的分布。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于撒哈拉以南非洲图像序列的纪实照片文献《Admiralty Chart No 2082 Africa south coast Table Bay to Cape Agulhas, Published
-  》，作者或署名为United Kingdom Hydrographic Office，年代著录为1867。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An image of a chart of the southern coast of Africa published in 1867: from Table Bay (now Cape Town) to
-  Cape Agulhas, the area around the Cape of Good Hope. Record attributed to the United Kingdom Hydrographic Office, available
-  via Wikimedia Commons, and in the public domain.
-
-  The main body of the picture is a printed nautical chart rather than a real scene: the source description states that it
-  covers Table Bay to Cape Agulhas, including Cape Town and the Cape of Good Hope. It is compiled from survey data by Deyman
-  in 1853, Skade in 1860, and Ackdeacon in 1869. The water depth marks of three'
-why_here_zh: 《Admiralty Chart No 2082 Africa south coast Table B》（United Kingdom Hydrographic ，1867）为撒哈拉以南非洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Admiralty Chart No 2082 Africa south coast Table Bay to Cape Agulhas,  (United Kingdom Hydrographic Office, 1867)
-  adds a 纪实照片 sample to the 撒哈拉以南非洲 sequence for comparison across periods, media and visual conventions.
+description_zh: 撒哈拉以南非洲的风景题材作品Admiralty Chart No 2082 Africa south coast Table Bay to Cape Agulhas, Published 1867（United
+  Kingdom Hydrographic Office，1867）以纪实照片完成。读这张图时不妨留意主体的安排、背景的衬托，以及纪实照片特有的质感与痕迹。
+description_en: Admiralty Chart No 2082 Africa south coast Table Bay to Cape Agulhas, Published 1867 (United Kingdom Hydrographic
+  Office, 1867) — documentary photograph from sub-Saharan Africa, landscape theme, listed under the cosmos. Composition, light
+  and material can all serve as entry points for comparison with other works in the sequence.
+why_here_zh: 撒哈拉以南非洲序列收下Admiralty Chart No 2082 Africa south coast Table Bay to Cape Agulhas, Published 1867（United Kingdom
+  Hydrographic Office，1867），看的是它以纪实照片处理风景题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: 'Two things secure Admiralty Chart No 2082 Africa south coast Table Bay to Cape Agulhas, Published 1867 (United
+  Kingdom Hydrographic Office, 1867) its place in the sub-Saharan Africa sequence: its documentary photograph medium and its
+  comparability on the landscape theme; set with works from elsewhere, photography traditions can be seen in flux.'
 story_routes:
 - workshop-workshop-collector
 technique_tags:
@@ -116,14 +114,19 @@ related:
 - curated-ssa-1846-augustus-washington-john-brown-g-954014
 - curated-ssa-1846-john-brown-by-augustus-washingto-63a088
 - curated-ssa-1846-john-brown-by-augustus-washingto-9a3e14
-purpose_en: Adds a 纪实照片 sample to the 撒哈拉以南非洲 sequence, dated 1867, for comparison with related works across periods.
+purpose_en: Admiralty Chart No 2082 Africa south coast Table Bay to Cape Agulhas, Published 1867 (United Kingdom Hydrographic
+  Office, 1867) fills a documentary photograph place in the sub-Saharan Africa sequence, allowing comparison of composition
+  and materials.
 collection_tier: core
-purpose_zh: 为撒哈拉以南非洲图像序列补充一件纪实照片样本，年代著录为1867，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Admiralty Chart No 2082 Africa south coast Table Bay to Cape Agulhas, Published 1867为撒哈拉以南非洲序列的纪实照片注脚：United
+  Kingdom Hydrographic Office，1867，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Admiralty Chart No 2082 Africa south c](https://photo19c.chenhua.net/photos/1860s/auto-586fd8e6-a54ca8b5.jpg)

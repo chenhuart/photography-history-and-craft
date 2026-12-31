@@ -72,15 +72,19 @@ note: '一张 2008 年 10 月 30 日由 ML5 拍摄的佳能 EOS 100 SLR 相机�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 684a5df8aeb08e0b232e8f7caf51a82a9eb683b611c580e532af625255f8b82b
-description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《相机顶部的控制轮盘》，作者或署名为ML5 at English Wikipedia，年代著录为30 October 2008 (original upload date)。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo of the Canon EOS 100 SLR camera top control wheel taken by ML5 on October 30, 2008: Record from English
-  Wikipedia, source Wikimedia Commons, public domain. The screen shows the control wheel on the top left of the camera: five-speed
-  fully automatic mode (compare with the pictogram icon) and Av, Tv, P, M and depth of field preview - the three corners of
-  the exposure triangle are arranged in a circle on the top of the camera: shutter, aperture, and exposure compensation each
-  occupy a position. Every time the wheel moves one frame, the other two corners follow; in fully automatic mode, th'
-why_here_zh: 《相机顶部的控制轮盘》（ML5 at English Wikipedia，30 October 2008 (original upload date)）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Canon EOS 100 SLR camera top left control wheel, with 5 fully automati (ML5 at English Wikipedia, 30 October
-  2008 (original upload date)) adds a 彩色照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: Canon EOS 100 SLR camera top left control wheel, with 5 fully automatic modes for standard situations (cf.
+  pictograms), and Av - Tv - P - M - Depth of Field.jpg（ML5 at English Wikipedia，30 October 2008 (original upload date)）出自ML5
+  at English Wikipedia之手，跨地域，彩色照片。它属于技艺题材，归在技艺主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: Under craft comes the colour photograph work Canon EOS 100 SLR camera top left control wheel, with 5 fully
+  automatic modes for standard situations (cf. pictograms), and Av - Tv - P - M - Depth of Field.jpg (ML5 at English Wikipedia,
+  30 October 2008 (original upload date)) from a transregional context, on the 技艺 theme. Watch how the eye is led, how light
+  and dark are spread, and how the surface of the material reads.
+why_here_zh: 在跨地域序列中，Canon EOS 100 SLR camera top left control wheel, with 5 fully automatic modes for standard situations
+  (cf. pictograms), and Av - Tv - P - M - Depth of Field.jpg（ML5 at English Wikipedia，30 October 2008 (original upload date)）被当作彩色照片与技艺题材的样本使用；同地区与跨地域条目都可与它对照，摄影传统在不同年代的变化由此显形。
+why_here_en: Canon EOS 100 SLR camera top left control wheel, with 5 fully automatic modes for standard situations (cf. pictograms),
+  and Av - Tv - P - M - Depth of Field.jpg was chosen to give the transregional sequence a colour photograph work on the 技艺
+  theme (ML5 at English Wikipedia, 30 October 2008 (original upload date)); it reads well against entries from the same region
+  and from other periods.
 story_routes:
 - rock-to-canvas
 technique_tags:
@@ -102,8 +106,9 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 30 October 2008 (original upload date), for comparison with related
-  works across periods.
+purpose_en: Within the transregional sequence, Canon EOS 100 SLR camera top left control wheel, with 5 fully automatic modes
+  for standard situations (cf. pictograms), and Av - Tv - P - M - Depth of Field.jpg (ML5 at English Wikipedia, 30 October
+  2008 (original upload date)) provides a colour photograph point of comparison on the 技艺 theme.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -114,10 +119,13 @@ image_bytes: 316069
 image_original_sha256: 20195823cd3035f92d9282be396631de1dc47da7a2f3b080497fb163a0764b5b
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为30 October 2008 (original upload date)，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Canon EOS 100 SLR camera top left control wheel, with 5 fully automatic modes for standard situations (cf. pictograms),
+  and Av - Tv - P - M - Depth of Field.jpg（ML5 at English Wikipedia，30 October 2008 (original upload date)）放进跨地域摄影的技艺线索，与同序列的彩色照片作品互相参看。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![相机顶部的控制轮盘](https://upload.wikimedia.org/wikipedia/commons/6/6b/Canon_EOS_100_SLR_camera_top_left_control_wheel%2C_with_5_fully_automatic_modes_for_standard_situations_%28cf._pictograms%29%2C_and_Av_-_Tv_-_P_-_M_-_Depth_of_Field.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)

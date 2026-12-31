@@ -46,18 +46,13 @@ event_group_topic: 英法海底隧道
 event_group_size: 6
 event_audit_review_status: ai_heuristic
 image_sha256: f09db8e28a0f016608742fb0f1dbb6ee6923dbf6a30a34b2657e7b0a4b0cab11
-description_zh: 本页是一件收录于世界图像序列的摄影文献《英法海底隧道 · 影像 1》，作者或署名为作者不详（源站未著录），年代著录为1994-05-06。它来自Commons，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Historical images related to the Channel Tunnel. Source: Wikimedia Commons. Second theme: Another historical
-  clue from the same day.
-
-  This is a historical image related to the theme of "Channel Tunnel" on May 6, 1994. The image itself predates the theme
-  by a hundred years: from the file name, it is inferred that it is a 19th-century "Channel Tunnel Coach Service" plan - the
-  author of the record is unknown (the source site is not recorded), the source is Wikimedia Commons, public domain.
-
-  The topic is about the Channel Tunnel, opened in 1994: 50.5 kilometers long, connecting Folkestone and Coquel'
-why_here_zh: 《英法海底隧道 · 影像 1》（作者不详（源站未著录），1994-05-06）为世界序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 英法海底隧道 · 影像 1 (作者不详（源站未著录）, 1994-05-06) adds a 摄影 sample to the 世界 sequence for comparison across periods, media
-  and visual conventions.
+description_zh: 英法海底隧道 · 影像 1（佚名，1994-05-06）收在历史主题之下，世界，摄影，事件题材。它可与同地区及跨年代的事件题材作品对照，看同一种题材怎样被不同的摄影处理。
+description_en: 英法海底隧道 · 影像 1 (an unknown maker, 1994-05-06) — photography from around the world, events theme, listed under
+  history. Composition, light and material can all serve as entry points for comparison with other works in the sequence.
+why_here_zh: 在世界的事件题材条目之间，英法海底隧道 · 影像 1（佚名，1994-05-06）以摄影的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。与跨地域的条目并置时，年代与媒介造成的差异更清楚。
+why_here_en: In the worldwide sequence, 英法海底隧道 · 影像 1 (an unknown maker, 1994-05-06) is used as a photography sample of the
+  events theme; entries from the same region and from elsewhere can be set against it, making shifts in photography tradition
+  visible.
 story_routes:
 - cave-tomb-temple
 technique_tags:
@@ -79,7 +74,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 摄影 sample to the 世界 sequence, dated 1994-05-06, for comparison with related works across periods.
+purpose_en: 英法海底隧道 · 影像 1 (an unknown maker, 1994-05-06) is added to the worldwide sequence for its photography treatment
+  of the events theme.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 20century
@@ -90,10 +86,12 @@ image_bytes: 349274
 image_original_sha256: 1320b8daeb157c28cbcc656f6bd164502ec96ab540b15d90bd65aa487997b778
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为世界图像序列补充一件摄影样本，年代著录为1994-05-06，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以英法海底隧道 · 影像 1为世界序列的摄影注脚：佚名，1994-05-06，可与同地区及跨地域条目并读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 与「英法海底隧道」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。

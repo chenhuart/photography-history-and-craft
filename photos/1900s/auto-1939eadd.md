@@ -80,17 +80,14 @@ note: '一张约 1900 年的纪实照片：清晨的福尔里弗码头车站（F
   看这张照片先找铁轨延伸进码头的细节，再看车站站房与汽船的位置关系——一种已经消失的通勤方式，凝固在这一帧里。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Boat Train at Fall River Wharf station》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo circa 1900: Fall River Wharf station in the early morning, as the northbound Boat Train
-  is about to depart for Boston. Documented by the undocumented photographer, released via Wikimedia Commons, and in the public
-  domain.
-
-  The source station records explain its origin: This photo is included in a set of about fifty Fall River Line steamship
-  albums, with accompanying text published in 1900. The entire set of images records the route''s voyage and terminus on the
-  East River, Long Island Sound, and Negbarnet Sound. "Ship train" is a connection design between railways and night f'
-why_here_zh: 《Boat Train at Fall River Wharf station》（作者不详（源站未著录），1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Boat Train at Fall River Wharf station (作者不详（源站未著录）, 1900) adds a 纪实照片 sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: 佚名的Boat Train at Fall River Wharf station（1900）以纪实照片呈现街巷题材，属于跨地域的人间一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: Boat Train at Fall River Wharf station (an unknown maker, 1900) is a documentary photograph work from a transregional
+  context, belonging to the streets theme under the human world. Look first at how the subject is arranged and how the surface
+  of the documentary photograph is handled; title, maker and date follow the source record.
+why_here_zh: 给跨地域序列添上Boat Train at Fall River Wharf station（佚名，1900），理由与纪实照片和街巷有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: Placed in the transregional sequence, Boat Train at Fall River Wharf station (an unknown maker, 1900) adds a
+  documentary photograph sample and a reference point for the streets theme; read with works from the same region and beyond,
+  the thread becomes fuller.
 story_routes:
 - rock-to-canvas
 technique_tags:
@@ -112,14 +109,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: 'A documentary photograph entry for the transregional sequence: Boat Train at Fall River Wharf station (an unknown
+  maker, 1900), set beside works of the same region and period.'
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 佚名的Boat Train at Fall River Wharf station（1900）为跨地域序列补上一件纪实照片，可与同代及后世的同类作品对看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Boat Train at Fall River Wharf station](https://photo20c.chenhua.net/photos/1900s/auto-1939eadd-940c69b9.jpg)

@@ -82,17 +82,14 @@ note: '一张 1930 年代的施工纪实照片：胡佛水坝（当时称 Boulde
   看这张照片先找分块的面板纹理——施工缝的几何；一张照片里的细节，是混凝土时代巨构的微观史，也是工程师的日记。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Boulder Dam, detail of panel construction in overflow weir of Nevada spillway - 》，作者或署名为作者不详（源站未著录），年代著录为1930s。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary construction photo from the 1930s: detail of panel construction in overflow weir of the Nevada
-  Spillway at Hoover Dam (then known as Boulder Dam). Image from the U.S. National Archives (NARA 293899), volume two in a
-  series documenting dam construction. Unattributed record, released via Wikimedia Commons, public domain.
-
-  The main body of the picture is the details of the dam construction: the panels, formwork and concrete surface cast in blocks
-  form a scene; the close-up perspective illustrates the engineering record nature of the photo - panel construction is a
-  technical detail of'
-why_here_zh: 《Boulder Dam, detail of panel construction in overf》（作者不详（源站未著录），1930s）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Boulder Dam, detail of panel construction in overflow weir of Nevada s (作者不详（源站未著录）, 1930s) adds a 纪实照片 sample
-  to the 北美 sequence for comparison across periods, media and visual conventions.
+description_zh: Boulder Dam, detail of panel construction in overflow weir of Nevada spillway - NARA - 293899（佚名，1930s）收在人间主题之下，北美，纪实照片，劳作题材。它可与同地区及跨年代的劳作题材作品对照，看同一种题材怎样被不同的纪实照片处理。
+description_en: Under the human world comes the documentary photograph work Boulder Dam, detail of panel construction in overflow
+  weir of Nevada spillway - NARA - 293899 (an unknown maker, 1930s) from North America, on the labour theme. Watch how the
+  eye is led, how light and dark are spread, and how the surface of the material reads.
+why_here_zh: 把Boulder Dam, detail of panel construction in overflow weir of Nevada spillway - NARA - 293899（佚名，1930s）放进北美序列，既补纪实照片样本，也给劳作题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: Placed in the North America sequence, Boulder Dam, detail of panel construction in overflow weir of Nevada spillway
+  - NARA - 293899 (an unknown maker, 1930s) adds a documentary photograph sample and a reference point for the labour theme;
+  read with works from the same region and beyond, the thread becomes fuller.
 story_routes:
 - faith-visualized
 technique_tags:
@@ -114,14 +111,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1930s, for comparison with related works across periods.
+purpose_en: Within the North America sequence, Boulder Dam, detail of panel construction in overflow weir of Nevada spillway
+  - NARA - 293899 (an unknown maker, 1930s) provides a documentary photograph point of comparison on the labour theme.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1930s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为北美序列添一件纪实照片：Boulder Dam, detail of panel construction in overflow weir of Nevada spillway - NARA - 293899，佚名，1930s——可与跨年代条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Boulder Dam, detail of panel construction in overflow weir of Nevada spillway - NARA - 293899](https://photo20c.chenhua.net/photos/1930s/auto-e9f07e3b-242edaa3.jpg)

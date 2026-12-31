@@ -73,16 +73,14 @@ note: '一张 2013 年 8 月 14 日深夜 23 时 15 分拍摄的星轨照片：�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 51bb557b59d0df082bc7f0fa31bab25af1af09ebc0ce012b3635b447cc46fe25
-description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《马尔索星轨》，作者或署名为Thomas Bresson，年代著录为2013-08-14 23:15:05。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A star trail photo taken at 23:15 in the middle of the night on August 14, 2013: a long exposure of star
-  trails in Malsaucy, France, photographed by Thomas Bresson, licensed under CC BY 3.0; the source station number is "startrails-malsaucy".
-
-  The original note reads as "a three-piece set that is indispensable": a tripod, long exposure, and low sensitivity. The
-  three-piece set for low-light shooting is indispensable. Star trails are an extreme form of dark-light photography - long
-  exposure draws the trajectory of stars into an arc; the center position of the circle determines the exposure durat'
-why_here_zh: 《马尔索星轨》（Thomas Bresson，2013-08-14 23:15:05）为欧洲序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 2013-08-14 23-15-05-startrails-malsaucy.jpg (Thomas Bresson, 2013-08-14 23:15:05) adds a 彩色照片 sample to the 欧洲
-  sequence for comparison across periods, media and visual conventions.
+description_zh: 2013-08-14 23-15-05-startrails-malsaucy.jpg（Thomas Bresson，2013-08-14 23:15:05）为欧洲的彩色照片作品，题材属天地，与同序列的技艺主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: 2013-08-14 23-15-05-startrails-malsaucy.jpg, made by Thomas Bresson in 2013-08-14 23:15:05, is from Europe,
+  in colour photograph, on the cosmos theme. It sits within craft and the Europe sequence, to be read beside works of the
+  same region and of other periods; details follow the source page.
+why_here_zh: 给欧洲序列添上2013-08-14 23-15-05-startrails-malsaucy.jpg（Thomas Bresson，2013-08-14 23:15:05），理由与彩色照片和天地有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: '2013-08-14 23-15-05-startrails-malsaucy.jpg (Thomas Bresson, 2013-08-14 23:15:05) joins the Europe sequence
+  because it pairs colour photograph with the cosmos theme: it can be read against entries from other periods and other regions
+  alike.'
 story_routes:
 - workshop-workshop-collector
 technique_tags:
@@ -104,7 +102,8 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated 2013-08-14 23:15:05, for comparison with related works across periods.
+purpose_en: Adds a colour photograph work to the Europe sequence — 2013-08-14 23-15-05-startrails-malsaucy.jpg (Thomas Bresson,
+  2013-08-14 23:15:05) — for comparison with related entries.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -115,10 +114,12 @@ image_bytes: 235073
 image_original_sha256: ade596d91e3cb0366d90d4d5733396c3c085d373fa830eb8a9c93161cbf8f1f4
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件彩色照片样本，年代著录为2013-08-14 23:15:05，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 作为欧洲的彩色照片例证，2013-08-14 23-15-05-startrails-malsaucy.jpg（2013-08-14 23:15:05）可与本序列技艺主题下的作品并读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

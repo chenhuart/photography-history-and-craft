@@ -74,17 +74,14 @@ note: '一张约 1853 年的照片：无题，馆藏题名「枫丹白露场景�
   看这张照片先找树与光：枫丹白露的看点是光穿过林木的方式——如果摄影师想拍「如画」的森林，他的构图一定借了绘画的力。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Untitled (Scene of Fontainebleau)》，作者或署名为André Giroux，年代著录为c. 1853。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo circa 1853: Untitled, Scene of Fontainebleau. The main subject of the picture is the scenery of the
-  Fontainebleau forest southeast of Paris. Recorded as André Giroux (1801–1879), French photographer, now in the collection
-  of the Cleveland Museum of Art, numbered 1996.9, open under CC0; the source site is not attached.
-
-  Fontainebleau is the seat of the French royal family''s forest and palace. In the mid-19th century, it was already the back
-  garden of artists and Parisian citizens: the Barbizon School painted on the edge of the forest, and photography and painting
-  share the same "modern l'
-why_here_zh: 《Untitled (Scene of Fontainebleau)》（André Giroux，c. 1853）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Untitled (Scene of Fontainebleau) (André Giroux, c. 1853) adds a 纪实照片 sample to the 欧洲 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: 作为欧洲的一件纪实照片，Untitled (Scene of Fontainebleau)（André Giroux，c. 1853）把街巷题材放在人间主题里呈现。看画面时可先找到视线落点，再看纪实照片的材质怎样改变观看的节奏。
+description_en: Untitled (Scene of Fontainebleau) (André Giroux, c. 1853) comes from Europe and is made in documentary photograph.
+  It belongs to the streets theme under the human world; read with other entries for differences in composition, light and
+  material.
+why_here_zh: 欧洲序列收下Untitled (Scene of Fontainebleau)（André Giroux，c. 1853），看的是它以纪实照片处理街巷题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: André Giroux's Untitled (Scene of Fontainebleau) (c. 1853) appears in the Europe sequence for the texture of
+  its documentary photograph and its handling of the streets theme; placed with works from other periods, lines of continuity
+  and break become clearer.
 story_routes:
 - body
 technique_tags:
@@ -106,14 +103,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated c. 1853, for comparison with related works across periods.
+purpose_en: Untitled (Scene of Fontainebleau) (André Giroux, c. 1853) is added to the Europe sequence for its documentary
+  photograph treatment of the streets theme.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为c. 1853，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进欧洲序列的纪实照片：Untitled (Scene of Fontainebleau)（André Giroux，c. 1853），与同一脉络的其他条目互相参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Untitled (Scene of Fontainebleau)](https://photo19c.chenhua.net/photos/1850s/cle-c9473bec-37dfb412.jpg)

@@ -80,17 +80,12 @@ note: '一帧 1998 年 12 月 6 日的航天影像：以黑暗太空为背景，
   补充：画面中舱体在黑暗太空里显出亮部，对接口与舷窗轮廓分明；帧编号 STS088-719-059，出自 NASA 档案影像。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《Zarya from STS-88》，作者或署名为NASA，年代著录为1998-12-06。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A frame of aerospace image from December 6, 1998: With the dark space as the background, the Russian-made
-  FGB (known as "Zaya") is approaching the "Endeavor" space shuttle and the American-made Node 1 "Unity" outside the frame.
-  The source standing record stated: In the Endeavor cabin, the STS-88 crew was preparing the robotic arm to capture the Dawn,
-  waiting for the rendezvous. No. STS088-719-059, Record Attribution NASA, Public Domain.
-
-  This frame of image captures "approach": the Dawn itself flew near the orbiter, waiting to be picked up by the robotic arm
-  - rendezvous, capture, and transfer.'
-why_here_zh: 《Zarya from STS-88》（NASA，1998-12-06）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Zarya from STS-88 (NASA, 1998-12-06) adds a 航天影像 sample to the 太空 sequence for comparison across periods, media
-  and visual conventions.
+description_zh: Zarya from STS-88（NASA，1998-12-06）是太空的一件航天影像作品，题材属远方，归在天地主题之下。看的时候可留意它怎样安排画面主体、如何处理航天影像的表面与层次；题名、作者与年代均依来源页著录。
+description_en: Zarya from STS-88 (NASA, 1998-12-06) — spaceflight image from space, distance theme, listed under the cosmos.
+  Composition, light and material can all serve as entry points for comparison with other works in the sequence.
+why_here_zh: 在太空序列中，Zarya from STS-88（NASA，1998-12-06）被当作航天影像与远方题材的样本使用；同地区与跨地域条目都可与它对照，摄影传统在不同年代的变化由此显形。
+why_here_en: NASA's Zarya from STS-88 (1998-12-06) appears in the space sequence for the texture of its spaceflight image
+  and its handling of the distance theme; placed with works from other periods, lines of continuity and break become clearer.
 story_routes:
 - sky-sea-mountain-sublime
 technique_tags:
@@ -112,14 +107,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1998-12-06, for comparison with related works across periods.
+purpose_en: Zarya from STS-88 (NASA, 1998-12-06) takes a spaceflight image spot in the space sequence, linking works of the
+  same region across periods.
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1998-12-06，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Zarya from STS-88（NASA，1998-12-06）在太空序列中占一个航天影像的位置，便于比较同题材作品的构图与材料。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Zarya from STS-88](https://photo20c.chenhua.net/photos/1990s/auto-3d7063bb-489e33ae.jpg)

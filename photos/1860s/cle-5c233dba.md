@@ -77,17 +77,14 @@ note: '一帧摄于 1863 至 1870 年间的印度建筑照片：阿格拉附近�
   看这张照片先找建筑的整体几何：八角形的体量、中央穹顶与门洞的层次——再对照今日实景，留意百余年间周围地貌与植被的变化。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Secundra Near Agra. The Mausoleum of the Emperor Akbar》，作者或署名为Samuel Bourne，年代著录为1863–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph of Indian architecture taken between 1863 and 1870: the tomb of the Mughal Emperor Akbar at
-  Secundra (present-day Fatpur Sikri) near Agra. Record signed Samuel Bourne (1834–1912, British) - His ten years in India
-  are a biographical chapter in the history of photography. Together with his partners, he brought the wet plate process to
-  the Himalayas and the Ganges River Basin. Currently in the collection of the Cleveland Museum of Art, collection number
-  2024.5.45, open to CC0.
-
-  The source site does not attach a separate description of the picture; from the title, we can know that the'
-why_here_zh: 《Secundra Near Agra. The Mausoleum of the Emperor A》（Samuel Bourne，1863–70）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Secundra Near Agra. The Mausoleum of the Emperor Akbar (Samuel Bourne, 1863–70) adds a 纪实照片 sample to the 南亚
-  sequence for comparison across periods, media and visual conventions.
+description_zh: Secundra Near Agra. The Mausoleum of the Emperor Akbar由Samuel Bourne作于1863–70，南亚，纪实照片，街巷题材。它被放进人间主题与南亚序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: Under the human world comes the documentary photograph work Secundra Near Agra. The Mausoleum of the Emperor
+  Akbar (Samuel Bourne, 1863–70) from South Asia, on the streets theme. Watch how the eye is led, how light and dark are spread,
+  and how the surface of the material reads.
+why_here_zh: 在南亚序列中，Secundra Near Agra. The Mausoleum of the Emperor Akbar（Samuel Bourne，1863–70）被当作纪实照片与街巷题材的样本使用；同地区与跨地域条目都可与它对照，摄影传统在不同年代的变化由此显形。
+why_here_en: In the South Asia sequence, Secundra Near Agra. The Mausoleum of the Emperor Akbar (Samuel Bourne, 1863–70) is
+  used as a documentary photograph sample of the streets theme; entries from the same region and from elsewhere can be set
+  against it, making shifts in photography tradition visible.
 story_routes:
 - nature
 technique_tags:
@@ -109,14 +106,17 @@ related:
 - aic-darjeeling-india-1860
 - cma-bullock-cart-delhi-1863
 - cma-shimla-and-the-taj-mahal-1860
-purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated 1863–70, for comparison with related works across periods.
+purpose_en: Adds Secundra Near Agra. The Mausoleum of the Emperor Akbar (Samuel Bourne, 1863–70) to the South Asia sequence
+  as a documentary photograph sample for comparison across periods.
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为1863–70，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 南亚序列又多了一件纪实照片：Secundra Near Agra. The Mausoleum of the Emperor Akbar（Samuel Bourne，1863–70），可与街巷题材的其他作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Secundra Near Agra. The Mausoleum of the Emperor Akbar](https://photo19c.chenhua.net/photos/1860s/cle-5c233dba-367a3a93.jpg)

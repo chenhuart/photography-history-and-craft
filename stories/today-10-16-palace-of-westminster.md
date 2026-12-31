@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Barack_Obama_in_the_Members%27_Lobby_of_the_Palace_of_Westminster,_2011.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Assassination-of-spencer-perceval.jpg
 chapters:
 - title: 缘起
   text: 在1834年发生的火灾几乎将原有的威斯敏斯特宫完全烧毁，今天的宫殿于1830年代开始由建筑师查尔斯·巴里爵士和他的助手奥古斯塔斯·普金设计完成，并在此后进行了30余年的施工，该建筑包括约1,100个独立房间、100座楼梯和4.8公里长的走廊。建筑面积为112,476平方米（1,210,680平方英尺），尽管今天的宫殿基本上由19世纪重修而来，但依然保留了初建时的许多历史遗迹，如威斯敏斯特厅（Westminster
@@ -42,9 +44,10 @@ chapters:
     caption: 威斯敏斯特宫 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 81
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 威斯敏斯特宫（英语：Palace of Westminster），又称英国议会大厦（Houses of Parliament），是位于英国伦敦威斯敏斯特城，英国议会（包括上议院和下议院）的所在地。威斯敏斯特宫及周边区域的掌控权几个世纪以来属于英国君主的代理人：掌礼大臣。1965年，通过与王室达成协议，上下两院获得控制权。但也依然有个别纪念厅室继续由掌礼大臣管理。 威斯敏斯特宫坐落在泰晤士河北岸，接近白厅范围内的其他政府建筑物。威斯敏斯特宫是哥德复兴式建筑的代表作之一，1987年被列为世界文化遗产。西北角的钟楼就是著名的大本钟所在地。名字源自邻近的威斯敏斯特修道院。

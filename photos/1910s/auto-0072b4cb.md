@@ -76,16 +76,14 @@ note: 一张 1911 年 7 月 24 日拍摄的纪实照片：秘鲁马丘比丘的�
   1911 年春沿当地山间小径首次抵达这片遗址并把消息带回，同年七月带队重返，照片即拍于这次考察期间；1911 至 1915 年间的数次考察由耶鲁大学与国家地理学会资助，照片与文书一起构成马丘比丘面向世界的最早档案。三窗庙是三扇窗洞的石构建筑，凹槽石梁是印加石工与木构结合的做法——凹槽承托木梁，说明屋顶早已不存，留下的是石头的骨架。看这张照片先看三窗庙的内部结构：三扇窗洞、石墙的砌法，以及顶部凹槽石梁的构造细节，那是印加建筑工艺的实物证据。
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于中南美图像序列的纪实照片文献《Agustín Lizárraga signature on Temple》，作者或署名为Hiram Bingham III，年代著录为1911。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo taken on July 24, 1911: Inside the "Temple of Three Windows" in Machu Picchu, Peru, a
-  stone tablet with grooves carved into the top, apparently used to support wooden beams. Author: Hiram Bingham, leader of
-  the Yale University expedition. Source: Wikimedia Commons, public domain. The name of the document mentions that the name
-  of Agustín Lisaraga is engraved on the stone wall inside the temple. Bingham first arrived at the site along local mountain
-  trails in the spring of 1911 and brought the news back. In July of the same year, he led a team back. The photos were taken
-  dur'
-why_here_zh: 《Agustín Lizárraga signature on Temple》（Hiram Bingham III，1911）为中南美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Agustín Lizárraga signature on Temple (Hiram Bingham III, 1911) adds a 纪实照片 sample to the 中南美 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: 中南美的人间主题下收有街巷题材的纪实照片作品Agustín Lizárraga signature on Temple（Hiram Bingham III，1911）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: A documentary photograph work from Central and South America, Agustín Lizárraga signature on Temple (Hiram
+  Bingham III, 1911) presents the streets theme under the human world. Find where the eye settles first, then see how the
+  documentary photograph surface changes the pace of looking.
+why_here_zh: Agustín Lizárraga signature on Temple（Hiram Bingham III，1911）被收进中南美序列，看重的是它的纪实照片质地与街巷题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: 'Agustín Lizárraga signature on Temple (Hiram Bingham III, 1911) joins the Central and South America sequence
+  because it pairs documentary photograph with the streets theme: it can be read against entries from other periods and other
+  regions alike.'
 story_routes:
 - fresco-mosaic-manuscript
 technique_tags:
@@ -107,14 +105,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 中南美 sequence, dated 1911, for comparison with related works across periods.
+purpose_en: In the Central and South America sequence, Agustín Lizárraga signature on Temple (Hiram Bingham III, 1911) serves
+  as a documentary photograph example of streets imagery.
 collection_tier: core
-purpose_zh: 为中南美图像序列补充一件纪实照片样本，年代著录为1911，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Agustín Lizárraga signature on Temple——中南美序列中的纪实照片条目（1911），供与同地区及跨区域的街巷题材作品对读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Agustín Lizárraga signature on Temple](https://photo20c.chenhua.net/photos/1910s/auto-0072b4cb-bc0e1302.jpg)

@@ -88,17 +88,14 @@ note: '一帧 1988 年 9 月的影像：哈勃空间望远镜由「发现号」�
   补充：画面中望远镜位于地球上空，大气层分界以色带表现；帧编号 S88-47723，出自 NASA 档案影像。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《Artist concept of the Hubble Space Telescope (HST) after STS-31 deployment》，作者或署名为NASA，年代著录为1988-09-21。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An image from September 1988: Artist''s concept of the Hubble Space Telescope after it was deployed into
-  orbit by Discovery on the STS-31 mission. The source station record indicates that the image contains the Tracking and Data
-  Relay Satellite (TDRS) and ground station, serial number S88-47723, record signed NASA, public domain. Hubble is the first
-  operational telescope of the Large Observatory Program.
-
-  The division of labor between conceptual drawings and photos is clear here: the real images after the telescope is in orbit
-  are taken by cameras, while the conceptual drawings are used for publ'
-why_here_zh: 《Artist concept of the Hubble Space Telescope (HST)》（NASA，1988-09-21）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Artist concept of the Hubble Space Telescope (HST) after STS-31 deploy (NASA, 1988-09-21) adds a 航天影像 sample
-  to the 太空 sequence for comparison across periods, media and visual conventions.
+description_zh: Artist concept of the Hubble Space Telescope (HST) after STS-31 deployment（NASA，1988-09-21）为太空的航天影像作品，题材属远方，与同序列的天地主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: Artist concept of the Hubble Space Telescope (HST) after STS-31 deployment (NASA, 1988-09-21) is a work from
+  space in spaceflight image on the distance theme. Composition, light and the handling of the material all reward a close
+  look; catalogue details follow the source page.
+why_here_zh: 把Artist concept of the Hubble Space Telescope (HST) after STS-31 deployment（NASA，1988-09-21）放进太空序列，既补航天影像样本，也给远方题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: 'Artist concept of the Hubble Space Telescope (HST) after STS-31 deployment (NASA, 1988-09-21) joins the space
+  sequence because it pairs spaceflight image with the distance theme: it can be read against entries from other periods and
+  other regions alike.'
 story_routes:
 - sky-sea-mountain-sublime
 technique_tags:
@@ -120,14 +117,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1988-09-21, for comparison with related works across periods.
+purpose_en: Artist concept of the Hubble Space Telescope (HST) after STS-31 deployment (NASA, 1988-09-21) joins the space
+  sequence as a spaceflight image point of reference on the distance theme.
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1988-09-21，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 太空序列的一件航天影像样本：Artist concept of the Hubble Space Telescope (HST) after STS-31 deployment，1988-09-21，可与同地区及跨时段的远方题材作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Artist concept of the Hubble Space Telescope (HST) after STS-31 deployment](https://photo20c.chenhua.net/photos/1980s/auto-a185faa8-16ad3feb.jpg)

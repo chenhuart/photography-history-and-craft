@@ -78,17 +78,12 @@ note: '一张约 1863 年的美国内战照片：馆藏题名《躺着的士兵�
   看这张照片先找军装与装备：躺姿的内战士兵没有战斗，只有疲惫——战争摄影最动人的往往不是冲锋，而是冲锋之间的间隙。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的官方档案文献《躺着的士兵》，作者或署名为作者不详（源站未著录），年代著录为约 1863。它来自史密森尼 美国艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo of the American Civil War circa 1863: The collection is titled "Lying Soldier" and the subject of
-  the picture is a lying soldier. The record does not indicate the author. It is now in the collection of the Smithsonian
-  American Art Museum, open under CC0; the source site is not attached, and the screen information is based on the title.
-
-  1863 was a turning point in the Civil War: the battles of Gettysburg and Vicksburg ended, and war images began to enter
-  official archives. Photographers from Brady Studio accompanied the army to photograph battlefields, camps, and wounded soldiers.
-  The A'
-why_here_zh: 《躺着的士兵》（作者不详（源站未著录），约 1863）为北美序列提供一件官方档案样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: 躺着的士兵 (作者不详（源站未著录）, 约 1863) adds a 官方档案 sample to the 北美 sequence for comparison across periods, media and visual
-  conventions.
+description_zh: 作为北美的一件官方档案，躺着的士兵（佚名，约 1863）把战火题材放在世事主题里呈现。看画面时可先找到视线落点，再看官方档案的材质怎样改变观看的节奏。
+description_en: An official record work from North America, 躺着的士兵 (an unknown maker, 约 1863) presents the war theme under
+  human affairs. Find where the eye settles first, then see how the official record surface changes the pace of looking.
+why_here_zh: 佚名的躺着的士兵（约 1863）出现在北美序列，凭的是官方档案的质地与战火的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。与跨地域的条目并置时，年代与媒介造成的差异更清楚。
+why_here_en: The North America sequence keeps 躺着的士兵 (an unknown maker, 约 1863) for its official record handling of the war
+  theme; set beside neighbouring periods in the same sequence, both change and continuity come into view.
 story_routes:
 - fresco-mosaic-manuscript
 technique_tags:
@@ -110,14 +105,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 官方档案 sample to the 北美 sequence, dated 约 1863, for comparison with related works across periods.
+purpose_en: Brings 躺着的士兵 (an unknown maker, 约 1863) into the North America sequence as an official record reference point
+  for the war theme.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件官方档案样本，年代著录为约 1863，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以躺着的士兵为北美序列的官方档案注脚：佚名，约 1863，可与同地区及跨地域条目并读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![躺着的士兵](https://photo19c.chenhua.net/photos/1860s/1863-soldier-49ec9415.jpg)

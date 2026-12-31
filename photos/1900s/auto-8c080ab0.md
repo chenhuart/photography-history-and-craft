@@ -83,17 +83,14 @@ note: '一张 1900 年的纪实照片：马尼拉 La Loma 墓园，出自菲律�
   看这张照片先找墓园的建筑与植被，再想源站那句「曾被用作要塞」——一片安葬之地如何变成战场，又如何在照片里恢复为静地。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于东南亚图像序列的纪实照片文献《Manila La Loma Cemetery 1900》，作者或署名为U.S. Government，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo from 1900: La Loma Cemetery in Manila, from the Philippine Digital Archive, a collection
-  of the U.S. Government, open to the public domain via Wikimedia Commons. Source site description: La Loma Cemetery is located
-  in present-day Caloocan City. It was once used as a fortress by the Filipinos and was later shelled on the order of Dewey
-  during the Philippine-American War.
-
-  La Loma Cemetery is a historical cemetery in the north of Manila. During the early days of the Philippine Revolution in
-  1896 and the Philippine-American War in 1899, the Philippines used the cemetery area as'
-why_here_zh: 《Manila La Loma Cemetery 1900》（U.S. Government，1900）为东南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Manila La Loma Cemetery 1900 (U.S. Government, 1900) adds a 纪实照片 sample to the 东南亚 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: Manila La Loma Cemetery 1900由U.S. Government作于1900，东南亚，纪实照片，战火题材。它被放进世事主题与东南亚序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: Manila La Loma Cemetery 1900 (U.S. Government, 1900) — documentary photograph from Southeast Asia, war theme,
+  listed under human affairs. Composition, light and material can all serve as entry points for comparison with other works
+  in the sequence.
+why_here_zh: Manila La Loma Cemetery 1900（U.S. Government，1900）被收进东南亚序列，看重的是它的纪实照片质地与战火题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: U.S. Government's Manila La Loma Cemetery 1900 (1900) appears in the Southeast Asia sequence for the texture
+  of its documentary photograph and its handling of the war theme; placed with works from other periods, lines of continuity
+  and break become clearer.
 story_routes:
 - material
 technique_tags:
@@ -115,14 +112,17 @@ related:
 - curated-sea-1860-samurai-with-sword-e86821
 - curated-sea-1890-burmese-paddy-boat-photograph-by-980b33
 - curated-sea-1895-burmese-man-fbe393
-purpose_en: Adds a 纪实照片 sample to the 东南亚 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: In the Southeast Asia sequence, Manila La Loma Cemetery 1900 (U.S. Government, 1900) serves as a documentary photograph
+  example of war imagery.
 collection_tier: core
-purpose_zh: 为东南亚图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 东南亚序列的一件纪实照片样本：Manila La Loma Cemetery 1900，1900，可与同地区及跨时段的战火题材作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Manila La Loma Cemetery 1900](https://photo20c.chenhua.net/photos/1900s/auto-8c080ab0-c7ceb11b.jpg)

@@ -74,18 +74,14 @@ note: '一张 1870 年代末的蛋白印相照片：「两位牧羊女与两只�
   看这张照片先读人与羊的关系：休憩的姿态是真是假、羊是否入戏——类型片的看点，在于劳动被安排成「休憩」的那个瞬间；再看背景的天空与地平线，那是构图的留白。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的蛋白印相文献《Two Shepherdesses Resting with Two Sheep》，作者或署名为Auguste Giraudon's Artist，年代著录为late
-  1870s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An albumen print from the late 1870s: "Two Shepherdesses Resting with Two Sheep" (original title: Two Shepherdesses
-  Resting with Two Sheep). Recorded attribution Auguste Giraudon Studio Creator (France), Source Cleveland Museum of Art,
-  Collection No. 2010.8, Open CC0 1.0. The source station is recorded in a simplified form, and the pictures are described
-  in accordance with the title and the conventions of this batch of photos.
-
-  Giraudon Studio undertakes reproductions of artworks and landscape and folkloric images from institutions such as the Louvre.
-  The signature of "Auguste Giraudon Studio C'
-why_here_zh: 《Two Shepherdesses Resting with Two Sheep》（Auguste Giraudon's Artist，late 1870s）为跨地域序列提供一件蛋白印相样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Two Shepherdesses Resting with Two Sheep (Auguste Giraudon's Artist, late 1870s) adds a 蛋白印相 sample to the 跨地域
-  sequence for comparison across periods, media and visual conventions.
+description_zh: Auguste Giraudon's Artist的Two Shepherdesses Resting with Two Sheep（late 1870s）以蛋白印相呈现街巷题材，属于跨地域的人间一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: Two Shepherdesses Resting with Two Sheep (Auguste Giraudon's Artist, late 1870s) is an albumen print work
+  from a transregional context, belonging to the streets theme under the human world. Look first at how the subject is arranged
+  and how the surface of the albumen print is handled; title, maker and date follow the source record.
+why_here_zh: Two Shepherdesses Resting with Two Sheep（Auguste Giraudon's Artist，late 1870s）被收进跨地域序列，看重的是它的蛋白印相质地与街巷题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: The transregional sequence keeps Two Shepherdesses Resting with Two Sheep (Auguste Giraudon's Artist, late 1870s)
+  for its albumen print handling of the streets theme; set beside neighbouring periods in the same sequence, both change and
+  continuity come into view.
 story_routes:
 - pilgrimage-trade-colonization
 technique_tags:
@@ -107,14 +103,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 蛋白印相 sample to the 跨地域 sequence, dated late 1870s, for comparison with related works across periods.
+purpose_en: Brings Two Shepherdesses Resting with Two Sheep (Auguste Giraudon's Artist, late 1870s) into the transregional
+  sequence as an albumen print reference point for the streets theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件蛋白印相样本，年代著录为late 1870s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 在跨地域街巷线索里加入Two Shepherdesses Resting with Two Sheep（Auguste Giraudon's Artist，late 1870s），作为蛋白印相的一例与同序列作品互证。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Two Shepherdesses Resting with Two Sheep](https://photo19c.chenhua.net/photos/1870s/cle-1efc3989-f2a77497.jpg)

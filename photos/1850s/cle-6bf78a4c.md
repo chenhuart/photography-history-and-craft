@@ -74,17 +74,13 @@ note: '一张约 1853 年的照片，题名「自画像（负片）」（Self-Po
   看这张负片先做一件事：把明暗在脑中翻转回来。负片的黑白是倒的，读它需要一点技术史的知识，这正是它作为文献的价值。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Self-Portrait (negative)》，作者或署名为Louis-Rémy Robert，年代著录为c. 1853。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo from about 1853 titled "Self-Portrait, negative": the photographer''s own image, stored in negative
-  form. Record signed Louis-Rémy Robert (1811–1882), French photographer, now in the collection of the Cleveland Museum of
-  Art, number 1998.195, open to CC0; the source site is not attached.
-
-  In the 1850s, photography was still regarded as a vassal of painting and a new scientific toy in France. Photographers like
-  Robert were mostly born in or associated with painters. "Self-portrait" was an exclusive subject of painting before the
-  advent of photography. The photographer pointed the lens at'
-why_here_zh: 《Self-Portrait (negative)》（Louis-Rémy Robert，c. 1853）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Self-Portrait (negative) (Louis-Rémy Robert, c. 1853) adds a 纪实照片 sample to the 跨地域 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: Self-Portrait (negative)（Louis-Rémy Robert，c. 1853）出自Louis-Rémy Robert之手，跨地域，纪实照片。它属于面孔题材，归在人间主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: The transregional work Self-Portrait (negative) (Louis-Rémy Robert, c. 1853) is made in documentary photograph.
+  Note the arrangement of the subject, the setting behind it, and the grain and marks particular to the documentary photograph.
+why_here_zh: 在跨地域序列里，Self-Portrait (negative)（Louis-Rémy Robert，c. 1853）是纪实照片与面孔题材的一件样本；与同地区及跨地域的作品对读，可看出跨地域摄影在年代与媒介上的延续。
+why_here_en: In the transregional sequence, Self-Portrait (negative) (Louis-Rémy Robert, c. 1853) is used as a documentary
+  photograph sample of the faces theme; entries from the same region and from elsewhere can be set against it, making shifts
+  in photography tradition visible.
 story_routes:
 - orientalism-countergaze
 technique_tags:
@@ -106,14 +102,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated c. 1853, for comparison with related works across periods.
+purpose_en: Self-Portrait (negative) (Louis-Rémy Robert, c. 1853) is added to the transregional sequence for its documentary
+  photograph treatment of the faces theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为c. 1853，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Self-Portrait (negative)（Louis-Rémy Robert，c. 1853）放进跨地域摄影的面孔线索，与同序列的纪实照片作品互相参看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Self-Portrait (negative)](https://photo19c.chenhua.net/photos/1850s/cle-6bf78a4c-fd5f6a81.jpg)

@@ -81,17 +81,14 @@ note: '一张约 1900 至 1922 年的玻璃底片照片：Knut A. Aaning 拍摄�
   看这张照片先找壁炉与织物的位置，再看墙上的画框与烛台：世纪之交挪威西海岸的起居室，温暖的核心就是那座炉子——家庭的地理学从这里开始，体面从墙上开始。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Knut A. Aaning Living room interior ca》，作者或署名为Fylkesarkivet i Sogn og Fjordane，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A glass plate photograph from about 1900 to 1922: Living room interior by Knut A. Aaning, No. SFFf-1995033.268556,
-  glass plate 18 × 24 cm, Fylkesarkivet i Sogn og Fjordane, Norway, public domain.
-
-  At the turn of the century, indoor photography was a dual genre of family records and local archives: glass negatives were
-  the standard carrier at the time, and 18×24 cm was the common medium format; internal records of living rooms—furniture,
-  fireplaces, fabrics—were both family memories and local archives’ collection of “everyday life.” Sognen-Fjordane is located
-  on the west coast of Norway, where f'
-why_here_zh: 《Knut A. Aaning Living room interior ca》（Fylkesarkivet i Sogn og Fjor，1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Knut A. Aaning Living room interior ca (Fylkesarkivet i Sogn og Fjordane, 1900) adds a 纪实照片 sample to the 跨地域
-  sequence for comparison across periods, media and visual conventions.
+description_zh: 作为跨地域的一件纪实照片，Knut A. Aaning Living room interior ca（Fylkesarkivet i Sogn og Fjordane，1900）把街巷题材放在人间主题里呈现。看画面时可先找到视线落点，再看纪实照片的材质怎样改变观看的节奏。
+description_en: 'Knut A. Aaning Living room interior ca (Fylkesarkivet i Sogn og Fjordane, 1900) sits under the human world:
+  transregional, documentary photograph, streets theme. It can be set against works on the streets theme from other periods
+  to see how a different documentary photograph treats the same subject.'
+why_here_zh: Fylkesarkivet i Sogn og Fjordane的Knut A. Aaning Living room interior ca（1900）出现在跨地域序列，凭的是纪实照片的质地与街巷的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。
+why_here_en: Placed in the transregional sequence, Knut A. Aaning Living room interior ca (Fylkesarkivet i Sogn og Fjordane,
+  1900) adds a documentary photograph sample and a reference point for the streets theme; read with works from the same region
+  and beyond, the thread becomes fuller.
 story_routes:
 - city-architecture
 technique_tags:
@@ -113,14 +110,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: 'A documentary photograph entry for the transregional sequence: Knut A. Aaning Living room interior ca (Fylkesarkivet
+  i Sogn og Fjordane, 1900), set beside works of the same region and period.'
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Knut A. Aaning Living room interior ca（Fylkesarkivet i Sogn og Fjordane，1900）是跨地域序列新收的纪实照片样本，可与人间主题下的其他作品互看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Knut A. Aaning Living room interior ca](https://photo20c.chenhua.net/photos/1900s/auto-6cbddbb0-fbabb8bb.jpg)

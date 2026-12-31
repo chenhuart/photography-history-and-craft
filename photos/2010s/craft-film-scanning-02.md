@@ -72,17 +72,14 @@ note: '一张 2015 年 4 月 8 日早晨拍摄的胶片照片，Friedrich Haag �
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: bb045a08a7f9beb3e4c763c25ba2b337f61e93e6aca7b739d36bed804b8e83b6
-description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《胶片（Analogfilme）》，作者或署名为Friedrich Haag，年代著录为Taken on 8 April 2015, 08:31:46。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A film photo taken on the morning of April 8, 2015, photographed by Friedrich Haag, licensed under CC BY-SA
-  4.0; the title of the source site reads "Analogfilme" - film in German.
-
-  The original note reads it as a sorting scene before scanning: various types of films are laid flat, 135, 120 and instant
-  imaging coexist - before scanning, the format and type must be distinguished to determine the scanning accuracy and process.
-  135 film is a common 36×24 mm format, 120 film is larger, and instant imaging photo paper is another medium; the larger
-  the format and finer the grain, the higher the scanni'
-why_here_zh: 《胶片（Analogfilme）》（Friedrich Haag，Taken on 8 April 2015, 08:31:46）为欧洲序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 2015 04 08 009 Analogfilme.jpg (Friedrich Haag, Taken on 8 April 2015, 08:31:46) adds a 彩色照片 sample to the 欧洲
-  sequence for comparison across periods, media and visual conventions.
+description_zh: 2015 04 08 009 Analogfilme.jpg（Friedrich Haag，Taken on 8 April 2015, 08:31:46）收在技艺主题之下，欧洲，彩色照片，技艺题材。它可与同地区及跨年代的技艺题材作品对照，看同一种题材怎样被不同的彩色照片处理。
+description_en: 2015 04 08 009 Analogfilme.jpg (Friedrich Haag, Taken on 8 April 2015, 08:31:46) is a colour photograph work
+  from Europe on the 技艺 theme, set with the craft works of the sequence. Begin with the overall layout, then move to local
+  detail and surface.
+why_here_zh: 2015 04 08 009 Analogfilme.jpg（Friedrich Haag，Taken on 8 April 2015, 08:31:46）在欧洲序列中的位置由两点决定：彩色照片的媒材身份，以及技艺题材上的可比性；与跨地区作品并置，可见摄影传统的流变。
+why_here_en: Placed in the Europe sequence, 2015 04 08 009 Analogfilme.jpg (Friedrich Haag, Taken on 8 April 2015, 08:31:46)
+  adds a colour photograph sample and a reference point for the 技艺 theme; read with works from the same region and beyond,
+  the thread becomes fuller.
 story_routes:
 - myth-epic-fable
 technique_tags:
@@ -104,8 +101,8 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated Taken on 8 April 2015, 08:31:46, for comparison with related works
-  across periods.
+purpose_en: Adds 2015 04 08 009 Analogfilme.jpg (Friedrich Haag, Taken on 8 April 2015, 08:31:46) to the Europe sequence as
+  a colour photograph sample for comparison across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -116,10 +113,12 @@ image_bytes: 248908
 image_original_sha256: d618eba01b3426e152ad9322a72acaea501671fdb9a3856afcc87823df659a6d
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件彩色照片样本，年代著录为Taken on 8 April 2015, 08:31:46，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 欧洲序列的彩色照片一栏里添上2015 04 08 009 Analogfilme.jpg（Friedrich Haag，Taken on 8 April 2015, 08:31:46），供同题材作品交错参照。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

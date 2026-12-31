@@ -87,17 +87,18 @@ note: '一帧 1981 年的航天影像：STS-1 结束后，约翰·杨与罗伯�
   补充：画面中两人身着棕褐色航天服并肩而行，舷梯与地面团队同在前景；帧编号 EC81-15177，出自 NASA Armstrong 档案。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《Space Shuttle astronauts John Young and Robert Crippen (in tan space suits) are 》，作者或署名为NASA，年代著录为1981。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A space image from 1981: After the end of STS-1, John Young and Robert Crippen stepped off the Columbia and
-  greeted members of the ground team. No. EC81-15177. The source station record is titled "Welcome Home". The record is signed
-  NASA Armstrong Flight Research Center. Public domain. The two were wearing tan spacesuits and had just completed mankind''s
-  first space shuttle flight.
-
-  "Welcome Home" is a rare spoken title in NASA archives: the history of spaceflight has been officially written for decades.
-  This frame focuses the camera on the dozens of minutes after landing - the heroes walked dow'
-why_here_zh: 《Space Shuttle astronauts John Young and Robert Cri》（NASA，1981）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Space Shuttle astronauts John Young and Robert Crippen (in tan space s (NASA, 1981) adds a 航天影像 sample to the
-  太空 sequence for comparison across periods, media and visual conventions.
+description_zh: 太空的远方题材作品Space Shuttle astronauts John Young and Robert Crippen (in tan space suits) are greeted by members
+  of the ground crew after stepping off the Space Shuttle Columbia after STS-1 (EC81-15177)（NASA，1981）以航天影像完成。读这张图时不妨留意主体的安排、背景的衬托，以及航天影像特有的质感与痕迹。
+description_en: Space Shuttle astronauts John Young and Robert Crippen (in tan space suits) are greeted by members of the
+  ground crew after stepping off the Space Shuttle Columbia after STS-1 (EC81-15177) (NASA, 1981) is a work from space in
+  spaceflight image on the distance theme. Composition, light and the handling of the material all reward a close look; catalogue
+  details follow the source page.
+why_here_zh: Space Shuttle astronauts John Young and Robert Crippen (in tan space suits) are greeted by members of the ground
+  crew after stepping off the Space Shuttle Columbia after STS-1 (EC81-15177)（NASA，1981）被收进太空序列，看重的是它的航天影像质地与远方题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: Space Shuttle astronauts John Young and Robert Crippen (in tan space suits) are greeted by members of the ground
+  crew after stepping off the Space Shuttle Columbia after STS-1 (EC81-15177) (NASA, 1981) is in the space sequence because
+  it turns the distance theme into a spaceflight image image; read with other entries, differences of period and medium come
+  to the fore.
 story_routes:
 - fresco-mosaic-manuscript
 technique_tags:
@@ -119,14 +120,19 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1981, for comparison with related works across periods.
+purpose_en: In the space sequence, Space Shuttle astronauts John Young and Robert Crippen (in tan space suits) are greeted
+  by members of the ground crew after stepping off the Space Shuttle Columbia after STS-1 (EC81-15177) (NASA, 1981) serves
+  as a spaceflight image example of distance imagery.
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1981，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 太空序列的一件航天影像样本：Space Shuttle astronauts John Young and Robert Crippen (in tan space suits) are greeted by members
+  of the ground crew after stepping off the Space Shuttle Columbia after STS-1 (EC81-15177)，1981，可与同地区及跨时段的远方题材作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Space Shuttle astronauts John Young an](https://photo20c.chenhua.net/photos/1980s/auto-3129feb8-8ed281a2.jpg)

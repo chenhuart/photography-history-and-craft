@@ -71,17 +71,16 @@ note: '一张 2007 年 11 月 19 日由 Binksternet（英文维基百科）拍�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: b94c76c08e0fd625aa4901bbb5e2df241985bccdda319399f9862c7532825d8f
-description_zh: 本页是一件收录于北美图像序列的摄影文献《世界最大红杉树旁服务站》，作者或署名为Binksternet at English Wikipedia，年代著录为19 November 2007 (original upload
-  date)。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo of a roadside service station next to the "world''s largest redwood tree" in Ukiah, California, taken
-  on November 19, 2007 by Binksternet (English Wikipedia): Record source Wikimedia Commons, public domain. The picture shows
-  a roadside service station and a redwood tree - next to a roadside service station near Ukiah, California, the "World''s
-  Largest Redwood Tree" sign is in the same frame as a gas station and a convenience store: civilian images are not art, but
-  records - a typical example of roadside Americana; the juxtaposition of giant trees and gas stations is the core image of
-  Ame'
-why_here_zh: 《世界最大红杉树旁服务站》（Binksternet at English Wikip，19 November 2007 (original upload date)）为北美序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: WorldsLargestRedwoodTreeServiceStation.jpg (Binksternet at English Wikipedia, 19 November 2007 (original upload
-  date)) adds a 摄影 sample to the 北美 sequence for comparison across periods, media and visual conventions.
+description_zh: 北美的街巷题材作品WorldsLargestRedwoodTreeServiceStation.jpg（Binksternet at English Wikipedia，19 November 2007 (original
+  upload date)）以摄影完成。读这张图时不妨留意主体的安排、背景的衬托，以及摄影特有的质感与痕迹。
+description_en: Binksternet at English Wikipedia's WorldsLargestRedwoodTreeServiceStation.jpg (19 November 2007 (original
+  upload date)) renders the streets theme in photography, within the human world line of North America. Note how the view
+  is framed, what is kept and what is left out, and the marks the material leaves.
+why_here_zh: WorldsLargestRedwoodTreeServiceStation.jpg（Binksternet at English Wikipedia，19 November 2007 (original upload
+  date)）之所以在北美序列里，是因为它把街巷题材做成了摄影的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: 'Two things secure WorldsLargestRedwoodTreeServiceStation.jpg (Binksternet at English Wikipedia, 19 November
+  2007 (original upload date)) its place in the North America sequence: its photography medium and its comparability on the
+  streets theme; set with works from elsewhere, photography traditions can be seen in flux.'
 story_routes:
 - africa-latinamerica-oceania
 technique_tags:
@@ -103,8 +102,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 摄影 sample to the 北美 sequence, dated 19 November 2007 (original upload date), for comparison with related
-  works across periods.
+purpose_en: Adds a photography work to the North America sequence — WorldsLargestRedwoodTreeServiceStation.jpg (Binksternet
+  at English Wikipedia, 19 November 2007 (original upload date)) — for comparison with related entries.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -115,10 +114,13 @@ image_bytes: 177804
 image_original_sha256: 80f61d493e93c0671f6485a1dc07afc17631e659c69dd7171c6d6b4b443ac1b7
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件摄影样本，年代著录为19 November 2007 (original upload date)，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进北美序列的摄影：WorldsLargestRedwoodTreeServiceStation.jpg（Binksternet at English Wikipedia，19 November 2007 (original
+  upload date)），与同一脉络的其他条目互相参照。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

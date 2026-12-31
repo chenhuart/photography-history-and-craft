@@ -75,16 +75,14 @@ note: '一张 1878–80 年间的蛋白印相照片：「The Bridge of Boats and
   看这张照片先读浮桥的结构：船与桥面的排列如何跨过水面，再看城堡在桥端的位置——浮桥影像的看点是「临时与永久」的并置：桥是随时的，堡垒是固定的，两者合起来才是渡口的真相。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的蛋白印相文献《The Bridge of Boats and Fort from Khairabad》，作者或署名为John Burke，年代著录为1878–80。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An albumen print from 1878–80: "The Bridge of Boats and Fort from Khairabad". Record signed as John Burke
-  (Irish, 1845–1915), Source Cleveland Museum of Art, Accession No. 2024.6.e, Open CC0 1.0. The source station is recorded
-  in a simplified form, and the pictures are described in accordance with the title and the conventions of this batch of images.
-
-  Most of these photos are records of the march of the British Indian Army in the northwest frontier between 1878 and 1880:
-  Khairabad is located along the Indus River. The bridge of boats (pontoon bridge) is a detachable and erectable transportatio'
-why_here_zh: 《The Bridge of Boats and Fort from Khairabad》（John Burke，1878–80）为跨地域序列提供一件蛋白印相样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The Bridge of Boats and Fort from Khairabad (John Burke, 1878–80) adds a 蛋白印相 sample to the 跨地域 sequence for
-  comparison across periods, media and visual conventions.
+description_zh: The Bridge of Boats and Fort from Khairabad由John Burke作于1878–80，跨地域，蛋白印相，街巷题材。它被放进人间主题与跨地域序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: An albumen print work from a transregional context, The Bridge of Boats and Fort from Khairabad (John Burke,
+  1878–80) presents the streets theme under the human world. Find where the eye settles first, then see how the albumen print
+  surface changes the pace of looking.
+why_here_zh: 在跨地域的街巷题材条目之间，The Bridge of Boats and Fort from Khairabad（John Burke，1878–80）以蛋白印相的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: John Burke's The Bridge of Boats and Fort from Khairabad (1878–80) appears in the transregional sequence for
+  the texture of its albumen print and its handling of the streets theme; placed with works from other periods, lines of continuity
+  and break become clearer.
 story_routes:
 - light
 technique_tags:
@@ -106,14 +104,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 蛋白印相 sample to the 跨地域 sequence, dated 1878–80, for comparison with related works across periods.
+purpose_en: Brings The Bridge of Boats and Fort from Khairabad (John Burke, 1878–80) into the transregional sequence as an
+  albumen print reference point for the streets theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件蛋白印相样本，年代著录为1878–80，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以The Bridge of Boats and Fort from Khairabad（John Burke，1878–80）补入跨地域序列，用来观察蛋白印相在同一地区不同年代的变化。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![The Bridge of Boats and Fort from Khairabad](https://photo19c.chenhua.net/photos/1870s/cle-7ce709fd-af33dfb9.jpg)

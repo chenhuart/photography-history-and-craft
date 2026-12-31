@@ -67,15 +67,13 @@ note: '一张 1995 年由 Dmitry Makeev 拍摄的相纸漂白与调色工艺样�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: da7ccf8588418ed71d3988b825c160d3883f65d85d27ae96ac0984a60d96c34b
-description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《相纸漂白与调色样张》，作者或署名为Dmitry Makeev，年代著录为1995。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1995 photograph of a sample page of the bleaching and toning process of photographic paper taken by Dmitry
-  Makeev: Record titled "Photographic Paper: Bleaching and Toning Photographs", hosted on Wikimedia Commons and licensed under
-  CC BY-SA 4.0. The picture shows a comparison of the photos before and after processing - the sample pages of bleaching and
-  toning: the same print has been processed with different chemicals, and the hue ranges from brown to blue to selenium gray;
-  the coloring is done before and after fixation, and the gold, selenium, and iron formulas each give different hues. The'
-why_here_zh: 《相纸漂白与调色样张》（Dmitry Makeev，1995）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Photographic papers. Whitening and toning photos.jpg (Dmitry Makeev, 1995) adds a 彩色照片 sample to the 跨地域 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Photographic papers. Whitening and toning photos.jpg（Dmitry Makeev，1995）以彩色照片完成，属于跨地域的技艺题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: 'Photographic papers. Whitening and toning photos.jpg (Dmitry Makeev, 1995) is executed in colour photograph
+  and belongs to the 技艺 theme of transregional. There is much to compare: the placing of the subject, the handling of empty
+  space and the texture of the material.'
+why_here_zh: Photographic papers. Whitening and toning photos.jpg（Dmitry Makeev，1995）进入跨地域序列，补的是彩色照片与技艺题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: Photographic papers. Whitening and toning photos.jpg was chosen to give the transregional sequence a colour photograph
+  work on the 技艺 theme (Dmitry Makeev, 1995); it reads well against entries from the same region and from other periods.
 story_routes:
 - pilgrimage-trade-colonization
 technique_tags:
@@ -97,7 +95,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 1995, for comparison with related works across periods.
+purpose_en: Adds a colour photograph work to the transregional sequence — Photographic papers. Whitening and toning photos.jpg
+  (Dmitry Makeev, 1995) — for comparison with related entries.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 20century
@@ -108,10 +107,12 @@ image_bytes: 345716
 image_original_sha256: b09618864413d9019a99af768c3368de719672b3a5eedfddc90ba594d1278090
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为1995，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Photographic papers. Whitening and toning photos.jpg（Dmitry Makeev，1995）补入跨地域序列，用来观察彩色照片在同一地区不同年代的变化。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

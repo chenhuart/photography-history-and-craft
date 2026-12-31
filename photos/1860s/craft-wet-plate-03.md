@@ -69,15 +69,14 @@ note: '一张 1864 年优胜美地 Cathedral Rocks（主教岩）与水中倒影
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 31e2aa6b22f8c0be3aa1d12a1207f1c81ca36580d66843d72c2ffb4cf409a9a4
-description_zh: 本页是一件收录于北美图像序列的蛋白印相文献《优胜美地 Cathedral Rocks（1864）》，作者或署名为Charles Leander Weed (American, 1824–190，年代著录为1864。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1864 photograph of Yosemite''s Cathedral Rocks with reflection in water: attributed to Charles Leander
-  Weed (1824–1903), wet plate negative albumen print, Cleveland Museum of Art (No. 1995.78), CC0. The picture shows a symmetrical
-  structure of granite boulders and reflections in still water - Weed was one of the first photographers to take pictures
-  in Yosemite in the 1860s. These landscape photos pushed the "discovered" Yosemite to the horizons of the East and even the
-  world. The process chain is a typical wet plate combination: the glass wet plate negative is photographed in the field (cast'
-why_here_zh: 《优胜美地 Cathedral Rocks（1864）》（Charles Leander Weed (Americ，1864）为北美序列提供一件蛋白印相样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Cathedral Rocks and Reflections, Yosemite (Charles Leander Weed (American, 182, 1864) adds a 蛋白印相 sample to the
-  北美 sequence for comparison across periods, media and visual conventions.
+description_zh: 北美的历史主题下收有风景题材的蛋白印相作品Cathedral Rocks and Reflections, Yosemite（Charles Leander Weed (American, 1824–1903)，1864）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: 'Cathedral Rocks and Reflections, Yosemite (Charles Leander Weed (American, 1824–1903), 1864) is executed
+  in albumen print and belongs to the landscape theme of North America. There is much to compare: the placing of the subject,
+  the handling of empty space and the texture of the material.'
+why_here_zh: 选入Cathedral Rocks and Reflections, Yosemite，是为了给北美序列的风景题材补一件蛋白印相（Charles Leander Weed (American, 1824–1903)，1864）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: 'Two things secure Cathedral Rocks and Reflections, Yosemite (Charles Leander Weed (American, 1824–1903), 1864)
+  its place in the North America sequence: its albumen print medium and its comparability on the landscape theme; set with
+  works from elsewhere, photography traditions can be seen in flux.'
 story_routes:
 - body
 technique_tags:
@@ -99,7 +98,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 蛋白印相 sample to the 北美 sequence, dated 1864, for comparison with related works across periods.
+purpose_en: Cathedral Rocks and Reflections, Yosemite (Charles Leander Weed (American, 1824–1903), 1864) fills an albumen
+  print place in the North America sequence, allowing comparison of composition and materials.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 19century
@@ -110,10 +110,12 @@ image_bytes: 141875
 image_original_sha256: 1663ded2e34f40efd89f17745accd88fbda8447656e8f7738f38708b6dd75a9f
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件蛋白印相样本，年代著录为1864，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进北美序列的蛋白印相：Cathedral Rocks and Reflections, Yosemite（Charles Leander Weed (American, 1824–1903)，1864），与同一脉络的其他条目互相参照。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

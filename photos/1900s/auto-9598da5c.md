@@ -92,20 +92,16 @@ note: '一张拍摄于 1900 至 1920 年之间的纪实照片：中亚阿纳乌�
   看这张照片先找清真寺的建筑形制与周边环境，再读署名里的分工——一张照片的诞生，需要一个拍摄者、一个制版师和一个出版机构。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于中亚图像序列的纪实照片文献《Mosquée d'Anaou près d'Askabad (Turkestan) / H[enri] Duval ; [photogr. reprod. p》，作者或署名为Cintract,
-  Albert，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: '![Mosquée d''Anaou près d''Askabad (Turkestan) / H\[enri\] Duval ; \[photogr. reprod. par A. Cintract pour
-  la\] Société de géographie](https://photo20c.chenhua.net/photos/1900s/auto-9598da5c-85868bc0.jpg)
-
-  A documentary photograph taken between 1900 and 1920: the mosque at Askabad near Anau in Central Asia (now in the Mary region
-  of Turkmenistan), by Henri Duval, reproduced by A. Cintract (1872-1954) for the Société de géographie, in the Bibliothèque
-  nationale de France, no. btv1b53028419j, open via Wikimedia Commons, public domain. The source site''s theme is marked as
-  "Turkestan Russe".
-
-  Anau is'
-why_here_zh: 《Mosquée d'Anaou près d'Askabad (Turkestan) / H[enr》（Cintract, Albert，1900）为中亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Mosquée d'Anaou près d'Askabad (Turkestan) / H[enri] Duval ; [photogr. (Cintract, Albert, 1900) adds a 纪实照片 sample
-  to the 中亚 sequence for comparison across periods, media and visual conventions.
+description_zh: Mosquée d'Anaou près d'Askabad (Turkestan) / H[enri] Duval ; [photogr. reprod. par A. Cintract pour la] Société
+  de géographie（Cintract, Albert，1900）以纪实照片完成，属于中亚的街巷题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: Mosquée d'Anaou près d'Askabad (Turkestan) / H[enri] Duval ; [photogr. reprod. par A. Cintract pour la] Société
+  de géographie (Cintract, Albert, 1900) — documentary photograph from Central Asia, streets theme, listed under the human
+  world. Composition, light and material can all serve as entry points for comparison with other works in the sequence.
+why_here_zh: 在中亚的街巷题材条目之间，Mosquée d'Anaou près d'Askabad (Turkestan) / H[enri] Duval ; [photogr. reprod. par A. Cintract pour
+  la] Société de géographie（Cintract, Albert，1900）以纪实照片的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: The Central Asia sequence keeps Mosquée d'Anaou près d'Askabad (Turkestan) / H[enri] Duval ; [photogr. reprod.
+  par A. Cintract pour la] Société de géographie (Cintract, Albert, 1900) for its documentary photograph handling of the streets
+  theme; set beside neighbouring periods in the same sequence, both change and continuity come into view.
 story_routes:
 - feast-chess-market
 technique_tags:
@@ -127,14 +123,19 @@ related:
 - curated-ca-1865-saddle-gear-of-central-asians-wd-a4c8b4
 - curated-ca-1865-types-of-nationalities-in-the-tu-1887df
 - curated-ca-1865-types-of-nationalities-in-the-tu-52c08b
-purpose_en: Adds a 纪实照片 sample to the 中亚 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: 'A documentary photograph entry for the Central Asia sequence: Mosquée d''Anaou près d''Askabad (Turkestan) /
+  H[enri] Duval ; [photogr. reprod. par A. Cintract pour la] Société de géographie (Cintract, Albert, 1900), set beside works
+  of the same region and period.'
 collection_tier: core
-purpose_zh: 为中亚图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 中亚序列的纪实照片一栏里添上Mosquée d'Anaou près d'Askabad (Turkestan) / H[enri] Duval ; [photogr. reprod. par A. Cintract pour
+  la] Société de géographie（Cintract, Albert，1900），供同题材作品交错参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Mosquée d'Anaou près d'Askabad (Turkestan) / H\[enri\] Duval ; \[photogr. reprod. par A. Cintract pour la\] Société de géographie](https://photo20c.chenhua.net/photos/1900s/auto-9598da5c-85868bc0.jpg)

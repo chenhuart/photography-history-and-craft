@@ -67,15 +67,14 @@ note: '一张 1943 年 6 月 25 日由 ACME 新闻图片社拍摄的艾达·怀�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 767e983bd76d9233aed9e0ad0cc9d6b4b87a0c4777b1443054ca603f9082166e
-description_zh: 本页是一件收录于北美图像序列的摄影文献《艾达·怀曼在暗房》，作者或署名为ACME Newspictures，年代著录为1943-06-25。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo of Ida Wyman working in the darkroom, taken by ACME News Photo Agency on June 25, 1943: Record Source
-  Wikimedia Commons, Public Domain. The picture shows Wyman operating in the darkroom - she later became the legendary photographer
-  of "Vogue". She bought her first camera from the World''s Fair in her early years, and worked from an assistant to a member
-  of the photography team. The darkroom was the birthplace of photography in that era: every newspaper and magazine photo
-  went through the process of developing, stopping, fixing, and washing. The temperature and time determine the tone. T'
-why_here_zh: 《艾达·怀曼在暗房》（ACME Newspictures，1943-06-25）为北美序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Ida Wyman in the ACME Darkroom (1943 ACME press photo).jpg (ACME Newspictures, 1943-06-25) adds a 摄影 sample to
-  the 北美 sequence for comparison across periods, media and visual conventions.
+description_zh: Ida Wyman in the ACME Darkroom (1943 ACME press photo).jpg（ACME Newspictures，1943-06-25）为北美的摄影作品，题材属历史，与同序列的历史主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: 'Ida Wyman in the ACME Darkroom (1943 ACME press photo).jpg (ACME Newspictures, 1943-06-25) is executed in
+  photography and belongs to the history theme of North America. There is much to compare: the placing of the subject, the
+  handling of empty space and the texture of the material.'
+why_here_zh: 选入Ida Wyman in the ACME Darkroom (1943 ACME press photo).jpg，是为了给北美序列的历史题材补一件摄影（ACME Newspictures，1943-06-25）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: ACME Newspictures's Ida Wyman in the ACME Darkroom (1943 ACME press photo).jpg (1943-06-25) appears in the North
+  America sequence for the texture of its photography and its handling of the history theme; placed with works from other
+  periods, lines of continuity and break become clearer.
 story_routes:
 - workshop-workshop-collector
 technique_tags:
@@ -97,7 +96,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 摄影 sample to the 北美 sequence, dated 1943-06-25, for comparison with related works across periods.
+purpose_en: Within the North America sequence, Ida Wyman in the ACME Darkroom (1943 ACME press photo).jpg (ACME Newspictures,
+  1943-06-25) provides a photography point of comparison on the history theme.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 20century
@@ -108,10 +108,12 @@ image_bytes: 162927
 image_original_sha256: 5b951bdf04a76d4a9e6f3aa31c87df63e55d7749d6caf5915c5f86aea18402b9
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件摄影样本，年代著录为1943-06-25，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Ida Wyman in the ACME Darkroom (1943 ACME press photo).jpg（ACME Newspictures，1943-06-25）在北美序列中占一个摄影的位置，便于比较同题材作品的构图与材料。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

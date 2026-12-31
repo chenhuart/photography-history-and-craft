@@ -80,17 +80,13 @@ note: '一张 1945 年 11 月 21 日的东京纪实照片：战后的东京街�
   看这张照片先看摊位与背景：摊子的简陋与街景的残破如何同框——一座被炸平的城市，先从路边摊重新活起——生计比废墟恢复得快——生计比废墟先恢复。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于东亚图像序列的纪实照片文献《Tokyo street stal 1945 SLNSW FL9537650》，作者或署名为Ray Olson，年代著录为1945。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo of Tokyo on November 21, 1945: On the streets of post-war Tokyo, a street stall opened
-  next to the ruins. The record is signed by Ray Olson and is a silver halide film negative (vintage film negative). It belongs
-  to the collection of the State Library of New South Wales and is open to the public domain through Wikimedia Commons.
-
-  The formal supply system has not yet been restored, and street businesses maintain the daily operations of the city. In
-  Tokyo at the end of 1945, black markets and roadside stalls were the true form of the urban economy in the early days of
-  the war.'
-why_here_zh: 《Tokyo street stal 1945 SLNSW FL9537650》（Ray Olson，1945）为东亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Tokyo street stal 1945 SLNSW FL9537650 (Ray Olson, 1945) adds a 纪实照片 sample to the 东亚 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: 东亚的街巷题材作品Tokyo street stal 1945 SLNSW FL9537650（Ray Olson，1945）以纪实照片完成。读这张图时不妨留意主体的安排、背景的衬托，以及纪实照片特有的质感与痕迹。
+description_en: The East Asia work Tokyo street stal 1945 SLNSW FL9537650 (Ray Olson, 1945) is made in documentary photograph.
+  Note the arrangement of the subject, the setting behind it, and the grain and marks particular to the documentary photograph.
+why_here_zh: Tokyo street stal 1945 SLNSW FL9537650（Ray Olson，1945）被收进东亚序列，看重的是它的纪实照片质地与街巷题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: Ray Olson's Tokyo street stal 1945 SLNSW FL9537650 (1945) appears in the East Asia sequence for the texture of
+  its documentary photograph and its handling of the streets theme; placed with works from other periods, lines of continuity
+  and break become clearer.
 story_routes:
 - rock-to-canvas
 technique_tags:
@@ -112,14 +108,17 @@ related:
 - aic-articles-of-china-1843
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
-purpose_en: Adds a 纪实照片 sample to the 东亚 sequence, dated 1945, for comparison with related works across periods.
+purpose_en: Within the East Asia sequence, Tokyo street stal 1945 SLNSW FL9537650 (Ray Olson, 1945) provides a documentary
+  photograph point of comparison on the streets theme.
 collection_tier: core
-purpose_zh: 为东亚图像序列补充一件纪实照片样本，年代著录为1945，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 东亚序列的一件纪实照片样本：Tokyo street stal 1945 SLNSW FL9537650，1945，可与同地区及跨时段的街巷题材作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Tokyo street stal 1945 SLNSW FL9537650](https://photo20c.chenhua.net/photos/1940s/auto-45437cda-872193bf.jpg)

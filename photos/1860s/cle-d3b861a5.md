@@ -75,17 +75,14 @@ note: '一张 1863 至 1870 年间拍摄的影像：西姆拉（Simla）康伯�
   看这张照片先找道路与桥的走向：人工建设的秩序如何摆进山地；再看树冠与远景——Mall 的景观价值正在于「建设过的自然」，这也是读殖民山地城镇的一把钥匙。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Simla. The Mall near Combermere Bridge》，作者或署名为Samuel Bourne，年代著录为1863–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An image taken between 1863 and 1870 of the Mall near Combermere Bridge in Simla. Attributed to British photographer
-  Samuel Bourne (1834–1912), now in the collection of the Cleveland Museum of Art (No. 2024.5.4), open under CC0.
-
-  The source station description only gives the title, and the details of the picture need to be verified. Shimla is a hilly
-  summer resort in British India, the Mall is the main boulevard in the town, and Combermere Bridge is the landmark of the
-  town - these kinds of photos take public spaces in colonial society: tree-lined avenues, bridges, and distant mountains
-  form th'
-why_here_zh: 《Simla. The Mall near Combermere Bridge》（Samuel Bourne，1863–70）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Simla. The Mall near Combermere Bridge (Samuel Bourne, 1863–70) adds a 纪实照片 sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Simla. The Mall near Combermere Bridge（Samuel Bourne，1863–70）收在人间主题之下，跨地域，纪实照片，街巷题材。它可与同地区及跨年代的街巷题材作品对照，看同一种题材怎样被不同的纪实照片处理。
+description_en: Simla. The Mall near Combermere Bridge (Samuel Bourne, 1863–70) is a documentary photograph work from a transregional
+  context on the streets theme, set with the human world works of the sequence. Begin with the overall layout, then move to
+  local detail and surface.
+why_here_zh: 跨地域序列收下Simla. The Mall near Combermere Bridge（Samuel Bourne，1863–70），看的是它以纪实照片处理街巷题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: In the transregional sequence, Simla. The Mall near Combermere Bridge (Samuel Bourne, 1863–70) serves as an example
+  of documentary photograph and streets imagery; set against works from the same region and elsewhere, it shows how photography
+  conventions carried on and changed over time.
 story_routes:
 - workshop-workshop-collector
 technique_tags:
@@ -107,14 +104,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1863–70, for comparison with related works across periods.
+purpose_en: Simla. The Mall near Combermere Bridge (Samuel Bourne, 1863–70) joins the transregional sequence as a documentary
+  photograph point of reference on the streets theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1863–70，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Simla. The Mall near Combermere Bridge（Samuel Bourne，1863–70）收入跨地域序列，让纪实照片在这一段年代里有了可比对的一件。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Simla. The Mall near Combermere Bridge](https://photo19c.chenhua.net/photos/1860s/cle-d3b861a5-17b1d79a.jpg)

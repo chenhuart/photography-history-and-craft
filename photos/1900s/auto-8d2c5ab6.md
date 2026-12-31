@@ -88,17 +88,14 @@ note: '一张约 1900 年的纪实照片：菲律宾马尼拉的街景，编号 
   看这张照片先数街道上的车辆与篷盖，再找背景那座圆顶塔楼——一条街上的交通工具，就能判断一座城市的年代。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于东南亚图像序列的纪实照片文献《Street scene in Manila, Philippines, ca.1900 (CHS-1578)》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photograph circa 1900: Street scene in Manila, Philippines, number CHS-1578, unknown author,
-  image is in the public domain via Wikimedia Commons. The source station description describes: There are two-story buildings
-  on both sides of the street. There are about ten carts pulled by horses or oxen on the street. Many buildings have awnings
-  on the outside to protect the sidewalks and pedestrians. A dome tower can be seen in the background.
-
-  Manila at the turn of the century was an important port in Southeast Asia at the end of Spanish colonial rule: two-story
-  shop buildings (bahay n'
-why_here_zh: 《Street scene in Manila, Philippines, ca.1900 (CHS-》（作者不详（源站未著录），1900）为东南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Street scene in Manila, Philippines, ca.1900 (CHS-1578) (作者不详（源站未著录）, 1900) adds a 纪实照片 sample to the 东南亚 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Street scene in Manila, Philippines, ca.1900 (CHS-1578)由佚名作于1900，东南亚，纪实照片，面孔题材。它被放进人间主题与东南亚序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: Street scene in Manila, Philippines, ca.1900 (CHS-1578) (an unknown maker, 1900) comes from Southeast Asia
+  and is made in documentary photograph. It belongs to the faces theme under the human world; read with other entries for
+  differences in composition, light and material.
+why_here_zh: 选入Street scene in Manila, Philippines, ca.1900 (CHS-1578)，是为了给东南亚序列的面孔题材补一件纪实照片（佚名，1900）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: 'Street scene in Manila, Philippines, ca.1900 (CHS-1578) (an unknown maker, 1900) joins the Southeast Asia sequence
+  because it pairs documentary photograph with the faces theme: it can be read against entries from other periods and other
+  regions alike.'
 story_routes:
 - continuous-narrative
 technique_tags:
@@ -120,14 +117,17 @@ related:
 - curated-sea-1860-samurai-with-sword-e86821
 - curated-sea-1890-burmese-paddy-boat-photograph-by-980b33
 - curated-sea-1895-burmese-man-fbe393
-purpose_en: Adds a 纪实照片 sample to the 东南亚 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Street scene in Manila, Philippines, ca.1900 (CHS-1578) (an unknown maker, 1900) takes a documentary photograph
+  spot in the Southeast Asia sequence, linking works of the same region across periods.
 collection_tier: core
-purpose_zh: 为东南亚图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Street scene in Manila, Philippines, ca.1900 (CHS-1578)——东南亚序列中的纪实照片条目（1900），供与同地区及跨区域的面孔题材作品对读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Street scene in Manila, Philippines, c](https://photo20c.chenhua.net/photos/1900s/auto-8d2c5ab6-e6ed428b.jpg)

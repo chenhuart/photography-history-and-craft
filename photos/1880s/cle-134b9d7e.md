@@ -72,18 +72,13 @@ note: '一张 1886 年的纪实照片「Maharaja of Rewa in Prayer」：雷瓦�
   19 世纪的印度影像里属少见品类——多数宫廷照选择正装仪态，一张祈祷中的王公提供了权力形象之外的另一面。看这张照片先看身体姿态：朝向、手势与低头的角度，祈祷影像的全部信息都在这副身体语言上，而非背景。祈祷中的王公远离了仪式排场——身体语言成了权力影像之外的另一份档案。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Maharaja of Rewa in Prayer》，作者或署名为Raja Deen Dayal，年代著录为1886。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1886 documentary photo "Maharaja of Rewa in Prayer": the posture of the prince of Rewa during prayer.
-  Recorded as Raja Deen Dayal (1844–1905), now in the collection of the Cleveland Museum of Art (No. 2016.266.21), open to
-  CC0.
-
-  Rewa is a large state in the central part of present-day Madhya Pradesh; Deen Dayal took several portraits and ceremonial
-  images of the Maharaja of Rewa in the 1880s. In 1886, a set of images of the prince was compiled into a book - a single
-  portrait, a prayer portrait, a photo with the chief, and a photo with his classmates. These photos are not only realistic
-  recor'
-why_here_zh: 《Maharaja of Rewa in Prayer》（Raja Deen Dayal，1886）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Maharaja of Rewa in Prayer (Raja Deen Dayal, 1886) adds a 纪实照片 sample to the 跨地域 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: Maharaja of Rewa in Prayer由Raja Deen Dayal作于1886，跨地域，纪实照片，街巷题材。它被放进人间主题与跨地域序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: Maharaja of Rewa in Prayer (Raja Deen Dayal, 1886) is a work from a transregional context in documentary photograph
+  on the streets theme. Composition, light and the handling of the material all reward a close look; catalogue details follow
+  the source page.
+why_here_zh: 选入Maharaja of Rewa in Prayer，是为了给跨地域序列的街巷题材补一件纪实照片（Raja Deen Dayal，1886）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: 'Adding Maharaja of Rewa in Prayer (Raja Deen Dayal, 1886) to the transregional sequence has to do with documentary
+  photograph and streets: it gives this thread one more comparable work and gives transregional comparison a foothold.'
 story_routes:
 - orientalism-countergaze
 technique_tags:
@@ -105,14 +100,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1886, for comparison with related works across periods.
+purpose_en: Maharaja of Rewa in Prayer (Raja Deen Dayal, 1886) takes a documentary photograph spot in the transregional sequence,
+  linking works of the same region across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1886，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Maharaja of Rewa in Prayer（Raja Deen Dayal，1886）在跨地域序列中占一个纪实照片的位置，便于比较同题材作品的构图与材料。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Maharaja of Rewa in Prayer](https://photo19c.chenhua.net/photos/1880s/cle-134b9d7e-fc078a78.jpg)

@@ -77,17 +77,12 @@ note: '一张 1945 年 2 月 23 日的硫磺岛纪实照片：海军陆战队士
   看这张照片先数人：六名升旗者的站位与姿态——一张被复制过千万次的照片，原始构图仍然有力——六个人抬着一面旗，山岩的颗粒感清晰可见——火山灰的坡面上，六个身影撑起一面旗。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于东亚图像序列的纪实照片文献《硫磺岛上的旗》，作者或署名为Joe Rosenthal，年代著录为1945-02-23。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo of Iwo Jima on February 23, 1945: Marines raised the American flag on the top of Mount
-  Suribachi, and six flag raisers worked together to hoist the Stars and Stripes to the top of the volcanic rock. Credited
-  to Joe Rosenthal, image public domain via Wikimedia Commons.
-
-  The Battle of Iwo Jima was one of the most tragic battles in the Pacific War. The moment the flag was raised was broadcast
-  by the Associated Press, it became the most famous image of World War II. It was later printed on stamps, cast into a commemorative
-  bronze statue, and reproduced countless times. How a pho'
-why_here_zh: 《硫磺岛上的旗》（Joe Rosenthal，1945-02-23）为东亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 硫磺岛上的旗 (Joe Rosenthal, 1945-02-23) adds a 纪实照片 sample to the 东亚 sequence for comparison across periods, media
-  and visual conventions.
+description_zh: 硫磺岛上的旗（Joe Rosenthal，1945-02-23）是一件东亚纪实照片作品，题材为战火。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: 硫磺岛上的旗 (Joe Rosenthal, 1945-02-23) — documentary photograph from East Asia, war theme, listed under human
+  affairs. Composition, light and material can all serve as entry points for comparison with other works in the sequence.
+why_here_zh: 东亚序列收下硫磺岛上的旗（Joe Rosenthal，1945-02-23），看的是它以纪实照片处理战火题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: Placed in the East Asia sequence, 硫磺岛上的旗 (Joe Rosenthal, 1945-02-23) adds a documentary photograph sample and
+  a reference point for the war theme; read with works from the same region and beyond, the thread becomes fuller.
 story_routes:
 - continuous-narrative
 technique_tags:
@@ -109,14 +104,17 @@ related:
 - aic-articles-of-china-1843
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
-purpose_en: Adds a 纪实照片 sample to the 东亚 sequence, dated 1945-02-23, for comparison with related works across periods.
+purpose_en: 'A documentary photograph entry for the East Asia sequence: 硫磺岛上的旗 (Joe Rosenthal, 1945-02-23), set beside works
+  of the same region and period.'
 collection_tier: core
-purpose_zh: 为东亚图像序列补充一件纪实照片样本，年代著录为1945-02-23，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 东亚序列的纪实照片一栏里添上硫磺岛上的旗（Joe Rosenthal，1945-02-23），供同题材作品交错参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![硫磺岛上的旗](https://photo20c.chenhua.net/photos/1940s/commons-1945-iwojima-d73062cd.jpg)

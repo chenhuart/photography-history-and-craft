@@ -68,15 +68,15 @@ note: '一张 1861 年瑞典摄影相册页的照片：《1861 年兰斯克鲁�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: e51a052b15aaa70e3ca8bf962de3e653e83eab57d7134c587f7e783b927c4069
-description_zh: 本页是一件收录于欧洲图像序列的摄影文献《1861年摄影相册》，作者或署名为Mats Landin，年代著录为1861。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo of an 1861 Swedish photographic album page: Photographic Album of Prisoners at Landskrona Fortress
-  1861, attributed to Mats Landin, source Wikimedia Commons, CC0. Landskrona is a fortress city in southern Sweden. This photo
-  album systematically photographed the prisoners held there. Photos of prisoners at that time were mostly frontal busts with
-  numbered annotations for identification and file management. This page photo album is one of the earliest forms of compiling
-  photos into an album: sorting and numbering have been the language of books since then - one frame per page or several'
-why_here_zh: 《1861年摄影相册》（Mats Landin，1861）为欧洲序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Ur Photografiskt Album för år 1861 öfver fångar förvarade å Landskrona (Mats Landin, 1861) adds a 摄影 sample to
-  the 欧洲 sequence for comparison across periods, media and visual conventions.
+description_zh: 欧洲的历史主题下收有历史题材的摄影作品Ur Photografiskt Album för år 1861 öfver fångar förvarade å Landskrona fästning - NMA.0056768
+  (1).jpg（Mats Landin，1861）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: Ur Photografiskt Album för år 1861 öfver fångar förvarade å Landskrona fästning - NMA.0056768 (1).jpg, made
+  by Mats Landin in 1861, is from Europe, in photography, on the history theme. It sits within history and the Europe sequence,
+  to be read beside works of the same region and of other periods; details follow the source page.
+why_here_zh: 把Ur Photografiskt Album för år 1861 öfver fångar förvarade å Landskrona fästning - NMA.0056768 (1).jpg（Mats Landin，1861）放进欧洲序列，既补摄影样本，也给历史题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: 'Adding Ur Photografiskt Album för år 1861 öfver fångar förvarade å Landskrona fästning - NMA.0056768 (1).jpg
+  (Mats Landin, 1861) to the Europe sequence has to do with photography and history: it gives this thread one more comparable
+  work and gives transregional comparison a foothold.'
 story_routes:
 - rock-to-canvas
 technique_tags:
@@ -98,7 +98,8 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 摄影 sample to the 欧洲 sequence, dated 1861, for comparison with related works across periods.
+purpose_en: Within the Europe sequence, Ur Photografiskt Album för år 1861 öfver fångar förvarade å Landskrona fästning -
+  NMA.0056768 (1).jpg (Mats Landin, 1861) provides a photography point of comparison on the history theme.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 19century
@@ -109,10 +110,12 @@ image_bytes: 327560
 image_original_sha256: 3444d603fccf6d3bcc98c2cb02ab878b6a77832a26d76601a7937591e94ebf04
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件摄影样本，年代著录为1861，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 欧洲序列的一件摄影样本：Ur Photografiskt Album för år 1861 öfver fångar förvarade å Landskrona fästning - NMA.0056768 (1).jpg，1861，可与同地区及跨时段的历史题材作品对照。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

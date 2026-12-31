@@ -83,17 +83,14 @@ note: '一张约 1900 年的纪实照片：冯·兰克图书馆（von Ranke Libr
   看这张照片先找书架与阅览座位的布局，再留意空间的高度与采光：一座十九世纪末新建的大学图书馆如何把「藏书」变成「可阅读的空间」，画面里有答案。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Von Ranke Library Interiors circa 1900》，作者或署名为Syracuse University，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo circa 1900: interior of the von Ranke Library. Record from Syracuse University Photograph
-  Collection, open via Wikimedia Commons, public domain.
-
-  Source records add to the history of the library: it spent about a year in the basement of the Hall of Languages, before
-  moving into a purpose-built new building in March-April 1889, in what is today the Tolley Humanities Building. In other
-  words, the von Ranke Library around 1900 was in the early stages of a new building: bookshelves, reading spaces and book
-  collections were beginning to take shape, and the photos recorded it was'
-why_here_zh: 《Von Ranke Library Interiors circa 1900》（Syracuse University，1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Von Ranke Library Interiors circa 1900 (Syracuse University, 1900) adds a 纪实照片 sample to the 跨地域 sequence for
-  comparison across periods, media and visual conventions.
+description_zh: 跨地域的人间主题下收有街巷题材的纪实照片作品Von Ranke Library Interiors circa 1900（Syracuse University，1900）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: Von Ranke Library Interiors circa 1900 (Syracuse University, 1900) is a work from a transregional context
+  in documentary photograph on the streets theme. Composition, light and the handling of the material all reward a close look;
+  catalogue details follow the source page.
+why_here_zh: 给跨地域序列添上Von Ranke Library Interiors circa 1900（Syracuse University，1900），理由与纪实照片和街巷有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: 'Two things secure Von Ranke Library Interiors circa 1900 (Syracuse University, 1900) its place in the transregional
+  sequence: its documentary photograph medium and its comparability on the streets theme; set with works from elsewhere, photography
+  traditions can be seen in flux.'
 story_routes:
 - who-paints-anonymous-women
 technique_tags:
@@ -115,14 +112,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: In the transregional sequence, Von Ranke Library Interiors circa 1900 (Syracuse University, 1900) serves as a
+  documentary photograph example of streets imagery.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Von Ranke Library Interiors circa 1900（1900）放在跨地域人间主题下，作为纪实照片样本与同序列作品互参。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Von Ranke Library Interiors circa 1900](https://photo20c.chenhua.net/photos/1900s/auto-18bef42e-76991c48.png)

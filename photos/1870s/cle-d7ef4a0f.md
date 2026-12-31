@@ -80,17 +80,14 @@ note: '一张约 1871 年的摄影影像，题名《Woman in Lorraine Dress》�
   看这张照片先看衣料、头饰与刺绣——洛林服饰的识别点多在细节；再想照片的用途：布朗的照片既是艺术，也是地方文化的档案。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Woman in Lorraine Dress》，作者或署名为Adolphe Braun，年代著录为c. 1871。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photographic image, circa 1871, titled Woman in Lorraine Dress, by the French photographer Adolphe Braun
-  (1812–1877); sourced from the Cleveland Museum of Art (Collection No. 1999.109), open to CC0 1.0.
-
-  The source website does not provide a description of the picture. The confirmable information comes from the title and author:
-  Brown is a textile manufacturer-turned-photographer born in Alsace. He is famous for his albums of landscapes, flowers,
-  and Alsatian customs. His studio produces a large number of art photos for the collection market. After the Franco-Prussian
-  War (1870–1871), the sit'
-why_here_zh: 《Woman in Lorraine Dress》（Adolphe Braun，c. 1871）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Woman in Lorraine Dress (Adolphe Braun, c. 1871) adds a 纪实照片 sample to the 跨地域 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: Adolphe Braun的Woman in Lorraine Dress（c. 1871）以纪实照片呈现面孔题材，属于跨地域的人间一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: Under the human world comes the documentary photograph work Woman in Lorraine Dress (Adolphe Braun, c. 1871)
+  from a transregional context, on the faces theme. Watch how the eye is led, how light and dark are spread, and how the surface
+  of the material reads.
+why_here_zh: Woman in Lorraine Dress（Adolphe Braun，c. 1871）之所以在跨地域序列里，是因为它把面孔题材做成了纪实照片的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: Adolphe Braun's Woman in Lorraine Dress (c. 1871) appears in the transregional sequence for the texture of its
+  documentary photograph and its handling of the faces theme; placed with works from other periods, lines of continuity and
+  break become clearer.
 story_routes:
 - faith
 technique_tags:
@@ -112,14 +109,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated c. 1871, for comparison with related works across periods.
+purpose_en: Adds Adolphe Braun's Woman in Lorraine Dress (c. 1871) to the transregional sequence as a further documentary
+  photograph sample to read alongside related works.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为c. 1871，便于与同地区及跨时段条目对照阅读。
+purpose_zh: c. 1871的跨地域纪实照片参照：Woman in Lorraine Dress，可与相邻时段的作品并置阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Woman in Lorraine Dress](https://photo19c.chenhua.net/photos/1870s/cle-d7ef4a0f-558692e8.jpg)

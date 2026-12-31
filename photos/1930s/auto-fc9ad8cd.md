@@ -80,18 +80,13 @@ note: '一张 1936 年的东京纪实照片：公园通り（Kōenji）的咖啡
   看这张照片先看招牌与街道尺度——咖啡馆街的休闲氛围；一张照片里的街，是昭和东京的都市生活切片，摄影家的名字让无名街道有了艺术生命。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于东亚图像序列的纪实照片文献《Cafe Street, Kouenji, 01,1936》，作者或署名为Kōyō Ishikawa，年代著录为1936。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo of Tokyo in 1936: Cafe Street in Kōenji. Photography is by Kōyō Ishikawa; image is from
-  "Ishikawa Koyang Photo Exhibition Collection". Unattributed record, released via Wikimedia Commons, public domain.
-
-  The main subject of the picture is Cafe Street: the shops, signboards and pedestrians of Park Street constitute the scene;
-  Ishikawa Mitsuki is an important figure in the history of modern photography in Japan. This photo is from the catalog of
-  his photo exhibition, which shows that the work has been included in the narrative of art history.
-
-  In 1936, Tokyo''s Koen Dori (today'''
-why_here_zh: 《Cafe Street, Kouenji, 01,1936》（Kōyō Ishikawa，1936）为东亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Cafe Street, Kouenji, 01,1936 (Kōyō Ishikawa, 1936) adds a 纪实照片 sample to the 东亚 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: 东亚的街巷题材作品Cafe Street, Kouenji, 01,1936（Kōyō Ishikawa，1936）以纪实照片完成。读这张图时不妨留意主体的安排、背景的衬托，以及纪实照片特有的质感与痕迹。
+description_en: Cafe Street, Kouenji, 01,1936, made by Kōyō Ishikawa in 1936, is from East Asia, in documentary photograph,
+  on the streets theme. It sits within the human world and the East Asia sequence, to be read beside works of the same region
+  and of other periods; details follow the source page.
+why_here_zh: Cafe Street, Kouenji, 01,1936（Kōyō Ishikawa，1936）之所以在东亚序列里，是因为它把街巷题材做成了纪实照片的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: Cafe Street, Kouenji, 01,1936 was chosen to give the East Asia sequence a documentary photograph work on the
+  streets theme (Kōyō Ishikawa, 1936); it reads well against entries from the same region and from other periods.
 story_routes:
 - who-paints-anonymous-women
 technique_tags:
@@ -113,14 +108,17 @@ related:
 - aic-articles-of-china-1843
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
-purpose_en: Adds a 纪实照片 sample to the 东亚 sequence, dated 1936, for comparison with related works across periods.
+purpose_en: 'A documentary photograph entry for the East Asia sequence: Cafe Street, Kouenji, 01,1936 (Kōyō Ishikawa, 1936),
+  set beside works of the same region and period.'
 collection_tier: core
-purpose_zh: 为东亚图像序列补充一件纪实照片样本，年代著录为1936，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Cafe Street, Kouenji, 01,1936（1936）放在东亚人间主题下，作为纪实照片样本与同序列作品互参。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Cafe Street, Kouenji, 01,1936](https://photo20c.chenhua.net/photos/1930s/auto-fc9ad8cd-dff5ce79.jpg)

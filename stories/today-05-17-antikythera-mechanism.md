@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Crab_Nebula.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Clock_Tower_from_Su_Song%27s_Book_desmear.JPG
 chapters:
 - title: 缘起
   text: 安迪基西拉机械装置现在和德瑞克·约翰·德索拉·普莱斯制造并捐赠的重建品一起收藏于雅典国家考古博物馆。其余重建品位于美国蒙大拿州波兹曼市的美国电脑博物馆、纽约市的曼哈顿儿童博物馆和德国卡塞尔。 安迪基西拉机械装置是目前所知最古老的复杂科学计算机。该机械装置内含多个齿轮，有时被认为是世界上第一个模拟计算机，虽然其结构的完美代表在希腊化时代可能还有些更老的类似仪器尚未被发现。该机械装置可能是依照古希腊天文学家发展的天文学和数学理论制造，其年代大约是公元前150到100年之间。
@@ -37,9 +39,10 @@ chapters:
     caption: 安迪基西拉机械装置 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 77
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 安迪基西拉机械装置（希腊语：O μηχανισμός των Αντικυθήρων, O mēchanismós tōn Antikythērōn），又称为安提基特拉机械，是古希腊时期为了计算天体在天空中的位置而制造的青铜机械装置，属于模拟计算机。该机械装置是于1901年在希腊安迪基西拉岛附近的安迪基西拉沉船里发现的。该机械装置的制造年代约在公元前150到100年之间，至今已有二千多年。与此类似的复杂工艺技术直到14世纪时欧洲制造了天文钟后才重新出现。 法国海洋学家雅克-伊夫·库斯托最近一次探查该沉船是在1978年，但并未发现该机械装置其他相关的残骸。最近研究该机械装置的英国卡迪夫大学教授迈克尔·埃德蒙说：“该机械装置是如此的非凡，而且是仅此一件。这个设计是美丽的，其天文周期极为精确。这个机械装置的设计会让所有人惊讶得下巴脱落。无论是谁设计的都是非常仔细……在历史性和稀有度上，我必须承认这个机械装置比蒙娜丽莎还有价值”。

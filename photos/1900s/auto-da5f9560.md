@@ -82,17 +82,14 @@ note: '一张 1900 年的纪实照片：耶路撒冷亚美尼亚牧首（Armenia
   国会图书馆的编号与数字扫描让这张照片进入公共档案；公有领域意味着可自由使用。看这张照片先找胸前的十字与勋章：它们的数量与样式标记着牧首的职分；再看视线与姿态——正面端坐是肖像的庄重语法。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于西亚·北非图像序列的纪实照片文献《Armenian Patriarch of Jerusalem 1900》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo from 1900: Armenian Patriarch of Jerusalem. Record author unknown, source Wikimedia Commons,
-  public domain, held by the Library of Congress (no. ppmsca.13193). The source site records completely record the scene:
-  Patriarch Harootiun Vehabedian is sitting in front, wearing a hooded vestment, with a cross and other medals on his chest,
-  and holding a rosary in his hand.
-
-  The Armenian Apostolic Church is one of the oldest traditions of Christianity, and the Patriarch of Jerusalem is its leader
-  in the Holy Land. In the Near East in 1900, the Armenian community was experiencing an'
-why_here_zh: 《Armenian Patriarch of Jerusalem 1900》（作者不详（源站未著录），1900）为西亚·北非序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Armenian Patriarch of Jerusalem 1900 (作者不详（源站未著录）, 1900) adds a 纪实照片 sample to the 西亚·北非 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Armenian Patriarch of Jerusalem 1900由佚名作于1900，西亚·北非，纪实照片，街巷题材。它被放进人间主题与西亚·北非序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: Armenian Patriarch of Jerusalem 1900 (an unknown maker, 1900) comes from West Asia and North Africa and is
+  made in documentary photograph. It belongs to the streets theme under the human world; read with other entries for differences
+  in composition, light and material.
+why_here_zh: 在西亚·北非序列里，Armenian Patriarch of Jerusalem 1900（佚名，1900）是纪实照片与街巷题材的一件样本；与同地区及跨地域的作品对读，可看出西亚·北非摄影在年代与媒介上的延续。
+why_here_en: In the West Asia and North Africa sequence, Armenian Patriarch of Jerusalem 1900 (an unknown maker, 1900) serves
+  as an example of documentary photograph and streets imagery; set against works from the same region and elsewhere, it shows
+  how photography conventions carried on and changed over time.
 story_routes:
 - pilgrimage-trade-court
 technique_tags:
@@ -114,14 +111,17 @@ related:
 - aic-ibsamboul-colosse-medial-enfoui-du-speos-d-1849
 - aic-karnak-propylone-du-temple-de-khons-thebes-1849
 - aic-le-sphynx-vu-de-face-egypte-moyenne-plate-1849
-purpose_en: Adds a 纪实照片 sample to the 西亚·北非 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Armenian Patriarch of Jerusalem 1900 (an unknown maker, 1900) takes a documentary photograph spot in the West
+  Asia and North Africa sequence, linking works of the same region across periods.
 collection_tier: core
-purpose_zh: 为西亚·北非图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Armenian Patriarch of Jerusalem 1900（佚名，1900）在西亚·北非序列中占一个纪实照片的位置，便于比较同题材作品的构图与材料。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Armenian Patriarch of Jerusalem 1900](https://photo20c.chenhua.net/photos/1900s/auto-da5f9560-af503d7c.jpg)

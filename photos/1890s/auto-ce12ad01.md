@@ -85,16 +85,14 @@ note: '一张 1894 年的纪实照片：「Queen Victoria surrounded by her fami
   看这张照片先数代际的位置：两三代人如何围绕同一个中心排开——一张合影里，一张欧洲王室的家谱正在成形。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于中国图像序列的纪实照片文献《Queen Victoria surrounded by her family - Coburg, 1894 (1 of 2)》，作者或署名为Eduard Uhlenhuth，年代著录为1894。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1894 documentary photo: "Queen Victoria surrounded by her family – Coburg" - Queen Victoria surrounded
-  by her family, taken in the German city of Coburg. Record attributed to Eduard Uhlenhuth, available via Wikimedia Commons,
-  in the public domain. The source record states: This royal family portrait was taken at the Edinburgh Palace in Coburg,
-  two days after the wedding of Princess Victoria Melita of Saxe-Coburg-Gotha to Archduke Ernest of Hesse (April 19, 1894);
-  her descendants were all over the royal families of Europe at that time, so they were called "the family that ruled the
-  entire Eu'
-why_here_zh: 《Queen Victoria surrounded by her family - Coburg, 》（Eduard Uhlenhuth，1894）为中国序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Queen Victoria surrounded by her family - Coburg, 1894 (1 of 2) (Eduard Uhlenhuth, 1894) adds a 纪实照片 sample to
-  the 中国 sequence for comparison across periods, media and visual conventions.
+description_zh: Queen Victoria surrounded by her family - Coburg, 1894 (1 of 2)（Eduard Uhlenhuth，1894）是一件中国纪实照片作品，题材为面孔。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: 'Queen Victoria surrounded by her family - Coburg, 1894 (1 of 2) (Eduard Uhlenhuth, 1894) sits under the human
+  world: China, documentary photograph, faces theme. It can be set against works on the faces theme from other periods to
+  see how a different documentary photograph treats the same subject.'
+why_here_zh: 给中国序列添上Queen Victoria surrounded by her family - Coburg, 1894 (1 of 2)（Eduard Uhlenhuth，1894），理由与纪实照片和面孔有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: In the China sequence, Queen Victoria surrounded by her family - Coburg, 1894 (1 of 2) (Eduard Uhlenhuth, 1894)
+  serves as an example of documentary photograph and faces imagery; set against works from the same region and elsewhere,
+  it shows how photography conventions carried on and changed over time.
 story_routes:
 - war-disaster-witness
 technique_tags:
@@ -116,14 +114,17 @@ related:
 - curated-chn-1900-a-cantonese-boat-girl-john-thoms-649d5c
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
-purpose_en: Adds a 纪实照片 sample to the 中国 sequence, dated 1894, for comparison with related works across periods.
+purpose_en: In the China sequence, Queen Victoria surrounded by her family - Coburg, 1894 (1 of 2) (Eduard Uhlenhuth, 1894)
+  serves as a documentary photograph example of faces imagery.
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件纪实照片样本，年代著录为1894，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 中国序列的纪实照片一栏里添上Queen Victoria surrounded by her family - Coburg, 1894 (1 of 2)（Eduard Uhlenhuth，1894），供同题材作品交错参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Queen Victoria surrounded by her famil](https://photo19c.chenhua.net/photos/1890s/auto-ce12ad01-308511f8.jpg)

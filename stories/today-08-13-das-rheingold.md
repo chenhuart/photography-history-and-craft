@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Ed0002.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:1876Rhinemaidens.jpg
 chapters:
 - title: 缘起
   text: 莱茵河底。光线射入水中，幽亮的蓝绿色一层一层的暗下去，最深的地方几乎无可辨认。河水轻柔的流动，三位莱茵少女——水仙子 （Rhinemaidens）——悠闲地围着河底的石头嬉戏，随着她们的游动带起了“波浪的动机”。弗洛丝希德与姐妹们唱起了歌，赞美神圣的莱茵河水（“少女的动机”）。听到少女的歌声，尼伯龙根族的侏儒阿尔贝里希从阴暗的地下岩洞中爬出来，怀着激动的情欲他向少女们表示好感。少女们只是嬉笑他，诱他来追逐，可是无论阿尔贝里希如何努力，他都无法接近在水中自由来去的少女，便诅咒自己软弱无能（“侏儒的动机”）。这时阳光从河底反射上来，透出耀眼的金色光芒（“莱茵黄金的动机”），水仙们发出胜利的欢呼，唱起了黄金的赞歌。阿尔贝里希向她们打听那光从何处来，水仙们说是她们所守护的莱茵的黄金，这黄金有着奇异的魔力，谁能拿到用它做成指环，便得到统治世界的权力，但只有弃绝爱情的人才能够拥有（“少女的动机”/“黄金的动机”/“指环的动机”的变型/“禁欲的动机”/“侏儒的动机”等）。弗洛丝希德嘱咐她的姊妹们不要多言，因为怕被恶人听去。阿尔贝里希心中起了贪念，脸上露出了凶像，乘水仙们不注意跳入水中，他高声发誓从此没有爱情要过禁欲的生活，并伸手抓住了河底的黄金，随即消失在地的深处。惊慌的少女们尖叫着去追，却已来不及了，只听到阿尔贝里希诡异的笑声渐渐远去，（“禁欲的动机”/“指环的动机”）。当空中焦躁的声音全部安静，水面上升起了雾，遮蔽了所有。
@@ -42,9 +44,10 @@ chapters:
     caption: 莱茵的黄金 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 83
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 《莱茵的黄金》 （Das Rheingold）是《尼伯龙根的指环》 （Der Ring des Nibelungen）系列中四部歌剧的第一部，由瓦格纳作曲及编剧。《莱茵的黄金》于1869年9月22日于Munich Court Theatre首演，由August Kindermann 饰演Wotan，Heinrich Vogl饰演Loge，Wilhelm Fischer 饰演Alberich。 前奏曲缓缓的开始演奏，如平静的莱茵河水面。一连串的低音仿佛终年沉于河底的岩石，两个“自然的动机”相互纠缠涌出，接着出现了起伏音阶状的“波浪的动机”，三者结合掀起了水花。

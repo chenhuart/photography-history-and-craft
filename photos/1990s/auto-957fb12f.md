@@ -78,17 +78,12 @@ note: '一帧 1997 年的航天影像：火星探路者任务中的旅居者号�
   补充：画面中漫游车停在岩石旁，六轮与机械臂可见，地面散布碎石；帧出自 JPL 档案影像。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《Yogi Rock2》，作者或署名为NASA，年代著录为1997。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1997 aerospace image: the Sojourner rover on the Mars Pathfinder mission posing with the "Yogi rock". The
-  source is recorded as an archival image of the JPL Robotics Project. It was taken in July 1997. The record is attributed
-  to NASA and is in the public domain.
-
-  Sojourner''s working method on Mars is "drive over, stop, and look": the robotic arm extends its instrument to touch the
-  rock, taking pictures and analyzing its composition. The image takes its name from a rock visited by the rover - "Yoga Rock,"
-  as the team nicknamed it - and one of the first rock targets for humanity''s first Mars r'
-why_here_zh: 《Yogi Rock2》（NASA，1997）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Yogi Rock2 (NASA, 1997) adds a 航天影像 sample to the 太空 sequence for comparison across periods, media and visual
-  conventions.
+description_zh: 太空的人间主题下收有街巷题材的航天影像作品Yogi Rock2（NASA，1997）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: Yogi Rock2 (NASA, 1997) comes from space and is made in spaceflight image. It belongs to the streets theme
+  under the human world; read with other entries for differences in composition, light and material.
+why_here_zh: Yogi Rock2（NASA，1997）之所以在太空序列里，是因为它把街巷题材做成了航天影像的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。把它放回这一脉络，能看出材料与观看方式上的差别。
+why_here_en: Yogi Rock2 (NASA, 1997) is in the space sequence because it turns the streets theme into a spaceflight image
+  image; read with other entries, differences of period and medium come to the fore.
 story_routes:
 - faith-visualized
 technique_tags:
@@ -110,14 +105,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1997, for comparison with related works across periods.
+purpose_en: Within the space sequence, Yogi Rock2 (NASA, 1997) provides a spaceflight image point of comparison on the streets
+  theme.
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1997，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 1997的太空航天影像参照：Yogi Rock2，可与相邻时段的作品并置阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Yogi Rock2](https://photo20c.chenhua.net/photos/1990s/auto-957fb12f-389155f2.jpg)

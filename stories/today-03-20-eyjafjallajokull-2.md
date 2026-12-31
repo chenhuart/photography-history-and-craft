@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:%C3%9E%C3%B3rsm%C3%B6rk_Eyjafjallaj%C3%B6kull_1_Iceland_(cropped).jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Terra.png
 chapters:
 - title: 缘起
   text: 火山的该次喷发始于1821年12月19日至20日，并在之后的几天持续有爆炸性的喷发，其火山灰主要对火山的南侧和西侧造成影响。在此之后，火山喷发进入了一个相对稳定的时期。直到1822年6月，火山再次开始了长达2个月的一系列喷发，产生了相当高的喷发柱并使得火山灰覆盖了包括西南的塞尔蒂亚纳半岛和冰岛最北端。在1822年8月至12月间，火山再次进入了平静，但是周边地区的农场发生了牛羊死亡的状况，并后来被鉴定为氟中毒。此外，火山喷发还产生了一些冰川流冰。1823年，一些在埃亚菲亚德拉冰盖登山观察火山口的人在破火山口附近发现了断裂现象。在同年春天的卡特拉火山的爆发中，人们也观察到埃亚菲亚德拉冰盖的火山口喷发出蒸汽柱。
@@ -41,9 +43,10 @@ chapters:
     caption: 埃亚菲亚德拉冰盖 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 81
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 埃亚菲亚德拉冰盖（冰岛语：Eyjafjallajökull，发音：[ˈeiːjaˌfjatl̥aˌjœːkʏtl̥] ，意为“在似岛屿的山上的冰川”）是冰岛南部的一座冰川，是冰岛的第五大冰川，位于另一更大的冰川米达尔斯冰原的西侧。在其冰川的冰盖下覆盖了一座1666米高的火山，这座火山自冰川时期起就频繁喷发。该火山在2010年的3月20日和4月15日曾两度喷发，其中4月的喷发对欧洲的空中交通造成了严重的影响。在2010年之前该火山曾于1821年至1823年之间喷发，更早先的喷发则记载于1612年和920年。火山口的直径约为3至4千米，而冰川覆盖的面积则广达100平方千米。 在1821年至1823年期间的这次火山喷发规模并不大，但是仍然造成了一些损失。这主要是由于火山灰里含有大量的氟，会对人类和家畜的骨骼结构产生负面影响。

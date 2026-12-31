@@ -73,17 +73,14 @@ note: '一张 1863–70 年间的照片：《德里：皇帝宫殿，私厅（De
   补充：画面为德里皇帝宫殿私厅内部，厅堂与装饰构成主体；观看时先找厅堂的结构，再看装饰的分布。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Delhi. The Emperor's Palace. Interior of Dewani in Private Hall》，作者或署名为Samuel Bourne，年代著录为1863–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph from 1863–70: Delhi: Emperor''s Palace, interior of Dewani. Recorded as Samuel Bourne (1834–1912),
-  Cleveland Museum of Art (No. 2024.5.28), open CC0. There is no description attached to the source site, and the picture
-  is based on the title.
-
-  The emperor''s palace in Delhi''s Red Fort was occupied and renovated by the British army after the 1857 mutiny. The interior
-  of the palace became an "exhibition space of conquests"; "Dewani" is the emperor''s public audience hall (Diwan-i-Khas/Aam
-  type), and the title of the private hall indicates that the scene is taken deep into the palace. Bon'
-why_here_zh: 《Delhi. The Emperor's Palace. Interior of Dewani in》（Samuel Bourne，1863–70）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Delhi. The Emperor's Palace. Interior of Dewani in Private Hall (Samuel Bourne, 1863–70) adds a 纪实照片 sample to
-  the 南亚 sequence for comparison across periods, media and visual conventions.
+description_zh: 南亚的街巷题材作品Delhi. The Emperor's Palace. Interior of Dewani in Private Hall（Samuel Bourne，1863–70）以纪实照片完成。读这张图时不妨留意主体的安排、背景的衬托，以及纪实照片特有的质感与痕迹。
+description_en: The South Asia work Delhi. The Emperor's Palace. Interior of Dewani in Private Hall (Samuel Bourne, 1863–70)
+  is made in documentary photograph. Note the arrangement of the subject, the setting behind it, and the grain and marks particular
+  to the documentary photograph.
+why_here_zh: Delhi. The Emperor's Palace. Interior of Dewani in Private Hall归入南亚序列，着眼点在纪实照片与街巷两个面向：1863–70的这件作品可与同序列跨时段条目对照，也让南亚摄影的脉络多一个坐标。
+why_here_en: Samuel Bourne's Delhi. The Emperor's Palace. Interior of Dewani in Private Hall (1863–70) appears in the South
+  Asia sequence for the texture of its documentary photograph and its handling of the streets theme; placed with works from
+  other periods, lines of continuity and break become clearer.
 story_routes:
 - who-paints-anonymous-women
 technique_tags:
@@ -105,14 +102,17 @@ related:
 - aic-darjeeling-india-1860
 - cma-bullock-cart-delhi-1863
 - cma-shimla-and-the-taj-mahal-1860
-purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated 1863–70, for comparison with related works across periods.
+purpose_en: Brings Delhi. The Emperor's Palace. Interior of Dewani in Private Hall (Samuel Bourne, 1863–70) into the South
+  Asia sequence as a documentary photograph reference point for the streets theme.
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为1863–70，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为南亚序列添一件纪实照片：Delhi. The Emperor's Palace. Interior of Dewani in Private Hall，Samuel Bourne，1863–70——可与跨年代条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Delhi. The Emperor's Palace. Interior of Dewani in Private Hall](https://photo19c.chenhua.net/photos/1860s/cle-4704e9ef-99f17ebb.jpg)

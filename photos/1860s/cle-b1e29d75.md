@@ -77,17 +77,14 @@ note: '一帧摄于 1863 至 1870 年间的印度城市照片：《勒克瑙。�
   看这张照片先找门楼的体量与道路的走向：入口如何组织城市的方向感；再看门后的建筑轮廓——皇帝门之后的勒克瑙，在照片里是宫殿与花园的城市。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Lucknow. The Kaiser Pass and Southeast View》，作者或署名为Samuel Bourne，年代著录为1863–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph of an Indian city taken between 1863 and 1870: Lucknow. The Kaiser Pass and Southeast View (Lucknow.
-  The Kaiser Pass and Southeast View). The record is signed by Samuel Bourne (1834–1912, English). Currently in the collection
-  of the Cleveland Museum of Art, accession number 2024.5.35, open under CC0.
-
-  The source site does not attach a separate description of the scene; from the title, we can know that the scene is Lucknow''s
-  Emperor''s Gate and its southeast-facing cityscape: the gatehouse, road and distant buildings constitute the city entrance
-  of Lucknow in the 19th century. Luckno'
-why_here_zh: 《Lucknow. The Kaiser Pass and Southeast View》（Samuel Bourne，1863–70）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Lucknow. The Kaiser Pass and Southeast View (Samuel Bourne, 1863–70) adds a 纪实照片 sample to the 跨地域 sequence for
-  comparison across periods, media and visual conventions.
+description_zh: Lucknow. The Kaiser Pass and Southeast View（Samuel Bourne，1863–70）以纪实照片完成，属于跨地域的街巷题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: The transregional work Lucknow. The Kaiser Pass and Southeast View (Samuel Bourne, 1863–70) is made in documentary
+  photograph. Note the arrangement of the subject, the setting behind it, and the grain and marks particular to the documentary
+  photograph.
+why_here_zh: 跨地域序列收下Lucknow. The Kaiser Pass and Southeast View（Samuel Bourne，1863–70），看的是它以纪实照片处理街巷题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: The transregional sequence keeps Lucknow. The Kaiser Pass and Southeast View (Samuel Bourne, 1863–70) for its
+  documentary photograph handling of the streets theme; set beside neighbouring periods in the same sequence, both change
+  and continuity come into view.
 story_routes:
 - material
 technique_tags:
@@ -109,14 +106,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1863–70, for comparison with related works across periods.
+purpose_en: Lucknow. The Kaiser Pass and Southeast View (Samuel Bourne, 1863–70) joins the transregional sequence as a documentary
+  photograph point of reference on the streets theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1863–70，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Lucknow. The Kaiser Pass and Southeast View（Samuel Bourne，1863–70）是跨地域序列新收的纪实照片样本，可与人间主题下的其他作品互看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Lucknow. The Kaiser Pass and Southeast View](https://photo19c.chenhua.net/photos/1860s/cle-b1e29d75-43fe6521.jpg)

@@ -83,17 +83,13 @@ note: '一帧航天影像：挑战者号回收残骸中的轨道器部件，编�
   补充：画面中残骸陈列于扣留区，碎片边缘变形清晰，编号标记可见；帧编号 GPN-2004-00002，出自 NASA 档案影像。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《STS-51-L Recovered Debris (Orbiter) - GPN-2004-00002》，作者或署名为NASA，年代著录为1986。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A space image: Challenger recovers orbiter components from the wreckage, number GPN-2004-00002. The source
-  station record states: On January 28, 1986, the Challenger and seven crew members crashed due to the failure of the right
-  solid rocket booster O-ring. The search and rescue team spent several months transporting the wreckage from the Atlantic
-  Ocean back to the detention area at the Kennedy Space Center and Cape Canaveral. The reconstruction team separated and pieced
-  together the wreckage to find out the cause.
-
-  "Recovering the wreckage" is the silent and most arduous part of the accident i'
-why_here_zh: 《STS-51-L Recovered Debris (Orbiter) - GPN-2004-000》（NASA，1986）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: STS-51-L Recovered Debris (Orbiter) - GPN-2004-00002 (NASA, 1986) adds a 航天影像 sample to the 太空 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: STS-51-L Recovered Debris (Orbiter) - GPN-2004-00002（NASA，1986）收在天地主题之下，太空，航天影像，灾变题材。它可与同地区及跨年代的灾变题材作品对照，看同一种题材怎样被不同的航天影像处理。
+description_en: 'STS-51-L Recovered Debris (Orbiter) - GPN-2004-00002 (NASA, 1986) sits under the cosmos: space, spaceflight
+  image, disasters theme. It can be set against works on the disasters theme from other periods to see how a different spaceflight
+  image treats the same subject.'
+why_here_zh: 在太空序列中，STS-51-L Recovered Debris (Orbiter) - GPN-2004-00002（NASA，1986）被当作航天影像与灾变题材的样本使用；同地区与跨地域条目都可与它对照，摄影传统在不同年代的变化由此显形。
+why_here_en: STS-51-L Recovered Debris (Orbiter) - GPN-2004-00002 (NASA, 1986) is in the space sequence because it turns the
+  disasters theme into a spaceflight image image; read with other entries, differences of period and medium come to the fore.
 story_routes:
 - orientalism-countergaze
 technique_tags:
@@ -115,14 +111,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1986, for comparison with related works across periods.
+purpose_en: Brings STS-51-L Recovered Debris (Orbiter) - GPN-2004-00002 (NASA, 1986) into the space sequence as a spaceflight
+  image reference point for the disasters theme.
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1986，便于与同地区及跨时段条目对照阅读。
+purpose_zh: STS-51-L Recovered Debris (Orbiter) - GPN-2004-00002（NASA，1986）是太空序列新收的航天影像样本，可与天地主题下的其他作品互看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![STS-51-L Recovered Debris (Orbiter) - GPN-2004-00002](https://photo20c.chenhua.net/photos/1980s/auto-d2ab9b5f-21c0e321.jpg)

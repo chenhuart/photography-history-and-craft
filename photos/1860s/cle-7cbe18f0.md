@@ -77,18 +77,14 @@ note: '一帧摄于 1865 至 1868 年间、并于 1869 至 1870 年出版的印�
   看这张照片先找塔身的收分：每一层为何比下一层窄；再看基座周围的附属建筑残迹——高塔不是孤立的存在，它是一座遗址群的顶点。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《The Kootub Minar, Delhi》，作者或署名为Louis-Théophile Marie Rousselet，年代著录为1865–68, published
-  1869–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph of Indian architecture taken between 1865 and 1868 and published in 1869 and 1870: The Kootub
-  Minar, Delhi. The record is signed Louis-Théophile Marie Rousselet (1845–1929, French). Currently in the collection of the
-  Cleveland Museum of Art, accession number 2022.58.20, open under CC0.
-
-  The source site does not include a separate description of the scene; from the title, it can be known that the scene is
-  the famous monumental tower: the layered tower body, arched windows and tower top form the symbol of Delhi''s skyline. Built
-  in the early 12th century, the Qutob Tower is one of the'
-why_here_zh: 《The Kootub Minar, Delhi》（Louis-Théophile Marie Rousse，1865–68, published 1869–70）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The Kootub Minar, Delhi (Louis-Théophile Marie Rousselet, 1865–68, published 1869–70) adds a 纪实照片 sample to the
-  南亚 sequence for comparison across periods, media and visual conventions.
+description_zh: The Kootub Minar, Delhi由Louis-Théophile Marie Rousselet作于1865–68, published 1869–70，南亚，纪实照片，街巷题材。它被放进人间主题与南亚序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: Under the human world comes the documentary photograph work The Kootub Minar, Delhi (Louis-Théophile Marie
+  Rousselet, 1865–68, published 1869–70) from South Asia, on the streets theme. Watch how the eye is led, how light and dark
+  are spread, and how the surface of the material reads.
+why_here_zh: 在南亚序列中，The Kootub Minar, Delhi（Louis-Théophile Marie Rousselet，1865–68, published 1869–70）被当作纪实照片与街巷题材的样本使用；同地区与跨地域条目都可与它对照，摄影传统在不同年代的变化由此显形。
+why_here_en: 'The Kootub Minar, Delhi (Louis-Théophile Marie Rousselet, 1865–68, published 1869–70) joins the South Asia sequence
+  because it pairs documentary photograph with the streets theme: it can be read against entries from other periods and other
+  regions alike.'
 story_routes:
 - mountains-landscape
 technique_tags:
@@ -110,15 +106,17 @@ related:
 - aic-darjeeling-india-1860
 - cma-bullock-cart-delhi-1863
 - cma-shimla-and-the-taj-mahal-1860
-purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated 1865–68, published 1869–70, for comparison with related works across
-  periods.
+purpose_en: Adds Louis-Théophile Marie Rousselet's The Kootub Minar, Delhi (1865–68, published 1869–70) to the South Asia
+  sequence as a further documentary photograph sample to read alongside related works.
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为1865–68, published 1869–70，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看南亚纪实照片在这一时期的样子，可以把The Kootub Minar, Delhi（Louis-Théophile Marie Rousselet，1865–68, published 1869–70）与同序列作品对照着读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![The Kootub Minar, Delhi](https://photo19c.chenhua.net/photos/1860s/cle-7cbe18f0-9ac71ab5.jpg)

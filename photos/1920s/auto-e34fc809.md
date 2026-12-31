@@ -85,18 +85,14 @@ note: '一张约 1920 年的银盐照片：澳大利亚艺术家 Norman Lindsay 
   看这张照片先看光线如何落在人物与植被上——澳洲阳光下的摄影，连阴影都带着湿度；合影的姿态，是文化夫妻的公共形象管理。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Norman Lindsay and Rose Lindsay ca. 1920 photographer Harold Cazneaux A4219096r》，作者或署名为Harold
-  Cazneaux，年代著录为1920。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A silver halide photograph circa 1920: Australian artist Norman Lindsay with his wife Rose in Springwood,
-  Sydney. Photograph by Harold Cazneaux, a pioneer of Australian modernist photography; now in the State Library of New South
-  Wales (No. P1/996), in the public domain via Wikimedia Commons.
-
-  The picture is a photo of a couple: the two subjects are juxtaposed, and the Springwood residential environment forms the
-  background; Cazneaux''s photography is famous for its soft focus and light and shadow, and the transition between the characters
-  and the environment is soft, so the photo has a local wa'
-why_here_zh: 《Norman Lindsay and Rose Lindsay ca. 1920 photograp》（Harold Cazneaux，1920）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Norman Lindsay and Rose Lindsay ca. 1920 photographer Harold Cazneaux  (Harold Cazneaux, 1920) adds a 纪实照片 sample
-  to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: Norman Lindsay and Rose Lindsay ca. 1920 photographer Harold Cazneaux A4219096r（Harold Cazneaux，1920）收在人间主题之下，跨地域，纪实照片，街巷题材。它可与同地区及跨年代的街巷题材作品对照，看同一种题材怎样被不同的纪实照片处理。
+description_en: A documentary photograph work from a transregional context, Norman Lindsay and Rose Lindsay ca. 1920 photographer
+  Harold Cazneaux A4219096r (Harold Cazneaux, 1920) presents the streets theme under the human world. Find where the eye settles
+  first, then see how the documentary photograph surface changes the pace of looking.
+why_here_zh: 跨地域序列收下Norman Lindsay and Rose Lindsay ca. 1920 photographer Harold Cazneaux A4219096r（Harold Cazneaux，1920），看的是它以纪实照片处理街巷题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: In the transregional sequence, Norman Lindsay and Rose Lindsay ca. 1920 photographer Harold Cazneaux A4219096r
+  (Harold Cazneaux, 1920) serves as an example of documentary photograph and streets imagery; set against works from the same
+  region and elsewhere, it shows how photography conventions carried on and changed over time.
 story_routes:
 - baroque-global
 technique_tags:
@@ -118,14 +114,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1920, for comparison with related works across periods.
+purpose_en: Norman Lindsay and Rose Lindsay ca. 1920 photographer Harold Cazneaux A4219096r (Harold Cazneaux, 1920) is added
+  to the transregional sequence for its documentary photograph treatment of the streets theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1920，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Norman Lindsay and Rose Lindsay ca. 1920 photographer Harold Cazneaux A4219096r（Harold Cazneaux，1920）是跨地域序列新收的纪实照片样本，可与人间主题下的其他作品互看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Norman Lindsay and Rose Lindsay ca. 19](https://photo20c.chenhua.net/photos/1920s/auto-e34fc809-bd20c352.jpg)

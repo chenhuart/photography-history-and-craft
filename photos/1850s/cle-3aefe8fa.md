@@ -75,17 +75,14 @@ note: '一张 1857 年的蛋白印相照片，源站题名「Fallen Statue at th
   看这张照片先找倒伏巨像的体量与人物的比例：一尊神像躺在沙里，被拍成「风景」——1857 年的照片里，古埃及既是考古对象，也是欧洲想象的一部分；Frith 的商业成功正建立在这种双重观看上，而这张倒伏雕像，是「废墟浪漫」最标准的影像样本。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于西亚·北非图像序列的蛋白印相文献《Fallen Statue at the Ramesseum, Thebes》，作者或署名为Francis Frith，年代著录为1857。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1857 albumen print, titled Fallen Statue at the Ramesseum, Thebes. Record signed to Francis Frith (British,
-  1822–1898), the most famous publisher of travel photography of the Victorian era, now in the collection of the Cleveland
-  Museum of Art (no. 1992.236), open to CC0.
-
-  Ramesseum is the funerary temple of Ramses II on the west bank of Thebes. The fallen colossus in front of the temple ("Memnon''s
-  Cracked Head") was a famous sight in the Romantic era in the 19th century - Shelley once wrote a poem about it. Frith''s
-  Egyptian photography was intended for commercial publication, and the photos'
-why_here_zh: 《Fallen Statue at the Ramesseum, Thebes》（Francis Frith，1857）为西亚·北非序列提供一件蛋白印相样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Fallen Statue at the Ramesseum, Thebes (Francis Frith, 1857) adds a 蛋白印相 sample to the 西亚·北非 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Fallen Statue at the Ramesseum, Thebes（Francis Frith，1857）出自Francis Frith之手，西亚·北非，蛋白印相。它属于街巷题材，归在人间主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: Fallen Statue at the Ramesseum, Thebes (Francis Frith, 1857) is a work from West Asia and North Africa in
+  albumen print on the streets theme. Composition, light and the handling of the material all reward a close look; catalogue
+  details follow the source page.
+why_here_zh: 在西亚·北非序列中，Fallen Statue at the Ramesseum, Thebes（Francis Frith，1857）被当作蛋白印相与街巷题材的样本使用；同地区与跨地域条目都可与它对照，摄影传统在不同年代的变化由此显形。
+why_here_en: In the West Asia and North Africa sequence, Fallen Statue at the Ramesseum, Thebes (Francis Frith, 1857) serves
+  as an example of albumen print and streets imagery; set against works from the same region and elsewhere, it shows how photography
+  conventions carried on and changed over time.
 story_routes:
 - faith-visualized
 technique_tags:
@@ -107,14 +104,17 @@ related:
 - aic-ibsamboul-colosse-medial-enfoui-du-speos-d-1849
 - aic-karnak-propylone-du-temple-de-khons-thebes-1849
 - aic-le-sphynx-vu-de-face-egypte-moyenne-plate-1849
-purpose_en: Adds a 蛋白印相 sample to the 西亚·北非 sequence, dated 1857, for comparison with related works across periods.
+purpose_en: Brings Fallen Statue at the Ramesseum, Thebes (Francis Frith, 1857) into the West Asia and North Africa sequence
+  as an albumen print reference point for the streets theme.
 collection_tier: core
-purpose_zh: 为西亚·北非图像序列补充一件蛋白印相样本，年代著录为1857，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进西亚·北非序列的蛋白印相：Fallen Statue at the Ramesseum, Thebes（Francis Frith，1857），与同一脉络的其他条目互相参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Fallen Statue at the Ramesseum, Thebes](https://photo19c.chenhua.net/photos/1850s/cle-3aefe8fa-a7fa52ab.jpg)

@@ -67,16 +67,13 @@ note: '一张 2009 年 3 月由 Muhammad Mahdi Karim 拍摄的焦点堆栈寄生
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 19f1064feaedc1c2413281fd9049684641e027797f6c83cd47b920774e57a837
-description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《焦点堆栈：寄生蝇》，作者或署名为Muhammad Mahdi Karim，年代著录为2009-03。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph of a focus stack of parasitic flies taken by Muhammad Mahdi Karim in March 2009: Record source
-  Wikimedia Commons, licensed under CC BY-SA 3.0. The picture shows a parasitic fly with compound eyes, bristles and toes
-  that are clear layer by layer. In macro photography, the panoramic depth cannot be obtained even at the maximum aperture
-  of a single shot. It relies on focus stacking: multiple photos with different focus are combined into a panoramic depth
-  image. Each layer is in focus and then merged. The software picks out the clearest part of each photo to create "full clarity".
-  The'
-why_here_zh: 《焦点堆栈：寄生蝇》（Muhammad Mahdi Karim，2009-03）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Focus stacking Tachinid fly.jpg (Muhammad Mahdi Karim, 2009-03) adds a 彩色照片 sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Focus stacking Tachinid fly.jpg（Muhammad Mahdi Karim，2009-03）为跨地域的彩色照片作品，题材属技艺，与同序列的技艺主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: A colour photograph work from a transregional context, Focus stacking Tachinid fly.jpg (Muhammad Mahdi Karim,
+  2009-03) presents the 技艺 theme under craft. Find where the eye settles first, then see how the colour photograph surface
+  changes the pace of looking.
+why_here_zh: 在跨地域的技艺题材条目之间，Focus stacking Tachinid fly.jpg（Muhammad Mahdi Karim，2009-03）以彩色照片的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: 'Adding Focus stacking Tachinid fly.jpg (Muhammad Mahdi Karim, 2009-03) to the transregional sequence has to
+  do with colour photograph and 技艺: it gives this thread one more comparable work and gives transregional comparison a foothold.'
 story_routes:
 - rock-to-canvas
 technique_tags:
@@ -98,7 +95,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2009-03, for comparison with related works across periods.
+purpose_en: Focus stacking Tachinid fly.jpg (Muhammad Mahdi Karim, 2009-03) joins the transregional sequence as a colour photograph
+  point of reference on the 技艺 theme.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -109,10 +107,12 @@ image_bytes: 178453
 image_original_sha256: d1085b259fc7e6990a8f80581277359ef104406aa7bbc0653d4faea6c5c0a345
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2009-03，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Focus stacking Tachinid fly.jpg（Muhammad Mahdi Karim，2009-03）收入跨地域序列，让彩色照片在这一段年代里有了可比对的一件。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

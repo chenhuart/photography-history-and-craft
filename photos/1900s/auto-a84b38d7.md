@@ -83,17 +83,14 @@ note: '一张 1900 年的纪实照片：墨尔本慈善机构（Melbourne Benevo
   & Sutcliffe 是墨尔本的老牌照相馆，其棚拍作品以规整的布景与清晰的轮廓著称。 jubilee 庆典在 1900 年具有双重语境：殖民帝国的庆典与本地慈善机构的自我表彰。委员会名单里的名字可以在当时的报章与机构年报中核对，这类照片因此也是社会史研究的索引。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于大洋洲图像序列的纪实照片文献《Melbourne Benevolent Asylum committee, 1900》，作者或署名为Harvie & Sutcliffe photography studio，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1900 documentary photograph: Members of the Melbourne Benevolent Asylum committee pose for a jubilee celebration
-  on 28 June 1900. Attribution to Harvie & Sutcliffe Photo Studio, public domain via Wikimedia Commons.
-
-  The source station description lists the complete list: John Barwise, Samuel Lancashire, C. F. Heales and other six people
-  in the back row, A. C. Sturrock, M. M. Perl and other six people in the middle row, Bertha Main, Louisa Jane Beva and others
-  seated in the front row. The group photo of charity committees is a typical product of the corporate culture of the Victorian
-  era: inst'
-why_here_zh: 《Melbourne Benevolent Asylum committee, 1900》（Harvie & Sutcliffe photograp，1900）为大洋洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Melbourne Benevolent Asylum committee, 1900 (Harvie & Sutcliffe photography stud, 1900) adds a 纪实照片 sample to
-  the 大洋洲 sequence for comparison across periods, media and visual conventions.
+description_zh: 大洋洲的街巷题材作品Melbourne Benevolent Asylum committee, 1900（Harvie & Sutcliffe photography studio，1900）以纪实照片完成。读这张图时不妨留意主体的安排、背景的衬托，以及纪实照片特有的质感与痕迹。
+description_en: Melbourne Benevolent Asylum committee, 1900 (Harvie & Sutcliffe photography studio, 1900) comes from Oceania
+  and is made in documentary photograph. It belongs to the streets theme under the human world; read with other entries for
+  differences in composition, light and material.
+why_here_zh: Melbourne Benevolent Asylum committee, 1900（Harvie & Sutcliffe photography studio，1900）被收进大洋洲序列，看重的是它的纪实照片质地与街巷题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: 'Adding Melbourne Benevolent Asylum committee, 1900 (Harvie & Sutcliffe photography studio, 1900) to the Oceania
+  sequence has to do with documentary photograph and streets: it gives this thread one more comparable work and gives transregional
+  comparison a foothold.'
 story_routes:
 - who-paints-anonymous-women
 technique_tags:
@@ -115,14 +112,17 @@ related:
 - curated-oce-1850-young-girl-with-portrait-of-geor-fd6bb5
 - curated-oce-1867-2405-clifton-suspension-bridge-a-05d8b6
 - curated-oce-1871-american-photographic-company-au-852c55
-purpose_en: Adds a 纪实照片 sample to the 大洋洲 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Melbourne Benevolent Asylum committee, 1900 (Harvie & Sutcliffe photography studio, 1900) joins the Oceania sequence
+  as a documentary photograph point of reference on the streets theme.
 collection_tier: core
-purpose_zh: 为大洋洲图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Harvie & Sutcliffe photography studio的Melbourne Benevolent Asylum committee, 1900（1900）为大洋洲序列补上一件纪实照片，可与同代及后世的同类作品对看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Melbourne Benevolent Asylum committee, 1900](https://photo20c.chenhua.net/photos/1900s/auto-a84b38d7-eade59dc.jpg)

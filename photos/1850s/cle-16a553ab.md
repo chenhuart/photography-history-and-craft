@@ -73,17 +73,13 @@ note: '一张约 1855 年的照片，源站题名「Portrait of a Young Man」�
   看这张照片先找眼神与衣着：无名者的肖像反而最诚实——没有职业、没有头衔，只有一个人愿意被拍下来的那一刻；这种「普通」在 1855 年，已经开始成为摄影的主要内容——无名者的脸，反而是一个时代最宽的切面。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Portrait of a Young Man》，作者或署名为作者不详（源站未著录），年代著录为c. 1855。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph from around 1855, titled "Portrait of a Young Man" on the source site - a portrait of a young
-  man. Author unknown, now in the collection of the Cleveland Museum of Art (No. 2022.14), open to CC0.
-
-  In the 1850s, portrait photography was becoming more popular: collodion wet plates shortened exposure times from tens of
-  seconds to seconds, albumen prints allowed photos to be copied in batches, and portraits taken by young people were no longer
-  exclusive to aristocrats. This nameless "portrait of a young man" has no identity tags, leaving only the face and posture.
-  This is exactly the c'
-why_here_zh: 《Portrait of a Young Man》（作者不详（源站未著录），c. 1855）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Portrait of a Young Man (作者不详（源站未著录）, c. 1855) adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: Portrait of a Young Man由佚名作于c. 1855，跨地域，纪实照片，面孔题材。它被放进人间主题与跨地域序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: Portrait of a Young Man (an unknown maker, c. 1855) is a work from a transregional context in documentary
+  photograph on the faces theme. Composition, light and the handling of the material all reward a close look; catalogue details
+  follow the source page.
+why_here_zh: 在跨地域的面孔题材条目之间，Portrait of a Young Man（佚名，c. 1855）以纪实照片的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: Portrait of a Young Man (an unknown maker, c. 1855) is in the transregional sequence because it turns the faces
+  theme into a documentary photograph image; read with other entries, differences of period and medium come to the fore.
 story_routes:
 - cave-tomb-temple
 technique_tags:
@@ -105,14 +101,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated c. 1855, for comparison with related works across periods.
+purpose_en: Brings Portrait of a Young Man (an unknown maker, c. 1855) into the transregional sequence as a documentary photograph
+  reference point for the faces theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为c. 1855，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 跨地域序列的一件纪实照片样本：Portrait of a Young Man，c. 1855，可与同地区及跨时段的面孔题材作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Portrait of a Young Man](https://photo19c.chenhua.net/photos/1850s/cle-16a553ab-fabf8aba.jpg)

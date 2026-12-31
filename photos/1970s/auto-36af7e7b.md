@@ -80,17 +80,14 @@ note: '一帧 1975 年 7 月的航天影像：阿波罗指令舱在中太平洋�
   看这帧影像先找舱体下方的伞具与尾焰：航天器的「最后一英里」，靠的是五十年前的降落伞工艺。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《The ASTP Apollo Command Module nears a touchdown in the Central Pacific Ocean》，作者或署名为NASA，年代著录为1975-07-24。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A frame of aerospace images from July 1975: The Apollo command module is approaching the splashdown point
-  over the central Pacific Ocean. Inside the cabin are three American astronauts, Stafford, Brand, and Slaton. The mission
-  is a docking flight of the US-Soviet Apollo-Soyuz test program. The source station recorded splashdown time as 4:18 pm (Central
-  Daylight Time) on July 24, 1975, near the Hawaiian Islands. Record attribution NASA, public domain.
-
-  The return method in the Apollo era was sea splashdown: the command module decelerated and crashed into the sea with a parachute,
-  and the recover'
-why_here_zh: 《The ASTP Apollo Command Module nears a touchdown i》（NASA，1975-07-24）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The ASTP Apollo Command Module nears a touchdown in the Central Pacifi (NASA, 1975-07-24) adds a 航天影像 sample
-  to the 太空 sequence for comparison across periods, media and visual conventions.
+description_zh: NASA的The ASTP Apollo Command Module nears a touchdown in the Central Pacific Ocean（1975-07-24）以航天影像呈现远方题材，属于太空的天地一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: The ASTP Apollo Command Module nears a touchdown in the Central Pacific Ocean, made by NASA in 1975-07-24,
+  is from space, in spaceflight image, on the distance theme. It sits within the cosmos and the space sequence, to be read
+  beside works of the same region and of other periods; details follow the source page.
+why_here_zh: 选入The ASTP Apollo Command Module nears a touchdown in the Central Pacific Ocean，是为了给太空序列的远方题材补一件航天影像（NASA，1975-07-24）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: In the space sequence, The ASTP Apollo Command Module nears a touchdown in the Central Pacific Ocean (NASA, 1975-07-24)
+  is used as a spaceflight image sample of the distance theme; entries from the same region and from elsewhere can be set
+  against it, making shifts in photography tradition visible.
 story_routes:
 - faith-visualized
 technique_tags:
@@ -112,14 +109,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1975-07-24, for comparison with related works across periods.
+purpose_en: The ASTP Apollo Command Module nears a touchdown in the Central Pacific Ocean (NASA, 1975-07-24) is added to the
+  space sequence for its spaceflight image treatment of the distance theme.
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1975-07-24，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 1975-07-24的太空航天影像参照：The ASTP Apollo Command Module nears a touchdown in the Central Pacific Ocean，可与相邻时段的作品并置阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![The ASTP Apollo Command Module nears a touchdown in the Central Pacific Ocean](https://photo20c.chenhua.net/photos/1970s/auto-36af7e7b-5ef704cc.jpg)

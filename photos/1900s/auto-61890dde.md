@@ -80,17 +80,13 @@ note: '一张约 1900 年的黑白纪实照片：斐济武士（Fijian warrior�
   看这张照片先找装束与持物：一位武士的装备是他身份的全部声明——在殖民时代，这种记录本身就是一种分类行为。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于大洋洲图像序列的纪实照片文献《Fijian warrior》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A black and white documentary photograph circa 1900: Fijian warrior, author unknown, from Sir Richard John
-  Seddon''s visit to Tonga, Fiji, Savai''i and the Cook Islands, 1900 (Wellington: John Mackay, Government Printing Office),
-  p. 165, public domain.
-
-  This photo is an image record of an official visit: In 1900, New Zealand Prime Minister R. J. Seddon visited Fiji and other
-  places. The accompanying records included official images and local scenes. The publication of the visit record by the Government
-  Printing Office was itself a documentary tradition of colonial administration. The image of Fij'
-why_here_zh: 《Fijian warrior》（作者不详（源站未著录），1900）为大洋洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Fijian warrior (作者不详（源站未著录）, 1900) adds a 纪实照片 sample to the 大洋洲 sequence for comparison across periods, media
-  and visual conventions.
+description_zh: 佚名的Fijian warrior（1900）以纪实照片呈现战火题材，属于大洋洲的世事一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: Fijian warrior (an unknown maker, 1900) is a documentary photograph work from Oceania, belonging to the war
+  theme under human affairs. Look first at how the subject is arranged and how the surface of the documentary photograph is
+  handled; title, maker and date follow the source record.
+why_here_zh: 佚名的Fijian warrior（1900）出现在大洋洲序列，凭的是纪实照片的质地与战火的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。同地区与跨年代的作品都可以与它并读。
+why_here_en: Fijian warrior (an unknown maker, 1900) is in the Oceania sequence because it turns the war theme into a documentary
+  photograph image; read with other entries, differences of period and medium come to the fore.
 story_routes:
 - faith
 technique_tags:
@@ -112,14 +108,17 @@ related:
 - curated-oce-1850-young-girl-with-portrait-of-geor-fd6bb5
 - curated-oce-1867-2405-clifton-suspension-bridge-a-05d8b6
 - curated-oce-1871-american-photographic-company-au-852c55
-purpose_en: Adds a 纪实照片 sample to the 大洋洲 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Fijian warrior (an unknown maker, 1900) joins the Oceania sequence as a documentary photograph point of reference
+  on the war theme.
 collection_tier: core
-purpose_zh: 为大洋洲图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Fijian warrior（佚名，1900）补入大洋洲序列，用来观察纪实照片在同一地区不同年代的变化。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Fijian warrior](https://photo20c.chenhua.net/photos/1900s/auto-61890dde-7de0cf6d.jpg)

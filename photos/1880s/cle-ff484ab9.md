@@ -75,17 +75,14 @@ note: '一张 1887 年的照片：题名「辛迪亚王公、贵族与高级官�
   看这张照片先找队列的中心：王公的位置、坐具与华盖是权力坐标；再看服饰的等级差异——头巾形制、佩剑与项链的规制，是土邦宫廷身份的无声语言。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Maharaja Scindia, Nobles, and High Officials, Gwalior》，作者或署名为Raja Deen Dayal，年代著录为1887。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1887 photograph titled "Maharaja Scindia, Nobles, and High Officials, Gwalior", depicting the royal court
-  of Gwalior (now the state of Central India). Record signed as Raja Deen Dayal (1844–1905), now in the collection of the
-  Cleveland Museum of Art, No. 2016.266.16, open under CC0; the source site is not attached, and the content of the picture
-  is based on the title.
-
-  Scindia was the most powerful princely family in the Maratha Empire, with Gwalior as its capital; the princes chose to be
-  loyal to the British court after the 1857 mutiny, and their status was preserved, and court ceremonies a'
-why_here_zh: 《Maharaja Scindia, Nobles, and High Officials, Gwal》（Raja Deen Dayal，1887）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Maharaja Scindia, Nobles, and High Officials, Gwalior (Raja Deen Dayal, 1887) adds a 纪实照片 sample to the 跨地域 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: 作为跨地域的一件纪实照片，Maharaja Scindia, Nobles, and High Officials, Gwalior（Raja Deen Dayal，1887）把街巷题材放在人间主题里呈现。看画面时可先找到视线落点，再看纪实照片的材质怎样改变观看的节奏。
+description_en: Maharaja Scindia, Nobles, and High Officials, Gwalior (Raja Deen Dayal, 1887) is a documentary photograph
+  work from a transregional context on the streets theme, set with the human world works of the sequence. Begin with the overall
+  layout, then move to local detail and surface.
+why_here_zh: 给跨地域序列添上Maharaja Scindia, Nobles, and High Officials, Gwalior（Raja Deen Dayal，1887），理由与纪实照片和街巷有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: Maharaja Scindia, Nobles, and High Officials, Gwalior (Raja Deen Dayal, 1887) is in the transregional sequence
+  because it turns the streets theme into a documentary photograph image; read with other entries, differences of period and
+  medium come to the fore.
 story_routes:
 - city-architecture
 technique_tags:
@@ -107,14 +104,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1887, for comparison with related works across periods.
+purpose_en: Maharaja Scindia, Nobles, and High Officials, Gwalior (Raja Deen Dayal, 1887) enters the transregional sequence
+  as a documentary photograph specimen for comparison across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1887，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Maharaja Scindia, Nobles, and High Officials, Gwalior（Raja Deen Dayal，1887）放进跨地域摄影的街巷线索，与同序列的纪实照片作品互相参看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Maharaja Scindia, Nobles, and High Officials, Gwalior](https://photo19c.chenhua.net/photos/1880s/cle-ff484ab9-6af60827.jpg)

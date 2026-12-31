@@ -50,17 +50,15 @@ event_group_topic: 2011年日本東北地方太平洋近海地震
 event_group_size: 6
 event_audit_review_status: ai_heuristic
 image_sha256: 3a6d2200f88320dd12caf70efee0185a0c4bad13be83905970e8136dbf5620f1
-description_zh: 本页是一件收录于世界图像序列的摄影文献《2011年日本東北地方太平洋近海地震 · 影像 1》，作者或署名为Mass Communication Specialist 3rd Class ，年代著录为2010-03-11。它来自Commons，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Historical images related to the "2011 Tohoku Japan Pacific Offshore Earthquake". Source: Wikimedia Commons.
-  Second theme: Another historical clue from the same day.
-
-  This is a historical image related to the theme anchor 2010-03-11 "2011 Tohoku Japan Pacific Offshore Earthquake", but the
-  image does not belong to Japan: from the file name, it is inferred that it is a photo of firefighting vehicles in a tsunami
-  fire (2011 Tsunami Fire Vehicles) - the record is signed by U.S. Navy Information Specialist 3rd Class Dylan McCord, public
-  domain. The file name shows that it is a tsunami-related image,'
-why_here_zh: 《2011年日本東北地方太平洋近海地震 · 影像 1》（Mass Communication Specialis，2010-03-11）为世界序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 2011年日本東北地方太平洋近海地震 · 影像 1 (Mass Communication Specialist 3rd C, 2010-03-11) adds a 摄影 sample to the 世界 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: 2011年日本東北地方太平洋近海地震 · 影像 1（Mass Communication Specialist 3rd Class Dylan McCord，2010-03-11）出自Mass Communication
+  Specialist 3rd Class Dylan McCord之手，世界，摄影。它属于事件题材，归在历史主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: 2011年日本東北地方太平洋近海地震 · 影像 1 (Mass Communication Specialist 3rd Class Dylan McCord, 2010-03-11) — photography
+  from around the world, events theme, listed under history. Composition, light and material can all serve as entry points
+  for comparison with other works in the sequence.
+why_here_zh: 2011年日本東北地方太平洋近海地震 · 影像 1（Mass Communication Specialist 3rd Class Dylan McCord，2010-03-11）进入世界序列，补的是摄影与事件题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: In the worldwide sequence, 2011年日本東北地方太平洋近海地震 · 影像 1 (Mass Communication Specialist 3rd Class Dylan McCord, 2010-03-11)
+  serves as an example of photography and events imagery; set against works from the same region and elsewhere, it shows how
+  photography conventions carried on and changed over time.
 story_routes:
 - mountains-landscape
 technique_tags:
@@ -82,7 +80,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 摄影 sample to the 世界 sequence, dated 2010-03-11, for comparison with related works across periods.
+purpose_en: Adds Mass Communication Specialist 3rd Class Dylan McCord's 2011年日本東北地方太平洋近海地震 · 影像 1 (2010-03-11) to the worldwide
+  sequence as a further photography sample to read alongside related works.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -93,10 +92,12 @@ image_bytes: 830417
 image_original_sha256: 91a3ba3a3c3fb7649978a170456282e566a257f4e43a4e6ee649761462462c75
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为世界图像序列补充一件摄影样本，年代著录为2010-03-11，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 世界序列的一件摄影样本：2011年日本東北地方太平洋近海地震 · 影像 1，2010-03-11，可与同地区及跨时段的事件题材作品对照。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 与「2011年日本東北地方太平洋近海地震」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。

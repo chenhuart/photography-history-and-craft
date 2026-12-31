@@ -80,17 +80,13 @@ note: '一张 1893 年的照片：教堂内部，一位希腊妇女点亮还愿�
   看这张照片先找圣像壁（iconostasis）：东正教堂里圣像壁分隔中殿与至圣所，是空间的骨架；再看点灯妇女的姿势——手、灯与烛焰的关系是动作的核心；最后看光比：烛火是唯一光源还是辅以窗光，决定画面的氛围。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Church Interior (Ralli)》，作者或署名为Théodore Ralli，年代著录为1893。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1893 photo of a Greek woman lighting a sanctuary lamp inside a church. The record is signed by Théodore
-  Ralli and is in the public domain via Wikimedia Commons; the source is titled "Church Interior (Ralli)" and is also noted
-  as "Greek Woman Lighting Sanctuary Lamp".
-
-  Theodore Lali was a member of the Greek family of Chios. The family was influential in both the Ottoman Empire and European
-  business circles. The name Lali was often found in the Mediterranean trade network. The photo records the Orthodox tradition:
-  votive lamps (lampas/sanctuary lamps) are lit in front of the icon, and believe'
-why_here_zh: 《Church Interior (Ralli)》（Théodore Ralli，1893）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Church Interior (Ralli) (Théodore Ralli, 1893) adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: Church Interior (Ralli)（Théodore Ralli，1893）以纪实照片完成，属于跨地域的街巷题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: Church Interior (Ralli) (Théodore Ralli, 1893) is a documentary photograph work from a transregional context
+  on the streets theme, set with the human world works of the sequence. Begin with the overall layout, then move to local
+  detail and surface.
+why_here_zh: 在跨地域序列中，Church Interior (Ralli)（Théodore Ralli，1893）被当作纪实照片与街巷题材的样本使用；同地区与跨地域条目都可与它对照，摄影传统在不同年代的变化由此显形。
+why_here_en: 'Church Interior (Ralli) (Théodore Ralli, 1893) joins the transregional sequence because it pairs documentary
+  photograph with the streets theme: it can be read against entries from other periods and other regions alike.'
 story_routes:
 - pilgrimage-trade-court
 technique_tags:
@@ -112,14 +108,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1893, for comparison with related works across periods.
+purpose_en: Brings Church Interior (Ralli) (Théodore Ralli, 1893) into the transregional sequence as a documentary photograph
+  reference point for the streets theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1893，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Church Interior (Ralli)（Théodore Ralli，1893）收入跨地域序列，让纪实照片在这一段年代里有了可比对的一件。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Church Interior (Ralli)](https://photo19c.chenhua.net/photos/1890s/auto-a45cd82d-fe92a33c.jpg)

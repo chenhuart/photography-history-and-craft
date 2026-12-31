@@ -82,17 +82,14 @@ note: '一张 1940 年的伦敦纪实照片：塞西尔·比顿（Cecil Beaton�
   看这张照片先看病床与洋娃娃：孩子的神情、怀里的娃娃——一张儿童病床，就是大轰炸最直接的控诉，病床边的洋娃娃比战报更锋利——病床边的洋娃娃，比战报更锋利。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《The London Blitz, 1940 MH26395 2》，作者或署名为Cecil Beaton，年代著录为1940。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo of London, 1940: by Cecil Beaton - Eileen Dunne, a three-year-old girl, sits with her
-  baby doll by her bedside at the Great Ormond Street Hospital for Sick Children; she was injured during an air raid on London
-  in September 1940. Recorded as an exhibition print from the collection of the Imperial War Museum (no. MH 26395_2), public
-  domain via Wikimedia Commons.
-
-  Since September 1940, London has been bombed continuously, and injured civilian children have been sent to hospitals. Great
-  Ormond Street Hospital is the pediatric center and has treated a large number of air raid ca'
-why_here_zh: 《The London Blitz, 1940 MH26395 2》（Cecil Beaton，1940）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The London Blitz, 1940 MH26395 2 (Cecil Beaton, 1940) adds a 纪实照片 sample to the 欧洲 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: 欧洲的世事主题下收有战火题材的纪实照片作品The London Blitz, 1940 MH26395 2（Cecil Beaton，1940）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: 'The London Blitz, 1940 MH26395 2 (Cecil Beaton, 1940) sits under human affairs: Europe, documentary photograph,
+  war theme. It can be set against works on the war theme from other periods to see how a different documentary photograph
+  treats the same subject.'
+why_here_zh: 把The London Blitz, 1940 MH26395 2（Cecil Beaton，1940）放进欧洲序列，既补纪实照片样本，也给战火题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: In the Europe sequence, The London Blitz, 1940 MH26395 2 (Cecil Beaton, 1940) is used as a documentary photograph
+  sample of the war theme; entries from the same region and from elsewhere can be set against it, making shifts in photography
+  tradition visible.
 story_routes:
 - orientalism-countergaze
 technique_tags:
@@ -114,14 +111,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1940, for comparison with related works across periods.
+purpose_en: Adds Cecil Beaton's The London Blitz, 1940 MH26395 2 (1940) to the Europe sequence as a further documentary photograph
+  sample to read alongside related works.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1940，便于与同地区及跨时段条目对照阅读。
+purpose_zh: The London Blitz, 1940 MH26395 2（Cecil Beaton，1940）在欧洲序列中占一个纪实照片的位置，便于比较同题材作品的构图与材料。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![The London Blitz, 1940 MH26395 2](https://photo20c.chenhua.net/photos/1940s/auto-7f45ffe9-3c5ad11c.jpg)

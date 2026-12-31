@@ -74,16 +74,14 @@ note: '一张约 1857 年的照片：题名「本顺克里的水塘与寺庙」�
   看这张照片先分层：水面、庙宇轮廓、远景天际线——水塘的倒影与岸上的石雕如何在同一帧里互相印证，是这类影像最好的看点。Biggs 的相机也是身份的一部分：上校的行装里带着暗房，行军与拍摄同行。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Tank and Temples at Bunshunkuree》，作者或署名为Col. Thomas Biggs，年代著录为c. 1857。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo circa 1857: titled "Tank and Temples at Bunshunkuree" (Tank and Temples at Bunshunkuree), the subject
-  of the picture is the tank and Hindu temple complex in the Deccan region of India. Record signed as Col. Thomas Biggs (1822–1905),
-  British military officer and photographer, now in the collection of the Cleveland Museum of Art, no. 1992.221, open to CC0.
-
-  Biggs was one of the pioneers of photography in 19th-century India: he continued to shoot while serving in the Madras prefecture,
-  leaving one of the most systematic early photographic records in South Asia, covering temples, water cons'
-why_here_zh: 《Tank and Temples at Bunshunkuree》（Col. Thomas Biggs，c. 1857）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Tank and Temples at Bunshunkuree (Col. Thomas Biggs, c. 1857) adds a 纪实照片 sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Tank and Temples at Bunshunkuree（Col. Thomas Biggs，c. 1857）是跨地域的一件纪实照片作品，题材属街巷，归在人间主题之下。看的时候可留意它怎样安排画面主体、如何处理纪实照片的表面与层次；题名、作者与年代均依来源页著录。
+description_en: Tank and Temples at Bunshunkuree (Col. Thomas Biggs, c. 1857) is a documentary photograph work from a transregional
+  context on the streets theme, set with the human world works of the sequence. Begin with the overall layout, then move to
+  local detail and surface.
+why_here_zh: 跨地域序列用Tank and Temples at Bunshunkuree（Col. Thomas Biggs，c. 1857）来代表纪实照片在街巷题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: Col. Thomas Biggs's Tank and Temples at Bunshunkuree (c. 1857) appears in the transregional sequence for the
+  texture of its documentary photograph and its handling of the streets theme; placed with works from other periods, lines
+  of continuity and break become clearer.
 story_routes:
 - who-paints-anonymous-women
 technique_tags:
@@ -105,14 +103,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated c. 1857, for comparison with related works across periods.
+purpose_en: Tank and Temples at Bunshunkuree (Col. Thomas Biggs, c. 1857) enters the transregional sequence as a documentary
+  photograph specimen for comparison across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为c. 1857，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Tank and Temples at Bunshunkuree（c. 1857）放在跨地域人间主题下，作为纪实照片样本与同序列作品互参。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Tank and Temples at Bunshunkuree](https://photo19c.chenhua.net/photos/1850s/cle-801d6cd8-8faf5f5e.jpg)

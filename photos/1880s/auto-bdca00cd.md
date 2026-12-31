@@ -82,17 +82,14 @@ note: '一张 1889 年 5 月 31 日拍摄的摄影影像（裁切版）：瑞典
   看这张照片先看裁切后的构图：主体被放大，背景信息减少——裁切改变了观看的焦点，这是图像在流传中被再编辑的例子。裁切版是档案流通中的再编辑，改变了原作的观看焦点。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于中亚图像序列的纪实照片文献《Sven Hedin on 31 May 1889 (cropped)》，作者或署名为Gösta Florman，年代著录为1880。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photographic image (cropped) of Swedish explorer Sven Hedin, taken on 31 May 1889, documented by Gösta
-  Florman, Central Asia; source Wikimedia Commons, public domain, held at the National Library of Norway.
-
-  The source station records explain the characters and background: Hedin was a Swedish explorer who crossed the Pamir and
-  Taklamakan deserts, and crossed Asia from west to east from 1893 to 1897; the photo was taken on May 31, 1889, and is a
-  record of his early Central Asian journey. Compared with the full version in the collection, this is a "cropped" version
-  - a secondary version that on'
-why_here_zh: 《Sven Hedin on 31 May 1889 (cropped)》（Gösta Florman，1880）为中亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Sven Hedin on 31 May 1889 (cropped) (Gösta Florman, 1880) adds a 纪实照片 sample to the 中亚 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Sven Hedin on 31 May 1889 (cropped)（Gösta Florman，1880）收在人间主题之下，中亚，纪实照片，街巷题材。它可与同地区及跨年代的街巷题材作品对照，看同一种题材怎样被不同的纪实照片处理。
+description_en: Under the human world comes the documentary photograph work Sven Hedin on 31 May 1889 (cropped) (Gösta Florman,
+  1880) from Central Asia, on the streets theme. Watch how the eye is led, how light and dark are spread, and how the surface
+  of the material reads.
+why_here_zh: Sven Hedin on 31 May 1889 (cropped)（Gösta Florman，1880）被收进中亚序列，看重的是它的纪实照片质地与街巷题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: In the Central Asia sequence, Sven Hedin on 31 May 1889 (cropped) (Gösta Florman, 1880) serves as an example
+  of documentary photograph and streets imagery; set against works from the same region and elsewhere, it shows how photography
+  conventions carried on and changed over time.
 story_routes:
 - garden-still-life-seasons
 technique_tags:
@@ -114,14 +111,17 @@ related:
 - curated-ca-1865-saddle-gear-of-central-asians-wd-a4c8b4
 - curated-ca-1865-types-of-nationalities-in-the-tu-1887df
 - curated-ca-1865-types-of-nationalities-in-the-tu-52c08b
-purpose_en: Adds a 纪实照片 sample to the 中亚 sequence, dated 1880, for comparison with related works across periods.
+purpose_en: Adds Gösta Florman's Sven Hedin on 31 May 1889 (cropped) (1880) to the Central Asia sequence as a further documentary
+  photograph sample to read alongside related works.
 collection_tier: core
-purpose_zh: 为中亚图像序列补充一件纪实照片样本，年代著录为1880，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看中亚纪实照片在这一时期的样子，可以把Sven Hedin on 31 May 1889 (cropped)（Gösta Florman，1880）与同序列作品对照着读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Sven Hedin on 31 May 1889 (cropped)](https://photo19c.chenhua.net/photos/1880s/auto-bdca00cd-ca43bc79.jpg)

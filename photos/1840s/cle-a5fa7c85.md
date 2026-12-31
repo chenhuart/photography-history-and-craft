@@ -75,17 +75,14 @@ note: '一张 1846 年的照片：源站题名「St. Andrews Castle, from the So
   看这张照片先找残塔与海岸线的关系：墙体断口的轮廓在天空里勾出形状——废墟被拍成「风景」而不是「事故现场」，这种眼光本身就是 19 世纪的产物——废墟不是被摧毁的对象，而是被观看的对象，这是照片为它做的第一次「正名」。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《St. Andrews Castle, from the Southeast》，作者或署名为David Octavius Hill，年代著录为1846。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1846 photo: Source title "St. Andrews Castle, from the Southeast" - St. Andrews Castle viewed from the
-  southeast. Recorded as David Octavius ​​Hill (British, 1802–1870), now in the collection of the Cleveland Museum of Art
-  (no. 1997.145), open to CC0.
-
-  St. Andrews Castle is located on the east coast of Scotland. It was an archbishop''s palace in the Middle Ages and gradually
-  fell into ruins after the Reformation. The 1840s were the years when it was visited by painters and photographers as a "romantic
-  ruin" - Romanticism turned the ruins into aesthetic objects, and the camera followed up and'
-why_here_zh: 《St. Andrews Castle, from the Southeast》（David Octavius Hill，1846）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: St. Andrews Castle, from the Southeast (David Octavius Hill, 1846) adds a 纪实照片 sample to the 跨地域 sequence for
-  comparison across periods, media and visual conventions.
+description_zh: 作为跨地域的一件纪实照片，St. Andrews Castle, from the Southeast（David Octavius Hill，1846）把街巷题材放在人间主题里呈现。看画面时可先找到视线落点，再看纪实照片的材质怎样改变观看的节奏。
+description_en: Under the human world comes the documentary photograph work St. Andrews Castle, from the Southeast (David
+  Octavius Hill, 1846) from a transregional context, on the streets theme. Watch how the eye is led, how light and dark are
+  spread, and how the surface of the material reads.
+why_here_zh: 把St. Andrews Castle, from the Southeast（David Octavius Hill，1846）放进跨地域序列，既补纪实照片样本，也给街巷题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: 'Two things secure St. Andrews Castle, from the Southeast (David Octavius Hill, 1846) its place in the transregional
+  sequence: its documentary photograph medium and its comparability on the streets theme; set with works from elsewhere, photography
+  traditions can be seen in flux.'
 story_routes:
 - renaissance-world
 technique_tags:
@@ -107,14 +104,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1846, for comparison with related works across periods.
+purpose_en: Brings St. Andrews Castle, from the Southeast (David Octavius Hill, 1846) into the transregional sequence as a
+  documentary photograph reference point for the streets theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1846，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 跨地域序列又多了一件纪实照片：St. Andrews Castle, from the Southeast（David Octavius Hill，1846），可与街巷题材的其他作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![St. Andrews Castle, from the Southeast](https://photo19c.chenhua.net/photos/1840s/cle-a5fa7c85-aae63cc8.jpg)

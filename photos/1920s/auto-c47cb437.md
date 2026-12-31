@@ -90,18 +90,16 @@ note: '一张约 1920 年的银盐肖像照片：男中音歌唱家 John Francis
   看这张照片先看面部光与背景的处理——那是「摄影作为艺术」主张的样本：名人肖像不靠头衔布景，靠光影立传；一张好肖像，让人先看见人，再看见职业。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《John Francis McCormack by Arnold Genthe, c. 1920, gelatin silver print, from the》，作者或署名为Arnold
-  Genthe，年代著录为1920。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A circa 1920 silver portrait of baritone John Francis McCormack. Photography by Arnold Genthe, a photographer
-  known for his images of San Francisco’s Chinese community and modernist portraits; the image is in the collection of the
-  National Portrait Gallery (No. NPG-NPG 77 339), which released the digital image under CC0 and is open to the public through
-  Wikimedia Commons.
-
-  The picture is the shape of the artist''s portrait: the half-length figure, clear light and shadow, and restrained background
-  processing; Genthe''s portrait is shot in the language of pictorial photography, with the soft light'
-why_here_zh: 《John Francis McCormack by Arnold Genthe, c. 1920, 》（Arnold Genthe，1920）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: John Francis McCormack by Arnold Genthe, c. 1920, gelatin silver print (Arnold Genthe, 1920) adds a 纪实照片 sample
-  to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: John Francis McCormack by Arnold Genthe, c. 1920, gelatin silver print, from the National Portrait Gallery
+  - NPG-NPG 77 339（Arnold Genthe，1920）收在人间主题之下，跨地域，纪实照片，面孔题材。它可与同地区及跨年代的面孔题材作品对照，看同一种题材怎样被不同的纪实照片处理。
+description_en: Arnold Genthe's John Francis McCormack by Arnold Genthe, c. 1920, gelatin silver print, from the National
+  Portrait Gallery - NPG-NPG 77 339 (1920) renders the faces theme in documentary photograph, within the human world line
+  of transregional. Note how the view is framed, what is kept and what is left out, and the marks the material leaves.
+why_here_zh: John Francis McCormack by Arnold Genthe, c. 1920, gelatin silver print, from the National Portrait Gallery -
+  NPG-NPG 77 339（Arnold Genthe，1920）在跨地域序列中的位置由两点决定：纪实照片的媒材身份，以及面孔题材上的可比性；与跨地区作品并置，可见摄影传统的流变。
+why_here_en: 'Two things secure John Francis McCormack by Arnold Genthe, c. 1920, gelatin silver print, from the National
+  Portrait Gallery - NPG-NPG 77 339 (Arnold Genthe, 1920) its place in the transregional sequence: its documentary photograph
+  medium and its comparability on the faces theme; set with works from elsewhere, photography traditions can be seen in flux.'
 story_routes:
 - pilgrimage-trade-court
 technique_tags:
@@ -123,14 +121,18 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1920, for comparison with related works across periods.
+purpose_en: In the transregional sequence, John Francis McCormack by Arnold Genthe, c. 1920, gelatin silver print, from the
+  National Portrait Gallery - NPG-NPG 77 339 (Arnold Genthe, 1920) serves as a documentary photograph example of faces imagery.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1920，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 跨地域序列又多了一件纪实照片：John Francis McCormack by Arnold Genthe, c. 1920, gelatin silver print, from the National Portrait
+  Gallery - NPG-NPG 77 339（Arnold Genthe，1920），可与面孔题材的其他作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![John Francis McCormack by Arnold Genth](https://photo20c.chenhua.net/photos/1920s/auto-c47cb437-450c0640.jpg)

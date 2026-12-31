@@ -76,18 +76,15 @@ note: '一张约 1890 至 1910 年的照片：「India. Calcutta. Upper Chitpore
   看这张照片先注意街道的进深与两侧立面：殖民城市的街景照常用一点透视交代道路，照片的价值在于让这条已经消失或改名的路重新可走——这张图就是它曾经存在的证据。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《India. Calcutta. Upper Chitpore Road (A), after photo by Dr. Kurt Boeck》，作者或署名为Photoglob
-  Co，年代著录为c. 1890–1910。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph circa 1890-1910: "India. Calcutta. Upper Chitpore Road" - Upper Chitpore Road, Calcutta, India,
-  based on Dr. Kurt Bock''s original photograph. Recorded by Photoglob GmbH, Zurich, Cleveland Museum of Art, no. 2019.187,
-  open under CC0 1.0. The source station is recorded in a simplified form, and the pictures are described in accordance with
-  the title and the conventions of this batch of images.
-
-  Photoglob uses photolithographic color technology to create published pictures of street scenes in cities around the world.
-  These photos "produced based on original photos" indicate that the o'
-why_here_zh: 《India. Calcutta. Upper Chitpore Road (A), after ph》（Photoglob Co，c. 1890–1910）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: India. Calcutta. Upper Chitpore Road (A), after photo by Dr. Kurt Boec (Photoglob Co, c. 1890–1910) adds a 纪实照片
-  sample to the 南亚 sequence for comparison across periods, media and visual conventions.
+description_zh: 南亚的人间主题下收有街巷题材的纪实照片作品India. Calcutta. Upper Chitpore Road (A), after photo by Dr. Kurt Boeck（Photoglob Co，c.
+  1890–1910）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: Under the human world comes the documentary photograph work India. Calcutta. Upper Chitpore Road (A), after
+  photo by Dr. Kurt Boeck (Photoglob Co, c. 1890–1910) from South Asia, on the streets theme. Watch how the eye is led, how
+  light and dark are spread, and how the surface of the material reads.
+why_here_zh: 在南亚序列里，India. Calcutta. Upper Chitpore Road (A), after photo by Dr. Kurt Boeck（Photoglob Co，c. 1890–1910）是纪实照片与街巷题材的一件样本；与同地区及跨地域的作品对读，可看出南亚摄影在年代与媒介上的延续。
+why_here_en: India. Calcutta. Upper Chitpore Road (A), after photo by Dr. Kurt Boeck was chosen to give the South Asia sequence
+  a documentary photograph work on the streets theme (Photoglob Co, c. 1890–1910); it reads well against entries from the
+  same region and from other periods.
 story_routes:
 - faith
 technique_tags:
@@ -109,14 +106,17 @@ related:
 - aic-darjeeling-india-1860
 - cma-bullock-cart-delhi-1863
 - cma-shimla-and-the-taj-mahal-1860
-purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated c. 1890–1910, for comparison with related works across periods.
+purpose_en: India. Calcutta. Upper Chitpore Road (A), after photo by Dr. Kurt Boeck (Photoglob Co, c. 1890–1910) enters the
+  South Asia sequence as a documentary photograph specimen for comparison across periods.
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为c. 1890–1910，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把India. Calcutta. Upper Chitpore Road (A), after photo by Dr. Kurt Boeck（c. 1890–1910）放在南亚人间主题下，作为纪实照片样本与同序列作品互参。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![India. Calcutta. Upper Chitpore Road (A), after photo by Dr. Kurt Boec](https://photo19c.chenhua.net/photos/1890s/cle-5e2e2e24-dbf7e08b.jpg)

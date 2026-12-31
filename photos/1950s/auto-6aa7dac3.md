@@ -80,17 +80,14 @@ note: '一张约 1950 年代的纪实照片：以色列赫尔兹利亚（Herzliy
   看这张照片先看班级排布：师生座位的次序、教室的陈设——一间 1950 年代的教室，就是一个新国家的明天，孩子们坐在那里，未来就排在那里，一张合影就是一份社区名录，1950 年代的教室即档案。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Rambam school class Neve Amal Herzliya》，作者或署名为לא ידוע，年代著录为1950。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo, circa 1950s, of a class at the Rambam school - run by the Agudat Yisrael movement -
-  in the Neve Amal neighborhood of Herzliya, Israel. The author of the record is unknown (the source site is undocumented).
-  The image is from the Beit HaRishonim Archives in Herzliya (no. 35106). It is open to the public domain through Wikimedia
-  Commons.
-
-  Israel in the 1950s was in the early days of the state, and new immigrant communities were rapidly expanding, and a network
-  of schools run by the religious Zionist movement (Agudat Yisrael) was part of the community''s education. Class group p'
-why_here_zh: 《Rambam school class Neve Amal Herzliya》（לא ידוע，1950）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Rambam school class Neve Amal Herzliya (לא ידוע, 1950) adds a 纪实照片 sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Rambam school class Neve Amal Herzliya（לא ידוע，1950）出自לא ידוע之手，跨地域，纪实照片。它属于街巷题材，归在人间主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: Rambam school class Neve Amal Herzliya (לא ידוע, 1950) — documentary photograph from a transregional context,
+  streets theme, listed under the human world. Composition, light and material can all serve as entry points for comparison
+  with other works in the sequence.
+why_here_zh: 把Rambam school class Neve Amal Herzliya（לא ידוע，1950）放进跨地域序列，既补纪实照片样本，也给街巷题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: In the transregional sequence, Rambam school class Neve Amal Herzliya (לא ידוע, 1950) is used as a documentary
+  photograph sample of the streets theme; entries from the same region and from elsewhere can be set against it, making shifts
+  in photography tradition visible.
 story_routes:
 - city-streets
 technique_tags:
@@ -112,14 +109,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1950, for comparison with related works across periods.
+purpose_en: In the transregional sequence, Rambam school class Neve Amal Herzliya (לא ידוע, 1950) serves as a documentary
+  photograph example of streets imagery.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1950，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 跨地域序列的纪实照片一栏里添上Rambam school class Neve Amal Herzliya（לא ידוע，1950），供同题材作品交错参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Rambam school class Neve Amal Herzliya](https://photo20c.chenhua.net/photos/1950s/auto-6aa7dac3-ce89a203.jpg)

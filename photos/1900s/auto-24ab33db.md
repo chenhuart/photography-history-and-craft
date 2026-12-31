@@ -84,17 +84,14 @@ note: '一张约 1900 年的明信片影像：英格兰西萨塞克斯郡纳赫�
   看这张明信片先找教室的窗户与门——单教室学校如何采光与分隔空间；再想 76 名学生挤在一间教室里意味着什么：世纪之交乡村教育的真实规模。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的明信片文献《Nuthurst Primary School, West Sussex, England - 19th century》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A postcard image of St Andrew Primary School in Nuthurst, West Sussex, England, circa 1900. Documented by
-  the undocumented photographer, released via Wikimedia Commons, and in the public domain.
-
-  The source station records explain the history of the school: it was originally built in 1856 as the National School on
-  the site of an earlier school in 1824; it was later converted into a one-room mixed school with a capacity of 76 students,
-  with additional teachers'' residences, and was later expanded at the rear. In other words, this postcard records the most
-  standard form of the British rural educat'
-why_here_zh: 《Nuthurst Primary School, West Sussex, England - 19》（作者不详（源站未著录），1900）为欧洲序列提供一件明信片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Nuthurst Primary School, West Sussex, England - 19th century (作者不详（源站未著录）, 1900) adds a 明信片 sample to the 欧洲
-  sequence for comparison across periods, media and visual conventions.
+description_zh: 作为欧洲的一件明信片，Nuthurst Primary School, West Sussex, England - 19th century（佚名，1900）把街巷题材放在人间主题里呈现。看画面时可先找到视线落点，再看明信片的材质怎样改变观看的节奏。
+description_en: Nuthurst Primary School, West Sussex, England - 19th century (an unknown maker, 1900) comes from Europe and
+  is made in postcard. It belongs to the streets theme under the human world; read with other entries for differences in composition,
+  light and material.
+why_here_zh: 在欧洲的街巷题材条目之间，Nuthurst Primary School, West Sussex, England - 19th century（佚名，1900）以明信片的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: 'Adding Nuthurst Primary School, West Sussex, England - 19th century (an unknown maker, 1900) to the Europe sequence
+  has to do with postcard and streets: it gives this thread one more comparable work and gives transregional comparison a
+  foothold.'
 story_routes:
 - rock-to-canvas
 technique_tags:
@@ -116,14 +113,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 明信片 sample to the 欧洲 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Nuthurst Primary School, West Sussex, England - 19th century (an unknown maker, 1900) is added to the Europe sequence
+  for its postcard treatment of the streets theme.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件明信片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Nuthurst Primary School, West Sussex, England - 19th century（佚名，1900）放进欧洲摄影的街巷线索，与同序列的明信片作品互相参看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Nuthurst Primary School, West Sussex, England - 19th century](https://photo20c.chenhua.net/photos/1900s/auto-24ab33db-8d098036.jpg)

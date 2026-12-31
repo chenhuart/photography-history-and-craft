@@ -66,19 +66,19 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Barysaŭ, Biarezina. Барысаў, Бярэзіна (S. Prokudin-Gorsky, 1911) (colour retouch).jpg；Public
   domain；数字复制件。
-description_zh: 在中亚的中亚历史摄影脉络里，《Barysaŭ, Biarezina. Барысаў, Бярэзіна (S. Prokudin-Gorsky, 1911) (colour retouch)》（Sergei Prokudin-Gorskii，约1911年）是一件以彩色摄影完成的日常题材作品。读图时可以把它当作一次视觉选择的记录：画面保留了哪些细节、舍弃了哪些信息，彩色摄影的材质又如何改变观看节奏，都可以与来源页的档案说明互相印证。
+description_zh: 中亚的日常题材作品《Barysaŭ, Biarezina. Барысаў, Бярэзіна (S. Prokudin-Gorsky, 1911) (colour retouch)》（Sergei Prokudin-Gorskii，1911）以彩色摄影完成。读这张图时不妨留意主体的安排、背景的衬托，以及彩色摄影特有的质感与痕迹。
 description_en: Barysaŭ, Biarezina. Барысаў, Бярэзіна (S. Prokudin-Gorsky, 1911) (colour retouch) (Sergei Prokudin-Gorskii,
-  c. 1911) is a Colour photography work from Central Asia, placed within Historical photography of Central Asia and the Irano-Central
-  and centred on the theme of everyday life. Look first at the organisation of the picture and the handling of materials,
-  then return to the source page for title, medium and collection details.
-note: 在中亚的中亚历史摄影脉络里，《Barysaŭ, Biarezina. Барысаў, Бярэзіна (S. Prokudin-Gorsky, 1911) (colour retouch)》（Sergei Prokudin-Gorskii，约1911年）是一件以彩色摄影完成的日常题材作品。读图时可以把它当作一次视觉选择的记录：画面保留了哪些细节、舍弃了哪些信息，彩色摄影的材质又如何改变观看节奏，都可以与来源页的档案说明互相印证。
-purpose_zh: 为中亚序列补充一件彩色摄影样本，扩展该地区在1911年前后的图像脉络，并与相关作品形成对读。
-purpose_en: Adds a Colour photography sample to the Central Asia sequence, broadening the region's visual record around 1911
-  and supporting comparison with related works.
-why_here_zh: 《Barysaŭ, Biarezina. Барысаў, Бярэзіна (S. Prokudin-Gorsky, 1》（Sergei Prokudin-Gorskii，约1911年）纳入中亚图像序列，作为彩色摄影与日常题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察中亚历史摄影在不同年代与媒介条件下的延续与变化。
-why_here_en: In the Central Asia sequence, Barysaŭ, Biarezina. Барысаў, Бярэзіна (S. Prokudin-Gorsky, 1911) (colour retouch
-  (Sergei Prokudin-Gorskii, 1911) serves as a Colour photography example of everyday life imagery and a point of comparison
-  with related works from the same region and across regions.
+  1911) is a colour photography work from Central Asia, belonging to the daily life theme under the human world. Look first
+  at how the subject is arranged and how the surface of the colour photography is handled; title, maker and date follow the
+  source record.
+note: 中亚的日常题材作品《Barysaŭ, Biarezina. Барысаў, Бярэзіна (S. Prokudin-Gorsky, 1911) (colour retouch)》（Sergei Prokudin-Gorskii，1911）以彩色摄影完成。读这张图时不妨留意主体的安排、背景的衬托，以及彩色摄影特有的质感与痕迹。
+purpose_zh: 中亚序列的一件彩色摄影样本：《Barysaŭ, Biarezina. Барысаў, Бярэзіна (S. Prokudin-Gorsky, 1911) (colour retouch)》，1911，可与同地区及跨时段的日常题材作品对照。
+purpose_en: Within the Central Asia sequence, Barysaŭ, Biarezina. Барысаў, Бярэзіна (S. Prokudin-Gorsky, 1911) (colour retouch)
+  (Sergei Prokudin-Gorskii, 1911) provides a colour photography point of comparison on the daily life theme.
+why_here_zh: 《Barysaŭ, Biarezina. Барысаў, Бярэзіна (S. Prokudin-Gorsky, 1911) (colour retouch)》归入中亚序列，着眼点在彩色摄影与日常两个面向：1911的这件作品可与同序列跨时段条目对照，也让中亚摄影的脉络多一个坐标。
+why_here_en: In the Central Asia sequence, Barysaŭ, Biarezina. Барысаў, Бярэзіна (S. Prokudin-Gorsky, 1911) (colour retouch)
+  (Sergei Prokudin-Gorskii, 1911) is used as a colour photography sample of the daily life theme; entries from the same region
+  and from elsewhere can be set against it, making shifts in photography tradition visible.
 story_routes:
 - landscape-empire-survey
 - social-documentary
@@ -152,26 +152,31 @@ commons_verification:
   license: Public domain
   object_name: Barysaŭ, Biarezina. Барысаў, Бярэзіна (S. Prokudin-Gorsky, 1911) (colour retouch)
   description: Барысаў (Barysaŭ) , мост празь Бярэзіну (Biarezina)
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+year_audit_round: 45
+year_audit_class: matched_creation_year
+year_audit_note: 年份与 Commons 文件页著的 1911 一致。
 ---
 
 ## 中文
 
 ![《Barysaŭ, Biarezina. Барысаў, Бярэзіна (S. Prokudin-Gorsky, 1911) (colour retouch)》](https://photo20c.chenhua.net/photos/1910s/curated-ca-1911-barysa-biarezina-s-prokudin-gors-e93b4b-2adf4c1e.jpg)
 
-在中亚的中亚历史摄影脉络里，《Barysaŭ, Biarezina. Барысаў, Бярэзіна (S. Prokudin-Gorsky, 1911) (colour retouch)》（Sergei Prokudin-Gorskii，约1911年）是一件以彩色摄影完成的日常题材作品。读图时可以把它当作一次视觉选择的记录：画面保留了哪些细节、舍弃了哪些信息，彩色摄影的材质又如何改变观看节奏，都可以与来源页的档案说明互相印证。
+中亚的日常题材作品《Barysaŭ, Biarezina. Барысаў, Бярэзіна (S. Prokudin-Gorsky, 1911) (colour retouch)》（Sergei Prokudin-Gorskii，1911）以彩色摄影完成。读这张图时不妨留意主体的安排、背景的衬托，以及彩色摄影特有的质感与痕迹。
 
 中亚的图像历史跨越多种媒介、语言与政治共同体。彩色摄影作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 中亚图像史交织着帖木儿、布哈拉与希瓦的波斯—突厥手稿传统、绿洲城市建筑、伊斯兰书法与19世纪俄国帝国扩张。从细密画到普罗库金-戈尔斯基的早期彩色摄影，同一地域在不同媒介中呈现不同权力关系；本条目把作品放回撒马尔罕、布哈拉等城市的历史脉络中理解。
 
-本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入中亚的彩色摄影样本，用于扩展该地区在1911年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先看取景、人物姿态、服饰与环境细节，再核对来源页所记摄影者、年代、工艺与收藏信息，并注意摄影者与被摄者之间的观看关系。
+本条目的资料来自维基共享资源文件页及其许可元数据（2026-12-29 核对），图像与著录信息以该页为准，原作版权状态依来源页标注。本页不主张对公版或开放许可原作的新版权，也不把图像作为真伪、断代或归属的最终鉴定。
 
 ## English
 
 ![Barysaŭ, Biarezina. Барысаў, Бярэзіна (S. Prokudin-Gorsky, 1911) (colour retouch)](https://photo20c.chenhua.net/photos/1910s/curated-ca-1911-barysa-biarezina-s-prokudin-gors-e93b4b-2adf4c1e.jpg)
 
-Barysaŭ, Biarezina. Барысаў, Бярэзіна (S. Prokudin-Gorsky, 1911) (colour retouch) (Sergei Prokudin-Gorskii, c. 1911) is a Colour photography work from Central Asia, placed within Historical photography of Central Asia and the Irano-Central and centred on the theme of everyday life. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+Barysaŭ, Biarezina. Барысаў, Бярэзіна (S. Prokudin-Gorsky, 1911) (colour retouch) (Sergei Prokudin-Gorskii, 1911) is a colour photography work from Central Asia, belonging to the daily life theme under the human world. Look first at how the subject is arranged and how the surface of the colour photography is handled; title, maker and date follow the source record.
 
 The visual history of Central Asia and the Irano-Central Asian sphere spans many media, languages and political communities. Colour photography works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 
-The record was added in the 29 December 2026 curated regional-top-up batch to address the relative absence of 中亚 in recent museum selections. It is compiled from the Wikimedia Commons file page and its license metadata (checked 29 December 2026); image rights follow the source page's public-domain/CC0 marking. The record does not claim a new copyright in the underlying public-domain work and is not a final attribution or dating judgement. Look first at framing, pose, dress and setting, then verify photographer, date, process and collection on the source page, attending to the relation between photographer and sitter.
+Source: the Wikimedia Commons file page and its licence metadata (checked 29 December 2026); title, maker, date and medium follow that page, and the copyright status of the underlying work is as marked there. This page claims no new copyright in the public-domain or openly licensed work and is not a final attribution or dating judgement.

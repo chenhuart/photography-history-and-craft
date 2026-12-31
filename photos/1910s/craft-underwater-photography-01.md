@@ -8,7 +8,7 @@ title: FMIB 42287 Photograph of adace in the act of spawning The female is in th
   com…
 title_zh: 水下拍摄产卵的杜父鱼
 year: 1910
-date_label: 1910 date QS:P571,+1910-00-00T00:00:00Z/9
+date_label: '1910'
 era: 20世纪
 kind: 历史影像
 theme: 历史
@@ -73,15 +73,17 @@ note: '一张 1910 年由雅各布·埃尔斯沃思·赖哈德在水下拍摄的
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 3d04e098bb5655f007bac2eba928b61c195e1558a3fcfedab306405d927543a9
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《水下拍摄产卵的杜父鱼》，作者或署名为Jacob Ellsworth Reighard，年代著录为1910 date QS:P571,+1910-00-00T00:00:00Z/。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1910 underwater photograph of a fish spawning recorded by Jacob Ellsworth Reinhard: Record titled "Spawning
-  Sculpin: Female upright, male not yet complete coupling", Wikimedia Commons, public domain. The picture shows the reproductive
-  behavior of underwater fish - Reihard is a zoologist at the University of Michigan, who has been conducting underwater photography
-  experiments in Lake Michigan for a long time: he designed underwater camera housings and waterproof devices, turning "underwater
-  observation" from speculation into image evidence. This kind of scientific images are representative of'
-why_here_zh: 《水下拍摄产卵的杜父鱼》（Jacob Ellsworth Reighard，1910 date QS:P571,+1910-00-00T00:00:00Z/9）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: FMIB 42287 Photograph of adace in the act of spawning The female is in (Jacob Ellsworth Reighard, 1910 date QS:P571,+1910-00-00T00:00:00Z/9)
-  adds a 纪实照片 sample to the 北美 sequence for comparison across periods, media and visual conventions.
+description_zh: FMIB 42287 Photograph of adace in the act of spawning The female is in the upright position The male has either
+  not com…（Jacob Ellsworth Reighard，1910）收在历史主题之下，北美，纪实照片，历史题材。它可与同地区及跨年代的历史题材作品对照，看同一种题材怎样被不同的纪实照片处理。
+description_en: FMIB 42287 Photograph of adace in the act of spawning The female is in the upright position The male has either
+  not com… (Jacob Ellsworth Reighard, 1910) is a documentary photograph work from North America on the history theme, set
+  with the history works of the sequence. Begin with the overall layout, then move to local detail and surface.
+why_here_zh: FMIB 42287 Photograph of adace in the act of spawning The female is in the upright position The male has either
+  not com…（Jacob Ellsworth Reighard，1910）在北美序列中的位置由两点决定：纪实照片的媒材身份，以及历史题材上的可比性；与跨地区作品并置，可见摄影传统的流变。
+why_here_en: 'Two things secure FMIB 42287 Photograph of adace in the act of spawning The female is in the upright position
+  The male has either not com… (Jacob Ellsworth Reighard, 1910) its place in the North America sequence: its documentary photograph
+  medium and its comparability on the history theme; set with works from elsewhere, photography traditions can be seen in
+  flux.'
 story_routes:
 - mountains-landscape
 technique_tags:
@@ -103,8 +105,9 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1910 date QS:P571,+1910-00-00T00:00:00Z/9, for comparison with related
-  works across periods.
+purpose_en: FMIB 42287 Photograph of adace in the act of spawning The female is in the upright position The male has either
+  not com… (Jacob Ellsworth Reighard, 1910) is added to the North America sequence for its documentary photograph treatment
+  of the history theme.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 20century
@@ -115,10 +118,14 @@ image_bytes: 47062
 image_original_sha256: 7b2053341266f0d56ce4649a1e7e1f55de54d02620e00e89ae561f02a7b0259b
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1910 date QS:P571,+1910-00-00T00:00:00Z/9，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 北美序列的纪实照片一栏里添上FMIB 42287 Photograph of adace in the act of spawning The female is in the upright position The
+  male has either not com…（Jacob Ellsworth Reighard，1910），供同题材作品交错参照。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+date_label_en: '1910'
 ---
 
 ![水下拍摄产卵的杜父鱼](https://upload.wikimedia.org/wikipedia/commons/7/7f/FMIB_42287_Photograph_of_adace_in_the_act_of_spawning_The_female_is_in_the_upright_position_The_male_has_either_not_completed_his_embrace.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)

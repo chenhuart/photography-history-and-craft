@@ -86,17 +86,14 @@ note: '一张 1906 年的纪实照片：旧金山大地震后的街道。记录�
   看这张照片先找渡轮大楼塔楼的视角：高处看下去，街道的宽度与废墟的分布一目了然；再看 Market Street 两侧的残存立面——哪些建筑还在。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Sanfranciscoearthquake1906》，作者或署名为U.S. National Archives，年代著录为1906。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1906 documentary photo of the streets of San Francisco after the Great Earthquake. Record attributed to
-  the U.S. National Archives (Still Picture Records LICON Series), sourced from Wikimedia Commons, public domain; source notes:
-  View from the tower of the Union Ferry Building - Market Street between Sacramento Street and Third Street, the city is
-  still smoldering.
-
-  The earthquake and subsequent fires of April 18, 1906, devastated the center of San Francisco; this photograph captures
-  a very specific perspective: the Ferry Building tower at the beginning of Market Street, from which the smoke'
-why_here_zh: 《Sanfranciscoearthquake1906》（U.S. National Archives，1906）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Sanfranciscoearthquake1906 (U.S. National Archives, 1906) adds a 纪实照片 sample to the 北美 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Sanfranciscoearthquake1906（U.S. National Archives，1906）是北美的一件纪实照片作品，题材属灾变，归在世事主题之下。看的时候可留意它怎样安排画面主体、如何处理纪实照片的表面与层次；题名、作者与年代均依来源页著录。
+description_en: U.S. National Archives's Sanfranciscoearthquake1906 (1906) renders the disasters theme in documentary photograph,
+  within the human affairs line of North America. Note how the view is framed, what is kept and what is left out, and the
+  marks the material leaves.
+why_here_zh: U.S. National Archives的Sanfranciscoearthquake1906（1906）出现在北美序列，凭的是纪实照片的质地与灾变的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。
+why_here_en: U.S. National Archives's Sanfranciscoearthquake1906 (1906) appears in the North America sequence for the texture
+  of its documentary photograph and its handling of the disasters theme; placed with works from other periods, lines of continuity
+  and break become clearer.
 story_routes:
 - continuous-narrative
 technique_tags:
@@ -118,14 +115,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1906, for comparison with related works across periods.
+purpose_en: Brings Sanfranciscoearthquake1906 (U.S. National Archives, 1906) into the North America sequence as a documentary
+  photograph reference point for the disasters theme.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1906，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进北美序列的纪实照片：Sanfranciscoearthquake1906（U.S. National Archives，1906），与同一脉络的其他条目互相参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Sanfranciscoearthquake1906](https://photo20c.chenhua.net/photos/1900s/auto-e9aad357-89e9e827.jpg)

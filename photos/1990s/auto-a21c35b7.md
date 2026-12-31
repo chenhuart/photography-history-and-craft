@@ -83,17 +83,14 @@ note: '一帧 1990 年 4 月 25 日的航天影像：STS-31 任务中哈勃空�
   补充：画面中展开杆与把手细节清晰，太阳翼半展，机械臂稳持镜体；帧编号 STS031-76-023，出自 NASA 档案影像。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《STS-31 Hubble Space Telescope (HST) pre-deployment procedures aboard Discovery》，作者或署名为NASA，年代著录为1990-04-25。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A spaceflight image from April 25, 1990: Predeployment procedures for the Hubble Space Telescope on the STS-31
-  mission, STS031-76-023. The source standing record states: The telescope grasped by the end effector of the robotic arm
-  is held in the "wing-attached deployment position", the solar wing bistable box has been unlocked, the deployment rod has
-  begun to extend the solar wing, and the handle of the secondary deployment mechanism is visible. Record attribution NASA,
-  public domain.
-
-  The pre-deployment procedure is a series of "releases": locks, latches, and cable connections are released one'
-why_here_zh: 《STS-31 Hubble Space Telescope (HST) pre-deployment》（NASA，1990-04-25）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: STS-31 Hubble Space Telescope (HST) pre-deployment procedures aboard D (NASA, 1990-04-25) adds a 航天影像 sample
-  to the 太空 sequence for comparison across periods, media and visual conventions.
+description_zh: STS-31 Hubble Space Telescope (HST) pre-deployment procedures aboard Discovery由NASA作于1990-04-25，太空，航天影像，远方题材。它被放进天地主题与太空序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: STS-31 Hubble Space Telescope (HST) pre-deployment procedures aboard Discovery (NASA, 1990-04-25) is a work
+  from space in spaceflight image on the distance theme. Composition, light and the handling of the material all reward a
+  close look; catalogue details follow the source page.
+why_here_zh: 在太空序列里，STS-31 Hubble Space Telescope (HST) pre-deployment procedures aboard Discovery（NASA，1990-04-25）是航天影像与远方题材的一件样本；与同地区及跨地域的作品对读，可看出太空摄影在年代与媒介上的延续。
+why_here_en: 'STS-31 Hubble Space Telescope (HST) pre-deployment procedures aboard Discovery (NASA, 1990-04-25) joins the
+  space sequence because it pairs spaceflight image with the distance theme: it can be read against entries from other periods
+  and other regions alike.'
 story_routes:
 - myth-epic-fable
 technique_tags:
@@ -115,14 +112,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1990-04-25, for comparison with related works across periods.
+purpose_en: STS-31 Hubble Space Telescope (HST) pre-deployment procedures aboard Discovery (NASA, 1990-04-25) enters the space
+  sequence as a spaceflight image specimen for comparison across periods.
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1990-04-25，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 太空序列又多了一件航天影像：STS-31 Hubble Space Telescope (HST) pre-deployment procedures aboard Discovery（NASA，1990-04-25），可与远方题材的其他作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![STS-31 Hubble Space Telescope (HST) pre-deployment procedures aboard Discovery](https://photo20c.chenhua.net/photos/1990s/auto-a21c35b7-a89380cf.jpg)

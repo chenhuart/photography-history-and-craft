@@ -78,17 +78,14 @@ note: '一张 1900 至 1910 年间的纪实照片：挪威瓦德瑟（Vadsø）�
   源站著录交代了背景：图像来自挪威国家档案馆的港务局档案，关键词包括海岸、港口建设、起重机、船只。瓦德瑟位于芬兰马克（Finnmark）地区，是挪威北极圈内的港口小镇；港务档案照片记录的是北极港口建设的历史。看这张照片先注意码头结构与起重机的形制，再想北极港口的作业环境——极夜、冰封与有限的施工窗口。港务局档案的影像以工程记录为目的：码头、起重机与驳船的尺寸、位置与用途都被如实存档。这类照片是北欧北极港口建设史的第一手材料，也记录了极地作业的季节性。北极港口的建设照片带着一种时间压力感：施工窗口短暂，每一张照片都是抢出来的记录。起重机驳船与码头的组合显示了当时港口工程的典型方案——用浮动设施对抗冰封与潮汐。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Moloen med kranpram, Vadsø - fo30141512010030》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo from 1900 to 1910 of a dock with a kranpram at Vadsø, Norway. Record from the Norwegian
-  National Archives (Riksarkivet), sourced from the Havnedirektoratet (Port Authority) archives, open via Wikimedia Commons,
-  public domain.
-
-  The source station description explains the background: The image comes from the Port Authority archives of the Norwegian
-  National Archives. Keywords include coast, port construction, cranes, and ships. Vadso is located in the Finnmark region
-  and is a port town in the Arctic Circle of Norway; the port management archive photos record the history of Arc'
-why_here_zh: 《Moloen med kranpram, Vadsø - fo30141512010030》（作者不详（源站未著录），1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Moloen med kranpram, Vadsø - fo30141512010030 (作者不详（源站未著录）, 1900) adds a 纪实照片 sample to the 跨地域 sequence for
-  comparison across periods, media and visual conventions.
+description_zh: Moloen med kranpram, Vadsø - fo30141512010030（佚名，1900）为跨地域的纪实照片作品，题材属街巷，与同序列的人间主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: Moloen med kranpram, Vadsø - fo30141512010030 (an unknown maker, 1900) is a work from a transregional context
+  in documentary photograph on the streets theme. Composition, light and the handling of the material all reward a close look;
+  catalogue details follow the source page.
+why_here_zh: 选入Moloen med kranpram, Vadsø - fo30141512010030，是为了给跨地域序列的街巷题材补一件纪实照片（佚名，1900）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: In the transregional sequence, Moloen med kranpram, Vadsø - fo30141512010030 (an unknown maker, 1900) is used
+  as a documentary photograph sample of the streets theme; entries from the same region and from elsewhere can be set against
+  it, making shifts in photography tradition visible.
 story_routes:
 - death-afterlife-dream
 technique_tags:
@@ -110,14 +107,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: In the transregional sequence, Moloen med kranpram, Vadsø - fo30141512010030 (an unknown maker, 1900) serves as
+  a documentary photograph example of streets imagery.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Moloen med kranpram, Vadsø - fo30141512010030（佚名，1900）放进跨地域摄影的街巷线索，与同序列的纪实照片作品互相参看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Moloen med kranpram, Vadsø - fo3014151](https://photo20c.chenhua.net/photos/1900s/auto-bf887eeb-fbfac3c2.jpg)

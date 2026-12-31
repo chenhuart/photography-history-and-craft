@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Aviacionavion.png
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:TPE_Renovated_Arrivals_Hall_20200815.jpg
 chapters:
 - title: 缘起
   text: 1960、70年代，在经济自由化政策下中国台湾地区经济急速的成长，随之而来的国际航线持续开航，尽管台北原有联外之松山机场持续改建，却受限于腹地被基隆河与台北市区所包夹，仍然敌不过年年成长的庞大人流而不敷使用，于是中国台湾地区当局另觅土地建造新大型机场的构想便油然而生。交通部民用航空局在以台北近郊为考量的状况下，于1969年正式选定中国台湾地区空军桃园基地西侧埤塘区域空地，以兴建新的大型国际机场，并成为十大建设之一，此即桃园机场兴建之起源。
@@ -41,9 +43,10 @@ chapters:
     caption: 中国台湾桃园国际机场 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 80
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 中国台湾桃园国际机场（英语译名：Taoyuan International Airport, Taiwan, China，IATA代码：TPE；ICAO代码：RCTP），通称桃园国际机场、桃园机场、桃机，旧称中正国际机场（英语译名：Chiang Kai-shek International Airport），是位于中国台湾桃园市大园区的国际机场，为中国台湾地区国际航空枢纽，现由桃园国际机场公司经营。2019年度的总旅客吞吐量超过4,868万人次，无论面积或运量上，均是中国台湾地区最大的民航机场。 桃园机场面积约1,249公顷，拥有3座航站楼、4座货运集散站、2条跑道及52条滑行道，并拥有联外之高速公路及捷运系统；在运量快速攀升的同时，目前正在兴建三号航站楼及第三跑道以满足庞大的旅运需求。做为中国台湾地区最主要的民航机场，桃园机场可起降A380、747-8及AN-225等世界上最大型的飞机。

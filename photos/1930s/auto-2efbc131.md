@@ -84,17 +84,14 @@ note: '一张 1936 年 5 月 13 日的纪实照片：南达科他州 Dallas 的�
   看这张照片先找机械被埋的深度——土堆的高度就是灾情的刻度；一张照片里的农场，是尘暴年代的废墟标本。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Dust Bowl - Dallas, South Dakota 1936》，作者或署名为Sloan，年代著录为1936。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo from May 13, 1936: machinery buried in dust storm dirt in a farmyard in Dallas, South
-  Dakota. Source site description: This is an on-site record of the Dust Bowl, an agricultural, ecological and economic disaster
-  in the Great Plains of North America. The photography is from the United States Department of Agriculture, signed Sloan
-  (?), image number 00di0971. Open domain via Wikimedia Commons.
-
-  The main subject of the picture is buried machinery: farm machinery half submerged in mounds of soil in the farmyard constitutes
-  the scene; the "buried machinery" is the most intuitive'
-why_here_zh: 《Dust Bowl - Dallas, South Dakota 1936》（Sloan，1936）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Dust Bowl - Dallas, South Dakota 1936 (Sloan, 1936) adds a 纪实照片 sample to the 北美 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: Dust Bowl - Dallas, South Dakota 1936（Sloan，1936）出自Sloan之手，北美，纪实照片。它属于灾变题材，归在世事主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: Dust Bowl - Dallas, South Dakota 1936 (Sloan, 1936) — documentary photograph from North America, disasters
+  theme, listed under human affairs. Composition, light and material can all serve as entry points for comparison with other
+  works in the sequence.
+why_here_zh: 给北美序列添上Dust Bowl - Dallas, South Dakota 1936（Sloan，1936），理由与纪实照片和灾变有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: Sloan's Dust Bowl - Dallas, South Dakota 1936 (1936) appears in the North America sequence for the texture of
+  its documentary photograph and its handling of the disasters theme; placed with works from other periods, lines of continuity
+  and break become clearer.
 story_routes:
 - city-streets
 technique_tags:
@@ -116,14 +113,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1936, for comparison with related works across periods.
+purpose_en: Adds a documentary photograph work to the North America sequence — Dust Bowl - Dallas, South Dakota 1936 (Sloan,
+  1936) — for comparison with related entries.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1936，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看北美纪实照片在这一时期的样子，可以把Dust Bowl - Dallas, South Dakota 1936（Sloan，1936）与同序列作品对照着读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Dust Bowl - Dallas, South Dakota 1936](https://photo20c.chenhua.net/photos/1930s/auto-2efbc131-17d06a65.jpg)

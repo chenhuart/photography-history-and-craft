@@ -83,17 +83,13 @@ note: '一张 1925 年的纪实照片：堪萨斯大学电台（KFKU）的直播
   看这张照片先找房间里的话筒与设备布局，再想这些委员会成员如何决定一个校园电台的声音：早期广播没有调音台，一张桌子、一支话筒就是一个时代的技术形态。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《KFKU radio station studio (1925)》，作者或署名为None listed，年代著录为1925。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1925 documentary photo of members of the KFKU radio program committee in the broadcast room of the University
-  of Kansas Radio (KFKU). The image comes from the article "Listening In on KFKU" on page 13 of "The Graduate magazine of
-  the University of Kansas" in January 1925. It records the unnamed author and is open to the public domain through Wikimedia
-  Commons.
-
-  The picture is an indoor group portrait: the committee members are seated in the live broadcast room, and the microphones
-  and transmitting equipment in the room form the background. The photos are published in the school magazine artic'
-why_here_zh: 《KFKU radio station studio (1925)》（None listed，1925）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: KFKU radio station studio (1925) (None listed, 1925) adds a 纪实照片 sample to the 跨地域 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: KFKU radio station studio (1925)（None listed，1925）以纪实照片完成，属于跨地域的街巷题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: None listed's KFKU radio station studio (1925) (1925) renders the streets theme in documentary photograph,
+  within the human world line of transregional. Note how the view is framed, what is kept and what is left out, and the marks
+  the material leaves.
+why_here_zh: 在跨地域的街巷题材条目之间，KFKU radio station studio (1925)（None listed，1925）以纪实照片的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: 'KFKU radio station studio (1925) (None listed, 1925) joins the transregional sequence because it pairs documentary
+  photograph with the streets theme: it can be read against entries from other periods and other regions alike.'
 story_routes:
 - material
 technique_tags:
@@ -115,14 +111,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1925, for comparison with related works across periods.
+purpose_en: 'A documentary photograph entry for the transregional sequence: KFKU radio station studio (1925) (None listed,
+  1925), set beside works of the same region and period.'
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1925，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进跨地域序列的纪实照片：KFKU radio station studio (1925)（None listed，1925），与同一脉络的其他条目互相参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![KFKU radio station studio (1925)](https://photo20c.chenhua.net/photos/1920s/auto-9eaa0f33-d71b9a17.jpg)

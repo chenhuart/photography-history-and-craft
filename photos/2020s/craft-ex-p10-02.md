@@ -71,17 +71,15 @@ note: '一张 2025 年 6 月 6 日上午拍摄的照片（依 EXIF 数据著录�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 5f65deba114bdbbbf00cbc8a31ed449d7afe41e596af72693fdf8b4e94f9793a
-description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《风暴岸边的叠石》，作者或署名为Derk29，年代著录为Taken on 6 June 2025, 11:22:55 (accordin。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo taken on the morning of June 6, 2025 (recorded according to EXIF ​​data): Hands stacking stones on
-  the shore of a storm, taken by Derk29, licensed under CC BY-SA 4.0; the title of the source site is "Balanced Stones on
-  the Shore of a Storm".
-
-  The reading of the original note is "three depths": low camera position, near foreground, distant sea and sky - three depths
-  arranged in one stone. The key points of scenery and foreground exercises are here: the nearby rocks are the entrance, and
-  the distant ridges are the destination; the foreground determines the depth of the picture, and the sc'
-why_here_zh: 《风暴岸边的叠石》（Derk29，Taken on 6 June 2025, 11:22:55 (according to Exif data)）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Balancing Stones by the Stormy Shore.jpg (Derk29, Taken on 6 June 2025, 11:22:55 (according to Exif data)) adds
-  a 彩色照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: Derk29的Balancing Stones by the Stormy Shore.jpg（Taken on 6 June 2025, 11:22:55 (according to Exif data)）以彩色照片呈现风景题材，属于跨地域的技艺一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: 'Balancing Stones by the Stormy Shore.jpg (Derk29, Taken on 6 June 2025, 11:22:55 (according to Exif data))
+  sits under craft: transregional, colour photograph, landscape theme. It can be set against works on the landscape theme
+  from other periods to see how a different colour photograph treats the same subject.'
+why_here_zh: Balancing Stones by the Stormy Shore.jpg归入跨地域序列，着眼点在彩色照片与风景两个面向：Taken on 6 June 2025, 11:22:55 (according to
+  Exif data)的这件作品可与同序列跨时段条目对照，也让跨地域摄影的脉络多一个坐标。
+why_here_en: 'Adding Balancing Stones by the Stormy Shore.jpg (Derk29, Taken on 6 June 2025, 11:22:55 (according to Exif data))
+  to the transregional sequence has to do with colour photograph and landscape: it gives this thread one more comparable work
+  and gives transregional comparison a foothold.'
 story_routes:
 - who-paints-anonymous-women
 technique_tags:
@@ -103,8 +101,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated Taken on 6 June 2025, 11:22:55 (according to Exif data), for comparison
-  with related works across periods.
+purpose_en: Adds a colour photograph work to the transregional sequence — Balancing Stones by the Stormy Shore.jpg (Derk29,
+  Taken on 6 June 2025, 11:22:55 (according to Exif data)) — for comparison with related entries.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -115,10 +113,12 @@ image_bytes: 281924
 image_original_sha256: 5fc70681805a15a019e668375f4027e4bd6fc55b9751021d60b9e989c76f8f98
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为Taken on 6 June 2025, 11:22:55 (according to Exif data)，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Balancing Stones by the Stormy Shore.jpg——跨地域序列中的彩色照片条目（Taken on 6 June 2025, 11:22:55 (according to Exif data)），供与同地区及跨区域的风景题材作品对读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

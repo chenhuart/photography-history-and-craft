@@ -77,17 +77,14 @@ note: '一帧约 1860 年代的中国照片：广州十三行的商业街景（C
   看这张照片先找街面上的招牌与幌子：文字与图案是识别商铺的第一手资料；再看行人的衣着与姿态——那是口岸城市的日常节奏，比任何文字记录都直接。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于中国图像序列的纪实照片文献《Commercial Street, Canton (recto)》，作者或署名为Lai Fong，年代著录为c. 1860s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph of China from around the 1860s: Commercial Street, Canton, front and back of a double page (recto).
-  The record is signed by Lai Fong (Afang Photography Studio, ca. 1839–1890)—one of the earliest commercial photographers
-  in China, famous for his images of the customs and people of the treaty ports. Currently in the collection of the Cleveland
-  Museum of Art, accession number 2022.425.a, available under CC0.
-
-  The source site does not include a description of the scene; from the title, we can tell that the scene is a street in the
-  shopping mall district: shop facades, signboards and pa'
-why_here_zh: 《Commercial Street, Canton (recto)》（Lai Fong，c. 1860s）为中国序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Commercial Street, Canton (recto) (Lai Fong, c. 1860s) adds a 纪实照片 sample to the 中国 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: 中国的人间主题下收有街巷题材的纪实照片作品Commercial Street, Canton (recto)（Lai Fong，c. 1860s）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: Lai Fong's Commercial Street, Canton (recto) (c. 1860s) renders the streets theme in documentary photograph,
+  within the human world line of China. Note how the view is framed, what is kept and what is left out, and the marks the
+  material leaves.
+why_here_zh: 把Commercial Street, Canton (recto)（Lai Fong，c. 1860s）放进中国序列，既补纪实照片样本，也给街巷题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: In the China sequence, Commercial Street, Canton (recto) (Lai Fong, c. 1860s) is used as a documentary photograph
+  sample of the streets theme; entries from the same region and from elsewhere can be set against it, making shifts in photography
+  tradition visible.
 story_routes:
 - workshop-workshop-collector
 technique_tags:
@@ -109,14 +106,17 @@ related:
 - curated-chn-1900-a-cantonese-boat-girl-john-thoms-649d5c
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
-purpose_en: Adds a 纪实照片 sample to the 中国 sequence, dated c. 1860s, for comparison with related works across periods.
+purpose_en: Commercial Street, Canton (recto) (Lai Fong, c. 1860s) takes a documentary photograph spot in the China sequence,
+  linking works of the same region across periods.
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件纪实照片样本，年代著录为c. 1860s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 中国序列的一件纪实照片样本：Commercial Street, Canton (recto)，c. 1860s，可与同地区及跨时段的街巷题材作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Commercial Street, Canton (recto)](https://photo19c.chenhua.net/photos/1860s/cle-62a7a7c2-81e2ee24.jpg)

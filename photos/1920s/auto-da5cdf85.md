@@ -84,19 +84,14 @@ note: '一张 1929 年 10 月的新闻照片：纽约华尔街，人群在纽约
   看这张照片先看人群与交易所立面的距离——围观者站得越近，市场离生活就越近；这张照片记录的是那个秋天恐慌的延续态：暴跌之后，人群为何还不散。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Crowds gathering outside New York Stock Exchange》，作者或署名为Associated Press，年代著录为1929。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An October 1929 news photo: Crowds gather outside the New York Stock Exchange on Wall Street, New York. Associated
-  Press records: Crowds continued to gather on the streets of Wall Street after the stock market crash. Image is in the public
-  domain via Wikimedia Commons.
-
-  The main body of the picture is the crowd and the facade of the exchange: the density of onlookers on the street is high,
-  and the monumental volume of the building forms the background; the same series of photos (numbered 2 and 4) record the
-  same place at different times, and this one is a record of its continuation.
-
-  The crash i'
-why_here_zh: 《Crowds gathering outside New York Stock Exchange》（Associated Press，1929）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Crowds gathering outside New York Stock Exchange (Associated Press, 1929) adds a 纪实照片 sample to the 北美 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Crowds gathering outside New York Stock Exchange（Associated Press，1929）以纪实照片完成，属于北美的街巷题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: Crowds gathering outside New York Stock Exchange (Associated Press, 1929) is a work from North America in
+  documentary photograph on the streets theme. Composition, light and the handling of the material all reward a close look;
+  catalogue details follow the source page.
+why_here_zh: Crowds gathering outside New York Stock Exchange归入北美序列，着眼点在纪实照片与街巷两个面向：1929的这件作品可与同序列跨时段条目对照，也让北美摄影的脉络多一个坐标。
+why_here_en: Associated Press's Crowds gathering outside New York Stock Exchange (1929) appears in the North America sequence
+  for the texture of its documentary photograph and its handling of the streets theme; placed with works from other periods,
+  lines of continuity and break become clearer.
 story_routes:
 - faith
 technique_tags:
@@ -118,14 +113,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1929, for comparison with related works across periods.
+purpose_en: In the North America sequence, Crowds gathering outside New York Stock Exchange (Associated Press, 1929) serves
+  as a documentary photograph example of streets imagery.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1929，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 北美序列又多了一件纪实照片：Crowds gathering outside New York Stock Exchange（Associated Press，1929），可与街巷题材的其他作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Crowds gathering outside New York Stoc](https://photo20c.chenhua.net/photos/1920s/auto-da5cdf85-98885673.jpg)

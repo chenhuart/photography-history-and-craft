@@ -80,18 +80,14 @@ note: '一张约 1900 至 1927 年间的纪实照片：澳大利亚原住民的 
   1900 年前后多由探险者、摄影师或民族志学者拍摄，流出渠道包括展览、图录与商业明信片。今天回看这类影像，重要的是把它们当作原住民文化生命力的记录，而不是他者猎奇的标本。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于大洋洲图像序列的纪实照片文献《SLNSW 75764 Warriors in Ambush series 49 Aboriginal Mystic Bora Ceremony》，作者或署名为Kerry
-  & Co，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photograph of an Australian Aboriginal Bora ceremony, circa 1900-1927, from the series entitled
-  Warriors in Ambush, No. 49. Record signed Kerry & Co. From the joint collection of the National Library of Australia and
-  State Library NSW, available via Wikimedia Commons, Public Domain, no. SLNSW 75764.
-
-  Bora ceremonies were rites of passage and gatherings in New South Wales Aboriginal society involving circumcision, dance
-  and song, and anthropological images extensively documented such occasions in the late 19th and early 20th centuries. The
-  duality of such photos is worth noting: on'
-why_here_zh: 《SLNSW 75764 Warriors in Ambush series 49 Aborigina》（Kerry & Co，1900）为大洋洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: SLNSW 75764 Warriors in Ambush series 49 Aboriginal Mystic Bora Ceremo (Kerry & Co, 1900) adds a 纪实照片 sample
-  to the 大洋洲 sequence for comparison across periods, media and visual conventions.
+description_zh: SLNSW 75764 Warriors in Ambush series 49 Aboriginal Mystic Bora Ceremony（Kerry & Co，1900）是大洋洲的一件纪实照片作品，题材属战火，归在世事主题之下。看的时候可留意它怎样安排画面主体、如何处理纪实照片的表面与层次；题名、作者与年代均依来源页著录。
+description_en: SLNSW 75764 Warriors in Ambush series 49 Aboriginal Mystic Bora Ceremony (Kerry & Co, 1900) is a documentary
+  photograph work from Oceania, belonging to the war theme under human affairs. Look first at how the subject is arranged
+  and how the surface of the documentary photograph is handled; title, maker and date follow the source record.
+why_here_zh: SLNSW 75764 Warriors in Ambush series 49 Aboriginal Mystic Bora Ceremony（Kerry & Co，1900）之所以在大洋洲序列里，是因为它把战火题材做成了纪实照片的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: SLNSW 75764 Warriors in Ambush series 49 Aboriginal Mystic Bora Ceremony was chosen to give the Oceania sequence
+  a documentary photograph work on the war theme (Kerry & Co, 1900); it reads well against entries from the same region and
+  from other periods.
 story_routes:
 - light
 technique_tags:
@@ -113,14 +109,17 @@ related:
 - curated-oce-1850-young-girl-with-portrait-of-geor-fd6bb5
 - curated-oce-1867-2405-clifton-suspension-bridge-a-05d8b6
 - curated-oce-1871-american-photographic-company-au-852c55
-purpose_en: Adds a 纪实照片 sample to the 大洋洲 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Adds Kerry & Co's SLNSW 75764 Warriors in Ambush series 49 Aboriginal Mystic Bora Ceremony (1900) to the Oceania
+  sequence as a further documentary photograph sample to read alongside related works.
 collection_tier: core
-purpose_zh: 为大洋洲图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把SLNSW 75764 Warriors in Ambush series 49 Aboriginal Mystic Bora Ceremony（Kerry & Co，1900）放进大洋洲摄影的战火线索，与同序列的纪实照片作品互相参看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![SLNSW 75764 Warriors in Ambush series 49 Aboriginal Mystic Bora Ceremony](https://photo20c.chenhua.net/photos/1900s/auto-a2a25d21-3546c44f.jpg)

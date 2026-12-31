@@ -71,17 +71,14 @@ note: '一张约 1882 至 1887 年间的纪实照片「Captain Watkins and Non C
   英属印度军队的连队级合影是军事影像的基础品类：军官与军士同框，记录的是日常指挥链的实貌。1880 年代的驻地摄影棚以军官客户为主，这类合影常被军官自行购买留存，随调动带往新的驻地——合影是流动的档案，跟着人走。看这张照片先数军衔：制服与肩章区分军官与军士，合影里的位置安排本身就是军内等级的图解——连队影像的价值正在于这种「无序中的秩序」：谁挨着上尉、谁站在边缘，都是一份无声的名册。合影是流动的档案，跟着人走——连队影像的价值在无序中的秩序。合影是流动的档案，跟着人走——随调动抵达新驻地。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Captain Watkins and Non Com. officers》，作者或署名为Raja Deen Dayal，年代著录为c. 1882–87。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo "Captain Watkins and Non Com. officers" from about 1882 to 1887: Captain Watkins with
-  non-commissioned officers. Record signed as Raja Deen Dayal (1844–1905), now in the collection of the Cleveland Museum of
-  Art (No. 2023.121.1), open to CC0.
-
-  Company-level group photos of the British Indian Army are a basic category of military images: officers and sergeants are
-  in the same frame, recording the reality of the daily chain of command. In the 1880s, station photo studios mainly had military
-  officers as customers. Such group photos were often purchased and kept by the officers'
-why_here_zh: 《Captain Watkins and Non Com. officers》（Raja Deen Dayal，c. 1882–87）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Captain Watkins and Non Com. officers (Raja Deen Dayal, c. 1882–87) adds a 纪实照片 sample to the 跨地域 sequence for
-  comparison across periods, media and visual conventions.
+description_zh: Captain Watkins and Non Com. officers由Raja Deen Dayal作于c. 1882–87，跨地域，纪实照片，劳作题材。它被放进人间主题与跨地域序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: Captain Watkins and Non Com. officers, made by Raja Deen Dayal in c. 1882–87, is from a transregional context,
+  in documentary photograph, on the labour theme. It sits within the human world and the transregional sequence, to be read
+  beside works of the same region and of other periods; details follow the source page.
+why_here_zh: Captain Watkins and Non Com. officers（Raja Deen Dayal，c. 1882–87）之所以在跨地域序列里，是因为它把劳作题材做成了纪实照片的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: In the transregional sequence, Captain Watkins and Non Com. officers (Raja Deen Dayal, c. 1882–87) is used as
+  a documentary photograph sample of the labour theme; entries from the same region and from elsewhere can be set against
+  it, making shifts in photography tradition visible.
 story_routes:
 - pilgrimage-trade-colonization
 technique_tags:
@@ -103,14 +100,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated c. 1882–87, for comparison with related works across periods.
+purpose_en: Adds a documentary photograph work to the transregional sequence — Captain Watkins and Non Com. officers (Raja
+  Deen Dayal, c. 1882–87) — for comparison with related entries.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为c. 1882–87，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为跨地域序列添一件纪实照片：Captain Watkins and Non Com. officers，Raja Deen Dayal，c. 1882–87——可与跨年代条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Captain Watkins and Non Com. officers](https://photo19c.chenhua.net/photos/1880s/cle-5024afb4-2c36b949.jpg)

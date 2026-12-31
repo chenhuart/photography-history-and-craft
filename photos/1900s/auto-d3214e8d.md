@@ -84,17 +84,14 @@ note: '一张 1900 年的明信片：德国巴特克罗伊茨纳赫（Bad Kreuzn
   看这张明信片先看票面与画面：建筑占了多大版面、手写区域留了多少——一张卡的排版就是它的用途说明；再对照市政厅与邮政局的位置关系：行政与通信在小镇生活中的分量。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的明信片文献《Bad-Kreuznach-Stadthaus-Postamt-postcard-1900》，作者或署名为McLeod，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A postcard from 1900 showing the town hall and post office in Bad Kreuznach, Germany. Record signed McLeod,
-  source from Wikimedia Commons, public domain, belongs to the Wolfgang Mohr postcard collection; the source website description
-  only has a location description, and the picture is mainly about the main body of the building.
-
-  Postcards were the most popular graphic medium at the turn of the century: printed cityscapes and architecture with a few
-  lines of handwritten text, sent from small towns to big cities—a card was an instant image. Bad Kreuznach is a spa town
-  in the Rhineland. The town'
-why_here_zh: 《Bad-Kreuznach-Stadthaus-Postamt-postcard-1900》（McLeod，1900）为跨地域序列提供一件明信片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Bad-Kreuznach-Stadthaus-Postamt-postcard-1900 (McLeod, 1900) adds a 明信片 sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Bad-Kreuznach-Stadthaus-Postamt-postcard-1900（McLeod，1900）出自McLeod之手，跨地域，明信片。它属于街巷题材，归在人间主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: Under the human world comes the postcard work Bad-Kreuznach-Stadthaus-Postamt-postcard-1900 (McLeod, 1900)
+  from a transregional context, on the streets theme. Watch how the eye is led, how light and dark are spread, and how the
+  surface of the material reads.
+why_here_zh: Bad-Kreuznach-Stadthaus-Postamt-postcard-1900（McLeod，1900）之所以在跨地域序列里，是因为它把街巷题材做成了明信片的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: McLeod's Bad-Kreuznach-Stadthaus-Postamt-postcard-1900 (1900) appears in the transregional sequence for the texture
+  of its postcard and its handling of the streets theme; placed with works from other periods, lines of continuity and break
+  become clearer.
 story_routes:
 - cave-tomb-temple
 technique_tags:
@@ -116,14 +113,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 明信片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Brings Bad-Kreuznach-Stadthaus-Postamt-postcard-1900 (McLeod, 1900) into the transregional sequence as a postcard
+  reference point for the streets theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件明信片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 跨地域序列的明信片一栏里添上Bad-Kreuznach-Stadthaus-Postamt-postcard-1900（McLeod，1900），供同题材作品交错参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Bad-Kreuznach-Stadthaus-Postamt-postca](https://photo20c.chenhua.net/photos/1900s/auto-d3214e8d-c8354850.jpg)

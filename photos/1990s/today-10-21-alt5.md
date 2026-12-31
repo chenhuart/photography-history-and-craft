@@ -48,19 +48,12 @@ event_group_topic: 所羅門·古根漢美術館
 event_group_size: 6
 event_audit_review_status: ai_heuristic
 image_sha256: 30523b6f08bcda8f8ed6b53787ddeafd44419285bb9c1f914c1484a365216580
-description_zh: 本页是一件收录于世界图像序列的摄影文献《所羅門·古根漢美術館 · 影像 5》，作者或署名为Pierre Bonnard，年代著录为1994-10-21。它来自Commons，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Historical images related to the Solomon R. Guggenheim Museum. Source: Wikimedia Commons. Second theme: Another
-  historical clue from the same day.
-
-  This is a historical image related to the theme of "Solomon Guggenheim Museum" on October 21, 1994, but the image itself
-  does not belong to 1994: from the file name, it is inferred that it is Pierre Bonnard''s "dining room in the garden" - Bonnard''s
-  painting of indoor scenes in his garden and living room. Attribution of record Pierre Bonnard, Source Wikimedia Commons,
-  Public Domain.
-
-  Bonnard was of the same origin as the Nabis, and throughout his life'
-why_here_zh: 《所羅門·古根漢美術館 · 影像 5》（Pierre Bonnard，1994-10-21）为世界序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 所羅門·古根漢美術館 · 影像 5 (Pierre Bonnard, 1994-10-21) adds a 摄影 sample to the 世界 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: 所羅門·古根漢美術館 · 影像 5由Pierre Bonnard作于1994-10-21，世界，摄影，事件题材。它被放进历史主题与世界序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: '所羅門·古根漢美術館 · 影像 5 (Pierre Bonnard, 1994-10-21) sits under history: worldwide, photography, events theme.
+  It can be set against works on the events theme from other periods to see how a different photography treats the same subject.'
+why_here_zh: Pierre Bonnard的所羅門·古根漢美術館 · 影像 5（1994-10-21）出现在世界序列，凭的是摄影的质地与事件的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。
+why_here_en: 'Two things secure 所羅門·古根漢美術館 · 影像 5 (Pierre Bonnard, 1994-10-21) its place in the worldwide sequence: its photography
+  medium and its comparability on the events theme; set with works from elsewhere, photography traditions can be seen in flux.'
 story_routes:
 - body
 technique_tags:
@@ -82,7 +75,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 摄影 sample to the 世界 sequence, dated 1994-10-21, for comparison with related works across periods.
+purpose_en: 所羅門·古根漢美術館 · 影像 5 (Pierre Bonnard, 1994-10-21) takes a photography spot in the worldwide sequence, linking works
+  of the same region across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 20century
@@ -93,10 +87,12 @@ image_bytes: 158482
 image_original_sha256: 04178427baaf0d55ca8b26537f7e080221722c9a714383b3f376fd91a1566c60
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为世界图像序列补充一件摄影样本，年代著录为1994-10-21，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为世界序列添一件摄影：所羅門·古根漢美術館 · 影像 5，Pierre Bonnard，1994-10-21——可与跨年代条目对照阅读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 与「所羅門·古根漢美術館」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。

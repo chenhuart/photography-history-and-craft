@@ -83,17 +83,12 @@ note: '一张 1889 年 5 月 31 日拍摄的摄影影像：瑞典探险家斯文
   看这张照片先看人物的衣着与装备——探险影像的细节都在装备与装束里；再想照片的语境：这不是影棚肖像，而是荒野中的工作记录。随队摄影是早期科学考察的标准配置，照片即考察日志的视觉部分。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于中亚图像序列的纪实照片文献《Sven Hedin on 31 May 1889》，作者或署名为Gösta Florman，年代著录为1880。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Photographic image taken on May 31, 1889: Swedish explorer Sven Hedin, documented by Gösta Florman, Central
-  Asia; Source: Wikimedia Commons, public domain, held at the National Library of Norway.
-
-  The source station records explain the characters and background: Hedin was a Swedish explorer who traveled deep into Central
-  Asia through the Pamir and Taklimakan deserts, and later traveled in the Himalayan Plateau, crossing Asia from west to east
-  from 1893 to 1897; this photo was taken on May 31, 1889, and is an image record of his early Central Asian journey. In the
-  late 1880s, Hedin had just comp'
-why_here_zh: 《Sven Hedin on 31 May 1889》（Gösta Florman，1880）为中亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Sven Hedin on 31 May 1889 (Gösta Florman, 1880) adds a 纪实照片 sample to the 中亚 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: 中亚的街巷题材作品Sven Hedin on 31 May 1889（Gösta Florman，1880）以纪实照片完成。读这张图时不妨留意主体的安排、背景的衬托，以及纪实照片特有的质感与痕迹。
+description_en: The Central Asia work Sven Hedin on 31 May 1889 (Gösta Florman, 1880) is made in documentary photograph. Note
+  the arrangement of the subject, the setting behind it, and the grain and marks particular to the documentary photograph.
+why_here_zh: 在中亚序列里，Sven Hedin on 31 May 1889（Gösta Florman，1880）是纪实照片与街巷题材的一件样本；与同地区及跨地域的作品对读，可看出中亚摄影在年代与媒介上的延续。
+why_here_en: 'Adding Sven Hedin on 31 May 1889 (Gösta Florman, 1880) to the Central Asia sequence has to do with documentary
+  photograph and streets: it gives this thread one more comparable work and gives transregional comparison a foothold.'
 story_routes:
 - body
 technique_tags:
@@ -115,14 +110,17 @@ related:
 - curated-ca-1865-saddle-gear-of-central-asians-wd-a4c8b4
 - curated-ca-1865-types-of-nationalities-in-the-tu-1887df
 - curated-ca-1865-types-of-nationalities-in-the-tu-52c08b
-purpose_en: Adds a 纪实照片 sample to the 中亚 sequence, dated 1880, for comparison with related works across periods.
+purpose_en: Sven Hedin on 31 May 1889 (Gösta Florman, 1880) takes a documentary photograph spot in the Central Asia sequence,
+  linking works of the same region across periods.
 collection_tier: core
-purpose_zh: 为中亚图像序列补充一件纪实照片样本，年代著录为1880，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看中亚纪实照片在这一时期的样子，可以把Sven Hedin on 31 May 1889（Gösta Florman，1880）与同序列作品对照着读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Sven Hedin on 31 May 1889](https://photo19c.chenhua.net/photos/1880s/auto-6c2de181-50af9311.jpg)

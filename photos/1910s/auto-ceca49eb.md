@@ -80,17 +80,14 @@ note: '一张约 1910 年的新闻照片：Delbruck、Dernburg、Zeppelin 与 Co
   来源为美国国会图书馆贝因新闻社收藏，公有领域。看这张照片先注意四人的站位与服饰：正式的合影排布说明这是有组织的场合拍摄，而非偶遇留影——合影的功能是宣告关系，照片里每个人的位置都在说他们各自的重量；留意背景的布置，那是场合性质的提示。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Delbruck, Dernburg, Zeppelin, Colemann》，作者或署名为Bain News Service, publisher，年代著录为1910。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A press photo circa 1910: Delbruck, Dernburg, Zeppelin and Colemann. Attribution to Bain News Service, Library
-  of Congress, glass negative 5×7 inches, public domain.
-
-  The quartet pointed to the network of public figures related to aviation and colonial affairs in Germany around 1910 - Zeppelin''s
-  name appeared in the title of the photo, indicating that the photo was related to the airship industry or related diplomatic
-  occasions; BeIN Photo Agency provided photos of international figures to American newspapers. This type of photo is an image
-  footnote to international news: readers rely on such p'
-why_here_zh: 《Delbruck, Dernburg, Zeppelin, Colemann》（Bain News Service, publisher，1910）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Delbruck, Dernburg, Zeppelin, Colemann (Bain News Service, publisher, 1910) adds a 纪实照片 sample to the 跨地域 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Delbruck, Dernburg, Zeppelin, Colemann（Bain News Service, publisher，1910）以纪实照片完成，属于跨地域的街巷题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: Delbruck, Dernburg, Zeppelin, Colemann (Bain News Service, publisher, 1910) comes from a transregional context
+  and is made in documentary photograph. It belongs to the streets theme under the human world; read with other entries for
+  differences in composition, light and material.
+why_here_zh: 在跨地域序列里，Delbruck, Dernburg, Zeppelin, Colemann（Bain News Service, publisher，1910）是纪实照片与街巷题材的一件样本；与同地区及跨地域的作品对读，可看出跨地域摄影在年代与媒介上的延续。
+why_here_en: Placed in the transregional sequence, Delbruck, Dernburg, Zeppelin, Colemann (Bain News Service, publisher, 1910)
+  adds a documentary photograph sample and a reference point for the streets theme; read with works from the same region and
+  beyond, the thread becomes fuller.
 story_routes:
 - city-streets
 technique_tags:
@@ -112,14 +109,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1910, for comparison with related works across periods.
+purpose_en: 'A documentary photograph entry for the transregional sequence: Delbruck, Dernburg, Zeppelin, Colemann (Bain News
+  Service, publisher, 1910), set beside works of the same region and period.'
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1910，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Delbruck, Dernburg, Zeppelin, Colemann（Bain News Service, publisher，1910）放进跨地域摄影的街巷线索，与同序列的纪实照片作品互相参看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Delbruck, Dernburg, Zeppelin, Colemann](https://photo20c.chenhua.net/photos/1910s/auto-ceca49eb-4bbf68d8.jpg)

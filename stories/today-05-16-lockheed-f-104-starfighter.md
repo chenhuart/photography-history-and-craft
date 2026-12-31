@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:F-104A_US_Navy_with_AIM-9_NWC_China_Lake_1960.jpeg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:F-104A_151st_FIS_at_Ramstein_AB_c1961.jpg
 chapters:
 - title: 缘起
   text: 1951年11月，洛克希德臭鼬工厂工程暨研发副总裁凯利.强森访问了美国在韩国的空军基地，向战斗机飞行员洽询他们希望的新型战机。当时美军的空战主力是F-86军刀战斗机，对战主要敌军为苏联制MIG-15，飞官们认为米格机比复杂的美国战机更为优秀，因此希望有一架小型且简单的高性能战机，尤其是必须要有高速与高空作战能力。获得回馈的臭鼬工厂在1952年3月提出基本概念，并提出一百多种假设规格分析。想定尺寸从8,000磅至50,000磅重等级，最后定案的尺寸为一款12,000磅重，搭配J79涡轮喷气发动机的轻型战斗机。
@@ -42,9 +44,10 @@ chapters:
     caption: F-104星式战斗机 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 80
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 F-104星式战斗机（英语：Lockheed F-104 Starfighter）是美国洛克希德公司所设计的单引擎全天候超音速拦截机／战斗机，战机世代上属于第二代战机，为美军世纪系列战斗机之一。由美国军火工业的传奇人物凯利·强森（Clarence Leonard "Kelly" Johnson）所领导的臭鼬工厂操刀设计，该单位也设计了U-2、SR-71、F-117、F-22、F-35等著名军机。F-104的设计跳脱当时美国空军朝向更大更重的趋势，强调轻盈与简单，专为争取空优而设计，被公认为朝鲜战争经验的总结作品（越战经验的总结作品公认为F-16）。F-104是世界上第一架拥有两倍音速的战机，并在1960年代长期保持升速、航高（10万英尺）的纪录，F-104A型机在无挂载的情况下，从巡航速度0.9马赫加速至2马赫（2倍音速）仅需67秒钟，F-104G型机更可达2.2马赫，1959年12月14日，美国空军一架F-104C创下了103,389英尺（31,513米）高度的世界纪录。美国空军于1958年2月正式服役后，于8月因应第二次海峡危机而部署至中国台湾地区，为美国空军F-104战斗机的首次海外部署。除了美国使用，也外销到许多国家，并成为北约会员国的主要战术核武器投射力量。F-104创造了许多世界纪录，却因为洛克希德公司贿赂许多外国政治和军事人物以获取购买合同，这在欧洲和日本引起了政治争议。

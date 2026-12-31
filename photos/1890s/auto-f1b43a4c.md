@@ -82,17 +82,14 @@ note: '一组约 1890 年的影像：「Impressions of London」——伦敦印�
   看这组图像先分清「画」与「摄」：刀线与墨色是版画的笔触，摄影的灰阶不是——同一座伦敦，两种媒介各留了一份印象，照片与版画在世纪末本是并行的记录方式。 ——对佐恩而言，伦敦不是风景明信片，而是光与水的素材库；版画里的码头与河面，带着画家对工业城市的第一印象。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Impressions of London (1890), by Anders Zorn》，作者或署名为Anders Zorn，年代著录为1890。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A set of images from around 1890: "Impressions of London" - Impressions of London, attributed to the Swedish
-  painter and printmaker Anders Zorn, open through Wikimedia Commons and in the public domain. The source site description
-  also gives the French title "Impressions de Londres".
-
-  Note: Records classify them as documentary photos, but Zorn was a painter and etching artist. This batch of works titled
-  "Impressions of London" are more likely to come from his etchings or related prints, rather than photographic negatives.
-  The term "impression" at the end of the century is also often used in grou'
-why_here_zh: 《Impressions of London (1890), by Anders Zorn》（Anders Zorn，1890）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Impressions of London (1890), by Anders Zorn (Anders Zorn, 1890) adds a 纪实照片 sample to the 欧洲 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: 欧洲的街巷题材作品Impressions of London (1890), by Anders Zorn（Anders Zorn，1890）以纪实照片完成。读这张图时不妨留意主体的安排、背景的衬托，以及纪实照片特有的质感与痕迹。
+description_en: Impressions of London (1890), by Anders Zorn, made by Anders Zorn in 1890, is from Europe, in documentary
+  photograph, on the streets theme. It sits within the human world and the Europe sequence, to be read beside works of the
+  same region and of other periods; details follow the source page.
+why_here_zh: 给欧洲序列添上Impressions of London (1890), by Anders Zorn（Anders Zorn，1890），理由与纪实照片和街巷有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: Impressions of London (1890), by Anders Zorn (Anders Zorn, 1890) is in the Europe sequence because it turns the
+  streets theme into a documentary photograph image; read with other entries, differences of period and medium come to the
+  fore.
 story_routes:
 - faces
 technique_tags:
@@ -114,14 +111,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1890, for comparison with related works across periods.
+purpose_en: Adds Anders Zorn's Impressions of London (1890), by Anders Zorn (1890) to the Europe sequence as a further documentary
+  photograph sample to read alongside related works.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1890，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Impressions of London (1890), by Anders Zorn（1890）放在欧洲人间主题下，作为纪实照片样本与同序列作品互参。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Impressions of London (1890), by Ander](https://photo19c.chenhua.net/photos/1890s/auto-f1b43a4c-3b14e10a.jpg)

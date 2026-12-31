@@ -73,17 +73,14 @@ note: '一张 1863–70 年间的照片：《希姆拉：透过树木望见的�
   补充：画面为希姆拉教堂透过树木望见，树林与教堂构成主体；观看时先找教堂的位置，再看树木的遮挡。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Shimla. The Church Through the Trees, from Jakko》，作者或署名为Samuel Bourne，年代著录为1863–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph from 1863–70: Shimla: Church seen through trees, view from Jaco Hill. Recorded as Samuel Bourne
-  (1834–1912), Cleveland Museum of Art (No. 2024.5.11), open CC0. There is no description attached to the source site, and
-  the picture is based on the title.
-
-  Shimla was the summer capital of British India in the Himalayas. It gradually became popular in the 1860s; Born left a lot
-  of mountain scenery and architectural images here. Jakko Mountain is on the west side of Shimla and is a common viewpoint
-  overlooking the town. "Viewing through trees" was a common composition method in landscape'
-why_here_zh: 《Shimla. The Church Through the Trees, from Jakko》（Samuel Bourne，1863–70）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Shimla. The Church Through the Trees, from Jakko (Samuel Bourne, 1863–70) adds a 纪实照片 sample to the 南亚 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Shimla. The Church Through the Trees, from Jakko（Samuel Bourne，1863–70）为南亚的纪实照片作品，题材属街巷，与同序列的人间主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: 'Shimla. The Church Through the Trees, from Jakko (Samuel Bourne, 1863–70) is executed in documentary photograph
+  and belongs to the streets theme of South Asia. There is much to compare: the placing of the subject, the handling of empty
+  space and the texture of the material.'
+why_here_zh: Shimla. The Church Through the Trees, from Jakko（Samuel Bourne，1863–70）被收进南亚序列，看重的是它的纪实照片质地与街巷题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: 'Adding Shimla. The Church Through the Trees, from Jakko (Samuel Bourne, 1863–70) to the South Asia sequence
+  has to do with documentary photograph and streets: it gives this thread one more comparable work and gives transregional
+  comparison a foothold.'
 story_routes:
 - body
 technique_tags:
@@ -105,14 +102,17 @@ related:
 - aic-darjeeling-india-1860
 - cma-bullock-cart-delhi-1863
 - cma-shimla-and-the-taj-mahal-1860
-purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated 1863–70, for comparison with related works across periods.
+purpose_en: Within the South Asia sequence, Shimla. The Church Through the Trees, from Jakko (Samuel Bourne, 1863–70) provides
+  a documentary photograph point of comparison on the streets theme.
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为1863–70，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 南亚序列的纪实照片一栏里添上Shimla. The Church Through the Trees, from Jakko（Samuel Bourne，1863–70），供同题材作品交错参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Shimla. The Church Through the Trees, from Jakko](https://photo19c.chenhua.net/photos/1860s/cle-0d92f1c7-9ac5f581.jpg)

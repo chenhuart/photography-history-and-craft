@@ -69,16 +69,14 @@ note: '一张法国女演员莎拉·伯恩哈特（1844–1923）的锡版肖像
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: b056dbcaae0ed8e68a6749a9ed51f3a73259eac6014abf7b2fec6be356c06b28
-description_zh: 本页是一件收录于欧洲图像序列的锡版文献《Sarah Bernhardt 锡版肖像》，作者或署名为Anonyme, photographe，年代著录为Entre 1865 et 1870。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A tintype portrait of French actress Sarah Bernhardt (1844–1923), taken between 1865 and 1870: attributed
-  to the anonymous photographer, source Wikimedia Commons, CC0. Bernhardt was already a rising star in the Paris theater scene
-  at that time. Portraits of top actors were widely circulated in the form of tintypes and business card portraits (CDV).
-  Fans and theater fans collected cards. Actor portraits were one of the earliest forms of "star peripherals". Almost everyone
-  in Paris had one of her portraits at that time, and stardom began with printed matter. Tintypes are wet-plate collodion
-  posi'
-why_here_zh: 《Sarah Bernhardt 锡版肖像》（Anonyme, photographe，Entre 1865 et 1870）为欧洲序列提供一件锡版样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Portrait de Sarah Bernhardt (1844-1923), PH9023.jpg (Anonyme, photographe, Entre 1865 et 1870) adds a 锡版 sample
-  to the 欧洲 sequence for comparison across periods, media and visual conventions.
+description_zh: 欧洲的面孔题材作品Portrait de Sarah Bernhardt (1844-1923), PH9023.jpg（Anonyme, photographe，Entre 1865 et 1870）以锡版完成。读这张图时不妨留意主体的安排、背景的衬托，以及锡版特有的质感与痕迹。
+description_en: Under history comes the tintype work Portrait de Sarah Bernhardt (1844-1923), PH9023.jpg (Anonyme, photographe,
+  Entre 1865 et 1870) from Europe, on the faces theme. Watch how the eye is led, how light and dark are spread, and how the
+  surface of the material reads.
+why_here_zh: 在欧洲序列里，Portrait de Sarah Bernhardt (1844-1923), PH9023.jpg（Anonyme, photographe，Entre 1865 et 1870）是锡版与面孔题材的一件样本；与同地区及跨地域的作品对读，可看出欧洲摄影在年代与媒介上的延续。
+why_here_en: 'Adding Portrait de Sarah Bernhardt (1844-1923), PH9023.jpg (Anonyme, photographe, Entre 1865 et 1870) to the
+  Europe sequence has to do with tintype and faces: it gives this thread one more comparable work and gives transregional
+  comparison a foothold.'
 story_routes:
 - baroque-global
 technique_tags:
@@ -100,7 +98,8 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 锡版 sample to the 欧洲 sequence, dated Entre 1865 et 1870, for comparison with related works across periods.
+purpose_en: Portrait de Sarah Bernhardt (1844-1923), PH9023.jpg (Anonyme, photographe, Entre 1865 et 1870) enters the Europe
+  sequence as a tintype specimen for comparison across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 19century
@@ -111,10 +110,12 @@ image_bytes: 268290
 image_original_sha256: 8400f56b5f59875aff428b81877f269554a6f61a8ba6b952659c55c439857fd3
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件锡版样本，年代著录为Entre 1865 et 1870，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Portrait de Sarah Bernhardt (1844-1923), PH9023.jpg（Anonyme, photographe，Entre 1865 et 1870）收入欧洲序列，让锡版在这一段年代里有了可比对的一件。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

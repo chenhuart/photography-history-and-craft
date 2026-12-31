@@ -82,17 +82,13 @@ note: '一张 1945 年 11 月 21 日的东京纪实照片：废墟中的日本�
   看这张照片先看孩子与废墟：孩子们的衣着、周围残垣的规模——一群孩子站在废墟里，一座城市的战争状态就无需多言。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于东亚图像序列的纪实照片文献《Japanese children Tokyo 1945 SLNSW FL9537385》，作者或署名为Ray Olson，年代著录为1945。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo of Tokyo on November 21, 1945: Japanese children in ruins. The record is signed by Ray
-  Olson and is a silver halide film negative (vintage film negative). It belongs to the collection of the State Library of
-  New South Wales and is open to the public domain through Wikimedia Commons.
-
-  Tokyo at the end of 1945 was still devastated by the air raids: ruins were the daily background of the city, and children
-  playing around the rubble were a real picture of Japanese cities in the early days of the war. Olson’s photos are included
-  in the Australian library system and are part of th'
-why_here_zh: 《Japanese children Tokyo 1945 SLNSW FL9537385》（Ray Olson，1945）为东亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Japanese children Tokyo 1945 SLNSW FL9537385 (Ray Olson, 1945) adds a 纪实照片 sample to the 东亚 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Japanese children Tokyo 1945 SLNSW FL9537385（Ray Olson，1945）——东亚的纪实照片，面孔题材，列在人间主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: Japanese children Tokyo 1945 SLNSW FL9537385, made by Ray Olson in 1945, is from East Asia, in documentary
+  photograph, on the faces theme. It sits within the human world and the East Asia sequence, to be read beside works of the
+  same region and of other periods; details follow the source page.
+why_here_zh: 给东亚序列添上Japanese children Tokyo 1945 SLNSW FL9537385（Ray Olson，1945），理由与纪实照片和面孔有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: Japanese children Tokyo 1945 SLNSW FL9537385 was chosen to give the East Asia sequence a documentary photograph
+  work on the faces theme (Ray Olson, 1945); it reads well against entries from the same region and from other periods.
 story_routes:
 - landscape-empire-survey
 technique_tags:
@@ -114,14 +110,17 @@ related:
 - aic-articles-of-china-1843
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
-purpose_en: Adds a 纪实照片 sample to the 东亚 sequence, dated 1945, for comparison with related works across periods.
+purpose_en: Japanese children Tokyo 1945 SLNSW FL9537385 (Ray Olson, 1945) enters the East Asia sequence as a documentary
+  photograph specimen for comparison across periods.
 collection_tier: core
-purpose_zh: 为东亚图像序列补充一件纪实照片样本，年代著录为1945，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Japanese children Tokyo 1945 SLNSW FL9537385（Ray Olson，1945）放进东亚摄影的面孔线索，与同序列的纪实照片作品互相参看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Japanese children Tokyo 1945 SLNSW FL9](https://photo20c.chenhua.net/photos/1940s/auto-d7e731c9-13ed121a.jpg)

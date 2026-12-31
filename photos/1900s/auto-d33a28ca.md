@@ -89,18 +89,15 @@ note: '一张 1900 年的立体照片：巴黎万国博览会期间的园艺节�
   看这张照片先对准双影：左右两幅略有差异的画面就是立体感的来源；再找手写编号 99——它把这张照片归回当年成组的博览会系列。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Exposition universelle de 1900. La fête de l'horticulture, PH24639》，作者或署名为Société Industrielle
-  de Photographie，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1900 stereogram of a scene from the Garden Festival during the Exposition Universelle in Paris. Record
-  signature: Société Industrielle de Photographie (S.I.P.), sourced from Wikimedia Commons, CC0 open; the source website notes
-  that this is a vue stéréoscopique, silver salt (gélatino-bromure) process print, and the handwritten number on the picture
-  is "99. EXPON 1900".
-
-  Stereophotography was the most popular form of viewing images at the turn of the century: two side-by-side negatives of
-  the same scene, taken from slightly different angles, merged into a deep image in the brain when viewed th'
-why_here_zh: 《Exposition universelle de 1900. La fête de l'horti》（Société Industrielle de Phot，1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Exposition universelle de 1900. La fête de l'horticulture, PH24639 (Société Industrielle de Photographi, 1900)
-  adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: Exposition universelle de 1900. La fête de l'horticulture, PH24639（Société Industrielle de Photographie，1900）是跨地域的一件纪实照片作品，题材属街巷，归在人间主题之下。看的时候可留意它怎样安排画面主体、如何处理纪实照片的表面与层次；题名、作者与年代均依来源页著录。
+description_en: Exposition universelle de 1900. La fête de l'horticulture, PH24639 (Société Industrielle de Photographie,
+  1900) is a documentary photograph work from a transregional context, belonging to the streets theme under the human world.
+  Look first at how the subject is arranged and how the surface of the documentary photograph is handled; title, maker and
+  date follow the source record.
+why_here_zh: 在跨地域的街巷题材条目之间，Exposition universelle de 1900. La fête de l'horticulture, PH24639（Société Industrielle de Photographie，1900）以纪实照片的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: The transregional sequence keeps Exposition universelle de 1900. La fête de l'horticulture, PH24639 (Société
+  Industrielle de Photographie, 1900) for its documentary photograph handling of the streets theme; set beside neighbouring
+  periods in the same sequence, both change and continuity come into view.
 story_routes:
 - body-fashion-gaze
 technique_tags:
@@ -122,14 +119,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Adds a documentary photograph work to the transregional sequence — Exposition universelle de 1900. La fête de
+  l'horticulture, PH24639 (Société Industrielle de Photographie, 1900) — for comparison with related entries.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Société Industrielle de Photographie的Exposition universelle de 1900. La fête de l'horticulture, PH24639（1900）为跨地域序列补上一件纪实照片，可与同代及后世的同类作品对看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Exposition universelle de 1900. La fêt](https://photo20c.chenhua.net/photos/1900s/auto-d33a28ca-d4cb9b41.jpg)

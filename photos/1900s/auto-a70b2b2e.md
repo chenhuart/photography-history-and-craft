@@ -76,17 +76,14 @@ note: '一张 1900 年的纪实照片：阿根廷的香烟广告。源站著录�
   世纪之交阿根廷的烟草工业正在扩张，广告是商业影像的早期形态——印刷广告与店铺陈列是主要渠道，这张照片记录的可能是店铺招牌或产品陈列。商业广告影像是城市消费史的入口：它告诉你当时的人在买什么、商家如何吆喝。看这张照片先找画面里的文字与标识——广告的核心信息往往就在那几行字里；再想店铺的门面与街道的关系，那是消费场景的完整语境。世纪之交的阿根廷经历了咖啡与烟草消费的大众化，香烟广告从海报走向店铺与街头。这类照片记录的可能是店招或产品陈列，是研究拉美消费史与广告史的基层材料。广告影像的价值在于它记录了商家对大众心理的理解方式。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于中南美图像序列的纪实照片文献《El telegrafo fabrica tabaco argentina 1900》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo from 1900: Cigarette advertising in Argentina. The description on the source website
-  is very short: "Cigarette Advertisement in Argentina", and the picture is related to the tobacco business. Record attribution
-  unknown, source Wikimedia Commons, public domain.
-
-  At the turn of the century, Argentina''s tobacco industry was expanding, and advertising was an early form of commercial
-  imagery—print advertising and store displays were the main channels. This photo may record a store sign or product display.
-  Commercial advertising images are the entrance to the history of urban cons'
-why_here_zh: 《El telegrafo fabrica tabaco argentina 1900》（作者不详（源站未著录），1900）为中南美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: El telegrafo fabrica tabaco argentina 1900 (作者不详（源站未著录）, 1900) adds a 纪实照片 sample to the 中南美 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: El telegrafo fabrica tabaco argentina 1900由佚名作于1900，中南美，纪实照片，街巷题材。它被放进人间主题与中南美序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: El telegrafo fabrica tabaco argentina 1900 (an unknown maker, 1900) comes from Central and South America and
+  is made in documentary photograph. It belongs to the streets theme under the human world; read with other entries for differences
+  in composition, light and material.
+why_here_zh: El telegrafo fabrica tabaco argentina 1900（佚名，1900）进入中南美序列，补的是纪实照片与街巷题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: El telegrafo fabrica tabaco argentina 1900 was chosen to give the Central and South America sequence a documentary
+  photograph work on the streets theme (an unknown maker, 1900); it reads well against entries from the same region and from
+  other periods.
 story_routes:
 - cave-tomb-temple
 technique_tags:
@@ -108,14 +105,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 中南美 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: 'A documentary photograph entry for the Central and South America sequence: El telegrafo fabrica tabaco argentina
+  1900 (an unknown maker, 1900), set beside works of the same region and period.'
 collection_tier: core
-purpose_zh: 为中南美图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 1900的中南美纪实照片参照：El telegrafo fabrica tabaco argentina 1900，可与相邻时段的作品并置阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![El telegrafo fabrica tabaco argentina 1900](https://photo20c.chenhua.net/photos/1900s/auto-a70b2b2e-df04a633.jpg)

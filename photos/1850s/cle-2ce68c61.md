@@ -75,17 +75,14 @@ note: '一张约 1850 年的照片，源站题名「Medallion Portrait of a Woma
   看这张照片先找圆形边缘与暗背景的处理：一枚「照片徽章」在 1850 年的客厅里被挂在墙上——照片不只是影像，也是装饰；圆形的温柔，正是这个形制存在的全部理由——一枚照片徽章，是 1850 年客厅里最体面的装饰。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Medallion Portrait of a Woman》，作者或署名为Albert Sands Southworth，年代著录为c. 1850。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph from about 1850, titled "Medallion Portrait of a Woman" on the source site - a portrait of a
-  woman in a medallion composition. Attributed to Albert Sands Southworth (American, 1811–1894), who collaborated with Hawes
-  at Southworth & Hawes, Boston''s best-known photography studio in the 1840s–50s, now in the collection of the Cleveland
-  Museum of Art (no. 2002.30), open CC0.
-
-  Medallion portraits were a popular form in the mid-19th century: circular or oval compositions with figures emerging from
-  a dark background like reliefs—the form borrowed from the visual tradition of drawing and m'
-why_here_zh: 《Medallion Portrait of a Woman》（Albert Sands Southworth，c. 1850）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Medallion Portrait of a Woman (Albert Sands Southworth, c. 1850) adds a 纪实照片 sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Medallion Portrait of a Woman（Albert Sands Southworth，c. 1850）以纪实照片完成，属于跨地域的面孔题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: Medallion Portrait of a Woman, made by Albert Sands Southworth in c. 1850, is from a transregional context,
+  in documentary photograph, on the faces theme. It sits within the human world and the transregional sequence, to be read
+  beside works of the same region and of other periods; details follow the source page.
+why_here_zh: 把Medallion Portrait of a Woman（Albert Sands Southworth，c. 1850）放进跨地域序列，既补纪实照片样本，也给面孔题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: Albert Sands Southworth's Medallion Portrait of a Woman (c. 1850) appears in the transregional sequence for the
+  texture of its documentary photograph and its handling of the faces theme; placed with works from other periods, lines of
+  continuity and break become clearer.
 story_routes:
 - children-mothers-family
 technique_tags:
@@ -107,14 +104,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated c. 1850, for comparison with related works across periods.
+purpose_en: Medallion Portrait of a Woman (Albert Sands Southworth, c. 1850) joins the transregional sequence as a documentary
+  photograph point of reference on the faces theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为c. 1850，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进跨地域序列的纪实照片：Medallion Portrait of a Woman（Albert Sands Southworth，c. 1850），与同一脉络的其他条目互相参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Medallion Portrait of a Woman](https://photo19c.chenhua.net/photos/1850s/cle-2ce68c61-3fd15dde.jpg)

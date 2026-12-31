@@ -70,16 +70,16 @@ note: '一张 2025 年 11 月 6 日上传的照片：CRATER 团队在哥斯达�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 3826de163c212702f6321b2a80d15eb21c959dadcf814ee34447be789323ef8f
-description_zh: 本页是一件收录于北美图像序列的彩色照片文献《火山口勘察队》，作者或署名为NASA/Milan Loiacono，年代著录为6 November 2025, 20:36:14 (upload date)。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo uploaded on November 6, 2025: The CRATER team was hiking to survey the crater site in Costa Rica,
-  photographed by NASA/Milan Loiacono, public domain; the title of the source site is "Site Survey (crater-052025-loiacono-2854)".
-
-  The reading of the original note is "the scientific research version of the preliminary preparation": selecting observation
-  points for atmospheric research - the on-site visit is the scientific research version of the preliminary preparation for
-  shooting. In the early stage, prepare what you will shoot in advance: the storyboard sketch is a preview of the picture'
-why_here_zh: 《火山口勘察队》（NASA/Milan Loiacono，6 November 2025, 20:36:14 (upload date)）为北美序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Location Scouting (crater-052025-loiacono-2854).jpg (NASA/Milan Loiacono, 6 November 2025, 20:36:14 (upload date))
-  adds a 彩色照片 sample to the 北美 sequence for comparison across periods, media and visual conventions.
+description_zh: 北美的技艺主题下收有技艺题材的彩色照片作品Location Scouting (crater-052025-loiacono-2854).jpg（NASA/Milan Loiacono，6 November 2025,
+  20:36:14 (upload date)）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: 'Location Scouting (crater-052025-loiacono-2854).jpg (NASA/Milan Loiacono, 6 November 2025, 20:36:14 (upload
+  date)) is executed in colour photograph and belongs to the 技艺 theme of North America. There is much to compare: the placing
+  of the subject, the handling of empty space and the texture of the material.'
+why_here_zh: 在北美序列中，Location Scouting (crater-052025-loiacono-2854).jpg（NASA/Milan Loiacono，6 November 2025, 20:36:14 (upload
+  date)）被当作彩色照片与技艺题材的样本使用；同地区与跨地域条目都可与它对照，摄影传统在不同年代的变化由此显形。
+why_here_en: The North America sequence keeps Location Scouting (crater-052025-loiacono-2854).jpg (NASA/Milan Loiacono, 6
+  November 2025, 20:36:14 (upload date)) for its colour photograph handling of the 技艺 theme; set beside neighbouring periods
+  in the same sequence, both change and continuity come into view.
 story_routes:
 - material
 technique_tags:
@@ -101,8 +101,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 北美 sequence, dated 6 November 2025, 20:36:14 (upload date), for comparison with related
-  works across periods.
+purpose_en: Location Scouting (crater-052025-loiacono-2854).jpg (NASA/Milan Loiacono, 6 November 2025, 20:36:14 (upload date))
+  joins the North America sequence as a colour photograph point of reference on the 技艺 theme.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -113,10 +113,12 @@ image_bytes: 454331
 image_original_sha256: a2970237011090d2834eedf32f36d791b2669864714a983450ac6aef850a71c0
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件彩色照片样本，年代著录为6 November 2025, 20:36:14 (upload date)，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Location Scouting (crater-052025-loiacono-2854).jpg——北美序列中的彩色照片条目（6 November 2025, 20:36:14 (upload date)），供与同地区及跨区域的技艺题材作品对读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

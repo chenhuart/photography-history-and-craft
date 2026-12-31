@@ -71,17 +71,14 @@ note: '一张约 1882 至 1887 年间的纪实照片：占西专员公署（Comm
   专员（Commissioner）是英属印度分区的行政长官，其官邸是驻地的权力地标；Deen Dayal 拍摄了大量驻地建筑——官邸、教堂、兵营——它们与人物合影共同构成 1880 年代占西的「城市档案」，而这类建筑影像在当时的留存极为有限，是重建驻地城镇面貌的少数材料。看这张照片先找建筑的细部：外廊、窗户与屋顶的形式是殖民时期公共建筑的通用语汇；再看镜头前有无行人——官邸影像的价值一半在建筑，一半在其周围的生活痕迹；同一页上还有牧师居所与无题帧，一页拼出一段驻地史。一页拼出一段驻地史：官邸、牧师居所与无题帧同页，行政与宗教互为注脚。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Commissioner's house, Jhansi (recto)》，作者或署名为Raja Deen Dayal，年代著录为c. 1882–87。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photograph circa 1882-1887: the exterior of the Commissioner’s house in Jhansi, front. Record
-  signed as Raja Deen Dayal (1844–1905), now in the collection of the Cleveland Museum of Art (No. 2023.121.10.1), open to
-  CC0.
-
-  The Commissioner was the administrator of the British Indian subdivision, and his official residence was the landmark of
-  power in the district. Deen Dayal photographed a large number of resident buildings—official residences, churches, and barracks—which,
-  together with photos of people, constituted the "urban archives" of Jhansi in the 1880s. However, the survival'
-why_here_zh: 《Commissioner's house, Jhansi (recto)》（Raja Deen Dayal，c. 1882–87）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Commissioner's house, Jhansi (recto) (Raja Deen Dayal, c. 1882–87) adds a 纪实照片 sample to the 南亚 sequence for
-  comparison across periods, media and visual conventions.
+description_zh: Commissioner's house, Jhansi (recto)（Raja Deen Dayal，c. 1882–87）是一件南亚纪实照片作品，题材为街巷。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: Commissioner's house, Jhansi (recto) (Raja Deen Dayal, c. 1882–87) comes from South Asia and is made in documentary
+  photograph. It belongs to the streets theme under the human world; read with other entries for differences in composition,
+  light and material.
+why_here_zh: 南亚序列收下Commissioner's house, Jhansi (recto)（Raja Deen Dayal，c. 1882–87），看的是它以纪实照片处理街巷题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: Placed in the South Asia sequence, Commissioner's house, Jhansi (recto) (Raja Deen Dayal, c. 1882–87) adds a
+  documentary photograph sample and a reference point for the streets theme; read with works from the same region and beyond,
+  the thread becomes fuller.
 story_routes:
 - myth-epic-fable
 technique_tags:
@@ -103,14 +100,17 @@ related:
 - aic-darjeeling-india-1860
 - cma-bullock-cart-delhi-1863
 - cma-shimla-and-the-taj-mahal-1860
-purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated c. 1882–87, for comparison with related works across periods.
+purpose_en: Adds a documentary photograph work to the South Asia sequence — Commissioner's house, Jhansi (recto) (Raja Deen
+  Dayal, c. 1882–87) — for comparison with related entries.
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为c. 1882–87，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Commissioner's house, Jhansi (recto)（Raja Deen Dayal，c. 1882–87）放进南亚摄影的街巷线索，与同序列的纪实照片作品互相参看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Commissioner's house, Jhansi (recto)](https://photo19c.chenhua.net/photos/1880s/cle-4a53bbf0-1ef04ee9.jpg)

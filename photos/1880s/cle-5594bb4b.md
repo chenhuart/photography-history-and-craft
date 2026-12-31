@@ -71,18 +71,14 @@ note: '一张约 1882 至 1887 年间的多帧拼页相片：正面为劳金森�
   一张相片的正背两面分别承接不同订单——军官单像与家庭合影并置，直观呈现工作室的生产模式：同一张纸、同一批顾客群、不同的拍摄需求。这类「双面载像」的册页在 1880 年代印度极常见，既是相册也是样册；霍尔茨一家的影像另在同页背面另载一帧，军官与家庭的组合说明顾客以驻地欧裔社群为主。看这张照片先把正背两帧当作两个独立故事：上校的军装与霍尔茨一家的便装，两种身份在同一张纸上互为对照。上校的军装与一家的便装同页互为对照——驻地社群的完整切片。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Captain H.S. Rawhinson (recto); Mr. Robert Holtz and Family (verso)》，作者或署名为Raja Deen
-  Dayal，年代著录为c. 1882–87。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A multi-frame photomontage circa 1882-1887: a portrait of Captain H.S. Rawhinson on the front and a group
-  photo of Mr. Robert Holtz and his family on the back. Record signed as Raja Deen Dayal (1844–1905), now in the collection
-  of the Cleveland Museum of Art (No. 2023.121.20), open to CC0.
-
-  The front and back sides of a photo are for different orders respectively - a single portrait of a military officer is juxtaposed
-  with a family photo, which visually presents the studio''s production model: the same piece of paper, the same group of
-  customers, but different shooting needs. This type of "doubl'
-why_here_zh: 《Captain H.S. Rawhinson (recto); Mr. Robert Holtz a》（Raja Deen Dayal，c. 1882–87）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Captain H.S. Rawhinson (recto); Mr. Robert Holtz and Family (verso) (Raja Deen Dayal, c. 1882–87) adds a 纪实照片
-  sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: Captain H.S. Rawhinson (recto); Mr. Robert Holtz and Family (verso)（Raja Deen Dayal，c. 1882–87）为跨地域的纪实照片作品，题材属面孔，与同序列的人间主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: Captain H.S. Rawhinson (recto); Mr. Robert Holtz and Family (verso) (Raja Deen Dayal, c. 1882–87) comes from
+  a transregional context and is made in documentary photograph. It belongs to the faces theme under the human world; read
+  with other entries for differences in composition, light and material.
+why_here_zh: Captain H.S. Rawhinson (recto); Mr. Robert Holtz and Family (verso)（Raja Deen Dayal，c. 1882–87）进入跨地域序列，补的是纪实照片与面孔题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: The transregional sequence keeps Captain H.S. Rawhinson (recto); Mr. Robert Holtz and Family (verso) (Raja Deen
+  Dayal, c. 1882–87) for its documentary photograph handling of the faces theme; set beside neighbouring periods in the same
+  sequence, both change and continuity come into view.
 story_routes:
 - baroque-global
 technique_tags:
@@ -104,14 +100,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated c. 1882–87, for comparison with related works across periods.
+purpose_en: Captain H.S. Rawhinson (recto); Mr. Robert Holtz and Family (verso) (Raja Deen Dayal, c. 1882–87) joins the transregional
+  sequence as a documentary photograph point of reference on the faces theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为c. 1882–87，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 作为跨地域的纪实照片例证，Captain H.S. Rawhinson (recto); Mr. Robert Holtz and Family (verso)（c. 1882–87）可与本序列人间主题下的作品并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Captain H.S. Rawhinson (recto); Mr. Robert Holtz and Family (verso)](https://photo19c.chenhua.net/photos/1880s/cle-5594bb4b-4db6c2ed.jpg)

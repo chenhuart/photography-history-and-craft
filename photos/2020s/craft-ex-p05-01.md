@@ -71,16 +71,16 @@ note: '一张 2022 年 8 月 1 日凌晨 2 时 18 分拍摄的照片：厄希嫩
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 1a487a84bcdbd62aeb7a47522133055a1113ee66d3e2438cf604d1ae66d4774b
-description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《湖上的银河倒影》，作者或署名为Giles Laurent，年代著录为Taken on 1 August 2022, 02:18:47。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo taken at 2:18 a.m. on August 1, 2022: the Perseid Meteor Shower Milky Way over Lake Oeschinen, photographed
-  by Giles Laurent, licensed under CC BY-SA 4.0; the title of the source site fully describes the time, place, and theme.
-
-  The original note reads "A perfect answer to a long exposure night scene": a long exposure captures both the starlight and
-  the reflection on the lake surface. High sensitivity, wide aperture and starry sky tracking are the three-piece package
-  for Milky Way photography; the Milky Way reflection on the lake has an additional layer of water reflection, and the expo'
-why_here_zh: 《湖上的银河倒影》（Giles Laurent，Taken on 1 August 2022, 02:18:47）为欧洲序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 036 Milky Way during Perseids seen from Oeschinensee with water reflec (Giles Laurent, Taken on 1 August 2022,
-  02:18:47) adds a 彩色照片 sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+description_zh: 作为欧洲的一件彩色照片，036 Milky Way during Perseids seen from Oeschinensee with water reflections Photo by Giles Laurent.jpg（Giles
+  Laurent，Taken on 1 August 2022, 02:18:47）把天地题材放在技艺主题里呈现。看画面时可先找到视线落点，再看彩色照片的材质怎样改变观看的节奏。
+description_en: '036 Milky Way during Perseids seen from Oeschinensee with water reflections Photo by Giles Laurent.jpg (Giles
+  Laurent, Taken on 1 August 2022, 02:18:47) is executed in colour photograph and belongs to the cosmos theme of Europe. There
+  is much to compare: the placing of the subject, the handling of empty space and the texture of the material.'
+why_here_zh: 036 Milky Way during Perseids seen from Oeschinensee with water reflections Photo by Giles Laurent.jpg（Giles
+  Laurent，Taken on 1 August 2022, 02:18:47）之所以在欧洲序列里，是因为它把天地题材做成了彩色照片的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: 'Adding 036 Milky Way during Perseids seen from Oeschinensee with water reflections Photo by Giles Laurent.jpg
+  (Giles Laurent, Taken on 1 August 2022, 02:18:47) to the Europe sequence has to do with colour photograph and the cosmos:
+  it gives this thread one more comparable work and gives transregional comparison a foothold.'
 story_routes:
 - children-mothers-family
 technique_tags:
@@ -102,8 +102,9 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated Taken on 1 August 2022, 02:18:47, for comparison with related works
-  across periods.
+purpose_en: Within the Europe sequence, 036 Milky Way during Perseids seen from Oeschinensee with water reflections Photo
+  by Giles Laurent.jpg (Giles Laurent, Taken on 1 August 2022, 02:18:47) provides a colour photograph point of comparison
+  on the cosmos theme.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -114,10 +115,13 @@ image_bytes: 264589
 image_original_sha256: f2def2efe33a85b0b477317b1594cea66ce30c4bb0d1ab108e3fb6fd89d04dec
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件彩色照片样本，年代著录为Taken on 1 August 2022, 02:18:47，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Taken on 1 August 2022, 02:18:47的欧洲彩色照片参照：036 Milky Way during Perseids seen from Oeschinensee with water reflections
+  Photo by Giles Laurent.jpg，可与相邻时段的作品并置阅读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

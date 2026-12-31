@@ -80,19 +80,13 @@ note: '一张 1912 年的纪实照片：南安普敦港的泰坦尼克号邮轮�
   来源为维基共享资源，公有领域。看这张照片先注意船体与码头的关系：缆绳、吊臂与岸上人群的尺度对比，说明这张照片的记录重点是『船在港口中』而非出发仪式——这种平常视角在沉船后显得格外沉重：它拍下的正是灾难前最后的日常。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《RMS Titanic passenger liner in Southampton》，作者或署名为作者不详（源站未著录），年代著录为1912。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1912 documentary photo of the Titanic in Southampton Harbor. Record without credit, public domain via Wikimedia
-  Commons; source linked to the Titanic Landing project''s slideshow image.
-
-  Titanic set sail from Southampton on April 10, 1912 and sank four days later; the White Star Line ship was one of the largest
-  ships in the world at the time. This batch of port photos record the daily status of the ship docking and sailing - before
-  the disaster became a historical symbol, it was first a ship working normally at the dock; there was only four days between
-  daily life and extraordinary life.
-
-  Sourc'
-why_here_zh: 《RMS Titanic passenger liner in Southampton》（作者不详（源站未著录），1912）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: RMS Titanic passenger liner in Southampton (作者不详（源站未著录）, 1912) adds a 纪实照片 sample to the 欧洲 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: 佚名的RMS Titanic passenger liner in Southampton（1912）以纪实照片呈现灾变题材，属于欧洲的世事一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: an unknown maker's RMS Titanic passenger liner in Southampton (1912) renders the disasters theme in documentary
+  photograph, within the human affairs line of Europe. Note how the view is framed, what is kept and what is left out, and
+  the marks the material leaves.
+why_here_zh: 佚名的RMS Titanic passenger liner in Southampton（1912）出现在欧洲序列，凭的是纪实照片的质地与灾变的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。
+why_here_en: RMS Titanic passenger liner in Southampton was chosen to give the Europe sequence a documentary photograph work
+  on the disasters theme (an unknown maker, 1912); it reads well against entries from the same region and from other periods.
 story_routes:
 - garden-still-life-seasons
 technique_tags:
@@ -114,14 +108,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1912, for comparison with related works across periods.
+purpose_en: RMS Titanic passenger liner in Southampton (an unknown maker, 1912) takes a documentary photograph spot in the
+  Europe sequence, linking works of the same region across periods.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1912，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把RMS Titanic passenger liner in Southampton（1912）放在欧洲世事主题下，作为纪实照片样本与同序列作品互参。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![RMS Titanic passenger liner in Southam](https://photo20c.chenhua.net/photos/1910s/auto-d473db87-d414cdb8.jpg)

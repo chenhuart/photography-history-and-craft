@@ -72,17 +72,14 @@ note: '一张 1887 年的肖像照片「Miss Lyall, Shimla」：在西姆拉（S
   年代的女性肖像多以侧坐或半身构图完成，头饰与衣领的细节往往比面部更先被看清——那是身份与季节的双重注脚。头饰与衣领的细节先于面部被看清——那是身份与季节的双重注脚。那是身份与季节的双重注脚，也是驻地影像的常态。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Miss Lyall, Shimla》，作者或署名为Raja Deen Dayal，年代著录为1887。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1887 portrait "Miss Lyall, Shimla": Portrait of Miss Lyall taken in Shimla. Recorded as Raja Deen Dayal
-  (1844–1905), now in the collection of the Cleveland Museum of Art (no. 2016.266.5), open to CC0.
-
-  1887 was the social season in Simla when Lord Dufferin was the Lieutenant Governor. Deen Dayal took portraits of a large
-  number of officials and expatriates that year. In the same year, there was also a photo of Mrs. Lyall and Miss Lyall - a
-  double-frame record of mother and daughter or relatives, indicating that customers were photographed in groups of families.
-  Shimla''s cool climate allows e'
-why_here_zh: 《Miss Lyall, Shimla》（Raja Deen Dayal，1887）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Miss Lyall, Shimla (Raja Deen Dayal, 1887) adds a 纪实照片 sample to the 南亚 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: Raja Deen Dayal的Miss Lyall, Shimla（1887）以纪实照片呈现街巷题材，属于南亚的人间一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: Miss Lyall, Shimla (Raja Deen Dayal, 1887) is a documentary photograph work from South Asia, belonging to
+  the streets theme under the human world. Look first at how the subject is arranged and how the surface of the documentary
+  photograph is handled; title, maker and date follow the source record.
+why_here_zh: 在南亚序列里，Miss Lyall, Shimla（Raja Deen Dayal，1887）是纪实照片与街巷题材的一件样本；与同地区及跨地域的作品对读，可看出南亚摄影在年代与媒介上的延续。
+why_here_en: Raja Deen Dayal's Miss Lyall, Shimla (1887) appears in the South Asia sequence for the texture of its documentary
+  photograph and its handling of the streets theme; placed with works from other periods, lines of continuity and break become
+  clearer.
 story_routes:
 - light
 technique_tags:
@@ -104,14 +101,17 @@ related:
 - aic-darjeeling-india-1860
 - cma-bullock-cart-delhi-1863
 - cma-shimla-and-the-taj-mahal-1860
-purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated 1887, for comparison with related works across periods.
+purpose_en: Miss Lyall, Shimla (Raja Deen Dayal, 1887) fills a documentary photograph place in the South Asia sequence, allowing
+  comparison of composition and materials.
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为1887，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为南亚序列添一件纪实照片：Miss Lyall, Shimla，Raja Deen Dayal，1887——可与跨年代条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Miss Lyall, Shimla](https://photo19c.chenhua.net/photos/1880s/cle-4a89ed43-13c4a8b3.jpg)

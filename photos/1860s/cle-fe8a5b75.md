@@ -74,17 +74,12 @@ note: '一张 1863 至 1870 年间拍摄的南亚纪实照片：加尔各答（C
   看这张照片先找建筑的立面：柱廊、窗的节奏与招牌，是读商业街道的基本线索；再看街道上的车辆与行人——城市照片的价值，正在于保存了日常流动的样子。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Calcutta. Old Court House Street》，作者或署名为Samuel Bourne，年代著录为1863–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photograph of South Asia taken between 1863 and 1870: Old Court House Street, Calcutta. Attributed
-  to British photographer Samuel Bourne (1834–1912), now in the collection of the Cleveland Museum of Art (No. 2024.5.48),
-  open under CC0.
-
-  The source station description only gives the title, and the details of the picture need to be verified. Kolkata is the
-  most important port city in British India. Old Court Street is the administrative and commercial center: banks, business
-  stores and office buildings facing the street form the core area of ​​the colonial city: administration, comm'
-why_here_zh: 《Calcutta. Old Court House Street》（Samuel Bourne，1863–70）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Calcutta. Old Court House Street (Samuel Bourne, 1863–70) adds a 纪实照片 sample to the 南亚 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Calcutta. Old Court House Street（Samuel Bourne，1863–70）是南亚的一件纪实照片作品，题材属街巷，归在人间主题之下。看的时候可留意它怎样安排画面主体、如何处理纪实照片的表面与层次；题名、作者与年代均依来源页著录。
+description_en: The South Asia work Calcutta. Old Court House Street (Samuel Bourne, 1863–70) is made in documentary photograph.
+  Note the arrangement of the subject, the setting behind it, and the grain and marks particular to the documentary photograph.
+why_here_zh: 南亚序列收下Calcutta. Old Court House Street（Samuel Bourne，1863–70），看的是它以纪实照片处理街巷题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: Calcutta. Old Court House Street was chosen to give the South Asia sequence a documentary photograph work on
+  the streets theme (Samuel Bourne, 1863–70); it reads well against entries from the same region and from other periods.
 story_routes:
 - material
 technique_tags:
@@ -106,14 +101,17 @@ related:
 - aic-darjeeling-india-1860
 - cma-bullock-cart-delhi-1863
 - cma-shimla-and-the-taj-mahal-1860
-purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated 1863–70, for comparison with related works across periods.
+purpose_en: Within the South Asia sequence, Calcutta. Old Court House Street (Samuel Bourne, 1863–70) provides a documentary
+  photograph point of comparison on the streets theme.
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为1863–70，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 南亚序列的一件纪实照片样本：Calcutta. Old Court House Street，1863–70，可与同地区及跨时段的街巷题材作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Calcutta. Old Court House Street](https://photo19c.chenhua.net/photos/1860s/cle-fe8a5b75-e1bf5933.jpg)

@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Maat_Mons_on_Venus.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:MESSENGER_-_Venus_630_nm_stretch.jpg
 chapters:
 - title: 缘起
   text: 金星4号探测器高3.5米、太阳能电池板可以延伸至4米宽，面积有2.5平方米金星胶囊运载器携带了磁力计、宇宙射线探测计、氢气与氧气检测器、带电粒子陷阱。在渐渐靠近金星时开始利用自身燃料减速，并利用金星大气进行刹车，距离金星表面24.96公里时释放降落伞系统，金星胶囊也开始运作。金星胶囊运载器的最末端有一具液体燃料推进器，可以在金星4号运行的过程中做修正；金星胶囊释放了两枚温度计、一个气压表、无线电高度计、大气密度计以及11台气体分析仪。并透过DM波来操作两台无线电发射器。新一代的金星胶囊使用新的材料，可以承受摄氏11000度的高温，比任何早于金星4号发射的探测器都还要高。由于当是对金星的了解甚少，所以金星胶囊仅被加压到25个大气压。另外也考虑了可能浮在水面上的情况，所以胶囊的锁使用了糖做为原料；降落伞也被设计可以耐摄氏450度的高温。
@@ -44,9 +46,10 @@ chapters:
     caption: 金星4号 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 83
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 金星4号（Венера-4）是第二台成功到达金星大气层的探测器，也是首次成功传回科学资讯的金星大气层探测器。 调查金星大气的组成主要是二氧化碳、几个百分点的氮气以及不到百分之一的氧气；另外，外层大气很少氢气且没有氧气。且金星仅拥有弱磁场而且没有辐射场，最重要的是金星表面温度极高，大气层浓厚。

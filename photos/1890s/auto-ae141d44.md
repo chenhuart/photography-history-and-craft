@@ -80,17 +80,13 @@ note: '一张约 1890 年的照片：开罗的一处庭院与入口，门前坐�
   看这张照片先找门与庭院的层次：门洞的深浅、门槛与台阶是判断建筑等级的线索；再看门前男子的姿态——坐者的位置与朝向暗示私人领域与街道的边界；最后看墙面装饰：石膏雕花或瓷砖，是开罗住宅的工艺指纹。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于西亚·北非图像序列的纪实照片文献《Courtyard in Cairo by Lekegian》，作者或署名为G. Lekegian，年代著录为1890。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo of a courtyard and entrance in Cairo, circa 1890, with a man sitting in front of the door. The record
-  is from the photographer G. Lekegian (1853–1920), opened through Wikimedia Commons, and is in the public domain; the source
-  site also cites page 78 of "Focus on the East: Early Photography in the Near East 1839–1885" edited by Nissan N. Perez in
-  1988 as the source.
-
-  Lekagian was an Armenian photographer in Cairo in the second half of the 19th century. His studio and works occupied a place
-  in the early history of photography in the Near East. The photos recorded the courtyards and entran'
-why_here_zh: 《Courtyard in Cairo by Lekegian》（G. Lekegian，1890）为西亚·北非序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Courtyard in Cairo by Lekegian (G. Lekegian, 1890) adds a 纪实照片 sample to the 西亚·北非 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: 作为西亚·北非的一件纪实照片，Courtyard in Cairo by Lekegian（G. Lekegian，1890）把街巷题材放在人间主题里呈现。看画面时可先找到视线落点，再看纪实照片的材质怎样改变观看的节奏。
+description_en: 'Courtyard in Cairo by Lekegian (G. Lekegian, 1890) sits under the human world: West Asia and North Africa,
+  documentary photograph, streets theme. It can be set against works on the streets theme from other periods to see how a
+  different documentary photograph treats the same subject.'
+why_here_zh: 选入Courtyard in Cairo by Lekegian，是为了给西亚·北非序列的街巷题材补一件纪实照片（G. Lekegian，1890）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: Courtyard in Cairo by Lekegian was chosen to give the West Asia and North Africa sequence a documentary photograph
+  work on the streets theme (G. Lekegian, 1890); it reads well against entries from the same region and from other periods.
 story_routes:
 - material
 technique_tags:
@@ -112,14 +108,17 @@ related:
 - aic-ibsamboul-colosse-medial-enfoui-du-speos-d-1849
 - aic-karnak-propylone-du-temple-de-khons-thebes-1849
 - aic-le-sphynx-vu-de-face-egypte-moyenne-plate-1849
-purpose_en: Adds a 纪实照片 sample to the 西亚·北非 sequence, dated 1890, for comparison with related works across periods.
+purpose_en: In the West Asia and North Africa sequence, Courtyard in Cairo by Lekegian (G. Lekegian, 1890) serves as a documentary
+  photograph example of streets imagery.
 collection_tier: core
-purpose_zh: 为西亚·北非图像序列补充一件纪实照片样本，年代著录为1890，便于与同地区及跨时段条目对照阅读。
+purpose_zh: G. Lekegian的Courtyard in Cairo by Lekegian（1890）为西亚·北非序列补上一件纪实照片，可与同代及后世的同类作品对看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Courtyard in Cairo by Lekegian](https://photo19c.chenhua.net/photos/1890s/auto-ae141d44-661eb031.jpg)

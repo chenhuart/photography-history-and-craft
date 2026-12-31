@@ -79,17 +79,13 @@ note: '一张约 1950 年的哈瓦那明信片：维多利亚酒店（Hotel Vict
   看这张明信片先看正面图与地址：酒店立面的印刷、街道位置标注——一张 1950 年的哈瓦那酒店明信片，就是城市旅游史的印刷品，卡背的留言栏还空着，等待一个 1950 年的游客写下第一句话，卡背的分隔线就是留言的起点。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于中南美图像序列的明信片文献《Habana - Hotel Victoria》，作者或署名为作者不详（源站未著录），年代著录为1950。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A postcard of Havana, circa 1950: Hotel Victoria, photomechanical print, divided back. The original site
-  records state its location: 19th Street, between L and M Streets, formerly known as the "Hotel Vedado." The author of the
-  record is unknown (the source site does not record it). The image is a digital scan of a postcard, opened through Wikimedia
-  Commons, and is in the public domain.
-
-  In 1950, Havana''s Vedado district was a neighborhood with concentrated hotels and apartments. The 19th Street area was
-  close to the seaside and commercial district; the hotel''s name change (from Vedado to Victor'
-why_here_zh: 《Habana - Hotel Victoria》（作者不详（源站未著录），1950）为中南美序列提供一件明信片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Habana - Hotel Victoria (作者不详（源站未著录）, 1950) adds a 明信片 sample to the 中南美 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: Habana - Hotel Victoria（佚名，1950）——中南美的明信片，街巷题材，列在人间主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: Habana - Hotel Victoria (an unknown maker, 1950) is a postcard work from Central and South America on the
+  streets theme, set with the human world works of the sequence. Begin with the overall layout, then move to local detail
+  and surface.
+why_here_zh: 在中南美序列里，Habana - Hotel Victoria（佚名，1950）是明信片与街巷题材的一件样本；与同地区及跨地域的作品对读，可看出中南美摄影在年代与媒介上的延续。
+why_here_en: 'Adding Habana - Hotel Victoria (an unknown maker, 1950) to the Central and South America sequence has to do
+  with postcard and streets: it gives this thread one more comparable work and gives transregional comparison a foothold.'
 story_routes:
 - cave-tomb-temple
 technique_tags:
@@ -111,14 +107,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 明信片 sample to the 中南美 sequence, dated 1950, for comparison with related works across periods.
+purpose_en: Habana - Hotel Victoria (an unknown maker, 1950) joins the Central and South America sequence as a postcard point
+  of reference on the streets theme.
 collection_tier: core
-purpose_zh: 为中南美图像序列补充一件明信片样本，年代著录为1950，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为中南美序列添一件明信片：Habana - Hotel Victoria，佚名，1950——可与跨年代条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Habana - Hotel Victoria](https://photo20c.chenhua.net/photos/1950s/auto-6acb7af7-a744c21a.jpg)

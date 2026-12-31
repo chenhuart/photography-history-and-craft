@@ -67,16 +67,14 @@ note: '一张 2005 年 7 月 25 日拍摄的潘通色卡样本册（nuancier）�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: ad7a7d71e638793b5002ea6109adfcc08fe60ae47d5a2caea7a5c1889c2f5fd3
-description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《潘通色卡样本册》，作者或署名为Unknown author，年代著录为2005-07-25 16:36:02。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo of a Pantone swatch book (nuancier) taken on July 25, 2005: Attribution unknown, sourced from Wikimedia
-  Commons, licensed under CC BY-SA 3.0. The sample book flattens the colors into a numbering system: each spot color has a
-  fixed number and formula, and the printing factory adjusts the ink according to the number, rather than based on feeling
-  - Pantone''s color card is the alphabet of the spot color system, and you can open it to the color catalog. This is the
-  infrastructure of modern color reproduction: RGB for screens, CMYK for printing, and spot colors such as Pantone bypass
-  mixing'
-why_here_zh: 《潘通色卡样本册》（Unknown author，2005-07-25 16:36:02）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Nuancier Pantone 2.jpg (Unknown author, 2005-07-25 16:36:02) adds a 彩色照片 sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Nuancier Pantone 2.jpg（佚名，2005-07-25 16:36:02）是一件跨地域彩色照片作品，题材为技艺。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: an unknown maker's Nuancier Pantone 2.jpg (2005-07-25 16:36:02) renders the 技艺 theme in colour photograph,
+  within the craft line of transregional. Note how the view is framed, what is kept and what is left out, and the marks the
+  material leaves.
+why_here_zh: 在跨地域的技艺题材条目之间，Nuancier Pantone 2.jpg（佚名，2005-07-25 16:36:02）以彩色照片的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: 'Two things secure Nuancier Pantone 2.jpg (an unknown maker, 2005-07-25 16:36:02) its place in the transregional
+  sequence: its colour photograph medium and its comparability on the 技艺 theme; set with works from elsewhere, photography
+  traditions can be seen in flux.'
 story_routes:
 - workshop-workshop-collector
 technique_tags:
@@ -98,7 +96,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2005-07-25 16:36:02, for comparison with related works across periods.
+purpose_en: Adds a colour photograph work to the transregional sequence — Nuancier Pantone 2.jpg (an unknown maker, 2005-07-25
+  16:36:02) — for comparison with related entries.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -109,10 +108,12 @@ image_bytes: 416739
 image_original_sha256: 9d6a27d5121fb9774be672a5e607aac1e0cecb27ff9789277a7a71f954a23ad1
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2005-07-25 16:36:02，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Nuancier Pantone 2.jpg（佚名，2005-07-25 16:36:02）收入跨地域序列，让彩色照片在这一段年代里有了可比对的一件。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

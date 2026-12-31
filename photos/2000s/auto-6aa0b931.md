@@ -84,17 +84,13 @@ note: '一帧 2004 年 10 月的航天影像：卡西尼号土星轨道器拍摄
   看这帧影像先找环的阴影：环投在星体上的暗带，是这张图里唯一的「立体」证据——平面照片里的三维结构。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《Saturn from Cassini Orbiter (2004-10-06)》，作者或署名为NASA，年代著录为2004。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An October 2004 spaceflight image: The largest and most detailed natural-color global view of Saturn and
-  its rings, taken and synthesized by the Cassini Saturn orbiter. The source record states that it is composed of 126 frames
-  in a tiled manner, covering from one end of the rings to the other and the star itself. The record is signed JPL/Caltech/Space
-  Science Institute, public domain.
-
-  Stitching 126 frames into a "family portrait" is a typical task of planetary photography: a single frame cannot cover the
-  entire planet, so it is shot in pieces and then put together again. Natural color means t'
-why_here_zh: 《Saturn from Cassini Orbiter (2004-10-06)》（NASA，2004）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Saturn from Cassini Orbiter (2004-10-06) (NASA, 2004) adds a 航天影像 sample to the 太空 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: Saturn from Cassini Orbiter (2004-10-06)（NASA，2004）是太空的一件航天影像作品，题材属街巷，归在人间主题之下。看的时候可留意它怎样安排画面主体、如何处理航天影像的表面与层次；题名、作者与年代均依来源页著录。
+description_en: The space work Saturn from Cassini Orbiter (2004-10-06) (NASA, 2004) is made in spaceflight image. Note the
+  arrangement of the subject, the setting behind it, and the grain and marks particular to the spaceflight image.
+why_here_zh: Saturn from Cassini Orbiter (2004-10-06)归入太空序列，着眼点在航天影像与街巷两个面向：2004的这件作品可与同序列跨时段条目对照，也让太空摄影的脉络多一个坐标。
+why_here_en: Placed in the space sequence, Saturn from Cassini Orbiter (2004-10-06) (NASA, 2004) adds a spaceflight image
+  sample and a reference point for the streets theme; read with works from the same region and beyond, the thread becomes
+  fuller.
 story_routes:
 - mountains-landscape
 technique_tags:
@@ -116,14 +112,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 2004, for comparison with related works across periods.
+purpose_en: Saturn from Cassini Orbiter (2004-10-06) (NASA, 2004) joins the space sequence as a spaceflight image point of
+  reference on the streets theme.
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为2004，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 太空序列的一件航天影像样本：Saturn from Cassini Orbiter (2004-10-06)，2004，可与同地区及跨时段的街巷题材作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Saturn from Cassini Orbiter (2004-10-06)](https://photo21c.chenhua.net/photos/2000s/auto-6aa0b931-62cc432e.jpg)

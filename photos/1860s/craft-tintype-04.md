@@ -68,15 +68,13 @@ note: '一张约 1860 年两名男子在影室摆拍斗殴的锡版照片：记�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 9749cb49f253187a2365384e59e6b78297239ba756f0797011fdff9eeec26d2b
-description_zh: 本页是一件收录于北美图像序列的锡版文献《影室摆拍斗殴（锡版）》，作者或署名为Unknown author，年代著录为c. 1860。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A tintype photograph of two men posing for a fight in a studio, circa 1860: Unknown author, Cleveland Museum
-  of Art (No. 2003.303), CC0. The picture shows two men in a fighting pose in the studio - this type of fictitious scene photography
-  was a popular style in the tintype era: the photographer manipulated the movements, and the two acted out a fake fight.
-  The finished product was both a portrait and entertainment. The audience at that time bought the photo like a theater poster,
-  looking for the fun of "acting". A tinplate is a wet-plate collodion positive image on an iron sheet. It is cheap,'
-why_here_zh: 《影室摆拍斗殴（锡版）》（Unknown author，c. 1860）为北美序列提供一件锡版样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Two Men Staging a Fight in a Studio (Unknown author, c. 1860) adds a 锡版 sample to the 北美 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Two Men Staging a Fight in a Studio（佚名，c. 1860）以锡版完成，属于北美的历史题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: A tintype work from North America, Two Men Staging a Fight in a Studio (an unknown maker, c. 1860) presents
+  the history theme under history. Find where the eye settles first, then see how the tintype surface changes the pace of
+  looking.
+why_here_zh: 北美序列收下Two Men Staging a Fight in a Studio（佚名，c. 1860），看的是它以锡版处理历史题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: Two Men Staging a Fight in a Studio (an unknown maker, c. 1860) is in the North America sequence because it turns
+  the history theme into a tintype image; read with other entries, differences of period and medium come to the fore.
 story_routes:
 - nature
 technique_tags:
@@ -98,7 +96,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 锡版 sample to the 北美 sequence, dated c. 1860, for comparison with related works across periods.
+purpose_en: Brings Two Men Staging a Fight in a Studio (an unknown maker, c. 1860) into the North America sequence as a tintype
+  reference point for the history theme.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 19century
@@ -109,10 +108,12 @@ image_bytes: 203229
 image_original_sha256: 9425e5b96cfa564f0f935d972dec8781524c35b376bb933b13e1a18a48943b44
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件锡版样本，年代著录为c. 1860，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 作为北美的锡版例证，Two Men Staging a Fight in a Studio（c. 1860）可与本序列历史主题下的作品并读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

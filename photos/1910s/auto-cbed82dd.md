@@ -79,17 +79,14 @@ note: '一张约 1913 年的新闻照片：巴拿马运河施工场景。记录�
   来源为美国国会图书馆 Prints & Photographs 部门，公有领域。看这张照片先找施工机械与土方的规模：蒸汽铲、轨道与炸开的岩壁同框——在没有现代起重机的年代，这种『把山搬走』的画面就是工程能力的全部证明；注意画面里的人，他们与机械的尺寸对比说明劳动的真实密度。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于中南美图像序列的纪实照片文献《Panama Canal construction LCCN20066800》，作者或署名为Library of Congress，年代著录为1913。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A press photo circa 1913: Panama Canal construction scene. Record from the Library of Congress (No. LCCN2006680089),
-  made public domain via Wikimedia Commons.
-
-  In the final stage before the Panama Canal opened to navigation in 1914, the Library of Congress system collected a large
-  number of project photos as documentary records; these photos cover scenes such as channel excavation, lock pouring, and
-  steam shovel operations, forming one of the most complete image archives of the canal project. Acquired by the Library of
-  Congress, the photograph became a national memory of the American engineerin'
-why_here_zh: 《Panama Canal construction LCCN20066800》（Library of Congress，1913）为中南美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Panama Canal construction LCCN20066800 (Library of Congress, 1913) adds a 纪实照片 sample to the 中南美 sequence for
-  comparison across periods, media and visual conventions.
+description_zh: Panama Canal construction LCCN20066800（Library of Congress，1913）是中南美的一件纪实照片作品，题材属劳作，归在人间主题之下。看的时候可留意它怎样安排画面主体、如何处理纪实照片的表面与层次；题名、作者与年代均依来源页著录。
+description_en: Panama Canal construction LCCN20066800 (Library of Congress, 1913) is a documentary photograph work from Central
+  and South America, belonging to the labour theme under the human world. Look first at how the subject is arranged and how
+  the surface of the documentary photograph is handled; title, maker and date follow the source record.
+why_here_zh: 在中南美的劳作题材条目之间，Panama Canal construction LCCN20066800（Library of Congress，1913）以纪实照片的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: Placed in the Central and South America sequence, Panama Canal construction LCCN20066800 (Library of Congress,
+  1913) adds a documentary photograph sample and a reference point for the labour theme; read with works from the same region
+  and beyond, the thread becomes fuller.
 story_routes:
 - faith
 technique_tags:
@@ -111,14 +108,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 中南美 sequence, dated 1913, for comparison with related works across periods.
+purpose_en: Adds Panama Canal construction LCCN20066800 (Library of Congress, 1913) to the Central and South America sequence
+  as a documentary photograph sample for comparison across periods.
 collection_tier: core
-purpose_zh: 为中南美图像序列补充一件纪实照片样本，年代著录为1913，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 中南美序列又多了一件纪实照片：Panama Canal construction LCCN20066800（Library of Congress，1913），可与劳作题材的其他作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Panama Canal construction LCCN20066800](https://photo20c.chenhua.net/photos/1910s/auto-cbed82dd-4cd38f2d.jpg)

@@ -78,16 +78,14 @@ note: '一张 1960 年 1 月的纪实照片：赫尔辛基 Aikatalo 建筑的早
   看这张照片先看施工状态：脚手架的层数、结构的进度——一座 1960 年的在建建筑，就是城市生长史的切片；施工照片与竣工照并看，才能读出工期；照片存于赫尔辛基市档案，编号 HS 11，市档案保存了施工各阶段，照片可与竣工图对照，工期与工艺都在其中。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Aikatalo-1960》，作者或署名为作者不详（源站未著录），年代著录为1960。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo from January 1960: early construction stages of the Aikatalo building in Helsinki - the
-  photo documents the state of the construction in progress. The author of the record is unknown (the source site does not
-  record it). The image is from the Helsinki City Archives (HS 11), open through Wikimedia Commons, and is in the public domain.
-
-  In 1960, Helsinki was in a period of post-war reconstruction and urban expansion, and new buildings were mainly in the modernist
-  style. Aikatalo''s construction photos belong to the architectural archives - records of scaffolding, structures and'
-why_here_zh: 《Aikatalo-1960》（作者不详（源站未著录），1960）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Aikatalo-1960 (作者不详（源站未著录）, 1960) adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods, media
-  and visual conventions.
+description_zh: 跨地域的街巷题材作品Aikatalo-1960（佚名，1960）以纪实照片完成。读这张图时不妨留意主体的安排、背景的衬托，以及纪实照片特有的质感与痕迹。
+description_en: Aikatalo-1960 (an unknown maker, 1960) — documentary photograph from a transregional context, streets theme,
+  listed under the human world. Composition, light and material can all serve as entry points for comparison with other works
+  in the sequence.
+why_here_zh: Aikatalo-1960（佚名，1960）进入跨地域序列，补的是纪实照片与街巷题材交叉处的位置；它可与同序列的相邻年代作品相互印证。同序列的相邻年代条目都可以拿来与它对照。
+why_here_en: an unknown maker's Aikatalo-1960 (1960) appears in the transregional sequence for the texture of its documentary
+  photograph and its handling of the streets theme; placed with works from other periods, lines of continuity and break become
+  clearer.
 story_routes:
 - baroque-global
 technique_tags:
@@ -109,14 +107,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1960, for comparison with related works across periods.
+purpose_en: Within the transregional sequence, Aikatalo-1960 (an unknown maker, 1960) provides a documentary photograph point
+  of comparison on the streets theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1960，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Aikatalo-1960（1960）放在跨地域人间主题下，作为纪实照片样本与同序列作品互参。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Aikatalo-1960](https://photo20c.chenhua.net/photos/1960s/auto-4d48c2d0-6ff80fc4.jpg)

@@ -72,16 +72,14 @@ image_processing: long-edge-1600-q82
 note: 一张 1912 年 4 月 10 日拍摄的纪实照片：「泰坦尼克号」停靠在南安普敦码头，记录这艘豪华邮轮首航前的最后时刻。作者不详，来源为维基共享资源，公有领域。这张照片与同批次的「离开南安普敦」系列照片拍摄于同一天，属于码头边记录的银盐印相。四天之后，这艘船在首航途中撞上冰山沉没，船上两千二百余人只有约七百人获救，因此这批照片成为她离开英国前最后的影像之一。泰坦尼克系列的码头照片多由岸上拍摄者、送行人群或邻近船只记录，画面里常有缆绳、跳板与聚集的人群——那是远洋客轮时代港口的标准场景，也是这场海难被反复回望时的起点。看这张照片先找船体与码头的连接处——缆绳与跳板的位置暗示着船的状态；再看烟囱冒烟的方向，那往往也暗示着船的行动状态。
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Titanic in Southampton》，作者或署名为作者不详（源站未著录），年代著录为1912。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo taken on April 10, 1912: "Titanic" docked at Southampton Pier, recording the last moments
-  of this luxury cruise ship before its maiden voyage. Author unknown, source Wikimedia Commons, public domain. This photo
-  was taken on the same day as the "Leaving Southampton" series of photos from the same batch, and is a silver salt print
-  recorded on the dockside. Four days later, the ship hit an iceberg and sank on its maiden voyage. Only about 700 of the
-  more than 2,200 people on board were rescued. Therefore, these photos became one of the last images before she left the
-  UK. The p'
-why_here_zh: 《Titanic in Southampton》（作者不详（源站未著录），1912）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Titanic in Southampton (作者不详（源站未著录）, 1912) adds a 纪实照片 sample to the 欧洲 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: Titanic in Southampton（佚名，1912）出自佚名之手，欧洲，纪实照片。它属于灾变题材，归在世事主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: 'Titanic in Southampton (an unknown maker, 1912) sits under human affairs: Europe, documentary photograph,
+  disasters theme. It can be set against works on the disasters theme from other periods to see how a different documentary
+  photograph treats the same subject.'
+why_here_zh: 在欧洲的灾变题材条目之间，Titanic in Southampton（佚名，1912）以纪实照片的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。同地区与跨年代的作品都可以与它并读。
+why_here_en: 'Two things secure Titanic in Southampton (an unknown maker, 1912) its place in the Europe sequence: its documentary
+  photograph medium and its comparability on the disasters theme; set with works from elsewhere, photography traditions can
+  be seen in flux.'
 story_routes:
 - orientalism-countergaze
 technique_tags:
@@ -103,14 +101,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1912, for comparison with related works across periods.
+purpose_en: Titanic in Southampton (an unknown maker, 1912) enters the Europe sequence as a documentary photograph specimen
+  for comparison across periods.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1912，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 欧洲序列的纪实照片一栏里添上Titanic in Southampton（佚名，1912），供同题材作品交错参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Titanic in Southampton](https://photo20c.chenhua.net/photos/1910s/auto-09be9e19-bdee9a1f.jpg)

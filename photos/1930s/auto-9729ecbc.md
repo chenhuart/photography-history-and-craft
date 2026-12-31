@@ -80,17 +80,13 @@ note: '一张 1930 年的巴黎街景影像：《巴黎的街道》（Street in 
   看这张影像先找街道的空间感——巴黎街景的构图传统；一张照片里的巴黎，是旅法艺术家们的共同背景板。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《ŌhashiRyōkai-1930-Street in Paris》，作者或署名为Ōhashi Ryōkai，年代著录为1930。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An image of a Parisian street scene from 1930: Street in Paris. Related to the Japanese painter Ōhashi Ryōkai,
-  the image is from the catalog "Commemorating the 80th Anniversary of the Death: Saeki Yuzo Exhibition" (Sankei Shimbun Osaka
-  Headquarters, 2008). Unattributed record, released via Wikimedia Commons, public domain.
-
-  The main subject of the picture is the streets of Paris: streetscapes, buildings and pedestrians constitute the scene; the
-  work is related to the French painter Yuzo Saeki in Japan - Saeki Yuzo was in Paris around 1930. This image may be a record
-  of his Paris period or relat'
-why_here_zh: 《ŌhashiRyōkai-1930-Street in Paris》（Ōhashi Ryōkai，1930）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: ŌhashiRyōkai-1930-Street in Paris (Ōhashi Ryōkai, 1930) adds a 纪实照片 sample to the 欧洲 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: ŌhashiRyōkai-1930-Street in Paris（Ōhashi Ryōkai，1930）出自Ōhashi Ryōkai之手，欧洲，纪实照片。它属于街巷题材，归在人间主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: 'ŌhashiRyōkai-1930-Street in Paris (Ōhashi Ryōkai, 1930) is executed in documentary photograph and belongs
+  to the streets theme of Europe. There is much to compare: the placing of the subject, the handling of empty space and the
+  texture of the material.'
+why_here_zh: 欧洲序列收下ŌhashiRyōkai-1930-Street in Paris（Ōhashi Ryōkai，1930），看的是它以纪实照片处理街巷题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: 'ŌhashiRyōkai-1930-Street in Paris (Ōhashi Ryōkai, 1930) joins the Europe sequence because it pairs documentary
+  photograph with the streets theme: it can be read against entries from other periods and other regions alike.'
 story_routes:
 - material
 technique_tags:
@@ -112,14 +108,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1930, for comparison with related works across periods.
+purpose_en: Adds ŌhashiRyōkai-1930-Street in Paris (Ōhashi Ryōkai, 1930) to the Europe sequence as a documentary photograph
+  sample for comparison across periods.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1930，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 欧洲序列的一件纪实照片样本：ŌhashiRyōkai-1930-Street in Paris，1930，可与同地区及跨时段的街巷题材作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![ŌhashiRyōkai-1930-Street in Paris](https://photo20c.chenhua.net/photos/1930s/auto-9729ecbc-79b43d5e.png)

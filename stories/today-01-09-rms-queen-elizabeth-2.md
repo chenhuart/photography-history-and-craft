@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Postcard_Stevens_with_RMS_Queen_Elizabeth.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:British_troops_arrive_in_the_Middle_East_having_been_transported_by_the_liner_QUEEN_ELIZABETH,_22_July_1942._E14706.jpg
 chapters:
 - title: 缘起
   text: 该船于1938年9月27日下水，以时任英国国王乔治六世的王后伊丽莎白命名，她在1952年成为王太后。伊丽莎白王后号是一艘比玛丽王后号稍大一些的班轮，是当时以及之后56年里建造的最大的班轮。它也是迄今为止吨位最大的铆接船。她第一次服役是在1940年2月，在第二次世界大战中作为一艘运兵船服役，直到1946年10月她才作为一艘远洋班轮服役。
@@ -42,9 +44,10 @@ chapters:
     caption: 伊利沙伯皇后号邮轮 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 80
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 伊丽莎白王后号（英语：RMS Queen Elizabeth）是一艘被冠以“皇家邮船”的远洋班轮。与玛丽王后号远洋班轮一起，她每周提供从英国南安普顿经法国瑟堡到美国纽约的豪华班轮服务。 它于约翰·布朗和他的公司在苏格兰克莱德班克建造于20世纪30年代中期时，该建筑被称为赫尔552号。

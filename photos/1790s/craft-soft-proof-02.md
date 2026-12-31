@@ -69,16 +69,14 @@ note: '一张 1790 至 1800 年花卉印花布试印样张的照片：画面为�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: f5e40d8ab718dbdd7345174b21b530b29324b6529e45a7fd9df02c882fd09919
-description_zh: 本页是一件收录于欧洲图像序列的摄影文献《花卉印花布试印样张》，作者或署名为Unknown artist Unknown artist，年代著录为1790–1800。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph of a trial print of a floral print made between 1790 and 1800: a trial print of intertwining
-  patterns of tulips and morning glories. The record is signed by an unknown author. It is in the collection of the Victoria
-  and Albert Museum (no. CH 18102903), sourced from Wikimedia Commons, public domain. Chintz is a printed cotton fabric, one
-  of the best-selling civilian fabrics in Europe at the end of the 18th century; a trial proof is a sample printed before
-  formal mass production - engravers and printers use it to check the color, plate alignment and pattern density, which is
-  equival'
-why_here_zh: 《花卉印花布试印样张》（Unknown artist Unknown artis，1790–1800）为欧洲序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+description_zh: Print, Trial Proof for a Flower Chintz, 1790–1800 (CH 18102903).jpg（Unknown artist Unknown artist，1790–1800）为欧洲的摄影作品，题材属历史，与同序列的历史主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: Print, Trial Proof for a Flower Chintz, 1790–1800 (CH 18102903).jpg (Unknown artist Unknown artist, 1790–1800)
+  comes from Europe and is made in photography. It belongs to the history theme under history; read with other entries for
+  differences in composition, light and material.
+why_here_zh: 在欧洲序列里，Print, Trial Proof for a Flower Chintz, 1790–1800 (CH 18102903).jpg（Unknown artist Unknown artist，1790–1800）是摄影与历史题材的一件样本；与同地区及跨地域的作品对读，可看出欧洲摄影在年代与媒介上的延续。
 why_here_en: Print, Trial Proof for a Flower Chintz, 1790–1800 (CH 18102903).jpg (Unknown artist Unknown artist, 1790–1800)
-  adds a 摄影 sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+  is in the Europe sequence because it turns the history theme into a photography image; read with other entries, differences
+  of period and medium come to the fore.
 story_routes:
 - sky-sea-mountain-sublime
 technique_tags:
@@ -100,7 +98,8 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 摄影 sample to the 欧洲 sequence, dated 1790–1800, for comparison with related works across periods.
+purpose_en: Print, Trial Proof for a Flower Chintz, 1790–1800 (CH 18102903).jpg (Unknown artist Unknown artist, 1790–1800)
+  enters the Europe sequence as a photography specimen for comparison across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: pre19century
@@ -111,10 +110,12 @@ image_bytes: 599832
 image_original_sha256: 4e96db7d49243cfd2087108de7f6980166bf6d6ef7f26c5df58d40140068997d
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件摄影样本，年代著录为1790–1800，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Print, Trial Proof for a Flower Chintz, 1790–1800 (CH 18102903).jpg（1790–1800）放在欧洲历史主题下，作为摄影样本与同序列作品互参。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

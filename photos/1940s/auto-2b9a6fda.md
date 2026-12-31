@@ -83,16 +83,14 @@ note: '一张 1943 年的纪实照片：纽约州布法罗，女工厂工人在�
   看这张照片先找与前一帧的差别：机位、人物排布有何变化——连续拍摄让一场普通弥撒有了战时社会学的质感。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Women factory workers attending mass 8d28313v》，作者或署名为Marjory Collins，年代著录为1943。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1943 documentary photo of female factory workers attending mass at 9 a.m. in Buffalo, New York - they had
-  just come off their third night shift and entered the church. The record is signed by Marjory Collins and belongs to the
-  U.S. Farm Security Administration (FSA) Documentary Photography Project. The image is collected by the Prints and Photographs
-  Division of the Library of Congress (digit number fsa.8d28313) and is open to the public domain through Wikimedia Commons.
-
-  After Pearl Harbor, the U.S. wartime industry was operating at full speed. Most military factories implemented a three-shi'
-why_here_zh: 《Women factory workers attending mass 8d28313v》（Marjory Collins，1943）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Women factory workers attending mass 8d28313v (Marjory Collins, 1943) adds a 纪实照片 sample to the 跨地域 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: 作为跨地域的一件纪实照片，Women factory workers attending mass 8d28313v（Marjory Collins，1943）把面孔题材放在人间主题里呈现。看画面时可先找到视线落点，再看纪实照片的材质怎样改变观看的节奏。
+description_en: Women factory workers attending mass 8d28313v (Marjory Collins, 1943) is a documentary photograph work from
+  a transregional context on the faces theme, set with the human world works of the sequence. Begin with the overall layout,
+  then move to local detail and surface.
+why_here_zh: 跨地域序列收下Women factory workers attending mass 8d28313v（Marjory Collins，1943），看的是它以纪实照片处理面孔题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: 'Adding Women factory workers attending mass 8d28313v (Marjory Collins, 1943) to the transregional sequence has
+  to do with documentary photograph and faces: it gives this thread one more comparable work and gives transregional comparison
+  a foothold.'
 story_routes:
 - baroque-global
 technique_tags:
@@ -114,14 +112,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1943, for comparison with related works across periods.
+purpose_en: Women factory workers attending mass 8d28313v (Marjory Collins, 1943) joins the transregional sequence as a documentary
+  photograph point of reference on the faces theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1943，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 跨地域序列的一件纪实照片样本：Women factory workers attending mass 8d28313v，1943，可与同地区及跨时段的面孔题材作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Women factory workers attending mass 8](https://photo20c.chenhua.net/photos/1940s/auto-2b9a6fda-4caeced8.jpg)

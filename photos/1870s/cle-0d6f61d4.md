@@ -74,17 +74,14 @@ note: '一张 1877 年的纪实照片：「Recruiting Sergeants at Westminster�
   看这张照片先分三层：征兵的官方场面在哪、候征或围观的人站在哪、背景建筑如何点出威斯敏斯特——社会纪实的读法，是从人群的位置关系读起，而不是先找主角。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Recruiting Sergeants at Westminster》，作者或署名为John Thomson，年代著录为1877。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo from 1877: "Recruiting Sergeants at Westminster" - recruitment scene at Westminster.
-  Recorded as John Thomson (Scotland, 1837–1921), from Cleveland Museum of Art, Collection No. 2019.50, open to CC0 1.0. The
-  source station is recorded in a simplified form, and the pictures are described in accordance with the title and the conventions
-  of this batch of photos.
-
-  Thomson was a pioneer of Scottish photography. In the 1870s, he traveled around East Asia to record the customs, and also
-  returned to London to photograph the life of the lower classes on the streets; these 1877 photos'
-why_here_zh: 《Recruiting Sergeants at Westminster》（John Thomson，1877）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Recruiting Sergeants at Westminster (John Thomson, 1877) adds a 纪实照片 sample to the 欧洲 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Recruiting Sergeants at Westminster（John Thomson，1877）收在人间主题之下，欧洲，纪实照片，街巷题材。它可与同地区及跨年代的街巷题材作品对照，看同一种题材怎样被不同的纪实照片处理。
+description_en: 'Recruiting Sergeants at Westminster (John Thomson, 1877) is executed in documentary photograph and belongs
+  to the streets theme of Europe. There is much to compare: the placing of the subject, the handling of empty space and the
+  texture of the material.'
+why_here_zh: 在欧洲的街巷题材条目之间，Recruiting Sergeants at Westminster（John Thomson，1877）以纪实照片的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: John Thomson's Recruiting Sergeants at Westminster (1877) appears in the Europe sequence for the texture of its
+  documentary photograph and its handling of the streets theme; placed with works from other periods, lines of continuity
+  and break become clearer.
 story_routes:
 - africa-latinamerica-oceania
 technique_tags:
@@ -106,14 +103,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1877, for comparison with related works across periods.
+purpose_en: Recruiting Sergeants at Westminster (John Thomson, 1877) enters the Europe sequence as a documentary photograph
+  specimen for comparison across periods.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1877，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Recruiting Sergeants at Westminster——欧洲序列中的纪实照片条目（1877），供与同地区及跨区域的街巷题材作品对读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Recruiting Sergeants at Westminster](https://photo19c.chenhua.net/photos/1870s/cle-0d6f61d4-f7a538cc.jpg)

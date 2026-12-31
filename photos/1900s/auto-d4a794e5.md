@@ -83,17 +83,14 @@ note: '一张 1900 年 9 月的纪实照片：旧金山市场街（Market Street
   看这张照片先找马戏团元素——帐篷尖顶或乐队彩车；再看街道两侧的建筑立面：1900 年的市场街是木构与砖石混建的城市景观；最后想时间差：9 月的游行距离 4 月的地震只隔数月。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Circus on Market at Powell San Francisco》，作者或署名为Photographer not credited，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A September 1900 documentary photo of the Ringling Brothers Circus Parade on Market Street in San Francisco,
-  taken in the Powell Street area. Photographer unknown, source Wikimedia Commons, public domain.
-
-  Circus parades were part of the urban festivals of turn-of-the-century America: circuses paraded through the main streets
-  before entering the city, with drums, floats and performers attracting the whole city''s attention - advertising and entertainment
-  rolled into one. Market Street is the main thoroughfare of San Francisco. In 1900, San Francisco had just been rebuilt from
-  the shadow of the 1'
-why_here_zh: 《Circus on Market at Powell San Francisco》（Photographer not credited，1900）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Circus on Market at Powell San Francisco (Photographer not credited, 1900) adds a 纪实照片 sample to the 北美 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Photographer not credited的Circus on Market at Powell San Francisco（1900）以纪实照片呈现街巷题材，属于北美的人间一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: Circus on Market at Powell San Francisco (Photographer not credited, 1900) is a documentary photograph work
+  from North America on the streets theme, set with the human world works of the sequence. Begin with the overall layout,
+  then move to local detail and surface.
+why_here_zh: 在北美序列里，Circus on Market at Powell San Francisco（Photographer not credited，1900）是纪实照片与街巷题材的一件样本；与同地区及跨地域的作品对读，可看出北美摄影在年代与媒介上的延续。
+why_here_en: 'Adding Circus on Market at Powell San Francisco (Photographer not credited, 1900) to the North America sequence
+  has to do with documentary photograph and streets: it gives this thread one more comparable work and gives transregional
+  comparison a foothold.'
 story_routes:
 - death-afterlife-dream
 technique_tags:
@@ -115,14 +112,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Brings Circus on Market at Powell San Francisco (Photographer not credited, 1900) into the North America sequence
+  as a documentary photograph reference point for the streets theme.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Circus on Market at Powell San Francisco（Photographer not credited，1900）补入北美序列，用来观察纪实照片在同一地区不同年代的变化。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Circus on Market at Powell San Francis](https://photo20c.chenhua.net/photos/1900s/auto-d4a794e5-c425a18d.jpg)

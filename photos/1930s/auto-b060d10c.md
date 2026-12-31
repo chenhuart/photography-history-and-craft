@@ -82,17 +82,14 @@ note: '一张 1937 年 5 月的美国海军纪实照片：第 9 巡逻中队（V
   看这张照片先找飞机编队与桥体的构图——飞越地标的仪式感；一张照片里的编队，是海军航空的力量展示，也是大桥开通的庆典注脚。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《PBY-1 Catalinas of VP-9 over the Golden Gate Bridge in May 1937》，作者或署名为U.S. Navy，年代著录为1937-05。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A U.S. Navy documentary photo from May 1937: A formation of PBY-1 Catalina seaplanes from Patrol Squadron
-  9 (VP-9) flying over the south end of the Golden Gate Bridge. Source station records: There are two other three-machine
-  formations in the distance; note that there is little traffic on the bridge. Image from U.S. Naval System. Open domain via
-  Wikimedia Commons.
-
-  The main part of the picture is an aircraft formation: PBY-1 Catalina hydroplanes, the formation and the bridge constitute
-  the scene; the recorded formation details (three aircraft in one section, two teams in the distance) indicate'
-why_here_zh: 《PBY-1 Catalinas of VP-9 over the Golden Gate Bridg》（U.S. Navy，1937-05）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: PBY-1 Catalinas of VP-9 over the Golden Gate Bridge in May 1937 (U.S. Navy, 1937-05) adds a 纪实照片 sample to the
-  北美 sequence for comparison across periods, media and visual conventions.
+description_zh: PBY-1 Catalinas of VP-9 over the Golden Gate Bridge in May 1937由U.S. Navy作于1937-05，北美，纪实照片，街巷题材。它被放进人间主题与北美序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: A documentary photograph work from North America, PBY-1 Catalinas of VP-9 over the Golden Gate Bridge in May
+  1937 (U.S. Navy, 1937-05) presents the streets theme under the human world. Find where the eye settles first, then see how
+  the documentary photograph surface changes the pace of looking.
+why_here_zh: PBY-1 Catalinas of VP-9 over the Golden Gate Bridge in May 1937（U.S. Navy，1937-05）在北美序列中的位置由两点决定：纪实照片的媒材身份，以及街巷题材上的可比性；与跨地区作品并置，可见摄影传统的流变。
+why_here_en: 'PBY-1 Catalinas of VP-9 over the Golden Gate Bridge in May 1937 (U.S. Navy, 1937-05) joins the North America
+  sequence because it pairs documentary photograph with the streets theme: it can be read against entries from other periods
+  and other regions alike.'
 story_routes:
 - fresco-mosaic-manuscript
 technique_tags:
@@ -114,14 +111,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1937-05, for comparison with related works across periods.
+purpose_en: PBY-1 Catalinas of VP-9 over the Golden Gate Bridge in May 1937 (U.S. Navy, 1937-05) fills a documentary photograph
+  place in the North America sequence, allowing comparison of composition and materials.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1937-05，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 作为北美的纪实照片例证，PBY-1 Catalinas of VP-9 over the Golden Gate Bridge in May 1937（1937-05）可与本序列人间主题下的作品并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![PBY-1 Catalinas of VP-9 over the Golden Gate Bridge in May 1937](https://photo20c.chenhua.net/photos/1930s/auto-b060d10c-a0419630.jpg)

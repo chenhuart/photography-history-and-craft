@@ -80,17 +80,14 @@ note: '一张约 1900 年的纪实照片：朱利安阿尔卑斯山脉（Julijsk
   看这张照片先找山脊线的层叠：近山与远山之间的空气透视就是风景的深度；再看有没有人——若无，则风景纯粹是风景。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Julijske alpe 1900》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo circa 1900: mountain scene in the Julian Alps (Julijske Alpe). The author of the record
-  is unknown, and the source is Wikimedia Commons, public domain; the source site description only contains the sentence "julijske
-  alpe" (Julian Alps), and a link to a Czech collection institution.
-
-  The Julian Alps are located between western Slovenia and northeastern Italy. They are the eastern branch of the Alps. Around
-  1900, the mountainous landscapes in this area were being documented by travelers, climbers and local photographers. This
-  photo belongs to the tradition of mountain images'
-why_here_zh: 《Julijske alpe 1900》（作者不详（源站未著录），1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Julijske alpe 1900 (作者不详（源站未著录）, 1900) adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: Julijske alpe 1900（佚名，1900）收在人间主题之下，跨地域，纪实照片，街巷题材。它可与同地区及跨年代的街巷题材作品对照，看同一种题材怎样被不同的纪实照片处理。
+description_en: Julijske alpe 1900, made by an unknown maker in 1900, is from a transregional context, in documentary photograph,
+  on the streets theme. It sits within the human world and the transregional sequence, to be read beside works of the same
+  region and of other periods; details follow the source page.
+why_here_zh: Julijske alpe 1900（佚名，1900）在跨地域序列中的位置由两点决定：纪实照片的媒材身份，以及街巷题材上的可比性；与跨地区作品并置，可见摄影传统的流变。
+why_here_en: In the transregional sequence, Julijske alpe 1900 (an unknown maker, 1900) serves as an example of documentary
+  photograph and streets imagery; set against works from the same region and elsewhere, it shows how photography conventions
+  carried on and changed over time.
 story_routes:
 - workshop-workshop-collector
 technique_tags:
@@ -112,14 +109,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Julijske alpe 1900 (an unknown maker, 1900) joins the transregional sequence as a documentary photograph point
+  of reference on the streets theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进跨地域序列的纪实照片：Julijske alpe 1900（佚名，1900），与同一脉络的其他条目互相参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Julijske alpe 1900](https://photo20c.chenhua.net/photos/1900s/auto-daf4bac5-a4358df9.jpg)

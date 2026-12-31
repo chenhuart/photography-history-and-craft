@@ -78,16 +78,13 @@ note: '一张约 1940 至 1945 年的纪实照片：马格迪尔（Magdiel）学
   看这张照片先看庭院场景：孩子的分布、课间活动的姿态——一张校园照片，就是一个社区的明日名单——课间休息里的孩子，就是战后社区的明天——庭院里的休息时光，是那个年代最平常也最珍贵的画面。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《PikiWiki Israel 6890 School of Magdiel》，作者或署名为אין מידע，年代著录为1940。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo, circa 1940-1945, of children taking recess in the courtyard of the Magdiel school. The
-  author of the record is unknown (the source site is not documented). The image is included in PikiWiki (Israel Free Image
-  Collection Project), forwarded by the city of Holon (Hod Hasharon), and is open to the public domain through Wikimedia Commons.
-
-  In the 1940s, Israel (Palestine) was on the eve of World War II and the founding of the state: new immigrants continued
-  to influx, and schools were the core facilities of the community. Kibbutz and community schools such as Magdir were respon'
-why_here_zh: 《PikiWiki Israel 6890 School of Magdiel》（אין מידע，1940）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: PikiWiki Israel 6890 School of Magdiel (אין מידע, 1940) adds a 纪实照片 sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: PikiWiki Israel 6890 School of Magdiel（אין מידע，1940）为跨地域的纪实照片作品，题材属街巷，与同序列的人间主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: The transregional work PikiWiki Israel 6890 School of Magdiel (אין מידע, 1940) is made in documentary photograph.
+  Note the arrangement of the subject, the setting behind it, and the grain and marks particular to the documentary photograph.
+why_here_zh: 给跨地域序列添上PikiWiki Israel 6890 School of Magdiel（אין מידע，1940），理由与纪实照片和街巷有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: 'Two things secure PikiWiki Israel 6890 School of Magdiel (אין מידע, 1940) its place in the transregional sequence:
+  its documentary photograph medium and its comparability on the streets theme; set with works from elsewhere, photography
+  traditions can be seen in flux.'
 story_routes:
 - city-architecture
 technique_tags:
@@ -109,14 +106,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1940, for comparison with related works across periods.
+purpose_en: Within the transregional sequence, PikiWiki Israel 6890 School of Magdiel (אין מידע, 1940) provides a documentary
+  photograph point of comparison on the streets theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1940，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 在跨地域街巷线索里加入PikiWiki Israel 6890 School of Magdiel（אין מידע，1940），作为纪实照片的一例与同序列作品互证。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![PikiWiki Israel 6890 School of Magdiel](https://photo20c.chenhua.net/photos/1940s/auto-fa8ded18-8a1757df.jpg)

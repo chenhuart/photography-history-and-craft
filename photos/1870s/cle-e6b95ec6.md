@@ -80,17 +80,14 @@ note: '一张 1878 至 1880 年的蛋白印相照片，题名《General View fro
   看这张照片先找山口的走向与道路痕迹，再看远近山脊的层次——从堡垒看出去的全景，本身就是防御工事的说明书。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的蛋白印相文献《General View from Ali Musjid》，作者或署名为John Burke，年代著录为1878–80。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1878-1880 albumen print titled General View from Ali Musjid, recorded as John Burke; sourced to the Cleveland
-  Museum of Art (Collection No. 2024.6.k), open to CC0 1.0.
-
-  The source site does not provide a description of the scene, and the confirmable information comes from the title and the
-  background of the photographer: Burke is an Irish photographer based in India, and these photos belong to the records he
-  took with the British army during the second Anglo-Afghan War; Ali Musjid is a famous fortress in the southern section of
-  the Khyber Pass, from which you can overlook the pass passage -'
-why_here_zh: 《General View from Ali Musjid》（John Burke，1878–80）为跨地域序列提供一件蛋白印相样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: General View from Ali Musjid (John Burke, 1878–80) adds a 蛋白印相 sample to the 跨地域 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: General View from Ali Musjid（John Burke，1878–80）以蛋白印相完成，属于跨地域的街巷题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: Under the human world comes the albumen print work General View from Ali Musjid (John Burke, 1878–80) from
+  a transregional context, on the streets theme. Watch how the eye is led, how light and dark are spread, and how the surface
+  of the material reads.
+why_here_zh: 在跨地域的街巷题材条目之间，General View from Ali Musjid（John Burke，1878–80）以蛋白印相的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: Placed in the transregional sequence, General View from Ali Musjid (John Burke, 1878–80) adds an albumen print
+  sample and a reference point for the streets theme; read with works from the same region and beyond, the thread becomes
+  fuller.
 story_routes:
 - myth-epic-fable
 technique_tags:
@@ -112,14 +109,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 蛋白印相 sample to the 跨地域 sequence, dated 1878–80, for comparison with related works across periods.
+purpose_en: In the transregional sequence, General View from Ali Musjid (John Burke, 1878–80) serves as an albumen print example
+  of streets imagery.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件蛋白印相样本，年代著录为1878–80，便于与同地区及跨时段条目对照阅读。
+purpose_zh: General View from Ali Musjid——跨地域序列中的蛋白印相条目（1878–80），供与同地区及跨区域的街巷题材作品对读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![General View from Ali Musjid](https://photo19c.chenhua.net/photos/1870s/cle-e6b95ec6-5f02a397.jpg)

@@ -77,16 +77,12 @@ note: '一帧 2012 年 3 月 3 日在近地轨道拍摄的航天影像：画面�
   补充：画面中没有国界线与地名，只有云系与海面的色阶；观看时先找云系的走向，再看海面深浅的分布。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《从国际空间站看下去》，作者或署名为NASA，年代著录为2012-03-03。它来自NASA，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A frame of aerospace image taken in low-Earth orbit on March 3, 2012: There are no national boundaries or
-  place names in the picture, only clouds and sea surface. The record is signed NASA, and the source is also NASA. The original
-  image belongs to the Earth observation record of the crew of Expedition 30, a U.S. government work, and in the public domain.
-
-  Earth observation on the International Space Station is a routine task: the crew photographs target areas in orbit according
-  to a schedule, and the images are used for disaster monitoring, agricultural assessment and environmental research. B'
-why_here_zh: 《从国际空间站看下去》（NASA，2012-03-03）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 从国际空间站看下去 (NASA, 2012-03-03) adds a 航天影像 sample to the 太空 sequence for comparison across periods, media and visual
-  conventions.
+description_zh: 从国际空间站看下去（NASA，2012-03-03）以航天影像完成，属于太空的远方题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: '从国际空间站看下去 (NASA, 2012-03-03) sits under the cosmos: space, spaceflight image, distance theme. It can be set
+  against works on the distance theme from other periods to see how a different spaceflight image treats the same subject.'
+why_here_zh: 从国际空间站看下去（NASA，2012-03-03）之所以在太空序列里，是因为它把远方题材做成了航天影像的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: The space sequence keeps 从国际空间站看下去 (NASA, 2012-03-03) for its spaceflight image handling of the distance theme;
+  set beside neighbouring periods in the same sequence, both change and continuity come into view.
 story_routes:
 - sky-sea-mountain-sublime
 technique_tags:
@@ -108,14 +104,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 2012-03-03, for comparison with related works across periods.
+purpose_en: Adds a spaceflight image work to the space sequence — 从国际空间站看下去 (NASA, 2012-03-03) — for comparison with related
+  entries.
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为2012-03-03，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 在太空远方线索里加入从国际空间站看下去（NASA，2012-03-03），作为航天影像的一例与同序列作品互证。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![从国际空间站看下去](https://photo21c.chenhua.net/photos/2010s/2012-earth-9fa9235f.jpg)

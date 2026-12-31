@@ -48,19 +48,12 @@ event_group_topic: 所羅門·古根漢美術館
 event_group_size: 6
 event_audit_review_status: ai_heuristic
 image_sha256: c2c9f5ac0185ccb72c6dc716fdbfddfcf7874cdc2874c1d59aed91fc117aaf89
-description_zh: 本页是一件收录于世界图像序列的摄影文献《所羅門·古根漢美術館 · 影像 6》，作者或署名为Albert Gleizes，年代著录为1994-10-21。它来自Commons，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Historical images related to the Solomon R. Guggenheim Museum. Source: Wikimedia Commons. Second theme: Another
-  historical clue from the same day.
-
-  This is a related historical image of the theme of "Solomon Guggenheim Museum" on October 21, 1994. The image itself has
-  nothing to do with 1994: from the file name, it can be inferred that it is of Albert Glaze''s 1915 "Brooklyn Bridge" - an
-  oil painting on canvas with gouache, measuring 102×102 cm, which is stored in the Solomon Guggenheim Museum in New York.
-  Recorded as Albert Gleizes, source Wikimedia Commons, public domain.
-
-  Glaize was one of the'
-why_here_zh: 《所羅門·古根漢美術館 · 影像 6》（Albert Gleizes，1994-10-21）为世界序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 所羅門·古根漢美術館 · 影像 6 (Albert Gleizes, 1994-10-21) adds a 摄影 sample to the 世界 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: 世界的事件题材作品所羅門·古根漢美術館 · 影像 6（Albert Gleizes，1994-10-21）以摄影完成。读这张图时不妨留意主体的安排、背景的衬托，以及摄影特有的质感与痕迹。
+description_en: Under history comes the photography work 所羅門·古根漢美術館 · 影像 6 (Albert Gleizes, 1994-10-21) from around the world,
+  on the events theme. Watch how the eye is led, how light and dark are spread, and how the surface of the material reads.
+why_here_zh: 给世界序列添上所羅門·古根漢美術館 · 影像 6（Albert Gleizes，1994-10-21），理由与摄影和事件有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: 所羅門·古根漢美術館 · 影像 6 was chosen to give the worldwide sequence a photography work on the events theme (Albert Gleizes,
+  1994-10-21); it reads well against entries from the same region and from other periods.
 story_routes:
 - who-paints-anonymous-women
 technique_tags:
@@ -82,7 +75,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 摄影 sample to the 世界 sequence, dated 1994-10-21, for comparison with related works across periods.
+purpose_en: Brings 所羅門·古根漢美術館 · 影像 6 (Albert Gleizes, 1994-10-21) into the worldwide sequence as a photography reference point
+  for the events theme.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 20century
@@ -93,10 +87,12 @@ image_bytes: 604478
 image_original_sha256: 511ca4cd2147ab548c0cbcbfb028f62cddf1894150a4d451f48dde6cf1a77ff0
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为世界图像序列补充一件摄影样本，年代著录为1994-10-21，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 所羅門·古根漢美術館 · 影像 6——世界序列中的摄影条目（1994-10-21），供与同地区及跨区域的事件题材作品对读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 与「所羅門·古根漢美術館」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。

@@ -80,17 +80,13 @@ note: '一张 1878 至 1880 年的蛋白印相照片，题名《Bassaule, the Hi
   看这张照片先找山体上的洞穴分布，再看坡面与植被——洞穴之山的看点，是人工凿迹与自然山势的叠合。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的蛋白印相文献《Bassaule, the Hill of Caves》，作者或署名为John Burke，年代著录为1878–80。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1878-1880 albumen print titled Bassaule, the Hill of Caves, recorded as John Burke; sourced from the Cleveland
-  Museum of Art (Collection No. 2024.6.ff), open to CC0 1.0.
-
-  The source site does not provide a description of the scene, and the confirmable information comes from the title and the
-  background of the photographer: Burke is an Irish photographer based in India, and these photos belong to the northwest
-  border records he took with the British army during the second Anglo-Afghan War; Bassaule is a transliteration of the place
-  name, and "mountain of caves" indicates that the subject of t'
-why_here_zh: 《Bassaule, the Hill of Caves》（John Burke，1878–80）为跨地域序列提供一件蛋白印相样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Bassaule, the Hill of Caves (John Burke, 1878–80) adds a 蛋白印相 sample to the 跨地域 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: Bassaule, the Hill of Caves（John Burke，1878–80）是跨地域的一件蛋白印相作品，题材属街巷，归在人间主题之下。看的时候可留意它怎样安排画面主体、如何处理蛋白印相的表面与层次；题名、作者与年代均依来源页著录。
+description_en: John Burke's Bassaule, the Hill of Caves (1878–80) renders the streets theme in albumen print, within the
+  human world line of transregional. Note how the view is framed, what is kept and what is left out, and the marks the material
+  leaves.
+why_here_zh: John Burke的Bassaule, the Hill of Caves（1878–80）出现在跨地域序列，凭的是蛋白印相的质地与街巷的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。
+why_here_en: 'Bassaule, the Hill of Caves (John Burke, 1878–80) joins the transregional sequence because it pairs albumen
+  print with the streets theme: it can be read against entries from other periods and other regions alike.'
 story_routes:
 - city-streets
 technique_tags:
@@ -112,14 +108,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 蛋白印相 sample to the 跨地域 sequence, dated 1878–80, for comparison with related works across periods.
+purpose_en: Adds John Burke's Bassaule, the Hill of Caves (1878–80) to the transregional sequence as a further albumen print
+  sample to read alongside related works.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件蛋白印相样本，年代著录为1878–80，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为跨地域序列添一件蛋白印相：Bassaule, the Hill of Caves，John Burke，1878–80——可与跨年代条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Bassaule, the Hill of Caves](https://photo19c.chenhua.net/photos/1870s/cle-e3bc1a23-fdaf3ea3.jpg)

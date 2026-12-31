@@ -78,16 +78,14 @@ note: 一张 1912 年拍摄的纪实照片：飞行员希拉里·比奇在多米
   年的飞行表演是新兴运动的大众展示：多米格斯山飞行场是加州早期航空活动的重要场地，这类照片既是新闻记录也是航空史的档案。照片属于当时常见的档案摄影，多为银盐印相，画面动感强但曝光时间较长，因此飞机与人群的清晰度是衡量技术的关键。看这张照片先找飞机的爬升角度与跑道的方向，再看远处人群的聚集方式——那是观众观看飞行表演的标准距离，也是这项新运动与公众的距离。
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Biplane at Dominguez Field 1912 CHS-11717》，作者或署名为作者不详（源站未著录），年代著录为1912。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1912 documentary photo of pilot Hilary Beach, brother of Lincoln Beach, flying a biplane over the Domiguez
-  Air Field. The aircraft has a wooden structure, covered wings and tail, and is climbing to the right. Below is a flat dirt
-  runway, with crowds and early vehicles gathered in the distance. Author unknown, source from Southern California Historical
-  Society collection, open via Wikimedia Commons, public domain. The 1912 air show was a popular showcase for the emerging
-  sport: Domiguez Air Field was an important site for early aviation activity in California, and such photographs serve as
-  bo'
-why_here_zh: 《Biplane at Dominguez Field 1912 CHS-11717》（作者不详（源站未著录），1912）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Biplane at Dominguez Field 1912 CHS-11717 (作者不详（源站未著录）, 1912) adds a 纪实照片 sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: 佚名的Biplane at Dominguez Field 1912 CHS-11717（1912）以纪实照片呈现街巷题材，属于跨地域的人间一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: 'Biplane at Dominguez Field 1912 CHS-11717 (an unknown maker, 1912) is executed in documentary photograph
+  and belongs to the streets theme of transregional. There is much to compare: the placing of the subject, the handling of
+  empty space and the texture of the material.'
+why_here_zh: 跨地域序列收下Biplane at Dominguez Field 1912 CHS-11717（佚名，1912），看的是它以纪实照片处理街巷题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: 'Biplane at Dominguez Field 1912 CHS-11717 (an unknown maker, 1912) joins the transregional sequence because
+  it pairs documentary photograph with the streets theme: it can be read against entries from other periods and other regions
+  alike.'
 story_routes:
 - baroque-global
 technique_tags:
@@ -109,14 +107,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1912, for comparison with related works across periods.
+purpose_en: Biplane at Dominguez Field 1912 CHS-11717 (an unknown maker, 1912) joins the transregional sequence as a documentary
+  photograph point of reference on the streets theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1912，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 跨地域序列又多了一件纪实照片：Biplane at Dominguez Field 1912 CHS-11717（佚名，1912），可与街巷题材的其他作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Biplane at Dominguez Field 1912 CHS-11](https://photo20c.chenhua.net/photos/1910s/auto-1fc8ca2d-8bdc29ec.jpg)

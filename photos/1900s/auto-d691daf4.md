@@ -84,18 +84,14 @@ note: '一张 1900 年的纪实照片：霍皮族（Hopi）陶艺家 Nampeyo 坐
   看这张照片先数陶器的数量与纹样——每件作品的图案都是霍皮传统的延续；再看人物的坐姿与手：手艺人的形象与作品一起完成了这张照片的叙事。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Nampeyo, Hopi pottery maker, seated, with examples of her work, 1900 - NARA - 52》，作者或署名为Henry
-  Peabody，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo from 1900: Hopi potter Nampeyo sits with her work displayed beside her. Record signed
-  Henry Peabody, source Wikimedia Commons, public domain, held in the U.S. National Archives (No. 520084).
-
-  The source station description directly gives the composition of the picture: Nampeyo is sitting upright, with her pottery
-  in front of or beside her. In the Hopi reservation at the turn of the century, pottery was a craft passed down from generation
-  to generation by Hopi women: from collecting soil, kneading clay, glazing to firing, everything was done according to the
-  methods of their'
-why_here_zh: 《Nampeyo, Hopi pottery maker, seated, with examples》（Henry Peabody，1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Nampeyo, Hopi pottery maker, seated, with examples of her work, 1900 - (Henry Peabody, 1900) adds a 纪实照片 sample
-  to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: 跨地域的风景题材作品Nampeyo, Hopi pottery maker, seated, with examples of her work, 1900 - NARA - 520084（Henry Peabody，1900）以纪实照片完成。读这张图时不妨留意主体的安排、背景的衬托，以及纪实照片特有的质感与痕迹。
+description_en: A documentary photograph work from a transregional context, Nampeyo, Hopi pottery maker, seated, with examples
+  of her work, 1900 - NARA - 520084 (Henry Peabody, 1900) presents the landscape theme under the cosmos. Find where the eye
+  settles first, then see how the documentary photograph surface changes the pace of looking.
+why_here_zh: 跨地域序列收下Nampeyo, Hopi pottery maker, seated, with examples of her work, 1900 - NARA - 520084（Henry Peabody，1900），看的是它以纪实照片处理风景题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: 'Nampeyo, Hopi pottery maker, seated, with examples of her work, 1900 - NARA - 520084 (Henry Peabody, 1900) joins
+  the transregional sequence because it pairs documentary photograph with the landscape theme: it can be read against entries
+  from other periods and other regions alike.'
 story_routes:
 - body-fashion-gaze
 technique_tags:
@@ -117,14 +113,18 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: 'A documentary photograph entry for the transregional sequence: Nampeyo, Hopi pottery maker, seated, with examples
+  of her work, 1900 - NARA - 520084 (Henry Peabody, 1900), set beside works of the same region and period.'
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看跨地域纪实照片在这一时期的样子，可以把Nampeyo, Hopi pottery maker, seated, with examples of her work, 1900 - NARA - 520084（Henry
+  Peabody，1900）与同序列作品对照着读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Nampeyo, Hopi pottery maker, seated, w](https://photo20c.chenhua.net/photos/1900s/auto-d691daf4-d4852305.jpg)

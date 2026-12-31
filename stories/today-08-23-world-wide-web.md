@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:United_States_Antarctic_Program_website_from_2018_02_22.png
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Blue_iPod_Nano.jpg
 chapters:
 - title: 缘起
   text: 最初且至今仍非常常见的文件类型是以超文本置标语言（HTML）格式化的网页。这种标记语言支持纯文字、图像、影片与音频内容，以及实现复杂用户交互的脚本。HTML语言也支持超链接，可立即访问其他网络资源，用户透过点击超链接在多个网站之间切换浏览。网络应用程序则是具备应用软件功能的网页。万维网上的信息是使用HTTP在互联网上传输。具有共同主题且通常具有共同域名的多个网络资源构成了一个网站。单一网页服务器可以提供多个网站，而某些网站可能由多个服务器提供。网站内容由无数的公司、组织、政府机构和个人用户提供，并包含大量的教育、娱乐、商业与政府信息。
@@ -39,9 +41,10 @@ chapters:
     caption: 万维网 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 77
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 万维网（英语：World Wide Web）亦作WWW、Web、全球广域网，是一个公共的互连信息系统，使内容得以透过互联网共享。其根据超文本传输协议（HTTP）的特定规则，提供对文件及其他网络资源的访问。 万维网是由英国计算机科学家蒂姆·伯纳斯-李于1989年在欧洲核子研究组织（CERN）任职时发明，并于1993年对公众开放。它被构想为一个“通用链接信息系统”。文件和其他媒体内容透过网页服务器提供给网络，并可由网页浏览器等程序进行访问。万维网上的服务器与资源是透过称为统一资源定位符（URL）的字符串来识别与定位。

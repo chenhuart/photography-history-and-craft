@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:AS07-3-1545.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Apollo_7_and_8_Crew_in_the_White_House._-_GPN-2000-001686.jpg
 chapters:
 - title: 缘起
   text: 1968年10月11日，阿波罗七号在佛罗里达州卡纳维拉尔角空军基地发射升空，11天后溅落太平洋。任务期间服务与指令舱经过大量测试，还首次从美国航天器上发送电视直播信号。机组与地面控制人员颇有摩擦，所幸技术任务全面成功，给予航空航天局充分信心在两个月后把阿波罗八号送入月球轨道。三名宇航员与地面人员的冲突一定程度上导致他们此后再也没有重返太空，其中施艾拉在上天前就宣布要在完成任务后退役。阿波罗七号完成阿波罗一号在近地轨道测试服务与指令舱的任务，为航空航天局将人类送上月球迈出坚实的一步。
@@ -43,9 +45,10 @@ chapters:
     caption: 阿波罗7号 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 83
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 阿波罗七号（英语：Apollo 7）是美国国家航空航天局1968年10月执行的首次阿波罗计划载人任务，也是1967年1月阿波罗一号发生火灾导致三名宇航员丧生后首次恢复载人太空飞行。阿波罗七号乘组包括指令长瓦尔特·施艾拉、指令舱驾驶员唐·埃斯利和登月舱驾驶员瓦尔特·康尼翰（虽然此次任务没有登月舱）。 三名宇航员本是第二次阿波罗载人任务乘组，当时是阿波罗一号替补乘组。火灾过后，载人飞行暂停等待事故调查及航天器与安全规章改进，无人任务继续。为防事故重现，三人花费大量时间监控此次任务的阿波罗服务与指令舱建造。阿波罗一号事故过后的21个月里，他们大部分时间继续训练。

@@ -80,18 +80,14 @@ note: '一张 1940 年 8 月 18 日的纪实照片：芬兰总理里斯托·吕�
   看这张照片先看播音室：吕蒂面前的麦克风、工作室的设备——一场国家讲话，由一间播音室完成——总理的声音通过电波，成为国民的共同记忆——播音室即国家的声音装置——麦克风前的讲话，就是战时政府的发声——声音即政策，播音室即讲台。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Prime Minister Risto Ryti speaking on the radio 18.8.1940.》，作者或署名为Yle Arkisto - Yle
-  Archives，年代著录为1940。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo from August 18, 1940: Finnish Prime Minister Risto Ryti delivers a radio address in a
-  radio studio. Recording from the archives of the Finnish Broadcasting Corporation (Yle), image available via Wikimedia Commons,
-  public domain.
-
-  In August 1940, Finland was in a period of reconstruction after the end of the Winter War: after the signing of the Moscow
-  Peace Treaty in March, the country faced territorial cessions and a diplomatic shift. The Prime Minister''s radio speech
-  was a key moment to explain the policy to the people. Luti had previously led the Winter War with the stance'
-why_here_zh: 《Prime Minister Risto Ryti speaking on the radio 18》（Yle Arkisto - Yle Archives，1940）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Prime Minister Risto Ryti speaking on the radio 18.8.1940. (Yle Arkisto - Yle Archives, 1940) adds a 纪实照片 sample
-  to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: Prime Minister Risto Ryti speaking on the radio 18.8.1940.（Yle Arkisto - Yle Archives，1940）收在人间主题之下，跨地域，纪实照片，街巷题材。它可与同地区及跨年代的街巷题材作品对照，看同一种题材怎样被不同的纪实照片处理。
+description_en: A documentary photograph work from a transregional context, Prime Minister Risto Ryti speaking on the radio
+  18.8.1940. (Yle Arkisto - Yle Archives, 1940) presents the streets theme under the human world. Find where the eye settles
+  first, then see how the documentary photograph surface changes the pace of looking.
+why_here_zh: 在跨地域序列中，Prime Minister Risto Ryti speaking on the radio 18.8.1940.（Yle Arkisto - Yle Archives，1940）被当作纪实照片与街巷题材的样本使用；同地区与跨地域条目都可与它对照，摄影传统在不同年代的变化由此显形。
+why_here_en: In the transregional sequence, Prime Minister Risto Ryti speaking on the radio 18.8.1940. (Yle Arkisto - Yle
+  Archives, 1940) serves as an example of documentary photograph and streets imagery; set against works from the same region
+  and elsewhere, it shows how photography conventions carried on and changed over time.
 story_routes:
 - africa-latinamerica-oceania
 technique_tags:
@@ -113,14 +109,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1940, for comparison with related works across periods.
+purpose_en: Prime Minister Risto Ryti speaking on the radio 18.8.1940. (Yle Arkisto - Yle Archives, 1940) enters the transregional
+  sequence as a documentary photograph specimen for comparison across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1940，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Prime Minister Risto Ryti speaking on the radio 18.8.1940.——跨地域序列中的纪实照片条目（1940），供与同地区及跨区域的街巷题材作品对读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Prime Minister Risto Ryti speaking on the radio 18.8.1940.](https://photo20c.chenhua.net/photos/1940s/auto-ba48dfb4-b09a40e5.jpg)

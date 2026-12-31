@@ -82,17 +82,12 @@ note: '一帧 1972 年 12 月的航天影像：著名的「蓝色弹珠」——
   补充：画面中蓝色球体居于中央，南极白色弧边在下，非洲轮廓清晰；帧编号 AS17-148-22727，出自 NASA 档案。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《The Blue Marble 4463x4163》，作者或署名为NASA，年代著录为1972。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A space image from December 1972: the famous "blue marble" - a panoramic view of the Earth taken by the Apollo
-  17 crew on its way to the moon on December 7, 1972, about 29,400 kilometers from the earth. The picture covers Africa, Antarctica
-  and the Arabian Peninsula. No. AS17-148-22727, NASA work, public domain.
-
-  This is the earth taken during the last manned mission to the moon: the spacecraft was heading towards the moon, and photography
-  became a convenient record. In the decades since, no mission has been able to capture the entire Earth from this distance,
-  making this image the swansong of'
-why_here_zh: 《The Blue Marble 4463x4163》（NASA，1972）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The Blue Marble 4463x4163 (NASA, 1972) adds a 航天影像 sample to the 太空 sequence for comparison across periods, media
-  and visual conventions.
+description_zh: The Blue Marble 4463x4163由NASA作于1972，太空，航天影像，街巷题材。它被放进人间主题与太空序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: The Blue Marble 4463x4163 (NASA, 1972) — spaceflight image from space, streets theme, listed under the human
+  world. Composition, light and material can all serve as entry points for comparison with other works in the sequence.
+why_here_zh: The Blue Marble 4463x4163归入太空序列，着眼点在航天影像与街巷两个面向：1972的这件作品可与同序列跨时段条目对照，也让太空摄影的脉络多一个坐标。
+why_here_en: 'Adding The Blue Marble 4463x4163 (NASA, 1972) to the space sequence has to do with spaceflight image and streets:
+  it gives this thread one more comparable work and gives transregional comparison a foothold.'
 story_routes:
 - renaissance-world
 technique_tags:
@@ -114,14 +109,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1972, for comparison with related works across periods.
+purpose_en: The Blue Marble 4463x4163 (NASA, 1972) enters the space sequence as a spaceflight image specimen for comparison
+  across periods.
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1972，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 作为太空的航天影像例证，The Blue Marble 4463x4163（1972）可与本序列人间主题下的作品并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![The Blue Marble 4463x4163](https://photo20c.chenhua.net/photos/1970s/auto-2c18eb8a-66d024a9.jpg)

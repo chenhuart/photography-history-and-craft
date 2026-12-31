@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Apollo_1_fire.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Apollo_1%27s_Command_Module_-_GPN-2003-00057.jpg
 chapters:
 - title: 缘起
   text: 维吉尔·格里森（Gus Grissom，曾执行水星-红石4号、双子星座3号以及阿波罗1号任务），指挥官 爱德华·怀特（Edward White，曾执行双子星座4号以及阿波罗1号任务），高级驾驶员 罗杰·查菲（Roger B. Chaffee，曾执行阿波罗1号任务），驾驶员
@@ -26,7 +28,7 @@ chapters:
 - title: 现场
   text: AS-204原计划为第一批阿波罗太空船（Block I Apollo）的第一次环绕地球轨道的载人飞行任务，由土星1B号运载火箭发射。由于早已错过1966年尾季发射的机会，于是改为1967年首季发射。此飞行任务的目的为测试“发射操作、地面追踪及控制设施，及阿波罗-土星的表现”。任务原计划长达2星期。1967年1月27日当天并非计划发射，而是进行模拟发射，测试阿波罗太空船能否在不连接任何电线的情况下，单凭其内部供电来维持正常运作（Plugs-out
     Test）。如果太空船通过此测试及其后的测试，则代表太空船已为1967年2月21日的飞行准备就绪。 如果阿波罗1号任务成功，将会有2次阿波罗任务紧接在后，分别计划于1967年夏季及秋末。其中第一次为由土星1B号运载火箭发射的第二批阿波罗指挥/服务舱（Block
-    II Apollo Command/Service Module）以及由另外一枚土星1B发射的无人登月舱，之后两者在近地轨道进行对接。另外一次为由土星5号运载火箭同时发射指挥/服务舱及登月舱至地球高轨道。但次两项任务均在阿波罗1号失火后取消，计划稍作更改后，由阿波罗7号、阿波罗8号及阿波罗9号完成。
+    II Apollo Command/Service Module）以及由另外一枚土星1B发射的无人登月舱，之后两者在近地轨道进行对接。另外一次为由土星5号运载火箭同时发射指挥/服务舱及登月舱至地球高轨道。但次两项任务均在阿波罗1号失火后取消，计划稍作更改后，由阿波罗7号、阿波罗8号及阿波罗9号完成。1967年1月27日，阿波罗1号的三名宇航员维吉尔·格里森、爱德华·怀特和罗杰·查菲在肯尼迪角进行地面测试时，舱内起火，三人遇难。调查认为，舱内的纯氧环境与电气线路缺陷使火势迅速蔓延。事故后，阿波罗飞船的舱门与材料设计被重新修改。三人被追授国会太空荣誉勋章。
   items:
   - id: today-01-27-img3
     caption: 阿波罗1号 · 影像 3
@@ -43,9 +45,10 @@ chapters:
     caption: 阿波罗1号 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 76
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 阿波罗1号（Apollo 1），是追溯给阿波罗-土星204（AS-204）的正式名称，是美国阿波罗计划的第一个载人任务。 1967年1月27日，位于美国佛罗里达州卡纳维拉尔角34号发射台的土星1B号运载火箭顶部的阿波罗指令舱突然发生大火，使三名宇航员：指令长维吉尔·格里森、高级驾驶员爱德华·怀特及驾驶员罗杰·查菲在17秒内丧生。

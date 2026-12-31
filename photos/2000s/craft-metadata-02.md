@@ -67,15 +67,14 @@ note: '一张 2008 年 12 月 1 日（依据 Exif 数据）由 Edward Xuereb 拍
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: ac0e02ea01913301f24dcb51481528277617ae6a28dec6b79417f22ff23dd4b4
-description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《TFT 屏幕特写》，作者或署名为Edward Xuereb，年代著录为1 December 2008, 17:14:25 (according to 。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A close-up photo of a TFT screen taken by Edward Xuereb on December 1, 2008 (according to Exif data): Record
-  source Wikimedia Commons, Public Domain. The picture shows a close-up of the pixels of the LCD TFT screen - the pixel matrix
-  is ​​revealed at a close distance; metadata lives in the file header, and the screen is the first place to read it: shooting
-  parameters, time, location, and copyright information are all in the file header; without metadata, the time and place of
-  the photo are all guesswork, and the "identity" of a photo depends entirely on this layer of invisible files. File rena'
-why_here_zh: 《TFT 屏幕特写》（Edward Xuereb，1 December 2008, 17:14:25 (according to Exif data)）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: LCD TFT Screen Closeup.jpg (Edward Xuereb, 1 December 2008, 17:14:25 (according to Exif data)) adds a 彩色照片 sample
-  to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: Edward Xuereb的LCD TFT Screen Closeup.jpg（1 December 2008, 17:14:25 (according to Exif data)）以彩色照片呈现技艺题材，属于跨地域的技艺一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: The transregional work LCD TFT Screen Closeup.jpg (Edward Xuereb, 1 December 2008, 17:14:25 (according to
+  Exif data)) is made in colour photograph. Note the arrangement of the subject, the setting behind it, and the grain and
+  marks particular to the colour photograph.
+why_here_zh: LCD TFT Screen Closeup.jpg归入跨地域序列，着眼点在彩色照片与技艺两个面向：1 December 2008, 17:14:25 (according to Exif data)的这件作品可与同序列跨时段条目对照，也让跨地域摄影的脉络多一个坐标。
+why_here_en: In the transregional sequence, LCD TFT Screen Closeup.jpg (Edward Xuereb, 1 December 2008, 17:14:25 (according
+  to Exif data)) serves as an example of colour photograph and 技艺 imagery; set against works from the same region and elsewhere,
+  it shows how photography conventions carried on and changed over time.
 story_routes:
 - faces
 technique_tags:
@@ -97,8 +96,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 1 December 2008, 17:14:25 (according to Exif data), for comparison
-  with related works across periods.
+purpose_en: Adds Edward Xuereb's LCD TFT Screen Closeup.jpg (1 December 2008, 17:14:25 (according to Exif data)) to the transregional
+  sequence as a further colour photograph sample to read alongside related works.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -109,10 +108,12 @@ image_bytes: 200101
 image_original_sha256: a026b6fc5ccd019ab7bf1c49f882bd37a81a42a32125e40f8bc35f9fb49f0453
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为1 December 2008, 17:14:25 (according to Exif data)，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 作为跨地域的彩色照片例证，LCD TFT Screen Closeup.jpg（1 December 2008, 17:14:25 (according to Exif data)）可与本序列技艺主题下的作品并读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

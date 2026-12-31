@@ -69,15 +69,16 @@ note: '一张 2008 年 11 月 23 日由 David from Colorado Springs 拍摄的红
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 68806218c6ae4fe3f89a4b8fe48da35b143555aef3dc2018d0c10adf5b4f8015
-description_zh: 本页是一件收录于北美图像序列的彩色照片文献《红外 HDR 原片示例》，作者或署名为David from Colorado Springs, United Stat，年代著录为2008-11-23 03:21。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An example of an infrared HDR composite taken on November 23, 2008 by David from Colorado Springs: Recorded
-  via Wikimedia Commons, licensed under CC BY 2.0. The picture shows how the dark and bright information in the bracketed
-  exposure sequence except the middle exposure frame is retained in the final film - the same scene is continuously shot under-exposed,
-  normal, and over-exposed for several frames, and later synthesized into a "full motion" image; the infrared band enhances
-  the reflection of vegetation and darkens the sky, and HDR brings back the visible details at both ends, squeezing ou'
-why_here_zh: 《红外 HDR 原片示例》（David from Colorado Springs,，2008-11-23 03:21）为北美序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Infrared High Dynamic Range (IR HDR) (3052003172).jpg (David from Colorado Springs, United, 2008-11-23 03:21)
-  adds a 彩色照片 sample to the 北美 sequence for comparison across periods, media and visual conventions.
+description_zh: 北美的风景题材作品Infrared High Dynamic Range (IR HDR) (3052003172).jpg（David from Colorado Springs, United States，2008-11-23
+  03:21）以彩色照片完成。读这张图时不妨留意主体的安排、背景的衬托，以及彩色照片特有的质感与痕迹。
+description_en: Infrared High Dynamic Range (IR HDR) (3052003172).jpg (David from Colorado Springs, United States, 2008-11-23
+  03:21) comes from North America and is made in colour photograph. It belongs to the landscape theme under craft; read with
+  other entries for differences in composition, light and material.
+why_here_zh: 在北美序列里，Infrared High Dynamic Range (IR HDR) (3052003172).jpg（David from Colorado Springs, United States，2008-11-23
+  03:21）是彩色照片与风景题材的一件样本；与同地区及跨地域的作品对读，可看出北美摄影在年代与媒介上的延续。
+why_here_en: In the North America sequence, Infrared High Dynamic Range (IR HDR) (3052003172).jpg (David from Colorado Springs,
+  United States, 2008-11-23 03:21) serves as an example of colour photograph and landscape imagery; set against works from
+  the same region and elsewhere, it shows how photography conventions carried on and changed over time.
 story_routes:
 - garden-still-life-seasons
 technique_tags:
@@ -99,7 +100,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 北美 sequence, dated 2008-11-23 03:21, for comparison with related works across periods.
+purpose_en: Infrared High Dynamic Range (IR HDR) (3052003172).jpg (David from Colorado Springs, United States, 2008-11-23
+  03:21) joins the North America sequence as a colour photograph point of reference on the landscape theme.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -110,10 +112,12 @@ image_bytes: 202618
 image_original_sha256: ae71f651b7eca12df109706464a86cac1067e9790c866478a7e130b6a90914f7
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件彩色照片样本，年代著录为2008-11-23 03:21，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Infrared High Dynamic Range (IR HDR) (3052003172).jpg（David from Colorado Springs, United States，2008-11-23 03:21）补入北美序列，用来观察彩色照片在同一地区不同年代的变化。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

@@ -78,17 +78,14 @@ note: '一张 1912 年 4 月 10 日的纪实照片：南安普敦的泰坦尼克
   来源为维基共享资源，公有领域。看这张照片先注意船体线条与烟囱比例：泰坦尼克号的三脚桅与四烟囱是白星顶级邮轮的标志——照片里的每一处结构都是那个时代船舶工程自信的显影；注意船体的吃水线，那是乘客与船员都看不见的 technical 细节。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《RMS Titanic in Southampton》，作者或署名为作者不详（源站未著录），年代著录为1912。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo from 10 April 1912: Titanic at Southampton. The record is not attributed to the author,
-  and is recorded from the image archive of the Dutch cruise history website Liners.dk. It is open to the public domain through
-  Wikimedia Commons.
-
-  The Titanic left Southampton on its maiden voyage on April 10, 1912; the ship was famous in the history of shipping for
-  its "unsinkable" propaganda, and its sinking became a watershed in modern maritime safety reforms. This batch of port photos
-  has been compiled and collected by the cruise history website, making the ship images enter a special'
-why_here_zh: 《RMS Titanic in Southampton》（作者不详（源站未著录），1912）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: RMS Titanic in Southampton (作者不详（源站未著录）, 1912) adds a 纪实照片 sample to the 欧洲 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: RMS Titanic in Southampton（佚名，1912）是欧洲的一件纪实照片作品，题材属灾变，归在世事主题之下。看的时候可留意它怎样安排画面主体、如何处理纪实照片的表面与层次；题名、作者与年代均依来源页著录。
+description_en: 'RMS Titanic in Southampton (an unknown maker, 1912) is executed in documentary photograph and belongs to
+  the disasters theme of Europe. There is much to compare: the placing of the subject, the handling of empty space and the
+  texture of the material.'
+why_here_zh: 在欧洲序列里，RMS Titanic in Southampton（佚名，1912）是纪实照片与灾变题材的一件样本；与同地区及跨地域的作品对读，可看出欧洲摄影在年代与媒介上的延续。
+why_here_en: In the Europe sequence, RMS Titanic in Southampton (an unknown maker, 1912) is used as a documentary photograph
+  sample of the disasters theme; entries from the same region and from elsewhere can be set against it, making shifts in photography
+  tradition visible.
 story_routes:
 - gold-screen-decoration
 technique_tags:
@@ -110,14 +107,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1912, for comparison with related works across periods.
+purpose_en: Within the Europe sequence, RMS Titanic in Southampton (an unknown maker, 1912) provides a documentary photograph
+  point of comparison on the disasters theme.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1912，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 欧洲序列又多了一件纪实照片：RMS Titanic in Southampton（佚名，1912），可与灾变题材的其他作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![RMS Titanic in Southampton](https://photo20c.chenhua.net/photos/1910s/auto-d903defc-9c9d558b.png)

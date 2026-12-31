@@ -83,17 +83,14 @@ note: '一张 1909 年 1 月的纪实照片：佐治亚州一家棉纺厂里的�
   看这张照片先量孩子与机器的比例——童工问题的全部论点都在这个比例里；再找纱锭与线轴：纺纱厂的声音与灰尘被照片留成了静止的证据。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《A little spinner in a Georgia Cotton Mill. - NARA - 523157》，作者或署名为Lewis Hine，年代著录为1909。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo from January 1909 of a little spinner at a cotton mill in Georgia. Record signed by Lewis
-  Hine, source Wikimedia Commons, public domain, held in the U.S. National Archives (No. 523157).
-
-  Hine was a photographic witness of the child labor movement: between 1908 and 1912, he visited Southern cotton mills for
-  the National Committee on Child Labor, documenting with his camera children working among the machines. The "little" in
-  the title of this photo, taken in January 1909, is the central fact behind Hein''s lens: a child''s hands working on a cotton
-  mill machine, and the proport'
-why_here_zh: 《A little spinner in a Georgia Cotton Mill. - NARA 》（Lewis Hine，1909）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: A little spinner in a Georgia Cotton Mill. - NARA - 523157 (Lewis Hine, 1909) adds a 纪实照片 sample to the 跨地域 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: 跨地域的劳作题材作品A little spinner in a Georgia Cotton Mill. - NARA - 523157（Lewis Hine，1909）以纪实照片完成。读这张图时不妨留意主体的安排、背景的衬托，以及纪实照片特有的质感与痕迹。
+description_en: Under the human world comes the documentary photograph work A little spinner in a Georgia Cotton Mill. - NARA
+  - 523157 (Lewis Hine, 1909) from a transregional context, on the labour theme. Watch how the eye is led, how light and dark
+  are spread, and how the surface of the material reads.
+why_here_zh: 把A little spinner in a Georgia Cotton Mill. - NARA - 523157（Lewis Hine，1909）放进跨地域序列，既补纪实照片样本，也给劳作题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: A little spinner in a Georgia Cotton Mill. - NARA - 523157 (Lewis Hine, 1909) is in the transregional sequence
+  because it turns the labour theme into a documentary photograph image; read with other entries, differences of period and
+  medium come to the fore.
 story_routes:
 - material
 technique_tags:
@@ -115,14 +112,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1909, for comparison with related works across periods.
+purpose_en: A little spinner in a Georgia Cotton Mill. - NARA - 523157 (Lewis Hine, 1909) fills a documentary photograph place
+  in the transregional sequence, allowing comparison of composition and materials.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1909，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 在跨地域劳作线索里加入A little spinner in a Georgia Cotton Mill. - NARA - 523157（Lewis Hine，1909），作为纪实照片的一例与同序列作品互证。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![A little spinner in a Georgia Cotton M](https://photo20c.chenhua.net/photos/1900s/auto-dd3553cd-1e3a6080.jpg)

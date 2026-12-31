@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Kee_Vos_met_zoon_Jan-cropped.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Felix_Rey_portrait_%26_sketch.jpg
 chapters:
 - title: 缘起
   text: 梵高一生中的核心人物是弟弟特奥，特奥从不间断、无私的提供梵高经济资助，二人亦终生保持书信来往。有种说法是梵高生前出售的画作《红色葡萄园》也是由他的弟弟拜托友人购得。 文森特·梵高于1853年3月30日出生于荷兰南部北布拉班特省、位置靠近布雷达的村庄津德尔特，当地人多为天主教信徒。他是安娜·科尔内利娅·卡本图斯（Anna
@@ -44,9 +46,10 @@ chapters:
     caption: 文森特·梵高 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 83
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 文森特·威廉·梵高（荷兰语：Vincent Willem van Gogh，1853年3月30日—1890年7月29日），荷兰后印象派画家。他是表现主义的先驱，对二十世纪艺术特别是野兽派与德国表现主义产生了深刻的影响。梵高的作品，如《星夜》、《向日葵》、《有乌鸦的麦田》等，早已跻身世界名作行列。在2004年票选最伟大的荷兰人当中，梵高排名第十，次于第九伟大的17世纪画家伦勃朗。 1861年梵高开始接受教育，在学习法语、德语及英语等语言时表现不错，但在1868年3月中断学业，1869年7月到国际艺术品交易商公司见习。经历了短暂的工作生涯后，他成为传教士，向贫困的采矿工人传教。虽然梵高的画家生涯直到27岁左右才开始，但到他离世的十年间，总共创作了约2100幅画作，其中包括约870幅油画。梵高早期只以灰暗色系进行创作，直到他在巴黎遇见了印象派与新印象派。梵高融入了他们的鲜艳色彩与画风，创造了他独特的个人画风，尤其在梵高待在法国阿尔勒的那段时间，发展已臻成熟。他最著名的作品多半创作于生命的最后两年中。在此期间，因为作品乏人问津，他深陷于精神疾病和贫困中，最终在37岁时自杀身亡。

@@ -75,18 +75,14 @@ note: '一张约 1857 年的照片，源站题名「Kirwuttee, A Temple, India�
   看这张照片先看寺庙的塔门与雕刻层次：印度寺庙被 19 世纪的镜头拍成「异教建筑奇观」，这张照片既是记录，也是观看方式的产物——看时不妨多想一层「谁在拍、拍给谁」——一张照片里的观看，从来不只是观看。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Kirwuttee, A Temple, India》，作者或署名为William Henry Pigou，年代著录为c. 1857。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo from about 1857, titled "Kirwuttee, A Temple, India" - Kirwuttee Temple in India. Recorded signed
-  as William Henry Pigou (British, 1818–1858), now in the collection of the Cleveland Museum of Art (no. 2019.54), open to
-  CC0.
-
-  In the 1850s, photographers in British India were mostly garrison officers and East India Company employees, and cameras
-  were one of their "travel equipment": Indian temples became the most popular subjects due to their complex architecture
-  and dense decorations. Pigou died young (died in 1858), so this photo may be one of his surviving works; "Kirwuttee" is
-  the spe'
-why_here_zh: 《Kirwuttee, A Temple, India》（William Henry Pigou，c. 1857）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Kirwuttee, A Temple, India (William Henry Pigou, c. 1857) adds a 纪实照片 sample to the 南亚 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: 作为南亚的一件纪实照片，Kirwuttee, A Temple, India（William Henry Pigou，c. 1857）把街巷题材放在人间主题里呈现。看画面时可先找到视线落点，再看纪实照片的材质怎样改变观看的节奏。
+description_en: Kirwuttee, A Temple, India (William Henry Pigou, c. 1857) is a documentary photograph work from South Asia,
+  belonging to the streets theme under the human world. Look first at how the subject is arranged and how the surface of the
+  documentary photograph is handled; title, maker and date follow the source record.
+why_here_zh: Kirwuttee, A Temple, India（William Henry Pigou，c. 1857）之所以在南亚序列里，是因为它把街巷题材做成了纪实照片的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: William Henry Pigou's Kirwuttee, A Temple, India (c. 1857) appears in the South Asia sequence for the texture
+  of its documentary photograph and its handling of the streets theme; placed with works from other periods, lines of continuity
+  and break become clearer.
 story_routes:
 - baroque-global
 technique_tags:
@@ -108,14 +104,17 @@ related:
 - aic-darjeeling-india-1860
 - cma-bullock-cart-delhi-1863
 - cma-shimla-and-the-taj-mahal-1860
-purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated c. 1857, for comparison with related works across periods.
+purpose_en: Brings Kirwuttee, A Temple, India (William Henry Pigou, c. 1857) into the South Asia sequence as a documentary
+  photograph reference point for the streets theme.
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为c. 1857，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Kirwuttee, A Temple, India（William Henry Pigou，c. 1857）在南亚序列中占一个纪实照片的位置，便于比较同题材作品的构图与材料。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Kirwuttee, A Temple, India](https://photo19c.chenhua.net/photos/1850s/cle-0b3c133d-4a7d35cf.jpg)

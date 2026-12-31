@@ -73,17 +73,14 @@ note: '一张 2016 年 3 月 28 日清晨拍摄的银河照片：ESO 天文台�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 0b3dfca0f380d1dbf32b4b65030ab36aa45ab96a49eac48a4cb504adba1553cf
-description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《ESO 银河之下》，作者或署名为ESO/Luis Calçada/Herbert Zodet，年代著录为2016-03-28 06:00:00。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo of the Milky Way taken in the early morning of March 28, 2016: Photographed by ESO Observatory, signed
-  ESO/Luis Calçada/Herbert Zodet, licensed under CC BY 4.0; the title of the source site is "Under the Milky Way".
-
-  The original note reads "long exposure under the protection of dark sky": the Milky Way rises from the horizon, and the
-  long exposure records the star points and airglow together. The ESO Observatory is located on the arid plateau of northern
-  Chile, with extremely low light pollution. It is a holy place for stargazing and astronomy in the southern hemisphere. The
-  value of t'
-why_here_zh: 《ESO 银河之下》（ESO/Luis Calçada/Herbert Zod，2016-03-28 06:00:00）为欧洲序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Beneath the Milky Way.jpg (ESO/Luis Calçada/Herbert Zodet, 2016-03-28 06:00:00) adds a 彩色照片 sample to the 欧洲
-  sequence for comparison across periods, media and visual conventions.
+description_zh: Beneath the Milky Way.jpg（ESO/Luis Calçada/Herbert Zodet，2016-03-28 06:00:00）以彩色照片完成，属于欧洲的天地题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: ESO/Luis Calçada/Herbert Zodet's Beneath the Milky Way.jpg (2016-03-28 06:00:00) renders the cosmos theme
+  in colour photograph, within the craft line of Europe. Note how the view is framed, what is kept and what is left out, and
+  the marks the material leaves.
+why_here_zh: Beneath the Milky Way.jpg（ESO/Luis Calçada/Herbert Zodet，2016-03-28 06:00:00）进入欧洲序列，补的是彩色照片与天地题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: Beneath the Milky Way.jpg was chosen to give the Europe sequence a colour photograph work on the cosmos theme
+  (ESO/Luis Calçada/Herbert Zodet, 2016-03-28 06:00:00); it reads well against entries from the same region and from other
+  periods.
 story_routes:
 - continuous-narrative
 technique_tags:
@@ -105,7 +102,8 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated 2016-03-28 06:00:00, for comparison with related works across periods.
+purpose_en: Adds Beneath the Milky Way.jpg (ESO/Luis Calçada/Herbert Zodet, 2016-03-28 06:00:00) to the Europe sequence as
+  a colour photograph sample for comparison across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -116,10 +114,12 @@ image_bytes: 363489
 image_original_sha256: c5c0260b48963501f3786436d8bd8d8e83375c9d1c69996658347b53ada6f2f8
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件彩色照片样本，年代著录为2016-03-28 06:00:00，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Beneath the Milky Way.jpg（ESO/Luis Calçada/Herbert Zodet，2016-03-28 06:00:00）放进欧洲摄影的天地线索，与同序列的彩色照片作品互相参看。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

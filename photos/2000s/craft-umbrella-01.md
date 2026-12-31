@@ -68,16 +68,12 @@ note: '一张 2008 年 10 月 15 日由 Aunt Owwee 拍摄的影室布光设置�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: c4ce34295f0096ddbabe578e78da51fafa0d9f2de76f73f656ead3697de02d42
-description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《伞灯影室设置》，作者或署名为Aunt Owwee，年代著录为2008-10-15。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo of a studio lighting setup taken by Aunt Owwee on October 15, 2008: Record source Wikimedia Commons,
-  licensed under CC BY 2.0. The picture shows a real shot of the studio lighting setup: the main light is directed at the
-  subject through a dark umbrella at 45°, a softbox is used as the fill light, and a contour light is added - an umbrella
-  is a typical example of a light control modifier; a dark umbrella (the umbrella surface is black or dark reflective cloth)
-  is cheaper than a softbox and softer than a naked light. It is a cost-effective choice for outdoor studios. The portability
-  of u'
-why_here_zh: 《伞灯影室设置》（Aunt Owwee，2008-10-15）为欧洲序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Photographic studio setup.jpg (Aunt Owwee, 2008-10-15) adds a 彩色照片 sample to the 欧洲 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: 欧洲的技艺题材作品Photographic studio setup.jpg（Aunt Owwee，2008-10-15）以彩色照片完成。读这张图时不妨留意主体的安排、背景的衬托，以及彩色照片特有的质感与痕迹。
+description_en: The Europe work Photographic studio setup.jpg (Aunt Owwee, 2008-10-15) is made in colour photograph. Note
+  the arrangement of the subject, the setting behind it, and the grain and marks particular to the colour photograph.
+why_here_zh: 在欧洲的技艺题材条目之间，Photographic studio setup.jpg（Aunt Owwee，2008-10-15）以彩色照片的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: Photographic studio setup.jpg (Aunt Owwee, 2008-10-15) is in the Europe sequence because it turns the 技艺 theme
+  into a colour photograph image; read with other entries, differences of period and medium come to the fore.
 story_routes:
 - fresco-mosaic-manuscript
 technique_tags:
@@ -99,7 +95,8 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated 2008-10-15, for comparison with related works across periods.
+purpose_en: Photographic studio setup.jpg (Aunt Owwee, 2008-10-15) fills a colour photograph place in the Europe sequence,
+  allowing comparison of composition and materials.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -110,10 +107,12 @@ image_bytes: 139822
 image_original_sha256: cc42db34c24cc2fb86e1da8659a5aac546a71ba7aa73860f5df0604d3fab6c73
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件彩色照片样本，年代著录为2008-10-15，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Photographic studio setup.jpg为欧洲序列的彩色照片注脚：Aunt Owwee，2008-10-15，可与同地区及跨地域条目并读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

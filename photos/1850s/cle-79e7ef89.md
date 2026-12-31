@@ -75,17 +75,13 @@ note: '一张 1855 年的照片：题名「亚眠」（Amiens），画面主体�
   看这张照片先找钟楼与屋顶线：哥特城市的天际线是信仰与市民社会共同的产物——看鲍尔多斯如何把它们收进一个取景框。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Amiens》，作者或署名为Édouard Baldus，年代著录为1855。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo from 1855: titled "Amiens", the main subject of the picture is a street scene in Amiens, a city in
-  northern France. Recorded as Édouard Baldus (1813–1889), French photographer, now in the collection of the Cleveland Museum
-  of Art, number 1986.15, open under CC0; the source site is not attached.
-
-  Baldos was a representative of "artistic photography" in France in the 1850s: he was commissioned by the state to photograph
-  cathedrals and historical monuments. The photos were both records and public archives. The Second Republic believed that
-  photography could archive national heritage. Amien'
-why_here_zh: 《Amiens》（Édouard Baldus，1855）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Amiens (Édouard Baldus, 1855) adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods, media and
-  visual conventions.
+description_zh: Amiens（Édouard Baldus，1855）出自Édouard Baldus之手，跨地域，纪实照片。它属于街巷题材，归在人间主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: Under the human world comes the documentary photograph work Amiens (Édouard Baldus, 1855) from a transregional
+  context, on the streets theme. Watch how the eye is led, how light and dark are spread, and how the surface of the material
+  reads.
+why_here_zh: 给跨地域序列添上Amiens（Édouard Baldus，1855），理由与纪实照片和街巷有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: Amiens (Édouard Baldus, 1855) is in the transregional sequence because it turns the streets theme into a documentary
+  photograph image; read with other entries, differences of period and medium come to the fore.
 story_routes:
 - faith
 technique_tags:
@@ -107,14 +103,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1855, for comparison with related works across periods.
+purpose_en: Adds Édouard Baldus's Amiens (1855) to the transregional sequence as a further documentary photograph sample to
+  read alongside related works.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1855，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 跨地域序列的一件纪实照片样本：Amiens，1855，可与同地区及跨时段的街巷题材作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Amiens](https://photo19c.chenhua.net/photos/1850s/cle-79e7ef89-2839bc29.jpg)

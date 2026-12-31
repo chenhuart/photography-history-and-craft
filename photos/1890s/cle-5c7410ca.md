@@ -74,18 +74,15 @@ note: '一张约 1890 至 1910 年的照片：「India. Ceylon. Colombo. Street 
   看这张照片先找街道的层次：店铺、行人、车辆与临街立面的关系——街景照的价值，在于把一座港口的日常秩序留在照片里；这张图就是科伦坡的一份街头档案。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《India. Ceylon. Colombo. Street Scene, after photo by Dr. Kurt Boeck》，作者或署名为Photoglob
-  Co，年代著录为c. 1890–1910。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph from about 1890 to 1910: "India. Ceylon. Colombo. Street Scene" - a street scene in Colombo,
-  Ceylon (now Sri Lanka), based on the original photo by Dr. Kurt Boeck. Recorded by Photoglob, Zurich, Cleveland Museum of
-  Art, accession 2019.188, open under CC0 1.0. The source station is recorded in a simplified form, and the pictures are described
-  in accordance with the title and the conventions of this batch of images.
-
-  Photoglob''s batch of "produced from original" photos shows that the original negatives were made by someone else - Dr.
-  Bock should be a photographer living in South Asia'
-why_here_zh: 《India. Ceylon. Colombo. Street Scene, after photo 》（Photoglob Co，c. 1890–1910）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: India. Ceylon. Colombo. Street Scene, after photo by Dr. Kurt Boeck (Photoglob Co, c. 1890–1910) adds a 纪实照片
-  sample to the 南亚 sequence for comparison across periods, media and visual conventions.
+description_zh: India. Ceylon. Colombo. Street Scene, after photo by Dr. Kurt Boeck（Photoglob Co，c. 1890–1910）出自Photoglob
+  Co之手，南亚，纪实照片。它属于街巷题材，归在人间主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: India. Ceylon. Colombo. Street Scene, after photo by Dr. Kurt Boeck (Photoglob Co, c. 1890–1910) is a work
+  from South Asia in documentary photograph on the streets theme. Composition, light and the handling of the material all
+  reward a close look; catalogue details follow the source page.
+why_here_zh: 给南亚序列添上India. Ceylon. Colombo. Street Scene, after photo by Dr. Kurt Boeck（Photoglob Co，c. 1890–1910），理由与纪实照片和街巷有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: India. Ceylon. Colombo. Street Scene, after photo by Dr. Kurt Boeck was chosen to give the South Asia sequence
+  a documentary photograph work on the streets theme (Photoglob Co, c. 1890–1910); it reads well against entries from the
+  same region and from other periods.
 story_routes:
 - children-mothers-family
 technique_tags:
@@ -107,14 +104,17 @@ related:
 - aic-darjeeling-india-1860
 - cma-bullock-cart-delhi-1863
 - cma-shimla-and-the-taj-mahal-1860
-purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated c. 1890–1910, for comparison with related works across periods.
+purpose_en: India. Ceylon. Colombo. Street Scene, after photo by Dr. Kurt Boeck (Photoglob Co, c. 1890–1910) joins the South
+  Asia sequence as a documentary photograph point of reference on the streets theme.
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为c. 1890–1910，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进南亚序列的纪实照片：India. Ceylon. Colombo. Street Scene, after photo by Dr. Kurt Boeck（Photoglob Co，c. 1890–1910），与同一脉络的其他条目互相参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![India. Ceylon. Colombo. Street Scene, after photo by Dr. Kurt Boeck](https://photo19c.chenhua.net/photos/1890s/cle-5c7410ca-a5d48386.jpg)

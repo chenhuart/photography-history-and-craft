@@ -78,16 +78,14 @@ note: 一张 1917 年 5 月 28 日拍摄的照片，玻璃干版底片，编号 
   059 说明它出自一套连续编号的底片系列。看这张照片先找人物的排列顺序与姿态差异，再看花园背景中的植物与居所轮廓——那是家庭影像的自然状态，也是照片题记让后人认得每个人的关键。
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《059 glass plate photograph by Sven Gustaf Hellström》，作者或署名为Sven Gustaf Hellström，年代著录为1917。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph taken on May 28, 1917, glass plate negative, No. 059, by the Swedish photographer Sven Gustav
-  Hellström. The scene was taken in the summer garden of the Pattersson family at "Viking Villa", 141 Linnaeus Strasse, Novo
-  Bellevue, Malmö. The inscription on the paper reads "The day after Pentecost 1917". From left to right: Gustav Lindahl and
-  his fiancée Doris Pettersson, her brother Gersta Pettersson, Marta Berivar - she is the fiancée of the camera owner Helström.
-  This type of family photos belong to the records of middle-class families in Northern Europe from the late 19th century
-  t'
-why_here_zh: 《059 glass plate photograph by Sven Gustaf Hellströ》（Sven Gustaf Hellström，1917）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 059 glass plate photograph by Sven Gustaf Hellström (Sven Gustaf Hellström, 1917) adds a 纪实照片 sample to the 跨地域
-  sequence for comparison across periods, media and visual conventions.
+description_zh: 作为跨地域的一件纪实照片，059 glass plate photograph by Sven Gustaf Hellström（Sven Gustaf Hellström，1917）把痕迹题材放在技艺主题里呈现。看画面时可先找到视线落点，再看纪实照片的材质怎样改变观看的节奏。
+description_en: '059 glass plate photograph by Sven Gustaf Hellström (Sven Gustaf Hellström, 1917) is executed in documentary
+  photograph and belongs to the traces theme of transregional. There is much to compare: the placing of the subject, the handling
+  of empty space and the texture of the material.'
+why_here_zh: 跨地域序列收下059 glass plate photograph by Sven Gustaf Hellström（Sven Gustaf Hellström，1917），看的是它以纪实照片处理痕迹题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: Sven Gustaf Hellström's 059 glass plate photograph by Sven Gustaf Hellström (1917) appears in the transregional
+  sequence for the texture of its documentary photograph and its handling of the traces theme; placed with works from other
+  periods, lines of continuity and break become clearer.
 story_routes:
 - continuous-narrative
 technique_tags:
@@ -109,14 +107,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1917, for comparison with related works across periods.
+purpose_en: Within the transregional sequence, 059 glass plate photograph by Sven Gustaf Hellström (Sven Gustaf Hellström,
+  1917) provides a documentary photograph point of comparison on the traces theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1917，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 059 glass plate photograph by Sven Gustaf Hellström（Sven Gustaf Hellström，1917）收入跨地域序列，让纪实照片在这一段年代里有了可比对的一件。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![059 glass plate photograph by Sven Gus](https://photo20c.chenhua.net/photos/1910s/auto-454e9bf3-c1dade81.jpg)

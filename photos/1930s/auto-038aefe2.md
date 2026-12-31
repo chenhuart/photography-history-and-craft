@@ -86,17 +86,14 @@ note: '一张 1939 年的纪实照片：肯尼亚内罗毕的锡克教庙宇（G
   看这张照片先找招牌上的名称——「Sikh Temple Bazar」的拼写是断代与断地的线索；一张庙宇照片，记录的是一个社群把信仰空间搬到大洋彼岸的历程。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于撒哈拉以南非洲图像序列的纪实照片文献《Gurdwara Bazar at Nairobi, Kenya, 1939》，作者或署名为作者不详（源站未著录），年代著录为1939。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1939 documentary photo of the Sikh Gurdwara Bazar in Nairobi, Kenya. Source site description: This is what
-  is now known as the Sikh Temple Gurdwara Bazar. The sign in the 1939 photo reads "Sikh Temple Bazar"; the temple is one
-  of the oldest Sikh temples in Kenya and was established in 1918 by Sardar Gurdit Singh Nayer. Unattributed record, released
-  via Wikimedia Commons, public domain.
-
-  The main body of the picture is the temple building: the signboard and the building constitute the scene, and the name description
-  on the signboard completes the identity clues; the photo is at the same time a'
-why_here_zh: 《Gurdwara Bazar at Nairobi, Kenya, 1939》（作者不详（源站未著录），1939）为撒哈拉以南非洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Gurdwara Bazar at Nairobi, Kenya, 1939 (作者不详（源站未著录）, 1939) adds a 纪实照片 sample to the 撒哈拉以南非洲 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: 作为撒哈拉以南非洲的一件纪实照片，Gurdwara Bazar at Nairobi, Kenya, 1939（佚名，1939）把战火题材放在世事主题里呈现。看画面时可先找到视线落点，再看纪实照片的材质怎样改变观看的节奏。
+description_en: Gurdwara Bazar at Nairobi, Kenya, 1939 (an unknown maker, 1939) — documentary photograph from sub-Saharan
+  Africa, war theme, listed under human affairs. Composition, light and material can all serve as entry points for comparison
+  with other works in the sequence.
+why_here_zh: 在撒哈拉以南非洲序列中，Gurdwara Bazar at Nairobi, Kenya, 1939（佚名，1939）被当作纪实照片与战火题材的样本使用；同地区与跨地域条目都可与它对照，摄影传统在不同年代的变化由此显形。
+why_here_en: The sub-Saharan Africa sequence keeps Gurdwara Bazar at Nairobi, Kenya, 1939 (an unknown maker, 1939) for its
+  documentary photograph handling of the war theme; set beside neighbouring periods in the same sequence, both change and
+  continuity come into view.
 story_routes:
 - rock-to-canvas
 technique_tags:
@@ -118,14 +115,17 @@ related:
 - curated-ssa-1846-augustus-washington-john-brown-g-954014
 - curated-ssa-1846-john-brown-by-augustus-washingto-63a088
 - curated-ssa-1846-john-brown-by-augustus-washingto-9a3e14
-purpose_en: Adds a 纪实照片 sample to the 撒哈拉以南非洲 sequence, dated 1939, for comparison with related works across periods.
+purpose_en: Gurdwara Bazar at Nairobi, Kenya, 1939 (an unknown maker, 1939) enters the sub-Saharan Africa sequence as a documentary
+  photograph specimen for comparison across periods.
 collection_tier: core
-purpose_zh: 为撒哈拉以南非洲图像序列补充一件纪实照片样本，年代著录为1939，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Gurdwara Bazar at Nairobi, Kenya, 1939（佚名，1939）放进撒哈拉以南非洲摄影的战火线索，与同序列的纪实照片作品互相参看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Gurdwara Bazar at Nairobi, Kenya, 1939](https://photo20c.chenhua.net/photos/1930s/auto-038aefe2-7b6927a1.jpg)

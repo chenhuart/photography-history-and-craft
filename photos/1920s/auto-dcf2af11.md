@@ -83,18 +83,14 @@ note: '一张约 1920 年的影像：《玩球的孩子们》，与芬兰艺术�
   看这张影像先看孩子的球与姿态——若为画作复制，笔触与色彩会告诉你它是画还是照片；这是阅读档案影像的第一步，也是档案混杂性的提醒。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Venny Soldan-Brofeldt - Children Playing with a Ball; Playing Children》，作者或署名为Venny
-  Soldan-Brofeldt，年代著录为1920。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An image from around 1920: Children Playing with a Ball, associated with the Finnish artist Venny Soldan-Brofeldt.
-  Soldan-Brofeldt (1862–1925) was a Finnish painter known for his paintings of families and children; this image is recorded
-  in the Finnish Art Database, unattributed, and is in the public domain via Wikimedia Commons.
-
-  The main theme of the picture is children and balls: the children''s games dynamically constitute the scene; the relationship
-  between the image and the painter is established by the database description. Whether it is a reproduction of the painting
-  or a photo record de'
-why_here_zh: 《Venny Soldan-Brofeldt - Children Playing with a Ba》（Venny Soldan-Brofeldt，1920）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Venny Soldan-Brofeldt - Children Playing with a Ball; Playing Children (Venny Soldan-Brofeldt, 1920) adds a 纪实照片
-  sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: 跨地域的人间主题下收有面孔题材的纪实照片作品Venny Soldan-Brofeldt - Children Playing with a Ball; Playing Children（Venny Soldan-Brofeldt，1920）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: The transregional work Venny Soldan-Brofeldt - Children Playing with a Ball; Playing Children (Venny Soldan-Brofeldt,
+  1920) is made in documentary photograph. Note the arrangement of the subject, the setting behind it, and the grain and marks
+  particular to the documentary photograph.
+why_here_zh: 跨地域序列用Venny Soldan-Brofeldt - Children Playing with a Ball; Playing Children（Venny Soldan-Brofeldt，1920）来代表纪实照片在面孔题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: The transregional sequence keeps Venny Soldan-Brofeldt - Children Playing with a Ball; Playing Children (Venny
+  Soldan-Brofeldt, 1920) for its documentary photograph handling of the faces theme; set beside neighbouring periods in the
+  same sequence, both change and continuity come into view.
 story_routes:
 - faces
 technique_tags:
@@ -116,14 +112,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1920, for comparison with related works across periods.
+purpose_en: Venny Soldan-Brofeldt - Children Playing with a Ball; Playing Children (Venny Soldan-Brofeldt, 1920) fills a documentary
+  photograph place in the transregional sequence, allowing comparison of composition and materials.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1920，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 1920的跨地域纪实照片参照：Venny Soldan-Brofeldt - Children Playing with a Ball; Playing Children，可与相邻时段的作品并置阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Venny Soldan-Brofeldt - Children Playi](https://photo20c.chenhua.net/photos/1920s/auto-dcf2af11-10a1399e.jpg)

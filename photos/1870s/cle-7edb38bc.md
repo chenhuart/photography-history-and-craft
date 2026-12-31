@@ -74,17 +74,14 @@ note: '一张约 1871 年的纪实照片：「View of the Great Wall, China」�
   看这张照片先读城墙与山的关系：墙体如何随山势起伏——长城影像的看点是「因地形而成形」：每一段墙都是山体的一部分；再看墙头的敌楼与残整对比，那是判断段落与年代的直接线索。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于中国图像序列的纪实照片文献《View of the Great Wall, China》，作者或署名为John Thomson，年代著录为c. 1871。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo circa 1871: "View of the Great Wall, China" - landscape of the Great Wall of China. Record
-  signed as John Thomson (Scotland, 1837–1921), Source Cleveland Museum of Art, Collection No. 1996.248, Open CC0 1.0. The
-  source station is recorded in a simplified form, and the pictures are described in accordance with the title and the conventions
-  of this batch of photos.
-
-  Thomson was a pioneer of Scottish photography. He was commissioned to systematically photograph China from 1871 to 1877.
-  The Great Wall was a landmark that was repeatedly photographed in his images of China. In the'
-why_here_zh: 《View of the Great Wall, China》（John Thomson，c. 1871）为中国序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: View of the Great Wall, China (John Thomson, c. 1871) adds a 纪实照片 sample to the 中国 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: View of the Great Wall, China（John Thomson，c. 1871）是一件中国纪实照片作品，题材为风景。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: 'View of the Great Wall, China (John Thomson, c. 1871) sits under the cosmos: China, documentary photograph,
+  landscape theme. It can be set against works on the landscape theme from other periods to see how a different documentary
+  photograph treats the same subject.'
+why_here_zh: 给中国序列添上View of the Great Wall, China（John Thomson，c. 1871），理由与纪实照片和风景有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: In the China sequence, View of the Great Wall, China (John Thomson, c. 1871) is used as a documentary photograph
+  sample of the landscape theme; entries from the same region and from elsewhere can be set against it, making shifts in photography
+  tradition visible.
 story_routes:
 - cave-tomb-temple
 technique_tags:
@@ -106,14 +103,17 @@ related:
 - curated-chn-1900-a-cantonese-boat-girl-john-thoms-649d5c
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
-purpose_en: Adds a 纪实照片 sample to the 中国 sequence, dated c. 1871, for comparison with related works across periods.
+purpose_en: 'A documentary photograph entry for the China sequence: View of the Great Wall, China (John Thomson, c. 1871),
+  set beside works of the same region and period.'
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件纪实照片样本，年代著录为c. 1871，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把View of the Great Wall, China（c. 1871）放在中国天地主题下，作为纪实照片样本与同序列作品互参。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![View of the Great Wall, China](https://photo19c.chenhua.net/photos/1870s/cle-7edb38bc-032226d9.jpg)

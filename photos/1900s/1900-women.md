@@ -77,17 +77,12 @@ note: '一张约 1900 年的橱柜卡片照：两位没有留下姓名的女子�
   「未识别」不是缺陷，它就是绝大多数人留在历史里的方式：被看见过，没被记住。看这张照片先看两人的衣着与坐姿——那种郑重，是给镜头的，也是给后人的；照片里没有名字，但有一整个时代的气息。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纸品实物文献《两位没有留下姓名的女子》，作者或署名为作者不详（源站未著录），年代著录为约 1900。它来自史密森尼 非裔美国人历史文化馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A cabinet card photograph from about 1900: two unnamed women. Records from the Smithsonian Institute of African
-  American History and Culture, available through Smithsonian Open Access, CC0 1.0, author unknown. In the picture, the two
-  people are fully dressed and sitting side by side, obviously prepared for this day; but the title of the collection only
-  reads "Two Unidentified Women."
-
-  The carte de visite (carte de visite) was a popular portrait format from the 1860s to the 1990s. Although it was gradually
-  replaced by larger photos at the end of the century, it is still found in folk photo album'
-why_here_zh: 《两位没有留下姓名的女子》（作者不详（源站未著录），约 1900）为北美序列提供一件纸品实物样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 两位没有留下姓名的女子 (作者不详（源站未著录）, 约 1900) adds a 纸品实物 sample to the 北美 sequence for comparison across periods, media
-  and visual conventions.
+description_zh: 两位没有留下姓名的女子（佚名，约 1900）是一件北美纸品实物作品，题材为面孔。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: '两位没有留下姓名的女子 (an unknown maker, 约 1900) sits under the human world: North America, paper object, faces theme.
+  It can be set against works on the faces theme from other periods to see how a different paper object treats the same subject.'
+why_here_zh: 北美序列用两位没有留下姓名的女子（佚名，约 1900）来代表纸品实物在面孔题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。与跨地域的条目并置时，年代与媒介造成的差异更清楚。
+why_here_en: Placed in the North America sequence, 两位没有留下姓名的女子 (an unknown maker, 约 1900) adds a paper object sample and a
+  reference point for the faces theme; read with works from the same region and beyond, the thread becomes fuller.
 story_routes:
 - body-fashion-gaze
 technique_tags:
@@ -109,14 +104,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纸品实物 sample to the 北美 sequence, dated 约 1900, for comparison with related works across periods.
+purpose_en: 两位没有留下姓名的女子 (an unknown maker, 约 1900) enters the North America sequence as a paper object specimen for comparison
+  across periods.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纸品实物样本，年代著录为约 1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以两位没有留下姓名的女子为北美序列的纸品实物注脚：佚名，约 1900，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![两位没有留下姓名的女子](https://photo20c.chenhua.net/photos/1900s/1900-women-91e3cdf6.jpg)

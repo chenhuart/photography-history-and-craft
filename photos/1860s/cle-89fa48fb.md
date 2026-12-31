@@ -77,17 +77,14 @@ note: '一帧约摄于 1865 至 1866 年的北美风景照片：《圆顶石，�
   看这张照片先找花岗岩的体量与纹理：圆顶的曲面如何在光下显形；再看画面的前景岩石与远景天空的比例——优胜美地照片的震撼，来自尺度的直接呈现。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《The Domes, from the Sentinel Domes, Yosemite》，作者或署名为Carleton E. Watkins，年代著录为c. 1865–1866。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph of the North American landscape taken around 1865-1866: The Domes, from the Sentinel Domes,
-  Yosemite. The record is signed by Carleton E. Watkins (1829–1916, American)—Yosemite’s most important early photographer.
-  His large-scale wet plate photographs shocked the world with images of the American West for the first time. Currently in
-  the collection of the Cleveland Museum of Art, accession number 2002.44, available under CC0.
-
-  The source site does not include a description of the scene; from the title, we know that the scene is a granite dome landscape:
-  looking out from the Sentine'
-why_here_zh: 《The Domes, from the Sentinel Domes, Yosemite》（Carleton E. Watkins，c. 1865–1866）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The Domes, from the Sentinel Domes, Yosemite (Carleton E. Watkins, c. 1865–1866) adds a 纪实照片 sample to the 北美
-  sequence for comparison across periods, media and visual conventions.
+description_zh: Carleton E. Watkins的The Domes, from the Sentinel Domes, Yosemite（c. 1865–1866）以纪实照片呈现街巷题材，属于北美的人间一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: 'The Domes, from the Sentinel Domes, Yosemite (Carleton E. Watkins, c. 1865–1866) sits under the human world:
+  North America, documentary photograph, streets theme. It can be set against works on the streets theme from other periods
+  to see how a different documentary photograph treats the same subject.'
+why_here_zh: 把The Domes, from the Sentinel Domes, Yosemite（Carleton E. Watkins，c. 1865–1866）放进北美序列，既补纪实照片样本，也给街巷题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: 'Two things secure The Domes, from the Sentinel Domes, Yosemite (Carleton E. Watkins, c. 1865–1866) its place
+  in the North America sequence: its documentary photograph medium and its comparability on the streets theme; set with works
+  from elsewhere, photography traditions can be seen in flux.'
 story_routes:
 - death-afterlife-dream
 technique_tags:
@@ -109,14 +106,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated c. 1865–1866, for comparison with related works across periods.
+purpose_en: Brings The Domes, from the Sentinel Domes, Yosemite (Carleton E. Watkins, c. 1865–1866) into the North America
+  sequence as a documentary photograph reference point for the streets theme.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为c. 1865–1866，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 作为北美的纪实照片例证，The Domes, from the Sentinel Domes, Yosemite（c. 1865–1866）可与本序列人间主题下的作品并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![The Domes, from the Sentinel Domes, Yosemite](https://photo19c.chenhua.net/photos/1860s/cle-89fa48fb-9ef59211.jpg)

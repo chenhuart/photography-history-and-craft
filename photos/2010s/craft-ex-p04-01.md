@@ -67,15 +67,14 @@ note: '一张 2014 年 11 月 8 日由 Sascha Kohlmann 拍摄的夜骑者照片�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: e1169668a7b5c64f738962af2f036afe0449e90ecd5272413938b331239bec61
-description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《夜骑者》，作者或署名为Sascha Kohlmann，年代著录为8 November 2014, 00:39:45 (UTC)。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo of a night rider taken by Sascha Kohlmann on November 8, 2014: Record source Wikimedia Commons, licensed
-  under CC BY-SA 3.0. The picture shows a cyclist at night: the slow shutter pulls the wheels and the background into a strip
-  of light, but the frame structure is still clear - a textbook example of the same frame of movement and trajectory; the
-  exposure of night riding is usually on the second level: a tripod stabilizes the camera, the cyclist and the strip of light
-  are framed together, the frame structure is a solidified point, the strip of light is a flowing line, and "motion" and'
-why_here_zh: 《夜骑者》（Sascha Kohlmann，8 November 2014, 00:39:45 (UTC)）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Man On Bike Night (98372045).jpeg (Sascha Kohlmann, 8 November 2014, 00:39:45 (UTC)) adds a 彩色照片 sample to the
-  跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: 跨地域的技艺主题下收有技艺题材的彩色照片作品Man On Bike Night (98372045).jpeg（Sascha Kohlmann，8 November 2014, 00:39:45 (UTC)）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: Man On Bike Night (98372045).jpeg (Sascha Kohlmann, 8 November 2014, 00:39:45 (UTC)) comes from a transregional
+  context and is made in colour photograph. It belongs to the 技艺 theme under craft; read with other entries for differences
+  in composition, light and material.
+why_here_zh: Man On Bike Night (98372045).jpeg（Sascha Kohlmann，8 November 2014, 00:39:45 (UTC)）在跨地域序列中的位置由两点决定：彩色照片的媒材身份，以及技艺题材上的可比性；与跨地区作品并置，可见摄影传统的流变。
+why_here_en: Sascha Kohlmann's Man On Bike Night (98372045).jpeg (8 November 2014, 00:39:45 (UTC)) appears in the transregional
+  sequence for the texture of its colour photograph and its handling of the 技艺 theme; placed with works from other periods,
+  lines of continuity and break become clearer.
 story_routes:
 - myth-epic-fable
 technique_tags:
@@ -97,8 +96,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 8 November 2014, 00:39:45 (UTC), for comparison with related works
-  across periods.
+purpose_en: 'A colour photograph entry for the transregional sequence: Man On Bike Night (98372045).jpeg (Sascha Kohlmann,
+  8 November 2014, 00:39:45 (UTC)), set beside works of the same region and period.'
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -109,10 +108,12 @@ image_bytes: 406443
 image_original_sha256: 95208d1fbc72ab978dbc6679d455d79a6c4c27f1cf4ed0cc373b32fd73e5e45a
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为8 November 2014, 00:39:45 (UTC)，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Man On Bike Night (98372045).jpeg为跨地域序列的彩色照片注脚：Sascha Kohlmann，8 November 2014, 00:39:45 (UTC)，可与同地区及跨地域条目并读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

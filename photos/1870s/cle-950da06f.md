@@ -75,16 +75,14 @@ note: '一张 1878–80 年间的蛋白印相照片：「Safed Sang Camp from 51
   看这张照片先找两个营地：它们在画面里的位置与间距——这类「营望营」影像的看点是部署关系：距离交代了呼应与警戒；再看地形把它们如何分隔，山脊与谷地决定了营地的选择。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的蛋白印相文献《Safed Sang Camp from 51st Camp》，作者或署名为John Burke，年代著录为1878–80。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An albumen print from 1878–80: “Safed Sang Camp from 51st Regiment Camp.” Recorded signed as John Burke (Irish,
-  1845–1915), from Cleveland Museum of Art, Collection No. 2024.6.mm, open under CC0 1.0. The source station is recorded in
-  a simplified form, and the pictures are described in accordance with the title and the conventions of this batch of images.
-
-  Most of these photos are records of the march of the British Indian Army in the northwest frontier between 1878 and 1880:
-  Safidsan is a place name in the Khyber area, and the "51st Camp" in the title points to the camp location of the 51st Li'
-why_here_zh: 《Safed Sang Camp from 51st Camp》（John Burke，1878–80）为跨地域序列提供一件蛋白印相样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Safed Sang Camp from 51st Camp (John Burke, 1878–80) adds a 蛋白印相 sample to the 跨地域 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: Safed Sang Camp from 51st Camp（John Burke，1878–80）——跨地域的蛋白印相，街巷题材，列在人间主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: 'Safed Sang Camp from 51st Camp (John Burke, 1878–80) sits under the human world: transregional, albumen print,
+  streets theme. It can be set against works on the streets theme from other periods to see how a different albumen print
+  treats the same subject.'
+why_here_zh: 跨地域序列用Safed Sang Camp from 51st Camp（John Burke，1878–80）来代表蛋白印相在街巷题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: 'Two things secure Safed Sang Camp from 51st Camp (John Burke, 1878–80) its place in the transregional sequence:
+  its albumen print medium and its comparability on the streets theme; set with works from elsewhere, photography traditions
+  can be seen in flux.'
 story_routes:
 - continuous-narrative
 technique_tags:
@@ -106,14 +104,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 蛋白印相 sample to the 跨地域 sequence, dated 1878–80, for comparison with related works across periods.
+purpose_en: Adds an albumen print work to the transregional sequence — Safed Sang Camp from 51st Camp (John Burke, 1878–80)
+  — for comparison with related entries.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件蛋白印相样本，年代著录为1878–80，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Safed Sang Camp from 51st Camp为跨地域序列的蛋白印相注脚：John Burke，1878–80，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Safed Sang Camp from 51st Camp](https://photo19c.chenhua.net/photos/1870s/cle-950da06f-3f9601f3.jpg)

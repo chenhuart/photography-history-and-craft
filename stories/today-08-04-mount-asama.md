@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Mt_asama.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Mount_Asama.JPG
 chapters:
 - title: 缘起
   text: 1949年（昭和24年）9月7日，山域被指定为上信越高原国立公园。2007年选为日本地质百选。现为日本百名山及花之百名山之一。 玄武岩质安山岩及安山岩熔岩。现在的黑斑山是开口向东的马蹄形破火山口。该马蹄形破火山口是在约2.8万年前的冢原、盐泽、应桑岩屑崩塌发生所形成。山体崩塌的体积推测达4
@@ -43,9 +45,10 @@ chapters:
     caption: 浅间山 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 82
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 浅间山（日语：浅间山／あさまやま，罗马化：Asama-yama）是位于日本群马县吾妻郡嬬恋村与长野县北佐久郡轻井泽町及御代田町接壤处的一个安山岩质复合火山。标高2,568米，是世界知名的一个活火山。 自数十万年前就与周边火山不断活动，与周边火山乌帽子岳等三座火山体合称浅间连峰或浅间乌帽子火山群。在历经多次喷火与山体崩塌后形成现在的样貌。大规模山体崩塌与喷发带来的土石甚至远至群马县前桥市的台地上。现在仍有喷发活动的是前挂火山。仍在喷烟的山顶火口周边是多重破火山口，内侧外轮山西侧是前挂山。北侧破火山口因熔岩流崩塌，并形成奇特的“鬼押出岩”。外侧外轮山有黑斑山、牙山、剑峰等。气象厅将本山列为“100年活动度或1万年活动度特高活火山”，活火山等级A。

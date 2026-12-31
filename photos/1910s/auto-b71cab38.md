@@ -82,16 +82,14 @@ note: '一张约 1912 年的照片：开罗、耶路撒冷与大马士革旅行�
   来源为 Internet Archive 图书扫描影像，公有领域。看这张照片先注意图像在书页中的位置与配文：图籍插图的阅读从来不是孤立的，它与正文互相印证——这种图文关系是理解早期旅行出版物的关键入口；插图与文字的对读，比单独看图更接近书的原意。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于西亚·北非图像序列的纪实照片文献《Cairo, Jerusalem, and Damascus- (1912)》，作者或署名为Walter Spencer-Stanhope Tyrwhitt 1859-19，年代著录为1912。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph circa 1912: a frame from a travel guide to Cairo, Jerusalem and Damascus. Attribution of record
-  to W. S. S. Tyrwhitt (illustrator), text by D. S. Margoliouth, 1912 Dodd, Mead, New York, public domain via Wikimedia Commons.
-
-  This illustrated book is based on the author''s travels and research in the East. The illustrations transform cities, marketplaces,
-  and monuments into images that are readable by the public. Together with the text, they form the framework for Western readers
-  to understand Egypt and the Levant. Read juxtaposed with other illustrations under the same title, one can'
-why_here_zh: 《Cairo, Jerusalem, and Damascus- (1912)》（Walter Spencer-Stanhope Tyrw，1912）为西亚·北非序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Cairo, Jerusalem, and Damascus- (1912) (Walter Spencer-Stanhope Tyrwhitt 18, 1912) adds a 纪实照片 sample to the
-  西亚·北非 sequence for comparison across periods, media and visual conventions.
+description_zh: Walter Spencer-Stanhope Tyrwhitt 1859-1932的Cairo, Jerusalem, and Damascus- (1912)（1912）以纪实照片呈现街巷题材，属于西亚·北非的人间一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: Cairo, Jerusalem, and Damascus- (1912) (Walter Spencer-Stanhope Tyrwhitt 1859-1932, 1912) is a documentary
+  photograph work from West Asia and North Africa on the streets theme, set with the human world works of the sequence. Begin
+  with the overall layout, then move to local detail and surface.
+why_here_zh: 把Cairo, Jerusalem, and Damascus- (1912)（Walter Spencer-Stanhope Tyrwhitt 1859-1932，1912）放进西亚·北非序列，既补纪实照片样本，也给街巷题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: Walter Spencer-Stanhope Tyrwhitt 1859-1932's Cairo, Jerusalem, and Damascus- (1912) (1912) appears in the West
+  Asia and North Africa sequence for the texture of its documentary photograph and its handling of the streets theme; placed
+  with works from other periods, lines of continuity and break become clearer.
 story_routes:
 - orientalism-countergaze
 technique_tags:
@@ -113,14 +111,17 @@ related:
 - aic-ibsamboul-colosse-medial-enfoui-du-speos-d-1849
 - aic-karnak-propylone-du-temple-de-khons-thebes-1849
 - aic-le-sphynx-vu-de-face-egypte-moyenne-plate-1849
-purpose_en: Adds a 纪实照片 sample to the 西亚·北非 sequence, dated 1912, for comparison with related works across periods.
+purpose_en: Cairo, Jerusalem, and Damascus- (1912) (Walter Spencer-Stanhope Tyrwhitt 1859-1932, 1912) takes a documentary
+  photograph spot in the West Asia and North Africa sequence, linking works of the same region across periods.
 collection_tier: core
-purpose_zh: 为西亚·北非图像序列补充一件纪实照片样本，年代著录为1912，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进西亚·北非序列的纪实照片：Cairo, Jerusalem, and Damascus- (1912)（Walter Spencer-Stanhope Tyrwhitt 1859-1932，1912），与同一脉络的其他条目互相参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Cairo, Jerusalem, and Damascus- (1912)](https://photo20c.chenhua.net/photos/1910s/auto-b71cab38-5ab043d7.jpg)

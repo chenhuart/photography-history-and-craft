@@ -7,7 +7,7 @@ review_status: clean
 title: Étienne Carjat, Portrait of Charles Baudelaire, circa 1862.jpg
 title_zh: 波德莱尔 woodburytype 肖像
 year: 1862
-date_label: circa 1862 date QS:P571,+1862-00-00T00:00:00Z/9,P1480,Q57279
+date_label: 约1862
 era: 19世纪
 kind: 历史影像
 theme: 历史
@@ -69,15 +69,14 @@ note: '一张法国摄影师艾蒂安·卡尔雅约 1862 年拍摄的夏尔·波
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 1d5e46b7310cd1983ee901c121494548114f3110289c07e58054843658b02948
-description_zh: 本页是一件收录于欧洲图像序列的印刷品文献《波德莱尔 woodburytype 肖像》，作者或署名为Étienne Carjat，年代著录为circa 1862 date QS:P571,+1862-00-00T00:0。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1862 portrait of Charles Baudelaire (woodburytype version) by the French photographer Étienne Carjaillo:
-  Record source Wikimedia Commons, Public Domain. In the picture, Baudelaire sits sideways, his eyes slanted, with a gloomy
-  and keen expression - this face later became the standard image of the poet in "Flowers of Evil" and is one of the most
-  famous portraits of literary figures in the history of photography. Karlja was an "imager" in the Parisian literary world
-  in the 19th century. He took a large number of portraits of his contemporary poets and painters. For the first time, photography'
-why_here_zh: 《波德莱尔 woodburytype 肖像》（Étienne Carjat，circa 1862 date QS:P571,+1862-00-00T00:00:00Z/9,P1480,Q57279）为欧洲序列提供一件印刷品样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Étienne Carjat, Portrait of Charles Baudelaire, circa 1862.jpg (Étienne Carjat, circa 1862 date QS:P571,+1862-00-00T00:00:00Z/9,P1480,Q57279)
-  adds a 印刷品 sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+description_zh: Étienne Carjat, Portrait of Charles Baudelaire, circa 1862.jpg（Étienne Carjat，1862）以印刷品完成，属于欧洲的面孔题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: Under history comes the printed matter work Étienne Carjat, Portrait of Charles Baudelaire, circa 1862.jpg
+  (Étienne Carjat, 1862) from Europe, on the faces theme. Watch how the eye is led, how light and dark are spread, and how
+  the surface of the material reads.
+why_here_zh: 欧洲序列用Étienne Carjat, Portrait of Charles Baudelaire, circa 1862.jpg（Étienne Carjat，1862）来代表印刷品在面孔题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: 'Étienne Carjat, Portrait of Charles Baudelaire, circa 1862.jpg (Étienne Carjat, 1862) joins the Europe sequence
+  because it pairs printed matter with the faces theme: it can be read against entries from other periods and other regions
+  alike.'
 story_routes:
 - mountains-landscape
 technique_tags:
@@ -99,8 +98,8 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 印刷品 sample to the 欧洲 sequence, dated circa 1862 date QS:P571,+1862-00-00T00:00:00Z/9,P1480,Q57279, for
-  comparison with related works across periods.
+purpose_en: Brings Étienne Carjat, Portrait of Charles Baudelaire, circa 1862.jpg (Étienne Carjat, 1862) into the Europe sequence
+  as a printed matter reference point for the faces theme.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 19century
@@ -111,10 +110,13 @@ image_bytes: 195040
 image_original_sha256: 37d5f12c087a06a73c325e2dc9cbcd2386411a4320a9d0aaf2a37345683a32aa
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件印刷品样本，年代著录为circa 1862 date QS:P571,+1862-00-00T00:00:00Z/9,P1480,Q57279，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Étienne Carjat, Portrait of Charles Baudelaire, circa 1862.jpg（Étienne Carjat，1862）放进欧洲摄影的面孔线索，与同序列的印刷品作品互相参看。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+date_label_en: 约1862
 ---
 
 ![波德莱尔 woodburytype 肖像](https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/%C3%89tienne_Carjat%2C_Portrait_of_Charles_Baudelaire%2C_circa_1862.jpg/1920px-%C3%89tienne_Carjat%2C_Portrait_of_Charles_Baudelaire%2C_circa_1862.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)

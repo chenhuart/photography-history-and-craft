@@ -81,17 +81,13 @@ note: '一张 1900 年前后摄于中亚的老照片：撒马尔罕（Samarkand�
   看这张照片先找穹顶与拱门的轮廓，再对照同系列的兀鲁伯经学院一帧——两座建筑，相差半个世纪，同在一座城里。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于中亚图像序列的纪实照片文献《OldSamarkand3》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An old photograph taken in Central Asia around 1900: the Bibi-Khanim mosque in Samarkand. The source site
-  records an old photograph (Old photograph before 1900). The author is unknown (the source site does not record it). It is
-  open to the public domain through Wikimedia Commons. This is the third frame in the Old Samarkand series, and it belongs
-  to the same group of old city images as the Ulugh Begum frame (auto-6e54b361).
-
-  The Bibi-Khanum Mosque was built by Timur, the founder of the Timur Empire, for his wife Bibi-Khanum. It was built at the
-  end of the 14th century. Its giant dome and iwan a'
-why_here_zh: 《OldSamarkand3》（作者不详（源站未著录），1900）为中亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: OldSamarkand3 (作者不详（源站未著录）, 1900) adds a 纪实照片 sample to the 中亚 sequence for comparison across periods, media
-  and visual conventions.
+description_zh: OldSamarkand3（佚名，1900）为中亚的纪实照片作品，题材属街巷，与同序列的人间主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: OldSamarkand3 (an unknown maker, 1900) is a documentary photograph work from Central Asia on the streets theme,
+  set with the human world works of the sequence. Begin with the overall layout, then move to local detail and surface.
+why_here_zh: 选入OldSamarkand3，是为了给中亚序列的街巷题材补一件纪实照片（佚名，1900）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。同序列的相邻年代条目都可以拿来与它对照。
+why_here_en: In the Central Asia sequence, OldSamarkand3 (an unknown maker, 1900) is used as a documentary photograph sample
+  of the streets theme; entries from the same region and from elsewhere can be set against it, making shifts in photography
+  tradition visible.
 story_routes:
 - myth-epic-fable
 technique_tags:
@@ -113,14 +109,17 @@ related:
 - curated-ca-1865-saddle-gear-of-central-asians-wd-a4c8b4
 - curated-ca-1865-types-of-nationalities-in-the-tu-1887df
 - curated-ca-1865-types-of-nationalities-in-the-tu-52c08b
-purpose_en: Adds a 纪实照片 sample to the 中亚 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Within the Central Asia sequence, OldSamarkand3 (an unknown maker, 1900) provides a documentary photograph point
+  of comparison on the streets theme.
 collection_tier: core
-purpose_zh: 为中亚图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 中亚序列的一件纪实照片样本：OldSamarkand3，1900，可与同地区及跨时段的街巷题材作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![OldSamarkand3](https://photo20c.chenhua.net/photos/1900s/auto-98dc004f-acd89a3a.jpg)

@@ -71,17 +71,13 @@ note: '一张 2020 年 1 月 23 日中午拍摄的布光设置照片：三点布
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: e6a3a107b9e218bc783ae40ec5e446499437b60cf60637b5414c319a07ed0598
-description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《三点布光设置（背面视角）》，作者或署名为SweetCanadianMullet，年代著录为2020-01-23 12:43:52。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo of the lighting setup taken at noon on January 23, 2020: the back view of the three-point lighting
-  setup, photographed by SweetCanadianMullet, licensed under CC BY-SA 4.0; the title of the source site is "Three-point lighting
-  backside".
-
-  The reading of the original note is "The relationship between the light positions is clear at a glance": the positional
-  relationship between the main light, fill light and outline light is clear at a glance. Three-point lighting: main light
-  to set the tone, fill light to fill in the darkness, and contour light to separate the background. The light ratio'
-why_here_zh: 《三点布光设置（背面视角）》（SweetCanadianMullet，2020-01-23 12:43:52）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Three point lighting back.jpg (SweetCanadianMullet, 2020-01-23 12:43:52) adds a 彩色照片 sample to the 跨地域 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Three point lighting back.jpg（SweetCanadianMullet，2020-01-23 12:43:52）收在技艺主题之下，跨地域，彩色照片，技艺题材。它可与同地区及跨年代的技艺题材作品对照，看同一种题材怎样被不同的彩色照片处理。
+description_en: Three point lighting back.jpg, made by SweetCanadianMullet in 2020-01-23 12:43:52, is from a transregional
+  context, in colour photograph, on the 技艺 theme. It sits within craft and the transregional sequence, to be read beside works
+  of the same region and of other periods; details follow the source page.
+why_here_zh: 跨地域序列用Three point lighting back.jpg（SweetCanadianMullet，2020-01-23 12:43:52）来代表彩色照片在技艺题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: 'Three point lighting back.jpg (SweetCanadianMullet, 2020-01-23 12:43:52) joins the transregional sequence because
+  it pairs colour photograph with the 技艺 theme: it can be read against entries from other periods and other regions alike.'
 story_routes:
 - myth-epic-fable
 technique_tags:
@@ -103,7 +99,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2020-01-23 12:43:52, for comparison with related works across periods.
+purpose_en: Three point lighting back.jpg (SweetCanadianMullet, 2020-01-23 12:43:52) enters the transregional sequence as
+  a colour photograph specimen for comparison across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -114,10 +111,12 @@ image_bytes: 421294
 image_original_sha256: 38c3804de9e385712552f860a9c62539e4b650e9d73ea6ea334e464b71ef76cb
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2020-01-23 12:43:52，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 2020-01-23 12:43:52的跨地域彩色照片参照：Three point lighting back.jpg，可与相邻时段的作品并置阅读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

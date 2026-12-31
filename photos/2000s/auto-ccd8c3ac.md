@@ -86,17 +86,14 @@ note: '一帧 2001 年 9 月的航天影像：从空间站拍摄的红色极光�
   看这帧影像先找红与绿的分界：一条光带里的两种颜色，就是两层大气的对话。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《Red Aurora as Seen from the Space Station》，作者或署名为作者不详（源站未著录），年代著录为2001。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A frame of a spaceflight image in September 2001: a red aurora captured from the space station, number ISS003-E-6816,
-  taken with a digital camera, provided by the Earth Science and Image Analysis Laboratory at Johnson Space Center, recorded
-  in a signed NASA-related archive, public domain. The source station record states: The red aurora is the result of high-energy
-  electrons falling from the magnetosphere and colliding with atoms. It occurs at an altitude of 200 to 500 kilometers and
-  emits light with a wavelength of 6300 angstroms from oxygen atoms.
-
-  The red aurora is much higher than the green'
-why_here_zh: 《Red Aurora as Seen from the Space Station》（作者不详（源站未著录），2001）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Red Aurora as Seen from the Space Station (作者不详（源站未著录）, 2001) adds a 航天影像 sample to the 太空 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Red Aurora as Seen from the Space Station（佚名，2001）——太空的航天影像，远方题材，列在天地主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: 'Red Aurora as Seen from the Space Station (an unknown maker, 2001) sits under the cosmos: space, spaceflight
+  image, distance theme. It can be set against works on the distance theme from other periods to see how a different spaceflight
+  image treats the same subject.'
+why_here_zh: Red Aurora as Seen from the Space Station归入太空序列，着眼点在航天影像与远方两个面向：2001的这件作品可与同序列跨时段条目对照，也让太空摄影的脉络多一个坐标。
+why_here_en: In the space sequence, Red Aurora as Seen from the Space Station (an unknown maker, 2001) is used as a spaceflight
+  image sample of the distance theme; entries from the same region and from elsewhere can be set against it, making shifts
+  in photography tradition visible.
 story_routes:
 - material
 technique_tags:
@@ -118,14 +115,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 2001, for comparison with related works across periods.
+purpose_en: Red Aurora as Seen from the Space Station (an unknown maker, 2001) fills a spaceflight image place in the space
+  sequence, allowing comparison of composition and materials.
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为2001，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 太空序列的一件航天影像样本：Red Aurora as Seen from the Space Station，2001，可与同地区及跨时段的远方题材作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Red Aurora as Seen from the Space Stat](https://photo21c.chenhua.net/photos/2000s/auto-ccd8c3ac-7df64a13.jpg)

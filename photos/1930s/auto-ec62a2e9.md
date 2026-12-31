@@ -82,17 +82,14 @@ note: '一张 1930 年代的施工纪实照片：内华达州胡佛水坝工地�
   看这张照片先找工人的工种与位置——施工中的群体形态；一张照片里的工人，是大型工程社会史的底层证据，族群构成在照片里可见。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Indian construction workers at Boulder Dam, Nevada - NARA - 298638》，作者或署名为作者不详（源站未著录），年代著录为1930s。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary construction photo from the 1930s: Indian construction workers at the Hoover Dam site in Nevada.
-  Image from the U.S. National Archives (No. NARA 298638); Source Note: Records document George LaVatta''s activities as the
-  organization''s field agent in the 1930s, including agency construction records, Bureau of Indian Affairs reorganization
-  documents, and Indian school photos and reports. Unattributed record, released via Wikimedia Commons, public domain.
-
-  The main part of the picture is the construction scene of workers: construction workers and the construction site environment
-  cons'
-why_here_zh: 《Indian construction workers at Boulder Dam, Nevada》（作者不详（源站未著录），1930s）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Indian construction workers at Boulder Dam, Nevada - NARA - 298638 (作者不详（源站未著录）, 1930s) adds a 纪实照片 sample to
-  the 北美 sequence for comparison across periods, media and visual conventions.
+description_zh: Indian construction workers at Boulder Dam, Nevada - NARA - 298638（佚名，1930s）是北美的一件纪实照片作品，题材属劳作，归在人间主题之下。看的时候可留意它怎样安排画面主体、如何处理纪实照片的表面与层次；题名、作者与年代均依来源页著录。
+description_en: Under the human world comes the documentary photograph work Indian construction workers at Boulder Dam, Nevada
+  - NARA - 298638 (an unknown maker, 1930s) from North America, on the labour theme. Watch how the eye is led, how light and
+  dark are spread, and how the surface of the material reads.
+why_here_zh: 选入Indian construction workers at Boulder Dam, Nevada - NARA - 298638，是为了给北美序列的劳作题材补一件纪实照片（佚名，1930s）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: The North America sequence keeps Indian construction workers at Boulder Dam, Nevada - NARA - 298638 (an unknown
+  maker, 1930s) for its documentary photograph handling of the labour theme; set beside neighbouring periods in the same sequence,
+  both change and continuity come into view.
 story_routes:
 - faith-visualized
 technique_tags:
@@ -114,14 +111,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1930s, for comparison with related works across periods.
+purpose_en: Indian construction workers at Boulder Dam, Nevada - NARA - 298638 (an unknown maker, 1930s) fills a documentary
+  photograph place in the North America sequence, allowing comparison of composition and materials.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1930s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 1930s的北美纪实照片参照：Indian construction workers at Boulder Dam, Nevada - NARA - 298638，可与相邻时段的作品并置阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Indian construction workers at Boulder Dam, Nevada - NARA - 298638](https://photo20c.chenhua.net/photos/1930s/auto-ec62a2e9-7275eae6.jpg)

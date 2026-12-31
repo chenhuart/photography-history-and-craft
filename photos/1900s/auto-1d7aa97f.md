@@ -80,18 +80,14 @@ note: '一张 1900 年的纪实照片：布里斯班伍伦加巴（Woolloongabba
   看这张照片先读招牌与门面的细节——店名、营业方式如何被展示；再看街道的宽度与铺装、行人的衣着：世纪之交布里斯班一条普通街道的日常节奏，就藏在这帧影像里。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《StateLibQld 1 47452 William Ross' Butcher Shop in Ipswich Road, Woolloongabba, 1》，作者或署名为State
-  Library of Queensland，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1900 documentary photograph of William Ross'' butcher shop on Ipswich Road, Woolloongabba, Brisbane. Record
-  from the John Oxley Library, State Library of Queensland, public domain via Wikimedia Commons.
-
-  Shop street scenes were a stable subject of urban photography at the turn of the century: signboards, facades, showcases
-  and people on the street formed the commercial profile of a street. Woolloongabba was an early development corridor in Brisbane''s
-  southeastern neighbourhood. Shops along Ipswich Road were already lined with shops at the end of the 19th century - small
-  shops such as butcher s'
-why_here_zh: 《StateLibQld 1 47452 William Ross' Butcher Shop in 》（State Library of Queensland，1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: StateLibQld 1 47452 William Ross' Butcher Shop in Ipswich Road, Woollo (State Library of Queensland, 1900) adds
-  a 纪实照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: StateLibQld 1 47452 William Ross' Butcher Shop in Ipswich Road, Woolloongabba, 1900（State Library of Queensland，1900）——跨地域的纪实照片，街巷题材，列在人间主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: Under the human world comes the documentary photograph work StateLibQld 1 47452 William Ross' Butcher Shop
+  in Ipswich Road, Woolloongabba, 1900 (State Library of Queensland, 1900) from a transregional context, on the streets theme.
+  Watch how the eye is led, how light and dark are spread, and how the surface of the material reads.
+why_here_zh: 跨地域序列用StateLibQld 1 47452 William Ross' Butcher Shop in Ipswich Road, Woolloongabba, 1900（State Library of Queensland，1900）来代表纪实照片在街巷题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: 'Two things secure StateLibQld 1 47452 William Ross'' Butcher Shop in Ipswich Road, Woolloongabba, 1900 (State
+  Library of Queensland, 1900) its place in the transregional sequence: its documentary photograph medium and its comparability
+  on the streets theme; set with works from elsewhere, photography traditions can be seen in flux.'
 story_routes:
 - faces
 technique_tags:
@@ -113,14 +109,18 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: In the transregional sequence, StateLibQld 1 47452 William Ross' Butcher Shop in Ipswich Road, Woolloongabba,
+  1900 (State Library of Queensland, 1900) serves as a documentary photograph example of streets imagery.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看跨地域纪实照片在这一时期的样子，可以把StateLibQld 1 47452 William Ross' Butcher Shop in Ipswich Road, Woolloongabba, 1900（State
+  Library of Queensland，1900）与同序列作品对照着读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![StateLibQld 1 47452 William Ross' Butc](https://photo20c.chenhua.net/photos/1900s/auto-1d7aa97f-5daa8b50.jpg)

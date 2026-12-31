@@ -82,17 +82,13 @@ note: '一帧 1961 年 9 月的航天影像：水星太空舱的水上离舱训�
   补充：画面中舱体漂浮水面，宇航员正在离舱动作，舱顶天线伸出；帧编号 s61-03256，出自约翰逊航天中心档案。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《MERCURY CAPSULE - WATER EGRESS TRAINING (s61-03256)》，作者或署名为NASA，年代著录为1961。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A spaceflight image from September 1961: Mercury space capsule''s water evacuation training. The source record
-  attributes it to the water recovery process at the end of the "Mercury-Atlas 4" (MA-4) mission, number s61-03256, cataloged
-  by Johnson Space Center, NASA work, public domain.
-
-  The astronauts of the Mercury Project were mostly selected from naval pilots. Water splashdown and escape from the cabin
-  are therefore compulsory courses: the capsule floats on the water, and the astronauts have to untie the restraints, push
-  out the hatch, and complete the action of abandoning the ship. "Survival'
-why_here_zh: 《MERCURY CAPSULE - WATER EGRESS TRAINING (s61-03256》（NASA，1961）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: MERCURY CAPSULE - WATER EGRESS TRAINING (s61-03256) (NASA, 1961) adds a 航天影像 sample to the 太空 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: MERCURY CAPSULE - WATER EGRESS TRAINING (s61-03256)（NASA，1961）收在人间主题之下，太空，航天影像，街巷题材。它可与同地区及跨年代的街巷题材作品对照，看同一种题材怎样被不同的航天影像处理。
+description_en: NASA's MERCURY CAPSULE - WATER EGRESS TRAINING (s61-03256) (1961) renders the streets theme in spaceflight
+  image, within the human world line of space. Note how the view is framed, what is kept and what is left out, and the marks
+  the material leaves.
+why_here_zh: 在太空序列里，MERCURY CAPSULE - WATER EGRESS TRAINING (s61-03256)（NASA，1961）是航天影像与街巷题材的一件样本；与同地区及跨地域的作品对读，可看出太空摄影在年代与媒介上的延续。
+why_here_en: MERCURY CAPSULE - WATER EGRESS TRAINING (s61-03256) was chosen to give the space sequence a spaceflight image
+  work on the streets theme (NASA, 1961); it reads well against entries from the same region and from other periods.
 story_routes:
 - pilgrimage-trade-court
 technique_tags:
@@ -114,14 +110,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1961, for comparison with related works across periods.
+purpose_en: 'A spaceflight image entry for the space sequence: MERCURY CAPSULE - WATER EGRESS TRAINING (s61-03256) (NASA,
+  1961), set beside works of the same region and period.'
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1961，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 太空序列又多了一件航天影像：MERCURY CAPSULE - WATER EGRESS TRAINING (s61-03256)（NASA，1961），可与街巷题材的其他作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![MERCURY CAPSULE - WATER EGRESS TRAININ](https://photo20c.chenhua.net/photos/1960s/auto-f50ae1d5-f1daf1d5.jpg)

@@ -72,21 +72,25 @@ version_status: original
 provenance_note: 维基共享资源文件页：File:Streetside Congregation, Outside the Labor Temple where the conference called by the Steinbeck
   Committee during the cotton strike is being held. Bakersfield, California. November 1938. - Flickr - polkbritton.jpg；Public
   domain；数字复制件。
-description_zh: 在美洲的美洲历史摄影脉络里，《Streetside Congregation, Outside the Labor Temple where the conference called by the Stein》（Britt
-  Fuller from Tallahassee, United States of Am，约1938年）是一件以纪实摄影完成的日常题材作品。读图时可以把它当作一次视觉选择的记录：画面保留了哪些细节、舍弃了哪些信息，纪实摄影的材质又如何改变观看节奏，都可以与来源页的档案说明互相印证。
-description_en: Streetside Congregation, Outside the Labor Temple where the conference called by the Stein (Britt Fuller from
-  Tallahassee, United States of Am, c. 1938) is a Documentary photograph work from the Americas, placed within Historical
-  photography of The Americas and centred on the theme of everyday life. Look first at the organisation of the picture and
-  the handling of materials, then return to the source page for title, medium and collection details.
-note: 在美洲的美洲历史摄影脉络里，《Streetside Congregation, Outside the Labor Temple where the conference called by the Stein》（Britt Fuller
-  from Tallahassee, United States of Am，约1938年）是一件以纪实摄影完成的日常题材作品。读图时可以把它当作一次视觉选择的记录：画面保留了哪些细节、舍弃了哪些信息，纪实摄影的材质又如何改变观看节奏，都可以与来源页的档案说明互相印证。
-purpose_zh: 为美洲序列补充一件纪实摄影样本，扩展该地区在1938年前后的图像脉络，并与相关作品形成对读。
-purpose_en: Adds a Documentary photograph sample to the the Americas sequence, broadening the region's visual record around
-  1938 and supporting comparison with related works.
-why_here_zh: 《Streetside Congregation, Outside the Labor Temple where the 》（Britt Fuller from Tallahassee,，约1938年）纳入美洲图像序列，作为纪实摄影与日常题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察美洲历史摄影在不同年代与媒介条件下的延续与变化。
-why_here_en: In the the Americas sequence, Streetside Congregation, Outside the Labor Temple where the conference called by
-  (Britt Fuller from Tallahassee, United St, 1938) serves as a Documentary photograph example of everyday life imagery and
-  a point of comparison with related works from the same region and across regions.
+description_zh: 《Streetside Congregation, Outside the Labor Temple where the conference called by the Steinbeck Committee
+  during the cotton strike is being held. Baker》（Britt Fuller from Tallahassee, United States of America，1938）收在人间主题之下，美洲，纪实摄影，日常题材。它可与同地区及跨年代的日常题材作品对照，看同一种题材怎样被不同的纪实摄影处理。
+description_en: Britt Fuller from Tallahassee, United States of America's Streetside Congregation, Outside the Labor Temple
+  where the conference called by the Steinbeck Committee during the cotton strike is being held. Baker (1938) renders the
+  daily life theme in documentary photography, within the human world line of the Americas. Note how the view is framed, what
+  is kept and what is left out, and the marks the material leaves.
+note: 《Streetside Congregation, Outside the Labor Temple where the conference called by the Steinbeck Committee during the
+  cotton strike is being held. Baker》（Britt Fuller from Tallahassee, United States of America，1938）收在人间主题之下，美洲，纪实摄影，日常题材。它可与同地区及跨年代的日常题材作品对照，看同一种题材怎样被不同的纪实摄影处理。
+purpose_zh: 美洲序列又多了一件纪实摄影：《Streetside Congregation, Outside the Labor Temple where the conference called by the Steinbeck
+  Committee during the cotton strike is being held. Baker》（Britt Fuller from Tallahassee, United States of America，1938），可与日常题材的其他作品对照。
+purpose_en: 'A documentary photography entry for the Americas sequence: Streetside Congregation, Outside the Labor Temple
+  where the conference called by the Steinbeck Committee during the cotton strike is being held. Baker (Britt Fuller from
+  Tallahassee, United States of America, 1938), set beside works of the same region and period.'
+why_here_zh: 选入《Streetside Congregation, Outside the Labor Temple where the conference called by the Steinbeck Committee during
+  the cotton strike is being held. Baker》，是为了给美洲序列的日常题材补一件纪实摄影（Britt Fuller from Tallahassee, United States of America，1938）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: 'Two things secure Streetside Congregation, Outside the Labor Temple where the conference called by the Steinbeck
+  Committee during the cotton strike is being held. Baker (Britt Fuller from Tallahassee, United States of America, 1938)
+  its place in the Americas sequence: its documentary photography medium and its comparability on the daily life theme; set
+  with works from elsewhere, photography traditions can be seen in flux.'
 story_routes:
 - landscape-empire-survey
 - social-documentary
@@ -168,26 +172,31 @@ commons_verification:
   object_name: Streetside Congregation, Outside the Labor Temple where the conference called by the Steinbeck Committee during
     the cotton strike is being held. Bakersfield, Ca
   description: Photo by Dorothea Lange.
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+year_audit_round: 45
+year_audit_class: matched_with_time
+year_audit_note: Commons DateTimeOriginal 为带时分的拍摄/上传时间（Taken on 1 November 1938, 00:00），记录年份 1938 疑取自该日期；创作年代待核。
 ---
 
 ## 中文
 
 ![《Streetside Congregation, Outside the Labor Temple where the conference called by the Steinbeck Committee during the cotton strike is being held. Baker》](https://photo20c.chenhua.net/photos/1930s/curated-ame-1938-streetside-congregation-outside--3544d6-51ceb3ec.jpg)
 
-在美洲的美洲历史摄影脉络里，《Streetside Congregation, Outside the Labor Temple where the conference called by the Stein》（Britt Fuller from Tallahassee, United States of Am，约1938年）是一件以纪实摄影完成的日常题材作品。读图时可以把它当作一次视觉选择的记录：画面保留了哪些细节、舍弃了哪些信息，纪实摄影的材质又如何改变观看节奏，都可以与来源页的档案说明互相印证。
+《Streetside Congregation, Outside the Labor Temple where the conference called by the Steinbeck Committee during the cotton strike is being held. Baker》（Britt Fuller from Tallahassee, United States of America，1938）收在人间主题之下，美洲，纪实摄影，日常题材。它可与同地区及跨年代的日常题材作品对照，看同一种题材怎样被不同的纪实摄影处理。
 
 美洲的图像历史跨越多种媒介、语言与政治共同体。纪实摄影作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 美洲图像史横跨前哥伦布时期的玛雅、特奥蒂瓦坎、莫切壁画与手抄本，殖民时期新西班牙、秘鲁/库斯科、基多和巴西的宗教画与种姓图，19世纪民族风景与历史画，以及美国现代主义、墨西哥壁画运动、拉美、加勒比和加拿大的现当代绘画。阅读时需要关注殖民权力、奴隶制、移民与土地问题如何进入图像。
 
-本条目为尘画全球绘画史与摄影史扩充计划（2026-12-29）收录条目，目的是补入美洲的纪实摄影样本，用于扩展该地区在1938年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+条目信息据维基共享资源文件页与许可元数据核录（2026-12-29），作品的原作版权状态按其上的标注。本页不对公版或开放许可原作主张新的版权，亦不把图像当作真伪、断代或归属的最终结论。
 
 ## English
 
 ![Streetside Congregation, Outside the Labor Temple where the conference called by the Steinbeck Committee during the cotton strike is being held. Baker](https://photo20c.chenhua.net/photos/1930s/curated-ame-1938-streetside-congregation-outside--3544d6-51ceb3ec.jpg)
 
-Streetside Congregation, Outside the Labor Temple where the conference called by the Stein (Britt Fuller from Tallahassee, United States of Am, c. 1938) is a Documentary photograph work from the Americas, placed within Historical photography of The Americas and centred on the theme of everyday life. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+Britt Fuller from Tallahassee, United States of America's Streetside Congregation, Outside the Labor Temple where the conference called by the Steinbeck Committee during the cotton strike is being held. Baker (1938) renders the daily life theme in documentary photography, within the human world line of the Americas. Note how the view is framed, what is kept and what is left out, and the marks the material leaves.
 
 The visual history of The Americas spans many media, languages and political communities. Documentary photograph works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 
-The record was added in the 29 December 2026 global painting-history expansion and photography companion batch to broaden coverage of 美洲. It is compiled from the Wikimedia Commons file page and its license metadata (checked 29 December 2026); image rights follow the source page's marking (Public domain). The record does not claim a new copyright in the underlying work and is not a final attribution or dating judgement. Look first at framing, pose, dress and setting, then verify photographer, date, process and collection on the source page, attending to the relation between photographer and sitter.
+Source: the Wikimedia Commons file page and its licence metadata (checked 29 December 2026); title, maker, date and medium follow that page, and the copyright status of the underlying work is as marked there. This page claims no new copyright in the public-domain or openly licensed work and is not a final attribution or dating judgement.

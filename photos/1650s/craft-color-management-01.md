@@ -69,16 +69,17 @@ note: '一张 1653 年书籍印刷商印记（Druckermarke）的彩色照片：�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 031cb37396c8199fe8d150a5f44031ea6b55211302532981550acc60ce52c923
-description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《印刷商印记（1653）》，作者或署名为Scanned by Aristeas (Roman Eisele). Book，年代著录为1653。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A color photograph of a book printer''s mark (Druckermarke) of 1653: from Poemata by Nicholas Hesius the
-  Elder, printed by Officina Elseviriorum; scan signed Aristeas (Roman Eisele), from Wikimedia Commons, public domain. The
-  printer''s mark was the trademark of publishing houses in the early modern period: stamped on the title page of a book,
-  it was both a signature and an advertisement. The Elzevir family was one of the most well-known publishing brands in Europe
-  in the 17th century. It was famous for its small format, portable editions and strict quality control. The mark was a certificate
-  of'
-why_here_zh: 《印刷商印记（1653）》（Scanned by Aristeas (Roman E，1653）为欧洲序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Nikolaes Heinsius the Elder, Poemata (Elzevier 1653), Druckermarke.jpg (Scanned by Aristeas (Roman Eisele).,
-  1653) adds a 彩色照片 sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+description_zh: Nikolaes Heinsius the Elder, Poemata (Elzevier 1653), Druckermarke.jpg（Scanned by Aristeas (Roman Eisele).
+  Book printed by the Officina Elseviriorum (Elzevier/Elsevier pri，1653）是一件欧洲彩色照片作品，题材为历史。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: Nikolaes Heinsius the Elder, Poemata (Elzevier 1653), Druckermarke.jpg (Scanned by Aristeas (Roman Eisele).
+  Book printed by the Officina Elseviriorum (Elzevier/Elsevier pri, 1653) is a colour photograph work from Europe, belonging
+  to the history theme under history. Look first at how the subject is arranged and how the surface of the colour photograph
+  is handled; title, maker and date follow the source record.
+why_here_zh: 选入Nikolaes Heinsius the Elder, Poemata (Elzevier 1653), Druckermarke.jpg，是为了给欧洲序列的历史题材补一件彩色照片（Scanned by Aristeas
+  (Roman Eisele). Book printed by the Officina Elseviriorum (Elzevier/Elsevier pri，1653）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: Nikolaes Heinsius the Elder, Poemata (Elzevier 1653), Druckermarke.jpg (Scanned by Aristeas (Roman Eisele). Book
+  printed by the Officina Elseviriorum (Elzevier/Elsevier pri, 1653) is in the Europe sequence because it turns the history
+  theme into a colour photograph image; read with other entries, differences of period and medium come to the fore.
 story_routes:
 - city-architecture
 technique_tags:
@@ -100,7 +101,9 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated 1653, for comparison with related works across periods.
+purpose_en: Nikolaes Heinsius the Elder, Poemata (Elzevier 1653), Druckermarke.jpg (Scanned by Aristeas (Roman Eisele). Book
+  printed by the Officina Elseviriorum (Elzevier/Elsevier pri, 1653) enters the Europe sequence as a colour photograph specimen
+  for comparison across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: pre19century
@@ -111,10 +114,13 @@ image_bytes: 485522
 image_original_sha256: 97ceeda8c56c723d0f9b6ba4a9383a33697be046e6ffe433f14ae599d9844c91
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件彩色照片样本，年代著录为1653，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Nikolaes Heinsius the Elder, Poemata (Elzevier 1653), Druckermarke.jpg（Scanned by Aristeas (Roman Eisele). Book
+  printed by the Officina Elseviriorum (Elzevier/Elsevier pri，1653）放进欧洲摄影的历史线索，与同序列的彩色照片作品互相参看。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![印刷商印记（1653）](https://upload.wikimedia.org/wikipedia/commons/0/0d/Nikolaes_Heinsius_the_Elder%2C_Poemata_%28Elzevier_1653%29%2C_Druckermarke.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)

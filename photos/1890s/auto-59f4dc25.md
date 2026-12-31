@@ -80,17 +80,14 @@ note: '一张 1890 年的照片：伦敦国王街（King William Street）。记
   看这张照片先找街道的透视与建筑立面：维多利亚时代的银行与商行为石造古典立面；再看马车与行人的密度——金融城的速度感全在人流里；最后找招牌与店招，那是商业伦敦的文字景观。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《King William Street 1890》，作者或署名为作者不详（源站未著录），年代著录为1890。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1890 photo of King William Street, London. Record from the collection of Francis Frith (1822–1898), now
-  in the public domain on Wikimedia Commons with permission from Pamlin Pictures; File:King William Street 1890.jpg.
-
-  Frith was one of the most important British landscape photographers in the Victorian era: from Liverpool to Egypt and the
-  Holy Land, he used the "travel photography + publishing" model to take photos of British and Mediterranean landscapes and
-  sell them to people. He established a large-scale studio and distribution network in the 1850s. His collection was still
-  heavily licen'
-why_here_zh: 《King William Street 1890》（作者不详（源站未著录），1890）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: King William Street 1890 (作者不详（源站未著录）, 1890) adds a 纪实照片 sample to the 欧洲 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: King William Street 1890（佚名，1890）是欧洲的一件纪实照片作品，题材属街巷，归在人间主题之下。看的时候可留意它怎样安排画面主体、如何处理纪实照片的表面与层次；题名、作者与年代均依来源页著录。
+description_en: an unknown maker's King William Street 1890 (1890) renders the streets theme in documentary photograph, within
+  the human world line of Europe. Note how the view is framed, what is kept and what is left out, and the marks the material
+  leaves.
+why_here_zh: 把King William Street 1890（佚名，1890）放进欧洲序列，既补纪实照片样本，也给街巷题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: 'Two things secure King William Street 1890 (an unknown maker, 1890) its place in the Europe sequence: its documentary
+  photograph medium and its comparability on the streets theme; set with works from elsewhere, photography traditions can
+  be seen in flux.'
 story_routes:
 - children-mothers-family
 technique_tags:
@@ -112,14 +109,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1890, for comparison with related works across periods.
+purpose_en: 'A documentary photograph entry for the Europe sequence: King William Street 1890 (an unknown maker, 1890), set
+  beside works of the same region and period.'
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1890，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进欧洲序列的纪实照片：King William Street 1890（佚名，1890），与同一脉络的其他条目互相参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![King William Street 1890](https://photo19c.chenhua.net/photos/1890s/auto-59f4dc25-e3b7a6c1.jpg)

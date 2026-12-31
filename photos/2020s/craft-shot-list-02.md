@@ -69,17 +69,13 @@ note: '一张 2021 年 12 月 10 日拍摄的手绘故事板照片，Iván Lópe
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: c8592b01b2f9be62a687a71107e7ae95b8d59c2ca3752605e97b79954d026c91
-description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《手绘故事板》，作者或署名为Iván López Fuente，年代著录为2021-12-10。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A hand-drawn storyboard photo taken on December 10, 2021, photographed by Iván López Fuente, licensed under
-  CC BY-SA 4.0; the title of the source site is "Storyboard - Iván López Fuente".
-
-  The original note reads as "a visual version of the shot list": the shots are drawn out in advance, frame by frame - and
-  executed according to priority on set. The shooting list is a priority list of the picture: a hand-drawn storyboard pre-draws
-  the shots one by one, and executes them according to priority on set; the list does not limit creativity, but arranges creativity
-  in advance - leaving room for on-si'
-why_here_zh: 《手绘故事板》（Iván López Fuente，2021-12-10）为欧洲序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Storyboard - Iván López Fuente.jpg (Iván López Fuente, 2021-12-10) adds a 彩色照片 sample to the 欧洲 sequence for
-  comparison across periods, media and visual conventions.
+description_zh: Storyboard - Iván López Fuente.jpg（Iván López Fuente，2021-12-10）是一件欧洲彩色照片作品，题材为技艺。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: Storyboard - Iván López Fuente.jpg (Iván López Fuente, 2021-12-10) is a colour photograph work from Europe
+  on the 技艺 theme, set with the craft works of the sequence. Begin with the overall layout, then move to local detail and
+  surface.
+why_here_zh: Storyboard - Iván López Fuente.jpg（Iván López Fuente，2021-12-10）在欧洲序列中的位置由两点决定：彩色照片的媒材身份，以及技艺题材上的可比性；与跨地区作品并置，可见摄影传统的流变。
+why_here_en: Storyboard - Iván López Fuente.jpg was chosen to give the Europe sequence a colour photograph work on the 技艺
+  theme (Iván López Fuente, 2021-12-10); it reads well against entries from the same region and from other periods.
 story_routes:
 - war-disaster-witness
 technique_tags:
@@ -101,7 +97,8 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated 2021-12-10, for comparison with related works across periods.
+purpose_en: Brings Storyboard - Iván López Fuente.jpg (Iván López Fuente, 2021-12-10) into the Europe sequence as a colour
+  photograph reference point for the 技艺 theme.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -112,10 +109,12 @@ image_bytes: 167462
 image_original_sha256: f4fb33b83ce2a9a791ef9d96b417b654860b3882ffbc1e75b131d395e6b04069
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件彩色照片样本，年代著录为2021-12-10，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 欧洲序列又多了一件彩色照片：Storyboard - Iván López Fuente.jpg（Iván López Fuente，2021-12-10），可与技艺题材的其他作品对照。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

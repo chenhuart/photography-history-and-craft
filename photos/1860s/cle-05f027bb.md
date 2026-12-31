@@ -74,17 +74,14 @@ note: '一张 1865 年的照片：《切斯特的桥街》（Bridge Street, Ches
   补充：画面为切斯特的桥街，街道与建筑立面构成主体；观看时先找街道的走向，再看建筑立面的排布——1865 年的英国小镇街景。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Bridge Street, Chester》，作者或署名为Augustus Kelham，年代著录为1865。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1865 photograph: Bridge Street, Chester. Recorded as Augustus Kelham (1819–1897), Cleveland Museum of
-  Art (No. 1996.246), open to CC0. There is no description attached to the source site, and the picture is based on the title.
-
-  Kelham was a photographer from Chester, England. He left a batch of local street scene images from the 1850s and 1960s,
-  which belong to the archives of early professional photography in Britain. Bridge Street in Chester is adjacent to the River
-  Dee Bridge. Medieval "streets" (streets often refer to paved streets in England) were the main thoroughfares in the city;
-  the'
-why_here_zh: 《Bridge Street, Chester》（Augustus Kelham，1865）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Bridge Street, Chester (Augustus Kelham, 1865) adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: 跨地域的人间主题下收有街巷题材的纪实照片作品Bridge Street, Chester（Augustus Kelham，1865）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: Bridge Street, Chester (Augustus Kelham, 1865) is a documentary photograph work from a transregional context
+  on the streets theme, set with the human world works of the sequence. Begin with the overall layout, then move to local
+  detail and surface.
+why_here_zh: Bridge Street, Chester（Augustus Kelham，1865）被收进跨地域序列，看重的是它的纪实照片质地与街巷题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: Augustus Kelham's Bridge Street, Chester (1865) appears in the transregional sequence for the texture of its
+  documentary photograph and its handling of the streets theme; placed with works from other periods, lines of continuity
+  and break become clearer.
 story_routes:
 - faces
 technique_tags:
@@ -106,14 +103,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1865, for comparison with related works across periods.
+purpose_en: Adds Augustus Kelham's Bridge Street, Chester (1865) to the transregional sequence as a further documentary photograph
+  sample to read alongside related works.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1865，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为跨地域序列添一件纪实照片：Bridge Street, Chester，Augustus Kelham，1865——可与跨年代条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Bridge Street, Chester](https://photo19c.chenhua.net/photos/1860s/cle-05f027bb-6c09b616.jpg)

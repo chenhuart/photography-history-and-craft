@@ -82,17 +82,13 @@ note: '一张 1931–1932 年的东京街景照片：神田神保町的铃兰通
   看这张照片先看招牌与建筑风格——复兴年代的街景比战前更规整；一张街道照片里的城市，是经历过灾难后重新组织的城市。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于东亚图像序列的纪实照片文献《Lily Bell Street in Kanda Jinbocho 1931》，作者或署名为作者不详（源站未著录），年代著录为1931。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo of a Tokyo street scene from 1931–1932: Suzuran-dōri in Kanda Jimbocho. Source site description:
-  This is Suzuran Street in Jimbocho, Kanda after the Great Kanto Earthquake. The image is from page 149 of "Meiji, Taisho,
-  Showa Tokyo Photo Collection". Unattributed record, released via Wikimedia Commons, public domain.
-
-  The picture is a streetscape: shops, signboards and pedestrians form the main body; Suzuran-dori is part of the Jimbocho
-  Book Street, and the post-earthquake revival streetscape therefore bears the mark of the reconstruction era - the photos
-  record not only the street, but'
-why_here_zh: 《Lily Bell Street in Kanda Jinbocho 1931》（作者不详（源站未著录），1931）为东亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Lily Bell Street in Kanda Jinbocho 1931 (作者不详（源站未著录）, 1931) adds a 纪实照片 sample to the 东亚 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: 作为东亚的一件纪实照片，Lily Bell Street in Kanda Jinbocho 1931（佚名，1931）把街巷题材放在人间主题里呈现。看画面时可先找到视线落点，再看纪实照片的材质怎样改变观看的节奏。
+description_en: The East Asia work Lily Bell Street in Kanda Jinbocho 1931 (an unknown maker, 1931) is made in documentary
+  photograph. Note the arrangement of the subject, the setting behind it, and the grain and marks particular to the documentary
+  photograph.
+why_here_zh: 给东亚序列添上Lily Bell Street in Kanda Jinbocho 1931（佚名，1931），理由与纪实照片和街巷有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: Lily Bell Street in Kanda Jinbocho 1931 was chosen to give the East Asia sequence a documentary photograph work
+  on the streets theme (an unknown maker, 1931); it reads well against entries from the same region and from other periods.
 story_routes:
 - light
 technique_tags:
@@ -114,14 +110,17 @@ related:
 - aic-articles-of-china-1843
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
-purpose_en: Adds a 纪实照片 sample to the 东亚 sequence, dated 1931, for comparison with related works across periods.
+purpose_en: 'A documentary photograph entry for the East Asia sequence: Lily Bell Street in Kanda Jinbocho 1931 (an unknown
+  maker, 1931), set beside works of the same region and period.'
 collection_tier: core
-purpose_zh: 为东亚图像序列补充一件纪实照片样本，年代著录为1931，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Lily Bell Street in Kanda Jinbocho 1931（佚名，1931）在东亚序列中占一个纪实照片的位置，便于比较同题材作品的构图与材料。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Lily Bell Street in Kanda Jinbocho 1931](https://photo20c.chenhua.net/photos/1930s/auto-08ff7fa1-27867bb2.jpg)

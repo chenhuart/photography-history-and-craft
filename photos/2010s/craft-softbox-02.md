@@ -71,17 +71,14 @@ note: '一张 2013 年 3 月 26 日拍摄的器材照片：相机热靴上的外
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: cde5ee5af280befe820b1674115729fee69c38028ec64270be5b646dbf7d5394
-description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《机顶闪外接柔光箱》，作者或署名为Dmitry Makeev，年代著录为2013-03-26 17:22:53。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An equipment photo taken on March 26, 2013: an external flash on the camera’s hot shoe with a small softbox,
-  photographed by Dmitry Makeev, licensed under CC BY-SA 4.0; the title of the source site is “Digital Studio Flash, Softbox
-  Installed”.
-
-  The original note reads "the most common portable connection method of a softbox": a hot shoe flash and a small softbox,
-  showing how the softbox can be moved from a small studio to an outdoor shooting location. The soft light box turns the hard
-  light of the flash into a large area of ​​soft light: the larger the light source area, the softer the shadow;'
-why_here_zh: 《机顶闪外接柔光箱》（Dmitry Makeev，2013-03-26 17:22:53）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Digital studio flash, Mount softbox.jpg (Dmitry Makeev, 2013-03-26 17:22:53) adds a 彩色照片 sample to the 跨地域 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: 跨地域的技艺题材作品Digital studio flash, Mount softbox.jpg（Dmitry Makeev，2013-03-26 17:22:53）以彩色照片完成。读这张图时不妨留意主体的安排、背景的衬托，以及彩色照片特有的质感与痕迹。
+description_en: A colour photograph work from a transregional context, Digital studio flash, Mount softbox.jpg (Dmitry Makeev,
+  2013-03-26 17:22:53) presents the 技艺 theme under craft. Find where the eye settles first, then see how the colour photograph
+  surface changes the pace of looking.
+why_here_zh: 给跨地域序列添上Digital studio flash, Mount softbox.jpg（Dmitry Makeev，2013-03-26 17:22:53），理由与彩色照片和技艺有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: The transregional sequence keeps Digital studio flash, Mount softbox.jpg (Dmitry Makeev, 2013-03-26 17:22:53)
+  for its colour photograph handling of the 技艺 theme; set beside neighbouring periods in the same sequence, both change and
+  continuity come into view.
 story_routes:
 - orientalism-countergaze
 technique_tags:
@@ -103,7 +100,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2013-03-26 17:22:53, for comparison with related works across periods.
+purpose_en: Digital studio flash, Mount softbox.jpg (Dmitry Makeev, 2013-03-26 17:22:53) fills a colour photograph place in
+  the transregional sequence, allowing comparison of composition and materials.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -114,10 +112,12 @@ image_bytes: 346514
 image_original_sha256: d411af3495c657ec26bfd07f912e59ef55c7a1b926e5f5e5bc32b6f7753a5156
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2013-03-26 17:22:53，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Dmitry Makeev的Digital studio flash, Mount softbox.jpg（2013-03-26 17:22:53）为跨地域序列补上一件彩色照片，可与同代及后世的同类作品对看。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

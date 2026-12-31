@@ -64,19 +64,19 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Island wake produced by Antipodes Islands south of New Zealand (sl4-137-3655).jpg；Public domain；数字复制件。
-description_zh: 《Island wake produced by Antipodes Islands south of New Zealand (sl4-137-3655)》（NASA Johnson Space Center，约1973年）以航天摄影创作，属于大洋洲的科学影像题材。它可作为理解航天与遥感摄影的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
-description_en: 'Created around 1973 by NASA Johnson Space Center, Island wake produced by Antipodes Islands south of New
-  Zealand (sl4-137-3655) belongs to the visual tradition of Oceania and is rendered in Space photography. It can be read as
-  a scientific imagery image within Space and remote-sensing photography: begin with composition, light and surface, then
-  check the source page for cataloguing and rights.'
-note: 《Island wake produced by Antipodes Islands south of New Zealand (sl4-137-3655)》（NASA Johnson Space Center，约1973年）以航天摄影创作，属于大洋洲的科学影像题材。它可作为理解航天与遥感摄影的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
-purpose_zh: 为大洋洲序列补充一件航天摄影样本，扩展该地区在1973年前后的图像脉络，并与相关作品形成对读。
-purpose_en: Adds a Space photography sample to the Oceania sequence, broadening the region's visual record around 1973 and
-  supporting comparison with related works.
-why_here_zh: 《Island wake produced by Antipodes Islands south of New Zeala》（NASA Johnson Space Center，约1973年）纳入大洋洲图像序列，作为航天摄影与科学影像题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察航天与遥感摄影在不同年代与媒介条件下的延续与变化。
-why_here_en: In the Oceania sequence, Island wake produced by Antipodes Islands south of New Zealand (sl4-137-3655) (NASA
-  Johnson Space Center, 1973) serves as a Space photography example of scientific imagery imagery and a point of comparison
-  with related works from the same region and across regions.
+description_zh: 《Island wake produced by Antipodes Islands south of New Zealand (sl4-137-3655)》（NASA Johnson Space Center，1973）收在人间主题之下，大洋洲，航天摄影，科学影像题材。它可与同地区及跨年代的科学影像题材作品对照，看同一种题材怎样被不同的航天摄影处理。
+description_en: Island wake produced by Antipodes Islands south of New Zealand (sl4-137-3655) (NASA Johnson Space Center,
+  1973) is a work from Oceania in spaceflight photograph on the scientific imaging theme. Composition, light and the handling
+  of the material all reward a close look; catalogue details follow the source page.
+note: 《Island wake produced by Antipodes Islands south of New Zealand (sl4-137-3655)》（NASA Johnson Space Center，1973）收在人间主题之下，大洋洲，航天摄影，科学影像题材。它可与同地区及跨年代的科学影像题材作品对照，看同一种题材怎样被不同的航天摄影处理。
+purpose_zh: 大洋洲序列的航天摄影一栏里添上《Island wake produced by Antipodes Islands south of New Zealand (sl4-137-3655)》（NASA Johnson Space
+  Center，1973），供同题材作品交错参照。
+purpose_en: Island wake produced by Antipodes Islands south of New Zealand (sl4-137-3655) (NASA Johnson Space Center, 1973)
+  fills a spaceflight photograph place in the Oceania sequence, allowing comparison of composition and materials.
+why_here_zh: 《Island wake produced by Antipodes Islands south of New Zealand (sl4-137-3655)》（NASA Johnson Space Center，1973）进入大洋洲序列，补的是航天摄影与科学影像题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: 'Island wake produced by Antipodes Islands south of New Zealand (sl4-137-3655) (NASA Johnson Space Center, 1973)
+  joins the Oceania sequence because it pairs spaceflight photograph with the scientific imaging theme: it can be read against
+  entries from other periods and other regions alike.'
 story_routes:
 - landscape-empire-survey
 - social-documentary
@@ -156,26 +156,31 @@ commons_verification:
   description: SL4-137-3655 (16 Dec. 1973) --- An island wake produced by the Antipodes Islands in the ocean current south
     of New Zealand is seen in this photograph taken from the Skylab space station in Earth orbit. A Skylab 4 crewmen took
     the picture wi
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+year_audit_round: 45
+year_audit_class: matched_creation_year
+year_audit_note: 年份与 Commons 文件页著的 Taken on 16 December 1973 一致。
 ---
 
 ## 中文
 
 ![《Island wake produced by Antipodes Islands south of New Zealand (sl4-137-3655)》](https://photo20c.chenhua.net/photos/1970s/curated-oce-1973-island-wake-produced-by-antipode-025599-0491ca22.jpg)
 
-《Island wake produced by Antipodes Islands south of New Zealand (sl4-137-3655)》（NASA Johnson Space Center，约1973年）以航天摄影创作，属于大洋洲的科学影像题材。它可作为理解航天与遥感摄影的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
+《Island wake produced by Antipodes Islands south of New Zealand (sl4-137-3655)》（NASA Johnson Space Center，1973）收在人间主题之下，大洋洲，航天摄影，科学影像题材。它可与同地区及跨年代的科学影像题材作品对照，看同一种题材怎样被不同的航天摄影处理。
 
 大洋洲的图像历史跨越多种媒介、语言与政治共同体。湿版摄影作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 大洋洲并非单一风格区域：波利尼西亚、密克罗尼西亚、美拉尼西亚与澳大利亚各有航海、岩画、木雕与肖像传统。18世纪库克航行的版画与水彩把太平洋带入欧洲印刷文化，19世纪殖民风景与毛利肖像又形成新的视觉档案。观看时需区分原住民文化实践与欧洲探险、传教和殖民收藏的再再现。
 
-本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入大洋洲的湿版摄影样本，用于扩展该地区在1973年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先看取景、人物姿态、服饰与环境细节，再核对来源页所记摄影者、年代、工艺与收藏信息，并注意摄影者与被摄者之间的观看关系。
+条目信息据维基共享资源文件页与许可元数据核录（2026-12-29），作品的原作版权状态按其上的标注。本页不对公版或开放许可原作主张新的版权，亦不把图像当作真伪、断代或归属的最终结论。
 
 ## English
 
 ![Island wake produced by Antipodes Islands south of New Zealand (sl4-137-3655)](https://photo20c.chenhua.net/photos/1970s/curated-oce-1973-island-wake-produced-by-antipode-025599-0491ca22.jpg)
 
-Created around 1973 by NASA Johnson Space Center, Island wake produced by Antipodes Islands south of New Zealand (sl4-137-3655) belongs to the visual tradition of Oceania and is rendered in Space photography. It can be read as a scientific imagery image within Space and remote-sensing photography: begin with composition, light and surface, then check the source page for cataloguing and rights.
+Island wake produced by Antipodes Islands south of New Zealand (sl4-137-3655) (NASA Johnson Space Center, 1973) is a work from Oceania in spaceflight photograph on the scientific imaging theme. Composition, light and the handling of the material all reward a close look; catalogue details follow the source page.
 
 The visual history of Oceania spans many media, languages and political communities. Wet collodion works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 
-The record was added in the 29 December 2026 curated regional-top-up batch to address the relative absence of 大洋洲 in recent museum selections. It is compiled from the Wikimedia Commons file page and its license metadata (checked 29 December 2026); image rights follow the source page's public-domain/CC0 marking. The record does not claim a new copyright in the underlying public-domain work and is not a final attribution or dating judgement. Look first at framing, pose, dress and setting, then verify photographer, date, process and collection on the source page, attending to the relation between photographer and sitter.
+Source: the Wikimedia Commons file page and its licence metadata (checked 29 December 2026); title, maker, date and medium follow that page, and the copyright status of the underlying work is as marked there. This page claims no new copyright in the public-domain or openly licensed work and is not a final attribution or dating judgement.

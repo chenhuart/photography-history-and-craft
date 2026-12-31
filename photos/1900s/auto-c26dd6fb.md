@@ -77,17 +77,13 @@ note: '一张 1900 年的影像记录：Emil Volkers 的木板油画《马厩里
   的马厩题材属于 19 世纪末德国绘画的保守品类：动物、乡村与室内光线的精细刻画。这张小尺寸木板画经拍卖行图录数字化，影像的公开也意味着作品流通史的可见。马厩题材的绘画在 19 世纪末的德国属于保守但稳定的市场品类：动物画有固定的收藏群体。这张小尺寸木板画的拍卖图录影像，记录了作品在流通环节的一次露面。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Emil Volkers Brauner im Stall 1900》，作者或署名为Emil Volkers，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An image from 1900: Emil Volkers’ oil on wood panel Brauner im Stall (Brown Horse in the Stable), signed
-  and dated E. Volkers 1900, dimensions 32.5 × 40 cm, image released by the Dorotheum auction house in Vienna, Wikimedia Commons,
-  public domain.
-
-  The source station records explain the form: signature, date, oil paint and wood board. The small size of the painting board
-  is suitable for private collection and auction circulation. Stable subjects were a common category in German painting at
-  the end of the 19th century: horses were a central asset in agriculture and transportation, and stable sce'
-why_here_zh: 《Emil Volkers Brauner im Stall 1900》（Emil Volkers，1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Emil Volkers Brauner im Stall 1900 (Emil Volkers, 1900) adds a 纪实照片 sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Emil Volkers Brauner im Stall 1900（Emil Volkers，1900）为跨地域的纪实照片作品，题材属街巷，与同序列的人间主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: Emil Volkers Brauner im Stall 1900 (Emil Volkers, 1900) is a documentary photograph work from a transregional
+  context, belonging to the streets theme under the human world. Look first at how the subject is arranged and how the surface
+  of the documentary photograph is handled; title, maker and date follow the source record.
+why_here_zh: 在跨地域序列中，Emil Volkers Brauner im Stall 1900（Emil Volkers，1900）被当作纪实照片与街巷题材的样本使用；同地区与跨地域条目都可与它对照，摄影传统在不同年代的变化由此显形。
+why_here_en: 'Adding Emil Volkers Brauner im Stall 1900 (Emil Volkers, 1900) to the transregional sequence has to do with
+  documentary photograph and streets: it gives this thread one more comparable work and gives transregional comparison a foothold.'
 story_routes:
 - workshop-workshop-collector
 technique_tags:
@@ -109,14 +105,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Adds a documentary photograph work to the transregional sequence — Emil Volkers Brauner im Stall 1900 (Emil Volkers,
+  1900) — for comparison with related entries.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为跨地域序列添一件纪实照片：Emil Volkers Brauner im Stall 1900，Emil Volkers，1900——可与跨年代条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Emil Volkers Brauner im Stall 1900](https://photo20c.chenhua.net/photos/1900s/auto-c26dd6fb-77966aec.jpg)

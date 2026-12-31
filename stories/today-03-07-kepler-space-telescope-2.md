@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:KeplerExoplanets-NearEarthSize-HabitableZone-20150106.png
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Kepler-K2-MissionTimeline-20140808.png
 chapters:
 - title: 缘起
   text: 开普勒航天器于美东时间2009年3月6日22时49分57秒从美国佛罗里达州的卡纳维拉尔角空军基地发射，已确认了130多个系外行星和发现了超过2700颗候选行星。 2013年5月15日，开普勒空间天文台由于反应轮故障以致无法设定望远镜方向，因此被迫停止其搜寻系外行星任务。同年8月15日，NASA宣布放弃两个故障的反应轮，以替代计划使用剩下两个正常的反应轮重新开始工作。
@@ -39,9 +41,10 @@ chapters:
     caption: 克卜勒太空望远镜 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 80
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 开普勒任务（英语：Kepler Mission）是美国国家航空航天局设计来发现环绕着其他恒星之类地行星的空间天文台。使用NASA发展的太空光度计，历经九年多的时间，在绕行太阳的轨道上，观测10万颗恒星的光度，检测是否有行星凌星的现象（以凌日的方法检测行星）。为了纪念德国天文学家开普勒，这个任务被命名为开普勒任务。 开普勒是NASA低成本的发现计划聚焦在科学上的任务。NASA的艾姆斯研究中心是这个任务的主管机关，提供主要的研究人员并负责地面系统的开发、任务的执行和科学资料的分析。开普勒任务进度的处理是由喷射推进实验室执行，贝尔太空科技公司负责开普勒任务飞行系统的开发。

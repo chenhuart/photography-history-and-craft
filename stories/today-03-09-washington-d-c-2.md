@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:2009_DC_Proof.png
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:6th%26ISynagogue.jpg
 chapters:
 - title: 缘起
   text: 华盛顿哥伦比亚特区位于美国东岸的中大西洋地区，属马里兰州和弗吉尼亚州的交界处，两州界河波多马克河由西北向东南流贯特区，形成特区西面的天然界限。成立之初，哥伦比亚特区是一个边长10英里（16公里）的正方形区域，不仅包括特区现在的全部范围，还包括波多马克河西岸弗吉尼亚州亚历山德里亚县，即今日的阿灵顿县以及亚历山德里亚市。特区成立后不久，西岸的居民就因为国会过度重视东岸以及蓄奴等问题，发起回归弗吉尼亚的运动，经他们多次请愿，美国国会于1846年7月9日通过法案，并经弗吉尼亚人民大会批准，将波多马克河南岸的土地交还南方的弗吉尼亚州。
@@ -43,9 +45,10 @@ chapters:
     caption: 华盛顿哥伦比亚特区 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 83
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 华盛顿哥伦比亚特区（英语：Washington, D.C.），正式名称为哥伦比亚特区（District of Columbia、D.C.），简称华盛顿特区、华盛顿D.C.、华盛顿（Washington）或特区（the District），中文又别称华府，是美利坚合众国的首都，为大多数美国联邦政府机关、各国驻美使馆及世界银行、国际货币基金、美洲国家组织等国际组织总部所在地，拥有为数众多的博物馆与文化史迹。 1776年美国独立时的首都是费城，之后首都因美国独立战争与国家新立而屡有变迁，到1785年改定纽约为首都。1790年7月1日，美国国会通过《首都选址法》，决定将首都从纽约迁至波多马克河和安那考斯迪亚河汇合处附近；但完成正式迁都前，以费城为行都。1800年，美国联邦政府部门从费城迁往建设完成的华盛顿，华盛顿开始作为首都正式运作至今。华盛顿哥伦比亚特区实际上是由美国国会直接管辖的联邦地区，因此不属于美国的任何州份。

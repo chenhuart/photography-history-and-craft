@@ -80,17 +80,13 @@ note: '一张 1870 年代（约 1870）的摄影影像，题名《Porcelain Pago
   看这张照片先看塔的层叠结构与塔顶轮廓，再想编号与系列——查尔德的照片不是单张散片，而是一整套可检索的中国档案。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Porcelain Pagoda (No. 197)》，作者或署名为Thomas Child，年代著录为1870s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photographic image from the 1870s (circa 1870) titled Porcelain Pagoda (No. 197) by the British photographer
-  Thomas Child (1841–1898); sourced from the Cleveland Museum of Art (Collection No. 2026.66), open to CC0 1.0.
-
-  The source website does not provide a description of the picture. The confirmable information comes from the title and author:
-  Child is a Western photographer who has lived in China for a long time. He is famous for Chinese architecture, landscapes
-  and social images. His works are known for their solid tone and strong documentary nature. The number No. 197 indicates
-  that this'
-why_here_zh: 《Porcelain Pagoda (No. 197)》（Thomas Child，1870s）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Porcelain Pagoda (No. 197) (Thomas Child, 1870s) adds a 纪实照片 sample to the 跨地域 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: 跨地域的街巷题材作品Porcelain Pagoda (No. 197)（Thomas Child，1870s）以纪实照片完成。读这张图时不妨留意主体的安排、背景的衬托，以及纪实照片特有的质感与痕迹。
+description_en: Porcelain Pagoda (No. 197), made by Thomas Child in 1870s, is from a transregional context, in documentary
+  photograph, on the streets theme. It sits within the human world and the transregional sequence, to be read beside works
+  of the same region and of other periods; details follow the source page.
+why_here_zh: 在跨地域序列中，Porcelain Pagoda (No. 197)（Thomas Child，1870s）被当作纪实照片与街巷题材的样本使用；同地区与跨地域条目都可与它对照，摄影传统在不同年代的变化由此显形。
+why_here_en: Porcelain Pagoda (No. 197) was chosen to give the transregional sequence a documentary photograph work on the
+  streets theme (Thomas Child, 1870s); it reads well against entries from the same region and from other periods.
 story_routes:
 - who-paints-anonymous-women
 technique_tags:
@@ -112,14 +108,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1870s, for comparison with related works across periods.
+purpose_en: Porcelain Pagoda (No. 197) (Thomas Child, 1870s) is added to the transregional sequence for its documentary photograph
+  treatment of the streets theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1870s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Porcelain Pagoda (No. 197)——跨地域序列中的纪实照片条目（1870s），供与同地区及跨区域的街巷题材作品对读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Porcelain Pagoda (No. 197)](https://photo19c.chenhua.net/photos/1870s/cle-c44fc283-6f9d1957.jpg)

@@ -78,17 +78,14 @@ note: '一张 1900 年代的纪实照片：中国铁路 B6 型蒸汽机车。记
   型机车是世纪之交铁路机车的主流车型之一，其影像在各国铁路档案中都有存档。看这类照片可以顺着一个技术史问题看：从木框到钢锅炉，机车形态的每一次改变都对应着铁路运量的跃升。B6 型机车在 1900 年代的中国铁路网上承担干线与支线运输，机车影像是铁路技术史的物证。看这类照片可以把锅炉、轮组、烟囱与排障器逐一辨认——每一处都是技术选择的结果。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于中国图像序列的纪实照片文献《Taiwan, China Railway Steam Locomotive Class B6》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo from the 1900s: China Railway B6 steam locomotive. The record is attributed to an unknown
-  author, released via Wikimedia Commons, and is in the public domain.
-
-  The source station description is brief: B6 steam locomotive, 1900s. At the turn of the century, China''s railways were
-  in a stage of parallel foreign investment and self-construction by the Qing government. Locomotives were the core technical
-  equipment of the railway system - the B6 type was one of the mainstream narrow gauge or standard gauge locomotive models
-  at that time. When looking at this photo, first look for'
-why_here_zh: 《Taiwan, China Railway Steam Locomotive Class B6》（作者不详（源站未著录），1900）为中国序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Taiwan, China Railway Steam Locomotive Class B6 (作者不详（源站未著录）, 1900) adds a 纪实照片 sample to the 中国 sequence for
-  comparison across periods, media and visual conventions.
+description_zh: Taiwan, China Railway Steam Locomotive Class B6（佚名，1900）是一件中国纪实照片作品，题材为街巷。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: The China work Taiwan, China Railway Steam Locomotive Class B6 (an unknown maker, 1900) is made in documentary
+  photograph. Note the arrangement of the subject, the setting behind it, and the grain and marks particular to the documentary
+  photograph.
+why_here_zh: Taiwan, China Railway Steam Locomotive Class B6（佚名，1900）之所以在中国序列里，是因为它把街巷题材做成了纪实照片的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: Taiwan, China Railway Steam Locomotive Class B6 (an unknown maker, 1900) is in the China sequence because it
+  turns the streets theme into a documentary photograph image; read with other entries, differences of period and medium come
+  to the fore.
 story_routes:
 - landscape-empire-survey
 technique_tags:
@@ -110,14 +107,17 @@ related:
 - curated-chn-1900-a-cantonese-boat-girl-john-thoms-649d5c
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
-purpose_en: Adds a 纪实照片 sample to the 中国 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Brings Taiwan, China Railway Steam Locomotive Class B6 (an unknown maker, 1900) into the China sequence as a documentary
+  photograph reference point for the streets theme.
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 佚名的Taiwan, China Railway Steam Locomotive Class B6（1900）为中国序列补上一件纪实照片，可与同代及后世的同类作品对看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

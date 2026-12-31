@@ -80,17 +80,14 @@ note: '一张约 1900 至 1910 年的黑白纪实照片：一群孩子坐在草�
   看这张照片先找那本被两人共读的大开本图文书：世纪之交的公共图书馆与学校，正是靠这样的画面把自己讲给公众听的。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《StateLibQld 2 125327 Group of children》，作者或署名为State Library of Queensland，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A black and white documentary photograph of a group of children sitting on the grass reading, circa 1900-1910,
-  John Oxley Library, State Library of Queensland, accession number StateLibQld 2 125327, public domain. The source station
-  records read: Two girls were holding books, and a boy and a girl were looking over their shoulders to read a large picture
-  book.
-
-  Children and books are the most common "progressive" images in photography at the turn of the century: public education
-  expanded, literacy rates increased, and images of children reading were both records and displays of ideas. The scene'
-why_here_zh: 《StateLibQld 2 125327 Group of children》（State Library of Queensland，1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: StateLibQld 2 125327 Group of children (State Library of Queensland, 1900) adds a 纪实照片 sample to the 跨地域 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: StateLibQld 2 125327 Group of children（State Library of Queensland，1900）是一件跨地域纪实照片作品，题材为面孔。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: A documentary photograph work from a transregional context, StateLibQld 2 125327 Group of children (State
+  Library of Queensland, 1900) presents the faces theme under the human world. Find where the eye settles first, then see
+  how the documentary photograph surface changes the pace of looking.
+why_here_zh: StateLibQld 2 125327 Group of children（State Library of Queensland，1900）进入跨地域序列，补的是纪实照片与面孔题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: 'Adding StateLibQld 2 125327 Group of children (State Library of Queensland, 1900) to the transregional sequence
+  has to do with documentary photograph and faces: it gives this thread one more comparable work and gives transregional comparison
+  a foothold.'
 story_routes:
 - war-disaster-witness
 technique_tags:
@@ -112,14 +109,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Adds a documentary photograph work to the transregional sequence — StateLibQld 2 125327 Group of children (State
+  Library of Queensland, 1900) — for comparison with related entries.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: StateLibQld 2 125327 Group of children（State Library of Queensland，1900）收入跨地域序列，让纪实照片在这一段年代里有了可比对的一件。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![StateLibQld 2 125327 Group of children](https://photo20c.chenhua.net/photos/1900s/auto-4de6ee25-9a83a4bf.jpg)

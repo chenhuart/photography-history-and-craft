@@ -80,17 +80,14 @@ note: '一张 1910 年的纪实照片：匹兹堡矿区的一位斯拉夫族矿�
   来源为维基共享资源，公有领域。看这张照片先注意矿尘之下人物的脸与手：海因的镜头不回避疲惫——他不是为美学拍摄，而是为社会证据拍摄；这张面孔的重量来自它背后的立法史，也来自拍摄者与被摄者之间那种克制的尊重。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Slavic coal miner in Pittsburgh district, 1910》，作者或署名为Lewis Hine，年代著录为1910。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1910 documentary photo of a Slavic miner in the Pittsburgh Mines. Record signed by Lewis Hine, in the New
-  York Public Library Digital Collection, open via Wikimedia Commons, public domain.
-
-  Beginning in 1908, Hine was commissioned by the U.S. National Child Labor Committee to go deep into factories, mining areas,
-  and immigrant communities to take images of laborers; around 1910, he documented a large number of Eastern and Southern
-  European immigrant miners in the Pittsburgh mining area—their faces, scars, and black dust are the most silent testimonies
-  of the Industrial Revolution. These photo'
-why_here_zh: 《Slavic coal miner in Pittsburgh district, 1910》（Lewis Hine，1910）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Slavic coal miner in Pittsburgh district, 1910 (Lewis Hine, 1910) adds a 纪实照片 sample to the 北美 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Slavic coal miner in Pittsburgh district, 1910（Lewis Hine，1910）以纪实照片完成，属于北美的劳作题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: A documentary photograph work from North America, Slavic coal miner in Pittsburgh district, 1910 (Lewis Hine,
+  1910) presents the labour theme under the human world. Find where the eye settles first, then see how the documentary photograph
+  surface changes the pace of looking.
+why_here_zh: 在北美序列中，Slavic coal miner in Pittsburgh district, 1910（Lewis Hine，1910）被当作纪实照片与劳作题材的样本使用；同地区与跨地域条目都可与它对照，摄影传统在不同年代的变化由此显形。
+why_here_en: Lewis Hine's Slavic coal miner in Pittsburgh district, 1910 (1910) appears in the North America sequence for
+  the texture of its documentary photograph and its handling of the labour theme; placed with works from other periods, lines
+  of continuity and break become clearer.
 story_routes:
 - who-paints-anonymous-women
 technique_tags:
@@ -112,14 +109,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1910, for comparison with related works across periods.
+purpose_en: Adds Lewis Hine's Slavic coal miner in Pittsburgh district, 1910 (1910) to the North America sequence as a further
+  documentary photograph sample to read alongside related works.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1910，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Slavic coal miner in Pittsburgh district, 1910（Lewis Hine，1910）放进北美摄影的劳作线索，与同序列的纪实照片作品互相参看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Slavic coal miner in Pittsburgh distri](https://photo20c.chenhua.net/photos/1910s/auto-83ff94f5-52625751.jpg)

@@ -74,17 +74,14 @@ note: '一张 1852 年的照片，源站题名「Amiens, Northern Façade of the
   看这张照片先找立面的垂直线条与雕刻群：一张照片把哥特建筑的「高度」转成了构图的张力——1852 年的建筑摄影，已经是后来所有遗产照的祖先——国家雇摄影师拍古迹，这个念头本身比照片更超前。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Amiens, Northern Façade of the Transept》，作者或署名为Henri Le Secq，年代著录为1852。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo from 1852, titled "Amiens, Northern Façade of the Transept" - the transept of the north facade of
-  Amiens Cathedral. Record signed Henri Le Secq (French, 1818–1882), one of the "mission photographers" commissioned to photograph
-  French monuments in 1851–52, now in the collection of the Cleveland Museum of Art (no. 1996.253), open CC0.
-
-  In 1851, the French government commissioned Marville, Le Sec, Baldus, Du Camp and others to use a camera system to record
-  "important monuments in France" - this was the first time that the country used photography to document cultural heritage.
-  The photos l'
-why_here_zh: 《Amiens, Northern Façade of the Transept》（Henri Le Secq，1852）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Amiens, Northern Façade of the Transept (Henri Le Secq, 1852) adds a 纪实照片 sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: 作为跨地域的一件纪实照片，Amiens, Northern Façade of the Transept（Henri Le Secq，1852）把街巷题材放在人间主题里呈现。看画面时可先找到视线落点，再看纪实照片的材质怎样改变观看的节奏。
+description_en: Amiens, Northern Façade of the Transept (Henri Le Secq, 1852) — documentary photograph from a transregional
+  context, streets theme, listed under the human world. Composition, light and material can all serve as entry points for
+  comparison with other works in the sequence.
+why_here_zh: 跨地域序列收下Amiens, Northern Façade of the Transept（Henri Le Secq，1852），看的是它以纪实照片处理街巷题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: Placed in the transregional sequence, Amiens, Northern Façade of the Transept (Henri Le Secq, 1852) adds a documentary
+  photograph sample and a reference point for the streets theme; read with works from the same region and beyond, the thread
+  becomes fuller.
 story_routes:
 - sky-sea-mountain-sublime
 technique_tags:
@@ -106,14 +103,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1852, for comparison with related works across periods.
+purpose_en: 'A documentary photograph entry for the transregional sequence: Amiens, Northern Façade of the Transept (Henri
+  Le Secq, 1852), set beside works of the same region and period.'
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1852，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Amiens, Northern Façade of the Transept为跨地域序列的纪实照片注脚：Henri Le Secq，1852，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Amiens, Northern Façade of the Transept](https://photo19c.chenhua.net/photos/1850s/cle-0b8b768b-241d35b6.jpg)

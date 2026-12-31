@@ -78,16 +78,12 @@ note: '一帧 1986 年 1 月 28 日的航天影像：「挑战者号」从肯尼
   补充：画面中发射塔与烟柱清晰，机身初离发射台，背景为晨空；帧出自 NASA 档案，摄于 1986 年 1 月 28 日发射后初期，是 STS-51-L 任务的第一帧影像。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《STS-51-L》，作者或署名为NASA，年代著录为1986-01-28。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A frame of aerospace image on January 28, 1986: "Challenger" lifted off from launch pad 39B at the Kennedy
-  Space Center, and the STS-51-L mission began. The record is signed by NASA, sourced from Wikimedia Commons, public domain.
-
-  It was Challenger''s final launch: minutes later, the spacecraft broke apart during liftoff, killing all seven crew members.
-  There is only one sentence in the source station recording, but the weight of this sentence exceeds any description - the
-  launch scene and the explosion scene were from the same day and the same live broadcast, with only 73 seconds between them.'
-why_here_zh: 《STS-51-L》（NASA，1986-01-28）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: STS-51-L (NASA, 1986-01-28) adds a 航天影像 sample to the 太空 sequence for comparison across periods, media and visual
-  conventions.
+description_zh: 太空的灾变题材作品STS-51-L（NASA，1986-01-28）以航天影像完成。读这张图时不妨留意主体的安排、背景的衬托，以及航天影像特有的质感与痕迹。
+description_en: STS-51-L (NASA, 1986-01-28) comes from space and is made in spaceflight image. It belongs to the disasters
+  theme under the cosmos; read with other entries for differences in composition, light and material.
+why_here_zh: 太空序列收下STS-51-L（NASA，1986-01-28），看的是它以航天影像处理灾变题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。同地区与跨年代的作品都可以与它并读。
+why_here_en: STS-51-L was chosen to give the space sequence a spaceflight image work on the disasters theme (NASA, 1986-01-28);
+  it reads well against entries from the same region and from other periods.
 story_routes:
 - rock-to-canvas
 technique_tags:
@@ -109,14 +105,16 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1986-01-28, for comparison with related works across periods.
+purpose_en: STS-51-L (NASA, 1986-01-28) enters the space sequence as a spaceflight image specimen for comparison across periods.
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1986-01-28，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以STS-51-L（NASA，1986-01-28）补入太空序列，用来观察航天影像在同一地区不同年代的变化。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![STS-51-L](https://photo20c.chenhua.net/photos/1980s/auto-687fce3e-c1f7254e.jpg)

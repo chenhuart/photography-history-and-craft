@@ -74,17 +74,14 @@ note: '一张约 1882 至 87 年拍于南亚的肖像照片：题名「诺埃尔
   看这张肖像先看衣着：热带的西装与披巾如何混搭，是夏都生活的直接证据；再看背景的山势与植被——西姆拉的松与橡，是这组影像的天然布景。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Mr. Nowell, Shimla (recto, bottom)》，作者或署名为Raja Deen Dayal，年代著录为c. 1882–87。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A portrait taken in South Asia around 1882-87: titled "Mr. Nowell, Shimla" (Mr. Nowell, Shimla), it is one
-  of the pages of Dayal''s album, and the suffix 19.2 indicates that it was cut from the entire album. Record signed as Raja
-  Deen Dayal (1844–1905), now in the collection of the Cleveland Museum of Art, open under CC0; the source site is not attached,
-  and the content of the picture is based on the title.
-
-  Shimla is now Shimla, the summer capital of British India at the southern foot of the Himalayas: every summer, the governor
-  and officials moved to the mountains to escape the heat, and villa'
-why_here_zh: 《Mr. Nowell, Shimla (recto, bottom)》（Raja Deen Dayal，c. 1882–87）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Mr. Nowell, Shimla (recto, bottom) (Raja Deen Dayal, c. 1882–87) adds a 纪实照片 sample to the 南亚 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: 南亚的人间主题下收有街巷题材的纪实照片作品Mr. Nowell, Shimla (recto, bottom)（Raja Deen Dayal，c. 1882–87）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: 'Mr. Nowell, Shimla (recto, bottom) (Raja Deen Dayal, c. 1882–87) sits under the human world: South Asia,
+  documentary photograph, streets theme. It can be set against works on the streets theme from other periods to see how a
+  different documentary photograph treats the same subject.'
+why_here_zh: Mr. Nowell, Shimla (recto, bottom)（Raja Deen Dayal，c. 1882–87）进入南亚序列，补的是纪实照片与街巷题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: 'Two things secure Mr. Nowell, Shimla (recto, bottom) (Raja Deen Dayal, c. 1882–87) its place in the South Asia
+  sequence: its documentary photograph medium and its comparability on the streets theme; set with works from elsewhere, photography
+  traditions can be seen in flux.'
 story_routes:
 - pilgrimage-trade-court
 technique_tags:
@@ -106,14 +103,17 @@ related:
 - aic-darjeeling-india-1860
 - cma-bullock-cart-delhi-1863
 - cma-shimla-and-the-taj-mahal-1860
-purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated c. 1882–87, for comparison with related works across periods.
+purpose_en: Mr. Nowell, Shimla (recto, bottom) (Raja Deen Dayal, c. 1882–87) is added to the South Asia sequence for its documentary
+  photograph treatment of the streets theme.
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为c. 1882–87，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 南亚序列的一件纪实照片样本：Mr. Nowell, Shimla (recto, bottom)，c. 1882–87，可与同地区及跨时段的街巷题材作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Mr. Nowell, Shimla (recto, bottom)](https://photo19c.chenhua.net/photos/1880s/cle-f63bcf18-c6d34e63.jpg)

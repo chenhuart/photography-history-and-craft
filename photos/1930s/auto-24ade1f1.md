@@ -81,17 +81,14 @@ note: '一张约 1930 年的列支敦士登纪实照片：沙恩（Schaan）小�
   教室合影的拍摄者是校方或流动摄影师；1930 年代列支敦士登的学校规模小，一张合影即覆盖全校，照片因此具有村落人口档案的价值。看这张照片先数学生与排位——教室合影的秩序是班级结构的图谱；一张照片里的学校，是小国教育史的底层档案。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Primary school photo Schaan, 1930》，作者或署名为作者不详（源站未著录），年代著录为1930。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo of Liechtenstein circa 1930: a group photo of a classroom at the Schaan primary school.
-  Source site description: This is a photograph of a classroom at Schein Elementary School, circa 1930, from the Elie Lichtenstein
-  Digital Library (eliechtensteinensia.li). Unattributed record, released via Wikimedia Commons, public domain.
-
-  The picture is a classroom photo: teachers and students are arranged in a group photo, with the classroom environment and
-  blackboard forming the background; classroom photos are a regular type of educational archives, and the students'' ranking
-  and cloth'
-why_here_zh: 《Primary school photo Schaan, 1930》（作者不详（源站未著录），1930）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Primary school photo Schaan, 1930 (作者不详（源站未著录）, 1930) adds a 纪实照片 sample to the 跨地域 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: Primary school photo Schaan, 1930（佚名，1930）以纪实照片完成，属于跨地域的街巷题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: A documentary photograph work from a transregional context, Primary school photo Schaan, 1930 (an unknown
+  maker, 1930) presents the streets theme under the human world. Find where the eye settles first, then see how the documentary
+  photograph surface changes the pace of looking.
+why_here_zh: Primary school photo Schaan, 1930归入跨地域序列，着眼点在纪实照片与街巷两个面向：1930的这件作品可与同序列跨时段条目对照，也让跨地域摄影的脉络多一个坐标。
+why_here_en: In the transregional sequence, Primary school photo Schaan, 1930 (an unknown maker, 1930) is used as a documentary
+  photograph sample of the streets theme; entries from the same region and from elsewhere can be set against it, making shifts
+  in photography tradition visible.
 story_routes:
 - body-fashion-gaze
 technique_tags:
@@ -113,14 +110,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1930, for comparison with related works across periods.
+purpose_en: Adds Primary school photo Schaan, 1930 (an unknown maker, 1930) to the transregional sequence as a documentary
+  photograph sample for comparison across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1930，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Primary school photo Schaan, 1930（佚名，1930）在跨地域序列中占一个纪实照片的位置，便于比较同题材作品的构图与材料。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Primary school photo Schaan, 1930](https://photo20c.chenhua.net/photos/1930s/auto-24ade1f1-cd82344b.jpg)

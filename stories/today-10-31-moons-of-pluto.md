@@ -15,10 +15,12 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Nh-pluto_moons_family_portrait-truecolor.png
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Pluto_and_its_five_moons,_NASA_and_ESA_Hubble_Space_Telescope,_2012.jpg
 chapters:
 - title: 缘起
   text: 冥卫二、冥卫三哈伯太空望远镜于2005年5月15日所发现，后来天文学家也在2002年6月的照片中发现它们的存在。天文学家在确定它们的公转轨道之后给于它们正式的名称－尼克斯及许德拉。这个名称是根据新视野号任务的名称而来的。 哈伯太空望远镜在2006年2月及3月对这两个卫星进行进一步观测。灵敏的哈伯太空望远镜在冥王星的重力影响范围拍摄一系列帐照片，显示冥王星不会有大于12公里的其他卫星存在（反照率与冥卫一相似），如果它只有古柏带天体那样黑暗的话则不会大于40公里。
-    2011年6月，哈勃空间望远镜的冥王星伴星搜寻小组（Pluto Companion Search Team）发现了冥王星的第四颗卫星S/2011 P 1。
+    2011年6月，哈勃空间望远镜的冥王星伴星搜寻小组（Pluto Companion Search Team）发现了冥王星的第四颗卫星S/2011 P 1。2005年5月15日，哈勃空间望远镜的一支天文团队在照片中发现了两颗新的冥王星卫星，后被命名为尼克斯（Nix）和许德拉（Hydra）。2011年、2012年，同一搜寻团队又发现了冥卫四（Kerberos）和冥卫五（Styx）。因此冥王星系统一共已知五颗卫星：最大的是冥卫一卡戎（Charon），其次是尼克斯与许德拉，再是凯伯洛斯与斯堤克斯。2015年新视野号飞越时拍摄的照片显示，冥卫一表面呈灰色，布满撞击坑和一个极深的峡谷，冥卫二的表面比预想中更亮。冥王星系统的卫星轨道非常紧密，彼此之间可能发生过轨道共振。冥王星的卫星大多处于近圆轨道，与冥王星一起潮汐锁定、彼此相向；它们的名字来自希腊神话中与冥府有关的角色。新视野号飞越后，冥王星系统的卫星数量与轨道参数成为研究行星形成的重要资料。这些卫星的发现，使冥王星看起来更像一个拥有自己“小太阳系”的矮行星系统。
   items:
   - id: today-10-31-img1
     caption: 冥王星的卫星 · 影像 1
@@ -39,9 +41,10 @@ chapters:
     caption: 冥王星的卫星 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 67
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 冥王星目前已知的卫星总共有五颗，冥卫一是其中最大的一颗，它与冥王星的相对大小比太阳系其他已知的行星或矮行星都还要大。相较之下，冥卫二、冥卫三、冥卫四和冥卫五的体积则小得多。 位于内侧的冥卫一是美国天文学家詹姆斯·克里斯蒂在1978年6月22日使用美国海军天文台的望远镜所发现，当时距离冥王星被发现已经将近半个世纪。

@@ -81,17 +81,13 @@ note: '一帧 1981 年 4 月 14 日的航天影像：「哥伦比亚号」在 ST
   补充：画面中航天飞机位于跑道，周围拖车与人员环绕，机身色深、背景开阔；帧出自 John W. Young 照片档案，NASA，摄于 1981 年 4 月 14 日，记录的是 STS-1 降落当日。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《Space Shuttle Columbia lands at the end of STS-1》，作者或署名为NASA，年代著录为1981。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A space image from April 14, 1981: "Columbia" landed at the end of the STS-1 mission. Source station records
-  indicate that it landed at Edwards Air Force Base in California, orbiting the Earth 36 times in the previous 54 hours. Photo
-  file signed by John W. Young, NASA, public domain.
-
-  STS-1 was the space shuttle program''s first orbital flight: no satellites were deployed, no scientific experiments were
-  conducted, and the mission itself was a demonstration of whether a reusable vehicle could safely travel back and forth.
-  The 36 laps were a test of the entire plan, and the landing was the answer'
-why_here_zh: 《Space Shuttle Columbia lands at the end of STS-1》（NASA，1981）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Space Shuttle Columbia lands at the end of STS-1 (NASA, 1981) adds a 航天影像 sample to the 太空 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Space Shuttle Columbia lands at the end of STS-1（NASA，1981）收在天地主题之下，太空，航天影像，远方题材。它可与同地区及跨年代的远方题材作品对照，看同一种题材怎样被不同的航天影像处理。
+description_en: Space Shuttle Columbia lands at the end of STS-1 (NASA, 1981) — spaceflight image from space, distance theme,
+  listed under the cosmos. Composition, light and material can all serve as entry points for comparison with other works in
+  the sequence.
+why_here_zh: 在太空序列里，Space Shuttle Columbia lands at the end of STS-1（NASA，1981）是航天影像与远方题材的一件样本；与同地区及跨地域的作品对读，可看出太空摄影在年代与媒介上的延续。
+why_here_en: Space Shuttle Columbia lands at the end of STS-1 was chosen to give the space sequence a spaceflight image work
+  on the distance theme (NASA, 1981); it reads well against entries from the same region and from other periods.
 story_routes:
 - mountains-landscape
 technique_tags:
@@ -113,14 +109,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1981, for comparison with related works across periods.
+purpose_en: Brings Space Shuttle Columbia lands at the end of STS-1 (NASA, 1981) into the space sequence as a spaceflight
+  image reference point for the distance theme.
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1981，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为太空序列添一件航天影像：Space Shuttle Columbia lands at the end of STS-1，NASA，1981——可与跨年代条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Space Shuttle Columbia lands at the en](https://photo20c.chenhua.net/photos/1980s/auto-467b70cd-1cddb6c4.jpg)

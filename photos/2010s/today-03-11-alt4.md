@@ -50,18 +50,12 @@ event_group_topic: 2011年日本東北地方太平洋近海地震
 event_group_size: 6
 event_audit_review_status: ai_heuristic
 image_sha256: 46392949ed82a4a4df93ac8b6cfdb5e00e967d7bc5233e873484c1551c810ce1
-description_zh: 本页是一件收录于世界图像序列的摄影文献《2011年日本東北地方太平洋近海地震 · 影像 4》，作者或署名为Abasaa，年代著录为2010-03-11。它来自Commons，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Historical images related to the "2011 Tohoku Japan Pacific Offshore Earthquake". Source: Wikimedia Commons.
-  Second theme: Another historical clue from the same day.
-
-  This is a historical image related to the theme anchor 2010-03-11 "2011 Tohoku Japan Pacific Offshore Earthquake": Judging
-  from the file name, it captured the anti-nuclear rally in Tokyo on March 27, 2011 - the social reaction after the earthquake
-  and the Fukushima nuclear accident. Record Attribution Abasaa, Public Domain.
-
-  The relationship between the two is in the "extension of the disaster": the March 11, 2011 earthquake trigge'
-why_here_zh: 《2011年日本東北地方太平洋近海地震 · 影像 4》（Abasaa，2010-03-11）为世界序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 2011年日本東北地方太平洋近海地震 · 影像 4 (Abasaa, 2010-03-11) adds a 摄影 sample to the 世界 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: 2011年日本東北地方太平洋近海地震 · 影像 4由Abasaa作于2010-03-11，世界，摄影，事件题材。它被放进历史主题与世界序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: '2011年日本東北地方太平洋近海地震 · 影像 4 (Abasaa, 2010-03-11) sits under history: worldwide, photography, events theme.
+  It can be set against works on the events theme from other periods to see how a different photography treats the same subject.'
+why_here_zh: 2011年日本東北地方太平洋近海地震 · 影像 4（Abasaa，2010-03-11）被收进世界序列，看重的是它的摄影质地与事件题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: '2011年日本東北地方太平洋近海地震 · 影像 4 (Abasaa, 2010-03-11) joins the worldwide sequence because it pairs photography with
+  the events theme: it can be read against entries from other periods and other regions alike.'
 story_routes:
 - myth-epic-fable
 technique_tags:
@@ -83,7 +77,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 摄影 sample to the 世界 sequence, dated 2010-03-11, for comparison with related works across periods.
+purpose_en: 2011年日本東北地方太平洋近海地震 · 影像 4 (Abasaa, 2010-03-11) takes a photography spot in the worldwide sequence, linking works
+  of the same region across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -94,10 +89,12 @@ image_bytes: 300801
 image_original_sha256: ecd539369062d24d9e734b5a106a96477aa1dacaabef5f46ff0bd71278243479
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为世界图像序列补充一件摄影样本，年代著录为2010-03-11，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 2011年日本東北地方太平洋近海地震 · 影像 4——世界序列中的摄影条目（2010-03-11），供与同地区及跨区域的事件题材作品对读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 与「2011年日本東北地方太平洋近海地震」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。

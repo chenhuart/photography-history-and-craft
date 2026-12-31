@@ -83,17 +83,13 @@ note: '一帧 2012 年 10 月的影像：好奇号火星车以火星手持透镜
   看这帧自拍先找机械臂与刷子的位置：一把刷子、一个铲子、一台相机——好奇号的「手」就是它的工具箱。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《PIA16239 High-Resolution Self-Portrait》，作者或署名为NASA，年代著录为2012。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An image from October 2012: a high-resolution self-portrait taken by the Curiosity rover with the Mars Handheld
-  Lens Imager (MAHLI). The source station recorded Mars Sol Day 84 (October 31, 2012). A color self-portrait composed of 55
-  frames of high-resolution images. The location is the "Rocknest" of Gale Crater - the mission''s first scoop sampling site.
-  The record is signed. NASA/JPL-Caltech/Malvern Space Science System (with derivative processing for color correction and
-  distortion correction), public domain.
-
-  55 frames are combined into a selfie, which is a "level of detail" record: MAHLI is'
-why_here_zh: 《PIA16239 High-Resolution Self-Portrait》（NASA，2012）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: PIA16239 High-Resolution Self-Portrait (NASA, 2012) adds a 航天影像 sample to the 太空 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: PIA16239 High-Resolution Self-Portrait（NASA，2012）以航天影像完成，属于太空的远方题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: PIA16239 High-Resolution Self-Portrait, made by NASA in 2012, is from space, in spaceflight image, on the
+  distance theme. It sits within the cosmos and the space sequence, to be read beside works of the same region and of other
+  periods; details follow the source page.
+why_here_zh: 太空序列用PIA16239 High-Resolution Self-Portrait（NASA，2012）来代表航天影像在远方题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: The space sequence keeps PIA16239 High-Resolution Self-Portrait (NASA, 2012) for its spaceflight image handling
+  of the distance theme; set beside neighbouring periods in the same sequence, both change and continuity come into view.
 story_routes:
 - who-paints-anonymous-women
 technique_tags:
@@ -115,14 +111,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 2012, for comparison with related works across periods.
+purpose_en: PIA16239 High-Resolution Self-Portrait (NASA, 2012) fills a spaceflight image place in the space sequence, allowing
+  comparison of composition and materials.
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为2012，便于与同地区及跨时段条目对照阅读。
+purpose_zh: PIA16239 High-Resolution Self-Portrait——太空序列中的航天影像条目（2012），供与同地区及跨区域的远方题材作品对读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![PIA16239 High-Resolution Self-Portrait](https://photo21c.chenhua.net/photos/2010s/auto-e237a73d-b9fc1eab.jpg)

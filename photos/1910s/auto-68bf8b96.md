@@ -76,15 +76,12 @@ image_processing: long-edge-1600-q82
 note: 一张约 1912 年拍摄的纪实照片：阿蒙森探险队的狗——菲克斯与拉塞辛，据著录是阿蒙森最喜欢的两只雪橇犬。来源为美国国会图书馆，编号 cph.3c01002，经维基共享资源开放，公有领域。阿蒙森远征队以狗拉雪橇与滑雪战术著称，这套后勤系统正是他在南极点竞赛中取胜的关键；雪橇犬的挑选与训练是远征准备的核心环节，这张照片记录的正是其中两只被点名的狗。这类照片多为银盐印相，属于远征队记录的常见形态——动物与人物并置，背景是极地营地。看这张照片先找两只狗的形态与姿态，再看背景中的营地设施与雪橇痕迹——那是南极远征中人与动物合作的实物形态，也是这次远征战术体系的组成部分；被远征者记名的狗，是这套系统中被记住的个体。
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于极地图像序列的纪实照片文献《Amundsen's expedition at the South Pole》，作者或署名为作者不详（源站未著录），年代著录为1912。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo taken around 1912 of Amundsen’s expedition dogs, Fix and Lathesin, recorded as Amundsen’s
-  two favorite sled dogs. Source: Library of Congress, cph.3c01002, open via Wikimedia Commons, public domain. The Amundsen
-  expedition is famous for its dog sledding and skiing tactics. This logistics system was the key to his victory in the race
-  to the South Pole. The selection and training of sled dogs is the core part of expedition preparation. This photo records
-  two of the named dogs. Most of these photos are silver salt prints, which are a common form of expedition records - animals'
-why_here_zh: 《Amundsen's expedition at the South Pole》（作者不详（源站未著录），1912）为极地序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Amundsen's expedition at the South Pole (作者不详（源站未著录）, 1912) adds a 纪实照片 sample to the 极地 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Amundsen's expedition at the South Pole（佚名，1912）以纪实照片完成，属于极地的街巷题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: The polar work Amundsen's expedition at the South Pole (an unknown maker, 1912) is made in documentary photograph.
+  Note the arrangement of the subject, the setting behind it, and the grain and marks particular to the documentary photograph.
+why_here_zh: 极地序列收下Amundsen's expedition at the South Pole（佚名，1912），看的是它以纪实照片处理街巷题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: 'Adding Amundsen''s expedition at the South Pole (an unknown maker, 1912) to the polar sequence has to do with
+  documentary photograph and streets: it gives this thread one more comparable work and gives transregional comparison a foothold.'
 story_routes:
 - faces
 technique_tags:
@@ -106,14 +103,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 极地 sequence, dated 1912, for comparison with related works across periods.
+purpose_en: Amundsen's expedition at the South Pole (an unknown maker, 1912) takes a documentary photograph spot in the polar
+  sequence, linking works of the same region across periods.
 collection_tier: core
-purpose_zh: 为极地图像序列补充一件纪实照片样本，年代著录为1912，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Amundsen's expedition at the South Pole为极地序列的纪实照片注脚：佚名，1912，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Amundsen's expedition at the South Pol](https://photo20c.chenhua.net/photos/1910s/auto-68bf8b96-f208a47d.jpg)

@@ -95,18 +95,16 @@ note: '一张 1888 年 9 月 14 日拍摄的摄影影像：巴黎第七区埃菲
   看这张照片先看塔身高度与顶部施工的状态，再找工地上的细节——日期题记说明它是按时间序列归档的记录。日期题记说明它是按时间序列归档的记录，属于费奥系列的一部分。蛋白 album 印相的影调细腻，适合成册保存。日期与载体信息共同构成这张照片的档案身份。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Construction de la tour Eiffel, 7ème arrondissement, Paris. 14 septembre 1888, P》，作者或署名为Feau,
-  Théophile , 21–12–1895)，年代著录为1888-09-14。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Photographic image of the Eiffel Tower construction site in Paris'' 7th arrondissement, September 14, 1888,
-  documented by Théophile Féau (1839–1895); Source: Wikimedia Commons, CC0.
-
-  The source station records explain the carrier and inscription: album photo album (Album) album album (tirage sur papier
-  albuminé), the photo has a handwritten inscription "14 septembre 1888"; Fio was a Parisian photographer who left a series
-  of dated records for the Eiffel Tower in 1888, and this is one of them. In September 1888, the construction of the tower''s
-  superstructure and tower top platform was in progress'
-why_here_zh: 《Construction de la tour Eiffel, 7ème arrondissemen》（Feau, Théophile , 21–12–1895，1888-09-14）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Construction de la tour Eiffel, 7ème arrondissement, Paris. 14 septemb (Feau, Théophile , 21–12–1895), 1888-09-14)
-  adds a 纪实照片 sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+description_zh: Construction de la tour Eiffel, 7ème arrondissement, Paris. 14 septembre 1888, PH9114-12（Feau, Théophile ,
+  21–12–1895)，1888-09-14）以纪实照片完成，属于欧洲的街巷题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: Under the human world comes the documentary photograph work Construction de la tour Eiffel, 7ème arrondissement,
+  Paris. 14 septembre 1888, PH9114-12 (Feau, Théophile , 21–12–1895), 1888-09-14) from Europe, on the streets theme. Watch
+  how the eye is led, how light and dark are spread, and how the surface of the material reads.
+why_here_zh: 选入Construction de la tour Eiffel, 7ème arrondissement, Paris. 14 septembre 1888, PH9114-12，是为了给欧洲序列的街巷题材补一件纪实照片（Feau,
+  Théophile , 21–12–1895)，1888-09-14）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: Construction de la tour Eiffel, 7ème arrondissement, Paris. 14 septembre 1888, PH9114-12 was chosen to give the
+  Europe sequence a documentary photograph work on the streets theme (Feau, Théophile , 21–12–1895), 1888-09-14); it reads
+  well against entries from the same region and from other periods.
 story_routes:
 - war-disaster-witness
 technique_tags:
@@ -128,14 +126,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1888-09-14, for comparison with related works across periods.
+purpose_en: Construction de la tour Eiffel, 7ème arrondissement, Paris. 14 septembre 1888, PH9114-12 (Feau, Théophile , 21–12–1895),
+  1888-09-14) fills a documentary photograph place in the Europe sequence, allowing comparison of composition and materials.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1888-09-14，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Construction de la tour Eiffel, 7ème arrondissement, Paris. 14 septembre 1888, PH9114-12（Feau, Théophile , 21–12–1895)，1888-09-14）收入欧洲序列，让纪实照片在这一段年代里有了可比对的一件。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Construction de la tour Eiffel, 7ème arrondissement, Paris. 14 septembre 1888, PH9114-12](https://photo19c.chenhua.net/photos/1880s/auto-ddd38311-301f0106.jpg)

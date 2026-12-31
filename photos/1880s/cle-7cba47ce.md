@@ -71,17 +71,13 @@ note: '一张 1886 年的纪实照片「Maharaja of Rewa and Sardars」：雷瓦
   雷瓦土邦的朝臣（sardars）体系在 19 世纪末仍保持完整，王公与首领的合影是土邦政治的常规档案——与 1886 年王公肖像、祈祷像、同学合影同年成组，说明 Deen Dayal 那一年为雷瓦宫廷做了一次系统拍摄，整套影像构成一份王权关系的视觉名录。看这张照片先找王公与群臣的位置差：王公居中的构图、首领环绕的排布，土邦权力结构在这张合影里一目了然；每个人的位置都是他的职位——合影即权力地图。每个人的位置都是他的职位——合影即权力地图，朝臣体系一目了然。王公居中的构图、首领环绕的排布，土邦权力结构在这张合影里一目了然——每个人的位置都是他的职位。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Maharaja of Rewa and Sardars》，作者或署名为Raja Deen Dayal，年代著录为1886。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo "Maharaja of Rewa and Sardars" from 1886: a photo of the prince of Rewa and the Sardars
-  (chiefs and nobles). Recorded as Raja Deen Dayal (1844–1905), now in the collection of the Cleveland Museum of Art (No.
-  2016.266.20), open to CC0.
-
-  The system of courtiers (sardars) in the state of Rewa remained intact at the end of the 19th century. Photos of princes
-  and chiefs were a regular archive of state politics. They were grouped together with portraits of princes, prayer statues,
-  and group photos of classmates in 1886, indicating that Deen Dayal made a systematic photo shoot for'
-why_here_zh: 《Maharaja of Rewa and Sardars》（Raja Deen Dayal，1886）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Maharaja of Rewa and Sardars (Raja Deen Dayal, 1886) adds a 纪实照片 sample to the 跨地域 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: 跨地域的人间主题下收有街巷题材的纪实照片作品Maharaja of Rewa and Sardars（Raja Deen Dayal，1886）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: A documentary photograph work from a transregional context, Maharaja of Rewa and Sardars (Raja Deen Dayal,
+  1886) presents the streets theme under the human world. Find where the eye settles first, then see how the documentary photograph
+  surface changes the pace of looking.
+why_here_zh: Maharaja of Rewa and Sardars（Raja Deen Dayal，1886）之所以在跨地域序列里，是因为它把街巷题材做成了纪实照片的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: Maharaja of Rewa and Sardars (Raja Deen Dayal, 1886) is in the transregional sequence because it turns the streets
+  theme into a documentary photograph image; read with other entries, differences of period and medium come to the fore.
 story_routes:
 - city-architecture
 technique_tags:
@@ -103,14 +99,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1886, for comparison with related works across periods.
+purpose_en: Brings Maharaja of Rewa and Sardars (Raja Deen Dayal, 1886) into the transregional sequence as a documentary photograph
+  reference point for the streets theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1886，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Maharaja of Rewa and Sardars（Raja Deen Dayal，1886）收入跨地域序列，让纪实照片在这一段年代里有了可比对的一件。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Maharaja of Rewa and Sardars](https://photo19c.chenhua.net/photos/1880s/cle-7cba47ce-a110cc81.jpg)

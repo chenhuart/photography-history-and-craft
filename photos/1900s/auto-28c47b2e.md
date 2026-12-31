@@ -82,17 +82,14 @@ note: '一张 1908 年 11 月 10 日拍摄的纪实照片：北卡罗来纳州�
   看这张照片先找机器与人体的关系——换梭工要伸手进入怎样的空间；再看工位的拥挤与光线：1908 年南方棉纺厂里，少年的身体就是生产线上的一部分。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《One of the doffers Vivian Cotton Mills》，作者或署名为Hine, Lewis Wickes，年代著录为1908。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo taken on November 10, 1908, of a doffer at the Vivian Cotton Mills in Cherryville, North
-  Carolina. The record is signed by Lewis Wickes Hine. The photo belongs to the National Child Labor Committee archives and
-  is held in the Library of Congress, cph.3a29762. It is open to the public domain through Wikimedia Commons.
-
-  The subject words recorded on the source site describe the objects in the picture: boys, men, textile factory workers, textile
-  machinery - "doffer" is a low-level job in a textile factory responsible for changing bobbins and carrying cotton rolls.
-  It is dangero'
-why_here_zh: 《One of the doffers Vivian Cotton Mills》（Hine, Lewis Wickes，1908）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: One of the doffers Vivian Cotton Mills (Hine, Lewis Wickes, 1908) adds a 纪实照片 sample to the 跨地域 sequence for
-  comparison across periods, media and visual conventions.
+description_zh: One of the doffers Vivian Cotton Mills由Hine, Lewis Wickes作于1908，跨地域，纪实照片，劳作题材。它被放进人间主题与跨地域序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: A documentary photograph work from a transregional context, One of the doffers Vivian Cotton Mills (Hine,
+  Lewis Wickes, 1908) presents the labour theme under the human world. Find where the eye settles first, then see how the
+  documentary photograph surface changes the pace of looking.
+why_here_zh: 跨地域序列用One of the doffers Vivian Cotton Mills（Hine, Lewis Wickes，1908）来代表纪实照片在劳作题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: One of the doffers Vivian Cotton Mills (Hine, Lewis Wickes, 1908) is in the transregional sequence because it
+  turns the labour theme into a documentary photograph image; read with other entries, differences of period and medium come
+  to the fore.
 story_routes:
 - baroque-global
 technique_tags:
@@ -114,14 +111,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1908, for comparison with related works across periods.
+purpose_en: One of the doffers Vivian Cotton Mills (Hine, Lewis Wickes, 1908) joins the transregional sequence as a documentary
+  photograph point of reference on the labour theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1908，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 1908的跨地域纪实照片参照：One of the doffers Vivian Cotton Mills，可与相邻时段的作品并置阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![One of the doffers Vivian Cotton Mills](https://photo20c.chenhua.net/photos/1900s/auto-28c47b2e-43085b40.jpg)

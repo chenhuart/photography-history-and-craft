@@ -75,17 +75,16 @@ note: '一张 2013 年 4 月 27 日在印度加尔各答拍摄的机器照片：
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: cda9d3821f52f28c3aeabbb96ecde13e4ff50634ffa2802e1ef7f179eec1410f
-description_zh: 本页是一件收录于亚洲图像序列的彩色照片文献《颜料墨大幅面打印机》，作者或署名为Biswarup Ganguly，年代著录为2013-04-27 16:39:32。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo of the machine taken in Kolkata, India on April 27, 2013: Canon imagePROGRAF iPF8300 pigment ink
-  large-format printer at the MediaExpo, photographed by Biswarup Ganguly, licensed under CC BY 3.0; the title of the source
-  site fully records the model, pigment ink and exhibition information.
-
-  The positioning of the original note is "advertising-level output equipment, and pigment ink is its base color": iPF8300
-  is Canon''s model for the field of advertising logos and large-format output. Pigment ink is known for its light resistance
-  and water resistance, and is the standard configuration fo'
-why_here_zh: 《颜料墨大幅面打印机》（Biswarup Ganguly，2013-04-27 16:39:32）为亚洲序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Canon imagePROGRAF iPF8300 - Pigment Inkjet Printer - MediaExpo 2013 - (Biswarup Ganguly, 2013-04-27 16:39:32)
-  adds a 彩色照片 sample to the 亚洲 sequence for comparison across periods, media and visual conventions.
+description_zh: Canon imagePROGRAF iPF8300 - Pigment Inkjet Printer - MediaExpo 2013 - Milan Mela Complex - Kolkata 2013-04-27
+  6464.JPG（Biswarup Ganguly，2013-04-27 16:39:32）是亚洲的一件彩色照片作品，题材属技艺，归在技艺主题之下。看的时候可留意它怎样安排画面主体、如何处理彩色照片的表面与层次；题名、作者与年代均依来源页著录。
+description_en: Biswarup Ganguly's Canon imagePROGRAF iPF8300 - Pigment Inkjet Printer - MediaExpo 2013 - Milan Mela Complex
+  - Kolkata 2013-04-27 6464.JPG (2013-04-27 16:39:32) renders the 技艺 theme in colour photograph, within the craft line of
+  Asia. Note how the view is framed, what is kept and what is left out, and the marks the material leaves.
+why_here_zh: 在亚洲的技艺题材条目之间，Canon imagePROGRAF iPF8300 - Pigment Inkjet Printer - MediaExpo 2013 - Milan Mela Complex - Kolkata
+  2013-04-27 6464.JPG（Biswarup Ganguly，2013-04-27 16:39:32）以彩色照片的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: Placed in the Asia sequence, Canon imagePROGRAF iPF8300 - Pigment Inkjet Printer - MediaExpo 2013 - Milan Mela
+  Complex - Kolkata 2013-04-27 6464.JPG (Biswarup Ganguly, 2013-04-27 16:39:32) adds a colour photograph sample and a reference
+  point for the 技艺 theme; read with works from the same region and beyond, the thread becomes fuller.
 story_routes:
 - faith-visualized
 technique_tags:
@@ -107,7 +106,9 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 亚洲 sequence, dated 2013-04-27 16:39:32, for comparison with related works across periods.
+purpose_en: 'A colour photograph entry for the Asia sequence: Canon imagePROGRAF iPF8300 - Pigment Inkjet Printer - MediaExpo
+  2013 - Milan Mela Complex - Kolkata 2013-04-27 6464.JPG (Biswarup Ganguly, 2013-04-27 16:39:32), set beside works of the
+  same region and period.'
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -118,10 +119,13 @@ image_bytes: 371394
 image_original_sha256: 040b2eaeb6095d4d0e97b580f14029c72a5efa1850e96f63d4a72e52f96af8de
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为亚洲图像序列补充一件彩色照片样本，年代著录为2013-04-27 16:39:32，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 亚洲序列的一件彩色照片样本：Canon imagePROGRAF iPF8300 - Pigment Inkjet Printer - MediaExpo 2013 - Milan Mela Complex - Kolkata
+  2013-04-27 6464.JPG，2013-04-27 16:39:32，可与同地区及跨时段的技艺题材作品对照。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![颜料墨大幅面打印机](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Canon_imagePROGRAF_iPF8300_-_Pigment_Inkjet_Printer_-_MediaExpo_2013_-_Milan_Mela_Complex_-_Kolkata_2013-04-27_6464.JPG/1920px-Canon_imagePROGRAF_iPF8300_-_Pigment_Inkjet_Printer_-_MediaExpo_2013_-_Milan_Mela_Complex_-_Kolkata_2013-04-27_6464.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)

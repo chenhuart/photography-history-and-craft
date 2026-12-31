@@ -83,17 +83,13 @@ note: '一张约 1850–1900 年间的蛋白印相照片，源站荷兰文题名
   看这张照片先找大门与远处穹顶的对位：门框是「画框」，穹顶是「画心」——一张照片把建筑序列压缩成单帧，看时不妨把这条中轴线在心里走一遍；入口大门在 19 世纪的图像里反复出现，因为它就是泰姬陵的「封面」。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Toegangspoort tot de Taj Mahal in Agra》，作者或署名为Rijksmuseum，年代著录为1850。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An albumen print circa 1850–1900, with the Dutch title "Toegangspoort tot de Taj Mahal in Agra" - the entrance
-  gate to the Taj Mahal. The author is unknown, the shooting location is not recorded, the collection of the Rijksmuseum of
-  the Netherlands (No. RP-F-F02435), open through Wikimedia Commons, CC0; the carrier is an albumen print, mounted on paper
-  and cardboard.
-
-  The entrance gate (darwaza) is the starting point of the central axis of the Taj Mahal complex: after passing through it,
-  the mausoleum unfolds at the end of the field of vision - this sequence of "gate first, then tomb" is a clas'
-why_here_zh: 《Toegangspoort tot de Taj Mahal in Agra》（Rijksmuseum，1850）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Toegangspoort tot de Taj Mahal in Agra (Rijksmuseum, 1850) adds a 纪实照片 sample to the 南亚 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Toegangspoort tot de Taj Mahal in Agra（Rijksmuseum，1850）为南亚的纪实照片作品，题材属街巷，与同序列的人间主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: Rijksmuseum's Toegangspoort tot de Taj Mahal in Agra (1850) renders the streets theme in documentary photograph,
+  within the human world line of South Asia. Note how the view is framed, what is kept and what is left out, and the marks
+  the material leaves.
+why_here_zh: 把Toegangspoort tot de Taj Mahal in Agra（Rijksmuseum，1850）放进南亚序列，既补纪实照片样本，也给街巷题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: 'Adding Toegangspoort tot de Taj Mahal in Agra (Rijksmuseum, 1850) to the South Asia sequence has to do with
+  documentary photograph and streets: it gives this thread one more comparable work and gives transregional comparison a foothold.'
 story_routes:
 - who-paints-anonymous-women
 technique_tags:
@@ -115,14 +111,17 @@ related:
 - aic-darjeeling-india-1860
 - cma-bullock-cart-delhi-1863
 - cma-shimla-and-the-taj-mahal-1860
-purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated 1850, for comparison with related works across periods.
+purpose_en: Toegangspoort tot de Taj Mahal in Agra (Rijksmuseum, 1850) joins the South Asia sequence as a documentary photograph
+  point of reference on the streets theme.
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为1850，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Toegangspoort tot de Taj Mahal in Agra——南亚序列中的纪实照片条目（1850），供与同地区及跨区域的街巷题材作品对读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Toegangspoort tot de Taj Mahal in Agra](https://photo19c.chenhua.net/photos/1850s/auto-aa9dbaeb-e1d361a9.jpg)

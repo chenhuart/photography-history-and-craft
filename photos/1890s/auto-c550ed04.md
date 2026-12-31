@@ -89,17 +89,17 @@ note: '一张约 1890 年代的摄影版画照片：「A Blind Street Musician�
   看这张照片先找她的乐器与手的位置：盲眼音乐家的表演全靠听觉与触觉，乐器就是她与路人之间的全部界面——照片记录的是一个以声音谋生的人，如何被观看。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Blind woman musician in 1890s photograph - Blinde vrouwelijke straatmuzikant A B》，作者或署名为Rijksmuseum，年代著录为1895。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photographic print from the circa 1890s: "A Blind Street Musician" - a blind female street musician. The
-  record comes from the Rijksmuseum of the Netherlands, collection number RP-F-2001-7-1570-47, the source site indicates that
-  it is a cropped image, open through Wikimedia Commons, CC0 1.0. The source description states that the original type is
-  a fotomechanische afdruk (fotomechanische afdruk) book page. There is a printed inscription on the object, and the title
-  of the picture is bilingual in Dutch and English.
-
-  At the end of the 19th century, the streets were the livelihood of blind music'
-why_here_zh: 《Blind woman musician in 1890s photograph - Blinde 》（Rijksmuseum，1895）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Blind woman musician in 1890s photograph - Blinde vrouwelijke straatmu (Rijksmuseum, 1895) adds a 纪实照片 sample
-  to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: Blind woman musician in 1890s photograph - Blinde vrouwelijke straatmuzikant A Blind Street Musician, RP-F-2001-7-1570-47
+  (cropped)由Rijksmuseum作于1895，跨地域，纪实照片，面孔题材。它被放进人间主题与跨地域序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: Blind woman musician in 1890s photograph - Blinde vrouwelijke straatmuzikant A Blind Street Musician, RP-F-2001-7-1570-47
+  (cropped), made by Rijksmuseum in 1895, is from a transregional context, in documentary photograph, on the faces theme.
+  It sits within the human world and the transregional sequence, to be read beside works of the same region and of other periods;
+  details follow the source page.
+why_here_zh: 在跨地域序列中，Blind woman musician in 1890s photograph - Blinde vrouwelijke straatmuzikant A Blind Street Musician,
+  RP-F-2001-7-1570-47 (cropped)（Rijksmuseum，1895）被当作纪实照片与面孔题材的样本使用；同地区与跨地域条目都可与它对照，摄影传统在不同年代的变化由此显形。
+why_here_en: Rijksmuseum's Blind woman musician in 1890s photograph - Blinde vrouwelijke straatmuzikant A Blind Street Musician,
+  RP-F-2001-7-1570-47 (cropped) (1895) appears in the transregional sequence for the texture of its documentary photograph
+  and its handling of the faces theme; placed with works from other periods, lines of continuity and break become clearer.
 story_routes:
 - sky-sea-mountain-sublime
 technique_tags:
@@ -121,14 +121,19 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1895, for comparison with related works across periods.
+purpose_en: 'A documentary photograph entry for the transregional sequence: Blind woman musician in 1890s photograph - Blinde
+  vrouwelijke straatmuzikant A Blind Street Musician, RP-F-2001-7-1570-47 (cropped) (Rijksmuseum, 1895), set beside works
+  of the same region and period.'
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1895，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Blind woman musician in 1890s photograph - Blinde vrouwelijke straatmuzikant A Blind Street Musician, RP-F-2001-7-1570-47
+  (cropped)——跨地域序列中的纪实照片条目（1895），供与同地区及跨区域的面孔题材作品对读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Blind woman musician in 1890s photogra](https://photo19c.chenhua.net/photos/1890s/auto-c550ed04-c058ac72.jpg)

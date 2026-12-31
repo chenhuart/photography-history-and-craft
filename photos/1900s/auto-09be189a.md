@@ -81,18 +81,14 @@ note: '一张约 1900 年的纪实照片：「Arcade-Interior, 1900, CP00411」�
   看这张照片先注意拱廊的透视与顶棚结构：玻璃、铁架与店铺的连续立面——一座世纪末商场的内部，就是这样被一张照片定住的。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Arcade-Interior, 1900, CP00411 - DPLA - fd192c89cad5dd63dca397cfd156e2bc》，作者或署名为File
-  URL IIIF manifest Catalog record，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo from around 1900: "Arcade-Interior, 1900, CP00411" - the interior of an arcade mall.
-  Record from DPLA (Digital Public Library Alliance) cataloging, open via Wikimedia Commons, public domain. The source record
-  states: The perspective is from the Superior Avenue side looking toward the Euclid Avenue end - the Arcade in Cleveland,
-  Ohio, USA, was a famous commercial arcade building at the time.
-
-  The arcade at the end of the 19th century was a commercial pedestrian street with a glass roof: shops were arranged along
-  the corridor, and pedestrians walked through it. It was a pionee'
-why_here_zh: 《Arcade-Interior, 1900, CP00411 - DPLA - fd192c89ca》（File URL IIIF manifest Catal，1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Arcade-Interior, 1900, CP00411 - DPLA - fd192c89cad5dd63dca397cfd156e2 (File URL IIIF manifest Catalog reco,
-  1900) adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: 佚名的Arcade-Interior, 1900, CP00411 - DPLA - fd192c89cad5dd63dca397cfd156e2bc（1900）以纪实照片呈现街巷题材，属于跨地域的人间一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: 'Arcade-Interior, 1900, CP00411 - DPLA - fd192c89cad5dd63dca397cfd156e2bc (an unknown maker, 1900) is executed
+  in documentary photograph and belongs to the streets theme of transregional. There is much to compare: the placing of the
+  subject, the handling of empty space and the texture of the material.'
+why_here_zh: 在跨地域序列里，Arcade-Interior, 1900, CP00411 - DPLA - fd192c89cad5dd63dca397cfd156e2bc（佚名，1900）是纪实照片与街巷题材的一件样本；与同地区及跨地域的作品对读，可看出跨地域摄影在年代与媒介上的延续。
+why_here_en: 'Two things secure Arcade-Interior, 1900, CP00411 - DPLA - fd192c89cad5dd63dca397cfd156e2bc (an unknown maker,
+  1900) its place in the transregional sequence: its documentary photograph medium and its comparability on the streets theme;
+  set with works from elsewhere, photography traditions can be seen in flux.'
 story_routes:
 - children-mothers-family
 technique_tags:
@@ -114,14 +110,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: 'A documentary photograph entry for the transregional sequence: Arcade-Interior, 1900, CP00411 - DPLA - fd192c89cad5dd63dca397cfd156e2bc
+  (an unknown maker, 1900), set beside works of the same region and period.'
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Arcade-Interior, 1900, CP00411 - DPLA - fd192c89cad5dd63dca397cfd156e2bc——跨地域序列中的纪实照片条目（1900），供与同地区及跨区域的街巷题材作品对读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Arcade-Interior, 1900, CP00411 - DPLA - fd192c89cad5dd63dca397cfd156e2bc](https://photo20c.chenhua.net/photos/1900s/auto-09be189a-52a35e09.jpg)

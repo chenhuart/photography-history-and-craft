@@ -84,17 +84,14 @@ note: '一帧 1992 年的航天影像：哈勃空间望远镜拍摄的木星极�
   补充：画面中极光呈环状结构，色调偏紫，亮度分布不均；帧编号 1992-13-62，出自 NASA 档案，摄于 1992 年 2 月 8 日，为紫外波段影像。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《NASA Hubble Space Telescope Photographs Jupiter Aurora (1992-13-62)》，作者或署名为NASA，年代著录为1992。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A space image from 1992: Jupiter''s aurora captured by the Hubble Space Telescope. The source station record
-  states that this is an observation obtained by the European Space Agency''s Faint Object Camera (FOC) on Hubble on February
-  8, 1992. It is the first aurora image directly captured in the ultraviolet band (1600 Angstroms), No. 1992-13-62, NASA work,
-  public domain. Record attribution John Caldwell et al. and NASA/ESA.
-
-  Jupiter''s aurora is the result of the interaction between the solar wind and Jupiter''s strong magnetic field. It is much
-  stronger than the Earth''s aurora. It is invisible to t'
-why_here_zh: 《NASA Hubble Space Telescope Photographs Jupiter Au》（NASA，1992）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: NASA Hubble Space Telescope Photographs Jupiter Aurora (1992-13-62) (NASA, 1992) adds a 航天影像 sample to the 太空
-  sequence for comparison across periods, media and visual conventions.
+description_zh: NASA Hubble Space Telescope Photographs Jupiter Aurora (1992-13-62)（NASA，1992）收在天地主题之下，太空，航天影像，远方题材。它可与同地区及跨年代的远方题材作品对照，看同一种题材怎样被不同的航天影像处理。
+description_en: NASA's NASA Hubble Space Telescope Photographs Jupiter Aurora (1992-13-62) (1992) renders the distance theme
+  in spaceflight image, within the cosmos line of space. Note how the view is framed, what is kept and what is left out, and
+  the marks the material leaves.
+why_here_zh: 太空序列收下NASA Hubble Space Telescope Photographs Jupiter Aurora (1992-13-62)（NASA，1992），看的是它以航天影像处理远方题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: 'Two things secure NASA Hubble Space Telescope Photographs Jupiter Aurora (1992-13-62) (NASA, 1992) its place
+  in the space sequence: its spaceflight image medium and its comparability on the distance theme; set with works from elsewhere,
+  photography traditions can be seen in flux.'
 story_routes:
 - continuous-narrative
 technique_tags:
@@ -116,14 +113,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1992, for comparison with related works across periods.
+purpose_en: Brings NASA Hubble Space Telescope Photographs Jupiter Aurora (1992-13-62) (NASA, 1992) into the space sequence
+  as a spaceflight image reference point for the distance theme.
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1992，便于与同地区及跨时段条目对照阅读。
+purpose_zh: NASA Hubble Space Telescope Photographs Jupiter Aurora (1992-13-62)（NASA，1992）收入太空序列，让航天影像在这一段年代里有了可比对的一件。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![NASA Hubble Space Telescope Photograph](https://photo20c.chenhua.net/photos/1990s/auto-762fbabc-be75700a.jpg)

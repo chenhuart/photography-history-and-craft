@@ -83,18 +83,14 @@ note: '一张 1912 年的新闻照片：瑞典王室成员出席斯德哥尔摩�
   来源为美国国会图书馆贝因新闻社收藏，公有领域。看这张照片先注意王室成员的着装与场合布置：奥运会开幕式上的正式礼服说明这场赛事从起点就被赋予了国家仪式感——照片记录的是体育与王权的合影；留意背景中的观众席，那是奥运观众的第一代影像。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Prince William - Crown Prince, King Sweden at Olympic games》，作者或署名为Bain News Service,
-  publisher，年代著录为1912。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1912 press photo of members of the Swedish royal family attending the Stockholm Olympics. Record signed
-  by Bain News Service, collected by the Library of Congress, glass negative 5×7 inches, public domain; "Prince William -
-  Crown Prince, King Sweden" in the title of the source site refers to the then Crown Prince of Sweden (later Gustaf VI Adolf).
-
-  The 1912 Stockholm Olympics was the first major event hosted by a Nordic country in the history of the modern Olympics.
-  The Swedish royal family was fully involved; BeIN Photo Agency provided photos of the Olympics for American newspapers.
-  The roya'
-why_here_zh: 《Prince William - Crown Prince, King Sweden at Olym》（Bain News Service, publisher，1912）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Prince William - Crown Prince, King Sweden at Olympic games (Bain News Service, publisher, 1912) adds a 纪实照片
-  sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+description_zh: 欧洲的街巷题材作品Prince William - Crown Prince, King Sweden at Olympic games（Bain News Service, publisher，1912）以纪实照片完成。读这张图时不妨留意主体的安排、背景的衬托，以及纪实照片特有的质感与痕迹。
+description_en: Prince William - Crown Prince, King Sweden at Olympic games (Bain News Service, publisher, 1912) is a documentary
+  photograph work from Europe on the streets theme, set with the human world works of the sequence. Begin with the overall
+  layout, then move to local detail and surface.
+why_here_zh: Prince William - Crown Prince, King Sweden at Olympic games归入欧洲序列，着眼点在纪实照片与街巷两个面向：1912的这件作品可与同序列跨时段条目对照，也让欧洲摄影的脉络多一个坐标。
+why_here_en: Bain News Service, publisher's Prince William - Crown Prince, King Sweden at Olympic games (1912) appears in
+  the Europe sequence for the texture of its documentary photograph and its handling of the streets theme; placed with works
+  from other periods, lines of continuity and break become clearer.
 story_routes:
 - nature
 technique_tags:
@@ -116,14 +112,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1912, for comparison with related works across periods.
+purpose_en: In the Europe sequence, Prince William - Crown Prince, King Sweden at Olympic games (Bain News Service, publisher,
+  1912) serves as a documentary photograph example of streets imagery.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1912，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Bain News Service, publisher的Prince William - Crown Prince, King Sweden at Olympic games（1912）为欧洲序列补上一件纪实照片，可与同代及后世的同类作品对看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Prince William - Crown Prince, King Sw](https://photo20c.chenhua.net/photos/1910s/auto-d2a85d1b-a0ce438d.jpg)

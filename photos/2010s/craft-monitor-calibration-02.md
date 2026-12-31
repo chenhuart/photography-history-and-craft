@@ -71,17 +71,16 @@ note: '一张 2010 年 10 月 31 日拍摄的显示器校准现场照片，Ra Bo
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: a726187b1115865194f5fff7e61856152ee79e2403dcbd1e7a787d201fb82aa9
-description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《显示器校准现场》，作者或署名为© Ra Boe / Wikipedia Create the proper a，年代著录为2010-10-31。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo of the monitor calibration scene taken on October 31, 2010, taken by Ra Boe (signed from Wikimedia
-  Commons), licensed under CC BY-SA 3.0 de; the source site number contains "Monitor Calibration 2010-by-RaBoe-20".
-
-  The reading of the original note is "the starting point of the color management chain": a real shot of the monitor calibration
-  scene - the color calibrator is adsorbed on the screen and runs the calibration software. This is the starting point of
-  the color management chain. Calibration is not magic, it is measurement: the colorimeter reads the color patches emitted
-  by the scre'
-why_here_zh: 《显示器校准现场》（© Ra Boe / Wikipedia Create ，2010-10-31）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Monitor Calibration 2010-by-RaBoe-20.jpg (© Ra Boe / Wikipedia Create the pro, 2010-10-31) adds a 彩色照片 sample
-  to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: Monitor Calibration 2010-by-RaBoe-20.jpg（© Ra Boe / Wikipedia Create the proper attribution for your usage
+  by clicking on this button! This f，2010-10-31）为跨地域的彩色照片作品，题材属技艺，与同序列的技艺主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: Monitor Calibration 2010-by-RaBoe-20.jpg (© Ra Boe / Wikipedia Create the proper attribution for your usage
+  by clicking on this button! This f, 2010-10-31) comes from a transregional context and is made in colour photograph. It
+  belongs to the 技艺 theme under craft; read with other entries for differences in composition, light and material.
+why_here_zh: 选入Monitor Calibration 2010-by-RaBoe-20.jpg，是为了给跨地域序列的技艺题材补一件彩色照片（© Ra Boe / Wikipedia Create the proper attribution
+  for your usage by clicking on this button! This f，2010-10-31）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: Monitor Calibration 2010-by-RaBoe-20.jpg (© Ra Boe / Wikipedia Create the proper attribution for your usage by
+  clicking on this button! This f, 2010-10-31) is in the transregional sequence because it turns the 技艺 theme into a colour
+  photograph image; read with other entries, differences of period and medium come to the fore.
 story_routes:
 - africa-latinamerica-oceania
 technique_tags:
@@ -103,7 +102,9 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2010-10-31, for comparison with related works across periods.
+purpose_en: Monitor Calibration 2010-by-RaBoe-20.jpg (© Ra Boe / Wikipedia Create the proper attribution for your usage by
+  clicking on this button! This f, 2010-10-31) fills a colour photograph place in the transregional sequence, allowing comparison
+  of composition and materials.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -114,10 +115,13 @@ image_bytes: 110213
 image_original_sha256: 45b490a10ba72ef960102c2bcb599b1c964be405ab24561932ba4a387790e7a2
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2010-10-31，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 在跨地域技艺线索里加入Monitor Calibration 2010-by-RaBoe-20.jpg（© Ra Boe / Wikipedia Create the proper attribution for your
+  usage by clicking on this button! This f，2010-10-31），作为彩色照片的一例与同序列作品互证。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![显示器校准现场](https://upload.wikimedia.org/wikipedia/commons/c/cb/Monitor_Calibration_2010-by-RaBoe-20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)

@@ -76,15 +76,14 @@ title_note: 按 Commons 文件名补全
 note: 一张 1912 年拍摄的纪实照片：马丘比丘营地的主帐篷与探险队长海勒姆·宾厄姆在工作季节结束时的休息时刻。作者为埃尔伍德·C·厄迪斯，北美科学远征队的副队长，来源为维基共享资源，公有领域。这次探险是宾厄姆在 1912 年组织的耶鲁大学与国家地理学会联合考察，照片后来被收录进宾厄姆本人撰写的探险记述。马丘比丘营地是探险队在遗址上搭建的临时驻地，主帐篷是工作的中心。这类探险照片多为银盐印相，属于当时科学考察的标准记录方式——队员、营地、工作场景都被系统记录，成为后续研究与公众传播的图像基础。看这张照片先找主帐篷与营地布局，再看宾厄姆的位置与姿态——那是探险队长在工作季节结束时的记录方式，也是马丘比丘早期影像史的一部分。
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于中南美图像序列的纪实照片文献《Hiram Bingham 1912 at Machu Picchu (cropped)》，作者或署名为Ellwood C. Erdis，年代著录为1912。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1912 documentary photo of the main tent at Machu Picchu camp with expedition leader Hiram Bingham taking
-  a break at the end of the working season. Written by Elwood C. Erdis, Vice-Captain of the North American Scientific Expedition.
-  Source: Wikimedia Commons, public domain. The expedition was a joint Yale-National Geographic Society expedition organized
-  by Bingham in 1912, and the photos were later included in Bingham''s own account of the expedition. Machu Picchu Camp is
-  the temporary base set up by the expedition team on the ruins, and the main tent is the center of the work. Most of these'
-why_here_zh: 《Hiram Bingham 1912 at Machu Picchu (cropped)》（Ellwood C. Erdis，1912）为中南美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Hiram Bingham 1912 at Machu Picchu (cropped) (Ellwood C. Erdis, 1912) adds a 纪实照片 sample to the 中南美 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: 中南美的人间主题下收有街巷题材的纪实照片作品Hiram Bingham 1912 at Machu Picchu (cropped)（Ellwood C. Erdis，1912）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: Ellwood C. Erdis's Hiram Bingham 1912 at Machu Picchu (cropped) (1912) renders the streets theme in documentary
+  photograph, within the human world line of Central and South America. Note how the view is framed, what is kept and what
+  is left out, and the marks the material leaves.
+why_here_zh: Ellwood C. Erdis的Hiram Bingham 1912 at Machu Picchu (cropped)（1912）出现在中南美序列，凭的是纪实照片的质地与街巷的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。
+why_here_en: In the Central and South America sequence, Hiram Bingham 1912 at Machu Picchu (cropped) (Ellwood C. Erdis, 1912)
+  is used as a documentary photograph sample of the streets theme; entries from the same region and from elsewhere can be
+  set against it, making shifts in photography tradition visible.
 story_routes:
 - continuous-narrative
 technique_tags:
@@ -106,14 +105,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 中南美 sequence, dated 1912, for comparison with related works across periods.
+purpose_en: Adds Hiram Bingham 1912 at Machu Picchu (cropped) (Ellwood C. Erdis, 1912) to the Central and South America sequence
+  as a documentary photograph sample for comparison across periods.
 collection_tier: core
-purpose_zh: 为中南美图像序列补充一件纪实照片样本，年代著录为1912，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Hiram Bingham 1912 at Machu Picchu (cropped)——中南美序列中的纪实照片条目（1912），供与同地区及跨区域的街巷题材作品对读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Hiram Bingham 1912 at Machu Picchu (cropped)](https://photo20c.chenhua.net/photos/1910s/auto-0f79f06c-01f0188b.jpg)

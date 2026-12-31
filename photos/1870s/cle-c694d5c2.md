@@ -78,17 +78,13 @@ note: '一张 1877 年的摄影影像，题名《Sufferers from the Floods》（
   看这张照片先看人物群像的状态——衣着、庇护物与神情；再想汤姆逊的镜头立场：他把灾民当作严肃的记录对象，而非猎奇素材。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Sufferers from the Floods》，作者或署名为John Thomson，年代著录为1877。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1877 photographic image titled "Sufferers from the Floods" by Scottish photographer John Thomson (1837–1921);
-  source: Cleveland Museum of Art (Collection 2019.52), available under CC0 1.0.
-
-  The source website does not provide a description of the scene. The confirmable information comes from the title and author''s
-  background: Thomson was one of the most important photographers who visited China in the early days. He traveled all over
-  China''s coastal ports and inland areas, and also photographed Southeast Asia and the Middle East. He not only recorded
-  images but also wrote travel notes. He wa'
-why_here_zh: 《Sufferers from the Floods》（John Thomson，1877）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Sufferers from the Floods (John Thomson, 1877) adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: Sufferers from the Floods（John Thomson，1877）是一件跨地域纪实照片作品，题材为灾变。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: Sufferers from the Floods, made by John Thomson in 1877, is from a transregional context, in documentary photograph,
+  on the disasters theme. It sits within human affairs and the transregional sequence, to be read beside works of the same
+  region and of other periods; details follow the source page.
+why_here_zh: 把Sufferers from the Floods（John Thomson，1877）放进跨地域序列，既补纪实照片样本，也给灾变题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: 'Sufferers from the Floods (John Thomson, 1877) joins the transregional sequence because it pairs documentary
+  photograph with the disasters theme: it can be read against entries from other periods and other regions alike.'
 story_routes:
 - pilgrimage-trade-court
 technique_tags:
@@ -110,14 +106,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1877, for comparison with related works across periods.
+purpose_en: Sufferers from the Floods (John Thomson, 1877) joins the transregional sequence as a documentary photograph point
+  of reference on the disasters theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1877，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 跨地域序列的纪实照片一栏里添上Sufferers from the Floods（John Thomson，1877），供同题材作品交错参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Sufferers from the Floods](https://photo19c.chenhua.net/photos/1870s/cle-c694d5c2-5101d71b.jpg)

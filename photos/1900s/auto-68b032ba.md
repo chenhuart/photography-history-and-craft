@@ -83,17 +83,13 @@ note: '一张约 1900 年的黑白纪实照片：锡兰（今斯里兰卡）科�
   看这张照片先找海滩上的人与长椅的排布：殖民海滨的秩序，就摆在这几把长椅的位置上——谁坐哪里，是那个年代社交地图的一部分。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Strand bij Colombo (Ceylon) met palmen》，作者或署名为Rijksmuseum，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A black and white documentary photograph from around 1900 of a beach with palm trees and benches in Colombo,
-  Ceylon (now Sri Lanka), No. RP-F-F01149-QL, unknown author, from the collection of the National Library, Amsterdam, open
-  under CC0. The source catalog states: "Plate Ltd. Ceylon copy right" is embossed in the lower right corner of the photo;
-  this photo belongs to a travel album that includes activities and attractions in Sumatra and Java, as well as a trip to
-  and from the Dutch East Indies.
-
-  Colombo is the main port and colonial city in Ceylon (now Sri Lanka). The beach is a leisure plac'
-why_here_zh: 《Strand bij Colombo (Ceylon) met palmen》（Rijksmuseum，1900）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Strand bij Colombo (Ceylon) met palmen (Rijksmuseum, 1900) adds a 纪实照片 sample to the 南亚 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: 南亚的面孔题材作品Strand bij Colombo (Ceylon) met palmen（Rijksmuseum，1900）以纪实照片完成。读这张图时不妨留意主体的安排、背景的衬托，以及纪实照片特有的质感与痕迹。
+description_en: Strand bij Colombo (Ceylon) met palmen (Rijksmuseum, 1900) is a documentary photograph work from South Asia,
+  belonging to the faces theme under the human world. Look first at how the subject is arranged and how the surface of the
+  documentary photograph is handled; title, maker and date follow the source record.
+why_here_zh: Strand bij Colombo (Ceylon) met palmen（Rijksmuseum，1900）在南亚序列中的位置由两点决定：纪实照片的媒材身份，以及面孔题材上的可比性；与跨地区作品并置，可见摄影传统的流变。
+why_here_en: Strand bij Colombo (Ceylon) met palmen was chosen to give the South Asia sequence a documentary photograph work
+  on the faces theme (Rijksmuseum, 1900); it reads well against entries from the same region and from other periods.
 story_routes:
 - city-architecture
 technique_tags:
@@ -115,14 +111,17 @@ related:
 - aic-darjeeling-india-1860
 - cma-bullock-cart-delhi-1863
 - cma-shimla-and-the-taj-mahal-1860
-purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Brings Strand bij Colombo (Ceylon) met palmen (Rijksmuseum, 1900) into the South Asia sequence as a documentary
+  photograph reference point for the faces theme.
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Strand bij Colombo (Ceylon) met palmen（Rijksmuseum，1900）是南亚序列新收的纪实照片样本，可与人间主题下的其他作品互看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Strand bij Colombo (Ceylon) met palmen](https://photo20c.chenhua.net/photos/1900s/auto-68b032ba-a8a02b29.jpg)

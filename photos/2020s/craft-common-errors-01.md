@@ -70,17 +70,16 @@ note: '一张 2023 年 1 月 13 日傍晚拍摄的照片：室内拍摄间隙坐
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 180be04cddb1e95c2acef4c72028a993543e3335f3f59b1088597bc4249d0439
-description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《室内调整相机设置》，作者或署名为Shixart1985，年代著录为2023-01-13 17:51:21。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo taken on the evening of January 13, 2023: Sitting and adjusting camera parameters between indoor
-  shootings, photographed by Shixart1985, licensed under CC BY 2.0; the title of the source site is "Sitting and adjusting
-  camera settings in a comfortable room between shootings."
-
-  The original note reads "time to check": confirming the exposure compensation, sensitivity and white balance settings is
-  a key step to avoid "finding a waste film only when you come back". One of the most underrated habits of all is checking
-  your camera before shooting: battery, memory card, date, white balance, mo'
-why_here_zh: 《室内调整相机设置》（Shixart1985，2023-01-13 17:51:21）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Woman adjusting camera settings while seated in a cozy indoor space du (Shixart1985, 2023-01-13 17:51:21) adds
-  a 彩色照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: Woman adjusting camera settings while seated in a cozy indoor space during a photography session.jpg（Shixart1985，2023-01-13
+  17:51:21）为跨地域的彩色照片作品，题材属技艺，与同序列的技艺主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: 'Woman adjusting camera settings while seated in a cozy indoor space during a photography session.jpg (Shixart1985,
+  2023-01-13 17:51:21) sits under craft: transregional, colour photograph, 技艺 theme. It can be set against works on the 技艺
+  theme from other periods to see how a different colour photograph treats the same subject.'
+why_here_zh: Woman adjusting camera settings while seated in a cozy indoor space during a photography session.jpg（Shixart1985，2023-01-13
+  17:51:21）之所以在跨地域序列里，是因为它把技艺题材做成了彩色照片的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: In the transregional sequence, Woman adjusting camera settings while seated in a cozy indoor space during a photography
+  session.jpg (Shixart1985, 2023-01-13 17:51:21) serves as an example of colour photograph and 技艺 imagery; set against works
+  from the same region and elsewhere, it shows how photography conventions carried on and changed over time.
 story_routes:
 - fresco-mosaic-manuscript
 technique_tags:
@@ -102,7 +101,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2023-01-13 17:51:21, for comparison with related works across periods.
+purpose_en: Woman adjusting camera settings while seated in a cozy indoor space during a photography session.jpg (Shixart1985,
+  2023-01-13 17:51:21) is added to the transregional sequence for its colour photograph treatment of the 技艺 theme.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -113,10 +113,13 @@ image_bytes: 227494
 image_original_sha256: 87f92b53ba94f64e42b39c234ee6a3b747ee5f2c9289170062336274a6a7574c
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2023-01-13 17:51:21，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Shixart1985的Woman adjusting camera settings while seated in a cozy indoor space during a photography session.jpg（2023-01-13
+  17:51:21）为跨地域序列补上一件彩色照片，可与同代及后世的同类作品对看。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

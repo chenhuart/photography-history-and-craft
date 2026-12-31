@@ -77,16 +77,14 @@ note: 一张约 1910 年拍摄的纪实照片：齐伯林伯爵在飞艇遇难�
   20 世纪初主要的新闻图片社之一，为各国报纸供应新闻照片。齐伯林伯爵是德国飞艇事业的创办人，早期飞艇事故曾造成人员伤亡，这类纪念性影像记录了公众对航空安全的关注。1910 年代正是飞艇被视为「未来交通」的年代，事故随之成为新闻焦点：早期硬式飞艇在试验与客运初期多次出事，公众对这项新交通工具的安全性既好奇又担忧，纪念性影像因此成为新闻图片社的固定题材。看这张照片先找墓碑与人群的布局，再看齐伯林的位置与姿态——新闻照片的价值在于记录人物与事件的现场关系，这张正是飞艇时代公众情绪的档案。
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Count Zeppelin at grave of airship victims》，作者或署名为Bain News Service, publisher，年代著录为1910。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photograph taken circa 1910: Count Zeppelin at the graves of airship victims, glass dry plate
-  negative, 5 × 7 inches or smaller, Published by Bain News Service, Source: Library of Congress, No. LCCN2014694756, Public
-  Domain via Wikimedia Commons. Bain News Agency was one of the major news photo agencies in the early 20th century, supplying
-  news photos to newspapers around the world. Count Zeppelin was the founder of the German airship industry. Early airship
-  accidents caused casualties. Such commemorative images record the public''s concern for aviation safety. The 1910s was a
-  tim'
-why_here_zh: 《Count Zeppelin at grave of airship victims》（Bain News Service, publisher，1910）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Count Zeppelin at grave of airship victims (Bain News Service, publisher, 1910) adds a 纪实照片 sample to the 跨地域
-  sequence for comparison across periods, media and visual conventions.
+description_zh: 作为跨地域的一件纪实照片，Count Zeppelin at grave of airship victims（Bain News Service, publisher，1910）把街巷题材放在人间主题里呈现。看画面时可先找到视线落点，再看纪实照片的材质怎样改变观看的节奏。
+description_en: A documentary photograph work from a transregional context, Count Zeppelin at grave of airship victims (Bain
+  News Service, publisher, 1910) presents the streets theme under the human world. Find where the eye settles first, then
+  see how the documentary photograph surface changes the pace of looking.
+why_here_zh: Count Zeppelin at grave of airship victims归入跨地域序列，着眼点在纪实照片与街巷两个面向：1910的这件作品可与同序列跨时段条目对照，也让跨地域摄影的脉络多一个坐标。
+why_here_en: 'Two things secure Count Zeppelin at grave of airship victims (Bain News Service, publisher, 1910) its place
+  in the transregional sequence: its documentary photograph medium and its comparability on the streets theme; set with works
+  from elsewhere, photography traditions can be seen in flux.'
 story_routes:
 - orientalism-countergaze
 technique_tags:
@@ -108,14 +106,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1910, for comparison with related works across periods.
+purpose_en: In the transregional sequence, Count Zeppelin at grave of airship victims (Bain News Service, publisher, 1910)
+  serves as a documentary photograph example of streets imagery.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1910，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看跨地域纪实照片在这一时期的样子，可以把Count Zeppelin at grave of airship victims（Bain News Service, publisher，1910）与同序列作品对照着读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Count Zeppelin at grave of airship vic](https://photo20c.chenhua.net/photos/1910s/auto-09af8dda-ab6b3e59.jpg)

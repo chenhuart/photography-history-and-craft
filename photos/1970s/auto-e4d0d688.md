@@ -77,17 +77,13 @@ note: '一帧 1973 年 8 月的影像：阿波罗-联盟测试计划的艺术家
   补充：画面为概念图，两艘飞船在轨道上接近，对接点居中，背景为深空；帧出自维基共享资源档案影像。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《Apollo-Soyuz-Test-Program-artist-rendering》，作者或署名为R. Bruneau，年代著录为1973-08。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Frame from August 1973: Artist''s concept of the Apollo-Soyuz test program, credited to R. Bruneau, source
-  Wikimedia Commons, public domain; no caption is included in the source site listing, the frame is located by record field
-  and title.
-
-  Concept diagrams are the universal language of space projects: before the mission can fly, the docking in orbit must first
-  be "seen." ASTP''s docking plan involves two completely different spacecraft systems - the docking mechanism, attitude control,
-  and communication protocols all need to be coordinated from scratch. A concept map is the medium that allows th'
-why_here_zh: 《Apollo-Soyuz-Test-Program-artist-rendering》（R. Bruneau，1973-08）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Apollo-Soyuz-Test-Program-artist-rendering (R. Bruneau, 1973-08) adds a 航天影像 sample to the 太空 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: 太空的远方题材作品Apollo-Soyuz-Test-Program-artist-rendering（R. Bruneau，1973-08）以航天影像完成。读这张图时不妨留意主体的安排、背景的衬托，以及航天影像特有的质感与痕迹。
+description_en: Apollo-Soyuz-Test-Program-artist-rendering, made by R. Bruneau in 1973-08, is from space, in spaceflight image,
+  on the distance theme. It sits within the cosmos and the space sequence, to be read beside works of the same region and
+  of other periods; details follow the source page.
+why_here_zh: Apollo-Soyuz-Test-Program-artist-rendering归入太空序列，着眼点在航天影像与远方两个面向：1973-08的这件作品可与同序列跨时段条目对照，也让太空摄影的脉络多一个坐标。
+why_here_en: 'Adding Apollo-Soyuz-Test-Program-artist-rendering (R. Bruneau, 1973-08) to the space sequence has to do with
+  spaceflight image and distance: it gives this thread one more comparable work and gives transregional comparison a foothold.'
 story_routes:
 - renaissance-world
 technique_tags:
@@ -109,14 +105,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1973-08, for comparison with related works across periods.
+purpose_en: Apollo-Soyuz-Test-Program-artist-rendering (R. Bruneau, 1973-08) takes a spaceflight image spot in the space sequence,
+  linking works of the same region across periods.
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1973-08，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Apollo-Soyuz-Test-Program-artist-rendering——太空序列中的航天影像条目（1973-08），供与同地区及跨区域的远方题材作品对读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Apollo-Soyuz-Test-Program-artist-rendering](https://photo20c.chenhua.net/photos/1970s/auto-e4d0d688-77da6714.jpg)

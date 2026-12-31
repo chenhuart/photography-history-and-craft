@@ -84,17 +84,13 @@ note: '一张 1961 年的航天纪实照片：宇航员艾伦·B·谢泼德 Jr. 
   看这张照片先看离心机：谢泼德在吊舱内的姿态、机器的结构——一次训练的过载，就是航天员的日常；离心机在宾夕法尼亚的约翰斯维尔，是美国海军的训练设施。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的纪实照片文献《Mercury Redstone 3 imagery (jsc2007e046476)》，作者或署名为NASA，年代著录为1961。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1961 spaceflight documentary photo: Astronaut Alan B. Shepard Jr., one of three astronauts selected by
-  NASA for the first manned suborbital flight of the Mercury program, prepares for testing on a U.S. Navy centrifuge; test
-  site in Johnsville, Pennsylvania, photo number 61-MR3-19. Image number JSC2007-E-046476, record attribution NASA, open via
-  Wikimedia Commons, public domain.
-
-  Centrifuge testing is a fundamental part of manned spaceflight: Shepard endured high accelerations in a Navy centrifuge
-  to simulate launch and reentry overloads. The astronauts of the Mercury Project were mostly selec'
-why_here_zh: 《Mercury Redstone 3 imagery (jsc2007e046476)》（NASA，1961）为太空序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Mercury Redstone 3 imagery (jsc2007e046476) (NASA, 1961) adds a 纪实照片 sample to the 太空 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Mercury Redstone 3 imagery (jsc2007e046476)（NASA，1961）收在人间主题之下，太空，纪实照片，街巷题材。它可与同地区及跨年代的街巷题材作品对照，看同一种题材怎样被不同的纪实照片处理。
+description_en: Mercury Redstone 3 imagery (jsc2007e046476) (NASA, 1961) comes from space and is made in documentary photograph.
+  It belongs to the streets theme under the human world; read with other entries for differences in composition, light and
+  material.
+why_here_zh: 太空序列收下Mercury Redstone 3 imagery (jsc2007e046476)（NASA，1961），看的是它以纪实照片处理街巷题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: Mercury Redstone 3 imagery (jsc2007e046476) was chosen to give the space sequence a documentary photograph work
+  on the streets theme (NASA, 1961); it reads well against entries from the same region and from other periods.
 story_routes:
 - gold-screen-decoration
 technique_tags:
@@ -116,14 +112,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 太空 sequence, dated 1961, for comparison with related works across periods.
+purpose_en: Mercury Redstone 3 imagery (jsc2007e046476) (NASA, 1961) enters the space sequence as a documentary photograph
+  specimen for comparison across periods.
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件纪实照片样本，年代著录为1961，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Mercury Redstone 3 imagery (jsc2007e046476)——太空序列中的纪实照片条目（1961），供与同地区及跨区域的街巷题材作品对读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Mercury Redstone 3 imagery (jsc2007e046476)](https://photo20c.chenhua.net/photos/1960s/auto-b3e0d190-31034b7d.jpg)

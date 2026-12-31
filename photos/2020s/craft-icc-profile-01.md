@@ -69,17 +69,14 @@ note: '一张 2026 年 7 月 3 日上午拍摄的照片：35 毫米 IT8 校准�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 9b010fb4b59283c9c4cd2145b8bd581602c259f1440505478dd134f68088e707
-description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《IT8 校准目标》，作者或署名为DYVER，年代著录为2026-07-03 08:52:28。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo taken on the morning of July 3, 2026: 35mm IT8 calibration target film, recorded with signature DYVER,
-  licensed under CC BY-SA 4.0; the title of the source site is "35mm IT8 calibration target film LaserSoft".
-
-  The original note reads "the first tool for link verification": a standard color patch for color calibration - the first
-  tool for link verification. A piece of film is a physical examination. In the color management link, cameras, monitors,
-  and printers each have color profile (ICC), and link verification relies on standard color blocks; IT8 calibration target
-  films and inkjet me'
-why_here_zh: 《IT8 校准目标》（DYVER，2026-07-03 08:52:28）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 35mm IT8 Calibration Target LaserSoft.jpg (DYVER, 2026-07-03 08:52:28) adds a 彩色照片 sample to the 跨地域 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: DYVER的35mm IT8 Calibration Target LaserSoft.jpg（2026-07-03 08:52:28）以彩色照片呈现技艺题材，属于跨地域的技艺一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: The transregional work 35mm IT8 Calibration Target LaserSoft.jpg (DYVER, 2026-07-03 08:52:28) is made in colour
+  photograph. Note the arrangement of the subject, the setting behind it, and the grain and marks particular to the colour
+  photograph.
+why_here_zh: 选入35mm IT8 Calibration Target LaserSoft.jpg，是为了给跨地域序列的技艺题材补一件彩色照片（DYVER，2026-07-03 08:52:28）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: Placed in the transregional sequence, 35mm IT8 Calibration Target LaserSoft.jpg (DYVER, 2026-07-03 08:52:28)
+  adds a colour photograph sample and a reference point for the 技艺 theme; read with works from the same region and beyond,
+  the thread becomes fuller.
 story_routes:
 - material
 technique_tags:
@@ -101,7 +98,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2026-07-03 08:52:28, for comparison with related works across periods.
+purpose_en: In the transregional sequence, 35mm IT8 Calibration Target LaserSoft.jpg (DYVER, 2026-07-03 08:52:28) serves as
+  a colour photograph example of 技艺 imagery.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -112,10 +110,12 @@ image_bytes: 155821
 image_original_sha256: 7f9939e305d208ce4961c34db4ba697c70dd18c7285d0f1499ee402a009ce08b
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2026-07-03 08:52:28，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 35mm IT8 Calibration Target LaserSoft.jpg（DYVER，2026-07-03 08:52:28）在跨地域序列中占一个彩色照片的位置，便于比较同题材作品的构图与材料。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

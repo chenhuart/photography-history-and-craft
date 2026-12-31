@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Chongno1905.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:BOK_main_office3.jpg
 chapters:
 - title: 缘起
   text: 首尔建城历史逾两千年，境内有昌德宫、宗庙、朝鲜王陵等3处世界文化遗产以及崇礼门等重要古迹。朝鲜战争停战后至亚洲金融危机前，首尔作为韩国首都，经济快速恢复和发展，创造了“汉江奇迹”，并孕育了三星、现代、LG、SK等大型财阀。首尔还曾举办1986年亚洲运动会、1988年夏季奥林匹克运动会、2002年世界杯足球赛等国际体育赛事，以及2010年G20峰会等国际会议，并曾获选为2010年世界设计之都。
@@ -43,9 +45,10 @@ chapters:
     caption: 首尔特别市 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 83
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 首尔特别市（韩语：서울특별시／서울特别市，罗马化：Seoul Teukbyeolsi），通称首尔或首尔市，是韩国首都及经济、科技、文化中心，亦是朝鲜半岛人口最多的城市。首尔位于朝鲜半岛中部，韩国西北部的汉江流域。截至2024年，全市人口达930万人；而以首尔为核心的韩国首都圈，总人口达2,600万，不仅位居韩国第一，亦名列世界第5大城市群。首尔获评选为Alpha级国际大都市。 今日首尔位置，最早为传说时代的真番郡；公元前18年，朝鲜三国的百济首先定都于此地，之后成为高丽王朝的南京。1394年，朝鲜王朝开国之君李成桂迁都于此，并改原城名汉阳（한양）为汉城（한성），自此成为朝鲜半岛的政治及经济中枢。日治时期，汉城更名为京城（경성）。第二次世界大战后，城市韩语名称更名为固有词“서울”（意为“首都”）；中文则继续以“汉城”译之，至2005年官方译名正式改为“首尔”。

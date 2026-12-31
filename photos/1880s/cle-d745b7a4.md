@@ -71,17 +71,13 @@ note: '一张 1886 年的照片「Poling the Marsh Hay」：用长杆运沼泽�
   让农民成了画面的英雄：姿势就是叙事，劳动即尊严，撑杆、划船、收割的日程全在这副身体上。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Poling the Marsh Hay》，作者或署名为Peter Henry Emerson，年代著录为1886。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1886 photo, "Poling the Marsh Hay," showing the work of hauling marsh hay on long poles. Recorded as Peter
-  Henry Emerson (1856–1936); now in the collection of the Cleveland Museum of Art (No. 1997.245), open to CC0.
-
-  Harvesting and transporting hay in the marshland has been a work method in Norwich for thousands of years. Emerson described
-  it in 1880. The era made it the subject of photography - pole transporting grass, rowing, and harvesting. These "disappearing
-  daily tasks" gained the dignity of painting in his lens - labor was photographed solemnly for the first time, and gestures
-  were na'
-why_here_zh: 《Poling the Marsh Hay》（Peter Henry Emerson，1886）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Poling the Marsh Hay (Peter Henry Emerson, 1886) adds a 纪实照片 sample to the 跨地域 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: Poling the Marsh Hay（Peter Henry Emerson，1886）是一件跨地域纪实照片作品，题材为劳作。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: Poling the Marsh Hay (Peter Henry Emerson, 1886) comes from a transregional context and is made in documentary
+  photograph. It belongs to the labour theme under the human world; read with other entries for differences in composition,
+  light and material.
+why_here_zh: Peter Henry Emerson的Poling the Marsh Hay（1886）出现在跨地域序列，凭的是纪实照片的质地与劳作的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。
+why_here_en: 'Poling the Marsh Hay (Peter Henry Emerson, 1886) joins the transregional sequence because it pairs documentary
+  photograph with the labour theme: it can be read against entries from other periods and other regions alike.'
 story_routes:
 - city-architecture
 technique_tags:
@@ -103,14 +99,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1886, for comparison with related works across periods.
+purpose_en: Poling the Marsh Hay (Peter Henry Emerson, 1886) enters the transregional sequence as a documentary photograph
+  specimen for comparison across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1886，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Poling the Marsh Hay为跨地域序列的纪实照片注脚：Peter Henry Emerson，1886，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Poling the Marsh Hay](https://photo19c.chenhua.net/photos/1880s/cle-d745b7a4-d15523f1.jpg)

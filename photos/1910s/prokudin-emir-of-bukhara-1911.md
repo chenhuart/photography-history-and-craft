@@ -65,9 +65,8 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Prokudin-Gorskii-19.jpg；Public domain；数字复制件。
 description_zh: 普罗库金-戈尔斯基1911年拍摄的布哈拉埃米尔穆罕默德·阿利姆汗：埃米尔身披丝质长袍、头戴头巾，端坐于深色背景前，面部与衣料在早期彩色摄影中呈现出细腻的蓝、红与金色层次。
-description_en: Prokudin-Gorskii's 1911 colour-separation portrait of Mohammed Alim Khan, Emir of Bukhara, shows
-  him seated in a silk robe and turban against a dark ground, the early colour process rendering subtle blues, reds
-  and golds.
+description_en: Prokudin-Gorskii's 1911 colour-separation portrait of Mohammed Alim Khan, Emir of Bukhara, shows him seated
+  in a silk robe and turban against a dark ground, the early colour process rendering subtle blues, reds and golds.
 note: '普罗库金-戈尔斯基1911年拍摄的布哈拉埃米尔穆罕默德·阿利姆汗：埃米尔身披丝质长袍、头戴头巾，端坐于深色背景前，面部与衣料在早期彩色摄影中呈现出细腻的蓝、红与金色层次。
 
 
@@ -79,11 +78,11 @@ note: '普罗库金-戈尔斯基1911年拍摄的布哈拉埃米尔穆罕默德·
 
   本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入中亚早期彩色摄影代表作，同时为“面孔”“反凝视/东方学”与19世纪摄影线提供中亚样本。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先看取景、人物姿态、服饰与环境细节，再核对来源页所记摄影者、年代、工艺与收藏信息，并注意摄影者与被摄者之间的观看关系。'
 purpose_zh: 补入中亚早期彩色摄影代表作，同时为“面孔”“反凝视/东方学”与19世纪摄影线提供中亚样本。
-purpose_en: Adds a landmark early colour photograph of Central Asia, anchoring faces, orientalist counter-gaze and
-  nineteenth-to-twentieth-century photography.
+purpose_en: Adds a landmark early colour photograph of Central Asia, anchoring faces, orientalist counter-gaze and nineteenth-to-twentieth-century
+  photography.
 why_here_zh: 此前中亚摄影多为欧洲地理学会的黑白底片与撒马尔罕街景，缺少能同时说明早期彩色技术与布哈拉政治主体的肖像；这件1911年埃米尔像既有工艺史价值，也让“被拍摄的中亚君主”成为可供讨论的视觉中心。
-why_here_en: Central Asian photography previously had mainly black-and-white survey images and Samarkand street
-  views; this 1911 Emir portrait connects early colour technology with a Central Asian ruler as historical subject.
+why_here_en: Central Asian photography previously had mainly black-and-white survey images and Samarkand street views; this
+  1911 Emir portrait connects early colour technology with a Central Asian ruler as historical subject.
 story_routes:
 - faces
 - orientalism-countergaze
@@ -129,15 +128,14 @@ license_snapshot:
   credit: This image  is available from the United States  Library of Congress 's  Prints and Photographs division   under
     the digital ID  prokc.21887 .  This tag does not indicate the copyright status of the attached work.  A normal  copyright
     tag  is still required.   See  Commons:Licensing .
-  description: Prokudin-Gorskii's 1911 colour-separation portrait of Mohammed Alim Khan, Emir of Bukhara, shows
-    him seated in a silk robe and turban against a dark ground, the early colour process rendering subtle blues,
-    reds and golds.
+  description: Prokudin-Gorskii's 1911 colour-separation portrait of Mohammed Alim Khan, Emir of Bukhara, shows him seated
+    in a silk robe and turban against a dark ground, the early colour process rendering subtle blues, reds and golds.
   date_original: '1911'
   source_ref: File:Prokudin-Gorskii-19.jpg
   file_or_record: File:Prokudin-Gorskii-19.jpg
 evidence:
-  claim: 'Mohammed Alim Khan, Emir of Bukhara (1911), Sergei Prokudin-Gorskii; Library of Congress, Washington,
-    D.C. (Prokudin-Gorskii Collection); source: Wikimedia Commons file page and license metadata.'
+  claim: 'Mohammed Alim Khan, Emir of Bukhara (1911), Sergei Prokudin-Gorskii; Library of Congress, Washington, D.C. (Prokudin-Gorskii
+    Collection); source: Wikimedia Commons file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
   catalog_id: File:Prokudin-Gorskii-19.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Prokudin-Gorskii-19.jpg
@@ -153,6 +151,9 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+year_audit_round: 45
+year_audit_class: matched_creation_year
+year_audit_note: 年份与 Commons 文件页著的 1911 一致。
 ---
 
 ## 中文

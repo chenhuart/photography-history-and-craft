@@ -88,17 +88,17 @@ note: '一张 1975 年 7 月的航天影像档案：阿波罗-联盟测试计划
   补充：画面为档案记录，技术参数表完整，相机改装痕迹可见；帧编号 AST-31-2611，出自 NARA 档案。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《AST-31-2611 - Apollo Soyuz Test Project - Apollo Soyuz Test Project, Soyuz Apoll》，作者或署名为作者不详（源站未著录），年代著录为1975-07。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An aerospace image file from July 1975: "Soyuz-Apollo Shadow, Artificial Solar Eclipse" shooting record in
-  the Apollo-Soyuz test program, No. AST-31-2611, from the U.S. National Archives and Records Administration (NARA), public
-  domain, author undocumented. The source station record retains complete technical parameters: Lap 57, 20:12:05 UTC, orbit
-  entry time 88 hours and 15 minutes, the camera is a Nikon 35mm single-lens reflex camera (NASA modified version), and the
-  film is 35mm Ektachrome.
-
-  The "artificial solar eclipse" is a shooting initiative created by the crew: letting the spacecraft bl'
-why_here_zh: 《AST-31-2611 - Apollo Soyuz Test Project - Apollo S》（作者不详（源站未著录），1975-07）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: AST-31-2611 - Apollo Soyuz Test Project - Apollo Soyuz Test Project, S (作者不详（源站未著录）, 1975-07) adds a 航天影像 sample
-  to the 太空 sequence for comparison across periods, media and visual conventions.
+description_zh: 作为太空的一件航天影像，AST-31-2611 - Apollo Soyuz Test Project - Apollo Soyuz Test Project, Soyuz Apollo Shadow, Artificial
+  Solar Eclipse (MA-148) - NARA - 16634529（佚名，1975-07）把远方题材放在天地主题里呈现。看画面时可先找到视线落点，再看航天影像的材质怎样改变观看的节奏。
+description_en: A spaceflight image work from space, AST-31-2611 - Apollo Soyuz Test Project - Apollo Soyuz Test Project,
+  Soyuz Apollo Shadow, Artificial Solar Eclipse (MA-148) - NARA - 16634529 (an unknown maker, 1975-07) presents the distance
+  theme under the cosmos. Find where the eye settles first, then see how the spaceflight image surface changes the pace of
+  looking.
+why_here_zh: 在太空的远方题材条目之间，AST-31-2611 - Apollo Soyuz Test Project - Apollo Soyuz Test Project, Soyuz Apollo Shadow, Artificial
+  Solar Eclipse (MA-148) - NARA - 16634529（佚名，1975-07）以航天影像的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: The space sequence keeps AST-31-2611 - Apollo Soyuz Test Project - Apollo Soyuz Test Project, Soyuz Apollo Shadow,
+  Artificial Solar Eclipse (MA-148) - NARA - 16634529 (an unknown maker, 1975-07) for its spaceflight image handling of the
+  distance theme; set beside neighbouring periods in the same sequence, both change and continuity come into view.
 story_routes:
 - faith
 technique_tags:
@@ -120,14 +120,19 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1975-07, for comparison with related works across periods.
+purpose_en: AST-31-2611 - Apollo Soyuz Test Project - Apollo Soyuz Test Project, Soyuz Apollo Shadow, Artificial Solar Eclipse
+  (MA-148) - NARA - 16634529 (an unknown maker, 1975-07) is added to the space sequence for its spaceflight image treatment
+  of the distance theme.
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1975-07，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看太空航天影像在这一时期的样子，可以把AST-31-2611 - Apollo Soyuz Test Project - Apollo Soyuz Test Project, Soyuz Apollo Shadow, Artificial
+  Solar Eclipse (MA-148) - NARA - 16634529（佚名，1975-07）与同序列作品对照着读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![AST-31-2611 - Apollo Soyuz Test Project - Apollo Soyuz Test Project, Soyuz Apollo Shadow, Artificial Solar Eclipse (MA-148) - NARA - 16634529](https://photo20c.chenhua.net/photos/1970s/auto-f380bbb6-abac6615.jpg)

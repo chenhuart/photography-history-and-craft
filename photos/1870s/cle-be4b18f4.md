@@ -82,18 +82,14 @@ note: '一张 1878 至 1880 年的蛋白印相照片，题名很长——《The 
   看这张照片先逐个数画中人，再对照题名的顺序——合影里谁站中间、谁居侧位，本身就是一种外交姿态的呈现。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的蛋白印相文献《The Amir Yakub Khan, General Daod Shah, Habeebula Moustafi, Major Cavagnari, Mr.》，作者或署名为John
-  Burke，年代著录为1878–80。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An albumen print from 1878 to 1880, with a long title - "The Amir Yakub Khan, General Daod Shah, Habeebula
-  Moustafi, Major Cavagnari, Mr. Jenkyns". The five figures recorded are all related to the British-Afghan negotiations at
-  the end of the Afghan War; the author is John Burke, now in the collection of the Cleveland Museum of Art (collection number
-  2024.6.b), open to CC0 1.0.
-
-  The source website does not provide a description of the scene, but the title itself is very informative: Yakub Khan is
-  the emir of Afghanistan, Yakub Khan, and Cavagnari is the head of the British mission in Kabul. The'
-why_here_zh: 《The Amir Yakub Khan, General Daod Shah, Habeebula 》（John Burke，1878–80）为跨地域序列提供一件蛋白印相样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The Amir Yakub Khan, General Daod Shah, Habeebula Moustafi, Major Cava (John Burke, 1878–80) adds a 蛋白印相 sample
-  to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: The Amir Yakub Khan, General Daod Shah, Habeebula Moustafi, Major Cavagnari, Mr. Jenkyns（John Burke，1878–80）是跨地域的一件蛋白印相作品，题材属街巷，归在人间主题之下。看的时候可留意它怎样安排画面主体、如何处理蛋白印相的表面与层次；题名、作者与年代均依来源页著录。
+description_en: The Amir Yakub Khan, General Daod Shah, Habeebula Moustafi, Major Cavagnari, Mr. Jenkyns (John Burke, 1878–80)
+  — albumen print from a transregional context, streets theme, listed under the human world. Composition, light and material
+  can all serve as entry points for comparison with other works in the sequence.
+why_here_zh: The Amir Yakub Khan, General Daod Shah, Habeebula Moustafi, Major Cavagnari, Mr. Jenkyns归入跨地域序列，着眼点在蛋白印相与街巷两个面向：1878–80的这件作品可与同序列跨时段条目对照，也让跨地域摄影的脉络多一个坐标。
+why_here_en: In the transregional sequence, The Amir Yakub Khan, General Daod Shah, Habeebula Moustafi, Major Cavagnari, Mr.
+  Jenkyns (John Burke, 1878–80) serves as an example of albumen print and streets imagery; set against works from the same
+  region and elsewhere, it shows how photography conventions carried on and changed over time.
 story_routes:
 - city-streets
 technique_tags:
@@ -115,14 +111,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 蛋白印相 sample to the 跨地域 sequence, dated 1878–80, for comparison with related works across periods.
+purpose_en: The Amir Yakub Khan, General Daod Shah, Habeebula Moustafi, Major Cavagnari, Mr. Jenkyns (John Burke, 1878–80)
+  fills an albumen print place in the transregional sequence, allowing comparison of composition and materials.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件蛋白印相样本，年代著录为1878–80，便于与同地区及跨时段条目对照阅读。
+purpose_zh: The Amir Yakub Khan, General Daod Shah, Habeebula Moustafi, Major Cavagnari, Mr. Jenkyns（John Burke，1878–80）是跨地域序列新收的蛋白印相样本，可与人间主题下的其他作品互看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![The Amir Yakub Khan, General Daod Shah, Habeebula Moustafi, Major Cava](https://photo19c.chenhua.net/photos/1870s/cle-be4b18f4-a292d828.jpg)

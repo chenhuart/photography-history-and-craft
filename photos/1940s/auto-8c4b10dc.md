@@ -87,17 +87,14 @@ note: '一张 1940 年的伦敦纪实照片：荷兰宫（Holland House）在空
   看这张照片先看火后的建筑：塔楼的残损、东翼与图书馆的保存状态——一座十七世纪宅邸的火灾现场，就是文化财产战争的现场记录。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Holland House library after an air raid》，作者或署名为作者不详（源站未著录），年代著录为1940。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo of London in 1940: Holland House, the historic 17th-century residence of Lord Ilchester,
-  was badly burned after an air raid: an incendiary bomb caught fire in the tower, Molotoff breadbasket and incendiary bombs
-  rained down on the building, but firefighters saved the east wing from being completely destroyed, and the library was also
-  affected. The record was created by Harrison of Fox Photos. The negatives were later acquired by the Hulton Archive and
-  purchased by Getty Images. The images are in the public domain via Wikimedia Commons.
-
-  Holland Palace is a historical buildin'
-why_here_zh: 《Holland House library after an air raid》（作者不详（源站未著录），1940）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Holland House library after an air raid (作者不详（源站未著录）, 1940) adds a 纪实照片 sample to the 欧洲 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Holland House library after an air raid（佚名，1940）收在世事主题之下，欧洲，纪实照片，灾变题材。它可与同地区及跨年代的灾变题材作品对照，看同一种题材怎样被不同的纪实照片处理。
+description_en: A documentary photograph work from Europe, Holland House library after an air raid (an unknown maker, 1940)
+  presents the disasters theme under human affairs. Find where the eye settles first, then see how the documentary photograph
+  surface changes the pace of looking.
+why_here_zh: 在欧洲的灾变题材条目之间，Holland House library after an air raid（佚名，1940）以纪实照片的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: 'Adding Holland House library after an air raid (an unknown maker, 1940) to the Europe sequence has to do with
+  documentary photograph and disasters: it gives this thread one more comparable work and gives transregional comparison a
+  foothold.'
 story_routes:
 - faces
 technique_tags:
@@ -119,14 +116,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1940, for comparison with related works across periods.
+purpose_en: 'A documentary photograph entry for the Europe sequence: Holland House library after an air raid (an unknown maker,
+  1940), set beside works of the same region and period.'
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1940，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Holland House library after an air raid（佚名，1940）收入欧洲序列，让纪实照片在这一段年代里有了可比对的一件。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Holland House library after an air rai](https://photo20c.chenhua.net/photos/1940s/auto-8c4b10dc-6610aa21.jpg)

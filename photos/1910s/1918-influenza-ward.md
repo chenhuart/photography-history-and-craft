@@ -72,16 +72,13 @@ image_processing: long-edge-1600-q82
 note: 一张 1918 年拍摄的纪实照片：新奥尔良海军医院的一间流感病房，一名患者正在接受治疗。作者为美国海军医务部门，来源为维基共享资源，公有领域。1918 年春，第一次世界大战仍在进行，流感大流行在美国军事营地与港口城市同时暴发，新奥尔良作为海军重镇成为重灾区之一；这张照片由海军医务系统拍摄，记录的是病房中的一次日常照护。那场大流行后来被写成几百万人的数字，可镜头里只剩一张床、一个俯身照顾患者的人，和一块不知是谁挂起的布帘。这类照片多为银盐印相或玻璃干版拍摄，画面朴素、没有布置，是当时医院记录的常见形态。维基共享资源上的这张照片属于公有领域，可以自由下载与再利用。看这张照片先观察画面中床与人物的位置关系，再找布帘、墙面等环境细节——那是当时医院的标准配置，也是历史最沉的部分藏身的地方。
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《1918 年，一间流感病房》，作者或署名为Navy Medicine，年代著录为1918。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1918 documentary photo of a patient being treated in an influenza ward at the Naval Hospital in New Orleans.
-  Author: U.S. Navy Medical Service. Source: Wikimedia Commons, public domain. In the spring of 1918, while World War I was
-  still going on, the influenza pandemic broke out in U.S. military camps and port cities at the same time. New Orleans, as
-  a naval center, became one of the hardest-hit areas; this photo was taken by the Naval Medical System and records a daily
-  care session in the ward. The pandemic was later recorded as millions of people, but what was left in the shot was a bed,
-  a'
-why_here_zh: 《1918 年，一间流感病房》（Navy Medicine，1918）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 1918 年，一间流感病房 (Navy Medicine, 1918) adds a 纪实照片 sample to the 北美 sequence for comparison across periods, media
-  and visual conventions.
+description_zh: 作为北美的一件纪实照片，1918 年，一间流感病房（Navy Medicine，1918）把灾变题材放在世事主题里呈现。看画面时可先找到视线落点，再看纪实照片的材质怎样改变观看的节奏。
+description_en: 1918 年，一间流感病房 (Navy Medicine, 1918) — documentary photograph from North America, disasters theme, listed under
+  human affairs. Composition, light and material can all serve as entry points for comparison with other works in the sequence.
+why_here_zh: 1918 年，一间流感病房（Navy Medicine，1918）进入北美序列，补的是纪实照片与灾变题材交叉处的位置；它可与同序列的相邻年代作品相互印证。同序列的相邻年代条目都可以拿来与它对照。
+why_here_en: In the North America sequence, 1918 年，一间流感病房 (Navy Medicine, 1918) serves as an example of documentary photograph
+  and disasters imagery; set against works from the same region and elsewhere, it shows how photography conventions carried
+  on and changed over time.
 story_routes:
 - war-disaster-witness
 technique_tags:
@@ -103,14 +100,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1918, for comparison with related works across periods.
+purpose_en: Adds a documentary photograph work to the North America sequence — 1918 年，一间流感病房 (Navy Medicine, 1918) — for comparison
+  with related entries.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1918，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 1918 年，一间流感病房（Navy Medicine，1918）收入北美序列，让纪实照片在这一段年代里有了可比对的一件。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![1918 年，一间流感病房](https://photo20c.chenhua.net/photos/1910s/1918-influenza-ward-a298c76a.jpg)

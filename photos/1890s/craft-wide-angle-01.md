@@ -72,16 +72,16 @@ note: '一张约 1890 至 1910 年间拍摄的塔斯马尼亚霍巴特港湾全�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: da137cd1956f96e8db0a07f563db437e0b53b343633a0a1b1d4e0de91a4ffd70
-description_zh: 本页是一件收录于大洋洲图像序列的摄影文献《霍巴特港广角视图》，作者或署名为John Watt Beattie，年代著录为circa 1890-1910。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A panoramic photograph of Hobart Harbor, Tasmania, taken circa 1890-1910: record titled ''Hobart Harbor:
-  Ships in Harbor with Mountains Behind'', Tillmans Fund, Netherlands (No. RP-F-F01103-B), record signed John Watt Beattie,
-  CC0. The picture presents a wide-angle view of the harbor, ships and towns - the wide-angle lens incorporates the large
-  scene, and the depth of the harbor, the density of the masts and the mountainous outline are established at the same time;
-  Hobart was one of the busiest ports in Australia at the end of the 19th century. This type of landscape photo is both a
-  city busines'
-why_here_zh: 《霍巴特港广角视图》（John Watt Beattie，circa 1890-1910）为大洋洲序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Gezicht op Hobart met schepen in de haven en achterliggende bergen Hob (John Watt Beattie, circa 1890-1910) adds
-  a 摄影 sample to the 大洋洲 sequence for comparison across periods, media and visual conventions.
+description_zh: John Watt Beattie的Gezicht op Hobart met schepen in de haven en achterliggende bergen Hobart from the Bay (titel
+  op object), RP-F-F01103-B…（circa 1890-1910）以摄影呈现风景题材，属于大洋洲的历史一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: John Watt Beattie's Gezicht op Hobart met schepen in de haven en achterliggende bergen Hobart from the Bay
+  (titel op object), RP-F-F01103-B… (circa 1890-1910) renders the landscape theme in photography, within the history line
+  of Oceania. Note how the view is framed, what is kept and what is left out, and the marks the material leaves.
+why_here_zh: 选入Gezicht op Hobart met schepen in de haven en achterliggende bergen Hobart from the Bay (titel op object), RP-F-F01103-B…，是为了给大洋洲序列的风景题材补一件摄影（John
+  Watt Beattie，circa 1890-1910）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: Gezicht op Hobart met schepen in de haven en achterliggende bergen Hobart from the Bay (titel op object), RP-F-F01103-B…
+  was chosen to give the Oceania sequence a photography work on the landscape theme (John Watt Beattie, circa 1890-1910);
+  it reads well against entries from the same region and from other periods.
 story_routes:
 - faith-visualized
 technique_tags:
@@ -103,7 +103,9 @@ related:
 - curated-oce-1850-young-girl-with-portrait-of-geor-fd6bb5
 - curated-oce-1867-2405-clifton-suspension-bridge-a-05d8b6
 - curated-oce-1871-american-photographic-company-au-852c55
-purpose_en: Adds a 摄影 sample to the 大洋洲 sequence, dated circa 1890-1910, for comparison with related works across periods.
+purpose_en: Brings Gezicht op Hobart met schepen in de haven en achterliggende bergen Hobart from the Bay (titel op object),
+  RP-F-F01103-B… (John Watt Beattie, circa 1890-1910) into the Oceania sequence as a photography reference point for the landscape
+  theme.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 19century
@@ -114,10 +116,13 @@ image_bytes: 335260
 image_original_sha256: 46014d94c762d9f0bd62e07ab3c946ed13f5166d21587e4ef0b00e24d3c16001
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为大洋洲图像序列补充一件摄影样本，年代著录为circa 1890-1910，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Gezicht op Hobart met schepen in de haven en achterliggende bergen Hobart from the Bay (titel op object), RP-F-F01103-B…为大洋洲序列的摄影注脚：John
+  Watt Beattie，circa 1890-1910，可与同地区及跨地域条目并读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![霍巴特港广角视图](https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Gezicht_op_Hobart_met_schepen_in_de_haven_en_achterliggende_bergen_Hobart_from_the_Bay_%28titel_op_object%29%2C_RP-F-F01103-B.jpg/1920px-Gezicht_op_Hobart_met_schepen_in_de_haven_en_achterliggende_bergen_Hobart_from_the_Bay_%28titel_op_object%29%2C_RP-F-F01103-B.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)

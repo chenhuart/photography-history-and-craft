@@ -46,18 +46,12 @@ event_group_topic: 纽约三角内衣工厂火灾
 event_group_size: 6
 event_audit_review_status: ai_heuristic
 image_sha256: 589cdd1fff65fbc1af828ebe59e7e4b7a6490504b4ab0fe2ba96bf87ca4ae7a3
-description_zh: 本页是一件收录于世界图像序列的摄影文献《纽约三角内衣工厂火灾 · 影像 1》，作者或署名为Library of Congress，年代著录为1934-03-25。它来自Commons，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Historical images related to the "New York Triangle Bra Factory Fire". Source: Wikimedia Commons. Second
-  theme: Another historical clue from the same day.
-
-  This is a related image on the theme of "New York''s Triangle Bra Factory Fire" on March 25, 1934, but the picture is not
-  a fire: from the file name, it is inferred that it captured the scene of the Triangle Trade Parade; the record is signed
-  Library of Congress (Library of Congress), sourced from Wikimedia Commons, public domain.
-
-  Be honest about the relationship: This photo is not directly related to the 1911 Triangle Fire - the file name is'
-why_here_zh: 《纽约三角内衣工厂火灾 · 影像 1》（Library of Congress，1934-03-25）为世界序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 纽约三角内衣工厂火灾 · 影像 1 (Library of Congress, 1934-03-25) adds a 摄影 sample to the 世界 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: 纽约三角内衣工厂火灾 · 影像 1（Library of Congress，1934-03-25）以摄影完成，属于世界的事件题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: A photography work from around the world, 纽约三角内衣工厂火灾 · 影像 1 (Library of Congress, 1934-03-25) presents the
+  events theme under history. Find where the eye settles first, then see how the photography surface changes the pace of looking.
+why_here_zh: 世界序列用纽约三角内衣工厂火灾 · 影像 1（Library of Congress，1934-03-25）来代表摄影在事件题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: The worldwide sequence keeps 纽约三角内衣工厂火灾 · 影像 1 (Library of Congress, 1934-03-25) for its photography handling
+  of the events theme; set beside neighbouring periods in the same sequence, both change and continuity come into view.
 story_routes:
 - cave-tomb-temple
 technique_tags:
@@ -79,7 +73,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 摄影 sample to the 世界 sequence, dated 1934-03-25, for comparison with related works across periods.
+purpose_en: 'A photography entry for the worldwide sequence: 纽约三角内衣工厂火灾 · 影像 1 (Library of Congress, 1934-03-25), set beside
+  works of the same region and period.'
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 20century
@@ -90,10 +85,12 @@ image_bytes: 141012
 image_original_sha256: 4c65d7b8b8c51325089dff4794c800f05314a60cdb81feede8eff1172e4a5265
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为世界图像序列补充一件摄影样本，年代著录为1934-03-25，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 在世界事件线索里加入纽约三角内衣工厂火灾 · 影像 1（Library of Congress，1934-03-25），作为摄影的一例与同序列作品互证。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 与「纽约三角内衣工厂火灾」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。

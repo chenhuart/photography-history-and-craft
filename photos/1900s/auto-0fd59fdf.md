@@ -79,17 +79,14 @@ note: '一张 1906 年的纪实照片：「Market Street, San Francisco, in ruin
   看这张照片先注意街道的走向与两侧废墟的层次：市场街原本的商业立面还在不在——灾难照片的看点在「对比」：什么被烧掉了，什么还立着；一张照片里，一座城市的轴线断了又接。 灾难照片的看点在「对比」：什么被烧掉了，什么还立着；一张照片里，一座城市的轴线断了又接——市场街的重生从这里开始被记录。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Market Street, San Francisco, in ruins》，作者或署名为The H.C. White Company，年代著录为1906。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo from 1906: "Market Street, San Francisco, in ruins" - Market Street in San Francisco
-  after the disaster. Transcript by H.C. White Company, public domain via Wikimedia Commons; photo from The New York Times
-  image archive (released through its online store).
-
-  The earthquake and subsequent fire on April 18, 1906, destroyed the central business district of San Francisco. Market Street
-  was the main axis of the city. Most of the post-disaster images were produced by news photography agencies and professional
-  photography companies - H.C. White Company was a documentary photography'
-why_here_zh: 《Market Street, San Francisco, in ruins》（The H.C. White Company，1906）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Market Street, San Francisco, in ruins (The H.C. White Company, 1906) adds a 纪实照片 sample to the 北美 sequence for
-  comparison across periods, media and visual conventions.
+description_zh: 作为北美的一件纪实照片，Market Street, San Francisco, in ruins（The H.C. White Company，1906）把灾变题材放在世事主题里呈现。看画面时可先找到视线落点，再看纪实照片的材质怎样改变观看的节奏。
+description_en: Market Street, San Francisco, in ruins, made by The H.C. White Company in 1906, is from North America, in
+  documentary photograph, on the disasters theme. It sits within human affairs and the North America sequence, to be read
+  beside works of the same region and of other periods; details follow the source page.
+why_here_zh: 北美序列用Market Street, San Francisco, in ruins（The H.C. White Company，1906）来代表纪实照片在灾变题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: The H.C. White Company's Market Street, San Francisco, in ruins (1906) appears in the North America sequence
+  for the texture of its documentary photograph and its handling of the disasters theme; placed with works from other periods,
+  lines of continuity and break become clearer.
 story_routes:
 - city-architecture
 technique_tags:
@@ -111,14 +108,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1906, for comparison with related works across periods.
+purpose_en: 'A documentary photograph entry for the North America sequence: Market Street, San Francisco, in ruins (The H.C.
+  White Company, 1906), set beside works of the same region and period.'
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1906，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看北美纪实照片在这一时期的样子，可以把Market Street, San Francisco, in ruins（The H.C. White Company，1906）与同序列作品对照着读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Market Street, San Francisco, in ruins](https://photo20c.chenhua.net/photos/1900s/auto-0fd59fdf-5d3b4b65.jpg)

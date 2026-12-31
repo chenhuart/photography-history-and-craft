@@ -83,18 +83,14 @@ note: '一张 1900 年的纪实照片：日本皇太子嘉仁亲王妃（久宫�
   看这张照片先读场面的等级：天皇的位置、宾客的排列、新人的居处；再看服饰细节——传统礼服与西式元素如何并置，那是明治宫廷的典型样式。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Torajirō Kasai, Wedding of Crown Prince Yoshihito and Princess Kujō Sadako, 1900》，作者或署名为Kasai
-  Torajirō，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1900 documentary photo of the wedding of the Japanese Crown Prince Yoshihito (Setsuko Hisamiya) - the Crown
-  Prince and his concubine at a wedding banquet in the presence of Emperor Meiji and other members of the imperial family
-  and guests. Documented by photographs by Kasai Torajirō, held in the Photography and Printmaking Division of the Library
-  of Congress, open to the public domain via Wikimedia Commons.
-
-  The source station records clarify the specifications of the event: the wedding in 1900 was an important ceremony for the
-  Meiji imperial family. The emperor, members of the imperial famil'
-why_here_zh: 《Torajirō Kasai, Wedding of Crown Prince Yoshihito 》（Kasai Torajirō，1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Torajirō Kasai, Wedding of Crown Prince Yoshihito and Princess Kujō Sa (Kasai Torajirō, 1900) adds a 纪实照片 sample
-  to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: 跨地域的面孔题材作品Torajirō Kasai, Wedding of Crown Prince Yoshihito and Princess Kujō Sadako, 1900（Kasai Torajirō，1900）以纪实照片完成。读这张图时不妨留意主体的安排、背景的衬托，以及纪实照片特有的质感与痕迹。
+description_en: Under the human world comes the documentary photograph work Torajirō Kasai, Wedding of Crown Prince Yoshihito
+  and Princess Kujō Sadako, 1900 (Kasai Torajirō, 1900) from a transregional context, on the faces theme. Watch how the eye
+  is led, how light and dark are spread, and how the surface of the material reads.
+why_here_zh: Torajirō Kasai, Wedding of Crown Prince Yoshihito and Princess Kujō Sadako, 1900（Kasai Torajirō，1900）在跨地域序列中的位置由两点决定：纪实照片的媒材身份，以及面孔题材上的可比性；与跨地区作品并置，可见摄影传统的流变。
+why_here_en: Torajirō Kasai, Wedding of Crown Prince Yoshihito and Princess Kujō Sadako, 1900 was chosen to give the transregional
+  sequence a documentary photograph work on the faces theme (Kasai Torajirō, 1900); it reads well against entries from the
+  same region and from other periods.
 story_routes:
 - nature
 technique_tags:
@@ -116,14 +112,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: In the transregional sequence, Torajirō Kasai, Wedding of Crown Prince Yoshihito and Princess Kujō Sadako, 1900
+  (Kasai Torajirō, 1900) serves as a documentary photograph example of faces imagery.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 跨地域序列的一件纪实照片样本：Torajirō Kasai, Wedding of Crown Prince Yoshihito and Princess Kujō Sadako, 1900，1900，可与同地区及跨时段的面孔题材作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Torajirō Kasai, Wedding of Crown Princ](https://photo20c.chenhua.net/photos/1900s/auto-3f4d6a1b-d51ae7ee.jpg)

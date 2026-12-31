@@ -70,17 +70,13 @@ note: '一张 2024 年 8 月 23 日中午拍摄的照片：世光（Sekonic）Sp
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: f005479bda56ff99f40fe99314e52f547a65017390862df6f41738cfecf447f4
-description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《世光 Speedmaster L-858D》，作者或署名为DYVER，年代著录为2024-08-23 12:35:02。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo taken at noon on August 23, 2024: Sekonic Speedmaster L-858D flagship light meter, recorded signed
-  DYVER, licensed under CC BY-SA 4.0; the title of the source site is "Sekonic Speedmaster L-858D".
-
-  The reading of the original note is "the reading center of studio lighting": the incident and reflection dual modes, spot
-  measurement and flash ratio are all covered by one table. The light meter is an external eye for exposure: the incident
-  type reads the light directed towards the subject, and the reflective type reads the light reflected by the subject; spot
-  measurement allows you to read'
-why_here_zh: 《世光 Speedmaster L-858D》（DYVER，2024-08-23 12:35:02）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Sekonic Speedmaster L-858D.jpg (DYVER, 2024-08-23 12:35:02) adds a 彩色照片 sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: 作为跨地域的一件彩色照片，Sekonic Speedmaster L-858D.jpg（DYVER，2024-08-23 12:35:02）把技艺题材放在技艺主题里呈现。看画面时可先找到视线落点，再看彩色照片的材质怎样改变观看的节奏。
+description_en: Sekonic Speedmaster L-858D.jpg (DYVER, 2024-08-23 12:35:02) is a work from a transregional context in colour
+  photograph on the 技艺 theme. Composition, light and the handling of the material all reward a close look; catalogue details
+  follow the source page.
+why_here_zh: 在跨地域序列里，Sekonic Speedmaster L-858D.jpg（DYVER，2024-08-23 12:35:02）是彩色照片与技艺题材的一件样本；与同地区及跨地域的作品对读，可看出跨地域摄影在年代与媒介上的延续。
+why_here_en: The transregional sequence keeps Sekonic Speedmaster L-858D.jpg (DYVER, 2024-08-23 12:35:02) for its colour photograph
+  handling of the 技艺 theme; set beside neighbouring periods in the same sequence, both change and continuity come into view.
 story_routes:
 - city-architecture
 technique_tags:
@@ -102,7 +98,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2024-08-23 12:35:02, for comparison with related works across periods.
+purpose_en: Sekonic Speedmaster L-858D.jpg (DYVER, 2024-08-23 12:35:02) enters the transregional sequence as a colour photograph
+  specimen for comparison across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -113,10 +110,12 @@ image_bytes: 161209
 image_original_sha256: 9101044c95c28d31e96fb38f18964737cf5c15fbd06ee29cda16ee8f46810237
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2024-08-23 12:35:02，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为跨地域序列添一件彩色照片：Sekonic Speedmaster L-858D.jpg，DYVER，2024-08-23 12:35:02——可与跨年代条目对照阅读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

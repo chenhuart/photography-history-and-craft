@@ -77,17 +77,14 @@ note: '一帧摄于 1869 年的印度风景照片：《有树与三人的风景�
   看这张照片先找树的体量与人的比例：一棵树如何成为画面的锚；再看人物的姿态与朝向——他们是在劳作、歇息还是路过，姿态里藏着 1869 年印度的日常。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Landscape with Tree and Three Men, India》，作者或署名为John Edward Saché，年代著录为1869。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph of an Indian landscape taken in 1869: Landscape with Tree and Three Men, India. Record signature:
-  John Edward Saché (1824–1900, German-born photographer) - active in India in the mid-19th century, famous for his images
-  of people and landscapes in Bombay and central India. Currently in the collection of the Cleveland Museum of Art, accession
-  number 2018.495, available under CC0.
-
-  The source site does not include a description of the scene; from the title, we can tell that the scene is of three figures
-  under or next to a big tree: the people and the tree are juxtaposed, and the human'
-why_here_zh: 《Landscape with Tree and Three Men, India》（John Edward Saché，1869）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Landscape with Tree and Three Men, India (John Edward Saché, 1869) adds a 纪实照片 sample to the 南亚 sequence for
-  comparison across periods, media and visual conventions.
+description_zh: Landscape with Tree and Three Men, India（John Edward Saché，1869）出自John Edward Saché之手，南亚，纪实照片。它属于风景题材，归在天地主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: Landscape with Tree and Three Men, India (John Edward Saché, 1869) is a documentary photograph work from South
+  Asia, belonging to the landscape theme under the cosmos. Look first at how the subject is arranged and how the surface of
+  the documentary photograph is handled; title, maker and date follow the source record.
+why_here_zh: 把Landscape with Tree and Three Men, India（John Edward Saché，1869）放进南亚序列，既补纪实照片样本，也给风景题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: 'Adding Landscape with Tree and Three Men, India (John Edward Saché, 1869) to the South Asia sequence has to
+  do with documentary photograph and landscape: it gives this thread one more comparable work and gives transregional comparison
+  a foothold.'
 story_routes:
 - workshop-workshop-collector
 technique_tags:
@@ -109,14 +106,17 @@ related:
 - aic-darjeeling-india-1860
 - cma-bullock-cart-delhi-1863
 - cma-shimla-and-the-taj-mahal-1860
-purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated 1869, for comparison with related works across periods.
+purpose_en: Within the South Asia sequence, Landscape with Tree and Three Men, India (John Edward Saché, 1869) provides a
+  documentary photograph point of comparison on the landscape theme.
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为1869，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为南亚序列添一件纪实照片：Landscape with Tree and Three Men, India，John Edward Saché，1869——可与跨年代条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Landscape with Tree and Three Men, India](https://photo19c.chenhua.net/photos/1860s/cle-73b1a8f6-565b21e6.jpg)

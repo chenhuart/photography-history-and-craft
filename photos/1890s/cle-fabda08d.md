@@ -73,17 +73,13 @@ note: '一张约 1898 至 1899 年的照片：「Bear Lake, LVRR」——熊湖�
   看这张照片先注意岸线与远景的层次：铁路风景照的构图常把水体放在前景、山脊放在远景——熊湖之所以入画，是因为它正好在车窗的取景框里；这张照片的构图，就是旅客的目光。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Bear Lake, LVRR》，作者或署名为William H. Rau，年代著录为c. 1898–99。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo circa 1898-1899: "Bear Lake, LVRR" - Bear Lake, Lehigh Valley Railroad. Record signed William H.
-  Rau, Cleveland Museum of Art, accession 1988.88, open CC0 1.0. The source station is recorded in a simplified form, and
-  the pictures are described in accordance with the title and the conventions of this batch of images.
-
-  The LVRR, the Lehigh Valley Railroad, is an important line in eastern Pennsylvania; Law photographed the scenery along the
-  line for the railroad company. Subjects such as Bear Lake belong to "railroad advertising photography" - the lake, mountains
-  and forests are in the sam'
-why_here_zh: 《Bear Lake, LVRR》（William H. Rau，c. 1898–99）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Bear Lake, LVRR (William H. Rau, c. 1898–99) adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: Bear Lake, LVRR（William H. Rau，c. 1898–99）收在天地主题之下，跨地域，纪实照片，风景题材。它可与同地区及跨年代的风景题材作品对照，看同一种题材怎样被不同的纪实照片处理。
+description_en: Bear Lake, LVRR (William H. Rau, c. 1898–99) — documentary photograph from a transregional context, landscape
+  theme, listed under the cosmos. Composition, light and material can all serve as entry points for comparison with other
+  works in the sequence.
+why_here_zh: 在跨地域序列中，Bear Lake, LVRR（William H. Rau，c. 1898–99）被当作纪实照片与风景题材的样本使用；同地区与跨地域条目都可与它对照，摄影传统在不同年代的变化由此显形。
+why_here_en: 'Adding Bear Lake, LVRR (William H. Rau, c. 1898–99) to the transregional sequence has to do with documentary
+  photograph and landscape: it gives this thread one more comparable work and gives transregional comparison a foothold.'
 story_routes:
 - death-afterlife-dream
 technique_tags:
@@ -105,14 +101,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated c. 1898–99, for comparison with related works across periods.
+purpose_en: Within the transregional sequence, Bear Lake, LVRR (William H. Rau, c. 1898–99) provides a documentary photograph
+  point of comparison on the landscape theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为c. 1898–99，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Bear Lake, LVRR——跨地域序列中的纪实照片条目（c. 1898–99），供与同地区及跨区域的风景题材作品对读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Bear Lake, LVRR](https://photo19c.chenhua.net/photos/1890s/cle-fabda08d-5dc9ad2c.jpg)

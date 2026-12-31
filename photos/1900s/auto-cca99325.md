@@ -79,17 +79,14 @@ note: '一张 1900 年前的纪实照片：万县（Wan Hsien，今重庆万州�
   1890 年代沿长江溯流而上，其照片与游记共同构成了西方读者认识中国内地的窗口。万县的帆船与码头是长江上游航运的常态，这类影像也是研究长江港口史的早期材料。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于中国图像序列的纪实照片文献《Part of a Fringe of Junks or River Boats at Wan Hsien》，作者或署名为Isabella Lucy Bird，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo taken before 1900: a row of sailboats or river boats on the riverside of Wan Hsien (now
-  Wanzhou, Chongqing). Record signed by Isabella Lucy Bird, from her book "Chinese Picture: notes on photographs made in China"
-  related images, open through Wikimedia Commons and in the public domain.
-
-  The source station records explain the source: Bird was one of the most famous British female travelers and photographers
-  at the end of the 19th century. Her collection of Chinese images is an important collection of early Western records of
-  China. Wanxian County is located in the upper reach'
-why_here_zh: 《Part of a Fringe of Junks or River Boats at Wan Hs》（Isabella Lucy Bird，1900）为中国序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Part of a Fringe of Junks or River Boats at Wan Hsien (Isabella Lucy Bird, 1900) adds a 纪实照片 sample to the 中国
-  sequence for comparison across periods, media and visual conventions.
+description_zh: Part of a Fringe of Junks or River Boats at Wan Hsien（Isabella Lucy Bird，1900）——中国的纪实照片，风景题材，列在天地主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: Isabella Lucy Bird's Part of a Fringe of Junks or River Boats at Wan Hsien (1900) renders the landscape theme
+  in documentary photograph, within the cosmos line of China. Note how the view is framed, what is kept and what is left out,
+  and the marks the material leaves.
+why_here_zh: 选入Part of a Fringe of Junks or River Boats at Wan Hsien，是为了给中国序列的风景题材补一件纪实照片（Isabella Lucy Bird，1900）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: 'Two things secure Part of a Fringe of Junks or River Boats at Wan Hsien (Isabella Lucy Bird, 1900) its place
+  in the China sequence: its documentary photograph medium and its comparability on the landscape theme; set with works from
+  elsewhere, photography traditions can be seen in flux.'
 story_routes:
 - light
 technique_tags:
@@ -111,14 +108,17 @@ related:
 - curated-chn-1900-a-cantonese-boat-girl-john-thoms-649d5c
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
-purpose_en: Adds a 纪实照片 sample to the 中国 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Within the China sequence, Part of a Fringe of Junks or River Boats at Wan Hsien (Isabella Lucy Bird, 1900) provides
+  a documentary photograph point of comparison on the landscape theme.
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Part of a Fringe of Junks or River Boats at Wan Hsien（Isabella Lucy Bird，1900）放进中国摄影的风景线索，与同序列的纪实照片作品互相参看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Part of a Fringe of Junks or River Boa](https://photo20c.chenhua.net/photos/1900s/auto-cca99325-bb2d022b.jpg)

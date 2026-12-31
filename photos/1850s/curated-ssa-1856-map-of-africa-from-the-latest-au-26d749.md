@@ -71,21 +71,25 @@ version_status: original
 provenance_note: 维基共享资源文件页：File:Map of Africa from the Latest Authorities. 73. Entered according to Act of Congress in the
   year 1856 by Charles Desilver in the (IA dr map-of-africa-from-the-latest-authorities-73-entered-according-to-act-of-4557074).jpg；Public
   domain；数字复制件。
-description_zh: 在撒哈拉以南非洲的撒哈拉以南非洲历史摄影脉络里，《Map of Africa from the Latest Authorities. 73. Entered according to Act of Congress
-  in the》（Mitchell, Samuel Augustus，约1856年）是一件以银版摄影完成的日常题材作品。读图时可以把它当作一次视觉选择的记录：画面保留了哪些细节、舍弃了哪些信息，银版摄影的材质又如何改变观看节奏，都可以与来源页的档案说明互相印证。
-description_en: Map of Africa from the Latest Authorities. 73. Entered according to Act of Congress in the (Mitchell, Samuel
-  Augustus, c. 1856) is a Daguerreotype work from Sub-Saharan Africa, placed within Historical photography of Sub-Saharan
-  Africa and centred on the theme of everyday life. Look first at the organisation of the picture and the handling of materials,
-  then return to the source page for title, medium and collection details.
-note: 在撒哈拉以南非洲的撒哈拉以南非洲历史摄影脉络里，《Map of Africa from the Latest Authorities. 73. Entered according to Act of Congress in the》（Mitchell,
-  Samuel Augustus，约1856年）是一件以银版摄影完成的日常题材作品。读图时可以把它当作一次视觉选择的记录：画面保留了哪些细节、舍弃了哪些信息，银版摄影的材质又如何改变观看节奏，都可以与来源页的档案说明互相印证。
-purpose_zh: 为撒哈拉以南非洲序列补充一件银版摄影样本，扩展该地区在1856年前后的图像脉络，并与相关作品形成对读。
-purpose_en: Adds a Daguerreotype sample to the Sub-Saharan Africa sequence, broadening the region's visual record around 1856
-  and supporting comparison with related works.
-why_here_zh: 《Map of Africa from the Latest Authorities. 73. Entered accor》（Mitchell, Samuel Augustus，约1856年）纳入撒哈拉以南非洲图像序列，作为银版摄影与日常题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察撒哈拉以南非洲历史摄影在不同年代与媒介条件下的延续与变化。
-why_here_en: In the Sub-Saharan Africa sequence, Map of Africa from the Latest Authorities. 73. Entered according to Act of
-  Congr (Mitchell, Samuel Augustus, 1856) serves as a Daguerreotype example of everyday life imagery and a point of comparison
-  with related works from the same region and across regions.
+description_zh: 《Map of Africa from the Latest Authorities. 73. Entered according to Act of Congress in the year 1856 by Charles
+  Desilver in the (IA dr map-of-africa-f》（Mitchell, Samuel Augustus，1856）收在人间主题之下，撒哈拉以南非洲，银版摄影，日常题材。它可与同地区及跨年代的日常题材作品对照，看同一种题材怎样被不同的银版摄影处理。
+description_en: Map of Africa from the Latest Authorities. 73. Entered according to Act of Congress in the year 1856 by Charles
+  Desilver in the (IA dr map-of-africa-f (Mitchell, Samuel Augustus, 1856) is a daguerreotype work from sub-Saharan Africa
+  on the daily life theme, set with the human world works of the sequence. Begin with the overall layout, then move to local
+  detail and surface.
+note: 《Map of Africa from the Latest Authorities. 73. Entered according to Act of Congress in the year 1856 by Charles Desilver
+  in the (IA dr map-of-africa-f》（Mitchell, Samuel Augustus，1856）收在人间主题之下，撒哈拉以南非洲，银版摄影，日常题材。它可与同地区及跨年代的日常题材作品对照，看同一种题材怎样被不同的银版摄影处理。
+purpose_zh: 《Map of Africa from the Latest Authorities. 73. Entered according to Act of Congress in the year 1856 by Charles
+  Desilver in the (IA dr map-of-africa-f》（Mitchell, Samuel Augustus，1856）是撒哈拉以南非洲序列新收的银版摄影样本，可与人间主题下的其他作品互看。
+purpose_en: In the sub-Saharan Africa sequence, Map of Africa from the Latest Authorities. 73. Entered according to Act of
+  Congress in the year 1856 by Charles Desilver in the (IA dr map-of-africa-f (Mitchell, Samuel Augustus, 1856) serves as
+  a daguerreotype example of daily life imagery.
+why_here_zh: 撒哈拉以南非洲序列收下《Map of Africa from the Latest Authorities. 73. Entered according to Act of Congress in the year 1856
+  by Charles Desilver in the (IA dr map-of-africa-f》（Mitchell, Samuel Augustus，1856），看的是它以银版摄影处理日常题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: 'Adding Map of Africa from the Latest Authorities. 73. Entered according to Act of Congress in the year 1856
+  by Charles Desilver in the (IA dr map-of-africa-f (Mitchell, Samuel Augustus, 1856) to the sub-Saharan Africa sequence has
+  to do with daguerreotype and daily life: it gives this thread one more comparable work and gives transregional comparison
+  a foothold.'
 story_routes:
 - landscape-empire-survey
 - social-documentary
@@ -170,26 +174,31 @@ commons_verification:
   description: 'Zoomable full resolution image available at davidrumsey.com . This image 4557.074 is a part of image group
     4557.000 . Countries shown in tinted color. Meridian Greenwich. Lists of states by county. Inset Map of the Republic of
     Liberia From '
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+year_audit_round: 45
+year_audit_class: no_source_date
+year_audit_note: Commons 文件页无可用日期，记录年份 1856 属估计/占位，待核。
 ---
 
 ## 中文
 
 ![《Map of Africa from the Latest Authorities. 73. Entered according to Act of Congress in the year 1856 by Charles Desilver in the (IA dr map-of-africa-f》](https://photo19c.chenhua.net/photos/1850s/curated-ssa-1856-map-of-africa-from-the-latest-au-26d749-75d749fa.jpg)
 
-在撒哈拉以南非洲的撒哈拉以南非洲历史摄影脉络里，《Map of Africa from the Latest Authorities. 73. Entered according to Act of Congress in the》（Mitchell, Samuel Augustus，约1856年）是一件以银版摄影完成的日常题材作品。读图时可以把它当作一次视觉选择的记录：画面保留了哪些细节、舍弃了哪些信息，银版摄影的材质又如何改变观看节奏，都可以与来源页的档案说明互相印证。
+《Map of Africa from the Latest Authorities. 73. Entered according to Act of Congress in the year 1856 by Charles Desilver in the (IA dr map-of-africa-f》（Mitchell, Samuel Augustus，1856）收在人间主题之下，撒哈拉以南非洲，银版摄影，日常题材。它可与同地区及跨年代的日常题材作品对照，看同一种题材怎样被不同的银版摄影处理。
 
 撒哈拉以南非洲的图像历史跨越多种媒介、语言与政治共同体。银版摄影作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 撒哈拉以南非洲跨越高原、草原、森林与海港，图像传统包括岩画、埃塞俄比亚基督教手抄本与木板圣像、南非殖民风景以及大量近现代摄影。观看时既要避免把非洲当作单一整体，也要追问外来收藏、殖民记录与本地创作者之间的权力关系。
 
-本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入撒哈拉以南非洲的银版摄影样本，用于扩展该地区在1856年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先看取景、人物姿态、服饰与环境细节，再核对来源页所记摄影者、年代、工艺与收藏信息，并注意摄影者与被摄者之间的观看关系。
+本页依据维基共享资源文件页及其许可元数据整理（2026-12-29 核对）；原作的版权状态以来源页为准。本页不主张对公版或开放许可原作的新版权，也不把图像视为真伪、断代或归属的最终鉴定。
 
 ## English
 
 ![Map of Africa from the Latest Authorities. 73. Entered according to Act of Congress in the year 1856 by Charles Desilver in the (IA dr map-of-africa-f](https://photo19c.chenhua.net/photos/1850s/curated-ssa-1856-map-of-africa-from-the-latest-au-26d749-75d749fa.jpg)
 
-Map of Africa from the Latest Authorities. 73. Entered according to Act of Congress in the (Mitchell, Samuel Augustus, c. 1856) is a Daguerreotype work from Sub-Saharan Africa, placed within Historical photography of Sub-Saharan Africa and centred on the theme of everyday life. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+Map of Africa from the Latest Authorities. 73. Entered according to Act of Congress in the year 1856 by Charles Desilver in the (IA dr map-of-africa-f (Mitchell, Samuel Augustus, 1856) is a daguerreotype work from sub-Saharan Africa on the daily life theme, set with the human world works of the sequence. Begin with the overall layout, then move to local detail and surface.
 
 The visual history of Sub-Saharan Africa spans many media, languages and political communities. Daguerreotype works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 
-The record was added in the 29 December 2026 curated regional-top-up batch to address the relative absence of 撒哈拉以南非洲 in recent museum selections. It is compiled from the Wikimedia Commons file page and its license metadata (checked 29 December 2026); image rights follow the source page's public-domain/CC0 marking. The record does not claim a new copyright in the underlying public-domain work and is not a final attribution or dating judgement. Look first at framing, pose, dress and setting, then verify photographer, date, process and collection on the source page, attending to the relation between photographer and sitter.
+Based on the Wikimedia Commons file page and its licence metadata (checked 29 December 2026): the page's record governs title, maker, date and medium, and the underlying work's rights status follows its source page. No new copyright is claimed in the public-domain or openly licensed work, and this page is not a final attribution or dating judgement.

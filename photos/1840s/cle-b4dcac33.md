@@ -75,17 +75,13 @@ note: '一张约 1848 年的照片：源站题名「Portrait of a Young Boy」�
   看这张照片先找男孩的神情：那个年代的儿童肖像普遍如此，镜头前的孩子都提前学会了大人物的沉稳——这份沉稳不是性格，是工艺要求的产物。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Portrait of a Young Boy》，作者或署名为Louis-Adolphe Humbert de Molard，年代著录为c. 1848。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo from about 1848: The source title is "Portrait of a Young Boy" - a portrait of a boy. The record
-  is signed Louis-Adolphe Humbert de Molard (French, 1800–1874). He was one of the pioneers of early photography in France.
-  He started with lithography and painting in his early years and later devoted himself to photography. It is now in the collection
-  of the Cleveland Museum of Art (No. 1998.9), open to CC0.
-
-  1848 was the year of the French February Revolution and the popularization of photography: daguerreotype portraits were
-  no longer a rarity in Paris, and middle-class families began taki'
-why_here_zh: 《Portrait of a Young Boy》（Louis-Adolphe Humbert de Mol，c. 1848）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Portrait of a Young Boy (Louis-Adolphe Humbert de Molard, c. 1848) adds a 纪实照片 sample to the 跨地域 sequence for
-  comparison across periods, media and visual conventions.
+description_zh: 跨地域的人间主题下收有面孔题材的纪实照片作品Portrait of a Young Boy（Louis-Adolphe Humbert de Molard，c. 1848）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: Portrait of a Young Boy (Louis-Adolphe Humbert de Molard, c. 1848) comes from a transregional context and
+  is made in documentary photograph. It belongs to the faces theme under the human world; read with other entries for differences
+  in composition, light and material.
+why_here_zh: 跨地域序列用Portrait of a Young Boy（Louis-Adolphe Humbert de Molard，c. 1848）来代表纪实照片在面孔题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: Portrait of a Young Boy was chosen to give the transregional sequence a documentary photograph work on the faces
+  theme (Louis-Adolphe Humbert de Molard, c. 1848); it reads well against entries from the same region and from other periods.
 story_routes:
 - orientalism-countergaze
 technique_tags:
@@ -107,14 +103,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated c. 1848, for comparison with related works across periods.
+purpose_en: Portrait of a Young Boy (Louis-Adolphe Humbert de Molard, c. 1848) is added to the transregional sequence for
+  its documentary photograph treatment of the faces theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为c. 1848，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Portrait of a Young Boy（c. 1848）放在跨地域人间主题下，作为纪实照片样本与同序列作品互参。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Portrait of a Young Boy](https://photo19c.chenhua.net/photos/1840s/cle-b4dcac33-bfae5522.jpg)

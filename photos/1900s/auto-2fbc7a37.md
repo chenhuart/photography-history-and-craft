@@ -81,17 +81,14 @@ note: '一张约 1900 年的纪实照片：俄亥俄州托莱多（Toledo）的�
   看这张照片先找机械的结构：吊臂、链条、轨道如何布局；再看工人的站位与姿势——一张合影背后的班组与工种，是铁路经济最基层的名单。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Toledo And Ohio Central Railroad Docks》，作者或署名为File URL IIIF manifest Catalog record，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo circa 1900: Railroad workers pose on and off Brown-Hoist machinery at the Toledo And
-  Ohio Central Railroad dock in Toledo, Ohio. Record from the Digital Public Library Alliance (DPLA) catalog archive, open
-  via Wikimedia Commons, and in the public domain.
-
-  The source station description explains the location and facilities: the dock is located on the east bank of the Maumee
-  River, opposite the mouth of Swan Creek; the Brown-Hoist Machine is a lifting and loading machinery used to move goods from
-  ships to railroad freight cars. Toledo at the turn of the century was a hub for r'
-why_here_zh: 《Toledo And Ohio Central Railroad Docks》（File URL IIIF manifest Catal，1900）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Toledo And Ohio Central Railroad Docks (File URL IIIF manifest Catalog reco, 1900) adds a 纪实照片 sample to the
-  北美 sequence for comparison across periods, media and visual conventions.
+description_zh: Toledo And Ohio Central Railroad Docks（佚名，1900）是北美的一件纪实照片作品，题材属街巷，归在人间主题之下。看的时候可留意它怎样安排画面主体、如何处理纪实照片的表面与层次；题名、作者与年代均依来源页著录。
+description_en: A documentary photograph work from North America, Toledo And Ohio Central Railroad Docks (an unknown maker,
+  1900) presents the streets theme under the human world. Find where the eye settles first, then see how the documentary photograph
+  surface changes the pace of looking.
+why_here_zh: 北美序列收下Toledo And Ohio Central Railroad Docks（佚名，1900），看的是它以纪实照片处理街巷题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: Placed in the North America sequence, Toledo And Ohio Central Railroad Docks (an unknown maker, 1900) adds a
+  documentary photograph sample and a reference point for the streets theme; read with works from the same region and beyond,
+  the thread becomes fuller.
 story_routes:
 - landscape-empire-survey
 technique_tags:
@@ -113,14 +110,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Adds an unknown maker's Toledo And Ohio Central Railroad Docks (1900) to the North America sequence as a further
+  documentary photograph sample to read alongside related works.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Toledo And Ohio Central Railroad Docks（佚名，1900）补入北美序列，用来观察纪实照片在同一地区不同年代的变化。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Toledo And Ohio Central Railroad Docks](https://photo20c.chenhua.net/photos/1900s/auto-2fbc7a37-3310ed14.jpg)

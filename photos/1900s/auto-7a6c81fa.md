@@ -83,17 +83,14 @@ note: '一张 1909 年的纪实照片：柏林兽医学校（Tierarzneischule）
   看这张照片先找环形看台的层数与中央解剖区的位置，再想一座十八世纪建筑如何支撑起十九世纪末的兽医教育。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Berlin, Tierarzneischule, Anatomisches》，作者或署名为Königlich Preußische Meßbildanstalt，年代著录为1909。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo from 1909: Interior of the Anatomysches Theater of the Veterinary School (Tierarzneischule)
-  in Berlin, from the Royal Prussian Surveying and Photography Institute (Königlich Preußische Meßbildanstalt), public domain
-  via Wikimedia Commons. Description from the source website: This building was built in the early classical style from 1789
-  to 1790, and the architect was Carl Gotthard Langhans; the photo is included in the catalog "circa Berlin um 1900" (Berlin
-  um 1900).
-
-  The anatomical theater was a typical space for medical education at the end of the eighteenth century: a mul'
-why_here_zh: 《Berlin, Tierarzneischule, Anatomisches》（Königlich Preußische Meßbild，1909）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Berlin, Tierarzneischule, Anatomisches (Königlich Preußische Meßbildanstalt, 1909) adds a 纪实照片 sample to the
-  欧洲 sequence for comparison across periods, media and visual conventions.
+description_zh: Berlin, Tierarzneischule, Anatomisches由Königlich Preußische Meßbildanstalt作于1909，欧洲，纪实照片，街巷题材。它被放进人间主题与欧洲序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: The Europe work Berlin, Tierarzneischule, Anatomisches (Königlich Preußische Meßbildanstalt, 1909) is made
+  in documentary photograph. Note the arrangement of the subject, the setting behind it, and the grain and marks particular
+  to the documentary photograph.
+why_here_zh: Berlin, Tierarzneischule, Anatomisches（Königlich Preußische Meßbildanstalt，1909）进入欧洲序列，补的是纪实照片与街巷题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: The Europe sequence keeps Berlin, Tierarzneischule, Anatomisches (Königlich Preußische Meßbildanstalt, 1909)
+  for its documentary photograph handling of the streets theme; set beside neighbouring periods in the same sequence, both
+  change and continuity come into view.
 story_routes:
 - gold-screen-decoration
 technique_tags:
@@ -115,14 +112,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1909, for comparison with related works across periods.
+purpose_en: In the Europe sequence, Berlin, Tierarzneischule, Anatomisches (Königlich Preußische Meßbildanstalt, 1909) serves
+  as a documentary photograph example of streets imagery.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1909，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Berlin, Tierarzneischule, Anatomisches为欧洲序列的纪实照片注脚：Königlich Preußische Meßbildanstalt，1909，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Berlin, Tierarzneischule, Anatomisches](https://photo20c.chenhua.net/photos/1900s/auto-7a6c81fa-aa0a1f46.jpg)

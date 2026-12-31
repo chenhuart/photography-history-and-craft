@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:NYPD_Dodge_Charger_in_november_2022_file_03.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Badge_of_a_New_York_City_Police_Department_detective.png
 chapters:
 - title: 缘起
   text: 纽约市警察局下辖多个特殊职能部门，包括战术行动小队、警犬培训、港口巡逻、空中支援、拆弹小组、反恐、罪犯情报、打黑、缉毒、公共交通以及房屋管理。纽约市警察局拥有丰富的犯罪现场调查及实验室分析资源，另外还有专门协助打击电脑犯罪的小组。其总部设于警察广场1号，这里拥有打击犯罪的计算机网络。
@@ -44,9 +46,10 @@ chapters:
     caption: 纽约市警察局 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 79
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 纽约市警察局（亦称纽约警察局；英文官方名称：City of New York Police Department，通称：New York City Police Department，缩写：NYPD）成立于1845年，是目前美国最大的警察局，负责纽约市5个区的警力部署及案件调查。它也是美国历史最悠久的警察局。其格言是“至死忠诚”（拉丁语：Fidelis ad Mortem；英语：Faithful till Death）。现任警察局长（Police Commissioner）为爱德华·卡班，局总警监（Chief of Department）为杰佛瑞·马德瑞。 总部位于警察广场1号的纽约市警察局现有正式警官38,422人（2018年），协警人员4,500人（2008年），校园警察5,000人（2008年），另有警察车辆8,839辆，警察船只11艘，警用直升机8架，警马120匹。

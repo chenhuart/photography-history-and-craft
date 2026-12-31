@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Carter_Family_1927.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Dolly_Parton_-_RCA_Press_Photo_(1970).jpg
 chapters:
 - title: 缘起
   text: 乡村音乐最早出现在1920 年代。当时，融合了阿巴拉契亚音乐、凯尔特民谣和蓝调的“乡巴佬”（hillbilly）音乐开始成形。此时的艺人有被称为“乡村音乐之父”的吉米·罗杰斯、卡特家族等。1930年代到1940年代，广播成为一种流行的娱乐来源，以乡村音乐为特色的谷仓舞蹈节目在南方各地开始流行，同时乡村音乐受到美国南方文化、西部牛仔文化影响渐深。此时的音乐流派包括酒馆乡村乐、重视弦乐器的蓝草音乐，和受爵士乐影响的西部摇摆乐等。知名艺人包括“歌唱牛仔”吉恩·奥特里和汉克·威廉斯等。
@@ -43,9 +45,10 @@ chapters:
     caption: 乡村音乐 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 83
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 乡村音乐（英语：Country music），也称为乡村与西部（英语：Country and Western）或简称为乡村（英语：Country），是一种当代的流行音乐，起源于美国南部与阿巴拉契亚山脉山区。乡村音乐的根源可追溯至1920年代，融合了传统民谣音乐、凯尔特音乐、福音音乐、蓝调及美国民间音乐。1940年代，当乡巴佬音乐地位渐衰时，乡村音乐开始兴起，人们还以统一的术语“乡村音乐”来称呼这种音乐。1970年代，这一称呼更大大普及，并在世界各地取代了“乡村与西部”这一称呼。 乡村音乐这个术语有时还被用来描述许多风格和其他子流派音乐风格。乡村音乐的起源是美国工人阶级的民间音乐，融合了流行歌曲、爱尔兰和凯尔特的小提琴曲、传统英国民谣和美国西部牛仔歌曲，以及来自欧洲移民社区的各种音乐传统。历史纪录上，蓝调音乐模式已被广泛应用于乡村音乐。

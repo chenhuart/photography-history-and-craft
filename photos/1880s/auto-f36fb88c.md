@@ -87,17 +87,14 @@ note: '一张约 1900 年的摄影影像（记录归入 1885 年）：工人在�
   看这张照片先看工人的姿势与木箱，再看果树的排列——农业劳动影像的细节，全在身体与工具的配合里。农业劳动影像的细节，全在身体与工具的配合里。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Worker on his knees picking lemons in an orchard, San Fernando Valley, ca.1900 (》，作者或署名为Widney，年代著录为1885。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Photographic image of workers kneeling to pick lemons in an orchard, circa 1900 (recorded to 1885), in the
-  San Fernando Valley (present-day agricultural region north of Los Angeles), attributed to Widney; Source Wikimedia Commons,
-  public domain.
-
-  The source recording describes the scene: workers kneeling in the lemon orchard to pick, with two wooden boxes beside them,
-  and a wooden building visible in the background; photo number CHS-1775, belongs to the local historical photo collection.
-  From the late 19th century to the early 20th century, citrus orchards in the San Fernando Valley expanded ra'
-why_here_zh: 《Worker on his knees picking lemons in an orchard, 》（Widney，1885）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Worker on his knees picking lemons in an orchard, San Fernando Valley, (Widney, 1885) adds a 纪实照片 sample to the
-  跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: 跨地域的人间主题下收有劳作题材的纪实照片作品Worker on his knees picking lemons in an orchard, San Fernando Valley, ca.1900 (CHS-1775)（Widney，1885）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: Worker on his knees picking lemons in an orchard, San Fernando Valley, ca.1900 (CHS-1775) (Widney, 1885) —
+  documentary photograph from a transregional context, labour theme, listed under the human world. Composition, light and
+  material can all serve as entry points for comparison with other works in the sequence.
+why_here_zh: 跨地域序列收下Worker on his knees picking lemons in an orchard, San Fernando Valley, ca.1900 (CHS-1775)（Widney，1885），看的是它以纪实照片处理劳作题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: Placed in the transregional sequence, Worker on his knees picking lemons in an orchard, San Fernando Valley,
+  ca.1900 (CHS-1775) (Widney, 1885) adds a documentary photograph sample and a reference point for the labour theme; read
+  with works from the same region and beyond, the thread becomes fuller.
 story_routes:
 - material
 technique_tags:
@@ -119,14 +116,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1885, for comparison with related works across periods.
+purpose_en: Within the transregional sequence, Worker on his knees picking lemons in an orchard, San Fernando Valley, ca.1900
+  (CHS-1775) (Widney, 1885) provides a documentary photograph point of comparison on the labour theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1885，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Worker on his knees picking lemons in an orchard, San Fernando Valley, ca.1900 (CHS-1775)（Widney，1885）收入跨地域序列，让纪实照片在这一段年代里有了可比对的一件。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Worker on his knees picking lemons in an orchard, San Fernando Valley, ca.1900 (CHS-1775)](https://photo19c.chenhua.net/photos/1880s/auto-f36fb88c-9db10b06.jpg)

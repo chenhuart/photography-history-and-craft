@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:De_slag_aan_de_Boyne_(Ierland)_tussen_Jacobus_II_en_Willem_III,_12_juli_1690_Rijksmuseum_SK-A-605_(cropped).jpeg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Deaths_in_The_Troubles_by_area.png
 chapters:
 - title: 缘起
   text: 北爱问题的终结来之不易，根据《贝尔法斯特协议》，北爱和平进程包括多数准军事组织宣布停火并解除武装、警察部门的改革及相应地从街道和敏感界线上（比如南阿马与弗马纳）撤军。该文件重申了长久以来未被历任爱尔兰政府完全认可的英国的一贯立场，即北爱尔兰将保留在联合王国境内直到大多数人投票脱离。另一方面，英国政府第一次承认该原则：即从所谓的“爱尔兰因素”来看，爱尔兰岛的人民作为一个整体有权利，不受任何外界干扰，在双方自愿的情况下解决南北问题。后者是从民族主义和共和派方面赢得支持的关键。协议也确定在北爱尔兰建立一个共享权利的政府（2002年10月14日至2007年5月8日之间中止运作）。该政府必须由联合派和民族派双方党派组成。
@@ -43,9 +45,10 @@ chapters:
     caption: 北爱尔兰问题 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 83
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 北爱尔兰问题（英语：The Troubles，爱尔兰语：Na Trioblóidí、国际上称为Northern Ireland Conflict），简称为北爱问题，是指1968年至1998年间发生在北爱尔兰的长期暴力冲突。大多数的暴力冲突在英国和爱尔兰政府以及北爱大多数党派于1998年4月10日签订《贝尔法斯特协议》之后得以平息。对于北爱问题的观点繁杂不一，对其的定性亦有不同的看法：这可以是一场多方冲突、游击战或低强度战争，甚至是可以说是一场内战。该事件的参与者众多，包括共和派与保皇派的准军事组织、皇家阿尔斯特警察、英国陆军及其他人员，有超过3,500人在冲突中丧生。 这一系列的暴力冲突始于一场抗议联合派政府针对爱尔兰民族派天主教徒的歧视的社会运动。政府试图压下这次抗议，但各方冲突使得暴力不断升级。英国政府认为它的部队在冲突中是中立的，试图在北爱尔兰维护法律与秩序。然而爱尔兰共和派将政府部队视为冲突当中的“战斗人员”，并以政府部队和保皇派相勾结的活动来证明这一点。警方调查官进行的“彻底”调查表明，英国部队（特别是皇家警队）与保皇派准军事组织勾结、参与谋杀，并在根据要求调查此事时妨碍司法。北爱主要政党之间也在关于未来北爱尔兰地位与政府构成等问题上僵持不下。

@@ -79,16 +79,14 @@ note: '一张 1869 年的照片：《犹他州魔鬼滑坡附近的铁路》。�
   补充：画面为魔鬼滑坡附近的铁路，工程与山地岩壁构成主体；观看时先找铁路的走向，再看岩壁的形态。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Railroad, near Devil's Slide, Utah - NARA - 519551》，作者或署名为Timothy H. O'Sullivan，年代著录为1869。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1869 photo: Railroad near Devil''s Slide, Utah. Record attributed to Timothy H. O Sullivan, National Archives
-  Collection of the United States (NARA 519551), public domain via Wikimedia Commons. The original station description only
-  has the title and year, and the main subject of the picture is the railway project passing through the mountain rock wall.
-
-  In 1869, the year when the first transcontinental railroad in the United States was completed, O''Sullivan was a photographer
-  for the Geological Survey Corps. He accompanied Cook and others to take photos of the western survey and mapping, leav'
-why_here_zh: 《Railroad, near Devil's Slide, Utah - NARA - 519551》（Timothy H. O'Sullivan，1869）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Railroad, near Devil's Slide, Utah - NARA - 519551 (Timothy H. O'Sullivan, 1869) adds a 纪实照片 sample to the 北美
-  sequence for comparison across periods, media and visual conventions.
+description_zh: Railroad, near Devil's Slide, Utah - NARA - 519551（Timothy H. O'Sullivan，1869）为北美的纪实照片作品，题材属街巷，与同序列的人间主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: A documentary photograph work from North America, Railroad, near Devil's Slide, Utah - NARA - 519551 (Timothy
+  H. O'Sullivan, 1869) presents the streets theme under the human world. Find where the eye settles first, then see how the
+  documentary photograph surface changes the pace of looking.
+why_here_zh: 给北美序列添上Railroad, near Devil's Slide, Utah - NARA - 519551（Timothy H. O'Sullivan，1869），理由与纪实照片和街巷有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: In the North America sequence, Railroad, near Devil's Slide, Utah - NARA - 519551 (Timothy H. O'Sullivan, 1869)
+  serves as an example of documentary photograph and streets imagery; set against works from the same region and elsewhere,
+  it shows how photography conventions carried on and changed over time.
 story_routes:
 - nature
 technique_tags:
@@ -110,14 +108,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1869, for comparison with related works across periods.
+purpose_en: Within the North America sequence, Railroad, near Devil's Slide, Utah - NARA - 519551 (Timothy H. O'Sullivan,
+  1869) provides a documentary photograph point of comparison on the streets theme.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1869，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Timothy H. O'Sullivan的Railroad, near Devil's Slide, Utah - NARA - 519551（1869）为北美序列补上一件纪实照片，可与同代及后世的同类作品对看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Railroad, near Devil's Slide, Utah - N](https://photo19c.chenhua.net/photos/1860s/auto-6d276dd1-c9a8794a.jpg)

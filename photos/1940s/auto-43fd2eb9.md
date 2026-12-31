@@ -80,17 +80,12 @@ note: '一张 1944 年 6 月 6 日的诺曼底纪实照片：美国海岸警卫�
   看这张照片先看登陆艇与滩头的距离：浪头多高、艇身多近——一次抢滩的几秒钟，决定了步兵上岸时的姿态；这段航程正是 D 日最危险的几百米；而这段航程，正是 D 日最危险的几百米。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《1944 NormandyLST clean》，作者或署名为Chief，年代著录为1944。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo of Normandy on June 6, 1944: The U.S. Coast Guard-operated landing craft USS Samuel Chase
-  lowers an LCVP (Landing Craft Personnel and Vehicles) and delivers troops of the U.S. Army''s 1st Division ("Big Red Division")
-  on Omaha Beach, France. Attribution to Coast Guard Chief Photographer Petty Officer (CPHOM) Robert F. Sargent. Image is
-  in the public domain via Wikimedia Commons.
-
-  Omaha Beach was the most tragic place on D-Day: the terrain was steep, German firepower was commanding, and the landing
-  craft approached the beachhead amidst the surge and firepower. The LCVP is carr'
-why_here_zh: 《1944 NormandyLST clean》（Chief，1944）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 1944 NormandyLST clean (Chief, 1944) adds a 纪实照片 sample to the 欧洲 sequence for comparison across periods, media
-  and visual conventions.
+description_zh: 1944 NormandyLST clean（Chief，1944）以纪实照片完成，属于欧洲的街巷题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: 1944 NormandyLST clean (Chief, 1944) is a documentary photograph work from Europe on the streets theme, set
+  with the human world works of the sequence. Begin with the overall layout, then move to local detail and surface.
+why_here_zh: 1944 NormandyLST clean（Chief，1944）在欧洲序列中的位置由两点决定：纪实照片的媒材身份，以及街巷题材上的可比性；与跨地区作品并置，可见摄影传统的流变。
+why_here_en: Chief's 1944 NormandyLST clean (1944) appears in the Europe sequence for the texture of its documentary photograph
+  and its handling of the streets theme; placed with works from other periods, lines of continuity and break become clearer.
 story_routes:
 - who-paints-anonymous-women
 technique_tags:
@@ -112,14 +107,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1944, for comparison with related works across periods.
+purpose_en: 1944 NormandyLST clean (Chief, 1944) takes a documentary photograph spot in the Europe sequence, linking works
+  of the same region across periods.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1944，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 1944 NormandyLST clean——欧洲序列中的纪实照片条目（1944），供与同地区及跨区域的街巷题材作品对读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![1944 NormandyLST clean](https://photo20c.chenhua.net/photos/1940s/auto-43fd2eb9-bcae7786.jpg)

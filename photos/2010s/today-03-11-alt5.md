@@ -49,18 +49,14 @@ event_group_topic: 2011年日本東北地方太平洋近海地震
 event_group_size: 6
 event_audit_review_status: ai_heuristic
 image_sha256: b1814624ceb7a23b020a97f688eb907127d8dbd98c23749ec6bf019e0f5c05c6
-description_zh: 本页是一件收录于世界图像序列的摄影文献《2011年日本東北地方太平洋近海地震 · 影像 5》，作者或署名为作者见 Wikimedia Commons，年代著录为2010-03-11。它来自Commons，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Historical images related to the "2011 Tohoku Japan Pacific Offshore Earthquake". Source: Wikimedia Commons.
-  Second theme: Another historical clue from the same day.
-
-  This is a historical image related to the theme anchor 2010-03-11 "2011 Tohoku Japan Pacific Offshore Earthquake": Inferred
-  from the file name, it is a seismic intensity distribution map (2011 Japan shakemap) - a shaking intensity map drawn in
-  the USGS ShakeMap style. Attribution of record is available on Wikimedia Commons, Public Domain.
-
-  The relationship between the two is direct: the theme anchor is a 9.0-magnitude earthquake; t'
-why_here_zh: 《2011年日本東北地方太平洋近海地震 · 影像 5》（作者见 Wikimedia Commons，2010-03-11）为世界序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 2011年日本東北地方太平洋近海地震 · 影像 5 (作者见 Wikimedia Commons, 2010-03-11) adds a 摄影 sample to the 世界 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: 2011年日本東北地方太平洋近海地震 · 影像 5（佚名，2010-03-11）以摄影完成，属于世界的事件题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: 2011年日本東北地方太平洋近海地震 · 影像 5 (an unknown maker, 2010-03-11) is a photography work from around the world, belonging
+  to the events theme under history. Look first at how the subject is arranged and how the surface of the photography is handled;
+  title, maker and date follow the source record.
+why_here_zh: 世界序列用2011年日本東北地方太平洋近海地震 · 影像 5（佚名，2010-03-11）来代表摄影在事件题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: an unknown maker's 2011年日本東北地方太平洋近海地震 · 影像 5 (2010-03-11) appears in the worldwide sequence for the texture of
+  its photography and its handling of the events theme; placed with works from other periods, lines of continuity and break
+  become clearer.
 story_routes:
 - continuous-narrative
 technique_tags:
@@ -82,7 +78,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 摄影 sample to the 世界 sequence, dated 2010-03-11, for comparison with related works across periods.
+purpose_en: Adds a photography work to the worldwide sequence — 2011年日本東北地方太平洋近海地震 · 影像 5 (an unknown maker, 2010-03-11) —
+  for comparison with related entries.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -93,10 +90,12 @@ image_bytes: 145237
 image_original_sha256: 9ec9cb52d681b4759c53c4fe8c89f39ab9a27185e0621cc029ca7b64d33d7f73
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为世界图像序列补充一件摄影样本，年代著录为2010-03-11，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 2011年日本東北地方太平洋近海地震 · 影像 5（佚名，2010-03-11）收入世界序列，让摄影在这一段年代里有了可比对的一件。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 与「2011年日本東北地方太平洋近海地震」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。

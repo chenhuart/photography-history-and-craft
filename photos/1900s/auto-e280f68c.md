@@ -85,17 +85,14 @@ note: '一张约 1900 年的明信片：从卡瓦尼亚斯堡（Cabañas Fort）
   看这张明信片先找港湾与城市的交界：港口城市的画面总是水与建筑各占一半；再看全景的透视——长幅画面如何把距离压进一张卡。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于中南美图像序列的明信片文献《Cuba - View of Havana from Cabañas Fort》，作者或署名为La Moderna Poesia, Havana，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Postcard circa 1900: View of Havana from Cabañas Fort. Record attribution La Moderna Poesia, Havana; Source
-  Wikimedia Commons, Public Domain; Source listing indicates this is a photomechanical print, collotype, panoramic composition,
-  single-sided backprint, No. 1.
-
-  Havana is one of the most important ports in Spanish America. Castillo de San Salvador del Cabañas (today''s Castillo de
-  Morro) guards the entrance to Havana Port. Looking down from the heights of the fortress, the harbor, city and ships form
-  a panoramic view. Panoramic postcards were a popular format at the turn of the century: long'
-why_here_zh: 《Cuba - View of Havana from Cabañas Fort》（La Moderna Poesia, Havana，1900）为中南美序列提供一件明信片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Cuba - View of Havana from Cabañas Fort (La Moderna Poesia, Havana, 1900) adds a 明信片 sample to the 中南美 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Cuba - View of Havana from Cabañas Fort（La Moderna Poesia, Havana，1900）是中南美的一件明信片作品，题材属风景，归在天地主题之下。看的时候可留意它怎样安排画面主体、如何处理明信片的表面与层次；题名、作者与年代均依来源页著录。
+description_en: 'Cuba - View of Havana from Cabañas Fort (La Moderna Poesia, Havana, 1900) is executed in postcard and belongs
+  to the landscape theme of Central and South America. There is much to compare: the placing of the subject, the handling
+  of empty space and the texture of the material.'
+why_here_zh: Cuba - View of Havana from Cabañas Fort（La Moderna Poesia, Havana，1900）被收进中南美序列，看重的是它的明信片质地与风景题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: Cuba - View of Havana from Cabañas Fort (La Moderna Poesia, Havana, 1900) is in the Central and South America
+  sequence because it turns the landscape theme into a postcard image; read with other entries, differences of period and
+  medium come to the fore.
 story_routes:
 - death-afterlife-dream
 technique_tags:
@@ -117,14 +114,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 明信片 sample to the 中南美 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: 'A postcard entry for the Central and South America sequence: Cuba - View of Havana from Cabañas Fort (La Moderna
+  Poesia, Havana, 1900), set beside works of the same region and period.'
 collection_tier: core
-purpose_zh: 为中南美图像序列补充一件明信片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Cuba - View of Havana from Cabañas Fort（La Moderna Poesia, Havana，1900）放进中南美摄影的风景线索，与同序列的明信片作品互相参看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Cuba - View of Havana from Cabañas For](https://photo20c.chenhua.net/photos/1900s/auto-e280f68c-4aff36f4.jpg)

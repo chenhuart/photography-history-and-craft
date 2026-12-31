@@ -84,17 +84,14 @@ note: '一张 1870 年的东南亚纪实照片：从湖上远眺仰光（Rangoon
   看这张照片先找金塔与湖面的关系：塔的倒影、距离与前景；再看周围的地形——金塔为何建在山上，照片里的地形就是答案。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于东南亚图像序列的纪实照片文献《Gezicht op de Gouden Pagode vanaf een meer, Rangoon, Unie van Myanmar (vroeger B》，作者或署名为Rijksmuseum，年代著录为1870。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo of Southeast Asia from 1870: The Shwedagon Pagoda (Shwedagon Pagoda) in Rangoon is seen
-  from the lake. Document from the Rijksmuseum of the Netherlands (no. RP-F-00-6672-6), photo with handwritten inscription
-  "View of the Golden Pagoda from the Lakes - Rangoon -" on the front, released under CC0.
-
-  The original station record states: The picture shows the Golden Temple viewed from a distance on the lake, with a handwritten
-  inscription explaining the perspective; the photo belongs to the album collection of the Rijksmuseum of the Netherlands.
-  The Shwedagon Pagoda is a religiou'
-why_here_zh: 《Gezicht op de Gouden Pagode vanaf een meer, Rangoo》（Rijksmuseum，1870）为东南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Gezicht op de Gouden Pagode vanaf een meer, Rangoon, Unie van Myanmar  (Rijksmuseum, 1870) adds a 纪实照片 sample
-  to the 东南亚 sequence for comparison across periods, media and visual conventions.
+description_zh: Gezicht op de Gouden Pagode vanaf een meer, Rangoon, Unie van Myanmar (vroeger Birma), RP-F-00-6672-6（Rijksmuseum，1870）以纪实照片完成，属于东南亚的街巷题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: Rijksmuseum's Gezicht op de Gouden Pagode vanaf een meer, Rangoon, Unie van Myanmar (vroeger Birma), RP-F-00-6672-6
+  (1870) renders the streets theme in documentary photograph, within the human world line of Southeast Asia. Note how the
+  view is framed, what is kept and what is left out, and the marks the material leaves.
+why_here_zh: Gezicht op de Gouden Pagode vanaf een meer, Rangoon, Unie van Myanmar (vroeger Birma), RP-F-00-6672-6（Rijksmuseum，1870）进入东南亚序列，补的是纪实照片与街巷题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: Gezicht op de Gouden Pagode vanaf een meer, Rangoon, Unie van Myanmar (vroeger Birma), RP-F-00-6672-6 (Rijksmuseum,
+  1870) is in the Southeast Asia sequence because it turns the streets theme into a documentary photograph image; read with
+  other entries, differences of period and medium come to the fore.
 story_routes:
 - africa-latinamerica-oceania
 technique_tags:
@@ -116,14 +113,17 @@ related:
 - curated-sea-1860-samurai-with-sword-e86821
 - curated-sea-1890-burmese-paddy-boat-photograph-by-980b33
 - curated-sea-1895-burmese-man-fbe393
-purpose_en: Adds a 纪实照片 sample to the 东南亚 sequence, dated 1870, for comparison with related works across periods.
+purpose_en: Within the Southeast Asia sequence, Gezicht op de Gouden Pagode vanaf een meer, Rangoon, Unie van Myanmar (vroeger
+  Birma), RP-F-00-6672-6 (Rijksmuseum, 1870) provides a documentary photograph point of comparison on the streets theme.
 collection_tier: core
-purpose_zh: 为东南亚图像序列补充一件纪实照片样本，年代著录为1870，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看东南亚纪实照片在这一时期的样子，可以把Gezicht op de Gouden Pagode vanaf een meer, Rangoon, Unie van Myanmar (vroeger Birma), RP-F-00-6672-6（Rijksmuseum，1870）与同序列作品对照着读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Gezicht op de Gouden Pagode vanaf een meer, Rangoon, Unie van Myanmar (vroeger Birma), RP-F-00-6672-6](https://photo19c.chenhua.net/photos/1870s/auto-a74e862a-f4dedffa.jpg)

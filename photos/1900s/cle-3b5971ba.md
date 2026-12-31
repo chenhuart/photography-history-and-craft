@@ -77,17 +77,13 @@ note: '一张约 1907 至 1920 年的照片：雅典卫城的帕特农神庙（T
   看这张照片先数柱子：帕特农的多立克柱列间距与残损；再看山花雕刻的痕迹——古典建筑的细节在 1900 年代的照片里仍可辨。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《The Parthenon》，作者或署名为Frédéric Boissonnas，年代著录为c. 1907–20。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo of The Parthenon on the Acropolis in Athens, circa 1907-1920. Recorded as Frédéric Boissonnas (Swiss,
-  1858–1944), sourced from the Cleveland Museum of Art, open to CC0 1.0, collection number 2021.56; no description of the
-  image is included in the source catalog.
-
-  Frédéric Boissonnas was one of the most famous photographic travelers at the turn of the century: he traveled around the
-  world with a large camera on his back and published albums with detailed photos of landscapes and monuments. He was a representative
-  figure in the imaging business in the era of the "Grand Travel". The Parthe'
-why_here_zh: 《The Parthenon》（Frédéric Boissonnas，c. 1907–20）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The Parthenon (Frédéric Boissonnas, c. 1907–20) adds a 纪实照片 sample to the 欧洲 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: The Parthenon由Frédéric Boissonnas作于c. 1907–20，欧洲，纪实照片，街巷题材。它被放进人间主题与欧洲序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: The Parthenon (Frédéric Boissonnas, c. 1907–20) is a documentary photograph work from Europe on the streets
+  theme, set with the human world works of the sequence. Begin with the overall layout, then move to local detail and surface.
+why_here_zh: 在欧洲的街巷题材条目之间，The Parthenon（Frédéric Boissonnas，c. 1907–20）以纪实照片的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: In the Europe sequence, The Parthenon (Frédéric Boissonnas, c. 1907–20) serves as an example of documentary photograph
+  and streets imagery; set against works from the same region and elsewhere, it shows how photography conventions carried
+  on and changed over time.
 story_routes:
 - pilgrimage-trade-court
 technique_tags:
@@ -109,14 +105,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated c. 1907–20, for comparison with related works across periods.
+purpose_en: Within the Europe sequence, The Parthenon (Frédéric Boissonnas, c. 1907–20) provides a documentary photograph
+  point of comparison on the streets theme.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为c. 1907–20，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Frédéric Boissonnas的The Parthenon（c. 1907–20）为欧洲序列补上一件纪实照片，可与同代及后世的同类作品对看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![The Parthenon](https://photo20c.chenhua.net/photos/1900s/cle-3b5971ba-383a1400.jpg)

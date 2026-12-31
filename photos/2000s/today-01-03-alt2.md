@@ -54,19 +54,14 @@ event_group_topic: Flash Airlines Flight 604
 event_group_size: 6
 event_audit_review_status: ai_heuristic
 image_sha256: abe259a6b4d748e8ea424eb3071332a1eff79eb660874d1dda6a44f6bf8ad3b1
-description_zh: 本页是一件收录于世界图像序列的摄影文献《Flash Airlines Flight 604 · 影像 2》，作者或署名为Aero Icarus from Zürich, Switzerland，年代著录为2004-01-03。它来自Commons，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Historical images related to "Flash Airlines Flight 604". Source: Wikimedia Commons. Second theme: Another
-  historical clue from the same day.
-
-  This picture is not directly related to the theme of "Flash Airlines Flight 604" on 2004-01-03: from the file name, it is
-  inferred that it is a Flash Airlines Boeing 737-3Q8 - registration number SU-ZCF - at Paris Charles de Gaulle Airport (CDG)
-  on August 11, 2001. Attribution of record to Aero Icarus (from Zurich, Switzerland), from Wikimedia Commons, licensed under
-  CC BY-SA 2.0.
-
-  The theme anchor records the aviation accident on January 3, 2004 - Flash'
-why_here_zh: 《Flash Airlines Flight 604 · 影像 2》（Aero Icarus from Zürich, Swi，2004-01-03）为世界序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Flash Airlines Flight 604 · 影像 2 (Aero Icarus from Zürich, Switzerlan, 2004-01-03) adds a 摄影 sample to the 世界
-  sequence for comparison across periods, media and visual conventions.
+description_zh: Flash Airlines Flight 604 · 影像 2（Aero Icarus from Zürich, Switzerland，2004-01-03）是世界的一件摄影作品，题材属事件，归在历史主题之下。看的时候可留意它怎样安排画面主体、如何处理摄影的表面与层次；题名、作者与年代均依来源页著录。
+description_en: 'Flash Airlines Flight 604 · 影像 2 (Aero Icarus from Zürich, Switzerland, 2004-01-03) sits under history: worldwide,
+  photography, events theme. It can be set against works on the events theme from other periods to see how a different photography
+  treats the same subject.'
+why_here_zh: 选入Flash Airlines Flight 604 · 影像 2，是为了给世界序列的事件题材补一件摄影（Aero Icarus from Zürich, Switzerland，2004-01-03）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: Aero Icarus from Zürich, Switzerland's Flash Airlines Flight 604 · 影像 2 (2004-01-03) appears in the worldwide
+  sequence for the texture of its photography and its handling of the events theme; placed with works from other periods,
+  lines of continuity and break become clearer.
 story_routes:
 - nature
 technique_tags:
@@ -88,7 +83,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 摄影 sample to the 世界 sequence, dated 2004-01-03, for comparison with related works across periods.
+purpose_en: Flash Airlines Flight 604 · 影像 2 (Aero Icarus from Zürich, Switzerland, 2004-01-03) joins the worldwide sequence
+  as a photography point of reference on the events theme.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -99,10 +95,12 @@ image_bytes: 277008
 image_original_sha256: 950596b605b1756a97c99ed15eb54d83be9da56b61d0c1fc5fdd8a3a7218e81c
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为世界图像序列补充一件摄影样本，年代著录为2004-01-03，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Flash Airlines Flight 604 · 影像 2（2004-01-03）放在世界历史主题下，作为摄影样本与同序列作品互参。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 与「Flash Airlines Flight 604」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。

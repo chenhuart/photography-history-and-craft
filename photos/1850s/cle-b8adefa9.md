@@ -74,17 +74,14 @@ note: '一张 1859 年的照片：题名「叙利亚阿德拉利特城堡，海�
   看这张照片先找海岸线与城堡残余的关系：海水如何围住石墙——十字军港口的兴废叙事，一帧海景就说尽了。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于西亚·北非图像序列的纪实照片文献《Kaalat el Athlit, Syria, View from the Seaside》，作者或署名为Louis de Clercq，年代著录为1859。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1859 photo titled "Kaalat el Athlit, Syria, View from the Seaside" (Kaalat el Athlit, Syria, View from
-  the Seaside) shows the Kaalat el Athlit (present-day Athlit) on the coast of Lebanon. Attribution to Louis de Clercq (1836–1901),
-  French photographer, Cleveland Museum of Art, no. 1996.254, open CC0.
-
-  Adralit was a port castle from the Crusader era in the Middle Ages, and the existing ruins are from the Crusader period.
-  The east coast of the Mediterranean in the 1850s was the center of visual production of French "Orientalism": Crusader historical
-  sites, bays and ancient ports constituted a'
-why_here_zh: 《Kaalat el Athlit, Syria, View from the Seaside》（Louis de Clercq，1859）为西亚·北非序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Kaalat el Athlit, Syria, View from the Seaside (Louis de Clercq, 1859) adds a 纪实照片 sample to the 西亚·北非 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Kaalat el Athlit, Syria, View from the Seaside由Louis de Clercq作于1859，西亚·北非，纪实照片，风景题材。它被放进天地主题与西亚·北非序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: The West Asia and North Africa work Kaalat el Athlit, Syria, View from the Seaside (Louis de Clercq, 1859)
+  is made in documentary photograph. Note the arrangement of the subject, the setting behind it, and the grain and marks particular
+  to the documentary photograph.
+why_here_zh: Kaalat el Athlit, Syria, View from the Seaside归入西亚·北非序列，着眼点在纪实照片与风景两个面向：1859的这件作品可与同序列跨时段条目对照，也让西亚·北非摄影的脉络多一个坐标。
+why_here_en: 'Two things secure Kaalat el Athlit, Syria, View from the Seaside (Louis de Clercq, 1859) its place in the West
+  Asia and North Africa sequence: its documentary photograph medium and its comparability on the landscape theme; set with
+  works from elsewhere, photography traditions can be seen in flux.'
 story_routes:
 - renaissance-world
 technique_tags:
@@ -106,14 +103,17 @@ related:
 - aic-ibsamboul-colosse-medial-enfoui-du-speos-d-1849
 - aic-karnak-propylone-du-temple-de-khons-thebes-1849
 - aic-le-sphynx-vu-de-face-egypte-moyenne-plate-1849
-purpose_en: Adds a 纪实照片 sample to the 西亚·北非 sequence, dated 1859, for comparison with related works across periods.
+purpose_en: Adds a documentary photograph work to the West Asia and North Africa sequence — Kaalat el Athlit, Syria, View
+  from the Seaside (Louis de Clercq, 1859) — for comparison with related entries.
 collection_tier: core
-purpose_zh: 为西亚·北非图像序列补充一件纪实照片样本，年代著录为1859，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Kaalat el Athlit, Syria, View from the Seaside（Louis de Clercq，1859）放进西亚·北非摄影的风景线索，与同序列的纪实照片作品互相参看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Kaalat el Athlit, Syria, View from the Seaside](https://photo19c.chenhua.net/photos/1850s/cle-b8adefa9-55c57144.jpg)

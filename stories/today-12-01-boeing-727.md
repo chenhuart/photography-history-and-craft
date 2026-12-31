@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Aviacionavion.png
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:11gg_-_Northwest_Airlines_Boeing_727-251;_N203US@FLL;30.01.1998_(8064695962).jpg
 chapters:
 - title: 缘起
   text: 最后一架727在1984年交付，总产量为1,832架，为当时产量最高的民用飞机种，此一纪录被波音737于1990年代初打破。至2017年7月，全球仍有2架波音727-100和55架波音727-200运营中。受到民航噪音法规影响，目前仍服务的波音727需装上会提高耗油量的发动机减音装置才能继续运营。2019年1月14日，随着伊朗阿塞曼航空的最后一架727-200ADV（注册号EP-ASB）退役，波音727正式退出客运市场。至2022年2月仍有38架727服役，用于货运。20世纪时，波音727为美国航空业的主力机种，美国人以“喷气时代的DC-3”作为对它的赞誉。
@@ -42,9 +44,10 @@ chapters:
     caption: 波音727 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 80
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 波音727是一款中程三发动机窄体客机，是由美国波音公司所生产研发，载客量由149人至189人，航程达2,400至2,700海里。波音727采用普惠JT8D发动机，采用T型尾翼，发动机放在机身后方，其中二号发动机放在机身上方、尾翼下方，由S型管连接发动机和进气口。 波音727承袭波音707的成功，采用相同的驾驶舱设计和机舱尺寸设计，尽可能在727上沿用707已量产的零附件和生产设备。首架波音727-100于1963年首飞，翌年交付给东方航空投入服务。波音727-200是机身延长版本，于1967年首飞后交付给东北航空投入服务。波音727投产期间，是美国国内航线的主力机种，以及中短程国际航线机种。波音727亦设有货运型和客货转换型。波音727的早期中短程航线主要竞争对手是麦道DC-9。

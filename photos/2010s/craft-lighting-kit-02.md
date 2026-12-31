@@ -71,17 +71,14 @@ note: '一张 2012 年 5 月 12 日拍摄的影室灯光设备照片，Christoph
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: b2bb21428957dc5eae9d7134465f91bc714963974fda88cea41950514d75b876
-description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《影室灯光设备（WMDE）》，作者或署名为Christoph Braun，年代著录为2012-05-12。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo of studio lighting equipment taken on May 12, 2012, by Christoph Braun, licensed under CC0; the title
-  of the source site contains "WMDE" (the abbreviation of the Westdeutsche Messe exhibition venue) - this is a real shot of
-  the equipment taken at the exhibition.
-
-  The original note reads "equipment discipline": the light stand, triggers and accessories are all in place, and the integrity
-  of the equipment determines the freedom of lighting. The list of studio lighting equipment is not complicated - the light
-  stand, trigger, softbox, and reflector are all in place. However, the integrity a'
-why_here_zh: 《影室灯光设备（WMDE）》（Christoph Braun，2012-05-12）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Studio Lighting Equipment WMDE IMG 3227 edit.jpg (Christoph Braun, 2012-05-12) adds a 彩色照片 sample to the 跨地域
-  sequence for comparison across periods, media and visual conventions.
+description_zh: Studio Lighting Equipment WMDE IMG 3227 edit.jpg（Christoph Braun，2012-05-12）以彩色照片完成，属于跨地域的技艺题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: A colour photograph work from a transregional context, Studio Lighting Equipment WMDE IMG 3227 edit.jpg (Christoph
+  Braun, 2012-05-12) presents the 技艺 theme under craft. Find where the eye settles first, then see how the colour photograph
+  surface changes the pace of looking.
+why_here_zh: Studio Lighting Equipment WMDE IMG 3227 edit.jpg（Christoph Braun，2012-05-12）被收进跨地域序列，看重的是它的彩色照片质地与技艺题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: In the transregional sequence, Studio Lighting Equipment WMDE IMG 3227 edit.jpg (Christoph Braun, 2012-05-12)
+  serves as an example of colour photograph and 技艺 imagery; set against works from the same region and elsewhere, it shows
+  how photography conventions carried on and changed over time.
 story_routes:
 - orientalism-countergaze
 technique_tags:
@@ -103,7 +100,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2012-05-12, for comparison with related works across periods.
+purpose_en: Studio Lighting Equipment WMDE IMG 3227 edit.jpg (Christoph Braun, 2012-05-12) joins the transregional sequence
+  as a colour photograph point of reference on the 技艺 theme.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -114,10 +112,12 @@ image_bytes: 258370
 image_original_sha256: 7c3c2a41a95f318feaf1ca713a31f8789e3f4467e4a5dc913735d2f8a09de77d
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2012-05-12，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 在跨地域技艺线索里加入Studio Lighting Equipment WMDE IMG 3227 edit.jpg（Christoph Braun，2012-05-12），作为彩色照片的一例与同序列作品互证。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

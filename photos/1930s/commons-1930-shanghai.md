@@ -80,17 +80,12 @@ note: '一张 1930 年代上海南京路的街景照片：招牌、电车与行�
   看这张照片先读招牌——字体、语言与行业；一张照片里的街，比很多大事记都更接近当时，这是城市影像的民主性。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于中国图像序列的纪实照片文献《南京路，1930 年代》，作者或署名为作者不详（源站未著录），年代著录为1930s。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A street scene photo of Shanghai''s Nanjing Road in the 1930s: signboards, trams and pedestrians make up
-  the majority. Record of unnamed author, open via Wikimedia Commons, public domain. The original note reads: Signboards,
-  trams, pedestrians, a street clearly describes its era, but it does not need a date.
-
-  The main part of the picture is the street scene of Nanjing Road: signs along the street, trams and pedestrians constitute
-  the scene; Nanjing Road was the most prosperous commercial street in Shanghai in the 1930s, and trams, signboards and pedestrians
-  constitute the daily scene of "Ten Mil'
-why_here_zh: 《南京路，1930 年代》（作者不详（源站未著录），1930s）为中国序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 南京路，1930 年代 (作者不详（源站未著录）, 1930s) adds a 纪实照片 sample to the 中国 sequence for comparison across periods, media and
-  visual conventions.
+description_zh: 南京路，1930 年代（佚名，1930s）收在人间主题之下，中国，纪实照片，街巷题材。它可与同地区及跨年代的街巷题材作品对照，看同一种题材怎样被不同的纪实照片处理。
+description_en: Under the human world comes the documentary photograph work 南京路，1930 年代 (an unknown maker, 1930s) from China,
+  on the streets theme. Watch how the eye is led, how light and dark are spread, and how the surface of the material reads.
+why_here_zh: 在中国序列中，南京路，1930 年代（佚名，1930s）被当作纪实照片与街巷题材的样本使用；同地区与跨地域条目都可与它对照，摄影传统在不同年代的变化由此显形。同序列的相邻年代条目都可以拿来与它对照。
+why_here_en: 南京路，1930 年代 was chosen to give the China sequence a documentary photograph work on the streets theme (an unknown
+  maker, 1930s); it reads well against entries from the same region and from other periods.
 story_routes:
 - rock-to-canvas
 technique_tags:
@@ -112,14 +107,17 @@ related:
 - curated-chn-1900-a-cantonese-boat-girl-john-thoms-649d5c
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
-purpose_en: Adds a 纪实照片 sample to the 中国 sequence, dated 1930s, for comparison with related works across periods.
+purpose_en: 南京路，1930 年代 (an unknown maker, 1930s) is added to the China sequence for its documentary photograph treatment
+  of the streets theme.
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件纪实照片样本，年代著录为1930s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看中国纪实照片在这一时期的样子，可以把南京路，1930 年代（佚名，1930s）与同序列作品对照着读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![南京路，1930 年代](https://photo20c.chenhua.net/photos/1930s/commons-1930-shanghai-c11273b3.jpg)

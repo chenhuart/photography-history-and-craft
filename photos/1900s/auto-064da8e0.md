@@ -82,18 +82,14 @@ note: '一张约 1900 年的玻璃干版底片照片：「Group Portrait at Dinn
   看这张照片先注意餐桌上的食物与人的排列：菜摆了什么、谁坐在哪、镜头从哪里来——一张餐桌群像里，一场聚餐的次序就是它的全部叙事。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Group Portrait at Dinner (approximately 1900) - DPLA - f2365cc38979eb3fd3ad1f24d》，作者或署名为Stophlet,
-  Mark，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A circa 1900 glass plate photograph: "Group Portrait at Dinner" - a group portrait at a dinner table. Records
-  from the Mark Stophlet Collection, cataloged by DPLA, open to Wikimedia Commons, and in the public domain. The source standing
-  record states: A group of young men and women posed for a group photo in front of a table where food was set.
-
-  The group portrait of a dining table is a standard image of middle-class life at the end of the century: dinner parties,
-  entertaining guests, and taking photos are the three-piece set of social life; the food, tableware, and sitting postures
-  in the phot'
-why_here_zh: 《Group Portrait at Dinner (approximately 1900) - DP》（Stophlet, Mark，1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Group Portrait at Dinner (approximately 1900) - DPLA - f2365cc38979eb3 (Stophlet, Mark, 1900) adds a 纪实照片 sample
-  to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: Group Portrait at Dinner (approximately 1900) - DPLA - f2365cc38979eb3fd3ad1f24d4754449（Stophlet, Mark，1900）——跨地域的纪实照片，面孔题材，列在人间主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: The transregional work Group Portrait at Dinner (approximately 1900) - DPLA - f2365cc38979eb3fd3ad1f24d4754449
+  (Stophlet, Mark, 1900) is made in documentary photograph. Note the arrangement of the subject, the setting behind it, and
+  the grain and marks particular to the documentary photograph.
+why_here_zh: 在跨地域序列里，Group Portrait at Dinner (approximately 1900) - DPLA - f2365cc38979eb3fd3ad1f24d4754449（Stophlet, Mark，1900）是纪实照片与面孔题材的一件样本；与同地区及跨地域的作品对读，可看出跨地域摄影在年代与媒介上的延续。
+why_here_en: In the transregional sequence, Group Portrait at Dinner (approximately 1900) - DPLA - f2365cc38979eb3fd3ad1f24d4754449
+  (Stophlet, Mark, 1900) is used as a documentary photograph sample of the faces theme; entries from the same region and from
+  elsewhere can be set against it, making shifts in photography tradition visible.
 story_routes:
 - children-mothers-family
 technique_tags:
@@ -115,14 +111,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Adds Stophlet, Mark's Group Portrait at Dinner (approximately 1900) - DPLA - f2365cc38979eb3fd3ad1f24d4754449
+  (1900) to the transregional sequence as a further documentary photograph sample to read alongside related works.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Group Portrait at Dinner (approximately 1900) - DPLA - f2365cc38979eb3fd3ad1f24d4754449（1900）放在跨地域人间主题下，作为纪实照片样本与同序列作品互参。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Group Portrait at Dinner (approximately 1900) - DPLA - f2365cc38979eb3fd3ad1f24d4754449](https://photo20c.chenhua.net/photos/1900s/auto-064da8e0-8e6046dd.jpg)

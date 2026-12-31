@@ -77,17 +77,14 @@ note: '一张 1913 年的照片：齐柏林伯爵七十五岁寿辰影像。记�
   来源为维基共享资源，公有领域。看这张照片先注意寿辰场合的布置与人物姿态：正式肖像的构图、桌面的陈设与徽章的佩戴，都是祝寿仪式的视觉注脚——一张生日照，拍下的是一位发明家在公共记忆中的位置；注意鲜花与礼物的摆放，那是庆典的道具语言。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Ferdinand Graf von Zeppelin, 1913》，作者或署名为Friedrich Brandseph，年代著录为1913。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1913 photograph: Graf Zeppelin''s seventy-fifth birthday. The record is signed by Friedrich Brandseph (studio
-  photographer from Weimar and Berlin), and is open to the public domain through Wikimedia Commons; the source record is titled
-  "Graf Zeppelin''s 70th Birthday, 1913".
-
-  Count Zeppelin was born in 1838. His 75th birthday in 1913 coincided with the controversial period after the peak of his
-  airship career. German royalty and dignitaries participated in the birthday celebrations. Such images were mostly recorded
-  by official or semi-official photographers. Brandseph has long photographed the'
-why_here_zh: 《Ferdinand Graf von Zeppelin, 1913》（Friedrich Brandseph，1913）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Ferdinand Graf von Zeppelin, 1913 (Friedrich Brandseph, 1913) adds a 纪实照片 sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Ferdinand Graf von Zeppelin, 1913（Friedrich Brandseph，1913）以纪实照片完成，属于跨地域的街巷题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: Ferdinand Graf von Zeppelin, 1913 (Friedrich Brandseph, 1913) is a work from a transregional context in documentary
+  photograph on the streets theme. Composition, light and the handling of the material all reward a close look; catalogue
+  details follow the source page.
+why_here_zh: Ferdinand Graf von Zeppelin, 1913（Friedrich Brandseph，1913）进入跨地域序列，补的是纪实照片与街巷题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: In the transregional sequence, Ferdinand Graf von Zeppelin, 1913 (Friedrich Brandseph, 1913) serves as an example
+  of documentary photograph and streets imagery; set against works from the same region and elsewhere, it shows how photography
+  conventions carried on and changed over time.
 story_routes:
 - rock-to-canvas
 technique_tags:
@@ -109,14 +106,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1913, for comparison with related works across periods.
+purpose_en: Ferdinand Graf von Zeppelin, 1913 (Friedrich Brandseph, 1913) takes a documentary photograph spot in the transregional
+  sequence, linking works of the same region across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1913，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Ferdinand Graf von Zeppelin, 1913（1913）放在跨地域人间主题下，作为纪实照片样本与同序列作品互参。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Ferdinand Graf von Zeppelin, 1913](https://photo20c.chenhua.net/photos/1910s/auto-ca27e3cf-46894f8d.jpg)

@@ -71,17 +71,13 @@ note: '一张 2026 年 1 月 24 日凌晨拍摄的影室肖像照片：影室里
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 5e13c1d00da4c32cf70a1461a5c260b8be995af0027f06447d10fc7f4a791a40
-description_zh: 本页是一件收录于中亚图像序列的彩色照片文献《哈萨克族影室肖像》，作者或署名为Aktanbay，年代著录为2026-01-24 00:18:11。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A studio portrait photo taken in the early morning of January 24, 2026: Kazakh portrait in the studio, photographed
-  by Aktanbay, licensed under CC BY-SA 4.0; the title of the source site is "Kazakh National Studio Portrait 1".
-
-  The original note reads "the benchmark for skin color restoration": skin color restoration under a softbox relies on the
-  accurate judgment of the white balance benchmark and skin color patches. Skin color restoration relies on the accurate judgment
-  of white balance standards and skin color patches: the skin color under the soft box is closest to what is seen with the
-  nak'
-why_here_zh: 《哈萨克族影室肖像》（Aktanbay，2026-01-24 00:18:11）为中亚序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Kazakh ethnic portrait studio 1.jpg (Aktanbay, 2026-01-24 00:18:11) adds a 彩色照片 sample to the 中亚 sequence for
-  comparison across periods, media and visual conventions.
+description_zh: Kazakh ethnic portrait studio 1.jpg（Aktanbay，2026-01-24 00:18:11）是一件中亚彩色照片作品，题材为面孔。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: The Central Asia work Kazakh ethnic portrait studio 1.jpg (Aktanbay, 2026-01-24 00:18:11) is made in colour
+  photograph. Note the arrangement of the subject, the setting behind it, and the grain and marks particular to the colour
+  photograph.
+why_here_zh: Kazakh ethnic portrait studio 1.jpg（Aktanbay，2026-01-24 00:18:11）被收进中亚序列，看重的是它的彩色照片质地与面孔题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: 'Kazakh ethnic portrait studio 1.jpg (Aktanbay, 2026-01-24 00:18:11) joins the Central Asia sequence because
+  it pairs colour photograph with the faces theme: it can be read against entries from other periods and other regions alike.'
 story_routes:
 - light
 technique_tags:
@@ -103,7 +99,8 @@ related:
 - curated-ca-1865-saddle-gear-of-central-asians-wd-a4c8b4
 - curated-ca-1865-types-of-nationalities-in-the-tu-1887df
 - curated-ca-1865-types-of-nationalities-in-the-tu-52c08b
-purpose_en: Adds a 彩色照片 sample to the 中亚 sequence, dated 2026-01-24 00:18:11, for comparison with related works across periods.
+purpose_en: Kazakh ethnic portrait studio 1.jpg (Aktanbay, 2026-01-24 00:18:11) fills a colour photograph place in the Central
+  Asia sequence, allowing comparison of composition and materials.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -114,10 +111,12 @@ image_bytes: 361860
 image_original_sha256: 27d763c6b9f7c97161b556391718650022734600a4188b00e578e54d9b3836dd
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为中亚图像序列补充一件彩色照片样本，年代著录为2026-01-24 00:18:11，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Kazakh ethnic portrait studio 1.jpg为中亚序列的彩色照片注脚：Aktanbay，2026-01-24 00:18:11，可与同地区及跨地域条目并读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

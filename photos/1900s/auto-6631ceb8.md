@@ -84,17 +84,14 @@ note: '一张约 1900 至 1919 年的黑白纪实照片：上海的一次佛教�
   看这张照片先找乐队与神像的位置：一场游行的秩序，是由乐器、神像与香客的相对位置排定的。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于中国图像序列的纪实照片文献《Buddhist procession, Shanghai, Shanghai Shi, China, ca.1900-1919》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A black and white documentary photograph of a Buddhist procession in Shanghai, circa 1900-1919, No. IMP-YDS-RG008-358-0008-0025,
-  unknown author, public domain. The source website records the caption: "This is a photo of some kind of Buddhist parade
-  in Shanghai. Monks with sharp flute bands, they are Buddhists (shaving their heads). A procession of idols." The photo is
-  from the caption of the lantern slides in the file of Olive et al.
-
-  In Shanghai at the turn of the century, Buddhist and folk faith processions were still an important spectacle in urban life:
-  statues of gods, ceremonial guards, b'
-why_here_zh: 《Buddhist procession, Shanghai, Shanghai Shi, China》（作者不详（源站未著录），1900）为中国序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Buddhist procession, Shanghai, Shanghai Shi, China, ca.1900-1919 (作者不详（源站未著录）, 1900) adds a 纪实照片 sample to the
-  中国 sequence for comparison across periods, media and visual conventions.
+description_zh: 佚名的Buddhist procession, Shanghai, Shanghai Shi, China, ca.1900-1919（1900）以纪实照片呈现街巷题材，属于中国的人间一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: Buddhist procession, Shanghai, Shanghai Shi, China, ca.1900-1919 (an unknown maker, 1900) — documentary photograph
+  from China, streets theme, listed under the human world. Composition, light and material can all serve as entry points for
+  comparison with other works in the sequence.
+why_here_zh: 在中国序列里，Buddhist procession, Shanghai, Shanghai Shi, China, ca.1900-1919（佚名，1900）是纪实照片与街巷题材的一件样本；与同地区及跨地域的作品对读，可看出中国摄影在年代与媒介上的延续。
+why_here_en: an unknown maker's Buddhist procession, Shanghai, Shanghai Shi, China, ca.1900-1919 (1900) appears in the China
+  sequence for the texture of its documentary photograph and its handling of the streets theme; placed with works from other
+  periods, lines of continuity and break become clearer.
 story_routes:
 - pilgrimage-trade-court
 technique_tags:
@@ -116,14 +113,17 @@ related:
 - curated-chn-1900-a-cantonese-boat-girl-john-thoms-649d5c
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
-purpose_en: Adds a 纪实照片 sample to the 中国 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Adds Buddhist procession, Shanghai, Shanghai Shi, China, ca.1900-1919 (an unknown maker, 1900) to the China sequence
+  as a documentary photograph sample for comparison across periods.
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 在中国街巷线索里加入Buddhist procession, Shanghai, Shanghai Shi, China, ca.1900-1919（佚名，1900），作为纪实照片的一例与同序列作品互证。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Buddhist procession, Shanghai, Shangha](https://photo20c.chenhua.net/photos/1900s/auto-6631ceb8-2897e633.jpg)

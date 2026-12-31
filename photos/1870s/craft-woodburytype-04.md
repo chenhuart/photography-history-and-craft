@@ -7,7 +7,7 @@ review_status: clean
 title: Sir Henry Irving. Woodburytype, 1879. Wellcome V0027563.jpg
 title_zh: Henry Irving woodburytype 肖像
 year: 1879
-date_label: 1879 date QS:P571,+1879-00-00T00:00:00Z/9
+date_label: '1879'
 era: 19世纪
 kind: 历史影像
 theme: 历史
@@ -69,16 +69,14 @@ note: '一张 1879 年演员亨利·欧文爵士的 woodburytype 肖像：记录
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 61a913a79a23d83431075af84c5699566d6466b22ceaf223646d12a3e838fdf0
-description_zh: 本页是一件收录于欧洲图像序列的印刷品文献《Henry Irving woodburytype 肖像》，作者或署名为Unidentified photographer，年代著录为1879 date QS:P571,+1879-00-00T00:00:00Z/。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1879 woodburytype portrait of the actor Sir Henry Irving: recorded attribution Lock & Whitfield studio,
-  photographer unknown, Wellcome Collection (No. Wellcome V0027563), from Wikimedia Commons, licensed CC BY 4.0. The picture
-  shows Irving in costume or formal attire, with a calm expression. He was the most popular stage actor in Victorian England,
-  and his portraits were widely circulated in the Celebrity Gallery series at that time. The mass distribution of celebrity
-  portraits made "stars" a mass consumer product for the first time. The actor''s face and the writer''s face were side by
-  side'
-why_here_zh: 《Henry Irving woodburytype 肖像》（Unidentified photographer，1879 date QS:P571,+1879-00-00T00:00:00Z/9）为欧洲序列提供一件印刷品样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Sir Henry Irving. Woodburytype, 1879. Wellcome V0027563.jpg (Unidentified photographer, 1879 date QS:P571,+1879-00-00T00:00:00Z/9)
-  adds a 印刷品 sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+description_zh: Sir Henry Irving. Woodburytype, 1879. Wellcome V0027563.jpg（Unidentified photographer，1879）以印刷品完成，属于欧洲的面孔题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: Sir Henry Irving. Woodburytype, 1879. Wellcome V0027563.jpg, made by Unidentified photographer in 1879, is
+  from Europe, in printed matter, on the faces theme. It sits within history and the Europe sequence, to be read beside works
+  of the same region and of other periods; details follow the source page.
+why_here_zh: Sir Henry Irving. Woodburytype, 1879. Wellcome V0027563.jpg归入欧洲序列，着眼点在印刷品与面孔两个面向：1879的这件作品可与同序列跨时段条目对照，也让欧洲摄影的脉络多一个坐标。
+why_here_en: 'Sir Henry Irving. Woodburytype, 1879. Wellcome V0027563.jpg (Unidentified photographer, 1879) joins the Europe
+  sequence because it pairs printed matter with the faces theme: it can be read against entries from other periods and other
+  regions alike.'
 story_routes:
 - garden-still-life-seasons
 technique_tags:
@@ -100,8 +98,8 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 印刷品 sample to the 欧洲 sequence, dated 1879 date QS:P571,+1879-00-00T00:00:00Z/9, for comparison with related
-  works across periods.
+purpose_en: 'A printed matter entry for the Europe sequence: Sir Henry Irving. Woodburytype, 1879. Wellcome V0027563.jpg (Unidentified
+  photographer, 1879), set beside works of the same region and period.'
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 19century
@@ -112,10 +110,13 @@ image_bytes: 355419
 image_original_sha256: d27de5b2c25f606aa61c8ab7724097975344c7a52407cacd169bdc8c007a4b4b
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件印刷品样本，年代著录为1879 date QS:P571,+1879-00-00T00:00:00Z/9，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看欧洲印刷品在这一时期的样子，可以把Sir Henry Irving. Woodburytype, 1879. Wellcome V0027563.jpg（Unidentified photographer，1879）与同序列作品对照着读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+date_label_en: '1879'
 ---
 
 ![Henry Irving woodburytype 肖像](https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Sir_Henry_Irving._Woodburytype%2C_1879._Wellcome_V0027563.jpg/1920px-Sir_Henry_Irving._Woodburytype%2C_1879._Wellcome_V0027563.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)

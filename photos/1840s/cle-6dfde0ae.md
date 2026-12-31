@@ -75,17 +75,14 @@ note: '一张 1846 年的照片：源站题名「Scots Guards at Edinburgh Castl
   看这张照片先数画面里的士兵与制服细节，再看城堡的石墙：一块版同时留下了人、建筑与 1846 年英国军队的一个日常瞬间——这种「日常」在当年并不比战役更常见，只是没有名字。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Scots Guards at Edinburgh Castle》，作者或署名为David Octavius Hill，年代著录为1846。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1846 photo: Source title "Scots Guards at Edinburgh Castle" - Scots Guards at Edinburgh Castle. Recorded
-  as David Octavius ​​Hill (British, 1802–1870), now in the collection of the Cleveland Museum of Art (no. 1997.17, same lot),
-  open CC0.
-
-  In the 1840s, Hill photographed not only clergymen but also public life in Edinburgh - the garrison and the castle being
-  among them. Photographic exposures in 1846 were still measured in tens of seconds. If soldiers on guard wanted to remain
-  clear in front of the camera, they had to practice a kind of "military stillness": this was closer to the original'
-why_here_zh: 《Scots Guards at Edinburgh Castle》（David Octavius Hill，1846）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Scots Guards at Edinburgh Castle (David Octavius Hill, 1846) adds a 纪实照片 sample to the 欧洲 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Scots Guards at Edinburgh Castle（David Octavius Hill，1846）是欧洲的一件纪实照片作品，题材属街巷，归在人间主题之下。看的时候可留意它怎样安排画面主体、如何处理纪实照片的表面与层次；题名、作者与年代均依来源页著录。
+description_en: Scots Guards at Edinburgh Castle (David Octavius Hill, 1846) is a work from Europe in documentary photograph
+  on the streets theme. Composition, light and the handling of the material all reward a close look; catalogue details follow
+  the source page.
+why_here_zh: 给欧洲序列添上Scots Guards at Edinburgh Castle（David Octavius Hill，1846），理由与纪实照片和街巷有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: In the Europe sequence, Scots Guards at Edinburgh Castle (David Octavius Hill, 1846) is used as a documentary
+  photograph sample of the streets theme; entries from the same region and from elsewhere can be set against it, making shifts
+  in photography tradition visible.
 story_routes:
 - faith
 technique_tags:
@@ -107,14 +104,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1846, for comparison with related works across periods.
+purpose_en: 'A documentary photograph entry for the Europe sequence: Scots Guards at Edinburgh Castle (David Octavius Hill,
+  1846), set beside works of the same region and period.'
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1846，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Scots Guards at Edinburgh Castle（1846）放在欧洲人间主题下，作为纪实照片样本与同序列作品互参。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Scots Guards at Edinburgh Castle](https://photo19c.chenhua.net/photos/1840s/cle-6dfde0ae-de3d7b76.jpg)

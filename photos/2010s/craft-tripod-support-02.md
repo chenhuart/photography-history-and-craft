@@ -69,16 +69,15 @@ note: '一张 2014 年 9 月 17 日上午拍摄的照片：携带相机与三脚
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 60454b17f92da011bc638b75d50ddfb17a147a0c283169cc86c2ed9da4cee20c
-description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《持相机与三脚架的摄影师》，作者或署名为ShenandoahNPS，年代著录为Taken on 17 September 2014, 11:59:22。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo taken on the morning of September 17, 2014: a photographer carrying a camera and tripod, taken by
-  ShenandoahNPS (US National Park Service), public domain; the title of the source site is "Photographer with Camera and Tripod".
-
-  The original note reads "The other side of support is carrying": For photographers carrying cameras and tripods - weight,
-  deployment speed and terrain adaptability are equally important. A tripod is the foundation for long exposures and time-lapses:
-  the damping of the head determines the accuracy of fine-tuning, and the central axis locking determines stability; t'
-why_here_zh: 《持相机与三脚架的摄影师》（ShenandoahNPS，Taken on 17 September 2014, 11:59:22）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Photographer with Camera and Tripod (51832409816).jpg (ShenandoahNPS, Taken on 17 September 2014, 11:59:22) adds
-  a 彩色照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: Photographer with Camera and Tripod (51832409816).jpg（ShenandoahNPS，Taken on 17 September 2014, 11:59:22）为跨地域的彩色照片作品，题材属技艺，与同序列的技艺主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: ShenandoahNPS's Photographer with Camera and Tripod (51832409816).jpg (Taken on 17 September 2014, 11:59:22)
+  renders the 技艺 theme in colour photograph, within the craft line of transregional. Note how the view is framed, what is
+  kept and what is left out, and the marks the material leaves.
+why_here_zh: 选入Photographer with Camera and Tripod (51832409816).jpg，是为了给跨地域序列的技艺题材补一件彩色照片（ShenandoahNPS，Taken on 17 September
+  2014, 11:59:22）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: Photographer with Camera and Tripod (51832409816).jpg (ShenandoahNPS, Taken on 17 September 2014, 11:59:22) is
+  in the transregional sequence because it turns the 技艺 theme into a colour photograph image; read with other entries, differences
+  of period and medium come to the fore.
 story_routes:
 - mountains-landscape
 technique_tags:
@@ -100,8 +99,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated Taken on 17 September 2014, 11:59:22, for comparison with related
-  works across periods.
+purpose_en: Brings Photographer with Camera and Tripod (51832409816).jpg (ShenandoahNPS, Taken on 17 September 2014, 11:59:22)
+  into the transregional sequence as a colour photograph reference point for the 技艺 theme.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -112,10 +111,12 @@ image_bytes: 281294
 image_original_sha256: d10293a885582aba3d90044198b9d88bd196574b1ad5eac5954c9918e7923e33
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为Taken on 17 September 2014, 11:59:22，便于与同地区及跨时段条目对照阅读。
+purpose_zh: ShenandoahNPS的Photographer with Camera and Tripod (51832409816).jpg（Taken on 17 September 2014, 11:59:22）为跨地域序列补上一件彩色照片，可与同代及后世的同类作品对看。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

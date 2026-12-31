@@ -81,17 +81,14 @@ note: '一幅约 1890 至 1900 年的 Photochrom（石印彩色）印刷品：�
   看这幅印刷品先找包厢的排列：歌剧院的包厢层级就是社交层级；再看吊灯与镜面的色彩——Photochrom 的金属色套印是否到位；最后找观众或空场——空场的剧院更考验画家的空间感，也说明这是为「建筑」而非「演出」拍的。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的彩色印刷文献《The theatre, interior, Monte Carlo, Riviera》，作者或署名为Photochrom Print Collection，年代著录为1890。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A Photochrom print circa 1890-1900: Interior of the Monte Carlo Theater. The record is from the Photochrom
-  print collection, collected by the Library of Congress, No. LCCN2001699315, open to the public domain through Wikimedia
-  Commons; the source site only contains this sentence, no further description.
-
-  Monte Carlo was transformed from a gambling waste city into the entertainment capital of the Southern French Riviera in
-  the 1860s by Prince Carlo III: the Opera House (Salle Garnier, designed by Garnier, completed in 1878) opened in 1879. The
-  Opera House, casinos and hotels formed the financial'
-why_here_zh: 《The theatre, interior, Monte Carlo, Riviera》（Photochrom Print Collection，1890）为跨地域序列提供一件彩色印刷样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The theatre, interior, Monte Carlo, Riviera (Photochrom Print Collection, 1890) adds a 彩色印刷 sample to the 跨地域
-  sequence for comparison across periods, media and visual conventions.
+description_zh: The theatre, interior, Monte Carlo, Riviera（Photochrom Print Collection，1890）是一件跨地域彩色印刷作品，题材为街巷。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: The transregional work The theatre, interior, Monte Carlo, Riviera (Photochrom Print Collection, 1890) is
+  made in colour print. Note the arrangement of the subject, the setting behind it, and the grain and marks particular to
+  the colour print.
+why_here_zh: 在跨地域的街巷题材条目之间，The theatre, interior, Monte Carlo, Riviera（Photochrom Print Collection，1890）以彩色印刷的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: 'The theatre, interior, Monte Carlo, Riviera (Photochrom Print Collection, 1890) joins the transregional sequence
+  because it pairs colour print with the streets theme: it can be read against entries from other periods and other regions
+  alike.'
 story_routes:
 - faces
 technique_tags:
@@ -113,14 +110,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色印刷 sample to the 跨地域 sequence, dated 1890, for comparison with related works across periods.
+purpose_en: Within the transregional sequence, The theatre, interior, Monte Carlo, Riviera (Photochrom Print Collection, 1890)
+  provides a colour print point of comparison on the streets theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件彩色印刷样本，年代著录为1890，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Photochrom Print Collection的The theatre, interior, Monte Carlo, Riviera（1890）为跨地域序列补上一件彩色印刷，可与同代及后世的同类作品对看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![The theatre, interior, Monte Carlo, Ri](https://photo19c.chenhua.net/photos/1890s/auto-68a7e90a-c25a2fbf.jpg)

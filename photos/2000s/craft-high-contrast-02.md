@@ -67,15 +67,15 @@ note: '一张 2007 年 4 月 21 日由 Alejandro Forero Cuervo from Zurich 拍�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: b5c12fcb71c3a73b85b261e02c55d3ad17fb6be55ef382eadd74376fbdd2fa24
-description_zh: 本页是一件收录于北美图像序列的彩色照片文献《War Eagle 桥剪影》，作者或署名为Alejandro Forero Cuervo from Zurich, Swi，年代著录为2007-04-21 20:34。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A silhouette photo of the War Eagle Bridge taken by Alejandro Forero Cuervo from Zurich on April 21, 2007:
-  Record source Wikimedia Commons, licensed under CC BY 2.0. The picture shows the silhouette of a bridge in the morning fog
-  - the strong backlight suppresses the characters and buildings into pure black outlines. Metering the bright parts or the
-  dark parts determines the silhouette or the details: metering the bright parts will make the dark parts completely black
-  (silhouette), and metering the dark parts will make the bright parts overexposed (details). The exposure decision for high-cont'
-why_here_zh: 《War Eagle 桥剪影》（Alejandro Forero Cuervo from，2007-04-21 20:34）为北美序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: War Eagle Bridge in silhouette.jpg (Alejandro Forero Cuervo from Zurich, 2007-04-21 20:34) adds a 彩色照片 sample
-  to the 北美 sequence for comparison across periods, media and visual conventions.
+description_zh: War Eagle Bridge in silhouette.jpg（Alejandro Forero Cuervo from Zurich, Switzerland，2007-04-21 20:34）出自Alejandro
+  Forero Cuervo from Zurich, Switzerland之手，北美，彩色照片。它属于技艺题材，归在技艺主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: War Eagle Bridge in silhouette.jpg (Alejandro Forero Cuervo from Zurich, Switzerland, 2007-04-21 20:34) —
+  colour photograph from North America, 技艺 theme, listed under craft. Composition, light and material can all serve as entry
+  points for comparison with other works in the sequence.
+why_here_zh: 北美序列用War Eagle Bridge in silhouette.jpg（Alejandro Forero Cuervo from Zurich, Switzerland，2007-04-21 20:34）来代表彩色照片在技艺题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: 'War Eagle Bridge in silhouette.jpg (Alejandro Forero Cuervo from Zurich, Switzerland, 2007-04-21 20:34) joins
+  the North America sequence because it pairs colour photograph with the 技艺 theme: it can be read against entries from other
+  periods and other regions alike.'
 story_routes:
 - cave-tomb-temple
 technique_tags:
@@ -97,7 +97,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 北美 sequence, dated 2007-04-21 20:34, for comparison with related works across periods.
+purpose_en: War Eagle Bridge in silhouette.jpg (Alejandro Forero Cuervo from Zurich, Switzerland, 2007-04-21 20:34) enters
+  the North America sequence as a colour photograph specimen for comparison across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -108,10 +109,12 @@ image_bytes: 448922
 image_original_sha256: bf6f0d8964f5cc379761e48b2adf915572e52dcc955d9b61ec663405c3297e6f
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件彩色照片样本，年代著录为2007-04-21 20:34，便于与同地区及跨时段条目对照阅读。
+purpose_zh: War Eagle Bridge in silhouette.jpg（Alejandro Forero Cuervo from Zurich, Switzerland，2007-04-21 20:34）在北美序列中占一个彩色照片的位置，便于比较同题材作品的构图与材料。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

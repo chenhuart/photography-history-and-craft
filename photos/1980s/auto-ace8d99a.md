@@ -79,17 +79,12 @@ note: '一帧 1986 年 1 月 28 日的航天影像：休斯敦任务控制室内
   补充：画面中控制室屏幕与耳机可见，人员面向同一方向；帧出自 NASA 档案，摄于发射期间。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《STS-51-L mcc 01》，作者或署名为NASA，年代著录为1986-01-28。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A spaceflight image from January 28, 1986: Inside the mission control room in Houston during the launch of
-  STS-51-L, the source standing recorder names those present: Flight Director Jay Green, CAPCOM 2 Frederick Gregory, and CAPCOM
-  1 Richard Covey. Record attribution NASA, public domain.
-
-  The mission control room is the "second cockpit" of the space mission: the flight director is in charge, and the CAPCOM
-  (aerospace communication officer) is responsible for voice communication with the crew in orbit. The control room at the
-  moment of launch was tense and orderly - this image captures exactly'
-why_here_zh: 《STS-51-L mcc 01》（NASA，1986-01-28）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: STS-51-L mcc 01 (NASA, 1986-01-28) adds a 航天影像 sample to the 太空 sequence for comparison across periods, media
-  and visual conventions.
+description_zh: STS-51-L mcc 01（NASA，1986-01-28）出自NASA之手，太空，航天影像。它属于灾变题材，归在天地主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: NASA's STS-51-L mcc 01 (1986-01-28) renders the disasters theme in spaceflight image, within the cosmos line
+  of space. Note how the view is framed, what is kept and what is left out, and the marks the material leaves.
+why_here_zh: 太空序列收下STS-51-L mcc 01（NASA，1986-01-28），看的是它以航天影像处理灾变题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: STS-51-L mcc 01 was chosen to give the space sequence a spaceflight image work on the disasters theme (NASA,
+  1986-01-28); it reads well against entries from the same region and from other periods.
 story_routes:
 - light
 technique_tags:
@@ -111,14 +106,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1986-01-28, for comparison with related works across periods.
+purpose_en: STS-51-L mcc 01 (NASA, 1986-01-28) joins the space sequence as a spaceflight image point of reference on the disasters
+  theme.
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1986-01-28，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把STS-51-L mcc 01（NASA，1986-01-28）放进太空摄影的灾变线索，与同序列的航天影像作品互相参看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![STS-51-L mcc 01](https://photo20c.chenhua.net/photos/1980s/auto-ace8d99a-4b113d86.jpg)

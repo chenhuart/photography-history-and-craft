@@ -7,7 +7,7 @@ review_status: clean
 title: Design for beatitude window in presentation portfolio for Arlington Street Church, Boston, Massachusetts MET 17l.jpg
 title_zh: 赠阅组合里的设计稿
 year: 1905
-date_label: circa 1905 date QS:P571,+1905-00-00T00:00:00Z/9,P1480,Q57279
+date_label: 约1905
 era: 20世纪
 kind: 历史影像
 theme: 历史
@@ -70,17 +70,17 @@ note: '一张约 1905 年的赠阅组合设计稿照片：为波士顿阿灵顿�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 03de961dbf437c845a00800cc7e203186fbb22b6c6d6118e2707a2d84b2d9e51
-description_zh: 本页是一件收录于北美图像序列的彩色照片文献《赠阅组合里的设计稿》，作者或署名为Frederick Wilson / Tiffany Studios / Lou，年代著录为circa 1905 date QS:P571,+1905-00-00T00:0。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A circa 1905 photograph of a gift portfolio design for the Beatitude Window for Arlington Street Church in
-  Boston, included in the portfolio album, Louis Comfort Tiffany/Frederick Wilson, Metropolitan Museum of Art (No. 17l), CC0.
-  The picture shows the design pattern of stained windows - Tiffany Studio designed a large number of stained windows for
-  churches at the end of the century. "Complimentary booklets" are the studio''s practice of compiling works into books and
-  sending them to clients and colleagues: the ancestor of the portfolio, today''s design proposal book is its descendant;
-  with a bo'
-why_here_zh: 《赠阅组合里的设计稿》（Frederick Wilson / Tiffany S，circa 1905 date QS:P571,+1905-00-00T00:00:00Z/9,P1480,Q57279）为北美序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Design for beatitude window in presentation portfolio for Arlington St (Frederick Wilson / Tiffany Studios ,
-  circa 1905 date QS:P571,+1905-00-00T00:00:00Z/9,P1480,Q57279) adds a 彩色照片 sample to the 北美 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: Design for beatitude window in presentation portfolio for Arlington Street Church, Boston, Massachusetts MET
+  17l.jpg（Frederick Wilson / Tiffany Studios / Louis Comfort Tiffany，1905）收在历史主题之下，北美，彩色照片，历史题材。它可与同地区及跨年代的历史题材作品对照，看同一种题材怎样被不同的彩色照片处理。
+description_en: Design for beatitude window in presentation portfolio for Arlington Street Church, Boston, Massachusetts MET
+  17l.jpg (Frederick Wilson / Tiffany Studios / Louis Comfort Tiffany, 1905) is a colour photograph work from North America,
+  belonging to the history theme under history. Look first at how the subject is arranged and how the surface of the colour
+  photograph is handled; title, maker and date follow the source record.
+why_here_zh: 北美序列用Design for beatitude window in presentation portfolio for Arlington Street Church, Boston, Massachusetts
+  MET 17l.jpg（Frederick Wilson / Tiffany Studios / Louis Comfort Tiffany，1905）来代表彩色照片在历史题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: Design for beatitude window in presentation portfolio for Arlington Street Church, Boston, Massachusetts MET
+  17l.jpg was chosen to give the North America sequence a colour photograph work on the history theme (Frederick Wilson /
+  Tiffany Studios / Louis Comfort Tiffany, 1905); it reads well against entries from the same region and from other periods.
 story_routes:
 - city-architecture
 technique_tags:
@@ -102,8 +102,9 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 北美 sequence, dated circa 1905 date QS:P571,+1905-00-00T00:00:00Z/9,P1480,Q57279, for
-  comparison with related works across periods.
+purpose_en: Design for beatitude window in presentation portfolio for Arlington Street Church, Boston, Massachusetts MET 17l.jpg
+  (Frederick Wilson / Tiffany Studios / Louis Comfort Tiffany, 1905) joins the North America sequence as a colour photograph
+  point of reference on the history theme.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 20century
@@ -114,10 +115,13 @@ image_bytes: 94925
 image_original_sha256: 51d7ae1e92426c23df42b07cc79e42003b7f861d906b888844a5203a5648d06b
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件彩色照片样本，年代著录为circa 1905 date QS:P571,+1905-00-00T00:00:00Z/9,P1480,Q57279，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Design for beatitude window in presentation portfolio for Arlington Street Church, Boston, Massachusetts MET 17l.jpg——北美序列中的彩色照片条目（1905），供与同地区及跨区域的历史题材作品对读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+date_label_en: 约1905
 ---
 
 ![赠阅组合里的设计稿](https://upload.wikimedia.org/wikipedia/commons/b/b1/Design_for_beatitude_window_in_presentation_portfolio_for_Arlington_Street_Church%2C_Boston%2C_Massachusetts_MET_17l.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)

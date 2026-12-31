@@ -77,17 +77,14 @@ note: '一张 1960 年的纪实照片，源站著录只有一句「1960s Maranel
   补充：画面中车间天窗采光，工位与流水线排布清晰，工人在各工位作业；帧出自维基共享资源档案影像。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《1960s Maranello making cars》，作者或署名为作者不详（源站未著录），年代著录为1960。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo from 1960, the source website records only one sentence: "1960s Maranello making cars":
-  the photo was taken of the Ferrari factory in Maranello, Italy, the production scene in the early 1960s. No author credited.
-  Source: Wikimedia Commons, public domain.
-
-  Maranello is where Ferrari is headquartered, and the 1960s were the decade when the brand moved from racing tracks to road
-  sports cars. These factory documentary photos do not have a grand composition, but show workshops, workstations and assembly
-  lines. Industrial history is rarely recorded through manifestos, but mostly a'
-why_here_zh: 《1960s Maranello making cars》（作者不详（源站未著录），1960）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 1960s Maranello making cars (作者不详（源站未著录）, 1960) adds a 纪实照片 sample to the 跨地域 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: 1960s Maranello making cars（佚名，1960）是一件跨地域纪实照片作品，题材为街巷。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: 1960s Maranello making cars (an unknown maker, 1960) comes from a transregional context and is made in documentary
+  photograph. It belongs to the streets theme under the human world; read with other entries for differences in composition,
+  light and material.
+why_here_zh: 1960s Maranello making cars（佚名，1960）在跨地域序列中的位置由两点决定：纪实照片的媒材身份，以及街巷题材上的可比性；与跨地区作品并置，可见摄影传统的流变。
+why_here_en: In the transregional sequence, 1960s Maranello making cars (an unknown maker, 1960) serves as an example of documentary
+  photograph and streets imagery; set against works from the same region and elsewhere, it shows how photography conventions
+  carried on and changed over time.
 story_routes:
 - city-architecture
 technique_tags:
@@ -109,14 +106,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1960, for comparison with related works across periods.
+purpose_en: 1960s Maranello making cars (an unknown maker, 1960) takes a documentary photograph spot in the transregional
+  sequence, linking works of the same region across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1960，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进跨地域序列的纪实照片：1960s Maranello making cars（佚名，1960），与同一脉络的其他条目互相参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![1960s Maranello making cars](https://photo20c.chenhua.net/photos/1960s/auto-f7f8d27c-9f302524.jpg)

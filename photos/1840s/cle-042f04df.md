@@ -75,17 +75,14 @@ note: '一张 1849–50 年的盐纸照片：源站法文题名「Vue générale
   看这张照片先找神庙建筑的轮廓与尼罗河的光线：菲莱的伊西斯神庙在 19 世纪中期尚未整体迁往阿布辛贝对岸（那是 20 世纪 60–70 年代大坝工程带来的迁移），这帧西南角的全景因此是它更早的样子。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的盐纸文献《Vue générale prise à l'angle sud-ouest, Philoe》，作者或署名为Maxime Du Camp，年代著录为1849–50。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph of salt paper from 1849–50: Source French title “Vue générale prise à l’angle sud-ouest, Philoe”
-  (Panorama of Philae from the southwest corner) – A panoramic view of Philae from the southwest corner, the remains of the
-  temple on the island of Philae on the Nile River in Egypt. Record signed to Maxime Du Camp (French, 1822–1894), author of
-  Egyptian-Nubian visual records of his travels to the East in 1849–50, now in the collection of the Cleveland Museum of Art
-  (no. 2022.19), open to CC0.
-
-  The salt paper method is one of the earliest commercialized routes in the paper-based printing'
-why_here_zh: 《Vue générale prise à l'angle sud-ouest, Philoe》（Maxime Du Camp，1849–50）为跨地域序列提供一件盐纸样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Vue générale prise à l'angle sud-ouest, Philoe (Maxime Du Camp, 1849–50) adds a 盐纸 sample to the 跨地域 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Vue générale prise à l'angle sud-ouest, Philoe（Maxime Du Camp，1849–50）以盐纸完成，属于跨地域的街巷题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: Vue générale prise à l'angle sud-ouest, Philoe (Maxime Du Camp, 1849–50) is a work from a transregional context
+  in salted paper on the streets theme. Composition, light and the handling of the material all reward a close look; catalogue
+  details follow the source page.
+why_here_zh: Vue générale prise à l'angle sud-ouest, Philoe（Maxime Du Camp，1849–50）被收进跨地域序列，看重的是它的盐纸质地与街巷题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: Maxime Du Camp's Vue générale prise à l'angle sud-ouest, Philoe (1849–50) appears in the transregional sequence
+  for the texture of its salted paper and its handling of the streets theme; placed with works from other periods, lines of
+  continuity and break become clearer.
 story_routes:
 - light
 technique_tags:
@@ -107,14 +104,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 盐纸 sample to the 跨地域 sequence, dated 1849–50, for comparison with related works across periods.
+purpose_en: Vue générale prise à l'angle sud-ouest, Philoe (Maxime Du Camp, 1849–50) fills a salted paper place in the transregional
+  sequence, allowing comparison of composition and materials.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件盐纸样本，年代著录为1849–50，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Maxime Du Camp的Vue générale prise à l'angle sud-ouest, Philoe（1849–50）为跨地域序列补上一件盐纸，可与同代及后世的同类作品对看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Vue générale prise à l'angle sud-ouest, Philoe](https://photo19c.chenhua.net/photos/1840s/cle-042f04df-9366b969.jpg)

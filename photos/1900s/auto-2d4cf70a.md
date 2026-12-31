@@ -82,17 +82,14 @@ note: '一张 1901 年的纪实照片：挪威奥斯葛兰（Åsgårdstrand）�
   看这张照片先找孩子的游戏与街道的空间关系——街面、房屋与人的比例；再想蒙克的镜头：他用相机记录的世界，后来如何变成画布上的世界。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Children Playing in the Street in Åsgårdstrand》，作者或署名为Edvard Munch，年代著录为1901。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1901 documentary photo of children playing in the streets of the seaside town of Åsgårdstrand, Norway.
-  Attribution to Edvard Munch, painter and amateur photographer, public domain via Wikimedia Commons.
-
-  Osglen was Munch''s regular residence every summer, and many of his masterpieces (including the original conception of "The
-  Scream") were inspired by this town. Munch began taking photos with a camera in the 1890s, using photography as a tool for
-  observation and memorization: family, friends, landscapes and daily life on the street were all his materials. This photo
-  of children playing on the'
-why_here_zh: 《Children Playing in the Street in Åsgårdstrand》（Edvard Munch，1901）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Children Playing in the Street in Åsgårdstrand (Edvard Munch, 1901) adds a 纪实照片 sample to the 跨地域 sequence for
-  comparison across periods, media and visual conventions.
+description_zh: Children Playing in the Street in Åsgårdstrand（Edvard Munch，1901）以纪实照片完成，属于跨地域的面孔题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: 'Children Playing in the Street in Åsgårdstrand (Edvard Munch, 1901) is executed in documentary photograph
+  and belongs to the faces theme of transregional. There is much to compare: the placing of the subject, the handling of empty
+  space and the texture of the material.'
+why_here_zh: Children Playing in the Street in Åsgårdstrand归入跨地域序列，着眼点在纪实照片与面孔两个面向：1901的这件作品可与同序列跨时段条目对照，也让跨地域摄影的脉络多一个坐标。
+why_here_en: Edvard Munch's Children Playing in the Street in Åsgårdstrand (1901) appears in the transregional sequence for
+  the texture of its documentary photograph and its handling of the faces theme; placed with works from other periods, lines
+  of continuity and break become clearer.
 story_routes:
 - pilgrimage-trade-court
 technique_tags:
@@ -114,14 +111,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1901, for comparison with related works across periods.
+purpose_en: Adds a documentary photograph work to the transregional sequence — Children Playing in the Street in Åsgårdstrand
+  (Edvard Munch, 1901) — for comparison with related entries.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1901，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 1901的跨地域纪实照片参照：Children Playing in the Street in Åsgårdstrand，可与相邻时段的作品并置阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Children Playing in the Street in Åsgå](https://photo20c.chenhua.net/photos/1900s/auto-2d4cf70a-8d2969ba.jpg)

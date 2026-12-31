@@ -79,17 +79,12 @@ note: '一张 1878 至 1880 年的蛋白印相照片，题名《General View of 
   看这张照片先找城墙、河湾与屋顶的天际线，再看画面里有没有船只与集市——三角洲城市的轮廓，多半在水与城的交界上。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的蛋白印相文献《General View of Dakka》，作者或署名为John Burke，年代著录为1878–80。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An albumen print from 1878 to 1880, titled General View of Dakka, recorded as John Burke; sourced from the
-  Cleveland Museum of Art (Acquisition No. 2024.6.x), open to CC0 1.0.
-
-  The source site does not provide a description of the scene, and the confirmable information comes from the title and the
-  background of the photographer: Burke is an Irish photographer based in India. These photos belong to the records he took
-  with the British army during the second Anglo-Afghan War, and also cover local urban images in India; Dakka means Dhaka
-  (now Dhaka, Bangladesh), a historical city in the Ganges Del'
-why_here_zh: 《General View of Dakka》（John Burke，1878–80）为跨地域序列提供一件蛋白印相样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: General View of Dakka (John Burke, 1878–80) adds a 蛋白印相 sample to the 跨地域 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: General View of Dakka（John Burke，1878–80）——跨地域的蛋白印相，风景题材，列在天地主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: General View of Dakka (John Burke, 1878–80) comes from a transregional context and is made in albumen print.
+  It belongs to the landscape theme under the cosmos; read with other entries for differences in composition, light and material.
+why_here_zh: 跨地域序列用General View of Dakka（John Burke，1878–80）来代表蛋白印相在风景题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: General View of Dakka (John Burke, 1878–80) is in the transregional sequence because it turns the landscape theme
+  into an albumen print image; read with other entries, differences of period and medium come to the fore.
 story_routes:
 - renaissance-world
 technique_tags:
@@ -111,14 +106,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 蛋白印相 sample to the 跨地域 sequence, dated 1878–80, for comparison with related works across periods.
+purpose_en: Adds an albumen print work to the transregional sequence — General View of Dakka (John Burke, 1878–80) — for comparison
+  with related entries.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件蛋白印相样本，年代著录为1878–80，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看跨地域蛋白印相在这一时期的样子，可以把General View of Dakka（John Burke，1878–80）与同序列作品对照着读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![General View of Dakka](https://photo19c.chenhua.net/photos/1870s/cle-ef6fd6e8-2ab4e3ca.jpg)

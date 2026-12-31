@@ -83,17 +83,14 @@ note: '一张约 1900 年的彩色立体照片印刷品：巴拿马科隆（Colo
   看这张印刷品先找小贩的货摊与人物：街头经济的最小单元；再看色彩层次——半色调的色点让彩色立体照有了绘画般的质感。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于中南美图像序列的印刷品文献《Street vendor, Colon, Panama LCCN20026》，作者或署名为Library of Congress，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A color stereoscopic print of a street vendor in Colon, Panama, circa 1900. Record attributed Library of
-  Congress, Source: Wikimedia Commons, Public Domain; the source notes that this is a machine-engraved print on stereocard
-  using the halftone color stereographic process.
-
-  Halftone color stereography was an early form of commercialization of color imaging at the turn of the century: it was first
-  shot using stereoscopic photography, and then through mechanical plate making and color printing, the color image was copied
-  onto thousands of cards. Viewing with stereoscopic cards and stereoscopes wa'
-why_here_zh: 《Street vendor, Colon, Panama LCCN20026》（Library of Congress，1900）为中南美序列提供一件印刷品样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Street vendor, Colon, Panama LCCN20026 (Library of Congress, 1900) adds a 印刷品 sample to the 中南美 sequence for
-  comparison across periods, media and visual conventions.
+description_zh: 中南美的街巷题材作品Street vendor, Colon, Panama LCCN20026（Library of Congress，1900）以印刷品完成。读这张图时不妨留意主体的安排、背景的衬托，以及印刷品特有的质感与痕迹。
+description_en: Street vendor, Colon, Panama LCCN20026 (Library of Congress, 1900) comes from Central and South America and
+  is made in printed matter. It belongs to the streets theme under the human world; read with other entries for differences
+  in composition, light and material.
+why_here_zh: 选入Street vendor, Colon, Panama LCCN20026，是为了给中南美序列的街巷题材补一件印刷品（Library of Congress，1900）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: In the Central and South America sequence, Street vendor, Colon, Panama LCCN20026 (Library of Congress, 1900)
+  is used as a printed matter sample of the streets theme; entries from the same region and from elsewhere can be set against
+  it, making shifts in photography tradition visible.
 story_routes:
 - mountains-landscape
 technique_tags:
@@ -115,14 +112,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 印刷品 sample to the 中南美 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: In the Central and South America sequence, Street vendor, Colon, Panama LCCN20026 (Library of Congress, 1900)
+  serves as a printed matter example of streets imagery.
 collection_tier: core
-purpose_zh: 为中南美图像序列补充一件印刷品样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 作为中南美的印刷品例证，Street vendor, Colon, Panama LCCN20026（1900）可与本序列人间主题下的作品并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Street vendor, Colon, Panama LCCN20026](https://photo20c.chenhua.net/photos/1900s/auto-da60e8ba-28c117c0.jpg)

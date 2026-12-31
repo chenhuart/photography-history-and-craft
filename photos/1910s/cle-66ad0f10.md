@@ -73,17 +73,13 @@ note: '一张约 1910 年的照片：带狗的风景（Landscape with Dog）。�
   来源为克利夫兰艺术博物馆开放数据，CC0 1.0，可自由复制与修改。看这张照片先找狗与人的位置关系：狗在画面中的角色——是主角、伴侣还是背景元素，决定了照片的叙事重心；再注意风景的构图与光线，那是拍摄者审美选择的痕迹；无名不等于无意义，这类照片是摄影社会史的底片。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Untitled (Landscape with Dog)》，作者或署名为作者不详（源站未著录），年代著录为c. 1910。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo circa 1910: Landscape with Dog. The record does not indicate the author, is in the collection of
-  the Cleveland Museum of Art (No. 1996.342), and is open under CC0; the source description does not provide a description
-  of the scene, so it is expanded here based on the title and craft category.
-
-  Landscapes with dogs were a common subject in photography at the turn of the century: dogs, as man''s most loyal companions,
-  often appeared in photos of outings, manors, and everyday scenes. Such images were widely circulated in photo albums and
-  prints at the time, and were clear evidence of the en'
-why_here_zh: 《Untitled (Landscape with Dog)》（作者不详（源站未著录），c. 1910）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Untitled (Landscape with Dog) (作者不详（源站未著录）, c. 1910) adds a 纪实照片 sample to the 跨地域 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: 作为跨地域的一件纪实照片，Untitled (Landscape with Dog)（佚名，c. 1910）把风景题材放在天地主题里呈现。看画面时可先找到视线落点，再看纪实照片的材质怎样改变观看的节奏。
+description_en: Untitled (Landscape with Dog) (an unknown maker, c. 1910) — documentary photograph from a transregional context,
+  landscape theme, listed under the cosmos. Composition, light and material can all serve as entry points for comparison with
+  other works in the sequence.
+why_here_zh: Untitled (Landscape with Dog)（佚名，c. 1910）进入跨地域序列，补的是纪实照片与风景题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: Untitled (Landscape with Dog) was chosen to give the transregional sequence a documentary photograph work on
+  the landscape theme (an unknown maker, c. 1910); it reads well against entries from the same region and from other periods.
 story_routes:
 - faith-visualized
 technique_tags:
@@ -105,14 +101,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated c. 1910, for comparison with related works across periods.
+purpose_en: Untitled (Landscape with Dog) (an unknown maker, c. 1910) joins the transregional sequence as a documentary photograph
+  point of reference on the landscape theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为c. 1910，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Untitled (Landscape with Dog)——跨地域序列中的纪实照片条目（c. 1910），供与同地区及跨区域的风景题材作品对读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Untitled (Landscape with Dog)](https://photo20c.chenhua.net/photos/1910s/cle-66ad0f10-786102e4.jpg)

@@ -82,17 +82,14 @@ note: '一帧 1990 年 4 月的航天影像：「发现号」轨道器（OV-103�
   补充：画面近处可见机身前段的发动机舱与机头座舱盖，跑道混凝土在前景延伸；帧出自 NASA STS-31 档案，是接地瞬间的侧机位记录。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《STS-31 Discovery, lands on EAFB concrete runway 22》，作者或署名为NASA，年代著录为1990-04-29。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A frame of aerospace image from April 1990: The Discovery orbiter (OV-103) landed on concrete runway 22 at
-  Edwards Air Force Base after the STS-31 mission, numbered STS031-S-136. The source was standing to record the moment when
-  the nose landing gear and the main landing gear touched down. The perspective was from the main engine of the fuselage looking
-  towards the nose. The record was signed NASA, public domain.
-
-  The mission of STS-31 is to put the Hubble Space Telescope into orbit; landing on a runway rather than a lake bed shows
-  that runway landings became routine as the space shuttle entere'
-why_here_zh: 《STS-31 Discovery, lands on EAFB concrete runway 22》（NASA，1990-04-29）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: STS-31 Discovery, lands on EAFB concrete runway 22 (NASA, 1990-04-29) adds a 航天影像 sample to the 太空 sequence for
-  comparison across periods, media and visual conventions.
+description_zh: STS-31 Discovery, lands on EAFB concrete runway 22（NASA，1990-04-29）以航天影像完成，属于太空的远方题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: The space work STS-31 Discovery, lands on EAFB concrete runway 22 (NASA, 1990-04-29) is made in spaceflight
+  image. Note the arrangement of the subject, the setting behind it, and the grain and marks particular to the spaceflight
+  image.
+why_here_zh: STS-31 Discovery, lands on EAFB concrete runway 22（NASA，1990-04-29）之所以在太空序列里，是因为它把远方题材做成了航天影像的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: STS-31 Discovery, lands on EAFB concrete runway 22 (NASA, 1990-04-29) is in the space sequence because it turns
+  the distance theme into a spaceflight image image; read with other entries, differences of period and medium come to the
+  fore.
 story_routes:
 - death-afterlife-dream
 technique_tags:
@@ -114,14 +111,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1990-04-29, for comparison with related works across periods.
+purpose_en: Within the space sequence, STS-31 Discovery, lands on EAFB concrete runway 22 (NASA, 1990-04-29) provides a spaceflight
+  image point of comparison on the distance theme.
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1990-04-29，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 太空序列又多了一件航天影像：STS-31 Discovery, lands on EAFB concrete runway 22（NASA，1990-04-29），可与远方题材的其他作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![STS-31 Discovery, lands on EAFB concrete runway 22](https://photo20c.chenhua.net/photos/1990s/auto-02de485e-5c99ba1c.jpg)

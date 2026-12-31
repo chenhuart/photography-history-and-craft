@@ -87,17 +87,14 @@ note: '一张 1908 年的纪实照片：新加坡港的中国帆船（tongkan，
   看这张照片先数船：帆船的密度就是港口的繁忙度；再看船与码头的关系——中国帆船如何停靠与装卸。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于东南亚图像序列的纪实照片文献《Chinese schepen (tongkans) in haven van Singapore》，作者或署名为Rijksmuseum，年代著录为1908。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1908 documentary photo of tongkan (sampan/Chinese sailing ship) in Singapore Harbour. The record is signed
-  by the Rijksmuseum, sourced from Wikimedia Commons, CC0 1.0 open; the source website description indicates that this is
-  a photo album leaf photo (foto albumblad), from a travel photo album recording the scenery of Sumatra and Java and the voyage
-  to and from the Dutch East Indies. The photo was taken by an anonymous photographer.
-
-  Chinese-style sailing ships are traditional ship types in Southeast Asian waters: girder sails and pointed-bottomed hulls,
-  which carry cargo and passengers betw'
-why_here_zh: 《Chinese schepen (tongkans) in haven van Singapore》（Rijksmuseum，1908）为东南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Chinese schepen (tongkans) in haven van Singapore (Rijksmuseum, 1908) adds a 纪实照片 sample to the 东南亚 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Chinese schepen (tongkans) in haven van Singapore（Rijksmuseum，1908）收在人间主题之下，东南亚，纪实照片，街巷题材。它可与同地区及跨年代的街巷题材作品对照，看同一种题材怎样被不同的纪实照片处理。
+description_en: Chinese schepen (tongkans) in haven van Singapore, made by Rijksmuseum in 1908, is from Southeast Asia, in
+  documentary photograph, on the streets theme. It sits within the human world and the Southeast Asia sequence, to be read
+  beside works of the same region and of other periods; details follow the source page.
+why_here_zh: 东南亚序列用Chinese schepen (tongkans) in haven van Singapore（Rijksmuseum，1908）来代表纪实照片在街巷题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: Rijksmuseum's Chinese schepen (tongkans) in haven van Singapore (1908) appears in the Southeast Asia sequence
+  for the texture of its documentary photograph and its handling of the streets theme; placed with works from other periods,
+  lines of continuity and break become clearer.
 story_routes:
 - cave-tomb-temple
 technique_tags:
@@ -119,14 +116,17 @@ related:
 - curated-sea-1860-samurai-with-sword-e86821
 - curated-sea-1890-burmese-paddy-boat-photograph-by-980b33
 - curated-sea-1895-burmese-man-fbe393
-purpose_en: Adds a 纪实照片 sample to the 东南亚 sequence, dated 1908, for comparison with related works across periods.
+purpose_en: Adds Rijksmuseum's Chinese schepen (tongkans) in haven van Singapore (1908) to the Southeast Asia sequence as
+  a further documentary photograph sample to read alongside related works.
 collection_tier: core
-purpose_zh: 为东南亚图像序列补充一件纪实照片样本，年代著录为1908，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Chinese schepen (tongkans) in haven van Singapore——东南亚序列中的纪实照片条目（1908），供与同地区及跨区域的街巷题材作品对读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Chinese schepen (tongkans) in haven va](https://photo20c.chenhua.net/photos/1900s/auto-dc0453e8-59e58265.jpg)

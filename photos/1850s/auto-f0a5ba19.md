@@ -89,17 +89,16 @@ note: '一张约 1850–1900 年间的蛋白印相照片，源站荷兰文题名
   看这张照片先找大门与平台的高度关系：从上看下，建筑序列变成平面图——一张照片把「走进去」的体验翻转成「看全景」，这正是摄影对建筑的独特贡献。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Gezicht op de zuid poort van de Taj Mahal in Agra, gezien vanuit de Taj Mahal Ag》，作者或署名为Rijksmuseum，年代著录为1850。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An albumen print from about 1850–1900, with the original Dutch title "Gezicht op de zuid poort van de Taj
-  Mahal in Agra, gezien vanuit de Taj Mahal" - looking back at the south gate from the platform of the Taj Mahal. The author
-  is unknown, the shooting location is not recorded, the collection of the Rijksmuseum of the Netherlands (No. RP-F-F02436),
-  open through Wikimedia Commons, CC0; the carrier is an albumen print, mounted on paper and cardboard.
-
-  This angle is rare in ordinary tourist photos: most photos are taken from the gate to the mausoleum, but this one is taken
-  from the mausoleum back'
-why_here_zh: 《Gezicht op de zuid poort van de Taj Mahal in Agra,》（Rijksmuseum，1850）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Gezicht op de zuid poort van de Taj Mahal in Agra, gezien vanuit de Ta (Rijksmuseum, 1850) adds a 纪实照片 sample
-  to the 南亚 sequence for comparison across periods, media and visual conventions.
+description_zh: Rijksmuseum的Gezicht op de zuid poort van de Taj Mahal in Agra, gezien vanuit de Taj Mahal Agra-Entrancegate
+  to Taj-Mahal-seen from terrace of Taj（1850）以纪实照片呈现街巷题材，属于南亚的人间一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: 'Gezicht op de zuid poort van de Taj Mahal in Agra, gezien vanuit de Taj Mahal Agra-Entrancegate to Taj-Mahal-seen
+  from terrace of Taj (Rijksmuseum, 1850) is executed in documentary photograph and belongs to the streets theme of South
+  Asia. There is much to compare: the placing of the subject, the handling of empty space and the texture of the material.'
+why_here_zh: 在南亚序列里，Gezicht op de zuid poort van de Taj Mahal in Agra, gezien vanuit de Taj Mahal Agra-Entrancegate to Taj-Mahal-seen
+  from terrace of Taj（Rijksmuseum，1850）是纪实照片与街巷题材的一件样本；与同地区及跨地域的作品对读，可看出南亚摄影在年代与媒介上的延续。
+why_here_en: Gezicht op de zuid poort van de Taj Mahal in Agra, gezien vanuit de Taj Mahal Agra-Entrancegate to Taj-Mahal-seen
+  from terrace of Taj (Rijksmuseum, 1850) is in the South Asia sequence because it turns the streets theme into a documentary
+  photograph image; read with other entries, differences of period and medium come to the fore.
 story_routes:
 - pilgrimage-trade-colonization
 technique_tags:
@@ -121,14 +120,19 @@ related:
 - aic-darjeeling-india-1860
 - cma-bullock-cart-delhi-1863
 - cma-shimla-and-the-taj-mahal-1860
-purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated 1850, for comparison with related works across periods.
+purpose_en: Adds Gezicht op de zuid poort van de Taj Mahal in Agra, gezien vanuit de Taj Mahal Agra-Entrancegate to Taj-Mahal-seen
+  from terrace of Taj (Rijksmuseum, 1850) to the South Asia sequence as a documentary photograph sample for comparison across
+  periods.
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为1850，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为南亚序列添一件纪实照片：Gezicht op de zuid poort van de Taj Mahal in Agra, gezien vanuit de Taj Mahal Agra-Entrancegate to
+  Taj-Mahal-seen from terrace of Taj，Rijksmuseum，1850——可与跨年代条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Gezicht op de zuid poort van de Taj Ma](https://photo19c.chenhua.net/photos/1850s/auto-f0a5ba19-573ab357.jpg)

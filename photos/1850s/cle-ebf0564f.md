@@ -77,18 +77,14 @@ note: '一张 1858 年的照片：题名「马杜赖米纳克希·孙德什瓦�
   看这张照片先数列柱的间距与柱顶雕刻：帕杜·曼达帕的看点是「柱厅的节奏」——Tripe 的测绘式构图让雕刻细节可数可读。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Pudhu Mandapa of Tirumal Nayak (r. 1623–59), Minakshi Sundareshvara Temple, Madu》，作者或署名为Captain
-  Linnaeus Tripe，年代著录为1858。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1858 photograph titled "Pudhu Mandapa of Tirumal Nayak, Minakshi Sundareshvara Temple, Madurai" shows
-  the "new hall" of the temple built by Tirumalai Nayak (r. 1623–1659). Record signed Captain Linnaeus Tripe (1822–1902),
-  now in the collection of the Cleveland Museum of Art, no. 2020.211, open to CC0.
-
-  The Meenakshi Sundeshwara Temple is the city center of Madurai and has been expanded throughout the ages. Tirumal Nayak
-  was the monarch of the Nayak dynasty of Madurai in the 17th century, and the temple he expanded was the "New Temple". Tripe''s
-  records of Indian architecture are based on the'
-why_here_zh: 《Pudhu Mandapa of Tirumal Nayak (r. 1623–59), Minak》（Captain Linnaeus Tripe，1858）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Pudhu Mandapa of Tirumal Nayak (r. 1623–59), Minakshi Sundareshvara Te (Captain Linnaeus Tripe, 1858) adds a
-  纪实照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: Pudhu Mandapa of Tirumal Nayak (r. 1623–59), Minakshi Sundareshvara Temple, Madurai（Captain Linnaeus Tripe，1858）以纪实照片完成，属于跨地域的面孔题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: 'Pudhu Mandapa of Tirumal Nayak (r. 1623–59), Minakshi Sundareshvara Temple, Madurai (Captain Linnaeus Tripe,
+  1858) sits under the human world: transregional, documentary photograph, faces theme. It can be set against works on the
+  faces theme from other periods to see how a different documentary photograph treats the same subject.'
+why_here_zh: Pudhu Mandapa of Tirumal Nayak (r. 1623–59), Minakshi Sundareshvara Temple, Madurai（Captain Linnaeus Tripe，1858）之所以在跨地域序列里，是因为它把面孔题材做成了纪实照片的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: 'Adding Pudhu Mandapa of Tirumal Nayak (r. 1623–59), Minakshi Sundareshvara Temple, Madurai (Captain Linnaeus
+  Tripe, 1858) to the transregional sequence has to do with documentary photograph and faces: it gives this thread one more
+  comparable work and gives transregional comparison a foothold.'
 story_routes:
 - war-disaster-witness
 technique_tags:
@@ -110,14 +106,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1858, for comparison with related works across periods.
+purpose_en: Adds Pudhu Mandapa of Tirumal Nayak (r. 1623–59), Minakshi Sundareshvara Temple, Madurai (Captain Linnaeus Tripe,
+  1858) to the transregional sequence as a documentary photograph sample for comparison across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1858，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Captain Linnaeus Tripe的Pudhu Mandapa of Tirumal Nayak (r. 1623–59), Minakshi Sundareshvara Temple, Madurai（1858）为跨地域序列补上一件纪实照片，可与同代及后世的同类作品对看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Pudhu Mandapa of Tirumal Nayak (r. 1623–59), Minakshi Sundareshvara Te](https://photo19c.chenhua.net/photos/1850s/cle-ebf0564f-07cf2709.jpg)

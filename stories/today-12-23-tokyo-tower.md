@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Tokyo_Tower_M4854.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Shiba-koen,_aerial_view_on_Tokyo_Tower_at_dusk_(Unsplash).jpg
 chapters:
 - title: 缘起
   text: 1961年，发射天线被添加到塔铁塔上用于广播和电视广播，现在依然为包括日本广播协会、TBS电视台和富士电视台等日本媒体播放信号。 东京铁塔由建筑师内藤多仲与日建设计株式会社共同设计。高332.6米，较艾菲尔铁塔的324米高出8.6米，较东京天空树矮301.4米，比广州塔矮267.4米，是世界第三高的自立式铁塔，重4,000吨，与重7,300吨的埃菲尔铁塔相比重量大幅减轻，开工于1957年6月29日，1958年10月14日竣工，12月7日正式公开，12月23日举行竣工仪式，开始了正式营业。三分之一用于建塔的钢铁，来自朝鲜战争时美军的坦克废铁。
@@ -42,9 +44,10 @@ chapters:
     caption: 东京铁塔 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 80
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 东京铁塔（日语：东京タワー／とうきょうタワー，罗马化：Tōkyō tawā，中文亦译为东京塔），正式名称为日本电波塔（日本电波塔／にっぽんでんぱとう，Nippon denpatō），是位于日本东京芝公园的一座电波塔。建于1958年。高332.9米（1,092 英尺），是日本第二高的结构物，仅次于东京晴空塔。该塔结构以巴黎埃菲尔铁塔为范本而建造，漆成白色和国际橙色，以符合航空安全法规。 东京铁塔自完工以来即成为东京著名地标与观光景点，并经常出现在和东京有关的大量流行作品及文化等，其设施的主要收入来源是旅游业和天线租赁。共有超过1.5亿人参观了这座塔。FootTown是一座位于塔楼正下方的四层建筑，并设有博物馆、餐厅和商店设施，旅客可从此处搭乘电梯参观两个观景台。两层的大展示场（以前称为主观景台）高150米（490 英尺），而较小的顶层展示场（以前称为“特别观景台”）则高达249.6米（819 英尺）。东京铁塔每五年重新粉刷一次，需要一年的时间才能完成。

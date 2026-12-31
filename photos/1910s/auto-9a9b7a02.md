@@ -84,17 +84,13 @@ note: '一张约 1912 年的照片：马丘比丘全景，约半数城址入画�
   来源为维基共享资源，公有领域。看这张照片先按著录的顺序找三样东西：梯田、广场、神庙——照片的阅读方式就是报告的阅读方式，图像在这里承担的是空间说明，而非审美展示；对照 1911 年的照片，你能直观看到清理工作改变了多少。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于中南美图像序列的纪实照片文献《Machupicchu hb10》，作者或署名为作者不详（源站未著录），年代著录为1912。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph circa 1912: Panoramic view of Machu Picchu, with about half of the city included. Records related
-  to Hiram Bingham III''s 1912 Peruvian Expedition (funded by Yale University and the National Geographic Society), published
-  in the expedition report Work Accomplished by the Peruvian Expedition of 1912, available in the public domain via Wikimedia
-  Commons.
-
-  The source station description gives the structure of the picture: on the left are the agricultural terraces in the west,
-  and above is the sacred square, with the main temple and the three-window temple on it. After the discovery in'
-why_here_zh: 《Machupicchu hb10》（作者不详（源站未著录），1912）为中南美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Machupicchu hb10 (作者不详（源站未著录）, 1912) adds a 纪实照片 sample to the 中南美 sequence for comparison across periods, media
-  and visual conventions.
+description_zh: Machupicchu hb10（佚名，1912）为中南美的纪实照片作品，题材属街巷，与同序列的人间主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: The Central and South America work Machupicchu hb10 (an unknown maker, 1912) is made in documentary photograph.
+  Note the arrangement of the subject, the setting behind it, and the grain and marks particular to the documentary photograph.
+why_here_zh: Machupicchu hb10归入中南美序列，着眼点在纪实照片与街巷两个面向：1912的这件作品可与同序列跨时段条目对照，也让中南美摄影的脉络多一个坐标。与跨地域的条目并置时，年代与媒介造成的差异更清楚。
+why_here_en: an unknown maker's Machupicchu hb10 (1912) appears in the Central and South America sequence for the texture
+  of its documentary photograph and its handling of the streets theme; placed with works from other periods, lines of continuity
+  and break become clearer.
 story_routes:
 - faith
 technique_tags:
@@ -116,14 +112,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 中南美 sequence, dated 1912, for comparison with related works across periods.
+purpose_en: Within the Central and South America sequence, Machupicchu hb10 (an unknown maker, 1912) provides a documentary
+  photograph point of comparison on the streets theme.
 collection_tier: core
-purpose_zh: 为中南美图像序列补充一件纪实照片样本，年代著录为1912，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 中南美序列的一件纪实照片样本：Machupicchu hb10，1912，可与同地区及跨时段的街巷题材作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Machupicchu hb10](https://photo20c.chenhua.net/photos/1910s/auto-9a9b7a02-f0bbb810.jpg)

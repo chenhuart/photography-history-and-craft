@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Aviacionavion.png
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:MIG-31Datalink.jpg
 chapters:
 - title: 缘起
   text: MiG-25的雷达发射功率十分的大，致有较佳的噪声防制能力，以弥补苏联在滤波器与讯号处理等电子系统上落后的缺点。由于苏联发布过飞行时不得低于若干高度，甚至曾有说法声称其雷达发射功率大到能将百来米外的野兔烤熟。然而高速的MiG-25还是多半用于侦搜管制胜于拦截用途，直到1970年代中期其后继升级版本（也就是MiG-31）开始研发。
@@ -41,9 +43,10 @@ chapters:
     caption: 米格-31战斗机 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 80
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 米高扬米格-31（俄语：Микоян МиГ-31），是目前世界上飞行速度最快的战斗机和拦截机，北约代号捕狐犬（Foxhound），是一款由前苏联米高扬设计局以米格-25为基础进一步发展而成的超音速双座全天候拦截机。直到21世纪还在接受各种升级改装。 虽然MiG-25“狐蝠”式战斗机的高空高速表现与高爬升率已经引起西方国家莫大关切，但MiG-25在许多方面却仍就为苏联军方所诟病。除了叛逃事件导致参数泄漏，这些设计缺点还包括高速拦截时在高超音速飞行的机动性不足；由于各种舵面强调在近3万米超高空的效用而设计得非常巨大（现代主流喷气式战斗机中第一款双垂尾布局、全动平尾），所以低空飞行时飞行员通过液压系统时难以操控舵面往往过量（没有飞控计算机的自动控制），以及其所使用的R-15涡轮喷射发动机油耗过大以致于超音速作战时作战半径太短等问题。另外虽然MiG-25的最大速度可达到3.2马赫，但在此速度之下其发动机有严重损坏的危险，因此MiG-25的最大飞行速度被限制于2.83马赫，且飞行员一般飞行时只被准许加速到2.5马赫以保护引擎。

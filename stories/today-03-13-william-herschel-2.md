@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:PIA06256_Mimas_full_view.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Lossy-page1-3705px-Herschel%27s_Grand_Forty_feet_Reflecting_Telescopes_RMG_F8607_(cropped).jpg
 chapters:
 - title: 缘起
   text: 他后来成为成功的音乐教师及乐团领队，除演奏管风琴、大键琴及双簧管外，他也编写过24首交响曲和多首协奏曲和一些教堂音乐。后来，他成为巴斯公众音乐会的总监，他的妹妹卡罗琳·赫歇尔亦迁居英国与他一起生活。 他在天文学上的兴趣自1773年开始浓厚，并开始自制望远镜。那时候，他主要观测月球，测量月球山峰的高度，以及编撰双星目录等。1781年3月13日，就在他观测双星时，他发现了一颗新的行星天王星。这件事使他成为名人，他亦全身投入天文学。起初他将新行星命名为“乔治之星”(Georgium
@@ -39,9 +41,10 @@ chapters:
     caption: 威廉·赫歇尔 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 77
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 弗里德里希·威廉·赫歇尔爵士，FRS，KH（德语：Friedrich Wilhelm Herschel，英语：Frederick William Herschel，1738年11月15日—1822年8月25日），出生于德国汉诺威，英国天文学家及音乐家，曾作出多项天文发现，包括天王星等。被誉为“恒星天文学之父”。 威廉·赫歇尔生于属于神圣罗马帝国中汉诺威选侯国的汉诺威，赫歇尔家中共有十兄弟姐妹，但其中四个早夭。当时，汉诺威王朝与英国组成共主邦联。1757年，威廉·赫歇尔参加的乐团被派到英国。威廉·赫歇尔很快便学懂英语，并在19岁那年将原来的德名文字Friedrich Wilhelm Herschel英语化为Frederick William Herschel。

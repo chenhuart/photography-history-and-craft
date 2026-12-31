@@ -82,17 +82,13 @@ note: '一张约 1911 至 1912 年的纪实照片：阿蒙森南极探险队在�
   来源为美国国会图书馆 Prints & Photographs 部门，公有领域。看这张照片先找地平线与人物在雪原上的比例：极地摄影的构图往往把人放得极小——这不是技法选择，而是环境本身给出的尺度真相；注意犬队与拖橇的连接方式，那是极地行走的全部技术。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于极地图像序列的纪实照片文献《Amundsen's expedition at the South Pole》，作者或署名为作者不详（源站未著录），年代著录为1912。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo from about 1911 to 1912: Amundsen''s Antarctic expedition scene in Antarctica, recorded
-  from the station as the "Antarctic summit" image. Recorded as unattributed, Library of Congress, Prints and Photographs
-  Division (cph.3b17882), public domain.
-
-  The Amundsen expedition left home in 1910 and arrived at the South Pole in 1911. It is the record holder for the first time
-  humans reached the South Pole. Its images were preserved by the team members and subsequent expedition channels, and some
-  of them have been collected by the Library of Congress. This batch of photos records the'
-why_here_zh: 《Amundsen's expedition at the South Pole》（作者不详（源站未著录），1912）为极地序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Amundsen's expedition at the South Pole (作者不详（源站未著录）, 1912) adds a 纪实照片 sample to the 极地 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: 极地的人间主题下收有街巷题材的纪实照片作品Amundsen's expedition at the South Pole（佚名，1912）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: Amundsen's expedition at the South Pole (an unknown maker, 1912) comes from the polar regions and is made
+  in documentary photograph. It belongs to the streets theme under the human world; read with other entries for differences
+  in composition, light and material.
+why_here_zh: Amundsen's expedition at the South Pole归入极地序列，着眼点在纪实照片与街巷两个面向：1912的这件作品可与同序列跨时段条目对照，也让极地摄影的脉络多一个坐标。
+why_here_en: 'Adding Amundsen''s expedition at the South Pole (an unknown maker, 1912) to the polar sequence has to do with
+  documentary photograph and streets: it gives this thread one more comparable work and gives transregional comparison a foothold.'
 story_routes:
 - myth-epic-fable
 technique_tags:
@@ -114,14 +110,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 极地 sequence, dated 1912, for comparison with related works across periods.
+purpose_en: Adds a documentary photograph work to the polar sequence — Amundsen's expedition at the South Pole (an unknown
+  maker, 1912) — for comparison with related entries.
 collection_tier: core
-purpose_zh: 为极地图像序列补充一件纪实照片样本，年代著录为1912，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 在极地街巷线索里加入Amundsen's expedition at the South Pole（佚名，1912），作为纪实照片的一例与同序列作品互证。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Amundsen's expedition at the South Pol](https://photo20c.chenhua.net/photos/1910s/auto-8be8ff70-5e1e7ded.jpg)

@@ -74,17 +74,14 @@ note: '一张约 1870 年的照片：「Pottergate, Lincoln, England」——英
   看这张照片先读街的空间：两侧建筑的高度与路面走向——城市街景的看点是「窄街的透视」；再看行人与马车，那是判断画面年代与活力的直接证据；留意招牌字迹，若可辨就是地点的注脚。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Pottergate, Lincoln, England》，作者或署名为James Valentine，年代著录为c. 1870。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph circa 1870: "Pottergate, Lincoln, England" - Pottergate Street, Lincoln, England. Recorded signed
-  as James Valentine (British, 1815–1880), from Cleveland Museum of Art, collection number 2022.358, open CC0 1.0. The source
-  station is recorded in a simplified form, and the pictures are described in accordance with the title and the conventions
-  of this batch of photos.
-
-  James Valentine was a pioneer of early professional photography in Scotland. He ran a number of studios in Edinburgh in
-  the 1850s and marketed his images of urban landscapes and architecture. Most of his studio photos'
-why_here_zh: 《Pottergate, Lincoln, England》（James Valentine，c. 1870）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Pottergate, Lincoln, England (James Valentine, c. 1870) adds a 纪实照片 sample to the 欧洲 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: 作为欧洲的一件纪实照片，Pottergate, Lincoln, England（James Valentine，c. 1870）把街巷题材放在人间主题里呈现。看画面时可先找到视线落点，再看纪实照片的材质怎样改变观看的节奏。
+description_en: James Valentine's Pottergate, Lincoln, England (c. 1870) renders the streets theme in documentary photograph,
+  within the human world line of Europe. Note how the view is framed, what is kept and what is left out, and the marks the
+  material leaves.
+why_here_zh: Pottergate, Lincoln, England归入欧洲序列，着眼点在纪实照片与街巷两个面向：c. 1870的这件作品可与同序列跨时段条目对照，也让欧洲摄影的脉络多一个坐标。
+why_here_en: The Europe sequence keeps Pottergate, Lincoln, England (James Valentine, c. 1870) for its documentary photograph
+  handling of the streets theme; set beside neighbouring periods in the same sequence, both change and continuity come into
+  view.
 story_routes:
 - sky-sea-mountain-sublime
 technique_tags:
@@ -106,14 +103,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated c. 1870, for comparison with related works across periods.
+purpose_en: 'A documentary photograph entry for the Europe sequence: Pottergate, Lincoln, England (James Valentine, c. 1870),
+  set beside works of the same region and period.'
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为c. 1870，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 欧洲序列又多了一件纪实照片：Pottergate, Lincoln, England（James Valentine，c. 1870），可与街巷题材的其他作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Pottergate, Lincoln, England](https://photo19c.chenhua.net/photos/1870s/cle-9415d0fc-5a9e8212.jpg)

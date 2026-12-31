@@ -74,17 +74,14 @@ note: '一张约 1850 年代的照片：题名「音乐教师及其妻」（The 
   看这张合影先找两人的距离与手的位置：亲密是 19 世纪镜头里的稀缺表达——身体语言越克制，越说明那个年代对「自然」的定义与今天不同。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《The Music Teacher and His Wife》，作者或署名为作者不详（源站未著录），年代著录为c. 1850s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo from about the 1850s: titled "The Music Teacher and His Wife", the subject of the picture is a couple.
-  No author is recorded, now in the collection of the Cleveland Museum of Art, No. 2002.37, open to CC0; the source site is
-  not attached. There is also a single photo with the same title in the collection (No. 2002.37.a), which is suspected to
-  be a group of negatives from the same shooting occasion.
-
-  Occupational title plus family combination was the standard notation for "respectable citizens" in 19th-century archives:
-  music teachers were the cultural configuration of middle-class famil'
-why_here_zh: 《The Music Teacher and His Wife》（作者不详（源站未著录），c. 1850s）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The Music Teacher and His Wife (作者不详（源站未著录）, c. 1850s) adds a 纪实照片 sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: 佚名的The Music Teacher and His Wife（c. 1850s）以纪实照片呈现街巷题材，属于跨地域的人间一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: The Music Teacher and His Wife (an unknown maker, c. 1850s) is a documentary photograph work from a transregional
+  context on the streets theme, set with the human world works of the sequence. Begin with the overall layout, then move to
+  local detail and surface.
+why_here_zh: The Music Teacher and His Wife（佚名，c. 1850s）被收进跨地域序列，看重的是它的纪实照片质地与街巷题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: 'Two things secure The Music Teacher and His Wife (an unknown maker, c. 1850s) its place in the transregional
+  sequence: its documentary photograph medium and its comparability on the streets theme; set with works from elsewhere, photography
+  traditions can be seen in flux.'
 story_routes:
 - city-architecture
 technique_tags:
@@ -106,14 +103,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated c. 1850s, for comparison with related works across periods.
+purpose_en: In the transregional sequence, The Music Teacher and His Wife (an unknown maker, c. 1850s) serves as a documentary
+  photograph example of streets imagery.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为c. 1850s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以The Music Teacher and His Wife为跨地域序列的纪实照片注脚：佚名，c. 1850s，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![The Music Teacher and His Wife](https://photo19c.chenhua.net/photos/1850s/cle-7da080e0-3c3af185.jpg)

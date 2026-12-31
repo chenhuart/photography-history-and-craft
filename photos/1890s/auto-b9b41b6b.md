@@ -81,17 +81,14 @@ note: '一张 1898 年的纪实照片：「Actresses travelling on the Klondike 
   看这张照片先找行装：行李、衣物与随身包裹如何交代这趟路程的量级，再看人物的姿态与方向——一张照片里，一条著名的路正在被走过去。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Actresses travelling on the Klondike Gold Rush》，作者或署名为F. La Roche，年代著录为1898。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1898 documentary photo of "Actresses traveling on the Klondike Gold Rush." Record signed F. La Roche,
-  published circa 1898, available via Wikimedia Commons, in the public domain. The source record shows that the title of the
-  picture is "Actresses en route to the Klondike" and that it was published in the book "En Route to the Klondike" published
-  in 1898. The publisher was the Conkey Company of Chicago. The photo was taken from the illustrations in the book.
-
-  After gold was discovered in the Klondike in 1896, tens of thousands of gold prospectors flocked to the Northwest Passage;
-  the road was'
-why_here_zh: 《Actresses travelling on the Klondike Gold Rush》（F. La Roche，1898）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Actresses travelling on the Klondike Gold Rush (F. La Roche, 1898) adds a 纪实照片 sample to the 跨地域 sequence for
-  comparison across periods, media and visual conventions.
+description_zh: 跨地域的人间主题下收有街巷题材的纪实照片作品Actresses travelling on the Klondike Gold Rush（F. La Roche，1898）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: Actresses travelling on the Klondike Gold Rush (F. La Roche, 1898) is a documentary photograph work from a
+  transregional context on the streets theme, set with the human world works of the sequence. Begin with the overall layout,
+  then move to local detail and surface.
+why_here_zh: 给跨地域序列添上Actresses travelling on the Klondike Gold Rush（F. La Roche，1898），理由与纪实照片和街巷有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: F. La Roche's Actresses travelling on the Klondike Gold Rush (1898) appears in the transregional sequence for
+  the texture of its documentary photograph and its handling of the streets theme; placed with works from other periods, lines
+  of continuity and break become clearer.
 story_routes:
 - africa-latinamerica-oceania
 technique_tags:
@@ -113,14 +110,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1898, for comparison with related works across periods.
+purpose_en: Actresses travelling on the Klondike Gold Rush (F. La Roche, 1898) takes a documentary photograph spot in the
+  transregional sequence, linking works of the same region across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1898，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 跨地域序列又多了一件纪实照片：Actresses travelling on the Klondike Gold Rush（F. La Roche，1898），可与街巷题材的其他作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Actresses travelling on the Klondike G](https://photo19c.chenhua.net/photos/1890s/auto-b9b41b6b-a07d195b.jpg)

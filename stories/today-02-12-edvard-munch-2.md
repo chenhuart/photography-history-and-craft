@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Aase_and_Harald_N%C3%B8rregaard.jpeg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Edvard_Munch,_Selvportrett._Mellom_klokken_og_sengen.JPG
 chapters:
 - title: 缘起
   text: 旅行带来了新的影响和出路。在巴黎，他从保罗·高更、文森特·梵高和亨利·德·图卢兹-罗特列克那里学到了很多东西，尤其是他们对色彩的运用。在柏林，他结识了瑞典剧作家奥古斯特·斯特林堡（August Strindberg），创作了他的主要代表作《生命的楣》（英语：The
@@ -44,9 +46,10 @@ chapters:
     caption: 爱德华·蒙克 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 83
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 爱德华·蒙克（Edvard Munch，挪威语发音：[ˈɛ̀dvɑɖ ˈmʊŋk] ；1863年12月12日—1944年1月23日），挪威画家。其最著名作品《呐喊》为当代艺术标志性图像之一。 他的童年被疾病、丧亲之痛以及对遗传家族精神疾病的恐惧所笼罩。在克里斯蒂亚尼亚（今奥斯陆）皇家艺术与设计学院学习期间，蒙克在虚无主义者汉斯·耶格尔（Hans Jæger）的影响下开始过放荡不羁的生活，耶格尔敦促他描绘自己的情感和心理状态。由此产生了他独特的风格。

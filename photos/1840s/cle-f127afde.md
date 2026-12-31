@@ -75,17 +75,14 @@ note: '一张 1845 年的照片：源站题名「Newhaven Fishwives, Jeanie Wils
   看这张照片先看两位渔妇的衣着与背景：粗布外衣、海风里的日常——与爱丁堡沙龙肖像并排看，同一位摄影师的镜头同时装着两种苏格兰，这正是一批好照片的宽度。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Newhaven Fishwives, Jeanie Wilson and Annie Linton》，作者或署名为David Octavius Hill，年代著录为1845。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo from 1845: The source site is titled "Newhaven Fishwives, Jeanie Wilson and Annie Linton" - two fisherwomen
-  in New Haven, Jeanie Wilson and Annie Linton. Recorded as David Octavius ​​Hill (British, 1802–1870), now in the collection
-  of the Cleveland Museum of Art (no. 1987.18), open to CC0.
-
-  Newhaven is a fishing port in Fife, Scotland. Hill and Baggett not only photographed priests, but also fishermen, boatmen,
-  and street people. This portrait of the two fisherwomen is one of the representative images of "working women" in 19th-century
-  documentary photography: their names are recorded,'
-why_here_zh: 《Newhaven Fishwives, Jeanie Wilson and Annie Linton》（David Octavius Hill，1845）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Newhaven Fishwives, Jeanie Wilson and Annie Linton (David Octavius Hill, 1845) adds a 纪实照片 sample to the 跨地域
-  sequence for comparison across periods, media and visual conventions.
+description_zh: Newhaven Fishwives, Jeanie Wilson and Annie Linton（David Octavius Hill，1845）是一件跨地域纪实照片作品，题材为街巷。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: Newhaven Fishwives, Jeanie Wilson and Annie Linton (David Octavius Hill, 1845) is a documentary photograph
+  work from a transregional context on the streets theme, set with the human world works of the sequence. Begin with the overall
+  layout, then move to local detail and surface.
+why_here_zh: Newhaven Fishwives, Jeanie Wilson and Annie Linton（David Octavius Hill，1845）进入跨地域序列，补的是纪实照片与街巷题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: 'Newhaven Fishwives, Jeanie Wilson and Annie Linton (David Octavius Hill, 1845) joins the transregional sequence
+  because it pairs documentary photograph with the streets theme: it can be read against entries from other periods and other
+  regions alike.'
 story_routes:
 - garden-still-life-seasons
 technique_tags:
@@ -107,14 +104,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1845, for comparison with related works across periods.
+purpose_en: Newhaven Fishwives, Jeanie Wilson and Annie Linton (David Octavius Hill, 1845) enters the transregional sequence
+  as a documentary photograph specimen for comparison across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1845，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Newhaven Fishwives, Jeanie Wilson and Annie Linton（David Octavius Hill，1845）在跨地域序列中占一个纪实照片的位置，便于比较同题材作品的构图与材料。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Newhaven Fishwives, Jeanie Wilson and Annie Linton](https://photo19c.chenhua.net/photos/1840s/cle-f127afde-47e8d167.jpg)

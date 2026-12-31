@@ -69,17 +69,13 @@ note: '一张 2024 年 1 月 22 日下午拍摄的照片：带尘垢与划痕的
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: f0a86a0d33e5472d903ed71c9e9927102d3028bb481d5ef928655cf8b7c5e0a1
-description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《待扫描的幻灯片》，作者或署名为PixelBrûlé，年代著录为2024-01-22 14:11:22。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo taken on the afternoon of January 22, 2024: a slide with dirt and scratches, photographed by Pixel
-  Brûlé, licensed under CC BY-SA 4.0; the title of the source site is "Unclean Slide".
-
-  The reading of the original note is "Scanning is the gateway to digitization": Scanning is the gateway to digitizing film
-  information. Dust spots and scratches are invisible after magnification, and cleaning and repair begin here. Before scanning,
-  distinguish the format and type (135/120/instant imaging) to determine the scanning accuracy and process - the larger the
-  format and the finer the particles, th'
-why_here_zh: 《待扫描的幻灯片》（PixelBrûlé，2024-01-22 14:11:22）为欧洲序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Diapositive impuretées.jpg (PixelBrûlé, 2024-01-22 14:11:22) adds a 彩色照片 sample to the 欧洲 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Diapositive impuretées.jpg（PixelBrûlé，2024-01-22 14:11:22）收在技艺主题之下，欧洲，彩色照片，技艺题材。它可与同地区及跨年代的技艺题材作品对照，看同一种题材怎样被不同的彩色照片处理。
+description_en: 'Diapositive impuretées.jpg (PixelBrûlé, 2024-01-22 14:11:22) is executed in colour photograph and belongs
+  to the 技艺 theme of Europe. There is much to compare: the placing of the subject, the handling of empty space and the texture
+  of the material.'
+why_here_zh: 在欧洲序列中，Diapositive impuretées.jpg（PixelBrûlé，2024-01-22 14:11:22）被当作彩色照片与技艺题材的样本使用；同地区与跨地域条目都可与它对照，摄影传统在不同年代的变化由此显形。
+why_here_en: 'Diapositive impuretées.jpg (PixelBrûlé, 2024-01-22 14:11:22) joins the Europe sequence because it pairs colour
+  photograph with the 技艺 theme: it can be read against entries from other periods and other regions alike.'
 story_routes:
 - death-afterlife-dream
 technique_tags:
@@ -101,7 +97,8 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated 2024-01-22 14:11:22, for comparison with related works across periods.
+purpose_en: 'A colour photograph entry for the Europe sequence: Diapositive impuretées.jpg (PixelBrûlé, 2024-01-22 14:11:22),
+  set beside works of the same region and period.'
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -112,10 +109,12 @@ image_bytes: 434882
 image_original_sha256: 84ee70c85a7823db082e8a4707275a6bfeb9b8b3e54fa0d0484c33ee323c3a30
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件彩色照片样本，年代著录为2024-01-22 14:11:22，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进欧洲序列的彩色照片：Diapositive impuretées.jpg（PixelBrûlé，2024-01-22 14:11:22），与同一脉络的其他条目互相参照。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

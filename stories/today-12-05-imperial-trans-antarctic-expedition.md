@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:19160602_Sir_E._Shackleton_Safe_-_The_Times_(London).jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Aurora_1914_Sydney_Harbour.jpg
 chapters:
 - title: 缘起
   text: “坚忍号”在到达瓦瑟尔湾之前被威德尔海的浮冰困住，在将它脱困的努力失败后，它在1915年的冬天向北漂行。最后船撞毁沉没了，只留下了28人的探险队。在浮冰继续向北移动了几个月后，探险队登上救生艇，来登上未开发的，荒无人烟的象海豹岛。沙克尔顿和其他五个人又在詹姆斯·凯尔德救生艇中航行了800英里（1,300千米）来到达
@@ -49,9 +51,10 @@ chapters:
     caption: 大英帝国横越南极远征 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 83
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 大英帝国横越南极远征（英语：Imperial Trans-Antarctic Expedition，1914–1917），也被叫做坚忍号探险，被认为是南极探险的英雄时代后期的一次主要探险。这次探险由欧内斯特·沙克尔顿指挥，目的是实现人类第一次横穿南极大陆。在阿蒙森第一次到达南极点后，横跨南极的旅行就如沙克尔顿所说，是“最后一次伟大的南极探险”。 这次探险没有完成它的使命，但被认作是坚忍号的史诗。 沙克尔顿曾经在斯科特船长1901-1904年的南极探险航行中任职，也曾领导过1907-1909年的英国探险航行。在这次新的航行中，沙克尔顿本打算航行到威德尔海在瓦瑟尔湾登陆，再横穿南极大陆通过南极点到达罗斯海。另一组人，叫做罗斯海支队，会同时航行到大陆的另一边，在麦克默多海峡扎营，从这里放一些补给物资从罗斯冰架到比尔德莫尔冰川脚下。这些物资对探险队的生存至关重要，因为探险队不能带够足够的补给物资来满足整个探险过程。这次探险需要两艘船：沙克尔顿指挥下的“坚忍号”和船长埃涅阿斯·麦金托什指挥下的“SY奥罗拉”，来运送罗斯海团队的人员。

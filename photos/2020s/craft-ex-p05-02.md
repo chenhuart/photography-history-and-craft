@@ -71,17 +71,16 @@ note: '一张 2024 年 10 月 14 日傍晚拍摄的照片：杜尔门旧弹药�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 134a17cee80c34250a052726b30ac16cf86dd73f5e40e0d5d20811a2f75db4e3
-description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《旧弹药库的光绘》，作者或署名为Dietmar Rabich，年代著录为Taken on 14 October 2024, 19:02。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo taken on the evening of October 14, 2024: light painting operation at the old ammunition depot in
-  Dülmen, photographed by Dietmar Rabich, licensed under CC BY-SA 4.0; the title of the source site is "Dülmen, Kirchspiel,
-  special ammunition depot Dülmen-Visbeck, light painting 2024".
-
-  The reading of the original note is "the light source is the brush": long exposure is the canvas - light painting is an
-  experimental form of long exposure of night scenes. The light source is the brush, and the long exposure is the canvas;
-  the light painting of the old ammunition depot superimposes the build'
-why_here_zh: 《旧弹药库的光绘》（Dietmar Rabich，Taken on 14 October 2024, 19:02）为欧洲序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Dülmen, Kirchspiel, Sondermunitionslager Dülmen-Visbeck, Light paintin (Dietmar Rabich, Taken on 14 October 2024,
-  19:02) adds a 彩色照片 sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+description_zh: 作为欧洲的一件彩色照片，Dülmen, Kirchspiel, Sondermunitionslager Dülmen-Visbeck, Light painting -- 2024 -- 5913.jpg（Dietmar
+  Rabich，Taken on 14 October 2024, 19:02）把技艺题材放在技艺主题里呈现。看画面时可先找到视线落点，再看彩色照片的材质怎样改变观看的节奏。
+description_en: 'Dülmen, Kirchspiel, Sondermunitionslager Dülmen-Visbeck, Light painting -- 2024 -- 5913.jpg (Dietmar Rabich,
+  Taken on 14 October 2024, 19:02) sits under craft: Europe, colour photograph, 技艺 theme. It can be set against works on the
+  技艺 theme from other periods to see how a different colour photograph treats the same subject.'
+why_here_zh: 在欧洲序列中，Dülmen, Kirchspiel, Sondermunitionslager Dülmen-Visbeck, Light painting -- 2024 -- 5913.jpg（Dietmar Rabich，Taken
+  on 14 October 2024, 19:02）被当作彩色照片与技艺题材的样本使用；同地区与跨地域条目都可与它对照，摄影传统在不同年代的变化由此显形。
+why_here_en: In the Europe sequence, Dülmen, Kirchspiel, Sondermunitionslager Dülmen-Visbeck, Light painting -- 2024 -- 5913.jpg
+  (Dietmar Rabich, Taken on 14 October 2024, 19:02) serves as an example of colour photograph and 技艺 imagery; set against
+  works from the same region and elsewhere, it shows how photography conventions carried on and changed over time.
 story_routes:
 - light
 technique_tags:
@@ -103,8 +102,8 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated Taken on 14 October 2024, 19:02, for comparison with related works
-  across periods.
+purpose_en: Adds a colour photograph work to the Europe sequence — Dülmen, Kirchspiel, Sondermunitionslager Dülmen-Visbeck,
+  Light painting -- 2024 -- 5913.jpg (Dietmar Rabich, Taken on 14 October 2024, 19:02) — for comparison with related entries.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -115,10 +114,13 @@ image_bytes: 230179
 image_original_sha256: 79f84d49b3c1a63d8dfcab79cf8eefc382126097dbba9519012bc2045a751486
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件彩色照片样本，年代著录为Taken on 14 October 2024, 19:02，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 作为欧洲的彩色照片例证，Dülmen, Kirchspiel, Sondermunitionslager Dülmen-Visbeck, Light painting -- 2024 -- 5913.jpg（Taken
+  on 14 October 2024, 19:02）可与本序列技艺主题下的作品并读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

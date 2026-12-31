@@ -88,17 +88,14 @@ note: '一张约 1850–1900 年间的蛋白印相照片，源站荷兰文题名
   看这张照片先找水面与建筑的边界：河面把泰姬陵切开又缝合，倒影让陵墓显得比实际更宽——一张好照片的角度选择，往往比拍摄技术更决定它后来的命运；从河里看泰姬陵，是它成为「世界景观」的第一步。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Gezicht op de Taj Mahal in Agra, gezien vanaf de Yamuna Agra-Taj-Mahal seen from》，作者或署名为Rijksmuseum，年代著录为1850。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An albumen print from around 1850–1900 with the Dutch title "Gezicht op de Taj Mahal in Agra, gezien vanaf
-  de Yamuna" - the Taj Mahal viewed from the direction of the Yamuna River. The author is unknown, the shooting location is
-  not recorded, the collection of the Rijksmuseum of the Netherlands (No. RP-F-F02431), open through Wikimedia Commons, CC0;
-  the carrier is an albumen print, mounted on paper and cardboard.
-
-  Looking at the Taj Mahal from the river is one of the classic angles: the white marble spreads out on the other side of
-  the river, and the reflection and the skyline form a "frame mad'
-why_here_zh: 《Gezicht op de Taj Mahal in Agra, gezien vanaf de Y》（Rijksmuseum，1850）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Gezicht op de Taj Mahal in Agra, gezien vanaf de Yamuna Agra-Taj-Mahal (Rijksmuseum, 1850) adds a 纪实照片 sample
-  to the 南亚 sequence for comparison across periods, media and visual conventions.
+description_zh: Gezicht op de Taj Mahal in Agra, gezien vanaf de Yamuna Agra-Taj-Mahal seen from river Gumna（Rijksmuseum，1850）以纪实照片完成，属于南亚的风景题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: Gezicht op de Taj Mahal in Agra, gezien vanaf de Yamuna Agra-Taj-Mahal seen from river Gumna (Rijksmuseum,
+  1850) is a work from South Asia in documentary photograph on the landscape theme. Composition, light and the handling of
+  the material all reward a close look; catalogue details follow the source page.
+why_here_zh: Gezicht op de Taj Mahal in Agra, gezien vanaf de Yamuna Agra-Taj-Mahal seen from river Gumna归入南亚序列，着眼点在纪实照片与风景两个面向：1850的这件作品可与同序列跨时段条目对照，也让南亚摄影的脉络多一个坐标。
+why_here_en: Placed in the South Asia sequence, Gezicht op de Taj Mahal in Agra, gezien vanaf de Yamuna Agra-Taj-Mahal seen
+  from river Gumna (Rijksmuseum, 1850) adds a documentary photograph sample and a reference point for the landscape theme;
+  read with works from the same region and beyond, the thread becomes fuller.
 story_routes:
 - garden-still-life-seasons
 technique_tags:
@@ -120,14 +117,17 @@ related:
 - aic-darjeeling-india-1860
 - cma-bullock-cart-delhi-1863
 - cma-shimla-and-the-taj-mahal-1860
-purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated 1850, for comparison with related works across periods.
+purpose_en: Brings Gezicht op de Taj Mahal in Agra, gezien vanaf de Yamuna Agra-Taj-Mahal seen from river Gumna (Rijksmuseum,
+  1850) into the South Asia sequence as a documentary photograph reference point for the landscape theme.
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为1850，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Gezicht op de Taj Mahal in Agra, gezien vanaf de Yamuna Agra-Taj-Mahal seen from river Gumna（1850）放在南亚天地主题下，作为纪实照片样本与同序列作品互参。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Gezicht op de Taj Mahal in Agra, gezie](https://photo19c.chenhua.net/photos/1850s/auto-bc962c78-64cb587e.jpg)

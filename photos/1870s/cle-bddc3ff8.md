@@ -80,16 +80,14 @@ note: '一张约 1875 年的摄影影像，题名《Jewish Woman in Algeria》�
   看这张照片先看服饰细节——头巾、衣料与饰件往往提示身份与社区；再想拍照者与拍摄对象之间隔着怎样的权力关系，这是那个年代人类学影像绕不开的一层。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于西亚·北非图像序列的纪实照片文献《Jewish Woman in Algeria》，作者或署名为Jean Geiser，年代著录为c. 1875。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photographic image from about 1875 titled "Jewish Woman in Algeria" by the Swiss photographer Jean Geiser
-  (1848–1923, long active in Algeria); sourced from the Cleveland Museum of Art (Collection No. 2024.7), open to CC0 1.0.
-
-  The source website does not provide a description of the scene. The confirmable information comes from the title and author''s
-  background: In the second half of the 19th century, France gradually colonized Algeria starting in 1830. Photographers such
-  as Geisel stayed there to shoot local people, street scenes and life scenes. They were one of the pioneers of image record'
-why_here_zh: 《Jewish Woman in Algeria》（Jean Geiser，c. 1875）为西亚·北非序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Jewish Woman in Algeria (Jean Geiser, c. 1875) adds a 纪实照片 sample to the 西亚·北非 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: 西亚·北非的面孔题材作品Jewish Woman in Algeria（Jean Geiser，c. 1875）以纪实照片完成。读这张图时不妨留意主体的安排、背景的衬托，以及纪实照片特有的质感与痕迹。
+description_en: Jewish Woman in Algeria (Jean Geiser, c. 1875) is a documentary photograph work from West Asia and North Africa
+  on the faces theme, set with the human world works of the sequence. Begin with the overall layout, then move to local detail
+  and surface.
+why_here_zh: 给西亚·北非序列添上Jewish Woman in Algeria（Jean Geiser，c. 1875），理由与纪实照片和面孔有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: Placed in the West Asia and North Africa sequence, Jewish Woman in Algeria (Jean Geiser, c. 1875) adds a documentary
+  photograph sample and a reference point for the faces theme; read with works from the same region and beyond, the thread
+  becomes fuller.
 story_routes:
 - faces
 technique_tags:
@@ -111,14 +109,17 @@ related:
 - aic-ibsamboul-colosse-medial-enfoui-du-speos-d-1849
 - aic-karnak-propylone-du-temple-de-khons-thebes-1849
 - aic-le-sphynx-vu-de-face-egypte-moyenne-plate-1849
-purpose_en: Adds a 纪实照片 sample to the 西亚·北非 sequence, dated c. 1875, for comparison with related works across periods.
+purpose_en: Jewish Woman in Algeria (Jean Geiser, c. 1875) is added to the West Asia and North Africa sequence for its documentary
+  photograph treatment of the faces theme.
 collection_tier: core
-purpose_zh: 为西亚·北非图像序列补充一件纪实照片样本，年代著录为c. 1875，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Jewish Woman in Algeria——西亚·北非序列中的纪实照片条目（c. 1875），供与同地区及跨区域的面孔题材作品对读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Jewish Woman in Algeria](https://photo19c.chenhua.net/photos/1870s/cle-bddc3ff8-9907b960.jpg)

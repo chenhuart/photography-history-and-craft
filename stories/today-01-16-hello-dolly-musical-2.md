@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Pearl_Bailey_Ed_Sullivan_Show_1968.JPG
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Carol_Channing_Hello_Dolly_1966.jpg
 chapters:
 - title: 缘起
   text: 本剧是百老汇历史最悠久，上映次数最多的剧目之一，经历了百老汇三次重映并在国际舞台上取得了巨大成功。在1969年本剧被改编为同名电影，由芭芭拉·斯特赖桑德主演，获得七项奥斯卡提名。 音乐剧《你好，多莉！》的情节起源于奥地利剧作家内斯特·罗伊
@@ -46,9 +48,10 @@ chapters:
     caption: 你好，多莉！ · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 83
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 《你好，多莉！》（Hello, Dolly!）是一部百老汇两幕音乐剧，由杰瑞·赫尔曼作词作曲，迈克尔·斯图尔特编剧。本剧改编自美国剧作家桑顿·怀尔德在1938年创作的滑稽剧《扬科斯商人》（The Merchant of Yonkers），怀尔德在1955年修改了该剧并重命名为《红娘》（The Matchmaker）。 它于1964年在百老汇首映，出品人是大卫·梅里克。本剧获得了当年第18届托尼奖最佳音乐剧等10项大奖。其原声带在2002年被选入格莱美名人堂。

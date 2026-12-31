@@ -69,15 +69,14 @@ note: '一张 1903 年由 Underwood & Underwood 出版的尼亚加拉瀑布立�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 53bb99e451e25396e102d78f14fc1866641f740830ed09eafc1ea09fee5a2994
-description_zh: 本页是一件收录于北美图像序列的摄影文献《尼亚加拉瀑布立体照片》，作者或署名为Underwood & Underwood，年代著录为1903。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1903 stereogram of Niagara Falls published by Underwood & Underwood: Record Source Wikimedia Commons, Public
-  Domain. The picture presents a three-dimensional view of the waterfall and canyon - Niagara was the most famous scenic spot
-  in the United States in the 19th century. The three-dimensional photo allows viewers who cannot visit in person to "see"
-  the depth of the waterfall in their own living rooms; the depth of the water mist and the layers of the cliff gain an unprecedented
-  sense of presence in the stereoscope. "Wandering" was a literal meaning in 1903. Underwood & Underwood was the l'
-why_here_zh: 《尼亚加拉瀑布立体照片》（Underwood & Underwood，1903）为北美序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Niagara Falls by Underwood and Underwood.jpg (Underwood & Underwood, 1903) adds a 摄影 sample to the 北美 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Underwood & Underwood的Niagara Falls by Underwood and Underwood.jpg（1903）以摄影呈现风景题材，属于北美的历史一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: Underwood & Underwood's Niagara Falls by Underwood and Underwood.jpg (1903) renders the landscape theme in
+  photography, within the history line of North America. Note how the view is framed, what is kept and what is left out, and
+  the marks the material leaves.
+why_here_zh: Niagara Falls by Underwood and Underwood.jpg（Underwood & Underwood，1903）被收进北美序列，看重的是它的摄影质地与风景题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: 'Niagara Falls by Underwood and Underwood.jpg (Underwood & Underwood, 1903) joins the North America sequence
+  because it pairs photography with the landscape theme: it can be read against entries from other periods and other regions
+  alike.'
 story_routes:
 - faith
 technique_tags:
@@ -99,7 +98,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 摄影 sample to the 北美 sequence, dated 1903, for comparison with related works across periods.
+purpose_en: Within the North America sequence, Niagara Falls by Underwood and Underwood.jpg (Underwood & Underwood, 1903)
+  provides a photography point of comparison on the landscape theme.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 20century
@@ -110,10 +110,12 @@ image_bytes: 362646
 image_original_sha256: 6c0a807335b0ba03e5df814baabdcd1972ce308429b4e3931c1950b445bdea14
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件摄影样本，年代著录为1903，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Niagara Falls by Underwood and Underwood.jpg（1903）放在北美历史主题下，作为摄影样本与同序列作品互参。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

@@ -71,17 +71,14 @@ note: '一张约 1882 至 1887 年间的多帧拼页相片：德文郡团驻占�
   英军团队在换防间隙集中拍摄合影，是驻地影像的常见生产方式；德文郡团此帧与格洛弗公司职员帧同页，背面拆分记录——工作室的样册一页多单，顾客按需购买——工作室的样册一页多单，顾客按需购买——工作室的样册一页多单，顾客按需购买；团队合影的价值在于完整，全连队、全职务的名单化影像，是军事档案里最可靠的一页。团队合影的价值在于完整：全连队、全职务的名单化影像，是军事档案里最可靠的一页。看这张照片先数队列的层数与人数：每一排是一个人，整张合影就是一份可核查的连队名册——合影是最民主的档案形式。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《B. c/o Devonshire Regiment, Jhansi (recto)》，作者或署名为Raja Deen Dayal，年代著录为c. 1882–87。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A multi-frame photomontage of the Devonshire Regiment in West Jhansi, circa 1882-1887. This frame is on the
-  front and is a split frame from the entire album. Record signed as Raja Deen Dayal (1844–1905), now in the collection of
-  the Cleveland Museum of Art (No. 2023.121.15.1), open to CC0.
-
-  The British army team took group photos together between defense changes, which is a common production method of station
-  images; the Devonshire regiment''s frame is on the same page as the Glover Company staff frame, with split records on the
-  back - the studio''s sample album has multiple items on one page, an'
-why_here_zh: 《B. c/o Devonshire Regiment, Jhansi (recto)》（Raja Deen Dayal，c. 1882–87）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: B. c/o Devonshire Regiment, Jhansi (recto) (Raja Deen Dayal, c. 1882–87) adds a 纪实照片 sample to the 南亚 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: B. c/o Devonshire Regiment, Jhansi (recto)（Raja Deen Dayal，c. 1882–87）为南亚的纪实照片作品，题材属战火，与同序列的世事主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: 'B. c/o Devonshire Regiment, Jhansi (recto) (Raja Deen Dayal, c. 1882–87) is executed in documentary photograph
+  and belongs to the war theme of South Asia. There is much to compare: the placing of the subject, the handling of empty
+  space and the texture of the material.'
+why_here_zh: 南亚序列用B. c/o Devonshire Regiment, Jhansi (recto)（Raja Deen Dayal，c. 1882–87）来代表纪实照片在战火题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: In the South Asia sequence, B. c/o Devonshire Regiment, Jhansi (recto) (Raja Deen Dayal, c. 1882–87) serves as
+  an example of documentary photograph and war imagery; set against works from the same region and elsewhere, it shows how
+  photography conventions carried on and changed over time.
 story_routes:
 - workshop-workshop-collector
 technique_tags:
@@ -103,14 +100,17 @@ related:
 - aic-darjeeling-india-1860
 - cma-bullock-cart-delhi-1863
 - cma-shimla-and-the-taj-mahal-1860
-purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated c. 1882–87, for comparison with related works across periods.
+purpose_en: B. c/o Devonshire Regiment, Jhansi (recto) (Raja Deen Dayal, c. 1882–87) joins the South Asia sequence as a documentary
+  photograph point of reference on the war theme.
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为c. 1882–87，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以B. c/o Devonshire Regiment, Jhansi (recto)为南亚序列的纪实照片注脚：Raja Deen Dayal，c. 1882–87，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![B. c/o Devonshire Regiment, Jhansi (recto)](https://photo19c.chenhua.net/photos/1880s/cle-a63ba617-993a8a10.jpg)

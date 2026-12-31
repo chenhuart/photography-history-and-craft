@@ -69,15 +69,13 @@ note: '一张约 1860 年南印度泰米尔纳德邦寺门（gopura）的玻璃�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 379f447cc757980d9aaf09a1140d766ca80ac7489b747cef6c4cf9eb2328c93c
-description_zh: 本页是一件收录于南亚图像序列的蛋白印相文献《泰米尔 Nadu 寺门立体照片》，作者或署名为Unknown author，年代著录为c. 1860。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A glass negative three-dimensional albumen photograph of a gopura, Tamil Nadu, South India, circa 1860: Attribution
-  unknown, Cleveland Museum of Art (No. 2019.71), CC0. The gopura is the entrance tower of a South Indian temple. It is usually
-  taller than the main temple. The tower is covered with layers of carvings. It was an inescapable subject for photographers
-  who visited South India in the 19th century. To European audiences at the time, such photos were exotic evidence of "pagan
-  architecture" and were part of the collection of knowledge in the colonial era. Two stereoscopic photos are take'
-why_here_zh: 《泰米尔 Nadu 寺门立体照片》（Unknown author，c. 1860）为南亚序列提供一件蛋白印相样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Tamil Gateway (Gopura), Tamil Nadu (Unknown author, c. 1860) adds a 蛋白印相 sample to the 南亚 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Tamil Gateway (Gopura), Tamil Nadu（佚名，c. 1860）为南亚的蛋白印相作品，题材属远方，与同序列的历史主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: an unknown maker's Tamil Gateway (Gopura), Tamil Nadu (c. 1860) renders the distance theme in albumen print,
+  within the history line of South Asia. Note how the view is framed, what is kept and what is left out, and the marks the
+  material leaves.
+why_here_zh: 在南亚序列里，Tamil Gateway (Gopura), Tamil Nadu（佚名，c. 1860）是蛋白印相与远方题材的一件样本；与同地区及跨地域的作品对读，可看出南亚摄影在年代与媒介上的延续。
+why_here_en: Tamil Gateway (Gopura), Tamil Nadu (an unknown maker, c. 1860) is in the South Asia sequence because it turns
+  the distance theme into an albumen print image; read with other entries, differences of period and medium come to the fore.
 story_routes:
 - garden-still-life-seasons
 technique_tags:
@@ -99,7 +97,8 @@ related:
 - aic-darjeeling-india-1860
 - cma-bullock-cart-delhi-1863
 - cma-shimla-and-the-taj-mahal-1860
-purpose_en: Adds a 蛋白印相 sample to the 南亚 sequence, dated c. 1860, for comparison with related works across periods.
+purpose_en: Tamil Gateway (Gopura), Tamil Nadu (an unknown maker, c. 1860) fills an albumen print place in the South Asia
+  sequence, allowing comparison of composition and materials.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 19century
@@ -110,10 +109,12 @@ image_bytes: 108094
 image_original_sha256: 1ba2976ac4fcac0d5f135757e9b8c3a85e41379da07a53d18227b4645d5feae4
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件蛋白印相样本，年代著录为c. 1860，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为南亚序列添一件蛋白印相：Tamil Gateway (Gopura), Tamil Nadu，佚名，c. 1860——可与跨年代条目对照阅读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

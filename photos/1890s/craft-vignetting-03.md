@@ -7,7 +7,7 @@ review_status: clean
 title: Dowager Empress Maria Fyodorovna.jpg
 title_zh: Maria Fyodorovna 皇太后肖像
 year: 1898
-date_label: circa 1898 date QS:P571,+1898-00-00T00:00:00Z/9,P1480,Q57279
+date_label: 约1898
 era: 19世纪
 kind: 历史影像
 theme: 历史
@@ -70,15 +70,14 @@ note: '一张俄罗斯摄政皇太后玛丽亚·费奥多罗夫娜的肖像照�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: d685637f550701fed0aa9ba494b7414a5026e915020b871a063c80331d6c9aed
-description_zh: 本页是一件收录于欧洲图像序列的摄影文献《Maria Fyodorovna 皇太后肖像》，作者或署名为A. Pasetti, St. Petersburg，年代著录为circa 1898 date QS:P571,+1898-00-00T00:0。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A portrait of the Russian Empress Dowager Maria Feodorovna, circa 1898, taken by St. Petersburg photographer
-  A. Pasetti: Record source Wikimedia Commons, Public Domain. In the picture, the empress dowager is dressed in rich clothes
-  and accessories, with a dignified manner. Palace portraits were the most formal image type in the Tsarist Russia era: clothing,
-  jewelry and gestures are all codes of identity. The portrait in the studio must "resemble" a title rather than just a person.
-  When such photos flow into the public, they are the empire''s "image project." The portrait fashion of the late 19t'
-why_here_zh: 《Maria Fyodorovna 皇太后肖像》（A. Pasetti, St. Petersburg，circa 1898 date QS:P571,+1898-00-00T00:00:00Z/9,P1480,Q57279）为欧洲序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Dowager Empress Maria Fyodorovna.jpg (A. Pasetti, St. Petersburg, circa 1898 date QS:P571,+1898-00-00T00:00:00Z/9,P1480,Q57279)
-  adds a 摄影 sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+description_zh: Dowager Empress Maria Fyodorovna.jpg（A. Pasetti, St. Petersburg，1898）出自A. Pasetti, St. Petersburg之手，欧洲，摄影。它属于面孔题材，归在历史主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: A photography work from Europe, Dowager Empress Maria Fyodorovna.jpg (A. Pasetti, St. Petersburg, 1898) presents
+  the faces theme under history. Find where the eye settles first, then see how the photography surface changes the pace of
+  looking.
+why_here_zh: Dowager Empress Maria Fyodorovna.jpg（A. Pasetti, St. Petersburg，1898）之所以在欧洲序列里，是因为它把面孔题材做成了摄影的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: A. Pasetti, St. Petersburg's Dowager Empress Maria Fyodorovna.jpg (1898) appears in the Europe sequence for the
+  texture of its photography and its handling of the faces theme; placed with works from other periods, lines of continuity
+  and break become clearer.
 story_routes:
 - death-afterlife-dream
 technique_tags:
@@ -100,8 +99,8 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 摄影 sample to the 欧洲 sequence, dated circa 1898 date QS:P571,+1898-00-00T00:00:00Z/9,P1480,Q57279, for comparison
-  with related works across periods.
+purpose_en: Adds A. Pasetti, St. Petersburg's Dowager Empress Maria Fyodorovna.jpg (1898) to the Europe sequence as a further
+  photography sample to read alongside related works.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 19century
@@ -112,10 +111,13 @@ image_bytes: 174913
 image_original_sha256: f4992e70feac9131915fe772876bf4df6ae2668a54e50ec5284177659803d20c
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件摄影样本，年代著录为circa 1898 date QS:P571,+1898-00-00T00:00:00Z/9,P1480,Q57279，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Dowager Empress Maria Fyodorovna.jpg为欧洲序列的摄影注脚：A. Pasetti, St. Petersburg，1898，可与同地区及跨地域条目并读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+date_label_en: 约1898
 ---
 
 

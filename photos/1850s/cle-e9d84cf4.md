@@ -75,16 +75,14 @@ note: '一张约 1858 至 1862 年的照片：题名「泰姬陵，旅舍背面�
   看这张照片先找人物与建筑的尺度关系：旅舍的门窗、穹顶与小人物同框——背面的泰姬陵提醒我们，奇迹也是一处有人烟的日常场所。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Taj Mahal, Back View of the Rest-House, with Figure》，作者或署名为Dr. John Murray，年代著录为c. 1858–1862。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo from about 1858 to 1862: titled "Taj Mahal, Back View of the Rest-House, with Figure", the main subject
-  of the picture is the back of the hotel in the Taj Mahal complex, with a person in the picture. Record signed as Dr. John
-  Murray (1809–1898), Scotsman, now in the collection of the Cleveland Museum of Art, no. 1999.215.2, open to CC0.
-
-  In addition to the main mausoleum, the Taj Mahal complex also has mosques, hostels (mihman khana) and other supporting facilities.
-  In the mid-19th century, it was already a place for pilgrimage and tourism. Murray''s images of this batch are of the "back'
-why_here_zh: 《Taj Mahal, Back View of the Rest-House, with Figur》（Dr. John Murray，c. 1858–1862）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Taj Mahal, Back View of the Rest-House, with Figure (Dr. John Murray, c. 1858–1862) adds a 纪实照片 sample to the
-  南亚 sequence for comparison across periods, media and visual conventions.
+description_zh: Taj Mahal, Back View of the Rest-House, with Figure（Dr. John Murray，c. 1858–1862）收在人间主题之下，南亚，纪实照片，街巷题材。它可与同地区及跨年代的街巷题材作品对照，看同一种题材怎样被不同的纪实照片处理。
+description_en: Taj Mahal, Back View of the Rest-House, with Figure (Dr. John Murray, c. 1858–1862) is a documentary photograph
+  work from South Asia on the streets theme, set with the human world works of the sequence. Begin with the overall layout,
+  then move to local detail and surface.
+why_here_zh: 南亚序列用Taj Mahal, Back View of the Rest-House, with Figure（Dr. John Murray，c. 1858–1862）来代表纪实照片在街巷题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: The South Asia sequence keeps Taj Mahal, Back View of the Rest-House, with Figure (Dr. John Murray, c. 1858–1862)
+  for its documentary photograph handling of the streets theme; set beside neighbouring periods in the same sequence, both
+  change and continuity come into view.
 story_routes:
 - renaissance-world
 technique_tags:
@@ -106,14 +104,17 @@ related:
 - aic-darjeeling-india-1860
 - cma-bullock-cart-delhi-1863
 - cma-shimla-and-the-taj-mahal-1860
-purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated c. 1858–1862, for comparison with related works across periods.
+purpose_en: Taj Mahal, Back View of the Rest-House, with Figure (Dr. John Murray, c. 1858–1862) fills a documentary photograph
+  place in the South Asia sequence, allowing comparison of composition and materials.
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为c. 1858–1862，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Taj Mahal, Back View of the Rest-House, with Figure（Dr. John Murray，c. 1858–1862）在南亚序列中占一个纪实照片的位置，便于比较同题材作品的构图与材料。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Taj Mahal, Back View of the Rest-House, with Figure](https://photo19c.chenhua.net/photos/1850s/cle-e9d84cf4-d175c397.jpg)

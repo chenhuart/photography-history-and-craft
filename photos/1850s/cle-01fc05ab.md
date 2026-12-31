@@ -74,17 +74,14 @@ note: '一张约 1856 年的照片，源站题名「Landscape with Seated Figure
   看这张照片先看坐姿与水流的关系：人是被安排进风景的，而不是风景的中心——这种「人小景大」的布局，正是 19 世纪风景摄影向绘画学习的地方——溪流与坐影相映，风景照从此有了「人在自然中」的叙事。看这种照片，看的其实是摄影师的眼光；没有标题的约束，照片才最接近「为看而拍」的本意——一张风景里的闲坐者，让「自然」有了可以对照的比例尺。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Landscape with Seated Figure on Stream Bank》，作者或署名为Frank Chauvassaignes，年代著录为c. 1856。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo from about 1856, titled "Landscape with Seated Figure on Stream Bank" - a scene of a person sitting
-  on the bank of a stream. Record signed Frank Chauvassaignes (France), now in the collection of the Cleveland Museum of Art
-  (No. 1999.51), open to CC0.
-
-  In the landscape photos of the 1850s, "people in the landscape" was a common formula: the scenery was the main subject,
-  and the characters were the scale and embellishment - the people sitting by the stream provided a reference for the picture
-  and made "nature" seem approachable. In the 1850s, French photographers were in the process of sw'
-why_here_zh: 《Landscape with Seated Figure on Stream Bank》（Frank Chauvassaignes，c. 1856）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Landscape with Seated Figure on Stream Bank (Frank Chauvassaignes, c. 1856) adds a 纪实照片 sample to the 跨地域 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Landscape with Seated Figure on Stream Bank（Frank Chauvassaignes，c. 1856）出自Frank Chauvassaignes之手，跨地域，纪实照片。它属于风景题材，归在天地主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: 'Landscape with Seated Figure on Stream Bank (Frank Chauvassaignes, c. 1856) is executed in documentary photograph
+  and belongs to the landscape theme of transregional. There is much to compare: the placing of the subject, the handling
+  of empty space and the texture of the material.'
+why_here_zh: 在跨地域序列里，Landscape with Seated Figure on Stream Bank（Frank Chauvassaignes，c. 1856）是纪实照片与风景题材的一件样本；与同地区及跨地域的作品对读，可看出跨地域摄影在年代与媒介上的延续。
+why_here_en: Frank Chauvassaignes's Landscape with Seated Figure on Stream Bank (c. 1856) appears in the transregional sequence
+  for the texture of its documentary photograph and its handling of the landscape theme; placed with works from other periods,
+  lines of continuity and break become clearer.
 story_routes:
 - body
 technique_tags:
@@ -106,14 +103,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated c. 1856, for comparison with related works across periods.
+purpose_en: Landscape with Seated Figure on Stream Bank (Frank Chauvassaignes, c. 1856) takes a documentary photograph spot
+  in the transregional sequence, linking works of the same region across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为c. 1856，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 跨地域序列的纪实照片一栏里添上Landscape with Seated Figure on Stream Bank（Frank Chauvassaignes，c. 1856），供同题材作品交错参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Landscape with Seated Figure on Stream Bank](https://photo19c.chenhua.net/photos/1850s/cle-01fc05ab-4fa69c03.jpg)

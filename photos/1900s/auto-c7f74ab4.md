@@ -77,17 +77,13 @@ note: '一张 1908 年的纪实照片：1908 年伦敦奥运会跳高比赛，�
   年伦敦奥运会是早期体育摄影的代表现场：跳高、短跑与举重都被摄影师逐一记录。1987 年的体育报副刊重刊这批照片，本身就是一段影像的再传播史。1908 年伦敦奥运会的摄影记录尚处早期：摄影师站在场地边缘，用长焦或中焦抓取瞬间。跳高比赛的横杆与运动员的姿态在这张照片里都清晰可辨，是早期体育摄影的合格样本。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Porter High-jump 1908》，作者或署名为Photographer of IOC，年代著录为1908。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo from 1908: The moment American athlete Harry Porter won the high jump competition at
-  the 1908 London Olympics. Recorded as Photographer of IOC, the picture is from "100 anni di sport in fotografia" ("Century
-  of Sport in Photography"), supplement of "Gazzetta dello Sport" on April 11, 1987, open through Wikimedia Commons and in
-  the public domain; the date of shooting is marked as July 21, 1908.
-
-  The source station record explains the event: Porter won the high jump competition in the 1908 Olympic Games in London.
-  The 1908 London Olympics were the fourth modern Olympic Games a'
-why_here_zh: 《Porter High-jump 1908》（Photographer of IOC，1908）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Porter High-jump 1908 (Photographer of IOC, 1908) adds a 纪实照片 sample to the 跨地域 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: Porter High-jump 1908（Photographer of IOC，1908）——跨地域的纪实照片，劳作题材，列在人间主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: Porter High-jump 1908 (Photographer of IOC, 1908) is a documentary photograph work from a transregional context,
+  belonging to the labour theme under the human world. Look first at how the subject is arranged and how the surface of the
+  documentary photograph is handled; title, maker and date follow the source record.
+why_here_zh: 选入Porter High-jump 1908，是为了给跨地域序列的劳作题材补一件纪实照片（Photographer of IOC，1908）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: Placed in the transregional sequence, Porter High-jump 1908 (Photographer of IOC, 1908) adds a documentary photograph
+  sample and a reference point for the labour theme; read with works from the same region and beyond, the thread becomes fuller.
 story_routes:
 - body
 technique_tags:
@@ -109,14 +105,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1908, for comparison with related works across periods.
+purpose_en: Adds Photographer of IOC's Porter High-jump 1908 (1908) to the transregional sequence as a further documentary
+  photograph sample to read alongside related works.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1908，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为跨地域序列添一件纪实照片：Porter High-jump 1908，Photographer of IOC，1908——可与跨年代条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Porter High-jump 1908](https://photo20c.chenhua.net/photos/1900s/auto-c7f74ab4-49502edd.png)

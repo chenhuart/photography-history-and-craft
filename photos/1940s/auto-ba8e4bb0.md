@@ -83,17 +83,14 @@ note: '一张 1948 年的柏林空运纪实照片：一架民航注册的 Avro T
   看这张照片先看注册号与机型：G-AKBZ 的民航标识、图多尔的机身——一家航空公司的明星客机，在空运里的角色是送油——燃料进了肚，柏林才有明天的口粮——油就是空运的血液。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Avro Tudor at Wunstorf - The Berlin Airlift 1948 - 1949 HU98416》，作者或署名为作者不详（源站未著录），年代著录为1948。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo of the Berlin airlift in 1948: a civil aviation-registered Avro Tudor C5 transport aircraft
-  G-AKBZ "Star Falcon" belonging to British South American Airways (BSAA) at Winsdorf Airport; the source directory indicates
-  that the aircraft was used as a fuel cargo aircraft during the airlift. The author of the record is unknown (the source
-  site does not record it). The image belongs to the collection of the Imperial War Museum (no. HU 98416), and is open to
-  the public domain through Wikimedia Commons.
-
-  During the Berlin Airlift, British South American Airways'' Tudors, like their c'
-why_here_zh: 《Avro Tudor at Wunstorf - The Berlin Airlift 1948 -》（作者不详（源站未著录），1948）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Avro Tudor at Wunstorf - The Berlin Airlift 1948 - 1949 HU98416 (作者不详（源站未著录）, 1948) adds a 纪实照片 sample to the
-  欧洲 sequence for comparison across periods, media and visual conventions.
+description_zh: Avro Tudor at Wunstorf - The Berlin Airlift 1948 - 1949 HU98416（佚名，1948）——欧洲的纪实照片，战火题材，列在世事主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: Avro Tudor at Wunstorf - The Berlin Airlift 1948 - 1949 HU98416 (an unknown maker, 1948) comes from Europe
+  and is made in documentary photograph. It belongs to the war theme under human affairs; read with other entries for differences
+  in composition, light and material.
+why_here_zh: Avro Tudor at Wunstorf - The Berlin Airlift 1948 - 1949 HU98416（佚名，1948）之所以在欧洲序列里，是因为它把战火题材做成了纪实照片的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: In the Europe sequence, Avro Tudor at Wunstorf - The Berlin Airlift 1948 - 1949 HU98416 (an unknown maker, 1948)
+  is used as a documentary photograph sample of the war theme; entries from the same region and from elsewhere can be set
+  against it, making shifts in photography tradition visible.
 story_routes:
 - pilgrimage-trade-colonization
 technique_tags:
@@ -115,14 +112,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1948, for comparison with related works across periods.
+purpose_en: Brings Avro Tudor at Wunstorf - The Berlin Airlift 1948 - 1949 HU98416 (an unknown maker, 1948) into the Europe
+  sequence as a documentary photograph reference point for the war theme.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1948，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Avro Tudor at Wunstorf - The Berlin Airlift 1948 - 1949 HU98416（佚名，1948）是欧洲序列新收的纪实照片样本，可与世事主题下的其他作品互看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Avro Tudor at Wunstorf - The Berlin Ai](https://photo20c.chenhua.net/photos/1940s/auto-ba8e4bb0-40a6030f.jpg)

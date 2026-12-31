@@ -77,17 +77,14 @@ note: '一帧摄于 1864 年的贵族聚会照片：奥尔良府邸（Orléans H
   看这张照片先找人物的站位与视线关系：谁在中心、谁在边缘——户外合影的秩序往往就是家族权力的地图；再看光线与背景的虚化，那是摄影师在户外捕捉自然光的手笔。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《The d’Orléans Family during a Fête Champêtre at Orléans House》，作者或署名为Camille Silvy，年代著录为1864。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph of an aristocratic gathering taken in 1864: a gathering of members of the Orleans family at
-  an outing and banquet at Orléans House. Record signed: Camille Silvy (1834–1910, French) - one of the most successful commercial
-  portrait photographers in London in the 1860s, also known for his experiments with outdoor compositions. Currently in the
-  collection of the Cleveland Museum of Art, accession number 2024.9, available under CC0.
-
-  The source site does not include a separate description of the scene; from the title, we can tell that the scene is an outdoor
-  social scene: family members'
-why_here_zh: 《The d’Orléans Family during a Fête Champêtre at Or》（Camille Silvy，1864）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The d’Orléans Family during a Fête Champêtre at Orléans House (Camille Silvy, 1864) adds a 纪实照片 sample to the
-  跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: The d’Orléans Family during a Fête Champêtre at Orléans House（Camille Silvy，1864）出自Camille Silvy之手，跨地域，纪实照片。它属于面孔题材，归在人间主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: The d’Orléans Family during a Fête Champêtre at Orléans House (Camille Silvy, 1864) is a documentary photograph
+  work from a transregional context on the faces theme, set with the human world works of the sequence. Begin with the overall
+  layout, then move to local detail and surface.
+why_here_zh: Camille Silvy的The d’Orléans Family during a Fête Champêtre at Orléans House（1864）出现在跨地域序列，凭的是纪实照片的质地与面孔的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。
+why_here_en: In the transregional sequence, The d’Orléans Family during a Fête Champêtre at Orléans House (Camille Silvy,
+  1864) serves as an example of documentary photograph and faces imagery; set against works from the same region and elsewhere,
+  it shows how photography conventions carried on and changed over time.
 story_routes:
 - africa-latinamerica-oceania
 technique_tags:
@@ -109,14 +106,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1864, for comparison with related works across periods.
+purpose_en: In the transregional sequence, The d’Orléans Family during a Fête Champêtre at Orléans House (Camille Silvy, 1864)
+  serves as a documentary photograph example of faces imagery.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1864，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进跨地域序列的纪实照片：The d’Orléans Family during a Fête Champêtre at Orléans House（Camille Silvy，1864），与同一脉络的其他条目互相参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![The d’Orléans Family during a Fête Champêtre at Orléans House](https://photo19c.chenhua.net/photos/1860s/cle-6dbb6e2b-a560deb7.jpg)

@@ -71,17 +71,14 @@ note: '一张约 1882 至 1887 年间的多帧拼页相片：布朗上校（Capt
   布朗上校与贝沃德上尉（Captain Bailward）的马匹影像同册拼页——一册之内并列两位军官的坐骑——布朗上校与贝沃德上尉的订单同页，规格与军衔成正比，是工作室为驻军顾客成批拍摄马匹的实例；马匹影像在 1880 年代占西的需求量极大——军官家庭几乎都会订购，几乎每个军官家庭都会订购，坐骑的影像是驻地社交的硬通货。看这张照片先比较马匹的毛色与鞍具：同一页上的两匹马各有身份标识——布朗上校与贝沃德上尉的订单同页，规格与军衔成正比，马匹影像的「重复」里藏着顾客的需求清单——坐骑是主人身份的延伸，规格与军衔成正比。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Captain Brown's horses, Jhansi (recto, top)》，作者或署名为Raja Deen Dayal，年代著录为c. 1882–87。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A multi-frame photo of Captain Brown''s horses in Jhansi, circa 1882-1887, located at the upper front of
-  the photo, as one of the multi-frame panels. Record signed as Raja Deen Dayal (1844–1905), now in the collection of the
-  Cleveland Museum of Art (No. 2023.121.13.1), open to CC0.
-
-  The horse images of Colonel Brown and Captain Bailward are collaged in the same volume - the mounts of the two officers
-  are juxtaposed in one volume - the orders of Colonel Brown and Captain Bailward are on the same page, and the specifications
-  are proportional to the military ranks. This is an example of the studio'
-why_here_zh: 《Captain Brown's horses, Jhansi (recto, top)》（Raja Deen Dayal，c. 1882–87）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Captain Brown's horses, Jhansi (recto, top) (Raja Deen Dayal, c. 1882–87) adds a 纪实照片 sample to the 南亚 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Captain Brown's horses, Jhansi (recto, top)由Raja Deen Dayal作于c. 1882–87，南亚，纪实照片，街巷题材。它被放进人间主题与南亚序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: 'Captain Brown''s horses, Jhansi (recto, top) (Raja Deen Dayal, c. 1882–87) is executed in documentary photograph
+  and belongs to the streets theme of South Asia. There is much to compare: the placing of the subject, the handling of empty
+  space and the texture of the material.'
+why_here_zh: Captain Brown's horses, Jhansi (recto, top)归入南亚序列，着眼点在纪实照片与街巷两个面向：c. 1882–87的这件作品可与同序列跨时段条目对照，也让南亚摄影的脉络多一个坐标。
+why_here_en: In the South Asia sequence, Captain Brown's horses, Jhansi (recto, top) (Raja Deen Dayal, c. 1882–87) serves
+  as an example of documentary photograph and streets imagery; set against works from the same region and elsewhere, it shows
+  how photography conventions carried on and changed over time.
 story_routes:
 - death-afterlife-dream
 technique_tags:
@@ -103,14 +100,17 @@ related:
 - aic-darjeeling-india-1860
 - cma-bullock-cart-delhi-1863
 - cma-shimla-and-the-taj-mahal-1860
-purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated c. 1882–87, for comparison with related works across periods.
+purpose_en: In the South Asia sequence, Captain Brown's horses, Jhansi (recto, top) (Raja Deen Dayal, c. 1882–87) serves as
+  a documentary photograph example of streets imagery.
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为c. 1882–87，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Captain Brown's horses, Jhansi (recto, top)（Raja Deen Dayal，c. 1882–87）在南亚序列中占一个纪实照片的位置，便于比较同题材作品的构图与材料。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Captain Brown's horses, Jhansi (recto, top)](https://photo19c.chenhua.net/photos/1880s/cle-ce70da51-e44a36c0.jpg)

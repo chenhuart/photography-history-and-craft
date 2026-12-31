@@ -70,17 +70,14 @@ note: '一张 2022 年 10 月 5 日拍摄的肖像照片：一张只用环境光
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 4c355a5cc63e8b836a8e78b264511524294ab627a1540236cd1b7a7b3ce756b7
-description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《环境光肖像》，作者或署名为Danieljksn，年代著录为2022-10-05。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A portrait photo taken on October 5, 2022: a portrait using only ambient light, photographed by Danieljksn,
-  licensed under CC BY-SA 4.0; the title of the source site is "Ambient Light Portrait".
-
-  The original note reads "minimum sample": no lights, no accessories, the direction of the light determines the volume of
-  the face - an ambient light portrait is the smallest sample sculpted with available light. Side light creates volume, top
-  light creates eye sockets, and smooth light is used to practice "ambient light portraiture": no accessories are needed,
-  the direction of the light source is the t'
-why_here_zh: 《环境光肖像》（Danieljksn，2022-10-05）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Available light portrait.jpg (Danieljksn, 2022-10-05) adds a 彩色照片 sample to the 跨地域 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: Available light portrait.jpg由Danieljksn作于2022-10-05，跨地域，彩色照片，面孔题材。它被放进技艺主题与跨地域序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: Available light portrait.jpg (Danieljksn, 2022-10-05) — colour photograph from a transregional context, faces
+  theme, listed under craft. Composition, light and material can all serve as entry points for comparison with other works
+  in the sequence.
+why_here_zh: Danieljksn的Available light portrait.jpg（2022-10-05）出现在跨地域序列，凭的是彩色照片的质地与面孔的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。
+why_here_en: 'Two things secure Available light portrait.jpg (Danieljksn, 2022-10-05) its place in the transregional sequence:
+  its colour photograph medium and its comparability on the faces theme; set with works from elsewhere, photography traditions
+  can be seen in flux.'
 story_routes:
 - rock-to-canvas
 technique_tags:
@@ -102,7 +99,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2022-10-05, for comparison with related works across periods.
+purpose_en: 'A colour photograph entry for the transregional sequence: Available light portrait.jpg (Danieljksn, 2022-10-05),
+  set beside works of the same region and period.'
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -113,10 +111,12 @@ image_bytes: 190789
 image_original_sha256: 45ef321de83babd321e7db8b1ff96136d1d037080c33840e211303bdc4a8e483
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2022-10-05，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 在跨地域面孔线索里加入Available light portrait.jpg（Danieljksn，2022-10-05），作为彩色照片的一例与同序列作品互证。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

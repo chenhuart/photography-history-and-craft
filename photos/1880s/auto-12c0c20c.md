@@ -80,17 +80,14 @@ note: '一张 1888 年 4 月 10 日拍摄的摄影影像：埃菲尔铁塔，记
   看这张照片先看塔身已达的高度与顶部结构的进度，再对照施工早期照片——同一座塔在几个月里的生长，是工业时代最有说服力的画面叙事。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Eiffel Tower 1888-04-10》，作者或署名为Théophile Féau，年代著录为1888-04-10。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Photographic image of the Eiffel Tower, April 10, 1888, attributed to Théophile Féau, Paris; Source Wikimedia
-  Commons, public domain.
-
-  The record of the source station is very simple - only the title and date. The confirmable information comes from the photographer
-  and the year: Fio was a professional photographer in Paris. In the 1880s, he left a series of dated photos of the Eiffel
-  Tower construction site, which is the most complete set of dates in the Eiffel Tower image archive. In April 1888, the tower
-  was close to the superstructure, and it was about to be completed at the end of March 188'
-why_here_zh: 《Eiffel Tower 1888-04-10》（Théophile Féau，1888-04-10）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Eiffel Tower 1888-04-10 (Théophile Féau, 1888-04-10) adds a 纪实照片 sample to the 欧洲 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: Eiffel Tower 1888-04-10由Théophile Féau作于1888-04-10，欧洲，纪实照片，街巷题材。它被放进人间主题与欧洲序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: 'Eiffel Tower 1888-04-10 (Théophile Féau, 1888-04-10) sits under the human world: Europe, documentary photograph,
+  streets theme. It can be set against works on the streets theme from other periods to see how a different documentary photograph
+  treats the same subject.'
+why_here_zh: Théophile Féau的Eiffel Tower 1888-04-10（1888-04-10）出现在欧洲序列，凭的是纪实照片的质地与街巷的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。
+why_here_en: The Europe sequence keeps Eiffel Tower 1888-04-10 (Théophile Féau, 1888-04-10) for its documentary photograph
+  handling of the streets theme; set beside neighbouring periods in the same sequence, both change and continuity come into
+  view.
 story_routes:
 - faith
 technique_tags:
@@ -112,14 +109,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1888-04-10, for comparison with related works across periods.
+purpose_en: Within the Europe sequence, Eiffel Tower 1888-04-10 (Théophile Féau, 1888-04-10) provides a documentary photograph
+  point of comparison on the streets theme.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1888-04-10，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Théophile Féau的Eiffel Tower 1888-04-10（1888-04-10）为欧洲序列补上一件纪实照片，可与同代及后世的同类作品对看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Eiffel Tower 1888-04-10](https://photo19c.chenhua.net/photos/1880s/auto-12c0c20c-46f61753.jpg)

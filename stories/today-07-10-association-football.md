@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Ancient_Greek_Football_Player.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:AstonVilla1896-97.jpg
 chapters:
 - title: 缘起
   text: 2004年，国际足球联合会确认古代中国的蹴鞠是足球运动的最早雏形。而现代足球运动起源于英国。足球由于在当今世界上开展广、影响大，被认为是世界第一运动。 古代足球出现于中国战国时代的蹴鞠，与同时代的古希腊人与古罗马玩的古希腊足球。2004年初，经国际足联的确认，古代中国的蹴鞠是足球运动的最早雏形，亚洲足球联合会秘书长维拉潘颁发了起源纪念杯和证书。
@@ -42,9 +44,10 @@ chapters:
     caption: 足球 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 83
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 足球主要专指英式足球，官方名为协会足球（英语：association football，也称soccer），是一种世界流行的团体球类运动，也是所有体育运动中最受欢迎、接受度最高、普及面最广的一种，被誉为“世界的游戏”（The World's Game）。 标准的足球比赛由两队各派十一名队员参与，包括十名普通球员及一名守门员，互相在长方形的草地球场上互相对抗、互相进攻。除守门员可在己方禁区内利用手部触球外，其他球员只能运用手部以外的身体部位碰触球（开界外球例外），比赛目的是尽量将球射入对方的球门内，每射进一球就可以得到一分，当比赛完毕后，得分更多的一队胜出。比赛持续时间为两个等长的半场，每半场为四十五分钟，共九十分钟。比赛规定时间内得分相同，则须看比赛章则而定，可以加时（三十分钟延长赛）或点球大战等形式比赛分出高下。如果是联赛的话得分相同则计和局。

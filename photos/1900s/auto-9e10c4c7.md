@@ -87,18 +87,15 @@ note: '一张约 1900 年的纪实照片：俄亥俄州大急流城（Grand Rapi
   看这张照片先找铁匠的手部动作与马的状态，再想一个细节：照片里没有人看镜头——这才是真正的作业现场，不是摆拍的手艺展示。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Stevens Blacksmith Shop, Grand Rapids, Ohio (approximately 1900) - DPLA - aa32d4》，作者或署名为File
-  URL IIIF manifest Catalog record，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photograph of the Stevens Blacksmith Shop in Grand Rapids, Ohio, circa 1900, from the Digital
-  Public Library (DPLA) Union Catalog, number aa32d418c7bcecb3896536232a5e6c86, unknown author, in the public domain via Wikimedia
-  Commons. The source station description describes: A horse is being shoed. The blacksmith is wearing a dark shirt, light
-  trousers and an apron. He holds the horse shoe in his left hand and blacksmith tools in his right hand. Another man in dark
-  clothes is nearby.
-
-  The blacksmith shop was a standard feature of pre-industrial towns and villages: hoofing, farm tool'
-why_here_zh: 《Stevens Blacksmith Shop, Grand Rapids, Ohio (appro》（File URL IIIF manifest Catal，1900）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Stevens Blacksmith Shop, Grand Rapids, Ohio (approximately 1900) - DPL (File URL IIIF manifest Catalog reco,
-  1900) adds a 纪实照片 sample to the 北美 sequence for comparison across periods, media and visual conventions.
+description_zh: Stevens Blacksmith Shop, Grand Rapids, Ohio (approximately 1900) - DPLA - aa32d418c7bcecb3896536232a5e6c86（佚名，1900）以纪实照片完成，属于北美的劳作题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: Stevens Blacksmith Shop, Grand Rapids, Ohio (approximately 1900) - DPLA - aa32d418c7bcecb3896536232a5e6c86
+  (an unknown maker, 1900) is a documentary photograph work from North America, belonging to the labour theme under the human
+  world. Look first at how the subject is arranged and how the surface of the documentary photograph is handled; title, maker
+  and date follow the source record.
+why_here_zh: 北美序列用Stevens Blacksmith Shop, Grand Rapids, Ohio (approximately 1900) - DPLA - aa32d418c7bcecb3896536232a5e6c86（佚名，1900）来代表纪实照片在劳作题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: 'Two things secure Stevens Blacksmith Shop, Grand Rapids, Ohio (approximately 1900) - DPLA - aa32d418c7bcecb3896536232a5e6c86
+  (an unknown maker, 1900) its place in the North America sequence: its documentary photograph medium and its comparability
+  on the labour theme; set with works from elsewhere, photography traditions can be seen in flux.'
 story_routes:
 - body-fashion-gaze
 technique_tags:
@@ -120,14 +117,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Stevens Blacksmith Shop, Grand Rapids, Ohio (approximately 1900) - DPLA - aa32d418c7bcecb3896536232a5e6c86 (an
+  unknown maker, 1900) is added to the North America sequence for its documentary photograph treatment of the labour theme.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Stevens Blacksmith Shop, Grand Rapids, Ohio (approximately 1900) - DPLA - aa32d418c7bcecb3896536232a5e6c86（佚名，1900）补入北美序列，用来观察纪实照片在同一地区不同年代的变化。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Stevens Blacksmith Shop, Grand Rapids, Ohio (approximately 1900) - DPLA - aa32d418c7bcecb3896536232a5e6c86](https://photo20c.chenhua.net/photos/1900s/auto-9e10c4c7-8963c215.jpg)

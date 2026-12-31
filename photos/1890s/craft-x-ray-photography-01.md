@@ -69,16 +69,14 @@ note: '一张历史上第一张医学 X 光照片：1895 年 12 月 22 日，威
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 3366367287e4ec9e3bdc456b433bf81418da547a4df74fb8602b68430f0de59f
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《伦琴夫人的手：史上首张医学 X 光》，作者或署名为Wilhelm Röntgen，年代著录为1895-12-22。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'One of the first medical X-rays in history: Wilhelm Roentgen photographing the hand of his wife Anna Bertha
-  Ludwig on December 22, 1895: Record source Wikimedia Commons, Public Domain. The bones of the palm are clearly visible in
-  the picture, and the ring on the finger is also clearly visible. After Roentgen discovered X-rays in the laboratory, he
-  immediately used it to photograph his wife''s hand: the soft tissue is translucent, the bones are dense and white, and the
-  metal ring of the ring forms a solid ring on the bone. This frame was the starting point of medical imaging: X-rays penetrated
-  s'
-why_here_zh: 《伦琴夫人的手：史上首张医学 X 光》（Wilhelm Röntgen，1895-12-22）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: First medical X-ray by Wilhelm Röntgen of his wife Anna Bertha Ludwig' (Wilhelm Röntgen, 1895-12-22) adds a 纪实照片
-  sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+description_zh: First medical X-ray by Wilhelm Röntgen of his wife Anna Bertha Ludwig's hand - 18951222.jpg（Wilhelm Röntgen，1895-12-22）——欧洲的纪实照片，历史题材，列在历史主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: A documentary photograph work from Europe, First medical X-ray by Wilhelm Röntgen of his wife Anna Bertha
+  Ludwig's hand - 18951222.jpg (Wilhelm Röntgen, 1895-12-22) presents the history theme under history. Find where the eye
+  settles first, then see how the documentary photograph surface changes the pace of looking.
+why_here_zh: 在欧洲序列中，First medical X-ray by Wilhelm Röntgen of his wife Anna Bertha Ludwig's hand - 18951222.jpg（Wilhelm Röntgen，1895-12-22）被当作纪实照片与历史题材的样本使用；同地区与跨地域条目都可与它对照，摄影传统在不同年代的变化由此显形。
+why_here_en: 'Adding First medical X-ray by Wilhelm Röntgen of his wife Anna Bertha Ludwig''s hand - 18951222.jpg (Wilhelm
+  Röntgen, 1895-12-22) to the Europe sequence has to do with documentary photograph and history: it gives this thread one
+  more comparable work and gives transregional comparison a foothold.'
 story_routes:
 - death-afterlife-dream
 technique_tags:
@@ -100,7 +98,8 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1895-12-22, for comparison with related works across periods.
+purpose_en: 'A documentary photograph entry for the Europe sequence: First medical X-ray by Wilhelm Röntgen of his wife Anna
+  Bertha Ludwig''s hand - 18951222.jpg (Wilhelm Röntgen, 1895-12-22), set beside works of the same region and period.'
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 19century
@@ -111,10 +110,13 @@ image_bytes: 458474
 image_original_sha256: e599ca33315f6482ed9ea520d3309166dc1d99f0c7b714b7664b85c3b272cb46
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1895-12-22，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 欧洲序列又多了一件纪实照片：First medical X-ray by Wilhelm Röntgen of his wife Anna Bertha Ludwig's hand - 18951222.jpg（Wilhelm
+  Röntgen，1895-12-22），可与历史题材的其他作品对照。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![伦琴夫人的手：史上首张医学 X 光](https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/First_medical_X-ray_by_Wilhelm_R%C3%B6ntgen_of_his_wife_Anna_Bertha_Ludwig%27s_hand_-_18951222.jpg/1920px-First_medical_X-ray_by_Wilhelm_R%C3%B6ntgen_of_his_wife_Anna_Bertha_Ludwig%27s_hand_-_18951222.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)

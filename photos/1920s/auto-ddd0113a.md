@@ -86,17 +86,14 @@ note: '一张 1927 年的闪光灯事故照片：悉尼渡轮 Kanimbla 号与 Ba
   看这张照片先找吊索与船体的连接点——一艘渡轮的存亡悬在一根钢缆上，事故摄影的力量全在这种悬置感里；画面里的黑暗与光亮，是事故现场的戏剧性来源。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于大洋洲图像序列的纪实照片文献《Sydney ferry KANIMBLA at Milson Point kept afloat by crane after collision with 》，作者或署名为作者不详（源站未著录），年代著录为1927。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1927 flashlight accident photo of the Sydney ferry Kanimbla being held up by crane slings at the Dorman
-  Long dockyard at Milsons Point after a collision with the Balgowlah. Source station records: The photo was taken four hours
-  after the collision. Part of the crane is visible in the upper left corner. Flash photography leaves the accident scene
-  at night. Record unattributed, released via Wikimedia Commons, public domain.
-
-  The picture shows the scene of the accident at night: the hull of the damaged ferry is held up by wire slings, part of the
-  crane is in the frame, and the scene is illuminat'
-why_here_zh: 《Sydney ferry KANIMBLA at Milson Point kept afloat 》（作者不详（源站未著录），1927）为大洋洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Sydney ferry KANIMBLA at Milson Point kept afloat by crane after colli (作者不详（源站未著录）, 1927) adds a 纪实照片 sample
-  to the 大洋洲 sequence for comparison across periods, media and visual conventions.
+description_zh: Sydney ferry KANIMBLA at Milson Point kept afloat by crane after collision with BALGOWLAH（佚名，1927）为大洋洲的纪实照片作品，题材属街巷，与同序列的人间主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: Sydney ferry KANIMBLA at Milson Point kept afloat by crane after collision with BALGOWLAH (an unknown maker,
+  1927) — documentary photograph from Oceania, streets theme, listed under the human world. Composition, light and material
+  can all serve as entry points for comparison with other works in the sequence.
+why_here_zh: Sydney ferry KANIMBLA at Milson Point kept afloat by crane after collision with BALGOWLAH（佚名，1927）进入大洋洲序列，补的是纪实照片与街巷题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: Sydney ferry KANIMBLA at Milson Point kept afloat by crane after collision with BALGOWLAH (an unknown maker,
+  1927) is in the Oceania sequence because it turns the streets theme into a documentary photograph image; read with other
+  entries, differences of period and medium come to the fore.
 story_routes:
 - baroque-global
 technique_tags:
@@ -118,14 +115,17 @@ related:
 - curated-oce-1850-young-girl-with-portrait-of-geor-fd6bb5
 - curated-oce-1867-2405-clifton-suspension-bridge-a-05d8b6
 - curated-oce-1871-american-photographic-company-au-852c55
-purpose_en: Adds a 纪实照片 sample to the 大洋洲 sequence, dated 1927, for comparison with related works across periods.
+purpose_en: 'A documentary photograph entry for the Oceania sequence: Sydney ferry KANIMBLA at Milson Point kept afloat by
+  crane after collision with BALGOWLAH (an unknown maker, 1927), set beside works of the same region and period.'
 collection_tier: core
-purpose_zh: 为大洋洲图像序列补充一件纪实照片样本，年代著录为1927，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 佚名的Sydney ferry KANIMBLA at Milson Point kept afloat by crane after collision with BALGOWLAH（1927）为大洋洲序列补上一件纪实照片，可与同代及后世的同类作品对看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Sydney ferry KANIMBLA at Milson Point kept afloat by crane after collision with BALGOWLAH](https://photo20c.chenhua.net/photos/1920s/auto-ddd0113a-9f254e79.jpg)

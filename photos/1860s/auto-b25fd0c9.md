@@ -82,17 +82,14 @@ note: '一帧 1866 年 2 月 1 日的漫画影像：《被剥夺选举权！》�
   补充：画面为被剥夺选举权漫画，人物与文字构成主体；观看时先找漫画人物，再看标题文字。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于大洋洲图像序列的纪实照片文献《Disfranchised! Melbourne Punch comic 1866》，作者或署名为Melbourne Punch，年代著录为1866。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A cartoon from February 1, 1866: "Disenfranchised!" "(Disfranchised!), from the Melbourne comic magazine
-  "Punch". Record signed Melbourne Punch (Victorian Annual 1855–1900), open via Wikimedia Commons, in the public domain, from
-  the Newspaper Collection of the State Library of Victoria.
-
-  The source website records retain the inscription of the cartoon: "Angry former female voters - what! No right to vote?
-  But admit that thing (referring to the little gentleman in the middle) enjoys this privilege." - This is a graphic testimony
-  of the Australian suffrage debate: in the 1860s, South Australia an'
-why_here_zh: 《Disfranchised! Melbourne Punch comic 1866》（Melbourne Punch，1866）为大洋洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Disfranchised! Melbourne Punch comic 1866 (Melbourne Punch, 1866) adds a 纪实照片 sample to the 大洋洲 sequence for
-  comparison across periods, media and visual conventions.
+description_zh: Disfranchised! Melbourne Punch comic 1866由Melbourne Punch作于1866，大洋洲，纪实照片，街巷题材。它被放进人间主题与大洋洲序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: Disfranchised! Melbourne Punch comic 1866 (Melbourne Punch, 1866) comes from Oceania and is made in documentary
+  photograph. It belongs to the streets theme under the human world; read with other entries for differences in composition,
+  light and material.
+why_here_zh: Disfranchised! Melbourne Punch comic 1866归入大洋洲序列，着眼点在纪实照片与街巷两个面向：1866的这件作品可与同序列跨时段条目对照，也让大洋洲摄影的脉络多一个坐标。
+why_here_en: Disfranchised! Melbourne Punch comic 1866 (Melbourne Punch, 1866) is in the Oceania sequence because it turns
+  the streets theme into a documentary photograph image; read with other entries, differences of period and medium come to
+  the fore.
 story_routes:
 - body-fashion-gaze
 technique_tags:
@@ -114,14 +111,17 @@ related:
 - curated-oce-1850-young-girl-with-portrait-of-geor-fd6bb5
 - curated-oce-1867-2405-clifton-suspension-bridge-a-05d8b6
 - curated-oce-1871-american-photographic-company-au-852c55
-purpose_en: Adds a 纪实照片 sample to the 大洋洲 sequence, dated 1866, for comparison with related works across periods.
+purpose_en: Disfranchised! Melbourne Punch comic 1866 (Melbourne Punch, 1866) fills a documentary photograph place in the
+  Oceania sequence, allowing comparison of composition and materials.
 collection_tier: core
-purpose_zh: 为大洋洲图像序列补充一件纪实照片样本，年代著录为1866，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进大洋洲序列的纪实照片：Disfranchised! Melbourne Punch comic 1866（Melbourne Punch，1866），与同一脉络的其他条目互相参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Disfranchised! Melbourne Punch comic 1](https://photo19c.chenhua.net/photos/1860s/auto-b25fd0c9-fa8306f4.jpg)

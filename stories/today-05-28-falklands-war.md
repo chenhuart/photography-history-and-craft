@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Action_stations_Falklands_1982.JPG
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Avro_Vulcan_Bomber_RAF.JPEG
 chapters:
 - title: 缘起
   text: 阿根廷在占领期间对岛民推行改地名、改行车方向等管制措施。战争中，英军先后收复南乔治亚岛，以核潜艇击沉阿根廷巡洋舰贝尔格拉诺将军号，并在圣卡洛斯登陆、逐次攻占各处高地，最终夺回首府斯坦利港。阿根廷则以海军航空兵发射的飞鱼导弹重创英国舰队，击沉谢菲尔德号等舰艇。战争共造成阿根廷军人649人、英国军人255人及3名岛上平民死亡。
@@ -45,9 +47,10 @@ chapters:
     caption: 福克兰战争 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 83
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 福克兰战争（英语：Falklands War；西班牙语：Guerra de las Malvinas），阿根廷方面称马尔维纳斯群岛战争，即马岛战争，是1982年4月至6月间英国与阿根廷为争夺福克兰群岛（阿根廷称马尔维纳斯群岛）及南乔治亚和南桑威奇群岛主权而进行的一场未经正式宣战的武装冲突。战争因阿根廷军政府于1982年4月2日出兵占领群岛引发，英国随即派遣一支海军特遣舰队远赴南大西洋反攻，经海、空、陆多场战斗，于6月14日迫使岛上阿根廷驻军投降。 英阿两国对群岛的主权争议由来已久：阿根廷自1816年独立后即承继西班牙的主张，而英国自1833年起对群岛行使近乎连续的实际管治。至1980年代初，以莱奥波尔多·加尔铁里为首的阿根廷军政府深陷经济危机与国内反对声浪，遂图以夺取群岛转移视线、凝聚民意。英国方面则因削减防务开支等举措，被阿方误判为无意亦无力保卫远方属地。冲突爆发后，联合国安全理事会通过要求阿根廷撤军的第502号决议，时任美国国务卿亚历山大·黑格的穿梭调停亦告失败，美国最终于4月底公开转向支持英国。

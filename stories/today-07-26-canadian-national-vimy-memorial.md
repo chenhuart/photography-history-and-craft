@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Canadian_Battlefields_Memorials_Commission_-_Design_Comp.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Vimy_Memorial_-_Design_model.jpg
 chapters:
 - title: 缘起
   text: 这座纪念碑由雕塑家沃尔特·西摩·阿沃德花了11年的时间建造，英国国王爱德华八世于1936年在法国总统阿尔贝·勒布伦等50,000多人参加的典礼上为维米纪念碑揭幕。 维米岭（Vimy Ridge）是位于阿拉斯东北方八公里的杜埃平原（Douai
@@ -42,9 +44,10 @@ chapters:
     caption: 加拿大国家维米纪念碑 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 83
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 加拿大国家维米纪念碑（英语：Canadian National Vimy Memorial），是一座位于法国的战争纪念建筑，以纪念在第一次世界大战中牺牲的加拿大远征军成员，这些士兵在法国殉职或被推定死亡，且没有坟墓。维米纪念碑位于占地100公顷的战场公园核心，加拿大兵团于阿拉斯战役初期在这保卫维米岭，史称维米岭战役。 维米岭战役是加拿大远征军的四个师第一次集结起来参与作战，这成为加拿大民族成就和牺牲的象征。法国将这片土地的永久使用权转让给加拿大，条件是必须兴建战场公园和纪念馆。战时的地道、战壕、弹坑和未爆弹药使地面呈现蜂窝状，出于公共安全的考虑，该地大部分区域仍处于关闭状态。除了保留下来的堑壕线，还有一些纪念馆和墓地在这座公园。

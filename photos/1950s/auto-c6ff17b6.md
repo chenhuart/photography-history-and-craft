@@ -79,16 +79,14 @@ note: '一张约 1950 年的哈瓦那明信片：威利俱乐部（Willie’s Cl
   看这张明信片先看正面图：俱乐部门面与招牌、街道位置——一张 1950 年的哈瓦那俱乐部明信片，就是城市夜生活的印刷证词，维达多的街角在它背后亮着灯，1950 年的夜生活被印成卡片，俱乐部的名字就是街角的招牌。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于中南美图像序列的明信片文献《Havana - Willie's Club》，作者或署名为作者不详（源站未著录），年代著录为1950。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A circa 1950 Havana postcard: Willie’s Club, photographic print, divided back. The source station record
-  states its location: 21 and N Streets, Vedado, Havana, Cuba. The author of the record is unknown (the source site does not
-  record it). The image is a digital scan of a postcard, opened through Wikimedia Commons, and is in the public domain.
-
-  The Vedado district of Havana in 1950 was a center of entertainment and nightlife, and clubs were one of the venues; postcards
-  printed the nightlife scenes as portable souvenirs, and the location at the intersection of 21st Street and N Street illustrate'
-why_here_zh: 《Havana - Willie's Club》（作者不详（源站未著录），1950）为中南美序列提供一件明信片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Havana - Willie's Club (作者不详（源站未著录）, 1950) adds a 明信片 sample to the 中南美 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: 作为中南美的一件明信片，Havana - Willie's Club（佚名，1950）把街巷题材放在人间主题里呈现。看画面时可先找到视线落点，再看明信片的材质怎样改变观看的节奏。
+description_en: Havana - Willie's Club (an unknown maker, 1950) is a postcard work from Central and South America, belonging
+  to the streets theme under the human world. Look first at how the subject is arranged and how the surface of the postcard
+  is handled; title, maker and date follow the source record.
+why_here_zh: 中南美序列收下Havana - Willie's Club（佚名，1950），看的是它以明信片处理街巷题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: In the Central and South America sequence, Havana - Willie's Club (an unknown maker, 1950) serves as an example
+  of postcard and streets imagery; set against works from the same region and elsewhere, it shows how photography conventions
+  carried on and changed over time.
 story_routes:
 - light
 technique_tags:
@@ -110,14 +108,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 明信片 sample to the 中南美 sequence, dated 1950, for comparison with related works across periods.
+purpose_en: Havana - Willie's Club (an unknown maker, 1950) fills a postcard place in the Central and South America sequence,
+  allowing comparison of composition and materials.
 collection_tier: core
-purpose_zh: 为中南美图像序列补充一件明信片样本，年代著录为1950，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Havana - Willie's Club为中南美序列的明信片注脚：佚名，1950，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Havana - Willie's Club](https://photo20c.chenhua.net/photos/1950s/auto-c6ff17b6-bb1bcc00.jpg)

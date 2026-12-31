@@ -80,17 +80,14 @@ note: '一帧 1990 年 4 月 25 日的航天影像：哈勃空间望远镜被「
   补充：画面中机械臂末端抓持望远镜，太阳翼沿支撑系统收拢；帧编号 STS031-10-019，出自 NASA 档案影像。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《Hubble Space Telescope (HST) grappled by Discovery's RMS during STS-31 checkout》，作者或署名为NASA，年代著录为1990-04-25。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A space image from April 25, 1990: The Hubble Space Telescope was grasped by Discovery''s Remote Manipulator
-  (RMS) and placed in the pre-deployment position, number STS031-10-019, record signed NASA, public domain. The source station
-  record states: During the inspection procedure, the solar wing and high-gain antenna will be deployed, and the starboard
-  solar wing and two antennas will be retracted along the support system module shell.
-
-  The robotic arm grabbing the telescope is the core action of STS-31: the telescope is in the cargo bay, and the robotic
-  arm lifts it out of the cargo bay, turns'
-why_here_zh: 《Hubble Space Telescope (HST) grappled by Discovery》（NASA，1990-04-25）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Hubble Space Telescope (HST) grappled by Discovery's RMS during STS-31 (NASA, 1990-04-25) adds a 航天影像 sample
-  to the 太空 sequence for comparison across periods, media and visual conventions.
+description_zh: Hubble Space Telescope (HST) grappled by Discovery's RMS during STS-31 checkout（NASA，1990-04-25）——太空的航天影像，远方题材，列在天地主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: Hubble Space Telescope (HST) grappled by Discovery's RMS during STS-31 checkout (NASA, 1990-04-25) comes from
+  space and is made in spaceflight image. It belongs to the distance theme under the cosmos; read with other entries for differences
+  in composition, light and material.
+why_here_zh: NASA的Hubble Space Telescope (HST) grappled by Discovery's RMS during STS-31 checkout（1990-04-25）出现在太空序列，凭的是航天影像的质地与远方的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。
+why_here_en: In the space sequence, Hubble Space Telescope (HST) grappled by Discovery's RMS during STS-31 checkout (NASA,
+  1990-04-25) serves as an example of spaceflight image and distance imagery; set against works from the same region and elsewhere,
+  it shows how photography conventions carried on and changed over time.
 story_routes:
 - garden-still-life-seasons
 technique_tags:
@@ -112,14 +109,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1990-04-25, for comparison with related works across periods.
+purpose_en: Hubble Space Telescope (HST) grappled by Discovery's RMS during STS-31 checkout (NASA, 1990-04-25) enters the
+  space sequence as a spaceflight image specimen for comparison across periods.
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1990-04-25，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 太空序列的航天影像一栏里添上Hubble Space Telescope (HST) grappled by Discovery's RMS during STS-31 checkout（NASA，1990-04-25），供同题材作品交错参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Hubble Space Telescope (HST) grappled by Discovery's RMS during STS-31 checkout](https://photo20c.chenhua.net/photos/1990s/auto-38fb58fe-fc48c902.jpg)

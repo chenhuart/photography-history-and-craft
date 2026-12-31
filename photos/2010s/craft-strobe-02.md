@@ -69,17 +69,14 @@ note: '一张 2019 年 4 月 16 日拍摄的影室器材照片：闪光灯头与
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 092618f684751d3b3912fd76f40826df813563f3f63c86ac11c12a21ddc5342a
-description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《影室闪光灯与反光罩》，作者或署名为Dmitry Makeev，年代著录为2019-04-16。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo of studio equipment taken on April 16, 2019: flash head and metal reflector, photographed by Dmitry
-  Makeev, licensed under CC BY-SA 4.0; the title of the source site is "Studio Equipment - Flash and Reflector".
-
-  The original note is read as "the most basic method": the flash head and metal reflector in the studio - bare lamp plus
-  standard cover is the most basic form of studio flash, with hard light and strong directionality. The studio flash (strobe)
-  instantly discharges and solidifies movement; the modeling light allows you to see the light effect in advance - the color
-  temperature of'
-why_here_zh: 《影室闪光灯与反光罩》（Dmitry Makeev，2019-04-16）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Photo studio equipment - flash and reflectors.jpg (Dmitry Makeev, 2019-04-16) adds a 彩色照片 sample to the 跨地域 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Photo studio equipment - flash and reflectors.jpg（Dmitry Makeev，2019-04-16）——跨地域的彩色照片，技艺题材，列在技艺主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: Dmitry Makeev's Photo studio equipment - flash and reflectors.jpg (2019-04-16) renders the 技艺 theme in colour
+  photograph, within the craft line of transregional. Note how the view is framed, what is kept and what is left out, and
+  the marks the material leaves.
+why_here_zh: 跨地域序列用Photo studio equipment - flash and reflectors.jpg（Dmitry Makeev，2019-04-16）来代表彩色照片在技艺题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: 'Two things secure Photo studio equipment - flash and reflectors.jpg (Dmitry Makeev, 2019-04-16) its place in
+  the transregional sequence: its colour photograph medium and its comparability on the 技艺 theme; set with works from elsewhere,
+  photography traditions can be seen in flux.'
 story_routes:
 - material
 technique_tags:
@@ -101,7 +98,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2019-04-16, for comparison with related works across periods.
+purpose_en: Adds a colour photograph work to the transregional sequence — Photo studio equipment - flash and reflectors.jpg
+  (Dmitry Makeev, 2019-04-16) — for comparison with related entries.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -112,10 +110,12 @@ image_bytes: 668166
 image_original_sha256: 24b3342ea84db21e04b5d5082fbc57d6d7d5c3f3fc83cf013ab451d89a727183
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2019-04-16，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Photo studio equipment - flash and reflectors.jpg（Dmitry Makeev，2019-04-16）是跨地域序列新收的彩色照片样本，可与技艺主题下的其他作品互看。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

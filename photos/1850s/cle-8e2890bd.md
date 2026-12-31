@@ -74,17 +74,14 @@ note: '一张约 1853 至 1854 年的照片：题名「圣安东尼瀑布，隔�
   看这张照片先找水面上的建筑与雾汽：瀑布如何被当作「风景」与「资源」同时拍摄——两个身份的叠影，正是 1853 年美国的写真实录。佚名摄影师的记录，日后成了明尼阿波利斯城市史的第一层底土。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《St. Anthony Falls from Across the River》，作者或署名为作者不详（源站未著录），年代著录为c. 1853–54。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph from about 1853 to 1854: titled "St. Anthony Falls from Across the River," the subject of the
-  picture is St. Anthony Falls on the Minnesota River. Records without authorship, now in the collection of the Cleveland
-  Museum of Art, number 2002.40, open under CC0.
-
-  St. Anthony Falls is the only natural waterfall in the upper reaches of the Mississippi River. It is located in present-day
-  Minneapolis. In the mid-19th century, it was becoming the engine of the flour industry and hydropower - the waterfall was
-  the energy source and the image was the industrial archive. In the 1850s, the we'
-why_here_zh: 《St. Anthony Falls from Across the River》（作者不详（源站未著录），c. 1853–54）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: St. Anthony Falls from Across the River (作者不详（源站未著录）, c. 1853–54) adds a 纪实照片 sample to the 跨地域 sequence for
-  comparison across periods, media and visual conventions.
+description_zh: 跨地域的天地主题下收有风景题材的纪实照片作品St. Anthony Falls from Across the River（佚名，c. 1853–54）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: 'St. Anthony Falls from Across the River (an unknown maker, c. 1853–54) sits under the cosmos: transregional,
+  documentary photograph, landscape theme. It can be set against works on the landscape theme from other periods to see how
+  a different documentary photograph treats the same subject.'
+why_here_zh: 选入St. Anthony Falls from Across the River，是为了给跨地域序列的风景题材补一件纪实照片（佚名，c. 1853–54）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: St. Anthony Falls from Across the River (an unknown maker, c. 1853–54) is in the transregional sequence because
+  it turns the landscape theme into a documentary photograph image; read with other entries, differences of period and medium
+  come to the fore.
 story_routes:
 - landscape-empire-survey
 technique_tags:
@@ -106,14 +103,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated c. 1853–54, for comparison with related works across periods.
+purpose_en: St. Anthony Falls from Across the River (an unknown maker, c. 1853–54) enters the transregional sequence as a
+  documentary photograph specimen for comparison across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为c. 1853–54，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把St. Anthony Falls from Across the River（佚名，c. 1853–54）放进跨地域摄影的风景线索，与同序列的纪实照片作品互相参看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![St. Anthony Falls from Across the River](https://photo19c.chenhua.net/photos/1850s/cle-8e2890bd-a5b722b0.jpg)

@@ -77,17 +77,12 @@ note: '一帧 1998 年 12 月 6 日的航天影像：以黑暗太空为背景，
   补充：画面中舱体亮部与对接口朝向相机，背景为黑暗太空，无地面参照；帧出自 NASA 档案，摄于 1998 年 12 月 6 日交会阶段。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《Zarya approach》，作者或署名为NASA，年代著录为1998-12-06。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A space image from December 6, 1998: Against the background of dark space, Dawn is approaching the space
-  shuttle Endeavor, STS-88 mission, record signed NASA, public domain. The source recording shows that this is a scene during
-  the rendezvous.
-
-  Dawn has been flying independently in orbit for two weeks, waiting to be picked up by Endeavor; this image captures the
-  distant view of the "approach" stage: a module outlines in the darkness, approaching the camera and the orbiter. In the
-  first integration of the International Space Station, all the drama was compressed in this slow approach - there wa'
-why_here_zh: 《Zarya approach》（NASA，1998-12-06）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Zarya approach (NASA, 1998-12-06) adds a 航天影像 sample to the 太空 sequence for comparison across periods, media
-  and visual conventions.
+description_zh: Zarya approach（NASA，1998-12-06）收在天地主题之下，太空，航天影像，远方题材。它可与同地区及跨年代的远方题材作品对照，看同一种题材怎样被不同的航天影像处理。
+description_en: 'Zarya approach (NASA, 1998-12-06) sits under the cosmos: space, spaceflight image, distance theme. It can
+  be set against works on the distance theme from other periods to see how a different spaceflight image treats the same subject.'
+why_here_zh: 在太空序列里，Zarya approach（NASA，1998-12-06）是航天影像与远方题材的一件样本；与同地区及跨地域的作品对读，可看出太空摄影在年代与媒介上的延续。
+why_here_en: 'Two things secure Zarya approach (NASA, 1998-12-06) its place in the space sequence: its spaceflight image medium
+  and its comparability on the distance theme; set with works from elsewhere, photography traditions can be seen in flux.'
 story_routes:
 - light
 technique_tags:
@@ -109,14 +104,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1998-12-06, for comparison with related works across periods.
+purpose_en: Zarya approach (NASA, 1998-12-06) joins the space sequence as a spaceflight image point of reference on the distance
+  theme.
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1998-12-06，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 在太空远方线索里加入Zarya approach（NASA，1998-12-06），作为航天影像的一例与同序列作品互证。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Zarya approach](https://photo20c.chenhua.net/photos/1990s/auto-950dcd52-30fc4d2c.jpg)

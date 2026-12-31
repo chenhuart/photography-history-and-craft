@@ -80,17 +80,14 @@ note: '一张约 1900 年的黑白纪实照片：从大金字塔（Great Pyramid
   看这张照片先找河谷的绿线与沙漠的黄线，再找河谷尽头隐约的城郭：一张照片里的埃及，就是这两条线夹出的全部舞台，而视线尽头是它三千年的纵深。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于西亚·北非图像序列的纪实照片文献《Egyptian views. The Pyramids of Gizeh.》，作者或署名为Matson Collection，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A black-and-white documentary photo from about 1900: overlooking the Nile Valley from the Great Pyramid,
-  number matpc.00100, from the "Images of Egypt" series. Attribution of record to G. Eric and Edith Matson (Matson Collection),
-  Library of Congress, glass negative, public domain.
-
-  The relationship between the pyramids and the Nile Valley is the basic composition of Egyptian civilization: the valley
-  is the oasis and the line of life, and the pyramids are landmarks on the edge of the desert. At the turn of the century,
-  the pyramid was not only an archaeological site, but also a must-visit place'
-why_here_zh: 《Egyptian views. The Pyramids of Gizeh.》（Matson Collection，1900）为西亚·北非序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Egyptian views. The Pyramids of Gizeh. (Matson Collection, 1900) adds a 纪实照片 sample to the 西亚·北非 sequence for
-  comparison across periods, media and visual conventions.
+description_zh: Egyptian views. The Pyramids of Gizeh.（Matson Collection，1900）为西亚·北非的纪实照片作品，题材属风景，与同序列的天地主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: 'Egyptian views. The Pyramids of Gizeh. (Matson Collection, 1900) sits under the cosmos: West Asia and North
+  Africa, documentary photograph, landscape theme. It can be set against works on the landscape theme from other periods to
+  see how a different documentary photograph treats the same subject.'
+why_here_zh: 在西亚·北非的风景题材条目之间，Egyptian views. The Pyramids of Gizeh.（Matson Collection，1900）以纪实照片的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: Matson Collection's Egyptian views. The Pyramids of Gizeh. (1900) appears in the West Asia and North Africa sequence
+  for the texture of its documentary photograph and its handling of the landscape theme; placed with works from other periods,
+  lines of continuity and break become clearer.
 story_routes:
 - light
 technique_tags:
@@ -112,14 +109,17 @@ related:
 - aic-ibsamboul-colosse-medial-enfoui-du-speos-d-1849
 - aic-karnak-propylone-du-temple-de-khons-thebes-1849
 - aic-le-sphynx-vu-de-face-egypte-moyenne-plate-1849
-purpose_en: Adds a 纪实照片 sample to the 西亚·北非 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Egyptian views. The Pyramids of Gizeh. (Matson Collection, 1900) fills a documentary photograph place in the West
+  Asia and North Africa sequence, allowing comparison of composition and materials.
 collection_tier: core
-purpose_zh: 为西亚·北非图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Matson Collection的Egyptian views. The Pyramids of Gizeh.（1900）为西亚·北非序列补上一件纪实照片，可与同代及后世的同类作品对看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Egyptian views. The Pyramids of Gizeh.](https://photo20c.chenhua.net/photos/1900s/auto-55fee843-1f2f03b2.jpg)

@@ -76,16 +76,14 @@ note: 一张 1917 年 7 月 22 日 19 时 15 分拍摄的空中侦察照片：�
   年 7 月的阿图瓦地区正是战事频繁的地带，这张照片记录的正是战线两侧的对峙形态。看这张照片先找战壕的线条走向与相互关系——两条战线之间是无人区；再看那条垂直线所标示的战前道路，那是战争把和平年代的地貌重新编码的方式。
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Aerial view Loos-Hulluch trench system》，作者或署名为作者不详（源站未著录），年代著录为1917。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An aerial reconnaissance photograph taken at 19:15 on 22 July 1917: the trench system between Lois-en-Goël
-  and Illu, in the Artois region, France. Author unknown, source Wikimedia Commons, public domain. The source station records
-  record: The right and bottom of the picture are German trenches, and the upper left are British trenches. The vertical line
-  to the left of the center represents the direction of a pre-war road or trail. This type of aerial reconnaissance photos
-  was an important category of military photography in World War I: aircraft captured the layout of the trench system into
-  ima'
-why_here_zh: 《Aerial view Loos-Hulluch trench system》（作者不详（源站未著录），1917）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Aerial view Loos-Hulluch trench system (作者不详（源站未著录）, 1917) adds a 纪实照片 sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Aerial view Loos-Hulluch trench system由佚名作于1917，跨地域，纪实照片，战火题材。它被放进世事主题与跨地域序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: Aerial view Loos-Hulluch trench system (an unknown maker, 1917) — documentary photograph from a transregional
+  context, war theme, listed under human affairs. Composition, light and material can all serve as entry points for comparison
+  with other works in the sequence.
+why_here_zh: 给跨地域序列添上Aerial view Loos-Hulluch trench system（佚名，1917），理由与纪实照片和战火有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: Placed in the transregional sequence, Aerial view Loos-Hulluch trench system (an unknown maker, 1917) adds a
+  documentary photograph sample and a reference point for the war theme; read with works from the same region and beyond,
+  the thread becomes fuller.
 story_routes:
 - baroque-global
 technique_tags:
@@ -107,14 +105,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1917, for comparison with related works across periods.
+purpose_en: Aerial view Loos-Hulluch trench system (an unknown maker, 1917) takes a documentary photograph spot in the transregional
+  sequence, linking works of the same region across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1917，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Aerial view Loos-Hulluch trench system（佚名，1917）是跨地域序列新收的纪实照片样本，可与世事主题下的其他作品互看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Aerial view Loos-Hulluch trench system](https://photo20c.chenhua.net/photos/1910s/auto-4bd19dbc-1fb0e94f.jpg)

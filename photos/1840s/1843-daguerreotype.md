@@ -77,17 +77,13 @@ note: '一张约 1843 年的银版照片：画面是一个人把自己留在画�
   看这张照片先找画面的正负反转：银版在斜光下才显出真容，这是 19 世纪看照片的固定动作，也是这块铜版至今还在做的事——把 1843 年一个人的在场，固定成不可复制的一块金属。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的银版文献《一个人把自己拍进了画室》，作者或署名为作者不详（源站未著录），年代著录为约 1843。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A daguerreotype, circa 1843, of a man alone in his studio—presumably an image of the photographer in his
-  studio, author unknown, now in the collection of the Cleveland Museum of Art, open to CC0.
-
-  In 1839, Daguerre announced the daguerreotype. Within a few years, some people turned the camera around and pointed it at
-  themselves: before, to leave "I am here", you had to rely on a brush and other people''s hands; after that, you can do it
-  yourself. There was no negative in the daguerreotype, and each copper plate photographed was a unique one. The exposure
-  took tens of seconds, and the subject had'
-why_here_zh: 《一个人把自己拍进了画室》（作者不详（源站未著录），约 1843）为欧洲序列提供一件银版样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 一个人把自己拍进了画室 (作者不详（源站未著录）, 约 1843) adds a 银版 sample to the 欧洲 sequence for comparison across periods, media and
-  visual conventions.
+description_zh: 一个人把自己拍进了画室（佚名，约 1843）——欧洲的银版，痕迹题材，列在技艺主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: The Europe work 一个人把自己拍进了画室 (an unknown maker, 约 1843) is made in daguerreotype plate. Note the arrangement
+  of the subject, the setting behind it, and the grain and marks particular to the daguerreotype plate.
+why_here_zh: 欧洲序列收下一个人把自己拍进了画室（佚名，约 1843），看的是它以银版处理痕迹题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。与跨地域的条目并置时，年代与媒介造成的差异更清楚。
+why_here_en: In the Europe sequence, 一个人把自己拍进了画室 (an unknown maker, 约 1843) is used as a daguerreotype plate sample of the
+  traces theme; entries from the same region and from elsewhere can be set against it, making shifts in photography tradition
+  visible.
 story_routes:
 - landscape-empire-survey
 technique_tags:
@@ -109,14 +105,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 银版 sample to the 欧洲 sequence, dated 约 1843, for comparison with related works across periods.
+purpose_en: Adds an unknown maker's 一个人把自己拍进了画室 (约 1843) to the Europe sequence as a further daguerreotype plate sample to
+  read alongside related works.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件银版样本，年代著录为约 1843，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 一个人把自己拍进了画室（佚名，约 1843）是欧洲序列新收的银版样本，可与技艺主题下的其他作品互看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![一个人把自己拍进了画室](https://photo19c.chenhua.net/photos/1840s/1843-daguerreotype-4b2a9b00.jpg)

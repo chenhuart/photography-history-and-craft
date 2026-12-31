@@ -79,17 +79,14 @@ note: '一张约 1900 年的纪实照片：美国西北综合电话公司（Gene
   1900 年代仍是电话业的主流：接线员靠塞绳与插孔接通每一对用户，机房的空间排布围绕操作效率展开。这类机房影像是电信史的重要现场材料。交换机房的空间排布围绕操作效率展开：接线员的位置、线路的走向与设备的间距，都是电信工程学的早期形态。这类机房影像因此也是办公室空间史的基层材料。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《General Telephone Company of the Northwest, Interior of Exchange Room, ca. 1900.》，作者或署名为File
-  URL IIIF manifest Catalog record，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo, circa 1900, of the interior of the switch room of the General Telephone Company of the
-  Northwest. Record attributed to unknown author, from DPLA Digital Collection, open via Wikimedia Commons, public domain.
-
-  The source station directory explains the source: the transcript on the back of the photo reads "Everett. Buildings. General
-  Telephone Company of the Northwest. Interior. Exchange room. ca. 1900.", with the words "Snohomish" on the back. The telephone
-  exchange room is the heart of telecommunications infrastructure: it is where operators manually answer every call. When'
-why_here_zh: 《General Telephone Company of the Northwest, Interi》（File URL IIIF manifest Catal，1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: General Telephone Company of the Northwest, Interior of Exchange Room, (File URL IIIF manifest Catalog reco,
-  1900) adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: General Telephone Company of the Northwest, Interior of Exchange Room, ca. 1900. - DPLA - da75d4b665cc000e7a0c9212bed7b2bf（佚名，1900）出自佚名之手，跨地域，纪实照片。它属于街巷题材，归在人间主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: 'General Telephone Company of the Northwest, Interior of Exchange Room, ca. 1900. - DPLA - da75d4b665cc000e7a0c9212bed7b2bf
+  (an unknown maker, 1900) sits under the human world: transregional, documentary photograph, streets theme. It can be set
+  against works on the streets theme from other periods to see how a different documentary photograph treats the same subject.'
+why_here_zh: 给跨地域序列添上General Telephone Company of the Northwest, Interior of Exchange Room, ca. 1900. - DPLA - da75d4b665cc000e7a0c9212bed7b2bf（佚名，1900），理由与纪实照片和街巷有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: 'General Telephone Company of the Northwest, Interior of Exchange Room, ca. 1900. - DPLA - da75d4b665cc000e7a0c9212bed7b2bf
+  (an unknown maker, 1900) joins the transregional sequence because it pairs documentary photograph with the streets theme:
+  it can be read against entries from other periods and other regions alike.'
 story_routes:
 - faith-visualized
 technique_tags:
@@ -111,14 +108,18 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Within the transregional sequence, General Telephone Company of the Northwest, Interior of Exchange Room, ca.
+  1900. - DPLA - da75d4b665cc000e7a0c9212bed7b2bf (an unknown maker, 1900) provides a documentary photograph point of comparison
+  on the streets theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进跨地域序列的纪实照片：General Telephone Company of the Northwest, Interior of Exchange Room, ca. 1900. - DPLA - da75d4b665cc000e7a0c9212bed7b2bf（佚名，1900），与同一脉络的其他条目互相参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![General Telephone Company of the North](https://photo20c.chenhua.net/photos/1900s/auto-b8540ca1-510bc5ce.jpg)

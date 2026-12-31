@@ -74,17 +74,14 @@ note: '一张 1850 年代中期的照片，源站题名「Mr. Leroux in the Role
   看这张照片先看戏装与姿态：演员在台上扮成角色，照片把角色再扮成「影像」——两层扮演叠加，一张剧照因此是戏剧史的切片——莫里哀的台词活在剧场里，阿尔塞斯特的姿态活在照片里。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Mr. Leroux in the Role of Alceste in Le Misanthrope》，作者或署名为Julien Vallou de Villeneuve，年代著录为mid-1850s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo from the mid-1850s, titled "Mr. Leroux in the Role of Alceste in Le Misanthrope" - a still of Mr.
-  Leroux playing Alceste in Moliere''s "The Misanthrope". Record signed Julien Vallou de Villeneuve (French, 1795–1866), who
-  had a background in early photography and lithography in Paris, and was already engaged in photography in the 1850s. Now
-  in the collection of the Cleveland Museum of Art (No. 1997.42), open to CC0.
-
-  Drama stills were a new subject matter for photography in the 1850s: characters on stage were fixed by lights, and photography
-  left a "performance archive" for the drama - ch'
-why_here_zh: 《Mr. Leroux in the Role of Alceste in Le Misanthrop》（Julien Vallou de Villeneuve，mid-1850s）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Mr. Leroux in the Role of Alceste in Le Misanthrope (Julien Vallou de Villeneuve, mid-1850s) adds a 纪实照片 sample
-  to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: Mr. Leroux in the Role of Alceste in Le Misanthrope（Julien Vallou de Villeneuve，mid-1850s）以纪实照片完成，属于跨地域的街巷题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: The transregional work Mr. Leroux in the Role of Alceste in Le Misanthrope (Julien Vallou de Villeneuve, mid-1850s)
+  is made in documentary photograph. Note the arrangement of the subject, the setting behind it, and the grain and marks particular
+  to the documentary photograph.
+why_here_zh: Julien Vallou de Villeneuve的Mr. Leroux in the Role of Alceste in Le Misanthrope（mid-1850s）出现在跨地域序列，凭的是纪实照片的质地与街巷的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。
+why_here_en: In the transregional sequence, Mr. Leroux in the Role of Alceste in Le Misanthrope (Julien Vallou de Villeneuve,
+  mid-1850s) serves as an example of documentary photograph and streets imagery; set against works from the same region and
+  elsewhere, it shows how photography conventions carried on and changed over time.
 story_routes:
 - city-streets
 technique_tags:
@@ -106,14 +103,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated mid-1850s, for comparison with related works across periods.
+purpose_en: Within the transregional sequence, Mr. Leroux in the Role of Alceste in Le Misanthrope (Julien Vallou de Villeneuve,
+  mid-1850s) provides a documentary photograph point of comparison on the streets theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为mid-1850s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Mr. Leroux in the Role of Alceste in Le Misanthrope（Julien Vallou de Villeneuve，mid-1850s）在跨地域序列中占一个纪实照片的位置，便于比较同题材作品的构图与材料。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Mr. Leroux in the Role of Alceste in Le Misanthrope](https://photo19c.chenhua.net/photos/1850s/cle-0b506c6f-759de455.jpg)

@@ -79,17 +79,12 @@ note: '一帧 2026 年 4 月的影像：猎户座飞船掠过月球边缘时拍�
   月面无反射光的暗部与地球亮部的对比，是阿波罗式构图的经典语言——一帧照片里装着两个世界的边界。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《猎户座上的「地落」》，作者或署名为NASA，年代著录为2026-04-06。它来自NASA，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An image from April 2026: "Groundfall" captured when the Orion spacecraft passed by the edge of the moon
-  - the earth is sinking below the lunar horizon. The record is signed NASA, the source is also NASA, a U.S. government work,
-  public domain. NASA''s description says that it echoes the famous "Earthrise".
-
-  "Earthrise" is the rise of the Earth as seen by the Apollo 8 crew from lunar orbit in 1968; "Earthset" is its mirror image
-  - the sinking of the Earth. More than half a century has passed, the equipment has been changed, and the people have changed
-  a whole generation, but the direction of gaze'
-why_here_zh: 《猎户座上的「地落」》（NASA，2026-04-06）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 猎户座上的「地落」 (NASA, 2026-04-06) adds a 航天影像 sample to the 太空 sequence for comparison across periods, media and visual
-  conventions.
+description_zh: 猎户座上的「地落」（NASA，2026-04-06）是太空的一件航天影像作品，题材属远方，归在天地主题之下。看的时候可留意它怎样安排画面主体、如何处理航天影像的表面与层次；题名、作者与年代均依来源页著录。
+description_en: 猎户座上的「地落」 (NASA, 2026-04-06) comes from space and is made in spaceflight image. It belongs to the distance
+  theme under the cosmos; read with other entries for differences in composition, light and material.
+why_here_zh: 把猎户座上的「地落」（NASA，2026-04-06）放进太空序列，既补航天影像样本，也给远方题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。把它放回这一脉络，能看出材料与观看方式上的差别。
+why_here_en: In the space sequence, 猎户座上的「地落」 (NASA, 2026-04-06) is used as a spaceflight image sample of the distance theme;
+  entries from the same region and from elsewhere can be set against it, making shifts in photography tradition visible.
 story_routes:
 - gold-screen-decoration
 technique_tags:
@@ -111,14 +106,16 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 2026-04-06, for comparison with related works across periods.
+purpose_en: 猎户座上的「地落」 (NASA, 2026-04-06) enters the space sequence as a spaceflight image specimen for comparison across periods.
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为2026-04-06，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 太空序列又多了一件航天影像：猎户座上的「地落」（NASA，2026-04-06），可与远方题材的其他作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![猎户座上的「地落」](https://photo21c.chenhua.net/photos/2020s/2026-earthset-4336f8b2.jpg)

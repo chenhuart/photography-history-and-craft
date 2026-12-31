@@ -82,17 +82,13 @@ note: '一张 1900 年前的影像记录：题为「Краузе Николай 
   看这张照片先找肖像的姿态与服饰：姓名之外的信息全在画面里；再想收藏来源——一张来自私人收藏的照片，本身就是家庭记忆的实物。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于中亚图像序列的纪实照片文献《Краузе Николай Иеронимович !》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An image record from before 1900: the photo titled "Краузе Николай Иеронимович" - Nikolai Hieronimovich Krause.
-  The author of the record is unknown, sourced from Wikimedia Commons, public domain; the source site description has only
-  one sentence: Из личной коллекции фотографий (from a private photo collection), and indicates that the date is earlier than
-  1900.
-
-  This photo belongs to a personal collection of portrait photos: the name given in the title shows that this is a portrait
-  of a person, and Krause’s surname and given name show his German background (Krause is a German surname). In Centra'
-why_here_zh: 《Краузе Николай Иеронимович !》（作者不详（源站未著录），1900）为中亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Краузе Николай Иеронимович ! (作者不详（源站未著录）, 1900) adds a 纪实照片 sample to the 中亚 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: Краузе Николай Иеронимович !（佚名，1900）收在人间主题之下，中亚，纪实照片，街巷题材。它可与同地区及跨年代的街巷题材作品对照，看同一种题材怎样被不同的纪实照片处理。
+description_en: an unknown maker's Краузе Николай Иеронимович ! (1900) renders the streets theme in documentary photograph,
+  within the human world line of Central Asia. Note how the view is framed, what is kept and what is left out, and the marks
+  the material leaves.
+why_here_zh: 中亚序列收下Краузе Николай Иеронимович !（佚名，1900），看的是它以纪实照片处理街巷题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: 'Краузе Николай Иеронимович ! (an unknown maker, 1900) joins the Central Asia sequence because it pairs documentary
+  photograph with the streets theme: it can be read against entries from other periods and other regions alike.'
 story_routes:
 - children-mothers-family
 technique_tags:
@@ -114,14 +110,17 @@ related:
 - curated-ca-1865-saddle-gear-of-central-asians-wd-a4c8b4
 - curated-ca-1865-types-of-nationalities-in-the-tu-1887df
 - curated-ca-1865-types-of-nationalities-in-the-tu-52c08b
-purpose_en: Adds a 纪实照片 sample to the 中亚 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Adds Краузе Николай Иеронимович ! (an unknown maker, 1900) to the Central Asia sequence as a documentary photograph
+  sample for comparison across periods.
 collection_tier: core
-purpose_zh: 为中亚图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Краузе Николай Иеронимович !（佚名，1900）是中亚序列新收的纪实照片样本，可与人间主题下的其他作品互看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Краузе Николай Иеронимович !](https://photo20c.chenhua.net/photos/1900s/auto-eec891e0-b02c0030.jpg)

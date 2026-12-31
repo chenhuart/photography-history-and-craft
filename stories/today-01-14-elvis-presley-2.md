@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Elvis-nixon.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Bill_Elvis_Paul.jpg
 chapters:
 - title: 缘起
   text: 在1956年10月，他第一次出演了电影《铁血柔情》（Love Me Tender）。1958年，他应召入伍。两年后重返唱片录制事业，在1960年代投身许多普雷斯利一生最为人批判的好莱坞电影的拍摄和伴随的电影原声带前，制作了部分他在商业上最成功的作品。1968年随着离开7年的演唱事业，他在复出特别表演电视节目《Elvis》重返舞台并广受好评，并展开大型的拉斯维加斯长期演唱会和接连的高利润的巡回演出。1973年普雷斯利主演了第一场由全球性卫星广播的演唱会《Aloha
@@ -46,9 +48,10 @@ chapters:
     caption: 艾维斯·皮礼士利 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 83
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 埃尔维斯·亚伦·普雷斯利（英语：Elvis Aaron Presley，1935年1月8日—1977年8月16日），美国摇滚男歌手、演员，被视为20世纪中期最重要的文化符号之一，号称“摇滚乐之王”（King of Rock and Roll）或简称“王”（the King）。在华语世界，他以外号“猫王”（King of Cats／Cat King）为人熟知。推动了摇滚乐（Rock and Roll）在全球的普及与爆发。 普雷斯利出生于密西西比州图珀洛，他的孪生哥哥在生前死产。13岁时，他随家人搬至田纳西州的孟菲斯居住。1954年在太阳唱片公司和制作人山姆·菲利普斯录制了一首歌开始了他的音乐生涯。在吉他手史考地·摩尔和贝斯手比尔·布莱克的合作下，普雷斯利是早期将乡村音乐和节奏蓝调融合洛卡比里、uptempo与基调强节奏使流行化的歌手。汤姆·帕克上校（真名：安德列·冯·凯克）从RCA公司安排的交易中立下合同，掌理了这位歌手二十余年。1956年普雷斯利发行第一支RCA的单曲《伤心旅馆》（"Heartbreak Hotel"）并得到美国的排行榜冠军。普雷斯利在一系列成功的电视联播网的表演和许多的排行榜冠军唱片后，被视为摇滚乐的先驱。他对歌曲激励性的诠释和具争议性的性感肢体表现风格，在公民权利运动的开端非常有效地结合穿越种族界限的影响力，使他极度知名——也具备争议。

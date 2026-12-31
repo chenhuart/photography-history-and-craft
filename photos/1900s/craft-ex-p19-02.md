@@ -68,16 +68,17 @@ note: '一张 1900 年前后铁路相册细节的照片：内容为信号楼照�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: e67b66b0a84f2489e21a7b3bd1f3beb4de414ad6c9e12ddf739985f13af9433d
-description_zh: 本页是一件收录于欧洲图像序列的摄影文献《老铁路相册细节》，作者或署名为whatsthatpicture from Hanwell, London, U，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Detail of a railway album from around 1900: A photograph of a signal building believed to have been taken
-  at Harrow & Wealdstone, England, uploaded by London Hanwell''s whatsthatpicture, sourced from Wikimedia Commons and licensed
-  under CC BY 2.0. The picture shows the sepia tone of old photos - the signal building is the nerve center of the railway
-  system, where switches and approaches are controlled. The railway company has left a large number of archival photos for
-  it: each signal building is an inconspicuous but deadly small building on the route map; this "Old Railway Album" binds
-  the scat'
-why_here_zh: 《老铁路相册细节》（whatsthatpicture from Hanwel，1900）为欧洲序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Vintage Railway Album- 3 (detail) - signal box possibly at Harrow & We (whatsthatpicture from Hanwell, Lond,
-  1900) adds a 摄影 sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+description_zh: Vintage Railway Album- 3 (detail) - signal box possibly at Harrow & Wealdstone (4728309305).jpg（whatsthatpicture
+  from Hanwell, London, UK，1900）是一件欧洲摄影作品，题材为历史。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: Vintage Railway Album- 3 (detail) - signal box possibly at Harrow & Wealdstone (4728309305).jpg (whatsthatpicture
+  from Hanwell, London, UK, 1900) is a photography work from Europe, belonging to the history theme under history. Look first
+  at how the subject is arranged and how the surface of the photography is handled; title, maker and date follow the source
+  record.
+why_here_zh: 欧洲序列收下Vintage Railway Album- 3 (detail) - signal box possibly at Harrow & Wealdstone (4728309305).jpg（whatsthatpicture
+  from Hanwell, London, UK，1900），看的是它以摄影处理历史题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: 'Vintage Railway Album- 3 (detail) - signal box possibly at Harrow & Wealdstone (4728309305).jpg (whatsthatpicture
+  from Hanwell, London, UK, 1900) joins the Europe sequence because it pairs photography with the history theme: it can be
+  read against entries from other periods and other regions alike.'
 story_routes:
 - continuous-narrative
 technique_tags:
@@ -99,7 +100,8 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 摄影 sample to the 欧洲 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Brings Vintage Railway Album- 3 (detail) - signal box possibly at Harrow & Wealdstone (4728309305).jpg (whatsthatpicture
+  from Hanwell, London, UK, 1900) into the Europe sequence as a photography reference point for the history theme.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 20century
@@ -110,10 +112,13 @@ image_bytes: 51874
 image_original_sha256: a1373c78759c1a6310784ac4ff09cb92445b8c1700c8a6afc579add00fc4c2a6
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件摄影样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: whatsthatpicture from Hanwell, London, UK的Vintage Railway Album- 3 (detail) - signal box possibly at Harrow &
+  Wealdstone (4728309305).jpg（1900）为欧洲序列补上一件摄影，可与同代及后世的同类作品对看。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![老铁路相册细节](https://upload.wikimedia.org/wikipedia/commons/c/cf/Vintage_Railway_Album-_3_%28detail%29_-_signal_box_possibly_at_Harrow_%26_Wealdstone_%284728309305%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)

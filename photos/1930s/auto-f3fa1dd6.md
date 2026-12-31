@@ -89,17 +89,14 @@ note: '一张 1938 年的伦敦家庭肖像照片：肯尼迪家族合影。摄�
   看这张照片先数成员与排位——家族群像的秩序；一张照片里的肯尼迪一家，是二十世纪政治家族的第一张标准像，摄影家的名字与家族的名字同样响亮。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Kennedy family portrait photograph (KFC-008-019-p0001)》，作者或署名为Dorothy Wilding，年代著录为1938。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A London family portrait from 1938: the Kennedy family together. Photography by Dorothy Wilding; image by
-  Kennedy Family Library (KFC-008-019-p0001). Source website description: This family portrait was taken at 14 Princes Gate,
-  London (the official residence of the U.S. Ambassador) when Joseph P. Kennedy, Sr. was serving as the U.S. Ambassador to
-  the United Kingdom; standing from left to right are Kathleen Kennedy, Joseph P. Kennedy, Jr., Jean Kennedy, Eunice Kennedy,
-  Ambassador Kennedy, Rosemary Kennedy and John Kennedy. Open domain via Wikimedia Commons.
-
-  The main part of the picture is a fa'
-why_here_zh: 《Kennedy family portrait photograph (KFC-008-019-p0》（Dorothy Wilding，1938）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Kennedy family portrait photograph (KFC-008-019-p0001) (Dorothy Wilding, 1938) adds a 纪实照片 sample to the 跨地域
-  sequence for comparison across periods, media and visual conventions.
+description_zh: Kennedy family portrait photograph (KFC-008-019-p0001)（Dorothy Wilding，1938）是跨地域的一件纪实照片作品，题材属面孔，归在人间主题之下。看的时候可留意它怎样安排画面主体、如何处理纪实照片的表面与层次；题名、作者与年代均依来源页著录。
+description_en: The transregional work Kennedy family portrait photograph (KFC-008-019-p0001) (Dorothy Wilding, 1938) is made
+  in documentary photograph. Note the arrangement of the subject, the setting behind it, and the grain and marks particular
+  to the documentary photograph.
+why_here_zh: Kennedy family portrait photograph (KFC-008-019-p0001)（Dorothy Wilding，1938）之所以在跨地域序列里，是因为它把面孔题材做成了纪实照片的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: 'Adding Kennedy family portrait photograph (KFC-008-019-p0001) (Dorothy Wilding, 1938) to the transregional sequence
+  has to do with documentary photograph and faces: it gives this thread one more comparable work and gives transregional comparison
+  a foothold.'
 story_routes:
 - myth-epic-fable
 technique_tags:
@@ -121,14 +118,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1938, for comparison with related works across periods.
+purpose_en: Kennedy family portrait photograph (KFC-008-019-p0001) (Dorothy Wilding, 1938) joins the transregional sequence
+  as a documentary photograph point of reference on the faces theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1938，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Kennedy family portrait photograph (KFC-008-019-p0001)（1938）放在跨地域人间主题下，作为纪实照片样本与同序列作品互参。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Kennedy family portrait photograph (KFC-008-019-p0001)](https://photo20c.chenhua.net/photos/1930s/auto-f3fa1dd6-71fb2745.jpg)

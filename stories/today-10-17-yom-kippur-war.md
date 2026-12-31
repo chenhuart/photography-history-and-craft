@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Destroyed_Israeli_armor_near_Ismailia.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Damaged_BMP-1.jpg
 chapters:
 - title: 缘起
   text: 美国在这场战争中采取了干涉行动以帮助以色列，但同时欧美国家担心石油输出国组织会因此停止向其出售石油以及关闭苏伊士运河。战争结束后，阿拉伯国家对欧美和以色列的仇恨进一步增强，同时阿拉伯国家在战争期间将原油价格从战争前的不到3美元一桶提升到接近12美元一桶，迫使美国寻求其他方法满足自身的能源需要（如降低限速和室内温度，以及研究水力压裂技术等）。赎罪日战争是阿拉伯国家在二战之后第一次发起同时反对欧美的联合行动。
@@ -43,9 +45,10 @@ chapters:
     caption: 赎罪日战争 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 83
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 赎罪日战争（希伯来语：מִלְחֶמֶת יוֹם הַכִּפּוּרִים‬，罗马化：Mil°ḥȩmȩt Yŵm HaK̇iṗẇriym；阿拉伯语：حَرْب أُكْتُوبَر，罗马化：Ḥar°b ʾˈUk°tuwbar；又称第四次中东战争、斋月战争、十月战争）发生于1973年10月6日至10月26日，起源于埃及与叙利亚分别攻击六年前六日战争中被以色列占领的西奈半岛和戈兰高地。战争的头一至两日埃叙联盟占了上风，但此后战况逆转。至第二周，叙军退出戈兰高地。在西奈方面，以军穿过两个集团军之间的空隙，越过原来的停火线苏伊士运河，直到联合国停火令生效为止。 这场战争对多个国家产生了深远影响。相较之前埃叙约联盟在六日战争惨败，阿拉伯世界从这场战争初期的军事胜利中找到信心；而以色列意识到即使在战术上取得一时的胜利，也无法确保能持续在军事上战胜阿拉伯国家。这些变化给之后的和平进程铺平道路。1978年《戴维营和约》和隔年《埃以和约》促进退还西奈半岛土地，使埃以关系正常化，埃及成为首个承认以色列的阿拉伯国家，同时埃及持续远离苏联以至完全脱离其势力范围，转为亲美国的独立外交政策，苏伊士运河也重开了。

@@ -91,18 +91,17 @@ note: '一张 1901 年的玻璃底片照片：美国华盛顿特区西北区 E �
   看这张照片先找转角理发店的招牌与门面，再数同街的其他商铺——一条街的商业生态，就藏在店招的密度里。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《View of E Street, N.W., North side, looking East from 13th Street with barber sh》，作者或署名为Library
-  of Congress，年代著录为1901。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1901 glass negative photo: The north side of E Street, N.W., Washington, D.C., looking east from 13th Street.
-  There is a barber shop and other shops on the corner. From the collection of the Library of Congress, No. LCCN2016646806.
-  The glass negative measures 13×18 cm (5×7 format). It is open to the public domain through Wikimedia Commons. The source
-  station is included in the "Miscellaneous Items in High Demand" collection.
-
-  During the urban expansion of Washington, D.C., at the turn of the century, the E Street area was a mixed residential and
-  commercial neighborhood; the corner barber shop'
-why_here_zh: 《View of E Street, N.W., North side, looking East f》（Library of Congress，1901）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: View of E Street, N.W., North side, looking East from 13th Street with (Library of Congress, 1901) adds a 纪实照片
-  sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: View of E Street, N.W., North side, looking East from 13th Street with barber shop on the corner with other
+  nearby businesses（Library of Congress，1901）收在人间主题之下，跨地域，纪实照片，街巷题材。它可与同地区及跨年代的街巷题材作品对照，看同一种题材怎样被不同的纪实照片处理。
+description_en: 'View of E Street, N.W., North side, looking East from 13th Street with barber shop on the corner with other
+  nearby businesses (Library of Congress, 1901) is executed in documentary photograph and belongs to the streets theme of
+  transregional. There is much to compare: the placing of the subject, the handling of empty space and the texture of the
+  material.'
+why_here_zh: View of E Street, N.W., North side, looking East from 13th Street with barber shop on the corner with other nearby
+  businesses（Library of Congress，1901）进入跨地域序列，补的是纪实照片与街巷题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: View of E Street, N.W., North side, looking East from 13th Street with barber shop on the corner with other nearby
+  businesses (Library of Congress, 1901) is in the transregional sequence because it turns the streets theme into a documentary
+  photograph image; read with other entries, differences of period and medium come to the fore.
 story_routes:
 - sky-sea-mountain-sublime
 technique_tags:
@@ -124,14 +123,19 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1901, for comparison with related works across periods.
+purpose_en: Within the transregional sequence, View of E Street, N.W., North side, looking East from 13th Street with barber
+  shop on the corner with other nearby businesses (Library of Congress, 1901) provides a documentary photograph point of comparison
+  on the streets theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1901，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把View of E Street, N.W., North side, looking East from 13th Street with barber shop on the corner with other nearby
+  businesses（Library of Congress，1901）放进跨地域摄影的街巷线索，与同序列的纪实照片作品互相参看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![View of E Street, N.W., North side, lo](https://photo20c.chenhua.net/photos/1900s/auto-9ed0c877-1ca48897.jpg)

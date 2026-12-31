@@ -85,17 +85,16 @@ note: '一张 1900 年的纪实照片：圣地亚哥县 Santa Margarita 牧场�
   Margarita 牧场是圣地亚哥县历史最悠久的牧场之一，其影像记录了加州牧场从西班牙牧业传统向大牧场经营过渡的阶段。溪流与灌木的地理细节是牧场选址的实证。牧场放牧影像的地理价值在于可定位性：溪流、灌木与地形的组合可以在地图上找到对应位置。这类照片因此也是牧场边界与土地利用研究的空间证据。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Cattle grazing in the open near a small stream on the Santa Margarita cattle ran》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1900 documentary photo of cattle grazing in a clearing near a stream at Santa Margarita Ranch in San Diego
-  County. Record attribution unknown, Source: Wikimedia Commons, Public Domain, accession number CHS-2358.
-
-  The source recorded the scene: less than fifty cattle grazing near a stream in a pasture, with a bush next to it. Natural
-  images of California ranches were mostly taken at the turn of the century by ranchers or professional photographers to document
-  the property and landscape. When looking at this photo, first pay attention to the relationship between the distribution
-  of cattle and t'
-why_here_zh: 《Cattle grazing in the open near a small stream on 》（作者不详（源站未著录），1900）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Cattle grazing in the open near a small stream on the Santa Margarita  (作者不详（源站未著录）, 1900) adds a 纪实照片 sample
-  to the 北美 sequence for comparison across periods, media and visual conventions.
+description_zh: 作为北美的一件纪实照片，Cattle grazing in the open near a small stream on the Santa Margarita cattle ranch in San Diego
+  County, 1900 (CHS-2358)（佚名，1900）把街巷题材放在人间主题里呈现。看画面时可先找到视线落点，再看纪实照片的材质怎样改变观看的节奏。
+description_en: Cattle grazing in the open near a small stream on the Santa Margarita cattle ranch in San Diego County, 1900
+  (CHS-2358) (an unknown maker, 1900) — documentary photograph from North America, streets theme, listed under the human world.
+  Composition, light and material can all serve as entry points for comparison with other works in the sequence.
+why_here_zh: Cattle grazing in the open near a small stream on the Santa Margarita cattle ranch in San Diego County, 1900
+  (CHS-2358)归入北美序列，着眼点在纪实照片与街巷两个面向：1900的这件作品可与同序列跨时段条目对照，也让北美摄影的脉络多一个坐标。
+why_here_en: Cattle grazing in the open near a small stream on the Santa Margarita cattle ranch in San Diego County, 1900
+  (CHS-2358) was chosen to give the North America sequence a documentary photograph work on the streets theme (an unknown
+  maker, 1900); it reads well against entries from the same region and from other periods.
 story_routes:
 - feast-chess-market
 technique_tags:
@@ -117,14 +116,19 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Adds a documentary photograph work to the North America sequence — Cattle grazing in the open near a small stream
+  on the Santa Margarita cattle ranch in San Diego County, 1900 (CHS-2358) (an unknown maker, 1900) — for comparison with
+  related entries.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 作为北美的纪实照片例证，Cattle grazing in the open near a small stream on the Santa Margarita cattle ranch in San Diego County,
+  1900 (CHS-2358)（1900）可与本序列人间主题下的作品并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Cattle grazing in the open near a smal](https://photo20c.chenhua.net/photos/1900s/auto-b9db1c74-1164cc07.jpg)

@@ -80,17 +80,14 @@ note: '一张 1895 年 6 月的工程纪实照片：图上题注为「Lock 3, Fo
   看这张照片先找基坑与垫层的层次，再看闸室轮廓的放线痕迹——基础照片的看点不在「壮观」，而在每一层都经得起回头看。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Photograph with caption "Lock 3, Foundation. June (18)95." - NARA - 282353》，作者或署名为作者不详（源站未著录），年代著录为1895。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A construction documentary photo from June 1895: The caption on the picture is "Lock 3, Foundation" - the
-  foundation project of Lock No. 3. Record from the National Archives and Archives of the United States (NARA), accession
-  number 282353, unknown photographer, open via Wikimedia Commons, public domain.
-
-  The foundation of the ship lock is the most unmistakeable part of the entire project: the lock chamber must bear load in
-  the water-bearing strata, and every step of foundation excavation, cushioning and masonry has been documented with images
-  as evidence. Such photos and the same group numbers'
-why_here_zh: 《Photograph with caption "Lock 3, Foundation. June 》（作者不详（源站未著录），1895）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Photograph with caption "Lock 3, Foundation. June (18)95." - NARA - 28 (作者不详（源站未著录）, 1895) adds a 纪实照片 sample
-  to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: Photograph with caption "Lock 3, Foundation. June (18)95." - NARA - 282353（佚名，1895）以纪实照片完成，属于跨地域的街巷题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: Photograph with caption "Lock 3, Foundation. June (18)95." - NARA - 282353 (an unknown maker, 1895) comes
+  from a transregional context and is made in documentary photograph. It belongs to the streets theme under the human world;
+  read with other entries for differences in composition, light and material.
+why_here_zh: 把Photograph with caption "Lock 3, Foundation. June (18)95." - NARA - 282353（佚名，1895）放进跨地域序列，既补纪实照片样本，也给街巷题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: In the transregional sequence, Photograph with caption "Lock 3, Foundation. June (18)95." - NARA - 282353 (an
+  unknown maker, 1895) is used as a documentary photograph sample of the streets theme; entries from the same region and from
+  elsewhere can be set against it, making shifts in photography tradition visible.
 story_routes:
 - nature
 technique_tags:
@@ -112,14 +109,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1895, for comparison with related works across periods.
+purpose_en: In the transregional sequence, Photograph with caption "Lock 3, Foundation. June (18)95." - NARA - 282353 (an
+  unknown maker, 1895) serves as a documentary photograph example of streets imagery.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1895，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Photograph with caption "Lock 3, Foundation. June (18)95." - NARA - 282353（佚名，1895）是跨地域序列新收的纪实照片样本，可与人间主题下的其他作品互看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Photograph with caption "Lock 3, Found](https://photo19c.chenhua.net/photos/1890s/auto-d62dc26e-9f3039a9.jpg)

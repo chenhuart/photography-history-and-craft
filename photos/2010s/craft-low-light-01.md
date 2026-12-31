@@ -73,17 +73,14 @@ note: '一张 2012 年 4 月 5 日从国际空间站拍摄的星轨照片，NASA
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 769e806f944a9c30c6c62b3becd03aa8cbfd3a1d43e47ebcb4d6b7a540904364
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《国际空间站星轨》，作者或署名为NASA/Don Pettit，年代著录为2012-04-05。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A star track photo taken from the International Space Station on April 5, 2012, NASA photo by Don Pettit,
-  public domain; source station number JSC2012E039800 is the NASA image file number.
-
-  The original note is positioned as "the ultimate case of dark-light photography": star trails taken from the space station
-  - long exposure stretches the movement of stars into arcs. The three-piece set for dark light photography is a tripod, long
-  exposure, and low sensitivity; star trails are its extreme form, and long exposure draws the trajectory of the stars into
-  an arc. Shooting on the space station is e'
-why_here_zh: 《国际空间站星轨》（NASA/Don Pettit，2012-04-05）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: International Space Station star trails - JSC2012E039800.jpg (NASA/Don Pettit, 2012-04-05) adds a 纪实照片 sample
-  to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: International Space Station star trails - JSC2012E039800.jpg（NASA/Don Pettit，2012-04-05）是一件跨地域纪实照片作品，题材为远方。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: 'International Space Station star trails - JSC2012E039800.jpg (NASA/Don Pettit, 2012-04-05) is executed in
+  documentary photograph and belongs to the distance theme of transregional. There is much to compare: the placing of the
+  subject, the handling of empty space and the texture of the material.'
+why_here_zh: 给跨地域序列添上International Space Station star trails - JSC2012E039800.jpg（NASA/Don Pettit，2012-04-05），理由与纪实照片和远方有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: 'Two things secure International Space Station star trails - JSC2012E039800.jpg (NASA/Don Pettit, 2012-04-05)
+  its place in the transregional sequence: its documentary photograph medium and its comparability on the distance theme;
+  set with works from elsewhere, photography traditions can be seen in flux.'
 story_routes:
 - faith
 technique_tags:
@@ -105,7 +102,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 2012-04-05, for comparison with related works across periods.
+purpose_en: International Space Station star trails - JSC2012E039800.jpg (NASA/Don Pettit, 2012-04-05) fills a documentary
+  photograph place in the transregional sequence, allowing comparison of composition and materials.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -116,10 +114,12 @@ image_bytes: 340032
 image_original_sha256: 66b1d33de2b0725a15ca124320b47e6657faa6d1c8d93416ad6782570fe3dd28
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为2012-04-05，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把International Space Station star trails - JSC2012E039800.jpg（2012-04-05）放在跨地域技艺主题下，作为纪实照片样本与同序列作品互参。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

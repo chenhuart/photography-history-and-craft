@@ -68,15 +68,16 @@ note: '一张 2017 年 11 月 25 日由 Giuseppe Milo 拍摄的纽约斑马线�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 58a4816b9c0a2c6a61b810f81d79b65943207c482a0f0124a35e82291daa64ec
-description_zh: 本页是一件收录于北美图像序列的摄影文献《纽约斑马线》，作者或署名为Giuseppe Milo，年代著录为25 November 2017, 18:28:46 (UTC)。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A black and white street photo of a zebra crossing in New York taken by Giuseppe Milo on November 25, 2017:
-  Record source Wikimedia Commons, licensed CC BY 3.0. The picture shows a black-and-white street shot at a zebra crossing
-  in New York: decide the composition first and wait for people to get into position - the old formula for the decisive moment;
-  the black and white processing returns the picture to the shape and tone: umbrellas, shadows and pedestrians rub shoulders,
-  and relationships happen in half a second. The zebra crossing in New York is the "theater" of street photography, and eve'
-why_here_zh: 《纽约斑马线》（Giuseppe Milo，25 November 2017, 18:28:46 (UTC)）为北美序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Pedestrian Crossing New York Black And White Street Photography (23901 (Giuseppe Milo, 25 November 2017, 18:28:46
-  (UTC)) adds a 摄影 sample to the 北美 sequence for comparison across periods, media and visual conventions.
+description_zh: Pedestrian Crossing New York Black And White Street Photography (239013123).jpeg（Giuseppe Milo，25 November
+  2017, 18:28:46 (UTC)）收在技艺主题之下，北美，摄影，街巷题材。它可与同地区及跨年代的街巷题材作品对照，看同一种题材怎样被不同的摄影处理。
+description_en: 'Pedestrian Crossing New York Black And White Street Photography (239013123).jpeg (Giuseppe Milo, 25 November
+  2017, 18:28:46 (UTC)) sits under craft: North America, photography, streets theme. It can be set against works on the streets
+  theme from other periods to see how a different photography treats the same subject.'
+why_here_zh: Pedestrian Crossing New York Black And White Street Photography (239013123).jpeg（Giuseppe Milo，25 November 2017,
+  18:28:46 (UTC)）被收进北美序列，看重的是它的摄影质地与街巷题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: 'Two things secure Pedestrian Crossing New York Black And White Street Photography (239013123).jpeg (Giuseppe
+  Milo, 25 November 2017, 18:28:46 (UTC)) its place in the North America sequence: its photography medium and its comparability
+  on the streets theme; set with works from elsewhere, photography traditions can be seen in flux.'
 story_routes:
 - gold-screen-decoration
 technique_tags:
@@ -98,8 +99,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 摄影 sample to the 北美 sequence, dated 25 November 2017, 18:28:46 (UTC), for comparison with related works
-  across periods.
+purpose_en: Adds Pedestrian Crossing New York Black And White Street Photography (239013123).jpeg (Giuseppe Milo, 25 November
+  2017, 18:28:46 (UTC)) to the North America sequence as a photography sample for comparison across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -110,10 +111,13 @@ image_bytes: 229021
 image_original_sha256: 245c2af32255550560e8f696e610c5b41654e9da535bf91535f005ce0f754c93
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件摄影样本，年代著录为25 November 2017, 18:28:46 (UTC)，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Pedestrian Crossing New York Black And White Street Photography (239013123).jpeg（Giuseppe Milo，25 November 2017,
+  18:28:46 (UTC)）补入北美序列，用来观察摄影在同一地区不同年代的变化。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

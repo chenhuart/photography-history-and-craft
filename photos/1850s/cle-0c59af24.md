@@ -74,17 +74,14 @@ note: '一张约 1852 年的照片，源站题名「Rocks at Livermead near Torq
   看这张照片先找岩石的轮廓与海面的光：一块被拍成「风景」的海岸——1852 年的照片里，地质与审美已经分不开，照片本身就是观看方式；海岬、岩石、天光，三样东西各占画面三分之一，构图干净得像教科书。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Rocks at Livermead near Torquay (England)》，作者或署名为John Dillwyn Llewelyn，年代著录为c. 1852。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph from around 1852, titled "Rocks at Livermead near Torquay (England)" - the rocks at Livermead
-  near Torquay, England. Record attributed to John Dillwyn Llewelyn (British, 1810–1882), Welsh scientist and early photographer,
-  now in the collection of the Cleveland Museum of Art (no. 1987.29), open to CC0.
-
-  Livermead is a rocky headland on the Devon coast that was a summer and walking place in the mid-19th century. Llewelyn was
-  one of the earliest practitioners of photography in the British scientific community. He often photographed geology and
-  landscapes at the seaside and in the coun'
-why_here_zh: 《Rocks at Livermead near Torquay (England)》（John Dillwyn Llewelyn，c. 1852）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Rocks at Livermead near Torquay (England) (John Dillwyn Llewelyn, c. 1852) adds a 纪实照片 sample to the 欧洲 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: 作为欧洲的一件纪实照片，Rocks at Livermead near Torquay (England)（John Dillwyn Llewelyn，c. 1852）把街巷题材放在人间主题里呈现。看画面时可先找到视线落点，再看纪实照片的材质怎样改变观看的节奏。
+description_en: Rocks at Livermead near Torquay (England), made by John Dillwyn Llewelyn in c. 1852, is from Europe, in documentary
+  photograph, on the streets theme. It sits within the human world and the Europe sequence, to be read beside works of the
+  same region and of other periods; details follow the source page.
+why_here_zh: 给欧洲序列添上Rocks at Livermead near Torquay (England)（John Dillwyn Llewelyn，c. 1852），理由与纪实照片和街巷有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: 'Adding Rocks at Livermead near Torquay (England) (John Dillwyn Llewelyn, c. 1852) to the Europe sequence has
+  to do with documentary photograph and streets: it gives this thread one more comparable work and gives transregional comparison
+  a foothold.'
 story_routes:
 - africa-latinamerica-oceania
 technique_tags:
@@ -106,14 +103,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated c. 1852, for comparison with related works across periods.
+purpose_en: Within the Europe sequence, Rocks at Livermead near Torquay (England) (John Dillwyn Llewelyn, c. 1852) provides
+  a documentary photograph point of comparison on the streets theme.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为c. 1852，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Rocks at Livermead near Torquay (England)（John Dillwyn Llewelyn，c. 1852）收入欧洲序列，让纪实照片在这一段年代里有了可比对的一件。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Rocks at Livermead near Torquay (England)](https://photo19c.chenhua.net/photos/1850s/cle-0c59af24-dd5470b5.jpg)

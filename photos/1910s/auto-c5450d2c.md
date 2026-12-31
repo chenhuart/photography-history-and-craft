@@ -81,17 +81,14 @@ note: '一张 1910 年 7 月的摄影棚肖像：站在椅子上的婴儿。记�
   来源为维基共享资源，公有领域。看这张照片先注意影棚背景布与椅子的摆位：背景简洁、道具单一，是棚拍的标准配置——这张照片的价值不在独创性，而在它记录了一个普通家庭在 1910 年为婴儿留影的常规仪式。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Portrait photograph of baby standing on chair 1910》，作者或署名为作者不详（源站未著录），年代著录为1910。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A studio portrait from July 1910: baby standing on chair. Record from the University of Miami Library Digital
-  Collection (Snyder Collection), photo ordered by Mrs. Sam Brandenberg, open via Wikimedia Commons, public domain; subject
-  headings: Baby, Child, Chair, and Portrait Photography.
-
-  At the turn of the century, most of the baby photos were taken in local studios, with parents or relatives ordering them
-  as souvenirs. "Standing on a chair" was a common pose in that era - using a chair to fix the child''s body, and obtaining
-  an angle slightly above the eye level in the composition. The order re'
-why_here_zh: 《Portrait photograph of baby standing on chair 1910》（作者不详（源站未著录），1910）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Portrait photograph of baby standing on chair 1910 (作者不详（源站未著录）, 1910) adds a 纪实照片 sample to the 跨地域 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Portrait photograph of baby standing on chair 1910（佚名，1910）出自佚名之手，跨地域，纪实照片。它属于面孔题材，归在人间主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: Portrait photograph of baby standing on chair 1910 (an unknown maker, 1910) is a work from a transregional
+  context in documentary photograph on the faces theme. Composition, light and the handling of the material all reward a close
+  look; catalogue details follow the source page.
+why_here_zh: 给跨地域序列添上Portrait photograph of baby standing on chair 1910（佚名，1910），理由与纪实照片和面孔有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: 'Portrait photograph of baby standing on chair 1910 (an unknown maker, 1910) joins the transregional sequence
+  because it pairs documentary photograph with the faces theme: it can be read against entries from other periods and other
+  regions alike.'
 story_routes:
 - gold-screen-decoration
 technique_tags:
@@ -113,14 +110,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1910, for comparison with related works across periods.
+purpose_en: Adds an unknown maker's Portrait photograph of baby standing on chair 1910 (1910) to the transregional sequence
+  as a further documentary photograph sample to read alongside related works.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1910，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进跨地域序列的纪实照片：Portrait photograph of baby standing on chair 1910（佚名，1910），与同一脉络的其他条目互相参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Portrait photograph of baby standing o](https://photo20c.chenhua.net/photos/1910s/auto-c5450d2c-a3a24944.jpg)

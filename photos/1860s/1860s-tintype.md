@@ -77,17 +77,12 @@ note: '一张 1860 年代的美国锡版照（tintype）：画面主体是一位
   看这张照片先找衣饰与姿态：一张锡版照里的普通人，如何借一块铁皮在档案里留下姓名——这是摄影民主化最朴素的一帧。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的锡版文献《安迪·威尔逊的锡版照》，作者或署名为作者不详（源站未著录），年代著录为1860s。它来自史密森尼 非裔美国人历史文化馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An American tintype from the 1860s: the subject is a black man named Andy Wilson. Record without attribution
-  to the author, now in the collection of the Smithsonian National Museum of African American History and Culture, open under
-  CC0; the source site is not attached. Collection records describe him as a Civil War-era servant known as a "contraband."
-
-  Patented in 1853, tintypes used cheap iron plates instead of glass negatives. They were the most affordable portraits of
-  the Civil War era: short exposures, reproducible, unafraid of falling, and shot in large numbers by soldiers and freedmen.
-  "'
-why_here_zh: 《安迪·威尔逊的锡版照》（作者不详（源站未著录），1860s）为北美序列提供一件锡版样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 安迪·威尔逊的锡版照 (作者不详（源站未著录）, 1860s) adds a 锡版 sample to the 北美 sequence for comparison across periods, media and
-  visual conventions.
+description_zh: 安迪·威尔逊的锡版照由佚名作于1860s，北美，锡版，面孔题材。它被放进人间主题与北美序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: 安迪·威尔逊的锡版照 (an unknown maker, 1860s) — tintype from North America, faces theme, listed under the human world.
+  Composition, light and material can all serve as entry points for comparison with other works in the sequence.
+why_here_zh: 北美序列用安迪·威尔逊的锡版照（佚名，1860s）来代表锡版在面孔题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。把它放回这一脉络，能看出材料与观看方式上的差别。
+why_here_en: 'Two things secure 安迪·威尔逊的锡版照 (an unknown maker, 1860s) its place in the North America sequence: its tintype
+  medium and its comparability on the faces theme; set with works from elsewhere, photography traditions can be seen in flux.'
 story_routes:
 - pilgrimage-trade-colonization
 technique_tags:
@@ -109,14 +104,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 锡版 sample to the 北美 sequence, dated 1860s, for comparison with related works across periods.
+purpose_en: Adds an unknown maker's 安迪·威尔逊的锡版照 (1860s) to the North America sequence as a further tintype sample to read alongside
+  related works.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件锡版样本，年代著录为1860s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为北美序列添一件锡版：安迪·威尔逊的锡版照，佚名，1860s——可与跨年代条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![安迪·威尔逊的锡版照](https://photo19c.chenhua.net/photos/1860s/1860s-tintype-1b17a689.jpg)

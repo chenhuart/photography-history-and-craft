@@ -77,18 +77,14 @@ note: '一帧摄于 1865 至 1868 年间、并于 1869 至 1870 年出版的印�
   看这张照片先找湖床的干涸痕迹：龟裂或盐渍的地面如何记录水位；再看岛上陵墓的体量——水退之后，建筑成为陆地上的孤岛，构图的力量正来自这种对比。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《The Driedup Lake and Island of the Tomb, Togluckabad》，作者或署名为Louis-Théophile Marie Rousselet，年代著录为1865–68,
-  published 1869–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph of an Indian landscape taken between 1865 and 1868 and published in 1869 and 1870: The Driedup
-  Lake and Island of the Tomb, Togluckabad. The record is signed Louis-Théophile Marie Rousselet (1845–1929, French). Currently
-  in the collection of the Cleveland Museum of Art, accession number 2022.58.25, open under CC0.
-
-  The source site does not attach a separate description of the scene; from the title, we can tell that the scene is a dry
-  lake and a mausoleum on an island in the middle of the lake: the lake bed, island and tomb buildings constitute the historical
-  landscape of Togluckaba'
-why_here_zh: 《The Driedup Lake and Island of the Tomb, Togluckab》（Louis-Théophile Marie Rousse，1865–68, published 1869–70）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The Driedup Lake and Island of the Tomb, Togluckabad (Louis-Théophile Marie Rousselet, 1865–68, published 1869–70)
-  adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: The Driedup Lake and Island of the Tomb, Togluckabad（Louis-Théophile Marie Rousselet，1865–68, published 1869–70）以纪实照片完成，属于跨地域的街巷题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: Under the human world comes the documentary photograph work The Driedup Lake and Island of the Tomb, Togluckabad
+  (Louis-Théophile Marie Rousselet, 1865–68, published 1869–70) from a transregional context, on the streets theme. Watch
+  how the eye is led, how light and dark are spread, and how the surface of the material reads.
+why_here_zh: The Driedup Lake and Island of the Tomb, Togluckabad（Louis-Théophile Marie Rousselet，1865–68, published 1869–70）在跨地域序列中的位置由两点决定：纪实照片的媒材身份，以及街巷题材上的可比性；与跨地区作品并置，可见摄影传统的流变。
+why_here_en: 'The Driedup Lake and Island of the Tomb, Togluckabad (Louis-Théophile Marie Rousselet, 1865–68, published 1869–70)
+  joins the transregional sequence because it pairs documentary photograph with the streets theme: it can be read against
+  entries from other periods and other regions alike.'
 story_routes:
 - baroque-global
 technique_tags:
@@ -110,15 +106,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1865–68, published 1869–70, for comparison with related works across
-  periods.
+purpose_en: Within the transregional sequence, The Driedup Lake and Island of the Tomb, Togluckabad (Louis-Théophile Marie
+  Rousselet, 1865–68, published 1869–70) provides a documentary photograph point of comparison on the streets theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1865–68, published 1869–70，便于与同地区及跨时段条目对照阅读。
+purpose_zh: The Driedup Lake and Island of the Tomb, Togluckabad——跨地域序列中的纪实照片条目（1865–68, published 1869–70），供与同地区及跨区域的街巷题材作品对读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![The Driedup Lake and Island of the Tomb, Togluckabad](https://photo19c.chenhua.net/photos/1860s/cle-ba5793b0-d676448f.jpg)

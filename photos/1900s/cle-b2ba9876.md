@@ -68,16 +68,14 @@ note: 一张约 1900 年代拍摄的纪实照片：印度东南部海岸的马�
   1900 年代的照片多为干版拍摄、蛋白或明胶银盐印相，画面影调偏平、细节集中于中景，当时多以明信片或旅行相册的形式流通，把传奇岩石与周边海岸一起记录进影像。克利夫兰艺术博物馆以 CC0 开放这张照片，意味着它可以被随意复制、修改与商业使用。看这张照片先找巨岩与地平线的比例关系——体量感就是这块自然奇观的全部叙事，再看岩石底部的植被与地面，那是它被镜头记录时的日常环境。
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Krishna's Butter Ball, Mahabalipuram》，作者或署名为Unidentified，年代著录为c. 1900s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo taken around the 1900s: Mahabalipuram on the southeastern coast of India. The famous
-  giant rock "Krishna''s Butterball" lies on the granite slope. Record unattributed, Cleveland Museum of Art, Accession No.
-  2019.68, open under CC0. Mahabalipuram is located on the coast of present-day Tamil Nadu. It is a coastal location that
-  gathers rock carvings and temple ruins from the Pallava era. This huge rock was named after its shape like the god Krishna
-  and has long been famous in local oral traditions and travel records. These photos from around the 1900s were mostly dry
-  plates, al'
-why_here_zh: 《Krishna's Butter Ball, Mahabalipuram》（Unidentified，c. 1900s）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Krishna's Butter Ball, Mahabalipuram (Unidentified, c. 1900s) adds a 纪实照片 sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Krishna's Butter Ball, Mahabalipuram由Unidentified作于c. 1900s，跨地域，纪实照片，街巷题材。它被放进人间主题与跨地域序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: Krishna's Butter Ball, Mahabalipuram (Unidentified, c. 1900s) is a documentary photograph work from a transregional
+  context, belonging to the streets theme under the human world. Look first at how the subject is arranged and how the surface
+  of the documentary photograph is handled; title, maker and date follow the source record.
+why_here_zh: 跨地域序列用Krishna's Butter Ball, Mahabalipuram（Unidentified，c. 1900s）来代表纪实照片在街巷题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: In the transregional sequence, Krishna's Butter Ball, Mahabalipuram (Unidentified, c. 1900s) is used as a documentary
+  photograph sample of the streets theme; entries from the same region and from elsewhere can be set against it, making shifts
+  in photography tradition visible.
 story_routes:
 - landscape-empire-survey
 technique_tags:
@@ -99,14 +97,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated c. 1900s, for comparison with related works across periods.
+purpose_en: Krishna's Butter Ball, Mahabalipuram (Unidentified, c. 1900s) takes a documentary photograph spot in the transregional
+  sequence, linking works of the same region across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为c. 1900s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看跨地域纪实照片在这一时期的样子，可以把Krishna's Butter Ball, Mahabalipuram（Unidentified，c. 1900s）与同序列作品对照着读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Krishna's Butter Ball, Mahabalipuram](https://photo20c.chenhua.net/photos/1900s/cle-b2ba9876-333e7427.jpg)

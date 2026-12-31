@@ -66,15 +66,14 @@ note: '一张 2016 年 11 月 17 日由 Kyle Murfin kwmurf 拍摄的洛杉矶车
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 98adec4b5e9d711f21d9de6075d5a226f53135d5ac1e29d51bd42864bb39905d
-description_zh: 本页是一件收录于北美图像序列的彩色照片文献《洛杉矶车灯轨迹》，作者或署名为Kyle Murfin kwmurf，年代著录为2016-11-17。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo of headlight trails in Los Angeles by Kyle Murfin kwmurf on November 17, 2016: Record via Unsplash,
-  source Wikimedia Commons, CC0. The picture shows the trajectory of car lights at night in Los Angeles: a second-level shutter
-  turns the traffic into light calligraphy - the still road surface is the skeleton, and the light strips are the handwriting;
-  Los Angeles is a classic scene for traffic photography: under long exposure, the headlights stretch into a continuous strip
-  of light, the geometry of the street and the direction of the light together form the picture, and the city becomes a'
-why_here_zh: 《洛杉矶车灯轨迹》（Kyle Murfin kwmurf，2016-11-17）为北美序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Traffic light trails in LA (Unsplash).jpg (Kyle Murfin kwmurf, 2016-11-17) adds a 彩色照片 sample to the 北美 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Traffic light trails in LA (Unsplash).jpg（Kyle Murfin kwmurf，2016-11-17）收在技艺主题之下，北美，彩色照片，技艺题材。它可与同地区及跨年代的技艺题材作品对照，看同一种题材怎样被不同的彩色照片处理。
+description_en: A colour photograph work from North America, Traffic light trails in LA (Unsplash).jpg (Kyle Murfin kwmurf,
+  2016-11-17) presents the 技艺 theme under craft. Find where the eye settles first, then see how the colour photograph surface
+  changes the pace of looking.
+why_here_zh: 选入Traffic light trails in LA (Unsplash).jpg，是为了给北美序列的技艺题材补一件彩色照片（Kyle Murfin kwmurf，2016-11-17）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: Traffic light trails in LA (Unsplash).jpg (Kyle Murfin kwmurf, 2016-11-17) is in the North America sequence because
+  it turns the 技艺 theme into a colour photograph image; read with other entries, differences of period and medium come to
+  the fore.
 story_routes:
 - faces
 technique_tags:
@@ -96,7 +95,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 北美 sequence, dated 2016-11-17, for comparison with related works across periods.
+purpose_en: In the North America sequence, Traffic light trails in LA (Unsplash).jpg (Kyle Murfin kwmurf, 2016-11-17) serves
+  as a colour photograph example of 技艺 imagery.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -107,10 +107,12 @@ image_bytes: 313818
 image_original_sha256: 567623b0dbb0b778f7a0f41fcf23110b5963b90a3645ae37ba2ebae78db00730
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件彩色照片样本，年代著录为2016-11-17，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Traffic light trails in LA (Unsplash).jpg——北美序列中的彩色照片条目（2016-11-17），供与同地区及跨区域的技艺题材作品对读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Dolly_parton_grand_ole_opry.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Roy_Acuff_1950.JPG
 chapters:
 - title: 缘起
   text: 在大奥普里播出，至今仍是乡村音乐的最高成就之一。在乡村音乐史的数千场演出中，只有超过225场在大奥普里播出。在2024年，大约有75场。正如蒂娜·贝尼特斯-埃文斯（Tina Benitez-Evans）在《美国歌曲作家》（American
@@ -46,9 +48,10 @@ chapters:
     caption: 大奥普里 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 83
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 大奥普里（英语：Grand Ole Opry）是美国一档乡村音乐电台广播实况节目，每周在晚间演出2至5次（随季节调整）。该节目由乔治·D·海于1925年11月28日创立，初名“WSM谷仓舞”（WSM Barn Dance），在田纳西州纳什维尔WSM电台上播放。1927年改为现名。现由奥普里娱乐公司（Opry Entertainment，NBC环球、Atairos和大股东莱曼酒店物业的合资企业）运营，是美国广播史上持续运营时间最长的节目之一。节目以传承乡村音乐及其历史为宗旨，汇聚著名歌手与当红新秀，呈现乡村音乐、蓝草音乐、美式根源音乐、民谣和福音音乐，有时还会播出喜剧和喜剧小品。每年吸引全球数十万现场观众及数百万广播与网络听众。 1930年代，该节目开始聘请专业人士，并将时长延长至4小时。当时，WSM的广播功率已达5万瓦，该节目也在近30个州成为周六晚间音乐传统节目。1939年，该节目在NBC广播电台首次全国播出。1943年，大奥普里搬到了其最著名的故址——赖曼礼堂。随着大奥普里重要性的提升，纳什维尔市也随之发展成为美国的“乡村音乐之都”。大奥普里对纳什维尔意义非凡，在进入纳什维尔大都会区/戴维森县境时，驾车者所看到的欢迎标语上，都标明了这是大奥普里的“故乡”。

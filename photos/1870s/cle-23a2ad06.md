@@ -73,17 +73,13 @@ note: '一张 1873 年的纪实照片：「The Island Pagoda」——一座塔�
   看这张照片先分清三层：塔、岛屿的植被与水面如何各占画面——Thomson 的宗教建筑影像从不单独拍建筑，建筑与环境的关系才是主体；再看塔的层檐与剪影，那是判断建筑形制的入口。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《The Island Pagoda》，作者或署名为John Thomson，年代著录为1873。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo from 1873: "The Island Pagoda" - a view of the island temple from a tower. Record signed
-  as John Thomson (Scotland, 1837–1921), Source Cleveland Museum of Art, Collection No. 2026.61, Open CC0 1.0. The source
-  station is recorded in a simplified form, and the pictures are described in accordance with the title and the conventions
-  of this batch of photos.
-
-  Thomson was a pioneer of Scottish photography. From 1871 to 1877, he was commissioned to systematically photograph East
-  Asia - China, the Straits Settlements and Japan. He left a large number of images. In 1873, he was in th'
-why_here_zh: 《The Island Pagoda》（John Thomson，1873）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The Island Pagoda (John Thomson, 1873) adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: The Island Pagoda（John Thomson，1873）是跨地域的一件纪实照片作品，题材属风景，归在天地主题之下。看的时候可留意它怎样安排画面主体、如何处理纪实照片的表面与层次；题名、作者与年代均依来源页著录。
+description_en: The Island Pagoda (John Thomson, 1873) is a documentary photograph work from a transregional context, belonging
+  to the landscape theme under the cosmos. Look first at how the subject is arranged and how the surface of the documentary
+  photograph is handled; title, maker and date follow the source record.
+why_here_zh: The Island Pagoda（John Thomson，1873）被收进跨地域序列，看重的是它的纪实照片质地与风景题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: 'Adding The Island Pagoda (John Thomson, 1873) to the transregional sequence has to do with documentary photograph
+  and landscape: it gives this thread one more comparable work and gives transregional comparison a foothold.'
 story_routes:
 - fresco-mosaic-manuscript
 technique_tags:
@@ -105,14 +101,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1873, for comparison with related works across periods.
+purpose_en: Brings The Island Pagoda (John Thomson, 1873) into the transregional sequence as a documentary photograph reference
+  point for the landscape theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1873，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 作为跨地域的纪实照片例证，The Island Pagoda（1873）可与本序列天地主题下的作品并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![The Island Pagoda](https://photo19c.chenhua.net/photos/1870s/cle-23a2ad06-2b126753.jpg)

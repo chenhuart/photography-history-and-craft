@@ -82,17 +82,13 @@ note: '一张 1948 年的柏林空运纪实照片：一架民航注册的 Avro T
   看这张照片先认两架飞机：都铎的椭圆机身与 Halifax 的双发布局——一家航空公司的机队，就这样被战争征成了补给线。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Avro Tudor - The Berlin Airlift 1948 -》，作者或署名为作者不详（源站未著录），年代著录为1948。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo of Berlin airlift in 1948: a civil aviation registered Avro Tudor C5 transport aircraft
-  G-AKBZ "Star Falcon", owned by British South American Airways (BSAA), at Winsdorf Airport; the Eagle Air Handley Page Halifax
-  transport aircraft G-ALEF "Red Eagle" can also be seen in the background. The author of the record is unknown (the source
-  site does not record it). The image belongs to the collection of the Imperial War Museum (No. HU 98417), and is open to
-  the public domain through Wikimedia Commons.
-
-  During the Berlin Airlift, the British government requisitioned civil aviation'
-why_here_zh: 《Avro Tudor - The Berlin Airlift 1948 -》（作者不详（源站未著录），1948）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Avro Tudor - The Berlin Airlift 1948 - (作者不详（源站未著录）, 1948) adds a 纪实照片 sample to the 欧洲 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Avro Tudor - The Berlin Airlift 1948 -（佚名，1948）出自佚名之手，欧洲，纪实照片。它属于战火题材，归在世事主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: Under human affairs comes the documentary photograph work Avro Tudor - The Berlin Airlift 1948 - (an unknown
+  maker, 1948) from Europe, on the war theme. Watch how the eye is led, how light and dark are spread, and how the surface
+  of the material reads.
+why_here_zh: 在欧洲的战火题材条目之间，Avro Tudor - The Berlin Airlift 1948 -（佚名，1948）以纪实照片的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: 'Adding Avro Tudor - The Berlin Airlift 1948 - (an unknown maker, 1948) to the Europe sequence has to do with
+  documentary photograph and war: it gives this thread one more comparable work and gives transregional comparison a foothold.'
 story_routes:
 - continuous-narrative
 technique_tags:
@@ -114,14 +110,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1948, for comparison with related works across periods.
+purpose_en: Adds Avro Tudor - The Berlin Airlift 1948 - (an unknown maker, 1948) to the Europe sequence as a documentary photograph
+  sample for comparison across periods.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1948，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 1948的欧洲纪实照片参照：Avro Tudor - The Berlin Airlift 1948 -，可与相邻时段的作品并置阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Avro Tudor - The Berlin Airlift 1948 -](https://photo20c.chenhua.net/photos/1940s/auto-2bb4bafd-1aa298c5.jpg)

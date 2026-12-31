@@ -79,17 +79,14 @@ note: '一张 1876 至 1885 年间的北美纪实照片：行驶在怀俄明州�
   看这张照片先找高架桥的结构：铸铁桁架与桥墩的高度；再看火车的位置——画面里的火车既是主角也是尺度，桥的高度靠它来证明。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Railroad1860》，作者或署名为Charles Roscoe Savage，年代著录为1876。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photograph of North America from 1876 to 1885: a train traveling on the Dale Creek Iron Viaduct
-  in Wyoming. Attribution to American photographer Charles Roscoe Savage, open via Wikimedia Commons, public domain.
-
-  The source station record states: The picture shows a train traveling on the Dale Creek Railway Viaduct. The source is unknown
-  and the date is approximately 1876 to 1885. The Dale Creek Viaduct is an engineering relic of the Union Pacific Railroad:
-  the cast-iron viaduct spans the canyon and is a showcase of the engineering technology of the Transrail era. It is also
-  the mo'
-why_here_zh: 《Railroad1860》（Charles Roscoe Savage，1876）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Railroad1860 (Charles Roscoe Savage, 1876) adds a 纪实照片 sample to the 北美 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: Railroad1860（Charles Roscoe Savage，1876）出自Charles Roscoe Savage之手，北美，纪实照片。它属于街巷题材，归在人间主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: 'Railroad1860 (Charles Roscoe Savage, 1876) is executed in documentary photograph and belongs to the streets
+  theme of North America. There is much to compare: the placing of the subject, the handling of empty space and the texture
+  of the material.'
+why_here_zh: 在北美的街巷题材条目之间，Railroad1860（Charles Roscoe Savage，1876）以纪实照片的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: In the North America sequence, Railroad1860 (Charles Roscoe Savage, 1876) is used as a documentary photograph
+  sample of the streets theme; entries from the same region and from elsewhere can be set against it, making shifts in photography
+  tradition visible.
 story_routes:
 - children-mothers-family
 technique_tags:
@@ -111,14 +108,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1876, for comparison with related works across periods.
+purpose_en: In the North America sequence, Railroad1860 (Charles Roscoe Savage, 1876) serves as a documentary photograph example
+  of streets imagery.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1876，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看北美纪实照片在这一时期的样子，可以把Railroad1860（Charles Roscoe Savage，1876）与同序列作品对照着读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Railroad1860](https://photo19c.chenhua.net/photos/1870s/auto-723aaee4-9bd4eeda.png)

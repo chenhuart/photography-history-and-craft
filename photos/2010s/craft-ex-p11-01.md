@@ -71,17 +71,15 @@ note: '一张 2018 年 6 月 14 日傍晚拍摄的建筑照片：维也纳人民
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 60eb2a8669408119bc7ab8b3b4f1a442bf0c2a5eb14fd4f976552b312d943004
-description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《忒修斯神庙》，作者或署名为Dietmar Rabich，年代著录为Taken on 14 June 2018, 19:39。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An architectural photo taken in the evening of June 14, 2018: the Temple of Theseus in the Volkspark, Vienna,
-  photographed by Dietmar Rabich, licensed under CC BY-SA 4.0, and the original film number is recorded as "Vienna, Volkspark,
-  Temple of Theseus, 2018".
-
-  The temple is named after Theseus of Athens. It is a monumental building in the neoclassical style of the 19th century.
-  The colonnade in the photo was originally called "an examination paper for architectural photos" - the camera position must
-  be correct so that the lines can stand. The basic skills of architectural photography are here:'
-why_here_zh: 《忒修斯神庙》（Dietmar Rabich，Taken on 14 June 2018, 19:39）为欧洲序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Wien, Volksgarten, Theseustempel -- 2018 -- 3128.jpg (Dietmar Rabich, Taken on 14 June 2018, 19:39) adds a 彩色照片
-  sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+description_zh: 欧洲的技艺主题下收有技艺题材的彩色照片作品Wien, Volksgarten, Theseustempel -- 2018 -- 3128.jpg（Dietmar Rabich，Taken on 14 June
+  2018, 19:39）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: A colour photograph work from Europe, Wien, Volksgarten, Theseustempel -- 2018 -- 3128.jpg (Dietmar Rabich,
+  Taken on 14 June 2018, 19:39) presents the 技艺 theme under craft. Find where the eye settles first, then see how the colour
+  photograph surface changes the pace of looking.
+why_here_zh: Wien, Volksgarten, Theseustempel -- 2018 -- 3128.jpg（Dietmar Rabich，Taken on 14 June 2018, 19:39）之所以在欧洲序列里，是因为它把技艺题材做成了彩色照片的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: Wien, Volksgarten, Theseustempel -- 2018 -- 3128.jpg was chosen to give the Europe sequence a colour photograph
+  work on the 技艺 theme (Dietmar Rabich, Taken on 14 June 2018, 19:39); it reads well against entries from the same region
+  and from other periods.
 story_routes:
 - feast-chess-market
 technique_tags:
@@ -103,8 +101,8 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated Taken on 14 June 2018, 19:39, for comparison with related works across
-  periods.
+purpose_en: Brings Wien, Volksgarten, Theseustempel -- 2018 -- 3128.jpg (Dietmar Rabich, Taken on 14 June 2018, 19:39) into
+  the Europe sequence as a colour photograph reference point for the 技艺 theme.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -115,10 +113,12 @@ image_bytes: 244973
 image_original_sha256: d3989b5fb40071c1990fc8bbcc162af6f547379eaf6587a614ba5a4d1a2e6c75
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件彩色照片样本，年代著录为Taken on 14 June 2018, 19:39，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Wien, Volksgarten, Theseustempel -- 2018 -- 3128.jpg（Taken on 14 June 2018, 19:39）放在欧洲技艺主题下，作为彩色照片样本与同序列作品互参。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

@@ -80,17 +80,13 @@ note: '一张约 1870 年代（1870s）的摄影影像，题名《Gorges Du Tarn
   看这张照片先找峡谷的深度与岩层的走向，再看河面在画面中的位置——峡谷题材的震撼，多半来自尺度对比。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Gorges Du Tarn Castelbouc》，作者或署名为Amédée Trantoul，年代著录为1870s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photographic image circa 1870s titled Gorges Du Tarn Castelbouc (Castelbouc, Tarn Valley, Southern France)
-  by the French photographer Amédée Trantoul (1837–1910); sourced from the Cleveland Museum of Art (Collection No. 1998.154),
-  open to CC0 1.0.
-
-  The source site does not provide a description of the scene, but the confirmable information comes from the title and date:
-  the Tarn Valley and Castelbuk area are famous for their deep canyons and limestone cliffs, and were popular tourist attractions
-  in the "Grand Tour" tradition in Europe in the 19th century. French photographers such as Trentour'
-why_here_zh: 《Gorges Du Tarn Castelbouc》（Amédée Trantoul，1870s）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Gorges Du Tarn Castelbouc (Amédée Trantoul, 1870s) adds a 纪实照片 sample to the 跨地域 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: Gorges Du Tarn Castelbouc（Amédée Trantoul，1870s）是跨地域的一件纪实照片作品，题材属面孔，归在人间主题之下。看的时候可留意它怎样安排画面主体、如何处理纪实照片的表面与层次；题名、作者与年代均依来源页著录。
+description_en: Amédée Trantoul's Gorges Du Tarn Castelbouc (1870s) renders the faces theme in documentary photograph, within
+  the human world line of transregional. Note how the view is framed, what is kept and what is left out, and the marks the
+  material leaves.
+why_here_zh: Gorges Du Tarn Castelbouc（Amédée Trantoul，1870s）之所以在跨地域序列里，是因为它把面孔题材做成了纪实照片的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: 'Gorges Du Tarn Castelbouc (Amédée Trantoul, 1870s) joins the transregional sequence because it pairs documentary
+  photograph with the faces theme: it can be read against entries from other periods and other regions alike.'
 story_routes:
 - landscape-empire-survey
 technique_tags:
@@ -112,14 +108,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1870s, for comparison with related works across periods.
+purpose_en: In the transregional sequence, Gorges Du Tarn Castelbouc (Amédée Trantoul, 1870s) serves as a documentary photograph
+  example of faces imagery.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1870s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Gorges Du Tarn Castelbouc（Amédée Trantoul，1870s）补入跨地域序列，用来观察纪实照片在同一地区不同年代的变化。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Gorges Du Tarn Castelbouc](https://photo19c.chenhua.net/photos/1870s/cle-caaaf355-f091fe41.jpg)

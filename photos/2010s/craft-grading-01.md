@@ -72,17 +72,14 @@ note: '一张 2016 年 10 月 15 日夜晚拍摄的影像编辑工作坊照片�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: f73f525297b9a3e709ea4da43f4fed2a91556bc6ced80b4767bed6c6d8d52b16
-description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《影像编辑工作坊》，作者或署名为ProtoplasmaKid，年代著录为2016-10-15 22:55:37。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo of an image editing workshop taken on the night of October 15, 2016, taken by ProtoplasmaKid, licensed
-  under CC BY-SA 4.0; the title of the source site contains "Editatona Mujeres en el cine" - an image editing workshop in
-  the film field.
-
-  The original note reads it as a collaborative form of digital color grading: multiple people grading colors on the same
-  screen, and color grading changes from a personal darkroom technique to an assembly line process. Color grading was once
-  a craft in the darkroom where masters led apprentices. In the digital age, it has become a collaborative space:'
-why_here_zh: 《影像编辑工作坊》（ProtoplasmaKid，2016-10-15 22:55:37）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Editatona Mujeres en el cine - 8.jpg (ProtoplasmaKid, 2016-10-15 22:55:37) adds a 彩色照片 sample to the 跨地域 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Editatona Mujeres en el cine - 8.jpg（ProtoplasmaKid，2016-10-15 22:55:37）为跨地域的彩色照片作品，题材属技艺，与同序列的技艺主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: Editatona Mujeres en el cine - 8.jpg (ProtoplasmaKid, 2016-10-15 22:55:37) is a colour photograph work from
+  a transregional context on the 技艺 theme, set with the craft works of the sequence. Begin with the overall layout, then move
+  to local detail and surface.
+why_here_zh: 给跨地域序列添上Editatona Mujeres en el cine - 8.jpg（ProtoplasmaKid，2016-10-15 22:55:37），理由与彩色照片和技艺有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: ProtoplasmaKid's Editatona Mujeres en el cine - 8.jpg (2016-10-15 22:55:37) appears in the transregional sequence
+  for the texture of its colour photograph and its handling of the 技艺 theme; placed with works from other periods, lines of
+  continuity and break become clearer.
 story_routes:
 - faith-visualized
 technique_tags:
@@ -104,7 +101,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2016-10-15 22:55:37, for comparison with related works across periods.
+purpose_en: Adds Editatona Mujeres en el cine - 8.jpg (ProtoplasmaKid, 2016-10-15 22:55:37) to the transregional sequence
+  as a colour photograph sample for comparison across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -115,10 +113,12 @@ image_bytes: 338674
 image_original_sha256: ed508dd1504f748c18dc59643d32f44e7240baaa04e07a1e8112f08cdc1b0c8a
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2016-10-15 22:55:37，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Editatona Mujeres en el cine - 8.jpg为跨地域序列的彩色照片注脚：ProtoplasmaKid，2016-10-15 22:55:37，可与同地区及跨地域条目并读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

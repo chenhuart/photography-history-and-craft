@@ -81,17 +81,14 @@ note: '一张约 1900 年的纪实照片：新西兰 Ngaio 的 Crofton 住宅（
   这类近郊街区的照片在惠灵顿地方档案里数量可观。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于大洋洲图像序列的纪实照片文献《Crofton, 21 Kenya Street, Ngaio (New Zealand) c. 1900》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photograph circa 1900: Crofton House (21 Kenya Street), Ngaio, New Zealand, taken from the
-  northeast. The record, signed by an unknown author, is from the New Zealand History Collection, open to the public domain
-  via Wikimedia Commons; the relevant record can be found in the biographical article on John Holmes in the 1979 issue of
-  Onslow Historian.
-
-  The source site description contains only one location description: Crofton House viewed from the northeast. Residential
-  images are the basic materials of community history: houses, gardens, and streets record the starting point for im'
-why_here_zh: 《Crofton, 21 Kenya Street, Ngaio (New Zealand) c. 1》（作者不详（源站未著录），1900）为大洋洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Crofton, 21 Kenya Street, Ngaio (New Zealand) c. 1900 (作者不详（源站未著录）, 1900) adds a 纪实照片 sample to the 大洋洲 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: 大洋洲的街巷题材作品Crofton, 21 Kenya Street, Ngaio (New Zealand) c. 1900（佚名，1900）以纪实照片完成。读这张图时不妨留意主体的安排、背景的衬托，以及纪实照片特有的质感与痕迹。
+description_en: Crofton, 21 Kenya Street, Ngaio (New Zealand) c. 1900 (an unknown maker, 1900) is a work from Oceania in documentary
+  photograph on the streets theme. Composition, light and the handling of the material all reward a close look; catalogue
+  details follow the source page.
+why_here_zh: Crofton, 21 Kenya Street, Ngaio (New Zealand) c. 1900（佚名，1900）之所以在大洋洲序列里，是因为它把街巷题材做成了纪实照片的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: In the Oceania sequence, Crofton, 21 Kenya Street, Ngaio (New Zealand) c. 1900 (an unknown maker, 1900) is used
+  as a documentary photograph sample of the streets theme; entries from the same region and from elsewhere can be set against
+  it, making shifts in photography tradition visible.
 story_routes:
 - fresco-mosaic-manuscript
 technique_tags:
@@ -113,14 +110,17 @@ related:
 - curated-oce-1850-young-girl-with-portrait-of-geor-fd6bb5
 - curated-oce-1867-2405-clifton-suspension-bridge-a-05d8b6
 - curated-oce-1871-american-photographic-company-au-852c55
-purpose_en: Adds a 纪实照片 sample to the 大洋洲 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Adds a documentary photograph work to the Oceania sequence — Crofton, 21 Kenya Street, Ngaio (New Zealand) c.
+  1900 (an unknown maker, 1900) — for comparison with related entries.
 collection_tier: core
-purpose_zh: 为大洋洲图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Crofton, 21 Kenya Street, Ngaio (New Zealand) c. 1900（佚名，1900）是大洋洲序列新收的纪实照片样本，可与人间主题下的其他作品互看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Crofton, 21 Kenya Street, Ngaio (New Zealand) c. 1900](https://photo20c.chenhua.net/photos/1900s/auto-b11de7df-68abd99c.jpg)

@@ -87,17 +87,18 @@ note: '一张约 1900 年的纪实照片：洛杉矶 South Gate Masonic Temple �
   世纪末美国小城建筑经济的常态，照片为这种常态留下了一帧。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Exterior view of the South Gate Masonic Temple building and the grocery store oc》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo, circa 1900, of the exterior of the South Gate Masonic Temple building in Los Angeles,
-  with a general store on the ground floor. Record attribution unknown, Source: Wikimedia Commons, Public Domain, accession
-  number CHS-5287.
-
-  The source station records explain the content: the appearance of the Masonic Temple building, with a grocery store on the
-  ground floor facing the street. This kind of architectural mixture of "upper-level societies and lower-level commerce" was
-  a common form in small American cities at the end of the 19th century: the Masons were an important fraterna'
-why_here_zh: 《Exterior view of the South Gate Masonic Temple bui》（作者不详（源站未著录），1900）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Exterior view of the South Gate Masonic Temple building and the grocer (作者不详（源站未著录）, 1900) adds a 纪实照片 sample
-  to the 北美 sequence for comparison across periods, media and visual conventions.
+description_zh: Exterior view of the South Gate Masonic Temple building and the grocery store occupying the bottom floor,
+  Los Angeles, ca.1900 (CHS-5287)（佚名，1900）为北美的纪实照片作品，题材属街巷，与同序列的人间主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: A documentary photograph work from North America, Exterior view of the South Gate Masonic Temple building
+  and the grocery store occupying the bottom floor, Los Angeles, ca.1900 (CHS-5287) (an unknown maker, 1900) presents the
+  streets theme under the human world. Find where the eye settles first, then see how the documentary photograph surface changes
+  the pace of looking.
+why_here_zh: 在北美的街巷题材条目之间，Exterior view of the South Gate Masonic Temple building and the grocery store occupying the bottom
+  floor, Los Angeles, ca.1900 (CHS-5287)（佚名，1900）以纪实照片的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: Placed in the North America sequence, Exterior view of the South Gate Masonic Temple building and the grocery
+  store occupying the bottom floor, Los Angeles, ca.1900 (CHS-5287) (an unknown maker, 1900) adds a documentary photograph
+  sample and a reference point for the streets theme; read with works from the same region and beyond, the thread becomes
+  fuller.
 story_routes:
 - myth-epic-fable
 technique_tags:
@@ -119,14 +120,19 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: In the North America sequence, Exterior view of the South Gate Masonic Temple building and the grocery store occupying
+  the bottom floor, Los Angeles, ca.1900 (CHS-5287) (an unknown maker, 1900) serves as a documentary photograph example of
+  streets imagery.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看北美纪实照片在这一时期的样子，可以把Exterior view of the South Gate Masonic Temple building and the grocery store occupying the
+  bottom floor, Los Angeles, ca.1900 (CHS-5287)（佚名，1900）与同序列作品对照着读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Exterior view of the South Gate Masoni](https://photo20c.chenhua.net/photos/1900s/auto-b1ce93ca-79c2b133.jpg)

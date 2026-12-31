@@ -88,17 +88,14 @@ note: '一张约 1900 年摄于美国加利福尼亚州的照片：圣迭戈县�
   看这张照片先找牛仔与牛群的空间关系，再看背景山丘与远处建筑——一张照片里的牧场经济，其实只需要这三样东西：人、牲畜、可抵达的市场。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Herd of cattle grazing on the Santa Margarita Ranch, San Diego County (CHS-2360)》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo taken in California, USA, about 1900: A cowboy looks after a herd of cattle grazing on an open meadow
-  on the Santa Margarita Ranch in San Diego County. Ranch buildings are visible in the distance on the left, with low hills
-  in the background. Record author unknown (original site undocumented), number CHS-2360, open via Wikimedia Commons, public
-  domain.
-
-  California ranches at the end of the 19th century were the product of mixed livestock and agricultural operations: the Santa
-  Margarita area was a large ranch area at the time, with cattle grazing rotationally between fences and open gras'
-why_here_zh: 《Herd of cattle grazing on the Santa Margarita Ranc》（作者不详（源站未著录），1900）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Herd of cattle grazing on the Santa Margarita Ranch, San Diego County  (作者不详（源站未著录）, 1900) adds a 纪实照片 sample
-  to the 北美 sequence for comparison across periods, media and visual conventions.
+description_zh: 佚名的Herd of cattle grazing on the Santa Margarita Ranch, San Diego County (CHS-2360)（1900）以纪实照片呈现街巷题材，属于北美的人间一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: Herd of cattle grazing on the Santa Margarita Ranch, San Diego County (CHS-2360) (an unknown maker, 1900)
+  is a documentary photograph work from North America on the streets theme, set with the human world works of the sequence.
+  Begin with the overall layout, then move to local detail and surface.
+why_here_zh: 在北美序列中，Herd of cattle grazing on the Santa Margarita Ranch, San Diego County (CHS-2360)（佚名，1900）被当作纪实照片与街巷题材的样本使用；同地区与跨地域条目都可与它对照，摄影传统在不同年代的变化由此显形。
+why_here_en: 'Two things secure Herd of cattle grazing on the Santa Margarita Ranch, San Diego County (CHS-2360) (an unknown
+  maker, 1900) its place in the North America sequence: its documentary photograph medium and its comparability on the streets
+  theme; set with works from elsewhere, photography traditions can be seen in flux.'
 story_routes:
 - death-afterlife-dream
 technique_tags:
@@ -120,14 +117,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: In the North America sequence, Herd of cattle grazing on the Santa Margarita Ranch, San Diego County (CHS-2360)
+  (an unknown maker, 1900) serves as a documentary photograph example of streets imagery.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 北美序列又多了一件纪实照片：Herd of cattle grazing on the Santa Margarita Ranch, San Diego County (CHS-2360)（佚名，1900），可与街巷题材的其他作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Herd of cattle grazing on the Santa Ma](https://photo20c.chenhua.net/photos/1900s/auto-703ebefb-91607a1b.jpg)

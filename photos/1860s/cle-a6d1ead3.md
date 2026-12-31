@@ -77,17 +77,13 @@ note: '一帧约 1860 年代的中国照片：《上海的茶馆》（Teahouse i
   看这张照片先找茶客的姿态与桌面的器具：茶碗、水烟与闲谈如何构成公共空间；再看店堂的光线与进深——室内照片的层次，往往来自门外的光。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于中国图像序列的纪实照片文献《Teahouse in Shanghai》，作者或署名为William Thomas Saunders，年代著录为1860s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph of China circa 1860s: "Teahouse in Shanghai". The record is signed by William Thomas Saunders
-  (1832–1892, British)—one of the first foreign photographers to systematically photograph Chinese customs. He was active
-  in the ports and inland from the 1850s to the 1860s. Currently in the collection of the Cleveland Museum of Art, accession
-  number 2026.68, available under CC0.
-
-  The source site does not attach a separate description of the scene; from the title, we can tell that the scene is the interior
-  or facade of a Shanghai teahouse: tea guests, tables and chairs, and the furnishings'
-why_here_zh: 《Teahouse in Shanghai》（William Thomas Saunders，1860s）为中国序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Teahouse in Shanghai (William Thomas Saunders, 1860s) adds a 纪实照片 sample to the 中国 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: Teahouse in Shanghai（William Thomas Saunders，1860s）以纪实照片完成，属于中国的街巷题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: William Thomas Saunders's Teahouse in Shanghai (1860s) renders the streets theme in documentary photograph,
+  within the human world line of China. Note how the view is framed, what is kept and what is left out, and the marks the
+  material leaves.
+why_here_zh: 选入Teahouse in Shanghai，是为了给中国序列的街巷题材补一件纪实照片（William Thomas Saunders，1860s）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: 'Adding Teahouse in Shanghai (William Thomas Saunders, 1860s) to the China sequence has to do with documentary
+  photograph and streets: it gives this thread one more comparable work and gives transregional comparison a foothold.'
 story_routes:
 - nature
 technique_tags:
@@ -109,14 +105,17 @@ related:
 - curated-chn-1900-a-cantonese-boat-girl-john-thoms-649d5c
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
-purpose_en: Adds a 纪实照片 sample to the 中国 sequence, dated 1860s, for comparison with related works across periods.
+purpose_en: Adds William Thomas Saunders's Teahouse in Shanghai (1860s) to the China sequence as a further documentary photograph
+  sample to read alongside related works.
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件纪实照片样本，年代著录为1860s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Teahouse in Shanghai——中国序列中的纪实照片条目（1860s），供与同地区及跨区域的街巷题材作品对读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Teahouse in Shanghai](https://photo19c.chenhua.net/photos/1860s/cle-a6d1ead3-26a3dc4f.jpg)

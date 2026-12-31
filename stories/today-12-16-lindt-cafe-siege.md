@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:(1)Lindt_Cafe_siege_008.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:(1)Lindt_Cafe_siege_two_days_later_014a.jpg
 chapters:
 - title: 缘起
   text: 澳大利亚东部标准时间9点44分，事件发生在马丁广场53号的瑞士莲巧克力咖啡厅。遭劫人质高举印有清真言“万物非主，唯有真主。穆罕默德，是主使者”的“伊扎布特”组织黑旗（最初在新闻报道中被误认为是伊斯兰国的标志）。据报一名人质被枪手用作人体盾牌，枪手留有胡子，穿着白衬衫，头戴黑色头巾，手持一把猎枪。咖啡厅的自动门在围攻前被关闭。
@@ -44,9 +46,10 @@ chapters:
     caption: 2014年悉尼人质事件 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 83
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 2014年悉尼人质事件，是于2014年12月15日澳大利亚东部标准时间9时44分在澳大利亚新南威尔士州悉尼市市中心马丁广场的巧克力品牌瑞士莲所属的咖啡馆所发生的一宗劫持人质事件，一名劫持者劫持咖啡馆内18名人质，经过逾16小时至次日2时许，劫持者将咖啡店经理男人质射杀后，新南威尔士警察部队的战术性行动组强攻进入咖啡馆将疑犯击毙，而一名女顾客人质亦于警察行动期间被警察的流弹击毙。2014年悉尼人质事件经历近17小时以流血告终，共造成3人死亡、4人受伤。 发生劫持人质事件的咖啡屋位于处于悉尼市核心商业区的马丁广场，广场附近有澳大利亚储备银行以及多家商业银行，同时靠近新南威尔士州州议会。根据现场直播图像显示，案发时在咖啡屋内的窗户中伸出了写有白色阿拉伯文的黑色旗帜，上书清真言“万物非主，唯有真主。穆罕默德，是主使者”；因此，案发初期被猜测为“伊斯兰国”所为。其后警方公布了劫持者的身份：曼·哈龙·莫尼斯（Man Haron Monis），为一名伊朗裔难民，自封为“神职人员”，有一系列暴力犯罪、性骚扰前科。虽然本案不是伊斯兰国策动，但他从什叶派转为逊尼派，澳大利亚警方也不排除有一定关联性。

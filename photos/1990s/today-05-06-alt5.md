@@ -47,18 +47,14 @@ event_group_topic: 英法海底隧道
 event_group_size: 6
 event_audit_review_status: ai_heuristic
 image_sha256: 718cbed653140aff2eed4dbfaa98e0b2c81cdd98bf7e672130bf60a7759ac3d1
-description_zh: 本页是一件收录于世界图像序列的摄影文献《英法海底隧道 · 影像 5》，作者或署名为The original uploader was Tambo at Hunga，年代著录为1994-05-06。它来自Commons，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Historical images related to the Channel Tunnel. Source: Wikimedia Commons. Second theme: Another historical
-  clue from the same day.
-
-  This is a related historical image on the theme of "Championship Tunnel" on May 6, 1994. The image itself is not directly
-  related to the theme: inferred from the file name, the picture is a coat of arms or heraldic scene recorded in Hungarian
-  - record signature Tambo (Hungarian Wikipedia uploader), sourced from Wikimedia Commons, licensed CC BY-SA 3.0.
-
-  The theme is about the Channel Tunnel; judging from the file name, the title of this frame is in Hungarian, and'
-why_here_zh: 《英法海底隧道 · 影像 5》（The original uploader was Ta，1994-05-06）为世界序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 英法海底隧道 · 影像 5 (The original uploader was Tambo at , 1994-05-06) adds a 摄影 sample to the 世界 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: 英法海底隧道 · 影像 5（The original uploader was Tambo at Hungarian Wikipedia.，1994-05-06）是世界的一件摄影作品，题材属事件，归在历史主题之下。看的时候可留意它怎样安排画面主体、如何处理摄影的表面与层次；题名、作者与年代均依来源页著录。
+description_en: '英法海底隧道 · 影像 5 (The original uploader was Tambo at Hungarian Wikipedia., 1994-05-06) sits under history: worldwide,
+  photography, events theme. It can be set against works on the events theme from other periods to see how a different photography
+  treats the same subject.'
+why_here_zh: 把英法海底隧道 · 影像 5（The original uploader was Tambo at Hungarian Wikipedia.，1994-05-06）放进世界序列，既补摄影样本，也给事件题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: The worldwide sequence keeps 英法海底隧道 · 影像 5 (The original uploader was Tambo at Hungarian Wikipedia., 1994-05-06)
+  for its photography handling of the events theme; set beside neighbouring periods in the same sequence, both change and
+  continuity come into view.
 story_routes:
 - death-afterlife-dream
 technique_tags:
@@ -80,7 +76,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 摄影 sample to the 世界 sequence, dated 1994-05-06, for comparison with related works across periods.
+purpose_en: Brings 英法海底隧道 · 影像 5 (The original uploader was Tambo at Hungarian Wikipedia., 1994-05-06) into the worldwide
+  sequence as a photography reference point for the events theme.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 20century
@@ -91,10 +88,12 @@ image_bytes: 217956
 image_original_sha256: 9d8d678834a45ee3f341c400e0b1d93b7d4e52a4ce99ed0a473b16175749992f
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为世界图像序列补充一件摄影样本，年代著录为1994-05-06，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 英法海底隧道 · 影像 5（The original uploader was Tambo at Hungarian Wikipedia.，1994-05-06）在世界序列中占一个摄影的位置，便于比较同题材作品的构图与材料。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 与「英法海底隧道」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。

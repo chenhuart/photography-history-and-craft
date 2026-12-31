@@ -70,17 +70,15 @@ note: '一张 2025 年 8 月 24 日傍晚拍摄的照片：诺德奈海滨步道
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 84921614a5a48030934ec33dcdd39d9377afd4555f96ff83752ad5b2a3b1654c
-description_zh: 本页是一件收录于欧洲图像序列的摄影文献《夜航道的黑白灯带》，作者或署名为Dietmar Rabich，年代著录为Taken on 24 August 2025, 19:23。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo taken in the evening of August 24, 2025: a black and white night view of Norderney Promenade, photographed
-  by Dietmar Rabich, licensed under CC BY-SA 4.0; the title of the source site is "Nordenai, Promenade, Promenade Lighting
-  2025 (Black and White)".
-
-  The reading of the original note is "A Night Scene Volume for Practice of Adding and Subtracting Lights": the layers of
-  light strips and dark parts all depend on the hand when printing. Local light addition and subtraction exercises: partial
-  occlusion or extra exposure when zooming in, darkening the sky or brightening the subject - light'
-why_here_zh: 《夜航道的黑白灯带》（Dietmar Rabich，Taken on 24 August 2025, 19:23）为欧洲序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Norderney, Promenade, Wegbeleuchtung -- 2025 -- 9013 (bw).jpg (Dietmar Rabich, Taken on 24 August 2025, 19:23)
-  adds a 摄影 sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+description_zh: 欧洲的技艺主题下收有天地题材的摄影作品Norderney, Promenade, Wegbeleuchtung -- 2025 -- 9013 (bw).jpg（Dietmar Rabich，Taken on 24
+  August 2025, 19:23）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: Norderney, Promenade, Wegbeleuchtung -- 2025 -- 9013 (bw).jpg (Dietmar Rabich, Taken on 24 August 2025, 19:23)
+  is a photography work from Europe, belonging to the cosmos theme under craft. Look first at how the subject is arranged
+  and how the surface of the photography is handled; title, maker and date follow the source record.
+why_here_zh: 欧洲序列用Norderney, Promenade, Wegbeleuchtung -- 2025 -- 9013 (bw).jpg（Dietmar Rabich，Taken on 24 August 2025, 19:23）来代表摄影在天地题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: The Europe sequence keeps Norderney, Promenade, Wegbeleuchtung -- 2025 -- 9013 (bw).jpg (Dietmar Rabich, Taken
+  on 24 August 2025, 19:23) for its photography handling of the cosmos theme; set beside neighbouring periods in the same
+  sequence, both change and continuity come into view.
 story_routes:
 - death-afterlife-dream
 technique_tags:
@@ -102,8 +100,8 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 摄影 sample to the 欧洲 sequence, dated Taken on 24 August 2025, 19:23, for comparison with related works across
-  periods.
+purpose_en: 'A photography entry for the Europe sequence: Norderney, Promenade, Wegbeleuchtung -- 2025 -- 9013 (bw).jpg (Dietmar
+  Rabich, Taken on 24 August 2025, 19:23), set beside works of the same region and period.'
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -114,10 +112,12 @@ image_bytes: 92156
 image_original_sha256: cbe4b478a68139de2ef75d22c2afec0f94bd438bd9b7dbb796231b89c1da548c
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件摄影样本，年代著录为Taken on 24 August 2025, 19:23，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Norderney, Promenade, Wegbeleuchtung -- 2025 -- 9013 (bw).jpg（Taken on 24 August 2025, 19:23）放在欧洲技艺主题下，作为摄影样本与同序列作品互参。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

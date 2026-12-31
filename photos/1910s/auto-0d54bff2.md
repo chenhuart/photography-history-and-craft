@@ -72,16 +72,13 @@ image_processing: long-edge-1600-q82
 note: 一张 1912 年 4 月 10 日拍摄的纪实照片：「泰坦尼克号」驶离南安普敦港，记录这艘邮轮离开港口的时刻。作者不详，来源为维基共享资源，公有领域。这张照片与同批次的码头照片拍摄于同一天——五天后这艘船在首航中撞上冰山沉没，因此这批影像成为她离开英国前最后的记录之一。泰坦尼克系列照片因为灾难发生，在一战后被大量翻印传播，今天能在维基共享资源上自由使用。这类码头照片多为岸上拍摄者、送行人群或邻近船只记录，画面里常有缆绳、跳板与聚集的人群，属于当时新闻摄影的常见形态。看这张照片先找船首的方向与码头的位置关系——离开港口的角度暗示着航线；再看烟囱冒烟的方向，那往往也暗示着船的行动状态。
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Titanic coming out Southampton》，作者或署名为作者不详（源站未著录），年代著录为1912。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo taken on April 10, 1912: "Titanic" leaving Southampton Harbor, recording the moment the
-  ship left the port. Author unknown, source Wikimedia Commons, public domain. This photo was taken on the same day as the
-  same batch of dock photos - five days later the ship hit an iceberg and sank on its maiden voyage, so these images became
-  one of the last records before she left the UK. The Titanic series of photos were widely reprinted and disseminated after
-  the First World War due to the disaster. Today they can be freely used on Wikimedia Commons. Most of these pier photos were
-  tak'
-why_here_zh: 《Titanic coming out Southampton》（作者不详（源站未著录），1912）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Titanic coming out Southampton (作者不详（源站未著录）, 1912) adds a 纪实照片 sample to the 欧洲 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: 欧洲的世事主题下收有灾变题材的纪实照片作品Titanic coming out Southampton（佚名，1912）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: Titanic coming out Southampton (an unknown maker, 1912) is a documentary photograph work from Europe on the
+  disasters theme, set with the human affairs works of the sequence. Begin with the overall layout, then move to local detail
+  and surface.
+why_here_zh: Titanic coming out Southampton（佚名，1912）在欧洲序列中的位置由两点决定：纪实照片的媒材身份，以及灾变题材上的可比性；与跨地区作品并置，可见摄影传统的流变。
+why_here_en: Titanic coming out Southampton was chosen to give the Europe sequence a documentary photograph work on the disasters
+  theme (an unknown maker, 1912); it reads well against entries from the same region and from other periods.
 story_routes:
 - cave-tomb-temple
 technique_tags:
@@ -103,14 +100,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1912, for comparison with related works across periods.
+purpose_en: Titanic coming out Southampton (an unknown maker, 1912) takes a documentary photograph spot in the Europe sequence,
+  linking works of the same region across periods.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1912，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为欧洲序列添一件纪实照片：Titanic coming out Southampton，佚名，1912——可与跨年代条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Titanic coming out Southampton](https://photo20c.chenhua.net/photos/1910s/auto-0d54bff2-0c7187a0.jpg)

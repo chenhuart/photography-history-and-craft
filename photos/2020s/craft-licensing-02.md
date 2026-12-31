@@ -69,17 +69,14 @@ note: '一张 2023 年 12 月 17 日拍摄的照片：一桌摊开的摄影书�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: b6d51dc5d62efc00e399d0ea51c3b3a72dc80acbcdf77102c883eacef7d3c276
-description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《桌上的摄影书》，作者或署名为Praveenapraviii，年代著录为2023-12-17。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo taken on December 17, 2023: a photography book spread out on a table, photographed by Praveenapraviii,
-  licensed under CC0; the title of the source site is "Still Life·Photography Book".
-
-  The original note reads "Authorization and royalties are written between the pages of the book": Photography authorization
-  and royalties are written between the contract and the pages of the book - signature, purpose, term, and region. The four
-  dimensions determine how a photo can be used. The last page before signing is when the quotation and authorization are on
-  paper; for works without authorization'
-why_here_zh: 《桌上的摄影书》（Praveenapraviii，2023-12-17）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Book still photography.jpg (Praveenapraviii, 2023-12-17) adds a 彩色照片 sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Book still photography.jpg（Praveenapraviii，2023-12-17）为跨地域的彩色照片作品，题材属技艺，与同序列的技艺主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: Book still photography.jpg, made by Praveenapraviii in 2023-12-17, is from a transregional context, in colour
+  photograph, on the 技艺 theme. It sits within craft and the transregional sequence, to be read beside works of the same region
+  and of other periods; details follow the source page.
+why_here_zh: 选入Book still photography.jpg，是为了给跨地域序列的技艺题材补一件彩色照片（Praveenapraviii，2023-12-17）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: 'Two things secure Book still photography.jpg (Praveenapraviii, 2023-12-17) its place in the transregional sequence:
+  its colour photograph medium and its comparability on the 技艺 theme; set with works from elsewhere, photography traditions
+  can be seen in flux.'
 story_routes:
 - death-afterlife-dream
 technique_tags:
@@ -101,7 +98,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2023-12-17, for comparison with related works across periods.
+purpose_en: Book still photography.jpg (Praveenapraviii, 2023-12-17) takes a colour photograph spot in the transregional sequence,
+  linking works of the same region across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -112,10 +110,12 @@ image_bytes: 78470
 image_original_sha256: 7107061a801d9f73ba671ab353e25ce100bd11de2ed58c534acbf7931cb9ca09
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2023-12-17，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Book still photography.jpg（Praveenapraviii，2023-12-17）放进跨地域摄影的技艺线索，与同序列的彩色照片作品互相参看。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

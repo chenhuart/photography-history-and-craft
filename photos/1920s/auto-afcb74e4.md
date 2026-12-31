@@ -89,18 +89,18 @@ note: '一张约 1920 年的银盐肖像照片：电气工程师 Charles Proteus
   看这张照片先看人物的姿态与面部——眼镜、西装与沉静的表情，是「科学家」这一公共形象的定型样本；照片不解释成就，但它定义了成就应有的样子。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Charles Proteus Steinmetz by an unidentified artist, c. 1920, gelatin silver pri》，作者或署名为作者不详（源站未著录），年代著录为1920。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A circa 1920 silver portrait of electrical engineer Charles Proteus Steinmetz, author unknown. Image held
-  by the National Portrait Gallery (no. NPG-NPG 95 88), which released this digital image under CC0 through Wikimedia Commons.
-
-  The picture is a standard scholar-style portrait: the person is front-facing or slightly sideways, wearing formal attire,
-  with a calm posture; the tone of the silver salt photo is plain, the background does not steal the show, and all the attention
-  is focused on the face of the subject - this is a common format for portraits of technology celebrities.
-
-  Steinmetz was a'
-why_here_zh: 《Charles Proteus Steinmetz by an unidentified artis》（作者不详（源站未著录），1920）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Charles Proteus Steinmetz by an unidentified artist, c. 1920, gelatin  (作者不详（源站未著录）, 1920) adds a 纪实照片 sample
-  to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: Charles Proteus Steinmetz by an unidentified artist, c. 1920, gelatin silver print, from the National Portrait
+  Gallery - NPG-NPG 95 88Steinmetz-000001（佚名，1920）是跨地域的一件纪实照片作品，题材属面孔，归在人间主题之下。看的时候可留意它怎样安排画面主体、如何处理纪实照片的表面与层次；题名、作者与年代均依来源页著录。
+description_en: 'Charles Proteus Steinmetz by an unidentified artist, c. 1920, gelatin silver print, from the National Portrait
+  Gallery - NPG-NPG 95 88Steinmetz-000001 (an unknown maker, 1920) sits under the human world: transregional, documentary
+  photograph, faces theme. It can be set against works on the faces theme from other periods to see how a different documentary
+  photograph treats the same subject.'
+why_here_zh: 给跨地域序列添上Charles Proteus Steinmetz by an unidentified artist, c. 1920, gelatin silver print, from the National
+  Portrait Gallery - NPG-NPG 95 88Steinmetz-000001（佚名，1920），理由与纪实照片和面孔有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: The transregional sequence keeps Charles Proteus Steinmetz by an unidentified artist, c. 1920, gelatin silver
+  print, from the National Portrait Gallery - NPG-NPG 95 88Steinmetz-000001 (an unknown maker, 1920) for its documentary photograph
+  handling of the faces theme; set beside neighbouring periods in the same sequence, both change and continuity come into
+  view.
 story_routes:
 - myth-epic-fable
 technique_tags:
@@ -122,14 +122,19 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1920, for comparison with related works across periods.
+purpose_en: Charles Proteus Steinmetz by an unidentified artist, c. 1920, gelatin silver print, from the National Portrait
+  Gallery - NPG-NPG 95 88Steinmetz-000001 (an unknown maker, 1920) enters the transregional sequence as a documentary photograph
+  specimen for comparison across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1920，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 跨地域序列的纪实照片一栏里添上Charles Proteus Steinmetz by an unidentified artist, c. 1920, gelatin silver print, from the National
+  Portrait Gallery - NPG-NPG 95 88Steinmetz-000001（佚名，1920），供同题材作品交错参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Charles Proteus Steinmetz by an uniden](https://photo20c.chenhua.net/photos/1920s/auto-afcb74e4-bdb4e8d5.jpg)

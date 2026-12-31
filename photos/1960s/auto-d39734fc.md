@@ -80,17 +80,14 @@ note: '一张 1965 年 6 月 3 日的航天影像：双子星 4 号宇航员的�
   看这张影像先看控制中心：家人与飞行总监的位置、通话设备——四天飞行里的一次通话，就是航天史上的人性时刻；工程中枢里出现了家常的一幕。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《The families of Gemini 4 astronauts in Mission Control in Houston》，作者或署名为NASA，年代著录为1965-06-03。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A June 3, 1965, space image: Gemini 4 astronaut families visit Mission Control Center in Houston - from right
-  to left are McDivitt''s wife Patricia, White''s family member Bonnie White, White''s wife Patricia White, flight director
-  Christopher Kraft and Edward White. Record attribution NASA, image available via Wikimedia Commons, public domain. The source
-  station record states: Each family member spoke to the astronauts as the spacecraft flew over the United States.
-
-  During the four-day orbital flight of Gemini 4, family members were allowed to enter the mission control center and talk
-  to the astr'
-why_here_zh: 《The families of Gemini 4 astronauts in Mission Con》（NASA，1965-06-03）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The families of Gemini 4 astronauts in Mission Control in Houston (NASA, 1965-06-03) adds a 航天影像 sample to the
-  太空 sequence for comparison across periods, media and visual conventions.
+description_zh: The families of Gemini 4 astronauts in Mission Control in Houston（NASA，1965-06-03）是太空的一件航天影像作品，题材属远方，归在天地主题之下。看的时候可留意它怎样安排画面主体、如何处理航天影像的表面与层次；题名、作者与年代均依来源页著录。
+description_en: The families of Gemini 4 astronauts in Mission Control in Houston (NASA, 1965-06-03) is a spaceflight image
+  work from space on the distance theme, set with the cosmos works of the sequence. Begin with the overall layout, then move
+  to local detail and surface.
+why_here_zh: 给太空序列添上The families of Gemini 4 astronauts in Mission Control in Houston（NASA，1965-06-03），理由与航天影像和远方有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: The space sequence keeps The families of Gemini 4 astronauts in Mission Control in Houston (NASA, 1965-06-03)
+  for its spaceflight image handling of the distance theme; set beside neighbouring periods in the same sequence, both change
+  and continuity come into view.
 story_routes:
 - light
 technique_tags:
@@ -112,14 +109,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1965-06-03, for comparison with related works across periods.
+purpose_en: The families of Gemini 4 astronauts in Mission Control in Houston (NASA, 1965-06-03) takes a spaceflight image
+  spot in the space sequence, linking works of the same region across periods.
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1965-06-03，便于与同地区及跨时段条目对照阅读。
+purpose_zh: The families of Gemini 4 astronauts in Mission Control in Houston（NASA，1965-06-03）是太空序列新收的航天影像样本，可与天地主题下的其他作品互看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![The families of Gemini 4 astronauts in Mission Control in Houston](https://photo20c.chenhua.net/photos/1960s/auto-d39734fc-4b1553a7.jpg)

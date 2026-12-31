@@ -85,18 +85,16 @@ note: '一张 1944 年 6 月 6 日的诺曼底纪实照片：D 日凌晨约 0840
   看这张照片先看滩头集结：DD 坦克与装甲车的排布、突击队的推进方向——登陆第一波的全部家当，都在镜头里。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《D-day - British Forces during the Invasion of Normandy 6 June 1944 B5102》，作者或署名为No 5
-  Army Film & Photographic Unit, Maph，年代著录为1944。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo of Normandy on June 6, 1944: At about 0840 in the early morning of D-Day, commandos of
-  the British 1st Special Marine Brigade approached the "Queen Red" beach in the Sword area; on the beach ahead, Sherman DD
-  tanks of the 13th/18th Royal Hussars Regiment and special armored vehicles of the 79th Armored Division were assembling.
-  Record signed by Sgt Mapham J, 5th Army Film and Photography Unit, British Army. Image is in the Imperial War Museum Collection
-  (No. B 5102) and is in the public domain via Wikimedia Commons.
-
-  In the early morning of D-Day, British and Canadian troops'
-why_here_zh: 《D-day - British Forces during the Invasion of Norm》（No 5 Army Film & Photographi，1944）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: D-day - British Forces during the Invasion of Normandy 6 June 1944 B51 (No 5 Army Film & Photographic Unit,,
-  1944) adds a 纪实照片 sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+description_zh: 欧洲的世事主题下收有战火题材的纪实照片作品D-day - British Forces during the Invasion of Normandy 6 June 1944 B5102（No 5 Army Film
+  & Photographic Unit, Mapham J，1944）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: 'D-day - British Forces during the Invasion of Normandy 6 June 1944 B5102 (No 5 Army Film & Photographic Unit,
+  Mapham J, 1944) is executed in documentary photograph and belongs to the war theme of Europe. There is much to compare:
+  the placing of the subject, the handling of empty space and the texture of the material.'
+why_here_zh: D-day - British Forces during the Invasion of Normandy 6 June 1944 B5102（No 5 Army Film & Photographic Unit,
+  Mapham J，1944）在欧洲序列中的位置由两点决定：纪实照片的媒材身份，以及战火题材上的可比性；与跨地区作品并置，可见摄影传统的流变。
+why_here_en: D-day - British Forces during the Invasion of Normandy 6 June 1944 B5102 was chosen to give the Europe sequence
+  a documentary photograph work on the war theme (No 5 Army Film & Photographic Unit, Mapham J, 1944); it reads well against
+  entries from the same region and from other periods.
 story_routes:
 - rock-to-canvas
 technique_tags:
@@ -118,14 +116,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1944, for comparison with related works across periods.
+purpose_en: Adds No 5 Army Film & Photographic Unit, Mapham J's D-day - British Forces during the Invasion of Normandy 6 June
+  1944 B5102 (1944) to the Europe sequence as a further documentary photograph sample to read alongside related works.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1944，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把D-day - British Forces during the Invasion of Normandy 6 June 1944 B5102（1944）放在欧洲世事主题下，作为纪实照片样本与同序列作品互参。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![D-day - British Forces during the Inva](https://photo20c.chenhua.net/photos/1940s/auto-c9bb727b-30748760.jpg)

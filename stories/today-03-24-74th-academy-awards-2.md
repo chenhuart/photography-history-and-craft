@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Robert_Redford_(cropped).jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Sidney_Poitier-NPS_(cropped).jpg
 chapters:
 - title: 缘起
   text: 第74届奥斯卡金像奖提名名单于2002年2月12日由学院主席弗兰克·皮尔森和女演员马西娅·盖伊·哈登一起在贝弗利山的塞缪尔·戈德温剧院公布。《指环王：护戒使者》以13项提名领跑，是电影史上第7部获得这么多项提名的电影，《美丽心灵》和《红磨坊》均以8项提名排在第二位。
@@ -44,9 +46,10 @@ chapters:
     caption: 第74届奥斯卡金像奖 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 83
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 第74届奥斯卡颁奖典礼是美国电影艺术与科学学院旨在奖励2001年最优秀电影的一场晚会，于太平洋时区2002年3月24日在美国加利福尼亚州洛杉矶好莱坞的杜比剧院举行，共计颁发了24座奥斯卡金像奖（也称学院奖）。晚会通过ABC在美国直播，由劳拉·泽斯金担任制片人，路易斯·J·霍维茨导演，女演员乌比·戈德堡第四度担任主持人，她之前还曾主持过1994年举行的第66届颁奖典礼、1996年举行的第68届颁奖典礼和1999年举行的第71届颁奖典礼。三个星期前的3月2日，另一位女演员查理兹·塞隆在贝弗利山的威尔希尔丽晶酒店主持颁发了奥斯卡科技成果奖。 《美丽心灵》赢得包括最佳影片和导演在内的四项大奖。其它获奖电影包括同样获奖四项的《指环王：护戒使者》，获奖两项的《黑鹰坠落》和《红磨坊》，获奖一项的《会计师》（The Accountant）、《鸟！鸟！鸟！》、《高斯福庄园》、《携手人生》（Iris）、《死囚之舞》、《怪物公司》、《周日早晨谋杀案》（Murder on a Sunday Morning）、《三不管地带》（No Man's Land）、《珍珠港》、《怪物史瑞克》、《透特》（Thoth）和《训练日》。虽然本次电视直播时长达到创纪录的4小时23分钟，但还是平均吸引了近4千2百万美国观众收看。

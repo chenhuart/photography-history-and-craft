@@ -84,17 +84,13 @@ note: '一张 1871 年的纪实照片：巴黎公社期间的卡斯蒂廖内街�
   看这张照片先找街垒的材料：铺路石、门板、家具的混合堆叠，是读一座城市防御方式的入口；街名留下来了，垒石头的人没有。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《卡斯蒂廖内街的街垒》，作者或署名为Braquehais, Auguste Bruno，年代著录为1871。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo from 1871: the barricades of rue de Castiglione, 1st arrondissement during the Paris
-  Commune. The record is signed or attributed to Auguste Bruno Braquehais (Dieppe 1823–La Selle Saint-Cloud 1875) and is now
-  in the Bibliothèque Historique de Paris (No. PH20145), open under CC0.
-
-  The original station record states that in 1871, the barricade was located in Castiglione Street in the 1st District, with
-  two other nicknames - "Commune: Castiglione Street Barricade" and "San Corentin Street Barricade". Barricades are temporary
-  fortifications built with paving stones and furniture.'
-why_here_zh: 《卡斯蒂廖内街的街垒》（Braquehais, Auguste Bruno，1871）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 卡斯蒂廖内街的街垒 (Braquehais, Auguste Bruno, 1871) adds a 纪实照片 sample to the 欧洲 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: 卡斯蒂廖内街的街垒（Braquehais, Auguste Bruno，1871）是一件欧洲纪实照片作品，题材为战火。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: 卡斯蒂廖内街的街垒 (Braquehais, Auguste Bruno, 1871) is a work from Europe in documentary photograph on the war theme.
+  Composition, light and the handling of the material all reward a close look; catalogue details follow the source page.
+why_here_zh: 卡斯蒂廖内街的街垒（Braquehais, Auguste Bruno，1871）在欧洲序列中的位置由两点决定：纪实照片的媒材身份，以及战火题材上的可比性；与跨地区作品并置，可见摄影传统的流变。
+why_here_en: In the Europe sequence, 卡斯蒂廖内街的街垒 (Braquehais, Auguste Bruno, 1871) is used as a documentary photograph sample
+  of the war theme; entries from the same region and from elsewhere can be set against it, making shifts in photography tradition
+  visible.
 story_routes:
 - orientalism-countergaze
 technique_tags:
@@ -116,14 +112,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1871, for comparison with related works across periods.
+purpose_en: 卡斯蒂廖内街的街垒 (Braquehais, Auguste Bruno, 1871) enters the Europe sequence as a documentary photograph specimen for
+  comparison across periods.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1871，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 卡斯蒂廖内街的街垒（Braquehais, Auguste Bruno，1871）收入欧洲序列，让纪实照片在这一段年代里有了可比对的一件。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![卡斯蒂廖内街的街垒](https://photo19c.chenhua.net/photos/1870s/1871-paris-barricade-11e748b4.jpg)

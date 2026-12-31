@@ -88,18 +88,18 @@ note: '一张 1890 年的氰otype（blueprint /cyanotype）照片：托马斯·�
   看这张肖像先看蓝色调的层次：氰otype 的蓝不是油墨，而是曝光深浅——明暗全在单色里；再看人物的姿态与手：爱迪生的手常被镜头强调，那是发明家的身体语言；最后看背景：实验室还是影棚布景，会说明拍摄的场合。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Thomas Edison by William Kennedy Laurie Dickson, 1890, cyanotype on paper, from 》，作者或署名为William
-  Kennedy Dickson，年代著录为1890。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1890 photo of a cyanotype (blueprint /cyanotype): Portrait of Thomas Edison. Recorded by William Kennedy
-  Laurie Dickson, the original film is in the collection of the National Portrait Gallery, numbered NPG 2004.51; the gallery
-  has explicitly released this digital image under CC0, and it is now available through Wikimedia Commons.
-
-  William Dickson was Edison''s assistant and a pioneer of cinematography: he participated in the development of the Kinetoscope
-  at the West Orange Laboratory around 1891 and is regarded as a key figure in the history of film. This frame is produced
-  using the cyanoty'
-why_here_zh: 《Thomas Edison by William Kennedy Laurie Dickson, 1》（William Kennedy Dickson，1890）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Thomas Edison by William Kennedy Laurie Dickson, 1890, cyanotype on pa (William Kennedy Dickson, 1890) adds a
-  纪实照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: Thomas Edison by William Kennedy Laurie Dickson, 1890, cyanotype on paper, from the National Portrait Gallery
+  - NPG-NPG 2004 51Edison-000005（William Kennedy Dickson，1890）是跨地域的一件纪实照片作品，题材属面孔，归在人间主题之下。看的时候可留意它怎样安排画面主体、如何处理纪实照片的表面与层次；题名、作者与年代均依来源页著录。
+description_en: 'Thomas Edison by William Kennedy Laurie Dickson, 1890, cyanotype on paper, from the National Portrait Gallery
+  - NPG-NPG 2004 51Edison-000005 (William Kennedy Dickson, 1890) sits under the human world: transregional, documentary photograph,
+  faces theme. It can be set against works on the faces theme from other periods to see how a different documentary photograph
+  treats the same subject.'
+why_here_zh: 把Thomas Edison by William Kennedy Laurie Dickson, 1890, cyanotype on paper, from the National Portrait Gallery
+  - NPG-NPG 2004 51Edison-000005（William Kennedy Dickson，1890）放进跨地域序列，既补纪实照片样本，也给面孔题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: The transregional sequence keeps Thomas Edison by William Kennedy Laurie Dickson, 1890, cyanotype on paper, from
+  the National Portrait Gallery - NPG-NPG 2004 51Edison-000005 (William Kennedy Dickson, 1890) for its documentary photograph
+  handling of the faces theme; set beside neighbouring periods in the same sequence, both change and continuity come into
+  view.
 story_routes:
 - city-streets
 technique_tags:
@@ -121,14 +121,19 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1890, for comparison with related works across periods.
+purpose_en: In the transregional sequence, Thomas Edison by William Kennedy Laurie Dickson, 1890, cyanotype on paper, from
+  the National Portrait Gallery - NPG-NPG 2004 51Edison-000005 (William Kennedy Dickson, 1890) serves as a documentary photograph
+  example of faces imagery.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1890，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Thomas Edison by William Kennedy Laurie Dickson, 1890, cyanotype on paper, from the National Portrait Gallery
+  - NPG-NPG 2004 51Edison-000005为跨地域序列的纪实照片注脚：William Kennedy Dickson，1890，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Thomas Edison by William Kennedy Lauri](https://photo19c.chenhua.net/photos/1890s/auto-a5a008f4-686628e4.jpg)

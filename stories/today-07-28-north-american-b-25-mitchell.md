@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Army_B-25_(Doolittle_Raid).jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:18_sqn_(AWM_P01818.011).jpg
 chapters:
 - title: 缘起
   text: 1939年1月29日，NA-40首飞，但是该次试飞便发现有一些问题亟待解决，最主要的问题是动力不足；随即NA-40换用莱特GR-2600-A71发动机（输出动力1,300匹马力）解决原始技术限制，并更改代号为NA-40-2（NA-40B）。NA-40B在1939年3月投入美军竞标，竞争者包括道格拉斯7B（DB-7B）、斯梯曼X-100、马丁167F；但是这次竞标NA-40BB仍旧并未得标，且飞机在1939年4月11日的第二次试飞时便因意外毁损。由于无法继续进行测评，最终该次竞标案由道厂胜出，随后DB-7B更名为A-20浩劫攻击机。陆军虽然没有采购北美制品，但表示北美厂试验机型的数据成果让他们颇感兴趣，而这也成为后续NA-40持续进化的伏笔。
@@ -39,9 +41,10 @@ chapters:
     caption: B-25米切尔型轰炸机 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 80
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 B-25米切尔型轰炸机（英语：North American B-25 Mitchell）是北美航空公司于1938年设计的一种上单翼、双垂尾、双发中型轰炸机。 B-25最初设计代号是NA-40-1，是北美飞机公司自主研发的三人座双引擎轻轰炸机，选用的引擎是普惠R-1830-S6C3-G气冷引擎（输出功率1,100匹马力）；NA-40的设计源自于NA-39（XB-21），为北美公司在1936年接受陆军航空队委托与B-18轰炸机等一同竞标，最后未能获得采用的中型轰炸机。NA-40自NA-39的设计精进，而本机型研发之际，1938年3月美国陆军航空队提出需求通告（编号38-385），要求下一代轰炸机：航程1,200英里（1,900公里）、极速每小时200节以上（320公里）、酬载1200磅（540公斤）。北美公司随即提出NA-40方案投标，并在1939年1月进行测试。

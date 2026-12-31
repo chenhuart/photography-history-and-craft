@@ -81,18 +81,14 @@ note: '一张 1945 年 8 月 10 日的长崎纪实照片：长崎市井樋之口
   看这张照片先找街区的细节：房屋倒塌的形态、还立着的结构与瓦砾的分布——一条街的受损程度，比统计数字更直观。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于东亚图像序列的纪实照片文献《View of Ibinokuchi-machi, Nagasaki City - 10 August 1945 - Yamahata Yōsuke》，作者或署名为Yamahata
-  Yōsuke，年代著录为1945。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo of Nagasaki on August 10, 1945: a street scene in Ibinokuchi-machi, Nagasaki City, where
-  the state of the neighborhood after the disaster was recorded point by point. The record is signed by Yamahata Yōsuke, and
-  the source is quoted from Iwanami Shoten''s "Japanese Photographer 23 Yamahata Yōsuke" (July 28, 1998, ISBN 4-00-008363-5).
-  The image is open to the public domain through Wikimedia Commons.
-
-  After the atomic bombing of Nagasaki on August 9, Yamahata Yusuke was one of the few local photographers who stayed in the
-  city to record the disaster; this frame of Iinoguchi Tow'
-why_here_zh: 《View of Ibinokuchi-machi, Nagasaki City - 10 Augus》（Yamahata Yōsuke，1945）为东亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: View of Ibinokuchi-machi, Nagasaki City - 10 August 1945 - Yamahata Yō (Yamahata Yōsuke, 1945) adds a 纪实照片 sample
-  to the 东亚 sequence for comparison across periods, media and visual conventions.
+description_zh: 东亚的街巷题材作品View of Ibinokuchi-machi, Nagasaki City - 10 August 1945 - Yamahata Yōsuke（Yamahata Yōsuke，1945）以纪实照片完成。读这张图时不妨留意主体的安排、背景的衬托，以及纪实照片特有的质感与痕迹。
+description_en: View of Ibinokuchi-machi, Nagasaki City - 10 August 1945 - Yamahata Yōsuke (Yamahata Yōsuke, 1945) is a work
+  from East Asia in documentary photograph on the streets theme. Composition, light and the handling of the material all reward
+  a close look; catalogue details follow the source page.
+why_here_zh: 给东亚序列添上View of Ibinokuchi-machi, Nagasaki City - 10 August 1945 - Yamahata Yōsuke（Yamahata Yōsuke，1945），理由与纪实照片和街巷有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: 'View of Ibinokuchi-machi, Nagasaki City - 10 August 1945 - Yamahata Yōsuke (Yamahata Yōsuke, 1945) joins the
+  East Asia sequence because it pairs documentary photograph with the streets theme: it can be read against entries from other
+  periods and other regions alike.'
 story_routes:
 - garden-still-life-seasons
 technique_tags:
@@ -114,14 +110,17 @@ related:
 - aic-articles-of-china-1843
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
-purpose_en: Adds a 纪实照片 sample to the 东亚 sequence, dated 1945, for comparison with related works across periods.
+purpose_en: Within the East Asia sequence, View of Ibinokuchi-machi, Nagasaki City - 10 August 1945 - Yamahata Yōsuke (Yamahata
+  Yōsuke, 1945) provides a documentary photograph point of comparison on the streets theme.
 collection_tier: core
-purpose_zh: 为东亚图像序列补充一件纪实照片样本，年代著录为1945，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 在东亚街巷线索里加入View of Ibinokuchi-machi, Nagasaki City - 10 August 1945 - Yamahata Yōsuke（Yamahata Yōsuke，1945），作为纪实照片的一例与同序列作品互证。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![View of Ibinokuchi-machi, Nagasaki Cit](https://photo20c.chenhua.net/photos/1940s/auto-882a49be-9cfb32d0.png)

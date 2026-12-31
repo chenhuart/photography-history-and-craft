@@ -89,19 +89,16 @@ note: '一张 1900 至 1920 年间的纪实照片：阿什哈巴德（Achkhabad�
   看这张照片先找建筑形制：俄式与本地建筑的并存是中亚城市的时代特征；再看人物的服饰——不同族群的衣着在画面里可辨。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于中亚图像序列的纪实照片文献《Colonie française d'Askabad (Turkestan) / H[enri] Duval ; [photogr. reprod. par 》，作者或署名为Cintract,
-  Albert，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: '![Colonie française d''Askabad (Turkestan) / H\[enri\] Duval ; \[photogr.
-
-  A documentary photograph of the French colonial community in Achkhabad (now the capital of Turkmenistan) from 1900 to 1920,
-  signed Henri Duval, plated by Albert Cintract for the Société de géographie, held by the Bibliothèque nationale de France,
-  sourced from Wikimedia Commons, public domain.
-
-  The source site description states the subject: French community in Ashgabat, Russian Turkestan. At the turn of the century,
-  Central Asia was being reshaped by the expansion of Tsarist Russia: in 1881, the Russian army captured Ashga'
-why_here_zh: 《Colonie française d'Askabad (Turkestan) / H[enri] 》（Cintract, Albert，1900）为中亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Colonie française d'Askabad (Turkestan) / H[enri] Duval ; [photogr. re (Cintract, Albert, 1900) adds a 纪实照片 sample
-  to the 中亚 sequence for comparison across periods, media and visual conventions.
+description_zh: Colonie française d'Askabad (Turkestan) / H[enri] Duval ; [photogr. reprod. par A. Cintract pour la] Société
+  de géographie由Cintract, Albert作于1900，中亚，纪实照片，街巷题材。它被放进人间主题与中亚序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: The Central Asia work Colonie française d'Askabad (Turkestan) / H[enri] Duval ; [photogr. reprod. par A. Cintract
+  pour la] Société de géographie (Cintract, Albert, 1900) is made in documentary photograph. Note the arrangement of the subject,
+  the setting behind it, and the grain and marks particular to the documentary photograph.
+why_here_zh: Colonie française d'Askabad (Turkestan) / H[enri] Duval ; [photogr. reprod. par A. Cintract pour la] Société
+  de géographie（Cintract, Albert，1900）进入中亚序列，补的是纪实照片与街巷题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: 'Adding Colonie française d''Askabad (Turkestan) / H[enri] Duval ; [photogr. reprod. par A. Cintract pour la]
+  Société de géographie (Cintract, Albert, 1900) to the Central Asia sequence has to do with documentary photograph and streets:
+  it gives this thread one more comparable work and gives transregional comparison a foothold.'
 story_routes:
 - renaissance-world
 technique_tags:
@@ -123,14 +120,19 @@ related:
 - curated-ca-1865-saddle-gear-of-central-asians-wd-a4c8b4
 - curated-ca-1865-types-of-nationalities-in-the-tu-1887df
 - curated-ca-1865-types-of-nationalities-in-the-tu-52c08b
-purpose_en: Adds a 纪实照片 sample to the 中亚 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Brings Colonie française d'Askabad (Turkestan) / H[enri] Duval ; [photogr. reprod. par A. Cintract pour la] Société
+  de géographie (Cintract, Albert, 1900) into the Central Asia sequence as a documentary photograph reference point for the
+  streets theme.
 collection_tier: core
-purpose_zh: 为中亚图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进中亚序列的纪实照片：Colonie française d'Askabad (Turkestan) / H[enri] Duval ; [photogr. reprod. par A. Cintract pour la]
+  Société de géographie（Cintract, Albert，1900），与同一脉络的其他条目互相参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Colonie française d'Askabad (Turkestan) / H\[enri\] Duval ; \[photogr. reprod. par A. Cintract pour la\] Société de géographie](https://photo20c.chenhua.net/photos/1900s/auto-db90a8cc-a0723574.jpg)

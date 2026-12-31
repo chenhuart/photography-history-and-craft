@@ -68,15 +68,14 @@ note: '一张 2009 年 6 月 30 日由 Lauren 拍摄的英国福比海滩（Form
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 45b26fcd745a7a4bfa1b15cbe6f747ea7fc1f015619c71e924e068691f30f3d1
-description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《福比海滩沙丘》，作者或署名为Lauren，年代著录为2009-06-30。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo of the dunes at Formby Beach, England, taken by Lauren on 30 June 2009: Recorded from geograph.org.uk,
-  via Wikimedia Commons, licensed under CC BY-SA 2.0. The picture shows light-colored sand and dunes - Forby Beach is located
-  in Merseyside, England, and is famous for its large area of ​​sand dunes; the light-colored sand also drives up the reflectivity:
-  the exposure compensation logic of beach photography is the same as that of snow - large areas of reflection will trick
-  the light meter into "middle gray", and the camera''s metering will be underexposed. The white scene will be "too br'
-why_here_zh: 《福比海滩沙丘》（Lauren，2009-06-30）为欧洲序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Formby Beach sand dunes - geograph.org.uk - 7042888.jpg (Lauren, 2009-06-30) adds a 彩色照片 sample to the 欧洲 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Formby Beach sand dunes - geograph.org.uk - 7042888.jpg（Lauren，2009-06-30）收在技艺主题之下，欧洲，彩色照片，天地题材。它可与同地区及跨年代的天地题材作品对照，看同一种题材怎样被不同的彩色照片处理。
+description_en: Formby Beach sand dunes - geograph.org.uk - 7042888.jpg (Lauren, 2009-06-30) is a colour photograph work from
+  Europe on the cosmos theme, set with the craft works of the sequence. Begin with the overall layout, then move to local
+  detail and surface.
+why_here_zh: 欧洲序列收下Formby Beach sand dunes - geograph.org.uk - 7042888.jpg（Lauren，2009-06-30），看的是它以彩色照片处理天地题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: 'Two things secure Formby Beach sand dunes - geograph.org.uk - 7042888.jpg (Lauren, 2009-06-30) its place in
+  the Europe sequence: its colour photograph medium and its comparability on the cosmos theme; set with works from elsewhere,
+  photography traditions can be seen in flux.'
 story_routes:
 - africa-latinamerica-oceania
 technique_tags:
@@ -98,7 +97,8 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated 2009-06-30, for comparison with related works across periods.
+purpose_en: Formby Beach sand dunes - geograph.org.uk - 7042888.jpg (Lauren, 2009-06-30) takes a colour photograph spot in
+  the Europe sequence, linking works of the same region across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -109,10 +109,12 @@ image_bytes: 474155
 image_original_sha256: 955c179fbbb67e713bd542e763fa4377d54576f88df89d14feb0a4750f2bcf0a
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件彩色照片样本，年代著录为2009-06-30，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看欧洲彩色照片在这一时期的样子，可以把Formby Beach sand dunes - geograph.org.uk - 7042888.jpg（Lauren，2009-06-30）与同序列作品对照着读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

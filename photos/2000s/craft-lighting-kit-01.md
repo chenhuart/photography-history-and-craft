@@ -66,16 +66,17 @@ note: '一张 2008 年 12 月 10 日由 Tony Webster from Minneapolis 拍摄的�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 4e73b1dc41906922d426031b3ca068d2847ed99c29db036a6cda5d68436725a2
-description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《带束光筒的影室灯》，作者或署名为Tony Webster from Minneapolis, Minnesota，年代著录为Taken on 10 December
-  2008, 00:56。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo of a studio light set with snoots taken by Tony Webster from Minneapolis on December 10, 2008: Record
-  source Wikimedia Commons, licensed under CC BY 2.0. The picture shows a studio light equipped with barn doors: four beam
-  panels are installed in front of the lamp head to draw out a hard spot. Studio lighting starts with controlling the boundaries
-  of the light: the barn door allows the light to only hit the required area, and does not spread to the background and lens.
-  The "shape" of the light is the language of lighting. The light stand, trigger flash, softbox, and reflector are all i'
-why_here_zh: 《带束光筒的影室灯》（Tony Webster from Minneapoli，Taken on 10 December 2008, 00:56）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Photography Studio with Lights, Barn Doors (16805857923).jpg (Tony Webster from Minneapolis, Minn, Taken on 10
-  December 2008, 00:56) adds a 彩色照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: Photography Studio with Lights, Barn Doors (16805857923).jpg（Tony Webster from Minneapolis, Minnesota, United
+  States，Taken on 10 December 2008, 00:56）是跨地域的一件彩色照片作品，题材属技艺，归在技艺主题之下。看的时候可留意它怎样安排画面主体、如何处理彩色照片的表面与层次；题名、作者与年代均依来源页著录。
+description_en: Under craft comes the colour photograph work Photography Studio with Lights, Barn Doors (16805857923).jpg
+  (Tony Webster from Minneapolis, Minnesota, United States, Taken on 10 December 2008, 00:56) from a transregional context,
+  on the 技艺 theme. Watch how the eye is led, how light and dark are spread, and how the surface of the material reads.
+why_here_zh: 跨地域序列用Photography Studio with Lights, Barn Doors (16805857923).jpg（Tony Webster from Minneapolis, Minnesota,
+  United States，Taken on 10 December 2008, 00:56）来代表彩色照片在技艺题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: In the transregional sequence, Photography Studio with Lights, Barn Doors (16805857923).jpg (Tony Webster from
+  Minneapolis, Minnesota, United States, Taken on 10 December 2008, 00:56) serves as an example of colour photograph and 技艺
+  imagery; set against works from the same region and elsewhere, it shows how photography conventions carried on and changed
+  over time.
 story_routes:
 - city-architecture
 technique_tags:
@@ -97,8 +98,9 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated Taken on 10 December 2008, 00:56, for comparison with related works
-  across periods.
+purpose_en: Adds Photography Studio with Lights, Barn Doors (16805857923).jpg (Tony Webster from Minneapolis, Minnesota, United
+  States, Taken on 10 December 2008, 00:56) to the transregional sequence as a colour photograph sample for comparison across
+  periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -109,10 +111,12 @@ image_bytes: 375852
 image_original_sha256: 82d4d3dfaa0cbb352c4970a073119a2db7a40eb2c065b7da181d406782d1048e
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为Taken on 10 December 2008, 00:56，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 作为跨地域的彩色照片例证，Photography Studio with Lights, Barn Doors (16805857923).jpg（Taken on 10 December 2008, 00:56）可与本序列技艺主题下的作品并读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

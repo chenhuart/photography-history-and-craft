@@ -82,17 +82,14 @@ note: '一张 1935 年 6 月 24 日的纪实照片：胡佛水坝进水塔（Int
   看这张照片先找进水塔底部的水位线——一张照片里的水位，是水库生命的第一条记录；工程照片的精确，藏在方位与日期标签里。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Intake Towers Hoover Dam Lake Mead 1935》，作者或署名为U.S. National Archives，年代著录为1935。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A June 24, 1935 documentary photo of the Hoover Dam Intake Towers and Lake Mead, taken downstream from the
-  Arizona side of Black Canyon, showing the reservoir water level at the base of the towers. Image from the U.S. National
-  Archives (No. 31-al21-260), Boulder Canyon. Unattributed record, released via Wikimedia Commons, public domain.
-
-  The main body of the picture is the water inlet towers and the reservoir: the bottoms of the four water inlet towers, the
-  water surface and the canyon rock walls form the scene; the water level label (reservoir level) illustrates the engineering
-  monitoring func'
-why_here_zh: 《Intake Towers Hoover Dam Lake Mead 1935》（U.S. National Archives，1935）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Intake Towers Hoover Dam Lake Mead 1935 (U.S. National Archives, 1935) adds a 纪实照片 sample to the 北美 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: 北美的劳作题材作品Intake Towers Hoover Dam Lake Mead 1935（U.S. National Archives，1935）以纪实照片完成。读这张图时不妨留意主体的安排、背景的衬托，以及纪实照片特有的质感与痕迹。
+description_en: Under the human world comes the documentary photograph work Intake Towers Hoover Dam Lake Mead 1935 (U.S.
+  National Archives, 1935) from North America, on the labour theme. Watch how the eye is led, how light and dark are spread,
+  and how the surface of the material reads.
+why_here_zh: 在北美的劳作题材条目之间，Intake Towers Hoover Dam Lake Mead 1935（U.S. National Archives，1935）以纪实照片的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: Intake Towers Hoover Dam Lake Mead 1935 was chosen to give the North America sequence a documentary photograph
+  work on the labour theme (U.S. National Archives, 1935); it reads well against entries from the same region and from other
+  periods.
 story_routes:
 - cave-tomb-temple
 technique_tags:
@@ -114,14 +111,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1935, for comparison with related works across periods.
+purpose_en: 'A documentary photograph entry for the North America sequence: Intake Towers Hoover Dam Lake Mead 1935 (U.S.
+  National Archives, 1935), set beside works of the same region and period.'
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1935，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 北美序列又多了一件纪实照片：Intake Towers Hoover Dam Lake Mead 1935（U.S. National Archives，1935），可与劳作题材的其他作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Intake Towers Hoover Dam Lake Mead 1935](https://photo20c.chenhua.net/photos/1930s/auto-6450a0cf-f5c873ae.jpg)

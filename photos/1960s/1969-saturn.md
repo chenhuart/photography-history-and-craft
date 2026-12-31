@@ -78,17 +78,12 @@ note: '一张 1969 年的官方档案照片：土星五号（Saturn V）运载�
   看这张照片先看火箭的体量：多级箭体的比例、发动机喷口的数量——一台机器的尺度，就是一个时代的野心。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的官方档案文献《土星五号》，作者或署名为NASA，年代著录为1969-07-01。它来自NASA，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An official archival photo from 1969 of the Saturn V launch vehicle, the rocket that put men on the moon.
-  The record is signed NASA, and the source is NASA. It is a U.S. government work and in the public domain.
-
-  Saturn V is the heavy-lift launch vehicle of the Apollo program. It is about 110 meters high. It is the first human carrier
-  to send a manned spacecraft out of the earth''s gravity well; in July 1969, Apollo 11 was sent to the moon by it. Historical
-  events often require one thing to prove: a document, an artifact, a photo. There is no human face in this frame, only a
-  manufactured machine'
-why_here_zh: 《土星五号》（NASA，1969-07-01）为北美序列提供一件官方档案样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: 土星五号 (NASA, 1969-07-01) adds a 官方档案 sample to the 北美 sequence for comparison across periods, media and visual
-  conventions.
+description_zh: 土星五号（NASA，1969-07-01）——北美的官方档案，远方题材，列在天地主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: 土星五号 (NASA, 1969-07-01) is a work from North America in official record on the distance theme. Composition,
+  light and the handling of the material all reward a close look; catalogue details follow the source page.
+why_here_zh: NASA的土星五号（1969-07-01）出现在北美序列，凭的是官方档案的质地与远方的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。把它放回这一脉络，能看出材料与观看方式上的差别。
+why_here_en: The North America sequence keeps 土星五号 (NASA, 1969-07-01) for its official record handling of the distance theme;
+  set beside neighbouring periods in the same sequence, both change and continuity come into view.
 story_routes:
 - pilgrimage-trade-colonization
 technique_tags:
@@ -110,14 +105,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 官方档案 sample to the 北美 sequence, dated 1969-07-01, for comparison with related works across periods.
+purpose_en: 土星五号 (NASA, 1969-07-01) joins the North America sequence as an official record point of reference on the distance
+  theme.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件官方档案样本，年代著录为1969-07-01，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 土星五号——北美序列中的官方档案条目（1969-07-01），供与同地区及跨区域的远方题材作品对读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![土星五号](https://photo20c.chenhua.net/photos/1960s/1969-saturn-71cd375a.jpg)

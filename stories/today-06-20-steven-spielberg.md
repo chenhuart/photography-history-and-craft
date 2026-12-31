@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Steven_Spielberg_%26_Tom_Hanks_at_National_World_War_II_Memorial_for_premiere_of_The_Pacific_2010-03-11.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Steven_Spielberg_-_Walk_of_Fame.jpg
 chapters:
 - title: 缘起
   text: 史蒂文被认为是20世纪美国新浪潮运动的重要人物之一。2006年，首映杂志将斯皮尔伯格列为电影业中最有权威与影响力的人物。《时代》杂志将他列入世纪百大最重要的人物的一员。20世纪末，《生活》杂志将斯皮尔伯格命名为他同代中最有影响力的人物。
@@ -43,9 +45,10 @@ chapters:
     caption: 斯蒂芬·斯皮尔伯格 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 83
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 史蒂文·艾伦·斯皮尔伯格，KBE（英语：Steven Allan Spielberg，1946年12月18日—），生于美国辛辛那提，犹太人，美国电影导演、编剧、电影制作人、慈善家，主要导演作品包括《侏罗纪公园》系列、《夺宝奇兵》（1981年）、《辛德勒的名单》（1993年）和《拯救大兵瑞恩》（1998年）等多部影史经典。除了电影，史蒂文也执导拍摄电视剧，2002年的战争迷你剧《兄弟连》大获好评，该片横扫当年19项艾美奖的提名并夺得第54届黄金时段艾美奖最佳迷你剧集，又在第59届金球奖拿下了最佳迷你剧/电视电影。 他有三部电影，包括《大白鲨》 （1975年） 、《E.T.外星人》 （1982年）与《侏罗纪公园》（1993年），曾打破票房纪录，成为当时最卖座的电影。至今，斯皮尔伯格执导的电影收入在全球粗估逾85亿美元。根据福布斯杂志报导，斯皮尔伯格坐拥净值31亿美元的财产，是目前全世界最富有的电影制作人之一。

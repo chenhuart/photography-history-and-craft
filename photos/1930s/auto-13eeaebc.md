@@ -86,17 +86,14 @@ note: '一张 1930 年的荷兰纪实照片：马斯特里赫特工艺学校（A
   看这张照片先找锻工设备与焊枪的位置——教学空间里的机器排列，是技术教育史的物证；一张教室照片，记录了一个时代的工匠养成。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Maastricht, Ambachtsschool St Maartenslaan, smeden & lassen, 1930》，作者或署名为Banser，年代著录为1930。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A Dutch documentary photo from 1930: the blacksmithing and welding classroom at the Ambachtsschool St Maartenslaan
-  in Maastricht. Source site description: This is the school''s practice classroom in Sint Maartenslaan, used for teaching
-  forging and welding technology; the teacher L.H. van Bilsen is on the far left of the picture. Image from the Maastricht
-  Historical Collection (RHCL Maastricht, GAM 281), photograph attributed to Banser. Open domain via Wikimedia Commons.
-
-  The picture is a teaching scene: forgers and welding equipment, students and teachers constitute the main body; the position
-  o'
-why_here_zh: 《Maastricht, Ambachtsschool St Maartenslaan, smeden》（Banser，1930）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Maastricht, Ambachtsschool St Maartenslaan, smeden & lassen, 1930 (Banser, 1930) adds a 纪实照片 sample to the 跨地域
-  sequence for comparison across periods, media and visual conventions.
+description_zh: Maastricht, Ambachtsschool St Maartenslaan, smeden & lassen, 1930（Banser，1930）——跨地域的纪实照片，街巷题材，列在人间主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: A documentary photograph work from a transregional context, Maastricht, Ambachtsschool St Maartenslaan, smeden
+  & lassen, 1930 (Banser, 1930) presents the streets theme under the human world. Find where the eye settles first, then see
+  how the documentary photograph surface changes the pace of looking.
+why_here_zh: Maastricht, Ambachtsschool St Maartenslaan, smeden & lassen, 1930（Banser，1930）之所以在跨地域序列里，是因为它把街巷题材做成了纪实照片的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: 'Maastricht, Ambachtsschool St Maartenslaan, smeden & lassen, 1930 (Banser, 1930) joins the transregional sequence
+  because it pairs documentary photograph with the streets theme: it can be read against entries from other periods and other
+  regions alike.'
 story_routes:
 - myth-epic-fable
 technique_tags:
@@ -118,14 +115,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1930, for comparison with related works across periods.
+purpose_en: Maastricht, Ambachtsschool St Maartenslaan, smeden & lassen, 1930 (Banser, 1930) takes a documentary photograph
+  spot in the transregional sequence, linking works of the same region across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1930，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为跨地域序列添一件纪实照片：Maastricht, Ambachtsschool St Maartenslaan, smeden & lassen, 1930，Banser，1930——可与跨年代条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Maastricht, Ambachtsschool St Maartens](https://photo20c.chenhua.net/photos/1930s/auto-13eeaebc-4e27691a.jpg)

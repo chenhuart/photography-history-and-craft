@@ -80,17 +80,14 @@ note: '一张约 1900 年的黑白纪实照片：君士坦丁堡（伊斯坦布�
   看这张照片先找街道铺面与建筑立面的混合风格：世纪之交的伊斯坦布尔，一条街上就能看见帝国的旧城与新区在对话。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于西亚·北非图像序列的纪实照片文献《Constantinople - street LCCN2014715175》，作者或署名为Bain News Service, publisher，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A black and white documentary photograph of a street in Constantinople (Istanbul), circa 1900, No. LCCN2014715175,
-  Attribution to Bain News Service (Publisher), Library of Congress, Glass negative 5×7 inches or smaller, Public domain.
-
-  Constantinople was the capital of the Ottoman Empire. At the turn of the century, the city was undergoing Westernization
-  transformation in the late Tanzemat Reform period: stone buildings, trams, and European-style streets gradually appeared,
-  and traditional neighborhoods coexisted with new districts. As the last decade of the empire, the streetscape here is a
-  mi'
-why_here_zh: 《Constantinople - street LCCN2014715175》（Bain News Service, publisher，1900）为西亚·北非序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Constantinople - street LCCN2014715175 (Bain News Service, publisher, 1900) adds a 纪实照片 sample to the 西亚·北非 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Bain News Service, publisher的Constantinople - street LCCN2014715175（1900）以纪实照片呈现街巷题材，属于西亚·北非的人间一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: The West Asia and North Africa work Constantinople - street LCCN2014715175 (Bain News Service, publisher,
+  1900) is made in documentary photograph. Note the arrangement of the subject, the setting behind it, and the grain and marks
+  particular to the documentary photograph.
+why_here_zh: Constantinople - street LCCN2014715175（Bain News Service, publisher，1900）之所以在西亚·北非序列里，是因为它把街巷题材做成了纪实照片的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: In the West Asia and North Africa sequence, Constantinople - street LCCN2014715175 (Bain News Service, publisher,
+  1900) serves as an example of documentary photograph and streets imagery; set against works from the same region and elsewhere,
+  it shows how photography conventions carried on and changed over time.
 story_routes:
 - workshop-workshop-collector
 technique_tags:
@@ -112,14 +109,17 @@ related:
 - aic-ibsamboul-colosse-medial-enfoui-du-speos-d-1849
 - aic-karnak-propylone-du-temple-de-khons-thebes-1849
 - aic-le-sphynx-vu-de-face-egypte-moyenne-plate-1849
-purpose_en: Adds a 纪实照片 sample to the 西亚·北非 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: In the West Asia and North Africa sequence, Constantinople - street LCCN2014715175 (Bain News Service, publisher,
+  1900) serves as a documentary photograph example of streets imagery.
 collection_tier: core
-purpose_zh: 为西亚·北非图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为西亚·北非序列添一件纪实照片：Constantinople - street LCCN2014715175，Bain News Service, publisher，1900——可与跨年代条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Constantinople - street LCCN2014715175](https://photo20c.chenhua.net/photos/1900s/auto-61384deb-a3909ac0.jpg)

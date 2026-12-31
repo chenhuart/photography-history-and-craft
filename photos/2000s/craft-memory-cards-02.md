@@ -67,15 +67,14 @@ note: '一张 2009 年 5 月 4 日由 Afrank99 拍摄的 CompactFlash 转 SD 适
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 5ec6b1a36ef9f228507c9888f405de7b5bab620eccfa74e9ce3aa25668f2f526
-description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《CF 转 SD 适配器》，作者或署名为Afrank99，年代著录为2009-05-04 16:02。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo of the CompactFlash to SD adapter taken by Afrank99 on May 4, 2009: Record source Wikimedia Commons,
-  licensed under CC BY-SA 3.0. The screen shows a CF card to SD card adapter - the replacement period of the bayonet specifications.
-  The adapter is the bridge during the transition period: the old body uses CF card, and the new device uses SD card. The
-  adapter makes the two specifications compatible with each other. The unification of the physical interface is always slower
-  than the replacement of the device. The adapter is the bridge during the period when it is slow. The memory card is'
-why_here_zh: 《CF 转 SD 适配器》（Afrank99，2009-05-04 16:02）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: CompactFlash SecureDigital Adapter.jpg (Afrank99, 2009-05-04 16:02) adds a 彩色照片 sample to the 跨地域 sequence for
-  comparison across periods, media and visual conventions.
+description_zh: CompactFlash SecureDigital Adapter.jpg（Afrank99，2009-05-04 16:02）为跨地域的彩色照片作品，题材属技艺，与同序列的技艺主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: CompactFlash SecureDigital Adapter.jpg (Afrank99, 2009-05-04 16:02) is a work from a transregional context
+  in colour photograph on the 技艺 theme. Composition, light and the handling of the material all reward a close look; catalogue
+  details follow the source page.
+why_here_zh: 在跨地域序列里，CompactFlash SecureDigital Adapter.jpg（Afrank99，2009-05-04 16:02）是彩色照片与技艺题材的一件样本；与同地区及跨地域的作品对读，可看出跨地域摄影在年代与媒介上的延续。
+why_here_en: Placed in the transregional sequence, CompactFlash SecureDigital Adapter.jpg (Afrank99, 2009-05-04 16:02) adds
+  a colour photograph sample and a reference point for the 技艺 theme; read with works from the same region and beyond, the
+  thread becomes fuller.
 story_routes:
 - mountains-landscape
 technique_tags:
@@ -97,7 +96,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2009-05-04 16:02, for comparison with related works across periods.
+purpose_en: CompactFlash SecureDigital Adapter.jpg (Afrank99, 2009-05-04 16:02) enters the transregional sequence as a colour
+  photograph specimen for comparison across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -108,10 +108,12 @@ image_bytes: 200149
 image_original_sha256: b5184f3bc4bbf1d511a234e031d3a3b0bdb38e20217e520e167a3b8ba81e11fc
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2009-05-04 16:02，便于与同地区及跨时段条目对照阅读。
+purpose_zh: CompactFlash SecureDigital Adapter.jpg（Afrank99，2009-05-04 16:02）是跨地域序列新收的彩色照片样本，可与技艺主题下的其他作品互看。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Zoe_Saldana_(Headshot).jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Sam_Worthington_2013.jpg
 chapters:
 - title: 缘起
   text: 官方公布的《阿凡达》制作费为2.37亿美元。其余的估计则认为电影制作大概花费了2.8至3.1亿美元，另外投入1.5亿美元到市场的宣传行销上。在发行上，这部电影不仅使用了传统的2D放映格式，还使用了包括RealD 3D、Dolby
@@ -46,9 +48,10 @@ chapters:
     caption: 阿凡达 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 83
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 《阿凡达》（英语：Avatar）是一部2009年上映的美国史诗式科幻电影，为《阿凡达系列》的第一部电影。由詹姆斯·卡梅隆撰写剧本并执导，主要演员有萨姆·沃辛顿、佐伊·索尔达娜、西格妮·韦弗、米歇尔·罗德里格兹和斯蒂芬·朗。电影设定于2154年，当时人类正在南门二恒星系生态茂盛的潘多拉卫星上开采珍稀矿产难得素。 采矿殖民地的扩张威胁到了当地部落纳美人的生存：纳威人是土生土长于潘多拉星球上的有感知智慧能力的类人种族。“阿凡达”指的是经过基因改造而能为部分人类所控制的纳威人身体，人类使用他们来同潘多拉星上的原住民展开交流。 《阿凡达》的开发始于1994年，卡梅隆当时为这部电影撰写了80页的剧本论述。卡梅隆原计划在1997年的《泰坦尼克号》摄制完成后就开始制作这部电影，并打算在1999年上映，但最终未能如愿。卡梅隆解释说，当时的技术手段还不足以表现出他想像的电影场景。为电影中的外星人创造语言的工作开始于2005年夏天，卡梅隆也在2006年初开始发展剧本及其虚构世界。

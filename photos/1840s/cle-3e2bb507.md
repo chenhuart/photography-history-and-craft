@@ -75,17 +75,14 @@ note: '一张约 1842–43 年的照片：源站题名「Cleveland」——北�
   看这张照片先找湖岸线与最早的街屋：一座城市的童年被一块版或一张纸留住了——今天的克利夫兰是它的放大，而这张 1842 年的影像是它最初的底稿。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Cleveland》，作者或署名为Louis-Auguste Bisson，年代著录为c. 1842–1843。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo circa 1842–43: Source title "Cleveland" - an early view of the North American city of Cleveland.
-  Recorded signed Louis-Auguste Bisson (French, 1814–1876), now in the collection of the Cleveland Museum of Art (no. 1991.38),
-  open to CC0.
-
-  This is one of the earliest surviving images of Cleveland: the 1840s coincided with the city''s growth from a lakeside village
-  to a port city, with docks, warehouses and streets beginning to line the lakefront. Photography was just three or four years
-  old at the time, and being able to take a picture of a North American city was a rarity in itself; this p'
-why_here_zh: 《Cleveland》（Louis-Auguste Bisson，c. 1842–1843）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Cleveland (Louis-Auguste Bisson, c. 1842–1843) adds a 纪实照片 sample to the 北美 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: 北美的街巷题材作品Cleveland（Louis-Auguste Bisson，c. 1842–1843）以纪实照片完成。读这张图时不妨留意主体的安排、背景的衬托，以及纪实照片特有的质感与痕迹。
+description_en: A documentary photograph work from North America, Cleveland (Louis-Auguste Bisson, c. 1842–1843) presents
+  the streets theme under the human world. Find where the eye settles first, then see how the documentary photograph surface
+  changes the pace of looking.
+why_here_zh: 北美序列收下Cleveland（Louis-Auguste Bisson，c. 1842–1843），看的是它以纪实照片处理街巷题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: Placed in the North America sequence, Cleveland (Louis-Auguste Bisson, c. 1842–1843) adds a documentary photograph
+  sample and a reference point for the streets theme; read with works from the same region and beyond, the thread becomes
+  fuller.
 story_routes:
 - sky-sea-mountain-sublime
 technique_tags:
@@ -107,14 +104,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated c. 1842–1843, for comparison with related works across periods.
+purpose_en: Brings Cleveland (Louis-Auguste Bisson, c. 1842–1843) into the North America sequence as a documentary photograph
+  reference point for the streets theme.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为c. 1842–1843，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 作为北美的纪实照片例证，Cleveland（c. 1842–1843）可与本序列人间主题下的作品并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Cleveland](https://photo19c.chenhua.net/photos/1840s/cle-3e2bb507-d12edf6c.jpg)

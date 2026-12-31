@@ -72,17 +72,13 @@ note: '一张 1886 年的肖像照片「His Highness the Maharaja of Rewa」：�
   世纪土邦王公的正式肖像有一套高度仪式化的视觉语言——每一处都是权力的声明；肖像的价值不在表情，而在整套符号的完整性。肖像的价值不在表情，而在整套符号的完整性——仪式化视觉语言的范本。王公需要被记录，摄影师需要被信任，这套档案是双方的契约。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《His Highness the Maharaja of Rewa》，作者或署名为Raja Deen Dayal，年代著录为1886。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1886 portrait "His Highness the Maharaja of Rewa": a formal portrait of His Highness the Maharaja of Rewa.
-  Recorded as Raja Deen Dayal (1844–1905), now in the collection of the Cleveland Museum of Art (No. 2016.266.17), open to
-  CC0.
-
-  In 1886, Deen Dayal made a group photo shoot for the Rewa court: a single portrait of the prince, a prayer portrait, a photo
-  with the chief, and a photo with his classmates co-existed in the same album. This "Prince Image Archive" is functionally
-  close to the palace''s orthodox portrait collection - the prince needs to be recorded, and the photographer needs to b'
-why_here_zh: 《His Highness the Maharaja of Rewa》（Raja Deen Dayal，1886）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: His Highness the Maharaja of Rewa (Raja Deen Dayal, 1886) adds a 纪实照片 sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: His Highness the Maharaja of Rewa由Raja Deen Dayal作于1886，跨地域，纪实照片，街巷题材。它被放进人间主题与跨地域序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: 'His Highness the Maharaja of Rewa (Raja Deen Dayal, 1886) sits under the human world: transregional, documentary
+  photograph, streets theme. It can be set against works on the streets theme from other periods to see how a different documentary
+  photograph treats the same subject.'
+why_here_zh: His Highness the Maharaja of Rewa归入跨地域序列，着眼点在纪实照片与街巷两个面向：1886的这件作品可与同序列跨时段条目对照，也让跨地域摄影的脉络多一个坐标。
+why_here_en: 'His Highness the Maharaja of Rewa (Raja Deen Dayal, 1886) joins the transregional sequence because it pairs
+  documentary photograph with the streets theme: it can be read against entries from other periods and other regions alike.'
 story_routes:
 - africa-latinamerica-oceania
 technique_tags:
@@ -104,14 +100,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1886, for comparison with related works across periods.
+purpose_en: His Highness the Maharaja of Rewa (Raja Deen Dayal, 1886) is added to the transregional sequence for its documentary
+  photograph treatment of the streets theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1886，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以His Highness the Maharaja of Rewa为跨地域序列的纪实照片注脚：Raja Deen Dayal，1886，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![His Highness the Maharaja of Rewa](https://photo19c.chenhua.net/photos/1880s/cle-ba751bbb-7d7335e0.jpg)

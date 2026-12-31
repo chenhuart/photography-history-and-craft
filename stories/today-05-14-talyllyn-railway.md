@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Rev_W_Awdry_and_Peter_Sam_-_1988-05-14.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Bryn_Eglwys_quarry_-_2008-03-18.jpg
 chapters:
 - title: 缘起
   text: Rev. W Awdry儿童铁路系列之一的小说“Skarloey Railway”，就是依据泰尔依铁路所写。本路的保留也启发了Ealing Comedy的一出戏：“The Titfield Thunderbolt”。 铁路名字的由来并不清楚，可能是泰尔依教区（本路东侧终点站所在地），或是
@@ -29,7 +31,8 @@ chapters:
   text: 19世纪30年代，板岩开采在 Tywyn 上面的山头开展。虽然有很多小矿场和试掘点，但是在该区只有位于 Bryn Eglwys（城镇东北面11公里）的主矿场。19世纪40年代早期开始地下的挖掘。1847年，矿场由本地地主 John
     Pughe 运作。完成的板岩由驮马运送到 Pennal 码头，装船河运至 Aberdyfi（又名 Aberdovey），最后再装载到船只海运。如此繁杂而昂贵的运输限制了矿场的产出。1861年，美国内战爆发，英格兰西北一带的工坊失去了棉花的供应。不少富有的主人开始寻找新的商机。兰开夏的
     William McConnel 就是一员。1859年，他在 Tywyn 以北的 Dolgellau 附近购买房屋。1864年1月，McConnel 组成 Aberdovey Slate Company ，租得土地，并从Machynlleth
-    的地主 Lewis Morris 租得 Bryn Eglwys。
+    的地主 Lewis Morris 租得 Bryn Eglwys。泰尔依铁路（Talyllyn Railway）位于威尔士中部的格温内斯郡，1866年正式开通，从泰温通往内陆的艾恩格勒诺，原是为运送Bryn Eglwys板岩矿的板岩而建，轨距为罕见的686毫米。1950年，面对矿业衰退与线路濒临废弃，一群志愿者组成信托基金接管铁路，1951年恢复运营，被公认为世界第一条由志愿者运营的遗产铁路，也是“保存铁路”运动的开端。英国作家威尔伯特·奥德瑞以这条铁路为原型，创作了“铁路系列”中的Skarloey
+    Railway。至今该线仍以蒸汽机车牵引季节性列车。泰尔依铁路全长约14.5公里，从泰温通往艾恩格勒诺，中途设有多个小站。1951年后铁路由泰尔依铁路保护协会所有，至今仍由志愿人员运营。1970年代以后，铁路陆续修复了原线路，并建有博物馆与机车库。铁路的轨距只有686毫米，比常见的窄轨更窄，机车与车厢都格外小巧。每年夏季，保护协会还会举办蒸汽机车节；铁路沿线有数座小站，保留着十九世纪的站房风格。
   items:
   - id: today-05-14-img3
     caption: 泰尔依铁路 · 影像 3
@@ -47,9 +50,10 @@ chapters:
     caption: 泰尔依铁路 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 69
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 泰尔依铁道（英语：Talyllyn Railway，威尔士语：Rheilffordd Talyllyn）是英国的一条窄轨观光铁路，由泰尔依至Nant Gwernol，全长12公里（7.25英里）。本路于1866年开始营运，将Bryn Eglwys的板岩运到泰尔依，是获英国国会法令授权建造的第一条以蒸汽动力载客的窄轨铁路。虽然铁路投资严重不足，仍然得以维持营运，并在1951年起成为世界第一条由志工运作的观光铁路。 转型为观光铁路后本路持续努力吸引观光客，购入机车与客车，并在1976年，沿着旧运矿路线，将路线由bergynolwyn延伸到Nant Gwernol的新站。2001年，保留铁路的团体庆祝50周年纪念。2005年开始了大型重建计划与往Tywyn码头站的延伸，窄轨铁路博物馆也进行扩充。

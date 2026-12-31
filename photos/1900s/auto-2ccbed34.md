@@ -78,17 +78,13 @@ note: '一张约 1900 年的纪实照片：马达加斯加东部的安坦莫罗�
   看这张照片先读服饰与姿态：安坦莫罗人的衣着、发型与随身之物各自承载什么意义；再想镜头的位置：殖民者与被摄者之间，合影的秩序本身就是一种权力表述。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于撒哈拉以南非洲图像序列的纪实照片文献《Madagascar-Groupe d'Antaimoro》，作者或署名为Paul Couadou，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photograph from around 1900: Portraits of the Antaimoro people in eastern Madagascar. Document
-  by Paul Couadou (1863–1929), a French colonial-era photographer. The image is in the Collection particulière and is in the
-  public domain via Wikimedia Commons.
-
-  The Antamoro are an ethnic group in eastern Madagascar, famous for their writing tradition ("soratra" manuscripts written
-  on fiber paper) and sailing culture. At the turn of the century, Madagascar had just been fully colonized by France (it
-  became a French colony in 1896), and the French photographer’s lens carried the standard'
-why_here_zh: 《Madagascar-Groupe d'Antaimoro》（Paul Couadou，1900）为撒哈拉以南非洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Madagascar-Groupe d'Antaimoro (Paul Couadou, 1900) adds a 纪实照片 sample to the 撒哈拉以南非洲 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Madagascar-Groupe d'Antaimoro（Paul Couadou，1900）出自Paul Couadou之手，撒哈拉以南非洲，纪实照片。它属于街巷题材，归在人间主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: A documentary photograph work from sub-Saharan Africa, Madagascar-Groupe d'Antaimoro (Paul Couadou, 1900)
+  presents the streets theme under the human world. Find where the eye settles first, then see how the documentary photograph
+  surface changes the pace of looking.
+why_here_zh: Madagascar-Groupe d'Antaimoro（Paul Couadou，1900）之所以在撒哈拉以南非洲序列里，是因为它把街巷题材做成了纪实照片的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: 'Adding Madagascar-Groupe d''Antaimoro (Paul Couadou, 1900) to the sub-Saharan Africa sequence has to do with
+  documentary photograph and streets: it gives this thread one more comparable work and gives transregional comparison a foothold.'
 story_routes:
 - faith
 technique_tags:
@@ -110,14 +106,17 @@ related:
 - curated-ssa-1846-augustus-washington-john-brown-g-954014
 - curated-ssa-1846-john-brown-by-augustus-washingto-63a088
 - curated-ssa-1846-john-brown-by-augustus-washingto-9a3e14
-purpose_en: Adds a 纪实照片 sample to the 撒哈拉以南非洲 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Brings Madagascar-Groupe d'Antaimoro (Paul Couadou, 1900) into the sub-Saharan Africa sequence as a documentary
+  photograph reference point for the streets theme.
 collection_tier: core
-purpose_zh: 为撒哈拉以南非洲图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 撒哈拉以南非洲序列的一件纪实照片样本：Madagascar-Groupe d'Antaimoro，1900，可与同地区及跨时段的街巷题材作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Madagascar-Groupe d'Antaimoro](https://photo20c.chenhua.net/photos/1900s/auto-2ccbed34-995d2a99.jpg)

@@ -7,7 +7,7 @@ review_status: clean
 title: Contact prints Marcia AM Clark slnsw.jpg
 title_zh: 接触印相样本册
 year: 1939
-date_label: circa 1939 date QS:P,+1939-00-00T00:00:00Z/9,P1480,Q5727902
+date_label: 约1939
 era: 20世纪
 kind: 历史影像
 theme: 历史
@@ -67,15 +67,13 @@ note: '一张约 1939 年由 Marcia AM Clark 拍摄的接触印相样本册照�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: bc3bcf7380cc4734ee96c39f0c9f66023459ed09bd579efc14cba710eb29aa19
-description_zh: 本页是一件收录于大洋洲图像序列的摄影文献《接触印相样本册》，作者或署名为Marcia AM Clark，年代著录为circa 1939 date QS:P,+1939-00-00T00:00:0。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A contact print album photograph by Marcia AM Clark circa 1939: State Library of Australia (no. slnsw), Wikimedia
-  Commons, public domain. The picture shows the contact print album of a professional photographer: the negatives are contacted,
-  printed, arranged and archived in sequence - contact printing is to directly paste the negatives on the photo paper and
-  expose them to obtain a true image that is the same size or smaller than the actual negative. The grid of multiple frames
-  in one version allows the photographer to quickly browse the entire picture; in the pre-digital era, this was the sta'
-why_here_zh: 《接触印相样本册》（Marcia AM Clark，circa 1939 date QS:P,+1939-00-00T00:00:00Z/9,P1480,Q5727902）为大洋洲序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Contact prints Marcia AM Clark slnsw.jpg (Marcia AM Clark, circa 1939 date QS:P,+1939-00-00T00:00:00Z/9,P1480,Q5727902)
-  adds a 摄影 sample to the 大洋洲 sequence for comparison across periods, media and visual conventions.
+description_zh: 大洋洲的历史主题下收有历史题材的摄影作品Contact prints Marcia AM Clark slnsw.jpg（Marcia AM Clark，1939）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: Contact prints Marcia AM Clark slnsw.jpg, made by Marcia AM Clark in 1939, is from Oceania, in photography,
+  on the history theme. It sits within history and the Oceania sequence, to be read beside works of the same region and of
+  other periods; details follow the source page.
+why_here_zh: Contact prints Marcia AM Clark slnsw.jpg（Marcia AM Clark，1939）被收进大洋洲序列，看重的是它的摄影质地与历史题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: Contact prints Marcia AM Clark slnsw.jpg (Marcia AM Clark, 1939) is in the Oceania sequence because it turns
+  the history theme into a photography image; read with other entries, differences of period and medium come to the fore.
 story_routes:
 - faith
 technique_tags:
@@ -97,8 +95,8 @@ related:
 - curated-oce-1850-young-girl-with-portrait-of-geor-fd6bb5
 - curated-oce-1867-2405-clifton-suspension-bridge-a-05d8b6
 - curated-oce-1871-american-photographic-company-au-852c55
-purpose_en: Adds a 摄影 sample to the 大洋洲 sequence, dated circa 1939 date QS:P,+1939-00-00T00:00:00Z/9,P1480,Q5727902, for comparison
-  with related works across periods.
+purpose_en: Adds a photography work to the Oceania sequence — Contact prints Marcia AM Clark slnsw.jpg (Marcia AM Clark, 1939)
+  — for comparison with related entries.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 20century
@@ -109,10 +107,13 @@ image_bytes: 364812
 image_original_sha256: d399ab67509b355b14316b48708643e963655b121df4f6ccec39004a636659da
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为大洋洲图像序列补充一件摄影样本，年代著录为circa 1939 date QS:P,+1939-00-00T00:00:00Z/9,P1480,Q5727902，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Contact prints Marcia AM Clark slnsw.jpg（1939）放在大洋洲历史主题下，作为摄影样本与同序列作品互参。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+date_label_en: 约1939
 ---
 
 

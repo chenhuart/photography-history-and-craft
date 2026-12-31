@@ -75,17 +75,14 @@ note: '一张 1875–77 年的照片：「Switzerland. Grindelwald, Upper Glacie
   看这张照片先读冰川的形态：冰舌从何处垂下、冰碛石在哪里堆出侧碛——冰川影像的看点是「固体的时间」：每一道裂隙都是年份；再看融水汇流的方向，它交代了源头与去路，也就交代了这张图的水文逻辑。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Switzerland. Grindelwald, Upper Glacier, Source of the Lutschine》，作者或署名为Adolphe Braun，年代著录为1875–77。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph from 1875–77: "Switzerland. Grindelwald, Upper Glacier, Source of the Lutschine" - Grindelwald,
-  Switzerland: Upper Glacier, Source of the Lutschine River. Recorded as Adolphe Braun (French, 1812–1877), from Cleveland
-  Museum of Art, Collection No. 1992.237, open CC0 1.0. The source station is recorded in a simplified form, and the pictures
-  are described in accordance with the title and the conventions of this batch of photos.
-
-  Grindelwald is located in the Bernese Oberland of Switzerland and has been an Alpine "pilgrimage" destination since the
-  18th century. The location of the Uppe'
-why_here_zh: 《Switzerland. Grindelwald, Upper Glacier, Source of》（Adolphe Braun，1875–77）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Switzerland. Grindelwald, Upper Glacier, Source of the Lutschine (Adolphe Braun, 1875–77) adds a 纪实照片 sample
-  to the 欧洲 sequence for comparison across periods, media and visual conventions.
+description_zh: Switzerland. Grindelwald, Upper Glacier, Source of the Lutschine（Adolphe Braun，1875–77）收在天地主题之下，欧洲，纪实照片，风景题材。它可与同地区及跨年代的风景题材作品对照，看同一种题材怎样被不同的纪实照片处理。
+description_en: 'Switzerland. Grindelwald, Upper Glacier, Source of the Lutschine (Adolphe Braun, 1875–77) sits under the
+  cosmos: Europe, documentary photograph, landscape theme. It can be set against works on the landscape theme from other periods
+  to see how a different documentary photograph treats the same subject.'
+why_here_zh: Switzerland. Grindelwald, Upper Glacier, Source of the Lutschine（Adolphe Braun，1875–77）被收进欧洲序列，看重的是它的纪实照片质地与风景题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: The Europe sequence keeps Switzerland. Grindelwald, Upper Glacier, Source of the Lutschine (Adolphe Braun, 1875–77)
+  for its documentary photograph handling of the landscape theme; set beside neighbouring periods in the same sequence, both
+  change and continuity come into view.
 story_routes:
 - body
 technique_tags:
@@ -107,14 +104,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1875–77, for comparison with related works across periods.
+purpose_en: Switzerland. Grindelwald, Upper Glacier, Source of the Lutschine (Adolphe Braun, 1875–77) joins the Europe sequence
+  as a documentary photograph point of reference on the landscape theme.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1875–77，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 欧洲序列的一件纪实照片样本：Switzerland. Grindelwald, Upper Glacier, Source of the Lutschine，1875–77，可与同地区及跨时段的风景题材作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Switzerland. Grindelwald, Upper Glacier, Source of the Lutschine](https://photo19c.chenhua.net/photos/1870s/cle-a45dc671-c4365a8f.jpg)

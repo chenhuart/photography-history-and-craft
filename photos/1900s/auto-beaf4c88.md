@@ -78,17 +78,14 @@ note: '一张 1900 至 1910 年间的印刷影像：纽约贫民窟的院子（y
   Publishing 的照片卡与明信片把城市景观批量送进美国家庭，贫民窟院子是其中少见的「社会问题」题材。这类影像在进步时代常被用作改革 pamphlet 的插图，图像因此承担了论证功能。贫民窟院子的影像是进步时代社会改革的视觉弹药：照片里的拥挤、采光与通风问题，被改革者用来论证住房立法的必要性。图像在此处承担了论据的功能，这是它最被低估的用途。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《New York, N.Y., yard of tenement》，作者或署名为Detroit Publishing Co., publisher，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A printed image from 1900 to 1910: a yard of tenement in New York. Attribution of record to Detroit Publishing
-  Co. (Publisher), Library of Congress, No. det.4a18586, Public domain.
-
-  The source account is brief: New York, slum yard. The Detroit Publishing Company was one of the largest photographic publishers
-  in the United States at the turn of the century, and its postcards and photo cards brought urban landscapes to the public;
-  images of New York''s tenements - made famous by Jacob Reese''s How the Other Half Live - were visual evidence of the social
-  reforms of the Progressive Era. When looking'
-why_here_zh: 《New York, N.Y., yard of tenement》（Detroit Publishing Co., publ，1900）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: New York, N.Y., yard of tenement (Detroit Publishing Co., publisher, 1900) adds a 纪实照片 sample to the 北美 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: New York, N.Y., yard of tenement（Detroit Publishing Co., publisher，1900）出自Detroit Publishing Co., publisher之手，北美，纪实照片。它属于街巷题材，归在人间主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: New York, N.Y., yard of tenement (Detroit Publishing Co., publisher, 1900) is a documentary photograph work
+  from North America, belonging to the streets theme under the human world. Look first at how the subject is arranged and
+  how the surface of the documentary photograph is handled; title, maker and date follow the source record.
+why_here_zh: 在北美序列中，New York, N.Y., yard of tenement（Detroit Publishing Co., publisher，1900）被当作纪实照片与街巷题材的样本使用；同地区与跨地域条目都可与它对照，摄影传统在不同年代的变化由此显形。
+why_here_en: 'Two things secure New York, N.Y., yard of tenement (Detroit Publishing Co., publisher, 1900) its place in the
+  North America sequence: its documentary photograph medium and its comparability on the streets theme; set with works from
+  elsewhere, photography traditions can be seen in flux.'
 story_routes:
 - city-streets
 technique_tags:
@@ -110,14 +107,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: New York, N.Y., yard of tenement (Detroit Publishing Co., publisher, 1900) is added to the North America sequence
+  for its documentary photograph treatment of the streets theme.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Detroit Publishing Co., publisher的New York, N.Y., yard of tenement（1900）为北美序列补上一件纪实照片，可与同代及后世的同类作品对看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![New York, N.Y., yard of tenement](https://photo20c.chenhua.net/photos/1900s/auto-beaf4c88-ad4a472a.png)

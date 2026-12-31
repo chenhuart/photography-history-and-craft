@@ -80,17 +80,14 @@ note: '一帧 2010 年 7 月的影像：詹姆斯·韦布空间望远镜第 37 �
   看这帧影像先找镜面的镀金反光：金色不是装饰，是镀层——红外望远镜的镜面必须反射红外，金是教科书答案。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《James Webb Space Telescope Mirror37》，作者或署名为NASA，年代著录为2010。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A July 2010 image of the James Webb Space Telescope''s Mirror Blank 37 during a cryogenic test. The source
-  recorded that the mirror will experience temperatures as low as 24 Kelvin to measure changes in the shape of the mirror
-  as it cools. Record signed NASA/MSFC/David Higginbotham/Emmett Given, public domain.
-
-  The main mirror of the Webb telescope is made of 18 gold-plated beryllium mirror blanks. Each piece must be verified for
-  deformation at "space-level low temperatures" - 24 Kelvin is approximately equal to -249 degrees Celsius, which is the temperature
-  level of the night side of the moon.'
-why_here_zh: 《James Webb Space Telescope Mirror37》（NASA，2010）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: James Webb Space Telescope Mirror37 (NASA, 2010) adds a 航天影像 sample to the 太空 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: James Webb Space Telescope Mirror37（NASA，2010）——太空的航天影像，远方题材，列在天地主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: A spaceflight image work from space, James Webb Space Telescope Mirror37 (NASA, 2010) presents the distance
+  theme under the cosmos. Find where the eye settles first, then see how the spaceflight image surface changes the pace of
+  looking.
+why_here_zh: 选入James Webb Space Telescope Mirror37，是为了给太空序列的远方题材补一件航天影像（NASA，2010）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: NASA's James Webb Space Telescope Mirror37 (2010) appears in the space sequence for the texture of its spaceflight
+  image and its handling of the distance theme; placed with works from other periods, lines of continuity and break become
+  clearer.
 story_routes:
 - faces
 technique_tags:
@@ -112,14 +109,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 2010, for comparison with related works across periods.
+purpose_en: Adds a spaceflight image work to the space sequence — James Webb Space Telescope Mirror37 (NASA, 2010) — for comparison
+  with related entries.
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为2010，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 太空序列的航天影像一栏里添上James Webb Space Telescope Mirror37（NASA，2010），供同题材作品交错参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![James Webb Space Telescope Mirror37](https://photo21c.chenhua.net/photos/2010s/auto-fee93834-e5052cd0.jpg)

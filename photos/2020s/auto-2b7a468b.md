@@ -83,17 +83,14 @@ note: '一帧 2022 年的影像：韦布空间望远镜的首个深场——SMAC
   补充：画面中星系数量以千计，最暗天体可见；观看时先找星系团的中心，再看周围星系的分布与拉伸形态——深场影像的每一格都是时间的切片。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《Webb's First Deep Field》，作者或署名为NASA，年代著录为2022。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An image from 2022: the first deep field of the Webb Space Telescope - the SMACS 0723-73 galaxy cluster.
-  The source record states that this is the deepest and clearest infrared image of the far universe so far. There are thousands
-  of galaxies in the picture, including the faintest objects observed in the infrared band. The record is signed by NASA,
-  ESA, CSA and STScI, public domain.
-
-  Deep field is Webb''s "self-introduction": pointing the telescope at a small area of ​​the sky and exposing it for a long
-  time to reveal the early history of the universe. SMACS 0723 The gravitational lensing effect'
-why_here_zh: 《Webb's First Deep Field》（NASA，2022）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Webb's First Deep Field (NASA, 2022) adds a 航天影像 sample to the 太空 sequence for comparison across periods, media
-  and visual conventions.
+description_zh: NASA的Webb's First Deep Field（2022）以航天影像呈现街巷题材，属于太空的人间一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: 'Webb''s First Deep Field (NASA, 2022) sits under the human world: space, spaceflight image, streets theme.
+  It can be set against works on the streets theme from other periods to see how a different spaceflight image treats the
+  same subject.'
+why_here_zh: 在太空的街巷题材条目之间，Webb's First Deep Field（NASA，2022）以航天影像的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: In the space sequence, Webb's First Deep Field (NASA, 2022) serves as an example of spaceflight image and streets
+  imagery; set against works from the same region and elsewhere, it shows how photography conventions carried on and changed
+  over time.
 story_routes:
 - fresco-mosaic-manuscript
 technique_tags:
@@ -115,14 +112,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 2022, for comparison with related works across periods.
+purpose_en: 'A spaceflight image entry for the space sequence: Webb''s First Deep Field (NASA, 2022), set beside works of
+  the same region and period.'
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为2022，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Webb's First Deep Field（NASA，2022）收入太空序列，让航天影像在这一段年代里有了可比对的一件。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Webb's First Deep Field](https://photo21c.chenhua.net/photos/2020s/auto-2b7a468b-99ef2ae6.jpg)

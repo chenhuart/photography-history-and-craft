@@ -85,17 +85,14 @@ note: '一张 1900 年的纪实照片：澳大利亚墨尔本（维多利亚州�
   看这张照片先找住宅的立面、门廊与花园布局，再想它后来的身份转换——一栋 1900 年的宅邸，今天端出的是另一桌菜。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于大洋洲图像序列的纪实照片文献《The house "Alton" in Melbourne - SLV H92.200-316》，作者或署名为Mark James Daniel, 1867-1949，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo from 1900: the house named "Alton" in Melbourne (Victoria), Australia, from the collection
-  of the State Library of Victoria, No. SLV H92.200-316, dated June 11, 1900, by Mark James Daniel (1867-1949), the image
-  is open to the public domain via Wikimedia Commons. Source records indicate that the building is now the site of The Willows
-  restaurant and club in Melbourne.
-
-  Melbourne was one of the wealthiest cities in Australia at the end of the 19th century. Independent houses in the inner
-  city (especially Victorian houses with gardens and porches) were a symbol of middle-class'
-why_here_zh: 《The house "Alton" in Melbourne - SLV H92.200-316》（Mark James Daniel, 1867-1949，1900）为大洋洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The house "Alton" in Melbourne - SLV H92.200-316 (Mark James Daniel, 1867-1949, 1900) adds a 纪实照片 sample to the
-  大洋洲 sequence for comparison across periods, media and visual conventions.
+description_zh: The house "Alton" in Melbourne - SLV H92.200-316（Mark James Daniel, 1867-1949，1900）以纪实照片完成，属于大洋洲的街巷题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: The house "Alton" in Melbourne - SLV H92.200-316, made by Mark James Daniel, 1867-1949 in 1900, is from Oceania,
+  in documentary photograph, on the streets theme. It sits within the human world and the Oceania sequence, to be read beside
+  works of the same region and of other periods; details follow the source page.
+why_here_zh: 把The house "Alton" in Melbourne - SLV H92.200-316（Mark James Daniel, 1867-1949，1900）放进大洋洲序列，既补纪实照片样本，也给街巷题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: In the Oceania sequence, The house "Alton" in Melbourne - SLV H92.200-316 (Mark James Daniel, 1867-1949, 1900)
+  serves as an example of documentary photograph and streets imagery; set against works from the same region and elsewhere,
+  it shows how photography conventions carried on and changed over time.
 story_routes:
 - myth-epic-fable
 technique_tags:
@@ -117,14 +114,17 @@ related:
 - curated-oce-1850-young-girl-with-portrait-of-geor-fd6bb5
 - curated-oce-1867-2405-clifton-suspension-bridge-a-05d8b6
 - curated-oce-1871-american-photographic-company-au-852c55
-purpose_en: Adds a 纪实照片 sample to the 大洋洲 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: The house "Alton" in Melbourne - SLV H92.200-316 (Mark James Daniel, 1867-1949, 1900) enters the Oceania sequence
+  as a documentary photograph specimen for comparison across periods.
 collection_tier: core
-purpose_zh: 为大洋洲图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把The house "Alton" in Melbourne - SLV H92.200-316（1900）放在大洋洲人间主题下，作为纪实照片样本与同序列作品互参。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![The house "Alton" in Melbourne - SLV H](https://photo20c.chenhua.net/photos/1900s/auto-83a29fb1-e7abd7dc.jpg)

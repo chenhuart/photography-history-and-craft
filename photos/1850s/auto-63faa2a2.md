@@ -84,17 +84,15 @@ note: '一张约 1850 年的银版肖像，源站题名「Silver, Sarah (born Sa
   看这张照片先看手写便条与裙子的印花：便条是后人追认身份的痕迹，而 1850 年代的衣服本身已经在讲述故事——拓荒时代女性的衣着，比任何文字都更具体地说明她们从哪里来。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的银版文献《Silver, Sarah (born Sarah Fairfield), wife of Cleve Short Silver, daguerreotype 》，作者或署名为作者不详（源站未著录），年代著录为1850。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A daguerreotype portrait circa 1850, titled "Silver, Sarah (born Sarah Fairfield), wife of Cleve Short Silver,
-  daguerreotype circa 1850": seated lady Sarah Silver, wearing a printed skirt and white collar, author unknown. The source
-  site records and describes the photo with a handwritten note: "Mrs. C. S. Silver, a Pioneer of 1850." Image is in the public
-  domain via Wikimedia Commons.
-
-  This is a daguerreotype portrait of a family from the American pioneer era in the 1850s: it is housed in a hinged protective
-  box, and the silver surface is protected by glass and shell. It was an alternative to t'
-why_here_zh: 《Silver, Sarah (born Sarah Fairfield), wife of Clev》（作者不详（源站未著录），1850）为跨地域序列提供一件银版样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Silver, Sarah (born Sarah Fairfield), wife of Cleve Short Silver, dagu (作者不详（源站未著录）, 1850) adds a 银版 sample to
-  the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: Silver, Sarah (born Sarah Fairfield), wife of Cleve Short Silver, daguerreotype circa 1850由佚名作于1850，跨地域，银版，面孔题材。它被放进人间主题与跨地域序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: Silver, Sarah (born Sarah Fairfield), wife of Cleve Short Silver, daguerreotype circa 1850 (an unknown maker,
+  1850) is a daguerreotype plate work from a transregional context, belonging to the faces theme under the human world. Look
+  first at how the subject is arranged and how the surface of the daguerreotype plate is handled; title, maker and date follow
+  the source record.
+why_here_zh: Silver, Sarah (born Sarah Fairfield), wife of Cleve Short Silver, daguerreotype circa 1850（佚名，1850）被收进跨地域序列，看重的是它的银版质地与面孔题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: In the transregional sequence, Silver, Sarah (born Sarah Fairfield), wife of Cleve Short Silver, daguerreotype
+  circa 1850 (an unknown maker, 1850) is used as a daguerreotype plate sample of the faces theme; entries from the same region
+  and from elsewhere can be set against it, making shifts in photography tradition visible.
 story_routes:
 - landscape-empire-survey
 technique_tags:
@@ -116,14 +114,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 银版 sample to the 跨地域 sequence, dated 1850, for comparison with related works across periods.
+purpose_en: Within the transregional sequence, Silver, Sarah (born Sarah Fairfield), wife of Cleve Short Silver, daguerreotype
+  circa 1850 (an unknown maker, 1850) provides a daguerreotype plate point of comparison on the faces theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件银版样本，年代著录为1850，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Silver, Sarah (born Sarah Fairfield), wife of Cleve Short Silver, daguerreotype circa 1850（佚名，1850）收入跨地域序列，让银版在这一段年代里有了可比对的一件。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Silver, Sarah (born Sarah Fairfield), wife of Cleve Short Silver, daguerreotype circa 1850](https://photo19c.chenhua.net/photos/1850s/auto-63faa2a2-63c955e4.jpg)

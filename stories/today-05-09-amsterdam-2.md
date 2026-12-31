@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Algemeen_uitbreidingsplan_amsterdam1935.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Amsterdam-centrum-OpenTopo.jpg
 chapters:
 - title: 缘起
   text: 当代，阿姆斯特丹被认为是世界上最具多元文化的城市之一，拥有至少177个民族居住于此。城市的主要景点包括其历史悠久的运河、国家博物馆、梵高博物馆、市立博物馆、隐士庐博物馆、音乐厅、安妮·弗兰克之家、海事博物馆、阿姆斯特丹博物馆、王宫、阿提斯皇家动物园、植物园、NEMO博物馆、红灯区和许多大麻咖啡店，并在2014年吸引了超过500万国际游客。这座城市还以其夜生活和相关节庆及文化活动而闻名；其数家夜总会（银河夜总会、帕拉迪塞尔夜总会）也跻身世界最著名的夜总会之列。阿姆斯特丹的主要景观，则是以其丰富的艺术遗产、精致的运河系统和带有山墙立面的狭窄房屋而闻名；并保存完好17世纪黄金时代的建筑，整个城市分布着许多自行车道和车道，因此骑自行车也是城市主要的交通工具。
@@ -44,9 +46,10 @@ chapters:
     caption: 阿姆斯特丹 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 83
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 阿姆斯特丹（荷兰语：Amsterdam，发音：[ˌɑmstərˈdɑm] ）是荷兰的首都和人口最多的城市，位于该国西部省份北荷兰省。其市镇人口约907,976人，市区人口为1,558,755人，包括周边的城市区域组合的大都会区则为2,480,394人，阿姆斯特丹被通俗地称为“北方威尼斯”，并因城市大量的运河景观被指定为联合国教科文组织世界遗产。 阿姆斯特丹的名称源于Amstel dam──一个位于阿姆斯特尔河上的水坝、即今水坝广场址──这也表明了该城市的起源。12世纪晚期一个小渔村建于此，而后由于贸易的迅猛发展，阿姆斯特丹在荷兰黄金时代一跃而成为世界上最重要的港口。在那个时代，该城是金融和贸易部门主要的中心。19和20世纪，该城扩展，许多新的街坊与近郊住宅区形成。17世纪的阿姆斯特丹运河和19-20世纪的阿姆斯特丹防线因而成为城市中最富历史价值的史迹设施。

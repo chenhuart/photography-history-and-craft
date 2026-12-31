@@ -80,19 +80,12 @@ note: '一张 1930 年的东京街景照片：昭和通り，望木挽町（Kish
   1930 年昭和通り是震灾后重建的主干道之一，木挽町一带是商业区；写真帖系统登记城市街道，这张照片记录了主干道的宽度与沿街形态，年号命名本身即是时代注脚。看这张照片先看街道宽度与建筑立面——主干道的规划尺度；一张照片里的昭和通り，是东京现代街道的起点，年号命名本身即是时代注脚。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于东亚图像序列的纪实照片文献《Showadori》，作者或署名为大東京写真帖，年代著录为1930。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo of a Tokyo street scene from 1930: Showa Street, Kishicho. The source station records: Showa Street
-  り Muman Town をwang む. Image from "Grand Tokyo Photo Post" (1930). Unattributed record, released via Wikimedia Commons, public
-  domain.
-
-  The main subject of the picture is the depth of the street: the streetscape of Showa-dori, the buildings and signboards
-  in the direction of Kibachi-cho form the scene; Showa-dori is the main road in Tokyo and is named after the era. The photo
-  is therefore an archive of Tokyo''s urban planning and street history.
-
-  In 1930, Showa Street in Tokyo was one of the'
-why_here_zh: 《Showadori》（大東京写真帖，1930）为东亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Showadori (大東京写真帖, 1930) adds a 纪实照片 sample to the 东亚 sequence for comparison across periods, media and visual
-  conventions.
+description_zh: 大東京写真帖的Showadori（1930）以纪实照片呈现街巷题材，属于东亚的人间一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: A documentary photograph work from East Asia, Showadori (the maker, 1930) presents the streets theme under
+  the human world. Find where the eye settles first, then see how the documentary photograph surface changes the pace of looking.
+why_here_zh: 给东亚序列添上Showadori（大東京写真帖，1930），理由与纪实照片和街巷有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。同序列的相邻年代条目都可以拿来与它对照。
+why_here_en: In the East Asia sequence, Showadori (the maker, 1930) is used as a documentary photograph sample of the streets
+  theme; entries from the same region and from elsewhere can be set against it, making shifts in photography tradition visible.
 story_routes:
 - fresco-mosaic-manuscript
 technique_tags:
@@ -114,14 +107,16 @@ related:
 - aic-articles-of-china-1843
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
-purpose_en: Adds a 纪实照片 sample to the 东亚 sequence, dated 1930, for comparison with related works across periods.
+purpose_en: In the East Asia sequence, Showadori (the maker, 1930) serves as a documentary photograph example of streets imagery.
 collection_tier: core
-purpose_zh: 为东亚图像序列补充一件纪实照片样本，年代著录为1930，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Showadori（1930）放在东亚人间主题下，作为纪实照片样本与同序列作品互参。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Showadori](https://photo20c.chenhua.net/photos/1930s/auto-de6f20c4-fbb49966.jpg)

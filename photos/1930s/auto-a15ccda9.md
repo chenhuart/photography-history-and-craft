@@ -81,17 +81,13 @@ note: '一张 1937 年 5 月 7 日的新闻照片：兴登堡号残骸的航拍�
   1937 年 5 月 6 日焚毁后，残骸记录持续到次日；航拍提供地面照片没有的全局信息，Wide World Photos 的图片社体系使这张照片进入全球报刊，是灾难影像序列的收尾章节。看这张照片先找残骸的分布——航拍视角下的灾难现场全貌；一张照片里的残骸，是飞艇时代的终点站。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Hindenburg wreckage 1937》，作者或署名为Wide World Photos，年代著录为1937。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A press photo from May 7, 1937: Aerial view of the wreckage of the Hindenburg. Photography from Wide World
-  Photos; source site description: This is an aerial photo of the wreckage of the Hindenburg taken the morning after the crash.
-  Image is in the public domain via Wikimedia Commons.
-
-  The main part of the picture is an aerial view of the wreckage: ground debris, possible rescue facilities and the site constitute
-  the scene; the aerial view makes the distribution of the wreckage clear at a glance - the next day''s aerial photography
-  is a continuation of the disaster investigation and reporting, a'
-why_here_zh: 《Hindenburg wreckage 1937》（Wide World Photos，1937）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Hindenburg wreckage 1937 (Wide World Photos, 1937) adds a 纪实照片 sample to the 跨地域 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: 作为跨地域的一件纪实照片，Hindenburg wreckage 1937（Wide World Photos，1937）把灾变题材放在世事主题里呈现。看画面时可先找到视线落点，再看纪实照片的材质怎样改变观看的节奏。
+description_en: Wide World Photos's Hindenburg wreckage 1937 (1937) renders the disasters theme in documentary photograph,
+  within the human affairs line of transregional. Note how the view is framed, what is kept and what is left out, and the
+  marks the material leaves.
+why_here_zh: 在跨地域的灾变题材条目之间，Hindenburg wreckage 1937（Wide World Photos，1937）以纪实照片的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: Hindenburg wreckage 1937 was chosen to give the transregional sequence a documentary photograph work on the disasters
+  theme (Wide World Photos, 1937); it reads well against entries from the same region and from other periods.
 story_routes:
 - faces
 technique_tags:
@@ -113,14 +109,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1937, for comparison with related works across periods.
+purpose_en: Hindenburg wreckage 1937 (Wide World Photos, 1937) is added to the transregional sequence for its documentary
+  photograph treatment of the disasters theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1937，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Wide World Photos的Hindenburg wreckage 1937（1937）为跨地域序列补上一件纪实照片，可与同代及后世的同类作品对看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Hindenburg wreckage 1937](https://photo20c.chenhua.net/photos/1930s/auto-a15ccda9-e45b05fa.jpg)

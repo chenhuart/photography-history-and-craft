@@ -82,18 +82,14 @@ note: '一张约 1900 年的纪实照片：十一名霍皮族（Hopi）儿童在
   的这批儿童影像在世纪之交常被用于教育展览。屋顶空间的利用是霍皮聚落的建筑智慧：平屋顶既是工作面也是社交场。这张照片里的孩子们把屋顶当游乐场，而窗台上的人背对屋外——聚落的公私边界就藏在这种日常的安排里。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Hopi Indian children playing on top of an adobe dwelling, ca.1900 (CHS-3929)》，作者或署名为Pierce,
-  C.C. , 1861-1946，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo circa 1900 of eleven Hopi children playing on the roof of an adobe house. Attribution
-  of record to C.C. Pierce (1861–1946), from Wikimedia Commons, Public Domain, number CHS-3929.
-
-  The source recorded the scene: Eleven children were playing on the roof of an adobe house. There were ten windows visible
-  in the house, and a person was sitting on the largest window sill, with his back to the outside. Adobe buildings are the
-  living form of indigenous communities in the southwest, and the roof is an extended space for daily activities. When looking
-  at this photo, first pay attenti'
-why_here_zh: 《Hopi Indian children playing on top of an adobe dw》（Pierce, C.C. , 1861-1946，1900）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Hopi Indian children playing on top of an adobe dwelling, ca.1900 (CHS (Pierce, C.C. , 1861-1946, 1900) adds
-  a 纪实照片 sample to the 南亚 sequence for comparison across periods, media and visual conventions.
+description_zh: Hopi Indian children playing on top of an adobe dwelling, ca.1900 (CHS-3929)（Pierce, C.C. , 1861-1946，1900）为南亚的纪实照片作品，题材属面孔，与同序列的人间主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: Hopi Indian children playing on top of an adobe dwelling, ca.1900 (CHS-3929) (Pierce, C.C. , 1861-1946, 1900)
+  is a documentary photograph work from South Asia on the faces theme, set with the human world works of the sequence. Begin
+  with the overall layout, then move to local detail and surface.
+why_here_zh: 给南亚序列添上Hopi Indian children playing on top of an adobe dwelling, ca.1900 (CHS-3929)（Pierce, C.C. , 1861-1946，1900），理由与纪实照片和面孔有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: In the South Asia sequence, Hopi Indian children playing on top of an adobe dwelling, ca.1900 (CHS-3929) (Pierce,
+  C.C. , 1861-1946, 1900) serves as an example of documentary photograph and faces imagery; set against works from the same
+  region and elsewhere, it shows how photography conventions carried on and changed over time.
 story_routes:
 - africa-latinamerica-oceania
 technique_tags:
@@ -115,14 +111,17 @@ related:
 - aic-darjeeling-india-1860
 - cma-bullock-cart-delhi-1863
 - cma-shimla-and-the-taj-mahal-1860
-purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Within the South Asia sequence, Hopi Indian children playing on top of an adobe dwelling, ca.1900 (CHS-3929) (Pierce,
+  C.C. , 1861-1946, 1900) provides a documentary photograph point of comparison on the faces theme.
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Hopi Indian children playing on top of an adobe dwelling, ca.1900 (CHS-3929)（1900）放在南亚人间主题下，作为纪实照片样本与同序列作品互参。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Hopi Indian children playing on top of an adobe dwelling, ca.1900 (CHS-3929)](https://photo20c.chenhua.net/photos/1900s/auto-c62af701-7c069f2e.jpg)

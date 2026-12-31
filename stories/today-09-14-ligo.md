@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Crab_Nebula.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Ligo-livingston-aerial-03_599x400.jpg
 chapters:
 - title: 缘起
   text: 在2016年2月11日，LIGO科学协作和Virgo协作共同发表论文表示，在2015年9月14日检测到引力波信号，其源自于距离地球约13亿光年处的两个质量分别为36太阳质量与29太阳质量的黑洞并合。因为“对LIGO探测器及引力波探测的决定性贡献”，索恩、魏斯和LIGO主任巴里·巴里什荣获2017年诺贝尔物理学奖。
@@ -41,9 +43,10 @@ chapters:
     caption: 激光干涉引力波天文台 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 77
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 激光干涉引力波天文台（英语：Laser Interferometer Gravitational-Wave Observatory，缩写：LIGO）是探测引力波的一个大规模物理实验和天文观测台，其在美国华盛顿州的汉福德与路易斯安那州的利文斯顿，分别建有激光干涉仪。利用两个几乎完全相同的干涉仪共同进行筛检，可以大幅度减少误判假引力波的可能性。干涉仪的灵敏度极高，即使臂长为4千米的干涉臂的长度发生任何变化小至质子的电荷直径的万分之一，都能够被精确地察觉。 LIGO是由美国国家科学基金会（NSF）资助，由加州理工学院与麻省理工学院的物理学者基普·索恩、朗纳·德瑞福与莱纳·魏斯领导创建的一个科学项目，两个学院共同管理与营运LIGO的日常操作。在2002年至2010年之间，LIGO进行了多次探测实验，搜集到大量数据，但并未探测到引力波。为了提升探测器的灵敏度，LIGO于2010年停止运作，进行大幅度改良工程。2015年，LIGO重新正式探测引力波。LIGO科学协作负责组织参与该项目的人员，估计全球约有1000多个科学家参与探测引力波，另外，在2016年12月约有44万名活跃的Einstein@Home用户。

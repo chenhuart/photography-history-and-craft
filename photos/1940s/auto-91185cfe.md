@@ -80,17 +80,14 @@ note: '一张 1948 年的纪实照片：马歇尔计划帮助敦刻尔克（Dunk
   看这张照片先看重建的迹象：港口的设施、作业的场面——一座城市的复兴，从码头开始——港口的重启，是敦刻尔克重新接入世界的第一步——码头转，城市才转——援助的第一批机器卸在码头上，复兴就从这里装卸。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的航天影像文献《Dunkirk) - (Marshall Plan Helps Revive》，作者或署名为U.S. Department of State，年代著录为1948。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo from 1948: The Marshall Plan helped revive Dunkirk. Record attributed to the U.S. Department
-  of State, image transferred from the U.S. National Archives (digitized through the Digital Public Library DPLA Collaboration),
-  public domain via Wikimedia Commons.
-
-  Dunkirk was severely bombed during World War II, and its port and industrial facilities were damaged; in 1948, aid from
-  the Marshall Plan began to flow to France for port reconstruction and industrial recovery, and Dunkirk was one of the cities
-  receiving aid. This batch of photos comes from the State Council''s public imag'
-why_here_zh: 《Dunkirk) - (Marshall Plan Helps Revive》（U.S. Department of State，1948）为跨地域序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Dunkirk) - (Marshall Plan Helps Revive (U.S. Department of State, 1948) adds a 航天影像 sample to the 跨地域 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Dunkirk) - (Marshall Plan Helps Revive（U.S. Department of State，1948）为跨地域的航天影像作品，题材属远方，与同序列的天地主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: Dunkirk) - (Marshall Plan Helps Revive (U.S. Department of State, 1948) is a spaceflight image work from a
+  transregional context on the distance theme, set with the cosmos works of the sequence. Begin with the overall layout, then
+  move to local detail and surface.
+why_here_zh: 把Dunkirk) - (Marshall Plan Helps Revive（U.S. Department of State，1948）放进跨地域序列，既补航天影像样本，也给远方题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: Dunkirk) - (Marshall Plan Helps Revive was chosen to give the transregional sequence a spaceflight image work
+  on the distance theme (U.S. Department of State, 1948); it reads well against entries from the same region and from other
+  periods.
 story_routes:
 - garden-still-life-seasons
 technique_tags:
@@ -112,14 +109,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 跨地域 sequence, dated 1948, for comparison with related works across periods.
+purpose_en: Adds U.S. Department of State's Dunkirk) - (Marshall Plan Helps Revive (1948) to the transregional sequence as
+  a further spaceflight image sample to read alongside related works.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件航天影像样本，年代著录为1948，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 作为跨地域的航天影像例证，Dunkirk) - (Marshall Plan Helps Revive（1948）可与本序列天地主题下的作品并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Dunkirk) - (Marshall Plan Helps Revive](https://photo20c.chenhua.net/photos/1940s/auto-91185cfe-53d1db4d.jpg)

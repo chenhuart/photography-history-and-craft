@@ -87,18 +87,14 @@ note: '一张 1900 年的纪实照片：耶路撒冷的叙利亚基督徒（Syri
   看这张照片先找教堂的规模：与周边建筑相比的「little」；再看细部——门楣、窗拱与装饰线脚，是社群审美的最小单元。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于西亚·北非图像序列的纪实照片文献《Church of the Syrian Christians in Jerusalem. 1900. ppmsca.10707》，作者或署名为Underwood
-  & Underwood，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo from 1900 of the Syrian Christian church in Jerusalem. The record is signed Underwood
-  & Underwood, sourced from Wikimedia Commons, public domain, stored in the Library of Congress (no. ppmsca.10707); the source
-  site contains only one sentence: "Beautiful little church of the Syrian Christians, Jerusalem, Palestine".
-
-  Underwood & Underwood was one of the largest photographic publishers in the United States at the turn of the century, best
-  known for its landscape and documentary photographs of the world; this photograph is part of its Sacred Lands series available
-  to the publi'
-why_here_zh: 《Church of the Syrian Christians in Jerusalem. 1900》（Underwood & Underwood，1900）为西亚·北非序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Church of the Syrian Christians in Jerusalem. 1900. ppmsca.10707 (Underwood & Underwood, 1900) adds a 纪实照片 sample
-  to the 西亚·北非 sequence for comparison across periods, media and visual conventions.
+description_zh: 西亚·北非的人间主题下收有街巷题材的纪实照片作品Church of the Syrian Christians in Jerusalem. 1900. ppmsca.10707（Underwood & Underwood，1900）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: Church of the Syrian Christians in Jerusalem. 1900. ppmsca.10707 (Underwood & Underwood, 1900) — documentary
+  photograph from West Asia and North Africa, streets theme, listed under the human world. Composition, light and material
+  can all serve as entry points for comparison with other works in the sequence.
+why_here_zh: 西亚·北非序列用Church of the Syrian Christians in Jerusalem. 1900. ppmsca.10707（Underwood & Underwood，1900）来代表纪实照片在街巷题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: Church of the Syrian Christians in Jerusalem. 1900. ppmsca.10707 (Underwood & Underwood, 1900) is in the West
+  Asia and North Africa sequence because it turns the streets theme into a documentary photograph image; read with other entries,
+  differences of period and medium come to the fore.
 story_routes:
 - workshop-workshop-collector
 technique_tags:
@@ -120,14 +116,17 @@ related:
 - aic-ibsamboul-colosse-medial-enfoui-du-speos-d-1849
 - aic-karnak-propylone-du-temple-de-khons-thebes-1849
 - aic-le-sphynx-vu-de-face-egypte-moyenne-plate-1849
-purpose_en: Adds a 纪实照片 sample to the 西亚·北非 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Church of the Syrian Christians in Jerusalem. 1900. ppmsca.10707 (Underwood & Underwood, 1900) is added to the
+  West Asia and North Africa sequence for its documentary photograph treatment of the streets theme.
 collection_tier: core
-purpose_zh: 为西亚·北非图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Church of the Syrian Christians in Jerusalem. 1900. ppmsca.10707为西亚·北非序列的纪实照片注脚：Underwood & Underwood，1900，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Church of the Syrian Christians in Jer](https://photo20c.chenhua.net/photos/1900s/auto-e4e1a39e-2052541c.jpg)

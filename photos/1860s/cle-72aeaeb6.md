@@ -77,17 +77,14 @@ note: '一帧摄于 1863 至 1870 年间的印度山站照片：西姆拉（Shim
   看这张照片先找道路延伸的方向与两旁的树线：人工规划的街道与自然地形的关系；再看远处山脊的雪线——山站照片的背景永远是山。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Shimla. The Mall or Principal》，作者或署名为Samuel Bourne，年代著录为1863–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph of an Indian hill station taken between 1863 and 1870: The Mall, Shimla''s main boulevard. The
-  record is signed by Samuel Bourne (1834–1912, English). Currently in the collection of the Cleveland Museum of Art, accession
-  number 2024.5.5, open under CC0.
-
-  The source site does not include a separate description of the scene; from the title, we know that the scene is the main
-  road of The Mall in Shimla: the open grassy street, the trees on both sides, and the mountains in the distance form the
-  landscape of the summer capital of British India. Shimla was the summer capital of British In'
-why_here_zh: 《Shimla. The Mall or Principal》（Samuel Bourne，1863–70）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Shimla. The Mall or Principal (Samuel Bourne, 1863–70) adds a 纪实照片 sample to the 南亚 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: Shimla. The Mall or Principal（Samuel Bourne，1863–70）出自Samuel Bourne之手，南亚，纪实照片。它属于街巷题材，归在人间主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: Shimla. The Mall or Principal (Samuel Bourne, 1863–70) comes from South Asia and is made in documentary photograph.
+  It belongs to the streets theme under the human world; read with other entries for differences in composition, light and
+  material.
+why_here_zh: 在南亚的街巷题材条目之间，Shimla. The Mall or Principal（Samuel Bourne，1863–70）以纪实照片的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: The South Asia sequence keeps Shimla. The Mall or Principal (Samuel Bourne, 1863–70) for its documentary photograph
+  handling of the streets theme; set beside neighbouring periods in the same sequence, both change and continuity come into
+  view.
 story_routes:
 - who-paints-anonymous-women
 technique_tags:
@@ -109,14 +106,17 @@ related:
 - aic-darjeeling-india-1860
 - cma-bullock-cart-delhi-1863
 - cma-shimla-and-the-taj-mahal-1860
-purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated 1863–70, for comparison with related works across periods.
+purpose_en: Shimla. The Mall or Principal (Samuel Bourne, 1863–70) joins the South Asia sequence as a documentary photograph
+  point of reference on the streets theme.
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为1863–70，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Shimla. The Mall or Principal（Samuel Bourne，1863–70）在南亚序列中占一个纪实照片的位置，便于比较同题材作品的构图与材料。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Shimla. The Mall or Principal](https://photo19c.chenhua.net/photos/1860s/cle-72aeaeb6-8d7e96da.jpg)

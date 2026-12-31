@@ -84,17 +84,14 @@ note: '一帧 1990 年 4 月 24 日的航天影像：肯尼迪航天中心 1 号
   补充：画面中控制室大窗口框住发射场景，晨光突出悬挂的星条旗条纹；帧出自 NASA 档案。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《Windows of Firing Room 1 at KSC during STS-31 launch》，作者或署名为NASA，年代著录为1990-04-24。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A space image from April 24, 1990: In front of the large window of Launch Control Room 1 at the Kennedy Space
-  Center, members of the launch team watched the "Discovery" take off, STS-31 mission, record signed NASA, public domain.
-  The source station record states: The tenth launch of Discovery at 8:34 a.m. on April 24, 1990, starting the five-day Hubble
-  deployment mission; a ray of morning light highlighted the red and white stripes of the hanging Stars and Stripes.
-
-  The launch control room is where the "launch people" are: the engineer is not on the launch pad, but watching from the window
-  in a'
-why_here_zh: 《Windows of Firing Room 1 at KSC during STS-31 laun》（NASA，1990-04-24）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Windows of Firing Room 1 at KSC during STS-31 launch (NASA, 1990-04-24) adds a 航天影像 sample to the 太空 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Windows of Firing Room 1 at KSC during STS-31 launch（NASA，1990-04-24）为太空的航天影像作品，题材属远方，与同序列的天地主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: Windows of Firing Room 1 at KSC during STS-31 launch (NASA, 1990-04-24) is a spaceflight image work from space
+  on the distance theme, set with the cosmos works of the sequence. Begin with the overall layout, then move to local detail
+  and surface.
+why_here_zh: Windows of Firing Room 1 at KSC during STS-31 launch（NASA，1990-04-24）被收进太空序列，看重的是它的航天影像质地与远方题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: The space sequence keeps Windows of Firing Room 1 at KSC during STS-31 launch (NASA, 1990-04-24) for its spaceflight
+  image handling of the distance theme; set beside neighbouring periods in the same sequence, both change and continuity come
+  into view.
 story_routes:
 - rock-to-canvas
 technique_tags:
@@ -116,14 +113,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1990-04-24, for comparison with related works across periods.
+purpose_en: 'A spaceflight image entry for the space sequence: Windows of Firing Room 1 at KSC during STS-31 launch (NASA,
+  1990-04-24), set beside works of the same region and period.'
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1990-04-24，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 太空序列又多了一件航天影像：Windows of Firing Room 1 at KSC during STS-31 launch（NASA，1990-04-24），可与远方题材的其他作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Windows of Firing Room 1 at KSC during STS-31 launch](https://photo20c.chenhua.net/photos/1990s/auto-b4b1030a-ea025a89.jpg)

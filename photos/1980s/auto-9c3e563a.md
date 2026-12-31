@@ -79,17 +79,14 @@ note: '一帧 1986 年 1 月 28 日的影像：挑战者号最后一次上升段
   补充：画面中烟羽自右侧固体火箭助推器排出，形态与常态不同；帧出自维基共享资源档案影像。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《70mm frame of Challenger during ascent》，作者或署名为作者不详（源站未著录），年代著录为1986-01-28。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An image from January 28, 1986: 70 mm film during Challenger''s final ascent - Source standing recording
-  showing the smoke plume from a malfunctioning solid rocket booster. The film format is 70 mm 10-perf. Record attribution
-  unknown, source Wikimedia Commons, public domain.
-
-  70mm film is one of the specifications for space launch records: large format, high resolution, used to preserve the most
-  critical seconds. The frame captured the plume - later investigation pointed to the right booster''s O-ring failing in the
-  cold, spewing gases that corroded the structure. The image existed before the con'
-why_here_zh: 《70mm frame of Challenger during ascent》（作者不详（源站未著录），1986-01-28）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 70mm frame of Challenger during ascent (作者不详（源站未著录）, 1986-01-28) adds a 航天影像 sample to the 太空 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: 太空的天地主题下收有灾变题材的航天影像作品70mm frame of Challenger during ascent（佚名，1986-01-28）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: '70mm frame of Challenger during ascent (an unknown maker, 1986-01-28) sits under the cosmos: space, spaceflight
+  image, disasters theme. It can be set against works on the disasters theme from other periods to see how a different spaceflight
+  image treats the same subject.'
+why_here_zh: 70mm frame of Challenger during ascent（佚名，1986-01-28）在太空序列中的位置由两点决定：航天影像的媒材身份，以及灾变题材上的可比性；与跨地区作品并置，可见摄影传统的流变。
+why_here_en: 70mm frame of Challenger during ascent (an unknown maker, 1986-01-28) is in the space sequence because it turns
+  the disasters theme into a spaceflight image image; read with other entries, differences of period and medium come to the
+  fore.
 story_routes:
 - body-fashion-gaze
 technique_tags:
@@ -111,14 +108,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1986-01-28, for comparison with related works across periods.
+purpose_en: Adds 70mm frame of Challenger during ascent (an unknown maker, 1986-01-28) to the space sequence as a spaceflight
+  image sample for comparison across periods.
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1986-01-28，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以70mm frame of Challenger during ascent（佚名，1986-01-28）补入太空序列，用来观察航天影像在同一地区不同年代的变化。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![70mm frame of Challenger during ascent](https://photo20c.chenhua.net/photos/1980s/auto-9c3e563a-cfd741fe.jpg)

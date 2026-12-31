@@ -88,17 +88,18 @@ note: '一帧 2024 年 7 月的航天影像：国际空间站上的南半球极�
   看这帧影像先找飞船的返回舱与轨道舱轮廓：三个舱室的剪影，是「联盟」六十年不变的形状。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《Iss071e490546 (July 31, 2024) --- The Aurora Australis silhouettes the Soyuz MS-》，作者或署名为NASA，年代著录为2024。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A space image from July 2024: The Southern Hemisphere aurora on the International Space Station silhouettes
-  the Soyuz MS-25 manned spacecraft as it flies over the Indian Ocean 437 kilometers above the Indian Ocean. No. iss071e490546,
-  Record Attribution NASA Johnson Space Center, Public Domain. It belongs to the same observation as the Canadarm silhouette
-  version of the same mission.
-
-  The Soyuz MS-25 is a manned spacecraft that performs rotational missions to the space station. This image captures its silhouette
-  when it is docked at the space station - the aurora is in the background and the spa'
-why_here_zh: 《Iss071e490546 (July 31, 2024) --- The Aurora Austr》（NASA，2024）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Iss071e490546 (July 31, 2024) --- The Aurora Australis silhouettes the (NASA, 2024) adds a 航天影像 sample to the
-  太空 sequence for comparison across periods, media and visual conventions.
+description_zh: Iss071e490546 (July 31, 2024) --- The Aurora Australis silhouettes the Soyuz MS-25 crew ship in this photograph
+  from the International Space（NASA，2024）是一件太空航天影像作品，题材为远方。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: Iss071e490546 (July 31, 2024) --- The Aurora Australis silhouettes the Soyuz MS-25 crew ship in this photograph
+  from the International Space, made by NASA in 2024, is from space, in spaceflight image, on the distance theme. It sits
+  within the cosmos and the space sequence, to be read beside works of the same region and of other periods; details follow
+  the source page.
+why_here_zh: 太空序列用Iss071e490546 (July 31, 2024) --- The Aurora Australis silhouettes the Soyuz MS-25 crew ship in this photograph
+  from the International Space（NASA，2024）来代表航天影像在远方题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: In the space sequence, Iss071e490546 (July 31, 2024) --- The Aurora Australis silhouettes the Soyuz MS-25 crew
+  ship in this photograph from the International Space (NASA, 2024) serves as an example of spaceflight image and distance
+  imagery; set against works from the same region and elsewhere, it shows how photography conventions carried on and changed
+  over time.
 story_routes:
 - fresco-mosaic-manuscript
 technique_tags:
@@ -120,14 +121,19 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 2024, for comparison with related works across periods.
+purpose_en: Iss071e490546 (July 31, 2024) --- The Aurora Australis silhouettes the Soyuz MS-25 crew ship in this photograph
+  from the International Space (NASA, 2024) fills a spaceflight image place in the space sequence, allowing comparison of
+  composition and materials.
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为2024，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看太空航天影像在这一时期的样子，可以把Iss071e490546 (July 31, 2024) --- The Aurora Australis silhouettes the Soyuz MS-25 crew ship
+  in this photograph from the International Space（NASA，2024）与同序列作品对照着读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Iss071e490546 (July 31, 2024) --- The Aurora Australis silhouettes the Soyuz MS-25 crew ship in this photograph from the International Space](https://photo21c.chenhua.net/photos/2020s/auto-e55c2b70-84915b0d.jpg)

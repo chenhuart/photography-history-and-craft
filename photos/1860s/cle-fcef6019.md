@@ -74,18 +74,14 @@ note: '一张 1865 至 1868 年间拍摄、1869 至 1870 年间刊行的摄影�
   看这张照片先找建筑的形式：廊柱、百叶窗、屋顶的形制，是读殖民建筑的基本线索；再看花园与道路——住宅照片里的环境，往往比住宅本身更能说明时代。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《European House, Allahabad》，作者或署名为Louis-Théophile Marie Rousselet，年代著录为1865–68, published
-  1869–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph taken between 1865 and 1868 and published between 1869 and 1870: a European house in Allahabad.
-  Attributed to French photographer Louis-Théophile Marie Rousselet (1845–1929), now in the collection of the Cleveland Museum
-  of Art (No. 2022.58.30), open under CC0.
-
-  The source station description only gives the title, and the details of the picture need to be verified. Allahabad is a
-  city at the confluence of the Ganges and Yamuna rivers. It was an important administrative and military center during the
-  British Raj, and there were European residential areas scattered on the outskirts o'
-why_here_zh: 《European House, Allahabad》（Louis-Théophile Marie Rousse，1865–68, published 1869–70）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: European House, Allahabad (Louis-Théophile Marie Rousselet, 1865–68, published 1869–70) adds a 纪实照片 sample to
-  the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: European House, Allahabad由Louis-Théophile Marie Rousselet作于1865–68, published 1869–70，跨地域，纪实照片，街巷题材。它被放进人间主题与跨地域序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: The transregional work European House, Allahabad (Louis-Théophile Marie Rousselet, 1865–68, published 1869–70)
+  is made in documentary photograph. Note the arrangement of the subject, the setting behind it, and the grain and marks particular
+  to the documentary photograph.
+why_here_zh: 在跨地域的街巷题材条目之间，European House, Allahabad（Louis-Théophile Marie Rousselet，1865–68, published 1869–70）以纪实照片的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: 'Two things secure European House, Allahabad (Louis-Théophile Marie Rousselet, 1865–68, published 1869–70) its
+  place in the transregional sequence: its documentary photograph medium and its comparability on the streets theme; set with
+  works from elsewhere, photography traditions can be seen in flux.'
 story_routes:
 - renaissance-world
 technique_tags:
@@ -107,15 +103,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1865–68, published 1869–70, for comparison with related works across
-  periods.
+purpose_en: Adds European House, Allahabad (Louis-Théophile Marie Rousselet, 1865–68, published 1869–70) to the transregional
+  sequence as a documentary photograph sample for comparison across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1865–68, published 1869–70，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为跨地域序列添一件纪实照片：European House, Allahabad，Louis-Théophile Marie Rousselet，1865–68, published 1869–70——可与跨年代条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![European House, Allahabad](https://photo19c.chenhua.net/photos/1860s/cle-fcef6019-48b6472f.jpg)

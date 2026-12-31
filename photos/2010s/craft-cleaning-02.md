@@ -66,15 +66,16 @@ note: '一张 2018 年 12 月 16 日由 Tony Webster from Minneapolis 拍摄的 
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: a493d6344be155f3b08e21f878f879750b9e440b13f8986d6f52d80132b2685b
-description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《Giottos 火箭气吹》，作者或署名为Tony Webster from Minneapolis, Minnesota，年代著录为2018-12-16 21:10。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo of a Giottos rocket blown by Tony Webster from Minneapolis on December 16, 2018: Record source Wikimedia
-  Commons, licensed under CC BY-SA 2.0. The picture shows the Giottos rocket air blower - the first tool for sensor cleaning:
-  non-contact blowing does not remove dust and coating, and is better than any wet cleaning. The rocket-shaped air storage
-  chamber of the rocket air blower can squeeze out the air and then spray it out. It is more stable than the traditional air
-  blower. It is the main force for blowing away particles on the sensor and lens. "Blow first" is always the gentlest fir'
-why_here_zh: 《Giottos 火箭气吹》（Tony Webster from Minneapoli，2018-12-16 21:10）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Giottos Rocket Blower Sensor Cleaning Tool (45541985575).jpg (Tony Webster from Minneapolis, Minn, 2018-12-16
-  21:10) adds a 彩色照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: Giottos Rocket Blower Sensor Cleaning Tool (45541985575).jpg（Tony Webster from Minneapolis, Minnesota, United
+  States，2018-12-16 21:10）——跨地域的彩色照片，技艺题材，列在技艺主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: Tony Webster from Minneapolis, Minnesota, United States's Giottos Rocket Blower Sensor Cleaning Tool (45541985575).jpg
+  (2018-12-16 21:10) renders the 技艺 theme in colour photograph, within the craft line of transregional. Note how the view
+  is framed, what is kept and what is left out, and the marks the material leaves.
+why_here_zh: Giottos Rocket Blower Sensor Cleaning Tool (45541985575).jpg（Tony Webster from Minneapolis, Minnesota, United
+  States，2018-12-16 21:10）之所以在跨地域序列里，是因为它把技艺题材做成了彩色照片的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: The transregional sequence keeps Giottos Rocket Blower Sensor Cleaning Tool (45541985575).jpg (Tony Webster from
+  Minneapolis, Minnesota, United States, 2018-12-16 21:10) for its colour photograph handling of the 技艺 theme; set beside
+  neighbouring periods in the same sequence, both change and continuity come into view.
 story_routes:
 - who-paints-anonymous-women
 technique_tags:
@@ -96,7 +97,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2018-12-16 21:10, for comparison with related works across periods.
+purpose_en: Giottos Rocket Blower Sensor Cleaning Tool (45541985575).jpg (Tony Webster from Minneapolis, Minnesota, United
+  States, 2018-12-16 21:10) joins the transregional sequence as a colour photograph point of reference on the 技艺 theme.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -107,10 +109,12 @@ image_bytes: 301950
 image_original_sha256: a0e13166532c9064ab83886b53c14f939b07cae32a02568afaf9b1d3972c66d2
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2018-12-16 21:10，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 2018-12-16 21:10的跨地域彩色照片参照：Giottos Rocket Blower Sensor Cleaning Tool (45541985575).jpg，可与相邻时段的作品并置阅读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

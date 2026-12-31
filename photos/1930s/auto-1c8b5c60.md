@@ -83,17 +83,14 @@ note: '一张 1936 年 4 月的纪实照片：大尘暴时期俄克拉荷马州 
   看这张照片先看孩子的脸与背景——人物肖像里的灾难不在画面里，在照片之外；FSA 照片的价值，正在于它让人成为数据的反面。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Oklahoman boy during the Dust Bowl era》，作者或署名为Arthur Rothstein，年代著录为1936。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An April 1936 documentary photo of a farm son in Cimarron County, Oklahoma, during the Dust Bowl. Photograph
-  by Arthur Rothstein, Farm Security Administration (FSA), image number fsa.8b38282, Library of Congress, Prints and Photographs
-  Division. Open domain via Wikimedia Commons.
-
-  The subject of the picture is people: a portrait of a peasant child in the Dust Bowl era; compared with Rothstein''s Dust
-  Bowl landscape photos, the portrait restores the disaster to the individual - the shooting logic of the FSA project is exactly
-  "people in disasters", so the photos have dual properties of records an'
-why_here_zh: 《Oklahoman boy during the Dust Bowl era》（Arthur Rothstein，1936）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Oklahoman boy during the Dust Bowl era (Arthur Rothstein, 1936) adds a 纪实照片 sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: 跨地域的人间主题下收有面孔题材的纪实照片作品Oklahoman boy during the Dust Bowl era（Arthur Rothstein，1936）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: Oklahoman boy during the Dust Bowl era, made by Arthur Rothstein in 1936, is from a transregional context,
+  in documentary photograph, on the faces theme. It sits within the human world and the transregional sequence, to be read
+  beside works of the same region and of other periods; details follow the source page.
+why_here_zh: 跨地域序列收下Oklahoman boy during the Dust Bowl era（Arthur Rothstein，1936），看的是它以纪实照片处理面孔题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: The transregional sequence keeps Oklahoman boy during the Dust Bowl era (Arthur Rothstein, 1936) for its documentary
+  photograph handling of the faces theme; set beside neighbouring periods in the same sequence, both change and continuity
+  come into view.
 story_routes:
 - light
 technique_tags:
@@ -115,14 +112,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1936, for comparison with related works across periods.
+purpose_en: Adds Oklahoman boy during the Dust Bowl era (Arthur Rothstein, 1936) to the transregional sequence as a documentary
+  photograph sample for comparison across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1936，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Oklahoman boy during the Dust Bowl era（1936）放在跨地域人间主题下，作为纪实照片样本与同序列作品互参。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Oklahoman boy during the Dust Bowl era](https://photo20c.chenhua.net/photos/1930s/auto-1c8b5c60-597df043.jpg)

@@ -86,16 +86,14 @@ note: '一张约 1890 年的照片：一名身份不明的婴儿，身着布尿�
   看这张照片先找包裹与姿势：布尿布的缠绕方式是 1890 年代婴儿照的标准语法；再看背景道具：篮子、玩具或布景布，那是影室的「儿童角」；最后看影室题字或背标——Goble & Wenzel 的印记是它身份的证明。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Unidentified baby photograph - DPLA -》，作者或署名为Columbus Metropolitan Library，年代著录为1890。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo circa 1890 of an unidentified baby wearing a cloth diaper. Record from the Columbus Metropolitan
-  Library, contributed to Wikimedia Commons (DPLA) through a collaborative project, public domain; accession number 2ea045e2514cb5bdc3aa15a95dc44f39.
-  Source site description: Photographs produced by Goble & Wenzel Studio; Henry Wenzel (1863–1925) was photographer at the
-  studio from 1890–1891, worked in Plain City in 1900, died in Columbus in 1925; partner was M. A. Goble.
-
-  In the United States at the end of the 19th century, baby photography was an important business in studios: the baby boom,'
-why_here_zh: 《Unidentified baby photograph - DPLA -》（Columbus Metropolitan Librar，1890）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Unidentified baby photograph - DPLA - (Columbus Metropolitan Library, 1890) adds a 纪实照片 sample to the 跨地域 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Unidentified baby photograph - DPLA -（Columbus Metropolitan Library，1890）是跨地域的一件纪实照片作品，题材属面孔，归在人间主题之下。看的时候可留意它怎样安排画面主体、如何处理纪实照片的表面与层次；题名、作者与年代均依来源页著录。
+description_en: Unidentified baby photograph - DPLA - (Columbus Metropolitan Library, 1890) is a work from a transregional
+  context in documentary photograph on the faces theme. Composition, light and the handling of the material all reward a close
+  look; catalogue details follow the source page.
+why_here_zh: 跨地域序列收下Unidentified baby photograph - DPLA -（Columbus Metropolitan Library，1890），看的是它以纪实照片处理面孔题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: Columbus Metropolitan Library's Unidentified baby photograph - DPLA - (1890) appears in the transregional sequence
+  for the texture of its documentary photograph and its handling of the faces theme; placed with works from other periods,
+  lines of continuity and break become clearer.
 story_routes:
 - baroque-global
 technique_tags:
@@ -117,14 +115,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1890, for comparison with related works across periods.
+purpose_en: 'A documentary photograph entry for the transregional sequence: Unidentified baby photograph - DPLA - (Columbus
+  Metropolitan Library, 1890), set beside works of the same region and period.'
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1890，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 在跨地域面孔线索里加入Unidentified baby photograph - DPLA -（Columbus Metropolitan Library，1890），作为纪实照片的一例与同序列作品互证。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Unidentified baby photograph - DPLA -](https://photo19c.chenhua.net/photos/1890s/auto-b82d93cd-da7d23d1.jpg)

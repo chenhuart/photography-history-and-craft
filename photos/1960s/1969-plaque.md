@@ -78,17 +78,12 @@ note: '一张 1969 年 7 月 20 日的阿波罗 11 号官方档案影像：一�
   看这张档案先找铭牌文字与月面背景：刻字的清晰度、月壤的痕迹——一块留在另一个世界的牌子，是那次任务最安静的遗物。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《留在月面的那块铭牌》，作者或署名为NASA，年代著录为1969-07-20。它来自NASA，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An official Apollo 11 archival image from July 20, 1969: A metal plaque was left on the moon with the words
-  "Here from Planet Earth, men of peace: we came in peace for all mankind." The record is signed NASA, and the source is NASA.
-  It is a U.S. government work and in the public domain.
-
-  On July 20, 1969, Apollo 11''s lunar module "Eagle" landed at Tranquility Base, marking the first time humans set foot on
-  the moon. This nameplate is a souvenir left by the mission on the moon. It was placed by the astronauts themselves: the
-  date is accurate to the day, and the subject is "us" - for the first ti'
-why_here_zh: 《留在月面的那块铭牌》（NASA，1969-07-20）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 留在月面的那块铭牌 (NASA, 1969-07-20) adds a 航天影像 sample to the 太空 sequence for comparison across periods, media and visual
-  conventions.
+description_zh: 留在月面的那块铭牌（NASA，1969-07-20）为太空的航天影像作品，题材属远方，与同序列的天地主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: '留在月面的那块铭牌 (NASA, 1969-07-20) sits under the cosmos: space, spaceflight image, distance theme. It can be set
+  against works on the distance theme from other periods to see how a different spaceflight image treats the same subject.'
+why_here_zh: 太空序列收下留在月面的那块铭牌（NASA，1969-07-20），看的是它以航天影像处理远方题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。同序列的相邻年代条目都可以拿来与它对照。
+why_here_en: 留在月面的那块铭牌 was chosen to give the space sequence a spaceflight image work on the distance theme (NASA, 1969-07-20);
+  it reads well against entries from the same region and from other periods.
 story_routes:
 - continuous-narrative
 technique_tags:
@@ -110,14 +105,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1969-07-20, for comparison with related works across periods.
+purpose_en: 'A spaceflight image entry for the space sequence: 留在月面的那块铭牌 (NASA, 1969-07-20), set beside works of the same
+  region and period.'
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1969-07-20，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 留在月面的那块铭牌——太空序列中的航天影像条目（1969-07-20），供与同地区及跨区域的远方题材作品对读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![留在月面的那块铭牌](https://photo20c.chenhua.net/photos/1960s/1969-plaque-6328acdb.jpg)

@@ -50,19 +50,13 @@ event_group_topic: 2011年日本東北地方太平洋近海地震
 event_group_size: 6
 event_audit_review_status: ai_heuristic
 image_sha256: af31c09a5b280c88a54bc327215c5a2ebd23820861d9c561f7757eb0eee06f86
-description_zh: 本页是一件收录于世界图像序列的摄影文献《2011年日本東北地方太平洋近海地震 · 影像 2》，作者或署名为Jesse Allen and Robert Simmon，年代著录为2010-03-11。它来自Commons，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Historical images related to the "2011 Tohoku Japan Pacific Offshore Earthquake". Source: Wikimedia Commons.
-  Second theme: Another historical clue from the same day.
-
-  This is a historical image related to the theme anchor 2010-03-11 "2011 Tohoku Japan Pacific Offshore Earthquake": Inferred
-  from the file name, it is a satellite image (processed by Jesse Allen and Robert Simmon) near Sendai after the 2011 earthquake
-  and tsunami - a disaster comparison map produced by NASA''s Earth Observatory (EO). Recorded as Jesse Allen and Robert Simmon,
-  public domain.
-
-  The relationship between the two is direct'
-why_here_zh: 《2011年日本東北地方太平洋近海地震 · 影像 2》（Jesse Allen and Robert Simmo，2010-03-11）为世界序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 2011年日本東北地方太平洋近海地震 · 影像 2 (Jesse Allen and Robert Simmon, 2010-03-11) adds a 摄影 sample to the 世界 sequence for
-  comparison across periods, media and visual conventions.
+description_zh: Jesse Allen and Robert Simmon的2011年日本東北地方太平洋近海地震 · 影像 2（2010-03-11）以摄影呈现事件题材，属于世界的历史一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: A photography work from around the world, 2011年日本東北地方太平洋近海地震 · 影像 2 (Jesse Allen and Robert Simmon, 2010-03-11)
+  presents the events theme under history. Find where the eye settles first, then see how the photography surface changes
+  the pace of looking.
+why_here_zh: 给世界序列添上2011年日本東北地方太平洋近海地震 · 影像 2（Jesse Allen and Robert Simmon，2010-03-11），理由与摄影和事件有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: 2011年日本東北地方太平洋近海地震 · 影像 2 (Jesse Allen and Robert Simmon, 2010-03-11) is in the worldwide sequence because it
+  turns the events theme into a photography image; read with other entries, differences of period and medium come to the fore.
 story_routes:
 - myth-epic-fable
 technique_tags:
@@ -84,7 +78,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 摄影 sample to the 世界 sequence, dated 2010-03-11, for comparison with related works across periods.
+purpose_en: 2011年日本東北地方太平洋近海地震 · 影像 2 (Jesse Allen and Robert Simmon, 2010-03-11) enters the worldwide sequence as a photography
+  specimen for comparison across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -95,10 +90,12 @@ image_bytes: 291613
 image_original_sha256: 5a2fd3c1363f8ddeb91bdacdf201b5f6e862b813d9c826f12dd657dd5bda5f82
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为世界图像序列补充一件摄影样本，年代著录为2010-03-11，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看世界摄影在这一时期的样子，可以把2011年日本東北地方太平洋近海地震 · 影像 2（Jesse Allen and Robert Simmon，2010-03-11）与同序列作品对照着读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 与「2011年日本東北地方太平洋近海地震」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。

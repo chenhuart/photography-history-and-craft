@@ -86,17 +86,14 @@ note: '一张 1937 年的新闻照片：兴登堡号部分船员在灾难后聚�
   看这张照片先找船员制服的混杂——海军陆战队制服与原服装的并置，是逃生的物证；一张照片里的服装史，比文字更诚实。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Some of the Hindenburg crew after the disaster 1937》，作者或署名为Associated Press，年代著录为1937。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1937 press photo showing some of the Hindenburg''s crew gathering after the disaster. AP records: Surviving
-  Hindenburg officers and crew gathered at Lakehurst Air Station three days after the disaster; some were wearing U.S. Marine
-  Corps uniforms because their personal belongings were destroyed in the fire—many had to shed their burning clothing to escape.
-  Image is in the public domain via Wikimedia Commons.
-
-  The main part of the picture is a group portrait of the crew: the gathered officers and crew, a mixture of uniforms and
-  civilian clothes constitute the scene; the details of "wearing a Ma'
-why_here_zh: 《Some of the Hindenburg crew after the disaster 193》（Associated Press，1937）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Some of the Hindenburg crew after the disaster 1937 (Associated Press, 1937) adds a 纪实照片 sample to the 跨地域 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Some of the Hindenburg crew after the disaster 1937（Associated Press，1937）是跨地域的一件纪实照片作品，题材属灾变，归在世事主题之下。看的时候可留意它怎样安排画面主体、如何处理纪实照片的表面与层次；题名、作者与年代均依来源页著录。
+description_en: Some of the Hindenburg crew after the disaster 1937 (Associated Press, 1937) is a documentary photograph work
+  from a transregional context, belonging to the disasters theme under human affairs. Look first at how the subject is arranged
+  and how the surface of the documentary photograph is handled; title, maker and date follow the source record.
+why_here_zh: 把Some of the Hindenburg crew after the disaster 1937（Associated Press，1937）放进跨地域序列，既补纪实照片样本，也给灾变题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: Some of the Hindenburg crew after the disaster 1937 was chosen to give the transregional sequence a documentary
+  photograph work on the disasters theme (Associated Press, 1937); it reads well against entries from the same region and
+  from other periods.
 story_routes:
 - gold-screen-decoration
 technique_tags:
@@ -118,14 +115,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1937, for comparison with related works across periods.
+purpose_en: In the transregional sequence, Some of the Hindenburg crew after the disaster 1937 (Associated Press, 1937) serves
+  as a documentary photograph example of disasters imagery.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1937，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Some of the Hindenburg crew after the disaster 1937（Associated Press，1937）补入跨地域序列，用来观察纪实照片在同一地区不同年代的变化。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Some of the Hindenburg crew after the disaster 1937](https://photo20c.chenhua.net/photos/1930s/auto-4a68fce2-c9aa68f8.jpg)

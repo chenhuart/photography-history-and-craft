@@ -84,17 +84,14 @@ note: '一帧 1986 年 1 月 28 日的航天影像：「挑战者号」航天飞
   补充：画面中尾焰呈亮白色，烟迹在蓝天中拉出长痕；帧为肯尼迪航天中心档案影像，编号见记录字段。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《Challenger explosion》，作者或署名为Kennedy Space Center，年代著录为1986-01-28。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A frame of aerospace image on January 28, 1986: The space shuttle Challenger exploded shortly after takeoff.
-  The number is from the Kennedy Space Center archives. The record is signed Kennedy Space Center. Source: Wikimedia Commons,
-  public domain. The source station record states: The O-ring of the right solid rocket booster failed, causing an explosion,
-  killing all seven crew members; the photo was taken a few seconds after the accident, and the tail flames of the main engine
-  and solid booster can be seen in the picture.
-
-  This is the darkest scene in the history of American spaceflight: the se'
-why_here_zh: 《Challenger explosion》（Kennedy Space Center，1986-01-28）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Challenger explosion (Kennedy Space Center, 1986-01-28) adds a 航天影像 sample to the 太空 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Challenger explosion由Kennedy Space Center作于1986-01-28，太空，航天影像，灾变题材。它被放进天地主题与太空序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: 'Challenger explosion (Kennedy Space Center, 1986-01-28) sits under the cosmos: space, spaceflight image,
+  disasters theme. It can be set against works on the disasters theme from other periods to see how a different spaceflight
+  image treats the same subject.'
+why_here_zh: Challenger explosion（Kennedy Space Center，1986-01-28）进入太空序列，补的是航天影像与灾变题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: Placed in the space sequence, Challenger explosion (Kennedy Space Center, 1986-01-28) adds a spaceflight image
+  sample and a reference point for the disasters theme; read with works from the same region and beyond, the thread becomes
+  fuller.
 story_routes:
 - orientalism-countergaze
 technique_tags:
@@ -116,14 +113,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1986-01-28, for comparison with related works across periods.
+purpose_en: Challenger explosion (Kennedy Space Center, 1986-01-28) takes a spaceflight image spot in the space sequence,
+  linking works of the same region across periods.
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1986-01-28，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Challenger explosion（Kennedy Space Center，1986-01-28）是太空序列新收的航天影像样本，可与天地主题下的其他作品互看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Challenger explosion](https://photo20c.chenhua.net/photos/1980s/auto-097ceddb-ed54a454.jpg)

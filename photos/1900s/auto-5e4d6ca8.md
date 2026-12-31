@@ -80,17 +80,14 @@ note: '一张约 1900 至 1927 年的明信片：澳大利亚新南威尔士州�
   看这张明信片先找局房的门面与旗杆：一座小镇的邮政电报局，就是它与外部世界连接的全部接口。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的明信片文献《SLNSW 796827 Post and Telegraph Office》，作者或署名为Broadhurst, William Henry, 1855-1927，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A postcard circa 1900-1927: Post and Telegraph Office, Rylstone, New South Wales, Australia, No. SLNSW 796827,
-  recorded as Broadhurst, William Henry (1855–1927, Broadhurst Postcard Publishing Co., Sydney), now in the State Library
-  of New South Wales, public domain. The source site description gives three search links for item, album and collection of
-  the library.
-
-  Railstone is a small town in central New South Wales. The Post and Telegraph Office was the most important public institution
-  in a rural town at the turn of the century - letters, telegraphs and telephone calls were handled in the sam'
-why_here_zh: 《SLNSW 796827 Post and Telegraph Office》（Broadhurst, William Henry, 1，1900）为跨地域序列提供一件明信片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: SLNSW 796827 Post and Telegraph Office (Broadhurst, William Henry, 1855-192, 1900) adds a 明信片 sample to the 跨地域
-  sequence for comparison across periods, media and visual conventions.
+description_zh: SLNSW 796827 Post and Telegraph Office（Broadhurst, William Henry, 1855-1927，1900）——跨地域的明信片，劳作题材，列在人间主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: The transregional work SLNSW 796827 Post and Telegraph Office (Broadhurst, William Henry, 1855-1927, 1900)
+  is made in postcard. Note the arrangement of the subject, the setting behind it, and the grain and marks particular to the
+  postcard.
+why_here_zh: 给跨地域序列添上SLNSW 796827 Post and Telegraph Office（Broadhurst, William Henry, 1855-1927，1900），理由与明信片和劳作有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: In the transregional sequence, SLNSW 796827 Post and Telegraph Office (Broadhurst, William Henry, 1855-1927,
+  1900) is used as a postcard sample of the labour theme; entries from the same region and from elsewhere can be set against
+  it, making shifts in photography tradition visible.
 story_routes:
 - mountains-landscape
 technique_tags:
@@ -112,14 +109,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 明信片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Adds a postcard work to the transregional sequence — SLNSW 796827 Post and Telegraph Office (Broadhurst, William
+  Henry, 1855-1927, 1900) — for comparison with related entries.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件明信片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进跨地域序列的明信片：SLNSW 796827 Post and Telegraph Office（Broadhurst, William Henry, 1855-1927，1900），与同一脉络的其他条目互相参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![SLNSW 796827 Post and Telegraph Office](https://photo20c.chenhua.net/photos/1900s/auto-5e4d6ca8-6a9d14e1.jpg)

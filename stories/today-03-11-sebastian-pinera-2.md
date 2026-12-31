@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Aprobacion_Sebastian_Pi%C3%B1era.png
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:CHL_Order_of_Bernardo_O%27Higgins_-_Grand_Cross_BAR.png
 chapters:
 - title: 缘起
   text: 1968年，皮涅拉进入智利天主教大学经济系。1971年，他取得了商业工程学士学位，并以该学年第一名的成绩被授予劳尔·伊夫奖。1973年，他来到美国哈佛大学经济系攻读博士学位。他以名为《发展中国家的教育经济，调查编集》的毕业论文取得了博士学位。
@@ -43,9 +45,10 @@ chapters:
     caption: 塞瓦斯蒂安·皮涅拉 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 83
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 米格尔·胡安·塞瓦斯蒂安·皮涅拉·埃切尼克（西班牙语：Miguel Juan Sebastián Piñera Echenique，西班牙语发音：[miˈɣel ˈxwan seβasˈtjam piˈɲeɾa etʃeˈnike] ；1949年12月1日—2024年2月6日），智利共和国企业家、政治人物，前智利总统。 皮涅拉出生于圣地亚哥，皮涅拉是何塞·皮涅拉与马格达莱纳·埃切尼克六个子女中的第三个。1950年其父成为智利经济发展组织（CORFO）第一个海外办公室的外派代表，因而皮涅拉与其家人在美国渡过了一段时间。1955年皮涅拉回到智利，入学于威尔波·蒂维诺·德国学校，并在此完成了其小学及部分中学学业（1955－1964）。在爱德华多·弗雷·蒙塔尔瓦担任总统期间，任命皮聂拉的父亲为智利驻比利时大使之后，他开始和家人在欧洲生活，入学布鲁塞尔的圣卜尼法斯，继续中学的学业。就是在这里，他接受到当时充斥欧洲的各种大学运动的思想精神。1967年皮涅拉的父亲担任驻联合国智利大使一职，于此，他重新回到智利的威尔波·蒂维诺·德国学校，完成了中学最后一年的学业。

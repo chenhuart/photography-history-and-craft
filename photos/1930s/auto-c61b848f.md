@@ -82,17 +82,14 @@ note: '一张 1936 年的纪实照片：Quinaielt 原住民 Johnnie Saux 手持�
   看这张照片先找人物与鱼的关系——渔获的尺度与姿态；一张照片里的原住民，是联邦档案视线下的他者，也是自己生活的主人。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Photograph of Quinaielt Indian Johnnie》，作者或署名为作者不详（源站未著录），年代著录为1936。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1936 documentary photo of Quinaielt Nation Johnnie Saux holding a dog salmon in Taholah, Washington. Image
-  from the U.S. National Archives (NARA 519172); original source description: Johnnie Saux, a Quinaielt, holding a dog salmon,
-  Taholah, Washington. Unattributed record, released via Wikimedia Commons, public domain.
-
-  The main body of the picture is people and fish: the image of Johnnie Saux holding a dog salmon; the photo comes from the
-  archives related to Native American affairs (the same system as the George LaVatta archive), recording the fishing life
-  of the indigenous people on the Pac'
-why_here_zh: 《Photograph of Quinaielt Indian Johnnie》（作者不详（源站未著录），1936）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Photograph of Quinaielt Indian Johnnie (作者不详（源站未著录）, 1936) adds a 纪实照片 sample to the 南亚 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Photograph of Quinaielt Indian Johnnie（佚名，1936）是南亚的一件纪实照片作品，题材属街巷，归在人间主题之下。看的时候可留意它怎样安排画面主体、如何处理纪实照片的表面与层次；题名、作者与年代均依来源页著录。
+description_en: Photograph of Quinaielt Indian Johnnie (an unknown maker, 1936) is a documentary photograph work from South
+  Asia, belonging to the streets theme under the human world. Look first at how the subject is arranged and how the surface
+  of the documentary photograph is handled; title, maker and date follow the source record.
+why_here_zh: Photograph of Quinaielt Indian Johnnie（佚名，1936）进入南亚序列，补的是纪实照片与街巷题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: Photograph of Quinaielt Indian Johnnie (an unknown maker, 1936) is in the South Asia sequence because it turns
+  the streets theme into a documentary photograph image; read with other entries, differences of period and medium come to
+  the fore.
 story_routes:
 - orientalism-countergaze
 technique_tags:
@@ -114,14 +111,17 @@ related:
 - aic-darjeeling-india-1860
 - cma-bullock-cart-delhi-1863
 - cma-shimla-and-the-taj-mahal-1860
-purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated 1936, for comparison with related works across periods.
+purpose_en: Adds an unknown maker's Photograph of Quinaielt Indian Johnnie (1936) to the South Asia sequence as a further
+  documentary photograph sample to read alongside related works.
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为1936，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 在南亚街巷线索里加入Photograph of Quinaielt Indian Johnnie（佚名，1936），作为纪实照片的一例与同序列作品互证。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Photograph of Quinaielt Indian Johnnie](https://photo20c.chenhua.net/photos/1930s/auto-c61b848f-ba8247fb.jpg)

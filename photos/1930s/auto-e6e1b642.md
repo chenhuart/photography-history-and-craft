@@ -87,17 +87,14 @@ note: '一张 1930 年的荷兰纪实照片：马斯特里赫特工艺学校（A
   看这张照片先找汽车设备与人物位置——教学空间的配置；一张照片里的教室，是汽车时代的职业教育起点，校长在场说明机构对记录的重视。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Maastricht, Ambachtsschool St Maartenslaan, autotechniek, 1930》，作者或署名为Banser，年代著录为1930。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A Dutch documentary photo from 1930: the automotive technology classroom at the Ambachtsschool St Maartenslaan
-  in Maastricht. Source site description: This is the practical classroom of the automotive technology department of the school
-  in Sint Maartenslaan; on the left side of the screen are the principal H.R. Bus and his successor I.P.H.S. Nijst. Image
-  from the Maastricht Historical Collection (RHCL Maastricht, GAM 284), photograph attributed to Banser. Open domain via Wikimedia
-  Commons.
-
-  The main body of the picture is an automotive technology classroom: automotive equipment, workbenches and'
-why_here_zh: 《Maastricht, Ambachtsschool St Maartenslaan, autote》（Banser，1930）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Maastricht, Ambachtsschool St Maartenslaan, autotechniek, 1930 (Banser, 1930) adds a 纪实照片 sample to the 跨地域 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Maastricht, Ambachtsschool St Maartenslaan, autotechniek, 1930（Banser，1930）出自Banser之手，跨地域，纪实照片。它属于街巷题材，归在人间主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: Maastricht, Ambachtsschool St Maartenslaan, autotechniek, 1930 (Banser, 1930) — documentary photograph from
+  a transregional context, streets theme, listed under the human world. Composition, light and material can all serve as entry
+  points for comparison with other works in the sequence.
+why_here_zh: Maastricht, Ambachtsschool St Maartenslaan, autotechniek, 1930（Banser，1930）之所以在跨地域序列里，是因为它把街巷题材做成了纪实照片的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: Maastricht, Ambachtsschool St Maartenslaan, autotechniek, 1930 was chosen to give the transregional sequence
+  a documentary photograph work on the streets theme (Banser, 1930); it reads well against entries from the same region and
+  from other periods.
 story_routes:
 - myth-epic-fable
 technique_tags:
@@ -119,14 +116,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1930, for comparison with related works across periods.
+purpose_en: Adds Banser's Maastricht, Ambachtsschool St Maartenslaan, autotechniek, 1930 (1930) to the transregional sequence
+  as a further documentary photograph sample to read alongside related works.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1930，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Maastricht, Ambachtsschool St Maartenslaan, autotechniek, 1930（1930）放在跨地域人间主题下，作为纪实照片样本与同序列作品互参。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Maastricht, Ambachtsschool St Maartens](https://photo20c.chenhua.net/photos/1930s/auto-e6e1b642-f48d6133.jpg)

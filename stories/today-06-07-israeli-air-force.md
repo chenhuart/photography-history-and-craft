@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Avia_S-199_in_June_1948_(Israeli_Air_Force).png
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:F-15I_(remix).jpg
 chapters:
 - title: 缘起
   text: 在1950年代，法国成为以色列军用飞机的主要供应国。但法国在1967年六日战争前夕对以色列宣布武器禁运，两国间的信任被破坏。这一事件造成了两个效果：以色列航空工业公司显著增加了在武器生产上的投入和能力（起初以法国机型为基础），美国则取代法国成为了以色列主要的军用飞机供应国，从1960年代晚期至今为以色列生产军用飞机。
@@ -43,9 +45,10 @@ chapters:
     caption: 以色列空军 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 81
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 以色列空军（IAF，Israeli Air Force；希伯来语：זְרוֹעַ הָאֲוִיר וְהֶחָלָל，罗马化：Zroa ha-’Aṿir ṿe-Heḥalal，“航空暨太空军”）是以色列国防军的空军。现任空军司令是Amir Eshel少将。拥有大约900架飞机，主力空中战斗机约350架，机种包含F-15I战斗轰炸机、F-16I战斗机与F-35I隐形战斗机。 以色列1948年建国后立刻遭到周围阿拉伯国家的进攻，以色列空军也就在这时成立。它的前身是哈加纳航空勤务队。以色列空军低微的起点使得其获得的首次胜利显得尤为令人瞩目：它的最初机队只有一批民用规格转作军用的征用机及捐助机杂牌军。接下来，通过各种渠道获得的各种过时或过剩二战战机添加到机队中。成为支柱的是25架阿维亚捷克战斗机S-199（从捷克斯洛伐克购得，实际上就是捷克斯洛伐克制造的梅塞希密特Bf 109）和62架超级马林喷火LF Mk IXE。创造力和智谋，而不是技术优势（当时以色列空军在装备的技术上落后于对手），是以色列空军成功的早期基础。

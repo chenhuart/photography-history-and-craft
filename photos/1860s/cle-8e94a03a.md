@@ -77,17 +77,14 @@ note: '一帧摄于 1863 至 1870 年间的喜马拉雅照片：《上喜马拉�
   看这张照片先找道路的痕迹：路面在哪里转弯、护坡在哪里加固；再看山坡的植被与岩石——山道照片的背景，永远是人与山互相改造的证据。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《The Upper Himmalayahs. View on the New Road Near Rogi》，作者或署名为Samuel Bourne，年代著录为1863–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph of the Himalayas taken between 1863 and 1870: "Upper Himalayas." The Upper Himmalayahs. View
-  on the New Road Near Rogi. The record is signed by Samuel Bourne (1834–1912, English). Currently in the collection of the
-  Cleveland Museum of Art, accession number 2024.5.20, open under CC0.
-
-  The source site does not include a separate description of the scene; from the title, we can tell that the scene is a landscape
-  of a section of the mountain road near Rogi: the road, hillsides and distant mountains form a typical composition of travel
-  images. Rogi is the name of a place on the Himalaya'
-why_here_zh: 《The Upper Himmalayahs. View on the New Road Near R》（Samuel Bourne，1863–70）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The Upper Himmalayahs. View on the New Road Near Rogi (Samuel Bourne, 1863–70) adds a 纪实照片 sample to the 跨地域
-  sequence for comparison across periods, media and visual conventions.
+description_zh: 作为跨地域的一件纪实照片，The Upper Himmalayahs. View on the New Road Near Rogi（Samuel Bourne，1863–70）把街巷题材放在人间主题里呈现。看画面时可先找到视线落点，再看纪实照片的材质怎样改变观看的节奏。
+description_en: 'The Upper Himmalayahs. View on the New Road Near Rogi (Samuel Bourne, 1863–70) is executed in documentary
+  photograph and belongs to the streets theme of transregional. There is much to compare: the placing of the subject, the
+  handling of empty space and the texture of the material.'
+why_here_zh: 在跨地域序列里，The Upper Himmalayahs. View on the New Road Near Rogi（Samuel Bourne，1863–70）是纪实照片与街巷题材的一件样本；与同地区及跨地域的作品对读，可看出跨地域摄影在年代与媒介上的延续。
+why_here_en: 'Adding The Upper Himmalayahs. View on the New Road Near Rogi (Samuel Bourne, 1863–70) to the transregional sequence
+  has to do with documentary photograph and streets: it gives this thread one more comparable work and gives transregional
+  comparison a foothold.'
 story_routes:
 - body
 technique_tags:
@@ -109,14 +106,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1863–70, for comparison with related works across periods.
+purpose_en: Within the transregional sequence, The Upper Himmalayahs. View on the New Road Near Rogi (Samuel Bourne, 1863–70)
+  provides a documentary photograph point of comparison on the streets theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1863–70，便于与同地区及跨时段条目对照阅读。
+purpose_zh: The Upper Himmalayahs. View on the New Road Near Rogi（Samuel Bourne，1863–70）是跨地域序列新收的纪实照片样本，可与人间主题下的其他作品互看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![The Upper Himmalayahs. View on the New Road Near Rogi](https://photo19c.chenhua.net/photos/1860s/cle-8e94a03a-0c9c8170.jpg)

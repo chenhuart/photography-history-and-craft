@@ -69,17 +69,18 @@ note: '一张 2021 年 3 月 13 日晚间发布的档案照片：国家档案馆
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 0361096eb4a42af8517cd870027cbae39a413ef2f300446ed33a6915fc9ccc8e
-description_zh: 本页是一件收录于北美图像序列的彩色照片文献《国家档案馆的密集架》，作者或署名为General Services Administration. Nationa，年代著录为2021-03-13 21:18:24。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A file photo released on the evening of March 13, 2021: a record box in the high-shelf area of ​​the National
-  Archives. The record is signed by the Office of Education Programs, National Archives and Records Service, U.S. General
-  Services Administration. It is in the public domain; the title of the source is "Photograph of an archival box used in the
-  high-shelf area of ​​the National Archives."
-
-  The original note reads "Organizational model for archive-level preservation": numbering, shelving and positioning table
-  - the numbering system of the archive box is the retrieval system. Compact shelvi'
-why_here_zh: 《国家档案馆的密集架》（General Services Administrat，2021-03-13 21:18:24）为北美序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Photograph of Storage Boxes, Used in National Archives Stack Area - DP (General Services Administration. Na,
-  2021-03-13 21:18:24) adds a 彩色照片 sample to the 北美 sequence for comparison across periods, media and visual conventions.
+description_zh: Photograph of Storage Boxes, Used in National Archives Stack Area - DPLA - b2200ed66f97530c2610fe2621cadad4.jpg（General
+  Services Administration. National Archives and Records Service. Office of Educational Progra，2021-03-13 21:18:24）是北美的一件彩色照片作品，题材属技艺，归在技艺主题之下。看的时候可留意它怎样安排画面主体、如何处理彩色照片的表面与层次；题名、作者与年代均依来源页著录。
+description_en: Under craft comes the colour photograph work Photograph of Storage Boxes, Used in National Archives Stack
+  Area - DPLA - b2200ed66f97530c2610fe2621cadad4.jpg (General Services Administration. National Archives and Records Service.
+  Office of Educational Progra, 2021-03-13 21:18:24) from North America, on the 技艺 theme. Watch how the eye is led, how light
+  and dark are spread, and how the surface of the material reads.
+why_here_zh: Photograph of Storage Boxes, Used in National Archives Stack Area - DPLA - b2200ed66f97530c2610fe2621cadad4.jpg（General
+  Services Administration. National Archives and Records Service. Office of Educational Progra，2021-03-13 21:18:24）被收进北美序列，看重的是它的彩色照片质地与技艺题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: 'Two things secure Photograph of Storage Boxes, Used in National Archives Stack Area - DPLA - b2200ed66f97530c2610fe2621cadad4.jpg
+  (General Services Administration. National Archives and Records Service. Office of Educational Progra, 2021-03-13 21:18:24)
+  its place in the North America sequence: its colour photograph medium and its comparability on the 技艺 theme; set with works
+  from elsewhere, photography traditions can be seen in flux.'
 story_routes:
 - garden-still-life-seasons
 technique_tags:
@@ -101,7 +102,9 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 北美 sequence, dated 2021-03-13 21:18:24, for comparison with related works across periods.
+purpose_en: Photograph of Storage Boxes, Used in National Archives Stack Area - DPLA - b2200ed66f97530c2610fe2621cadad4.jpg
+  (General Services Administration. National Archives and Records Service. Office of Educational Progra, 2021-03-13 21:18:24)
+  fills a colour photograph place in the North America sequence, allowing comparison of composition and materials.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -112,10 +115,13 @@ image_bytes: 191124
 image_original_sha256: 3a89e93e722a6615ae44a8b556d220ffdd87f3f9cc9254b1c37d3072c666c9ce
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件彩色照片样本，年代著录为2021-03-13 21:18:24，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Photograph of Storage Boxes, Used in National Archives Stack Area - DPLA - b2200ed66f97530c2610fe2621cadad4.jpg（General
+  Services Administration. National Archives and Records Service. Office of Educational Progra，2021-03-13 21:18:24）放进北美摄影的技艺线索，与同序列的彩色照片作品互相参看。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![国家档案馆的密集架](https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Photograph_of_Storage_Boxes%2C_Used_in_National_Archives_Stack_Area_-_DPLA_-_b2200ed66f97530c2610fe2621cadad4.jpg/1920px-Photograph_of_Storage_Boxes%2C_Used_in_National_Archives_Stack_Area_-_DPLA_-_b2200ed66f97530c2610fe2621cadad4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)

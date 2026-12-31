@@ -7,7 +7,7 @@ review_status: clean
 title: Luigi nono, contadinella (studio per il funerale di un bambino), 1895-97.jpg
 title_zh: Luigi Nono 农女工作室肖像
 year: 1895
-date_label: between 1895 and 1897 date QS:P571,+1895-00-00T00:00:00Z/8,P
+date_label: 1895–1897
 era: 19世纪
 kind: 历史影像
 theme: 历史
@@ -69,15 +69,14 @@ note: '一张意大利摄影师路易吉·诺诺（Luigi Nono）的工作室研�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: e5c9e2221023b4d9fb93b2a0d9eca42f4fb0567cf7c6aa0c395c6bee9d808105
-description_zh: 本页是一件收录于欧洲图像序列的摄影文献《Luigi Nono 农女工作室肖像》，作者或署名为Luigi Nono，年代著录为between 1895 and 1897 date QS:P571,+1895。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A studio study portrait of the Italian photographer Luigi Nono, taken between 1895 and 1897: Document entitled
-  "Young Peasant Girl (Study for the Infant Funeral Mural)", from Wikimedia Commons, public domain. The picture shows a young
-  peasant girl sitting upright in the mirror - this photo is not a finished portrait, but a study for the mural "Baby Funeral":
-  the painter first asked the model to pose, light and expression in the studio, and then completed the painting accordingly;
-  studying portraits was part of the tradition of the 19th century academy, and photography began to participate in t'
-why_here_zh: 《Luigi Nono 农女工作室肖像》（Luigi Nono，between 1895 and 1897 date QS:P571,+1895-00-00T00:00:00Z/8,P）为欧洲序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Luigi nono, contadinella (studio per il funerale di un bambino), 1895- (Luigi Nono, between 1895 and 1897 date
-  QS:P571,+1895-00-00T00:00:00Z/8,P) adds a 摄影 sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+description_zh: Luigi nono, contadinella (studio per il funerale di un bambino), 1895-97.jpg（Luigi Nono，1895）是欧洲的一件摄影作品，题材属面孔，归在历史主题之下。看的时候可留意它怎样安排画面主体、如何处理摄影的表面与层次；题名、作者与年代均依来源页著录。
+description_en: Luigi nono, contadinella (studio per il funerale di un bambino), 1895-97.jpg (Luigi Nono, 1895) is a work
+  from Europe in photography on the faces theme. Composition, light and the handling of the material all reward a close look;
+  catalogue details follow the source page.
+why_here_zh: Luigi nono, contadinella (studio per il funerale di un bambino), 1895-97.jpg（Luigi Nono，1895）进入欧洲序列，补的是摄影与面孔题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: In the Europe sequence, Luigi nono, contadinella (studio per il funerale di un bambino), 1895-97.jpg (Luigi Nono,
+  1895) is used as a photography sample of the faces theme; entries from the same region and from elsewhere can be set against
+  it, making shifts in photography tradition visible.
 story_routes:
 - children-mothers-family
 technique_tags:
@@ -99,8 +98,8 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 摄影 sample to the 欧洲 sequence, dated between 1895 and 1897 date QS:P571,+1895-00-00T00:00:00Z/8,P, for comparison
-  with related works across periods.
+purpose_en: Brings Luigi nono, contadinella (studio per il funerale di un bambino), 1895-97.jpg (Luigi Nono, 1895) into the
+  Europe sequence as a photography reference point for the faces theme.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 19century
@@ -111,10 +110,13 @@ image_bytes: 292217
 image_original_sha256: f65943c9e281a7df2b04c0f944e230b64d54464f7f57580a04e87f1f991c3ed5
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件摄影样本，年代著录为between 1895 and 1897 date QS:P571,+1895-00-00T00:00:00Z/8,P，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为欧洲序列添一件摄影：Luigi nono, contadinella (studio per il funerale di un bambino), 1895-97.jpg，Luigi Nono，1895——可与跨年代条目对照阅读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+date_label_en: 1895–1897
 ---
 
 

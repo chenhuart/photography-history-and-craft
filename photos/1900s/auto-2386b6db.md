@@ -82,17 +82,14 @@ note: '一张约 1900 年的纪实照片：美国作家夏洛特·帕金斯·吉
   看这张照片先读她的目光与衣着——朴素、直接，没有繁复的装饰；再想她的职业：一位靠写作养活自己、又公开谈论女性处境的女作家，在 1900 年的美国意味着什么。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Charlotte Perkins Gilman c. 1900》，作者或署名为Charles Fletcher Lummis / Adam Cuerden，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photograph circa 1900: a portrait of the American writer Charlotte Perkins Gilman. Record from
-  the Photography and Printing Division of the Library of Congress, number cph.3c06490, open through Wikimedia Commons, public
-  domain; related images can also be found in the collection of Charles Fletcher Lummis and digitized by Adam Cuerden.
-
-  Gilman (1860–1935) was one of the most important public intellectuals in turn-of-the-century America: feminist theorist,
-  novelist, and author of The Yellow Wallpaper. The period around 1900 was an active period for her writing - she was widowed,
-  sep'
-why_here_zh: 《Charlotte Perkins Gilman c. 1900》（Charles Fletcher Lummis / Ad，1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Charlotte Perkins Gilman c. 1900 (Charles Fletcher Lummis / Adam Cuer, 1900) adds a 纪实照片 sample to the 跨地域 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Charlotte Perkins Gilman c. 1900（Charles Fletcher Lummis / Adam Cuerden，1900）是一件跨地域纪实照片作品，题材为面孔。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: 'Charlotte Perkins Gilman c. 1900 (Charles Fletcher Lummis / Adam Cuerden, 1900) is executed in documentary
+  photograph and belongs to the faces theme of transregional. There is much to compare: the placing of the subject, the handling
+  of empty space and the texture of the material.'
+why_here_zh: 把Charlotte Perkins Gilman c. 1900（Charles Fletcher Lummis / Adam Cuerden，1900）放进跨地域序列，既补纪实照片样本，也给面孔题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: In the transregional sequence, Charlotte Perkins Gilman c. 1900 (Charles Fletcher Lummis / Adam Cuerden, 1900)
+  serves as an example of documentary photograph and faces imagery; set against works from the same region and elsewhere,
+  it shows how photography conventions carried on and changed over time.
 story_routes:
 - children-mothers-family
 technique_tags:
@@ -114,14 +111,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Charlotte Perkins Gilman c. 1900 (Charles Fletcher Lummis / Adam Cuerden, 1900) is added to the transregional
+  sequence for its documentary photograph treatment of the faces theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 跨地域序列的一件纪实照片样本：Charlotte Perkins Gilman c. 1900，1900，可与同地区及跨时段的面孔题材作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Charlotte Perkins Gilman c. 1900](https://photo20c.chenhua.net/photos/1900s/auto-2386b6db-cd50d270.jpg)

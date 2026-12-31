@@ -80,17 +80,14 @@ note: '一张 1965 年 6 月 7 日的航天影像：双子星 4 号宇航员被�
   看这张影像先看吊索与项圈：座舱被吊起的位置、漂浮项圈的形态——一次溅落回收的收官动作，就拍在这一吊；项圈仍连接在飞船上，说明回收作业正在完成，黑白影像是任务的收官记录，四天飞行在甲板上结束，回收舰是 Wasp 号，一艘航母就是回收的海上基地。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《RECOVERY - GEMINI-TITAN (GT)-4 - ATLANTIC (s65-19532)》，作者或署名为NASA，年代著录为1965-06-07。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A space image from June 7, 1965: Gemini 4 astronauts are hoisted onto the deck of the USS Wasp - the flotation
-  collar is still attached to the spacecraft during recovery, in the Atlantic Ocean recovery area, black and white image.
-  Image number S65-19532, recorded attribution NASA Johnson Space Center, public domain via Wikimedia Commons.
-
-  Gemini 4 splashed down in the Atlantic Ocean on June 7, 1965. The recovery fleet hoisted the spacecraft onto the deck of
-  the aircraft carrier USS Wasp; the flotation collar was filled with water to make the cockpit float on the water, and the
-  recovery operatio'
-why_here_zh: 《RECOVERY - GEMINI-TITAN (GT)-4 - ATLANTIC (s65-195》（NASA，1965-06-07）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: RECOVERY - GEMINI-TITAN (GT)-4 - ATLANTIC (s65-19532) (NASA, 1965-06-07) adds a 航天影像 sample to the 太空 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: RECOVERY - GEMINI-TITAN (GT)-4 - ATLANTIC (s65-19532)由NASA作于1965-06-07，太空，航天影像，远方题材。它被放进天地主题与太空序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: Under the cosmos comes the spaceflight image work RECOVERY - GEMINI-TITAN (GT)-4 - ATLANTIC (s65-19532) (NASA,
+  1965-06-07) from space, on the distance theme. Watch how the eye is led, how light and dark are spread, and how the surface
+  of the material reads.
+why_here_zh: RECOVERY - GEMINI-TITAN (GT)-4 - ATLANTIC (s65-19532)（NASA，1965-06-07）在太空序列中的位置由两点决定：航天影像的媒材身份，以及远方题材上的可比性；与跨地区作品并置，可见摄影传统的流变。
+why_here_en: In the space sequence, RECOVERY - GEMINI-TITAN (GT)-4 - ATLANTIC (s65-19532) (NASA, 1965-06-07) is used as a
+  spaceflight image sample of the distance theme; entries from the same region and from elsewhere can be set against it, making
+  shifts in photography tradition visible.
 story_routes:
 - faces
 technique_tags:
@@ -112,14 +109,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1965-06-07, for comparison with related works across periods.
+purpose_en: RECOVERY - GEMINI-TITAN (GT)-4 - ATLANTIC (s65-19532) (NASA, 1965-06-07) fills a spaceflight image place in the
+  space sequence, allowing comparison of composition and materials.
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1965-06-07，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把RECOVERY - GEMINI-TITAN (GT)-4 - ATLANTIC (s65-19532)（NASA，1965-06-07）放进太空摄影的远方线索，与同序列的航天影像作品互相参看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![RECOVERY - GEMINI-TITAN (GT)-4 - ATLANTIC (s65-19532)](https://photo20c.chenhua.net/photos/1960s/auto-d4dd6868-04fc2a38.jpg)

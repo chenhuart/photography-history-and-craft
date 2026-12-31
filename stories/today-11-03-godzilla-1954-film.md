@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Godzilla_(1954)_cast.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Inoshiro_Honda_and_Godzilla.jpg
 chapters:
 - title: 缘起
   text: 在最初的上映期间，《哥斯拉》获得日本观影人数达到961万人，约1.83亿日圆的票房成绩。这部电影最初在日本评价褒贬不一，但后来重新获得广泛的正面评价，如今已被誉为日本怪兽电影、特摄电影、灾难电影的杰作，随着《哥斯拉》的成功，续集《哥斯拉的逆袭》则于1955年4月24日上映，此后东宝开始制作系列电影，被吉尼斯世界纪录认证为最长的连续电影系列。
@@ -40,9 +42,10 @@ chapters:
     caption: 哥吉拉 (1954年) · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 80
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 《哥斯拉》（日语：ゴジラ）是1954年11月3日首映的日本电影，由本多猪四郎执导，圆谷英二负责特效，东宝株式会社发行，是哥斯拉系列电影的第一部电影。主演阵容则包括宝田明、河内桃子、平田昭彦、志村乔，中岛春雄及手冢胜巳则饰演哥斯拉。在电影中，日本政府当局应对突然出现的巨型怪兽，其袭击东京的灾害从而引发了对战后日本核浩劫的恐惧。当时的并映作品为古装喜剧电影《复仇怪剑法》（日文原题：仇讨珍剣法），中国台湾地区则于1955年12月7日首映，上映当时译名为《原子恐龙》。1956年，将本片经过大量重新剪辑，名为《哥斯拉，怪兽之王！》的“美国化”版本则在美国上映。 《哥斯拉》电影的诞生，原本是在日本和印尼合拍电影失败后转而开始制作的。在电影制作人决定采用以恐龙启发的生物之前，圆谷英二最初则提议制作一只巨型章鱼为电影中的主角。而哥斯拉开创了一种称为生物套装的特殊效果服装 ，穿着套装的特摄表演者则将与微型布景互动。电影的主体摄影最后则为51天，特效部分拍摄了71天。

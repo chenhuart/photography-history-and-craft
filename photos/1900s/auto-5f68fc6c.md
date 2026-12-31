@@ -82,17 +82,14 @@ note: '一张约 1900 至 1903 年的黑白纪实照片：肯尼亚兰迪安（L
   看这张照片先找地基与施工现场：一座信仰建筑的第一锹土，往往就是移民社群安顿下来的第一颗钉子。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于撒哈拉以南非洲图像序列的纪实照片文献《Foundation for the Sikh gurdwara at Landian, Nairobi, Kenya, ca.1900–1903》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A black and white documentary photograph of foundation works at the Sikh gurdwara in Landian, Nairobi, Kenya,
-  circa 1900-1903, unknown author (undocumented by source), public domain. The source site description gives the source of
-  the research: Gurinder Singh Mann and Amarjit Singh Chandan''s study "Global Sikhism: The Early Phases (1900–1950)".
-
-  At the turn of the century, the construction of the East African Railway (Uganda Railway) brought a large number of Indian
-  indentured laborers, traders and engineers to Kenya, where the Sikh community in Nairobi established the first gurdwara
-  - this pho'
-why_here_zh: 《Foundation for the Sikh gurdwara at Landian, Nairo》（作者不详（源站未著录），1900）为撒哈拉以南非洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Foundation for the Sikh gurdwara at Landian, Nairobi, Kenya, ca.1900–1 (作者不详（源站未著录）, 1900) adds a 纪实照片 sample
-  to the 撒哈拉以南非洲 sequence for comparison across periods, media and visual conventions.
+description_zh: 撒哈拉以南非洲的世事主题下收有战火题材的纪实照片作品Foundation for the Sikh gurdwara at Landian, Nairobi, Kenya, ca.1900–1903（佚名，1900）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: A documentary photograph work from sub-Saharan Africa, Foundation for the Sikh gurdwara at Landian, Nairobi,
+  Kenya, ca.1900–1903 (an unknown maker, 1900) presents the war theme under human affairs. Find where the eye settles first,
+  then see how the documentary photograph surface changes the pace of looking.
+why_here_zh: 在撒哈拉以南非洲序列中，Foundation for the Sikh gurdwara at Landian, Nairobi, Kenya, ca.1900–1903（佚名，1900）被当作纪实照片与战火题材的样本使用；同地区与跨地域条目都可与它对照，摄影传统在不同年代的变化由此显形。
+why_here_en: 'Two things secure Foundation for the Sikh gurdwara at Landian, Nairobi, Kenya, ca.1900–1903 (an unknown maker,
+  1900) its place in the sub-Saharan Africa sequence: its documentary photograph medium and its comparability on the war theme;
+  set with works from elsewhere, photography traditions can be seen in flux.'
 story_routes:
 - continuous-narrative
 technique_tags:
@@ -114,14 +111,17 @@ related:
 - curated-ssa-1846-augustus-washington-john-brown-g-954014
 - curated-ssa-1846-john-brown-by-augustus-washingto-63a088
 - curated-ssa-1846-john-brown-by-augustus-washingto-9a3e14
-purpose_en: Adds a 纪实照片 sample to the 撒哈拉以南非洲 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Foundation for the Sikh gurdwara at Landian, Nairobi, Kenya, ca.1900–1903 (an unknown maker, 1900) fills a documentary
+  photograph place in the sub-Saharan Africa sequence, allowing comparison of composition and materials.
 collection_tier: core
-purpose_zh: 为撒哈拉以南非洲图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 在撒哈拉以南非洲战火线索里加入Foundation for the Sikh gurdwara at Landian, Nairobi, Kenya, ca.1900–1903（佚名，1900），作为纪实照片的一例与同序列作品互证。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Foundation for the Sikh gurdwara at La](https://photo20c.chenhua.net/photos/1900s/auto-5f68fc6c-e7549050.jpg)

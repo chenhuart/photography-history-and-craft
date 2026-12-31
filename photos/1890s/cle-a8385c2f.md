@@ -76,18 +76,14 @@ note: '一张约 1890 至 1910 年的照片：「India. Calcutta. Harrison Road 
   看这张照片先注意修行者群体的位置：他们在街道画面里是主角还是点缀——这个比例，就是那个年代观看印度的方式；照片把加尔各答的街与街头的人，一起装进了出版品。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《India. Calcutta. Harrison Road I with Group of Jogees, after photo by》，作者或署名为Photoglob
-  Co，年代著录为c. 1890–1910。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo from about 1890 to 1910: "India. Calcutta. Harrison Road with Group of Jogees" - Harrison Road, Calcutta,
-  India, a group of mendicants (Jogees). Recorded by Photoglob, Zurich, Cleveland Museum of Art, accession 2019.186, open
-  under CC0 1.0. The source station is recorded in a simplified form, and the pictures are described in accordance with the
-  title and the conventions of this batch of images.
-
-  Harrison Road was one of the commercial streets of Calcutta at the end of the century; Photoglob''s lithography color paintings
-  use "city + crowd" as the classic formula - the street explains th'
-why_here_zh: 《India. Calcutta. Harrison Road I with Group of Jog》（Photoglob Co，c. 1890–1910）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: India. Calcutta. Harrison Road I with Group of Jogees, after photo by (Photoglob Co, c. 1890–1910) adds a 纪实照片
-  sample to the 南亚 sequence for comparison across periods, media and visual conventions.
+description_zh: 南亚的面孔题材作品India. Calcutta. Harrison Road I with Group of Jogees, after photo by（Photoglob Co，c. 1890–1910）以纪实照片完成。读这张图时不妨留意主体的安排、背景的衬托，以及纪实照片特有的质感与痕迹。
+description_en: A documentary photograph work from South Asia, India. Calcutta. Harrison Road I with Group of Jogees, after
+  photo by (Photoglob Co, c. 1890–1910) presents the faces theme under the human world. Find where the eye settles first,
+  then see how the documentary photograph surface changes the pace of looking.
+why_here_zh: India. Calcutta. Harrison Road I with Group of Jogees, after photo by（Photoglob Co，c. 1890–1910）进入南亚序列，补的是纪实照片与面孔题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: 'Two things secure India. Calcutta. Harrison Road I with Group of Jogees, after photo by (Photoglob Co, c. 1890–1910)
+  its place in the South Asia sequence: its documentary photograph medium and its comparability on the faces theme; set with
+  works from elsewhere, photography traditions can be seen in flux.'
 story_routes:
 - war-disaster-witness
 technique_tags:
@@ -109,14 +105,17 @@ related:
 - aic-darjeeling-india-1860
 - cma-bullock-cart-delhi-1863
 - cma-shimla-and-the-taj-mahal-1860
-purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated c. 1890–1910, for comparison with related works across periods.
+purpose_en: Adds a documentary photograph work to the South Asia sequence — India. Calcutta. Harrison Road I with Group of
+  Jogees, after photo by (Photoglob Co, c. 1890–1910) — for comparison with related entries.
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为c. 1890–1910，便于与同地区及跨时段条目对照阅读。
+purpose_zh: India. Calcutta. Harrison Road I with Group of Jogees, after photo by（Photoglob Co，c. 1890–1910）是南亚序列新收的纪实照片样本，可与人间主题下的其他作品互看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![India. Calcutta. Harrison Road I with Group of Jogees, after photo by](https://photo19c.chenhua.net/photos/1890s/cle-a8385c2f-394f845a.jpg)

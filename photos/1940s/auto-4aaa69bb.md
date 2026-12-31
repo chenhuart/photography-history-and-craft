@@ -81,18 +81,14 @@ note: '一张 1940 年代的纪实照片：一位电台播音员坐在控制台�
   看这张照片先看控制台：转盘上的唱片、麦克风的位置——一个播音员的工位，就是 1940 年代电台的最小全景——声音的工业从这里起步——播音室是电台的最小现场——声音的工业，从这里开始。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Broadcasting records over the radio, 1940s》，作者或署名为Archives of the Finnish Broadcasting
-  Com，年代著录为1940。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo from the 1940s of a radio announcer sitting at a console with records on the turntable
-  playing. The record comes from the Finnish Broadcasting Corporation (Yle) archives. The source site notes that the photo
-  is estimated to be within ten years. The image is in the public domain via Wikimedia Commons.
-
-  In the golden age of radio in the 1940s, record broadcasts, live programs and wartime news broadcasts constituted the daily
-  life of radio stations, and the images of broadcasts and consoles are physical evidence of the history of the media - the
-  announcer sat between the microp'
-why_here_zh: 《Broadcasting records over the radio, 1940s》（Archives of the Finnish Broa，1940）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Broadcasting records over the radio, 1940s (Archives of the Finnish Broadcastin, 1940) adds a 纪实照片 sample to
-  the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: Broadcasting records over the radio, 1940s（Archives of the Finnish Broadcasting Company Yle，1940）——跨地域的纪实照片，街巷题材，列在人间主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: 'Broadcasting records over the radio, 1940s (Archives of the Finnish Broadcasting Company Yle, 1940) sits
+  under the human world: transregional, documentary photograph, streets theme. It can be set against works on the streets
+  theme from other periods to see how a different documentary photograph treats the same subject.'
+why_here_zh: 在跨地域的街巷题材条目之间，Broadcasting records over the radio, 1940s（Archives of the Finnish Broadcasting Company Yle，1940）以纪实照片的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: 'Adding Broadcasting records over the radio, 1940s (Archives of the Finnish Broadcasting Company Yle, 1940) to
+  the transregional sequence has to do with documentary photograph and streets: it gives this thread one more comparable work
+  and gives transregional comparison a foothold.'
 story_routes:
 - light
 technique_tags:
@@ -114,14 +110,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1940, for comparison with related works across periods.
+purpose_en: In the transregional sequence, Broadcasting records over the radio, 1940s (Archives of the Finnish Broadcasting
+  Company Yle, 1940) serves as a documentary photograph example of streets imagery.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1940，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进跨地域序列的纪实照片：Broadcasting records over the radio, 1940s（Archives of the Finnish Broadcasting Company Yle，1940），与同一脉络的其他条目互相参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Broadcasting records over the radio, 1](https://photo20c.chenhua.net/photos/1940s/auto-4aaa69bb-53e18756.jpg)

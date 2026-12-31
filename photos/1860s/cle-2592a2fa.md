@@ -74,17 +74,14 @@ note: '一张 1864 年的照片：《约塞米蒂：教堂岩与倒影》（Cath
   补充：画面为约塞米蒂教堂岩与倒影，岩壁与水面构成主体；观看时先找岩壁的形态，再看倒影的完整性。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Cathedral Rocks and Reflections, Yosemite》，作者或署名为Charles Leander Weed，年代著录为1864。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1864 photograph: "Cathedral Rocks and Reflections, Yosemite." Attribution to American photographer Charles
-  Leander Weed (1824–1903), Cleveland Museum of Art (No. 1995.78), open CC0. There is no description attached to the source
-  site, and the picture is based on the title.
-
-  The 1860s is the starting point of the history of Yosemite photography: Weed was one of the first photographers to enter
-  Yosemite (1864), a contemporary of Kilbride and Watkins; Cathedral Rocks is a group of granite boulders at the bottom of
-  Yosemite Valley, and the reflection image uses the water to replicate the rock ma'
-why_here_zh: 《Cathedral Rocks and Reflections, Yosemite》（Charles Leander Weed，1864）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Cathedral Rocks and Reflections, Yosemite (Charles Leander Weed, 1864) adds a 纪实照片 sample to the 北美 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Cathedral Rocks and Reflections, Yosemite由Charles Leander Weed作于1864，北美，纪实照片，街巷题材。它被放进人间主题与北美序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: Cathedral Rocks and Reflections, Yosemite (Charles Leander Weed, 1864) is a documentary photograph work from
+  North America, belonging to the streets theme under the human world. Look first at how the subject is arranged and how the
+  surface of the documentary photograph is handled; title, maker and date follow the source record.
+why_here_zh: 在北美序列里，Cathedral Rocks and Reflections, Yosemite（Charles Leander Weed，1864）是纪实照片与街巷题材的一件样本；与同地区及跨地域的作品对读，可看出北美摄影在年代与媒介上的延续。
+why_here_en: 'Cathedral Rocks and Reflections, Yosemite (Charles Leander Weed, 1864) joins the North America sequence because
+  it pairs documentary photograph with the streets theme: it can be read against entries from other periods and other regions
+  alike.'
 story_routes:
 - africa-latinamerica-oceania
 technique_tags:
@@ -106,14 +103,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1864, for comparison with related works across periods.
+purpose_en: Cathedral Rocks and Reflections, Yosemite (Charles Leander Weed, 1864) joins the North America sequence as a documentary
+  photograph point of reference on the streets theme.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1864，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Charles Leander Weed的Cathedral Rocks and Reflections, Yosemite（1864）为北美序列补上一件纪实照片，可与同代及后世的同类作品对看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Cathedral Rocks and Reflections, Yosemite](https://photo19c.chenhua.net/photos/1860s/cle-2592a2fa-1663ded2.jpg)

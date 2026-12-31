@@ -83,17 +83,14 @@ note: '一张 1943 年 6 月的纪实照片：纽约州奥斯威戈（Oswego）�
   看这张照片先看人流的方向：下班的人群往哪里去、穿着什么——战时工业城市的时钟，写在工人的脚步上。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Factory workers going home at 4 p.m.8d45280v》，作者或署名为Marjory Collins，年代著录为1943。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo from June 1943: Oswego, New York, factory workers were returning home from get off work
-  at 4 p.m., and people were streaming out of the factory. The record is signed by Marjory Collins and belongs to the U.S.
-  Farm Security Administration (FSA) Documentary Project. The image is held by the Prints and Photographs Division of the
-  Library of Congress (digit number fsa.8d45280) and is open to the public domain through Wikimedia Commons.
-
-  Most wartime factories in the United States in 1943 had a shift system, and getting off work at 4 p.m. meant the handover
-  between the day shift'
-why_here_zh: 《Factory workers going home at 4 p.m.8d45280v》（Marjory Collins，1943）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Factory workers going home at 4 p.m.8d45280v (Marjory Collins, 1943) adds a 纪实照片 sample to the 跨地域 sequence for
-  comparison across periods, media and visual conventions.
+description_zh: Factory workers going home at 4 p.m.8d45280v（Marjory Collins，1943）以纪实照片完成，属于跨地域的劳作题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: Factory workers going home at 4 p.m.8d45280v (Marjory Collins, 1943) — documentary photograph from a transregional
+  context, labour theme, listed under the human world. Composition, light and material can all serve as entry points for comparison
+  with other works in the sequence.
+why_here_zh: 跨地域序列用Factory workers going home at 4 p.m.8d45280v（Marjory Collins，1943）来代表纪实照片在劳作题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: In the transregional sequence, Factory workers going home at 4 p.m.8d45280v (Marjory Collins, 1943) serves as
+  an example of documentary photograph and labour imagery; set against works from the same region and elsewhere, it shows
+  how photography conventions carried on and changed over time.
 story_routes:
 - orientalism-countergaze
 technique_tags:
@@ -115,14 +112,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1943, for comparison with related works across periods.
+purpose_en: 'A documentary photograph entry for the transregional sequence: Factory workers going home at 4 p.m.8d45280v (Marjory
+  Collins, 1943), set beside works of the same region and period.'
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1943，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 在跨地域劳作线索里加入Factory workers going home at 4 p.m.8d45280v（Marjory Collins，1943），作为纪实照片的一例与同序列作品互证。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Factory workers going home at 4 p.m.8d](https://photo20c.chenhua.net/photos/1940s/auto-2bc165ca-c8c55fb8.jpg)

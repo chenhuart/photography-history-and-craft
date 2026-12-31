@@ -73,17 +73,17 @@ note: '一张 2014 年 4 月 3 日拍摄的修图前后对照照片，Joe Mabel 
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 3c2f7475c959706885764c2a63d52c0cae1eeb192b60444b296779fd3de4ad34
-description_zh: 本页是一件收录于北美图像序列的彩色照片文献《修图前后对照》，作者或署名为Joe Mabel，年代著录为2014-04-03。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A before-and-after photo taken on April 3, 2014, photographed by Joe Mabel, licensed under CC BY-SA 3.0;
-  the title of the source site is "Before and after large-scale retouching of DEC PDP-10 host photos."
-
-  The original note reads "the first step on the list": before and after retouching of the same photo - a large-scale retouch
-  of a PDP-10 computer photo in a museum collection. The first step in the list is always to see the differences. The PDP-10
-  is DEC''s classic minicomputer from the 1960s and has a place in computer history; the retouching of this archival photo
-  is part of routine maintena'
-why_here_zh: 《修图前后对照》（Joe Mabel，2014-04-03）为北美序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Before-and-after image of extensive photo retouche on picture of a DEC (Joe Mabel, 2014-04-03) adds a 彩色照片 sample
-  to the 北美 sequence for comparison across periods, media and visual conventions.
+description_zh: 作为北美的一件彩色照片，Before-and-after image of extensive photo retouche on picture of a DEC PDP-10 (DECsystem 10) mainframe
+  computer system.jpg（Joe Mabel，2014-04-03）把技艺题材放在技艺主题里呈现。看画面时可先找到视线落点，再看彩色照片的材质怎样改变观看的节奏。
+description_en: Before-and-after image of extensive photo retouche on picture of a DEC PDP-10 (DECsystem 10) mainframe computer
+  system.jpg, made by Joe Mabel in 2014-04-03, is from North America, in colour photograph, on the 技艺 theme. It sits within
+  craft and the North America sequence, to be read beside works of the same region and of other periods; details follow the
+  source page.
+why_here_zh: 选入Before-and-after image of extensive photo retouche on picture of a DEC PDP-10 (DECsystem 10) mainframe computer
+  system.jpg，是为了给北美序列的技艺题材补一件彩色照片（Joe Mabel，2014-04-03）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: Before-and-after image of extensive photo retouche on picture of a DEC PDP-10 (DECsystem 10) mainframe computer
+  system.jpg (Joe Mabel, 2014-04-03) is in the North America sequence because it turns the 技艺 theme into a colour photograph
+  image; read with other entries, differences of period and medium come to the fore.
 story_routes:
 - orientalism-countergaze
 technique_tags:
@@ -105,7 +105,9 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 北美 sequence, dated 2014-04-03, for comparison with related works across periods.
+purpose_en: Brings Before-and-after image of extensive photo retouche on picture of a DEC PDP-10 (DECsystem 10) mainframe
+  computer system.jpg (Joe Mabel, 2014-04-03) into the North America sequence as a colour photograph reference point for the
+  技艺 theme.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -116,10 +118,13 @@ image_bytes: 295583
 image_original_sha256: 01f91ad28b5b61d57cce920c0f377d537aa4b5bd12dd7e4a550b8d7ed23e027a
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件彩色照片样本，年代著录为2014-04-03，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看北美彩色照片在这一时期的样子，可以把Before-and-after image of extensive photo retouche on picture of a DEC PDP-10 (DECsystem 10)
+  mainframe computer system.jpg（Joe Mabel，2014-04-03）与同序列作品对照着读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![修图前后对照](https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Before-and-after_image_of_extensive_photo_retouche_on_picture_of_a_DEC_PDP-10_%28DECsystem_10%29_mainframe_computer_system.jpg/1920px-Before-and-after_image_of_extensive_photo_retouche_on_picture_of_a_DEC_PDP-10_%28DECsystem_10%29_mainframe_computer_system.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)

@@ -69,17 +69,14 @@ note: '一张 2015 年 3 月 5 日拍摄的镜头器材照片：Canon EF 70-200m
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 2901efa3254d250034cbfc5f39c7f4805ed7b1768ba550a65d087e874669ea40
-description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《Canon EF 70-200mm f/2.8L》，作者或署名为CEphoto, Uwe Aranas，年代著录为2015-03-05。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo of lens equipment taken on March 5, 2015: Canon EF 70-200mm f/2.8L IS II USM telephoto zoom lens,
-  photographed by CEphoto, Uwe Aranas, licensed under CC BY-SA 3.0; the title of the source site fully describes the model
-  number.
-
-  The original note reads "Representative of the Big Three Elements": This lens is a Canon L-class red circle telephoto zoom,
-  and the zoom covers the commonly used range of mid-telephoto. One zoom lens covers multiple focal lengths: 70-200mm f/2.8
-  is a universal focal length for sports and activities, and the 11-22mm ultra-wide-angle zoom is an alternative for land'
-why_here_zh: 《Canon EF 70-200mm f/2.8L》（CEphoto, Uwe Aranas，2015-03-05）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Canon Zoom-Lens EF 70-200 F2.8L IS II USM-01a.jpg (CEphoto, Uwe Aranas, 2015-03-05) adds a 彩色照片 sample to the
-  跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: Canon Zoom-Lens EF 70-200 F2.8L IS II USM-01a.jpg由CEphoto, Uwe Aranas作于2015-03-05，跨地域，彩色照片，技艺题材。它被放进技艺主题与跨地域序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: The transregional work Canon Zoom-Lens EF 70-200 F2.8L IS II USM-01a.jpg (CEphoto, Uwe Aranas, 2015-03-05)
+  is made in colour photograph. Note the arrangement of the subject, the setting behind it, and the grain and marks particular
+  to the colour photograph.
+why_here_zh: CEphoto, Uwe Aranas的Canon Zoom-Lens EF 70-200 F2.8L IS II USM-01a.jpg（2015-03-05）出现在跨地域序列，凭的是彩色照片的质地与技艺的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。
+why_here_en: The transregional sequence keeps Canon Zoom-Lens EF 70-200 F2.8L IS II USM-01a.jpg (CEphoto, Uwe Aranas, 2015-03-05)
+  for its colour photograph handling of the 技艺 theme; set beside neighbouring periods in the same sequence, both change and
+  continuity come into view.
 story_routes:
 - workshop-workshop-collector
 technique_tags:
@@ -101,7 +98,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2015-03-05, for comparison with related works across periods.
+purpose_en: Canon Zoom-Lens EF 70-200 F2.8L IS II USM-01a.jpg (CEphoto, Uwe Aranas, 2015-03-05) enters the transregional sequence
+  as a colour photograph specimen for comparison across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -112,10 +110,12 @@ image_bytes: 178363
 image_original_sha256: a054fc67262cd02128aad07db4e4485ff14d6339ff95f5efcfa76118af1ad40e
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2015-03-05，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Canon Zoom-Lens EF 70-200 F2.8L IS II USM-01a.jpg（CEphoto, Uwe Aranas，2015-03-05）在跨地域序列中占一个彩色照片的位置，便于比较同题材作品的构图与材料。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

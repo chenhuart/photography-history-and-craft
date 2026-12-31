@@ -79,17 +79,14 @@ note: '一幅约 1890 至 1900 年的 Photochrom（石印彩色）印刷品：�
   看这幅印刷品先找山脊的雪线与云带：Photochrom 惯用蓝灰渐层画远山，用暖色画近坡；再看谷底有没有村落与道路——那会说明这不是纯粹的山，而是被人住过的山。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的彩色印刷文献《The Alps, Berne, Switzerland-LCCN20017》，作者或署名为Photochrom Print Collection，年代著录为1890。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A Photochrom print circa 1890-1900: Alpine scene in the Swiss canton of Bern. Record from Photochrom Print
-  Collection, no. 6663, Library of Congress; cataloged 1905 by the Detroit Publishing Company, now in the public domain via
-  Wikimedia Commons.
-
-  The Bernese Oberland was the engine of Swiss tourism in the 19th century: Jungfraujoch, Lake Thun and Interlaken have been
-  must-see destinations for the "Grand Tour" since the 1830s. The railway and mountain guide industry turned the snow-capped
-  mountains into accessible scenery. After the advent of the Photochrom process, these mountain scenes were'
-why_here_zh: 《The Alps, Berne, Switzerland-LCCN20017》（Photochrom Print Collection，1890）为欧洲序列提供一件彩色印刷样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The Alps, Berne, Switzerland-LCCN20017 (Photochrom Print Collection, 1890) adds a 彩色印刷 sample to the 欧洲 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: The Alps, Berne, Switzerland-LCCN20017（Photochrom Print Collection，1890）为欧洲的彩色印刷作品，题材属街巷，与同序列的人间主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: 'The Alps, Berne, Switzerland-LCCN20017 (Photochrom Print Collection, 1890) sits under the human world: Europe,
+  colour print, streets theme. It can be set against works on the streets theme from other periods to see how a different
+  colour print treats the same subject.'
+why_here_zh: 给欧洲序列添上The Alps, Berne, Switzerland-LCCN20017（Photochrom Print Collection，1890），理由与彩色印刷和街巷有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: In the Europe sequence, The Alps, Berne, Switzerland-LCCN20017 (Photochrom Print Collection, 1890) serves as
+  an example of colour print and streets imagery; set against works from the same region and elsewhere, it shows how photography
+  conventions carried on and changed over time.
 story_routes:
 - baroque-global
 technique_tags:
@@ -111,14 +108,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 彩色印刷 sample to the 欧洲 sequence, dated 1890, for comparison with related works across periods.
+purpose_en: The Alps, Berne, Switzerland-LCCN20017 (Photochrom Print Collection, 1890) joins the Europe sequence as a colour
+  print point of reference on the streets theme.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件彩色印刷样本，年代著录为1890，便于与同地区及跨时段条目对照阅读。
+purpose_zh: The Alps, Berne, Switzerland-LCCN20017——欧洲序列中的彩色印刷条目（1890），供与同地区及跨区域的街巷题材作品对读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![The Alps, Berne, Switzerland-LCCN20017](https://photo19c.chenhua.net/photos/1890s/auto-13bd4cec-c1a1f94a.jpg)

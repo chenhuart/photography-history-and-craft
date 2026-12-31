@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Pink_Floyd_1967_with_Syd_Barrett_(higher_quality).jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Pink_Floyd,_1971_(HQ).jpg
 chapters:
 - title: 缘起
   text: 赖特1979年离开乐队，随后沃特斯于1985年单飞。吉尔摩与马森维持着平克·弗洛伊德；赖特重新作为客席乐手加入，而后正式恢复团员地位。三人又制作了两张专辑，《暂时失去理智》（1987）与《藩篱警钟》（1994），并巡回演出到1994年。约20年的争执后，平克·弗洛伊德与沃特斯于2005年在Live
@@ -42,9 +44,10 @@ chapters:
     caption: 平克·弗洛伊德 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 80
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 平克·弗洛伊德（英语：Pink Floyd）是一支于伦敦成立的英国摇滚乐队，他们最初以迷幻摇滚与太空摇滚音乐赢得知名度，而后逐渐发展为前卫摇滚乐队，并获得国际声誉。平克·弗洛伊德以哲学的歌词、音速试验、创新的专辑封面艺术与精致的现场表演闻名。他们是流行音乐史上最具商业成功与音乐影响力的摇滚乐队之一，在全球坐拥超过2.5亿的唱片销售量，仅美国就有7450万。平克·弗洛伊德于1996年与2005年分别入主美国摇滚名人堂和英国音乐名人堂。 平克·弗洛伊德于1965年由在学学生席德·巴瑞特、尼克·马森、罗杰·沃特斯及理查德·赖特组建。20世纪60年代晚期，乐队在伦敦地下音乐圈的现场演出获得声望，并在巴瑞特的领导下发表了两张畅销单曲以及他们成功的首个专辑《黎明门前的风笛手》(The Piper at the Gates of Dawn, 1967)。1967年12月，大卫·吉尔摩作为第五名成员加入；1968年4月，巴瑞特因日趋恶化的精神状态离开了乐队。沃特斯成了团内的首席歌词作者，并到1970代中期成为乐队占主导地位的创作者，构思设计了他们在评论与商业上取得成功的概念专辑《月之暗面》(The Dark Side of the Moon, 1973)、《愿你在此》(Wish You Were Here, 1975)、《动物》 (1977)、摇滚歌剧《迷墙》(The Wall, 1979)和《最后一幕》（The Final Cut, 1983)。

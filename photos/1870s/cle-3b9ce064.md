@@ -74,17 +74,13 @@ note: '一张约 1870 年代的照片：「Kenilworth Castle, Warwickshire, Engl
   看这张照片先读建筑的残存逻辑：哪些墙还立着、哪些只剩基址——古迹摄影的看点是「时间读出来的图」；再看取景的远近：Braun 一系的复制摄影偏爱正面、全景、无遮蔽的「档案式」构图。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Kenilworth Castle, Warwickshire, England》，作者或署名为Adolphe Braun，年代著录为c. 1870s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph circa 1870s: "Kenilworth Castle, Warwickshire, England" - Kenilworth Castle, Warwickshire, England.
-  Recorded as Adolphe Braun (French, 1812–1877), Source Cleveland Museum of Art, Accession No. 2021.62, Open CC0 1.0. The
-  source station is recorded in a simplified form, and the pictures are described in accordance with the title and the conventions
-  of this batch of photos.
-
-  Adolphe Braun was a photography pioneer and art reproduction king in Alsace: he organized a studio to photograph buildings,
-  landscapes and artworks in batches, and made albums and engravings for sale throughout Eu'
-why_here_zh: 《Kenilworth Castle, Warwickshire, England》（Adolphe Braun，c. 1870s）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Kenilworth Castle, Warwickshire, England (Adolphe Braun, c. 1870s) adds a 纪实照片 sample to the 欧洲 sequence for
-  comparison across periods, media and visual conventions.
+description_zh: Kenilworth Castle, Warwickshire, England（Adolphe Braun，c. 1870s）为欧洲的纪实照片作品，题材属战火，与同序列的世事主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: Kenilworth Castle, Warwickshire, England, made by Adolphe Braun in c. 1870s, is from Europe, in documentary
+  photograph, on the war theme. It sits within human affairs and the Europe sequence, to be read beside works of the same
+  region and of other periods; details follow the source page.
+why_here_zh: 欧洲序列收下Kenilworth Castle, Warwickshire, England（Adolphe Braun，c. 1870s），看的是它以纪实照片处理战火题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: 'Kenilworth Castle, Warwickshire, England (Adolphe Braun, c. 1870s) joins the Europe sequence because it pairs
+  documentary photograph with the war theme: it can be read against entries from other periods and other regions alike.'
 story_routes:
 - who-paints-anonymous-women
 technique_tags:
@@ -106,14 +102,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated c. 1870s, for comparison with related works across periods.
+purpose_en: In the Europe sequence, Kenilworth Castle, Warwickshire, England (Adolphe Braun, c. 1870s) serves as a documentary
+  photograph example of war imagery.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为c. 1870s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Kenilworth Castle, Warwickshire, England（Adolphe Braun，c. 1870s）补入欧洲序列，用来观察纪实照片在同一地区不同年代的变化。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Kenilworth Castle, Warwickshire, England](https://photo19c.chenhua.net/photos/1870s/cle-3b9ce064-e5e76a4f.jpg)

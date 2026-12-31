@@ -82,17 +82,14 @@ note: '一张 1912 年的照片：马丘比丘与 Urubamba 峡谷的鸟瞰（清
   来源为维基共享资源，公有领域。看这张照片先按著录找地理要素：山脊、悬崖、河流与城址的位置关系——照片的价值在于把考古发现还原为地理事实，没有这张鸟瞰，遗址只是石头堆；有了它，遗址才成为『城市』；注意清理痕迹与未清理区域的对比。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于中南美图像序列的纪实照片文献《Machu Picchu and the Urubamba Canyon》，作者或署名为Hiram Bingham III，年代著录为1912。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1912 photo: Aerial view of Machu Picchu and Urubamba Canyon (cleanup in progress). Record association Hiram
-  Bingham III, published in National Geographic magazine, open via Wikimedia Commons, public domain; source site description:
-  The site is located on a ridge at the foot of Huayna Picchu Mountain, protected on three sides by cliffs and the rapids
-  of the Urubamba River.
-
-  Taken during the 1912 expedition to clear Machu Picchu, these aerial photographs document the overall relationship of the
-  site to the canyon—the geographical pattern of the city, ridges, and rivers is clearly visible in the'
-why_here_zh: 《Machu Picchu and the Urubamba Canyon》（Hiram Bingham III，1912）为中南美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Machu Picchu and the Urubamba Canyon (Hiram Bingham III, 1912) adds a 纪实照片 sample to the 中南美 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Machu Picchu and the Urubamba Canyon（Hiram Bingham III，1912）——中南美的纪实照片，街巷题材，列在人间主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: 'Machu Picchu and the Urubamba Canyon (Hiram Bingham III, 1912) sits under the human world: Central and South
+  America, documentary photograph, streets theme. It can be set against works on the streets theme from other periods to see
+  how a different documentary photograph treats the same subject.'
+why_here_zh: Machu Picchu and the Urubamba Canyon归入中南美序列，着眼点在纪实照片与街巷两个面向：1912的这件作品可与同序列跨时段条目对照，也让中南美摄影的脉络多一个坐标。
+why_here_en: Hiram Bingham III's Machu Picchu and the Urubamba Canyon (1912) appears in the Central and South America sequence
+  for the texture of its documentary photograph and its handling of the streets theme; placed with works from other periods,
+  lines of continuity and break become clearer.
 story_routes:
 - rock-to-canvas
 technique_tags:
@@ -114,14 +111,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 中南美 sequence, dated 1912, for comparison with related works across periods.
+purpose_en: In the Central and South America sequence, Machu Picchu and the Urubamba Canyon (Hiram Bingham III, 1912) serves
+  as a documentary photograph example of streets imagery.
 collection_tier: core
-purpose_zh: 为中南美图像序列补充一件纪实照片样本，年代著录为1912，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Hiram Bingham III的Machu Picchu and the Urubamba Canyon（1912）为中南美序列补上一件纪实照片，可与同代及后世的同类作品对看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Machu Picchu and the Urubamba Canyon](https://photo20c.chenhua.net/photos/1910s/auto-fdf07479-5f074507.jpg)

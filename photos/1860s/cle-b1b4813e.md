@@ -80,18 +80,17 @@ note: '一帧摄于 1861 年的法国工程照片：《图卢兹至巴约铁路�
   看这张照片先找桥墩的浇筑状态：哪一部分已完成、哪一部分还在搭架；再看题名的日期——1861 年 7 月 21 日，一个工程瞬间被照片固定成档案。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Chemin de fer de Toulouse à Bayonne. Pont de l'Aran (en trois arches de 17m d'ou》，作者或署名为Édouard
-  Baldus，年代著录为1861。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A French engineering photo taken in 1861: "Toulouse to Bayeux Railway, Pont Alain (three holes, each with
-  a span of 17 meters). Situation des travaux au 21 juillet 1861. The record is signed by Édouard Baldus (1813–1889, French).
-  Currently in the collection of the Cleveland Museum of Art, accession number 2021.55, available under CC0.
-
-  The source site does not attach a separate description of the scene; from the title, we know that the scene is a railway
-  bridge under construction: the three-hole stone arch of the Alang Bridge each spans 17 meters, and the photo records the
-  state of construction'
-why_here_zh: 《Chemin de fer de Toulouse à Bayonne. Pont de l'Ara》（Édouard Baldus，1861）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Chemin de fer de Toulouse à Bayonne. Pont de l'Aran (en trois arches d (Édouard Baldus, 1861) adds a 纪实照片 sample
-  to the 欧洲 sequence for comparison across periods, media and visual conventions.
+description_zh: Chemin de fer de Toulouse à Bayonne. Pont de l'Aran (en trois arches de 17m d'ouverture chacune). Situation
+  des travaux au 21 juillet 1861（Édouard Baldus，1861）是欧洲的一件纪实照片作品，题材属街巷，归在人间主题之下。看的时候可留意它怎样安排画面主体、如何处理纪实照片的表面与层次；题名、作者与年代均依来源页著录。
+description_en: Under the human world comes the documentary photograph work Chemin de fer de Toulouse à Bayonne. Pont de l'Aran
+  (en trois arches de 17m d'ouverture chacune). Situation des travaux au 21 juillet 1861 (Édouard Baldus, 1861) from Europe,
+  on the streets theme. Watch how the eye is led, how light and dark are spread, and how the surface of the material reads.
+why_here_zh: Chemin de fer de Toulouse à Bayonne. Pont de l'Aran (en trois arches de 17m d'ouverture chacune). Situation des
+  travaux au 21 juillet 1861归入欧洲序列，着眼点在纪实照片与街巷两个面向：1861的这件作品可与同序列跨时段条目对照，也让欧洲摄影的脉络多一个坐标。
+why_here_en: In the Europe sequence, Chemin de fer de Toulouse à Bayonne. Pont de l'Aran (en trois arches de 17m d'ouverture
+  chacune). Situation des travaux au 21 juillet 1861 (Édouard Baldus, 1861) is used as a documentary photograph sample of
+  the streets theme; entries from the same region and from elsewhere can be set against it, making shifts in photography tradition
+  visible.
 story_routes:
 - faith
 technique_tags:
@@ -113,14 +112,19 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1861, for comparison with related works across periods.
+purpose_en: Chemin de fer de Toulouse à Bayonne. Pont de l'Aran (en trois arches de 17m d'ouverture chacune). Situation des
+  travaux au 21 juillet 1861 (Édouard Baldus, 1861) fills a documentary photograph place in the Europe sequence, allowing
+  comparison of composition and materials.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1861，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Chemin de fer de Toulouse à Bayonne. Pont de l'Aran (en trois arches de 17m d'ouverture chacune). Situation des
+  travaux au 21 juillet 1861——欧洲序列中的纪实照片条目（1861），供与同地区及跨区域的街巷题材作品对读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Chemin de fer de Toulouse à Bayonne. Pont de l'Aran (en trois arches de 17m d'ouverture chacune). Situation des travaux au 21 juillet 1861](https://photo19c.chenhua.net/photos/1860s/cle-b1b4813e-fb0e7f55.jpg)

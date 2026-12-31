@@ -81,17 +81,12 @@ note: '一帧 2007 年的影像：「蓝色弹珠」东半球版，源站著录�
   看这帧影像先找印度洋与澳洲的边界：海洋在合成图里是「均质」的，陆地才是有纹理的——数据图像的第一印象。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《Blue Marble Eastern Hemisphere》，作者或署名为NASA，年代著录为2007。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An image from 2007: The Eastern Hemisphere version of "The Blue Marble." The source station description states
-  that it was synthesized from data from the MODIS instruments of the Terra and Aqua satellites, the Defense Meteorological
-  Satellite Program, the Space Shuttle Endeavor, and the Radarsat Antarctic mapping project. It was completed by scientists
-  and visualization personnel. The date is October 2, 2007. The record is signed Reto Stöckli/NASA, and it is in the public
-  domain.
-
-  The composite map of the eastern and western hemispheres is part of the Twin Blue Marbles project: global satellite'
-why_here_zh: 《Blue Marble Eastern Hemisphere》（NASA，2007）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Blue Marble Eastern Hemisphere (NASA, 2007) adds a 航天影像 sample to the 太空 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: Blue Marble Eastern Hemisphere（NASA，2007）收在人间主题之下，太空，航天影像，街巷题材。它可与同地区及跨年代的街巷题材作品对照，看同一种题材怎样被不同的航天影像处理。
+description_en: Blue Marble Eastern Hemisphere (NASA, 2007) comes from space and is made in spaceflight image. It belongs
+  to the streets theme under the human world; read with other entries for differences in composition, light and material.
+why_here_zh: 给太空序列添上Blue Marble Eastern Hemisphere（NASA，2007），理由与航天影像和街巷有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: 'Adding Blue Marble Eastern Hemisphere (NASA, 2007) to the space sequence has to do with spaceflight image and
+  streets: it gives this thread one more comparable work and gives transregional comparison a foothold.'
 story_routes:
 - children-mothers-family
 technique_tags:
@@ -113,14 +108,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 2007, for comparison with related works across periods.
+purpose_en: Blue Marble Eastern Hemisphere (NASA, 2007) fills a spaceflight image place in the space sequence, allowing comparison
+  of composition and materials.
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为2007，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 太空序列的一件航天影像样本：Blue Marble Eastern Hemisphere，2007，可与同地区及跨时段的街巷题材作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Blue Marble Eastern Hemisphere](https://photo21c.chenhua.net/photos/2000s/auto-6bea2f0e-592ccc18.jpg)

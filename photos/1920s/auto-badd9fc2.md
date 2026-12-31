@@ -86,17 +86,14 @@ note: '一张 1920 年 6 月的美国纪实照片：底特律管弦乐厅（Orch
   看这张照片先看观众席与银幕的关系——一部 1916 年的巨片，在 1920 年的影院里如何被当作新片消费；序幕的加映，是那个年代放映的常规操作。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Intolerance (1916) - Orchestra Hall, Detroit 2 - Jun 1920 EH》，作者或署名为Exhibitors Herald，年代著录为1920。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An American documentary photo from June 1920: Detroit''s Orchestra Hall showing the "Fall of Babylon" sequence
-  from D.W. Griffith''s film Intolerance (1916). Image from the Exhibitors Herald, June 26, 1920, page 73, documenting the
-  "Madja and the Dancing Girl" prologue added to the screening. Open domain via Wikimedia Commons.
-
-  The picture shows the interior of a theater: the auditorium faces the screen, and the "Fall of Babylon" sequence is being
-  shown; the illustrations and photos in industry publications serve as distribution reports, and the images and text together
-  constitute a record of the'
-why_here_zh: 《Intolerance (1916) - Orchestra Hall, Detroit 2 - J》（Exhibitors Herald，1920）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Intolerance (1916) - Orchestra Hall, Detroit 2 - Jun 1920 EH (Exhibitors Herald, 1920) adds a 纪实照片 sample to
-  the 北美 sequence for comparison across periods, media and visual conventions.
+description_zh: 北美的街巷题材作品Intolerance (1916) - Orchestra Hall, Detroit 2 - Jun 1920 EH（Exhibitors Herald，1920）以纪实照片完成。读这张图时不妨留意主体的安排、背景的衬托，以及纪实照片特有的质感与痕迹。
+description_en: Intolerance (1916) - Orchestra Hall, Detroit 2 - Jun 1920 EH (Exhibitors Herald, 1920) is a work from North
+  America in documentary photograph on the streets theme. Composition, light and the handling of the material all reward a
+  close look; catalogue details follow the source page.
+why_here_zh: 北美序列用Intolerance (1916) - Orchestra Hall, Detroit 2 - Jun 1920 EH（Exhibitors Herald，1920）来代表纪实照片在街巷题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: The North America sequence keeps Intolerance (1916) - Orchestra Hall, Detroit 2 - Jun 1920 EH (Exhibitors Herald,
+  1920) for its documentary photograph handling of the streets theme; set beside neighbouring periods in the same sequence,
+  both change and continuity come into view.
 story_routes:
 - rock-to-canvas
 technique_tags:
@@ -118,14 +115,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1920, for comparison with related works across periods.
+purpose_en: Intolerance (1916) - Orchestra Hall, Detroit 2 - Jun 1920 EH (Exhibitors Herald, 1920) enters the North America
+  sequence as a documentary photograph specimen for comparison across periods.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1920，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Intolerance (1916) - Orchestra Hall, Detroit 2 - Jun 1920 EH（Exhibitors Herald，1920）补入北美序列，用来观察纪实照片在同一地区不同年代的变化。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Intolerance (1916) - Orchestra Hall, D](https://photo20c.chenhua.net/photos/1920s/auto-badd9fc2-dd68e138.jpg)

@@ -79,15 +79,14 @@ note: 一张 1918 年拍摄的纪实照片：堪萨斯州方斯顿营在流感�
   年春，流感大流行在美国军事营地暴发，方斯顿营是早期疫情中心之一；美军营地的人员密集让病毒迅速扩散，应急医院就是在短时间内搭建的大规模救治场所。这类照片多为银盐印相，画面朴素、没有布置，是当时医院记录的常见形态。看这张照片先找病床的排列密度与间距，再看帐篷或简易建筑的结构——那是应急医院的空间形态，也是那场大流行中美军医疗系统压力的直接证据。
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Emergency hospital during Influenza epidemic, Camp Funston, Kansas - NCP 1603》，作者或署名为作者不详（源站未著录），年代著录为1918。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: A 1918 documentary photograph of Camp Funston, Kansas, an emergency hospital during the influenza epidemic,
-  NCP 1603, now in the Otis Historical Archives of the National Museum of Medicine and Surgery, in the public domain via Wikimedia
-  Commons. The source site records record that influenza hit military camps during the United States' participation in the
-  war. The beds and patients in the picture are located in the emergency hospital. In the spring of 1918, the influenza pandemic
-  broke out in U.S. military camps, and Camp Funston was one of the early centers of the epidemic. The dense populati
-why_here_zh: 《Emergency hospital during Influenza epidemic, Camp》（作者不详（源站未著录），1918）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Emergency hospital during Influenza epidemic, Camp Funston, Kansas - N (作者不详（源站未著录）, 1918) adds a 纪实照片 sample
-  to the 北美 sequence for comparison across periods, media and visual conventions.
+description_zh: Emergency hospital during Influenza epidemic, Camp Funston, Kansas - NCP 1603（佚名，1918）——北美的纪实照片，灾变题材，列在世事主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: Emergency hospital during Influenza epidemic, Camp Funston, Kansas - NCP 1603, made by an unknown maker in
+  1918, is from North America, in documentary photograph, on the disasters theme. It sits within human affairs and the North
+  America sequence, to be read beside works of the same region and of other periods; details follow the source page.
+why_here_zh: Emergency hospital during Influenza epidemic, Camp Funston, Kansas - NCP 1603（佚名，1918）在北美序列中的位置由两点决定：纪实照片的媒材身份，以及灾变题材上的可比性；与跨地区作品并置，可见摄影传统的流变。
+why_here_en: In the North America sequence, Emergency hospital during Influenza epidemic, Camp Funston, Kansas - NCP 1603
+  (an unknown maker, 1918) serves as an example of documentary photograph and disasters imagery; set against works from the
+  same region and elsewhere, it shows how photography conventions carried on and changed over time.
 story_routes:
 - body-fashion-gaze
 technique_tags:
@@ -109,14 +108,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1918, for comparison with related works across periods.
+purpose_en: Adds an unknown maker's Emergency hospital during Influenza epidemic, Camp Funston, Kansas - NCP 1603 (1918) to
+  the North America sequence as a further documentary photograph sample to read alongside related works.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1918，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Emergency hospital during Influenza epidemic, Camp Funston, Kansas - NCP 1603（佚名，1918）是北美序列新收的纪实照片样本，可与世事主题下的其他作品互看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Emergency hospital during Influenza ep](https://photo20c.chenhua.net/photos/1910s/auto-5ebfc849-5813ea21.jpg)

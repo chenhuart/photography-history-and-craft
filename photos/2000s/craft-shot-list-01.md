@@ -68,15 +68,17 @@ note: '一张 2004 年 10 月 4 日由 Don Ramey Logan 拍摄的 SpaceShipOne �
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 96d8d09308ee0c84f2d1bff7ec9e9df3a69e8bea3b4766dc9cebd2b2416ef6f9
-description_zh: 本页是一件收录于北美图像序列的彩色照片文献《太空船发射前检查单》，作者或署名为Don Ramey Logan，年代著录为2004-10-04 05:35:19。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo of Brian Binnie performing the pre-launch checklist inside the cabin during SpaceShipOne Flight 17P,
-  taken by Don Ramey Logan on October 4, 2004: Record source Wikimedia Commons, licensed under CC BY-SA 3.0. The picture shows
-  the pilot checking the checklist in the cabin - Brian Binnie is a test pilot of SpaceShipOne. This photo shows him making
-  an item-by-item checklist before flying: The checklist is not a bureaucratic process, but a life-saving procedure in extreme
-  environments; every "confirmation" is an insurance, and there is no second chance for space flight. The origin of check'
-why_here_zh: 《太空船发射前检查单》（Don Ramey Logan，2004-10-04 05:35:19）为北美序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Brian Binnie runs his Prelaunch Checklist inside SpaceShipOne flight 1 (Don Ramey Logan, 2004-10-04 05:35:19)
-  adds a 彩色照片 sample to the 北美 sequence for comparison across periods, media and visual conventions.
+description_zh: Brian Binnie runs his Prelaunch Checklist inside SpaceShipOne flight 17P photo Don Ramey Logan.jpg（Don Ramey
+  Logan，2004-10-04 05:35:19）收在技艺主题之下，北美，彩色照片，技艺题材。它可与同地区及跨年代的技艺题材作品对照，看同一种题材怎样被不同的彩色照片处理。
+description_en: Brian Binnie runs his Prelaunch Checklist inside SpaceShipOne flight 17P photo Don Ramey Logan.jpg (Don Ramey
+  Logan, 2004-10-04 05:35:19) is a colour photograph work from North America, belonging to the 技艺 theme under craft. Look
+  first at how the subject is arranged and how the surface of the colour photograph is handled; title, maker and date follow
+  the source record.
+why_here_zh: Brian Binnie runs his Prelaunch Checklist inside SpaceShipOne flight 17P photo Don Ramey Logan.jpg（Don Ramey
+  Logan，2004-10-04 05:35:19）在北美序列中的位置由两点决定：彩色照片的媒材身份，以及技艺题材上的可比性；与跨地区作品并置，可见摄影传统的流变。
+why_here_en: In the North America sequence, Brian Binnie runs his Prelaunch Checklist inside SpaceShipOne flight 17P photo
+  Don Ramey Logan.jpg (Don Ramey Logan, 2004-10-04 05:35:19) serves as an example of colour photograph and 技艺 imagery; set
+  against works from the same region and elsewhere, it shows how photography conventions carried on and changed over time.
 story_routes:
 - faith
 technique_tags:
@@ -98,7 +100,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 北美 sequence, dated 2004-10-04 05:35:19, for comparison with related works across periods.
+purpose_en: Within the North America sequence, Brian Binnie runs his Prelaunch Checklist inside SpaceShipOne flight 17P photo
+  Don Ramey Logan.jpg (Don Ramey Logan, 2004-10-04 05:35:19) provides a colour photograph point of comparison on the 技艺 theme.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -109,10 +112,13 @@ image_bytes: 201038
 image_original_sha256: 4e70d5fcb3d79872e298244686d6607033a7ab4721f4eed7a550f56c6fb210ac
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件彩色照片样本，年代著录为2004-10-04 05:35:19，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Brian Binnie runs his Prelaunch Checklist inside SpaceShipOne flight 17P photo Don Ramey Logan.jpg（Don Ramey
+  Logan，2004-10-04 05:35:19）放进北美摄影的技艺线索，与同序列的彩色照片作品互相参看。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![太空船发射前检查单](https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Brian_Binnie_runs_his_Prelaunch_Checklist_inside_SpaceShipOne_flight_17P_photo_Don_Ramey_Logan.jpg/1920px-Brian_Binnie_runs_his_Prelaunch_Checklist_inside_SpaceShipOne_flight_17P_photo_Don_Ramey_Logan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)

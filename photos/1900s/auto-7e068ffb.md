@@ -81,17 +81,14 @@ note: '一张 1900 年的纪实照片：耶路撒冷，出自约瑟夫·施瓦�
   看这张照片先对照书页编号找到原始出处，再看城市轮廓与建筑——一页书里的 1900 年，比档案更带叙事温度。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于西亚·北非图像序列的纪实照片文献《Jerusalem. Tvuaat HaAretz. 1900》，作者或署名为Abraham Moses Luncz，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photograph of Jerusalem in 1900, from Tvuaat HaAretz (Views from the Land of Israel), edited
-  by Joseph Schwarz, page 373 of the 1900 edition, published by Abraham Moses Luncz, in the public domain via Wikimedia Commons.
-
-  Lentz was a pioneer in Hebrew publishing in Jerusalem. Tvuaat HaAretz is an important publication documenting the scenery,
-  monuments and Jewish communities in Palestine in Hebrew; this photo is from the book''s illustration, which records the
-  cityscape of Jerusalem at the turn of the century. The source website description only gives the title, page number and
-  year'
-why_here_zh: 《Jerusalem. Tvuaat HaAretz. 1900》（Abraham Moses Luncz，1900）为西亚·北非序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Jerusalem. Tvuaat HaAretz. 1900 (Abraham Moses Luncz, 1900) adds a 纪实照片 sample to the 西亚·北非 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Jerusalem. Tvuaat HaAretz. 1900（Abraham Moses Luncz，1900）——西亚·北非的纪实照片，街巷题材，列在人间主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: Jerusalem. Tvuaat HaAretz. 1900 (Abraham Moses Luncz, 1900) is a documentary photograph work from West Asia
+  and North Africa, belonging to the streets theme under the human world. Look first at how the subject is arranged and how
+  the surface of the documentary photograph is handled; title, maker and date follow the source record.
+why_here_zh: 选入Jerusalem. Tvuaat HaAretz. 1900，是为了给西亚·北非序列的街巷题材补一件纪实照片（Abraham Moses Luncz，1900）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: The West Asia and North Africa sequence keeps Jerusalem. Tvuaat HaAretz. 1900 (Abraham Moses Luncz, 1900) for
+  its documentary photograph handling of the streets theme; set beside neighbouring periods in the same sequence, both change
+  and continuity come into view.
 story_routes:
 - baroque-global
 technique_tags:
@@ -113,14 +110,17 @@ related:
 - aic-ibsamboul-colosse-medial-enfoui-du-speos-d-1849
 - aic-karnak-propylone-du-temple-de-khons-thebes-1849
 - aic-le-sphynx-vu-de-face-egypte-moyenne-plate-1849
-purpose_en: Adds a 纪实照片 sample to the 西亚·北非 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Adds Jerusalem. Tvuaat HaAretz. 1900 (Abraham Moses Luncz, 1900) to the West Asia and North Africa sequence as
+  a documentary photograph sample for comparison across periods.
 collection_tier: core
-purpose_zh: 为西亚·北非图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进西亚·北非序列的纪实照片：Jerusalem. Tvuaat HaAretz. 1900（Abraham Moses Luncz，1900），与同一脉络的其他条目互相参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Jerusalem. Tvuaat HaAretz. 1900](https://photo20c.chenhua.net/photos/1900s/auto-7e068ffb-ffaf97f2.jpg)

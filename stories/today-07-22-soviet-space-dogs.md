@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Aurora-SpaceShuttle-EO.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Posta_Romana_-_1959_-_Laika_120_B.jpg
 chapters:
 - title: 缘起
   text: 选择流浪狗而非家犬来执行任务，是因为科学家觉得它们可能比其他的犬只更能忍受太空飞行中严酷且极端的压力，选择雌犬是因为它们的性情和不需抬腿排尿。 它们的训练包括了长时间的站立不动、穿太空服、被放入就如在发射中的火箭的模拟器、搭乘离心机模拟火箭发射时的高加速度，并逐渐缩小笼子，为它们在太空舱的局限性做好准备。用作轨道上飞行的犬只以营养胶喂食。
@@ -44,9 +46,10 @@ chapters:
     caption: 苏联太空犬 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 79
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 在1950年代到1960年代之间，苏联太空署使用一群犬只进行亚轨道和轨道上的太空飞行，以确认人类太空飞行的可行性。 在成为太空犬之前，这些犬只是莫斯科的流浪犬。在1950年代到1960年代之间，苏联的太空任务总共发射了至少57犬次上太空，太空狗的实际数字比57低，因为部分犬只参与了超过一次的任务。

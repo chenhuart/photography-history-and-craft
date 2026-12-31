@@ -83,17 +83,14 @@ note: '一张 1899 年的照片：南卡罗来纳州奥兰治堡（Orangeburg, S
   看这张照片先找印刷机的形制：手动压印机与活字盘是 1890 年代的标准配置；再看操作者的姿势与分工——印刷是协作劳动，站位即工序；最后找纸页与墨迹——成品是「技能」的最直接证明。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Printing with printing presses at Claflin University, Orangeburg, S.C.》，作者或署名为作者不详（源站未著录），年代著录为1899。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1899 photo of the printing shop at Claflin University in Orangeburg, S.C. The author of the record is
-  unknown (the source site is not documented), from the collection of "African American Photographs Assembled for 1900 Paris
-  Exposition" (Library of Congress, No. LCCN93506648), open to the public domain through Wikimedia Commons.
-
-  Claflin University is an African-American university (HBCU) founded in Orangeburg in 1869. Printing and industrial training
-  are an important part of its vocational education; the photos record the labor scenes of students or workers operating in
-  front of the printin'
-why_here_zh: 《Printing with printing presses at Claflin Universi》（作者不详（源站未著录），1899）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Printing with printing presses at Claflin University, Orangeburg, S.C. (作者不详（源站未著录）, 1899) adds a 纪实照片 sample
-  to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: 跨地域的街巷题材作品Printing with printing presses at Claflin University, Orangeburg, S.C.（佚名，1899）以纪实照片完成。读这张图时不妨留意主体的安排、背景的衬托，以及纪实照片特有的质感与痕迹。
+description_en: Printing with printing presses at Claflin University, Orangeburg, S.C. (an unknown maker, 1899) is a documentary
+  photograph work from a transregional context on the streets theme, set with the human world works of the sequence. Begin
+  with the overall layout, then move to local detail and surface.
+why_here_zh: Printing with printing presses at Claflin University, Orangeburg, S.C.（佚名，1899）在跨地域序列中的位置由两点决定：纪实照片的媒材身份，以及街巷题材上的可比性；与跨地区作品并置，可见摄影传统的流变。
+why_here_en: Printing with printing presses at Claflin University, Orangeburg, S.C. (an unknown maker, 1899) is in the transregional
+  sequence because it turns the streets theme into a documentary photograph image; read with other entries, differences of
+  period and medium come to the fore.
 story_routes:
 - nature
 technique_tags:
@@ -115,14 +112,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1899, for comparison with related works across periods.
+purpose_en: Printing with printing presses at Claflin University, Orangeburg, S.C. (an unknown maker, 1899) enters the transregional
+  sequence as a documentary photograph specimen for comparison across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1899，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Printing with printing presses at Claflin University, Orangeburg, S.C.——跨地域序列中的纪实照片条目（1899），供与同地区及跨区域的街巷题材作品对读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Printing with printing presses at Claf](https://photo19c.chenhua.net/photos/1890s/auto-7ea844fe-aa822408.jpg)

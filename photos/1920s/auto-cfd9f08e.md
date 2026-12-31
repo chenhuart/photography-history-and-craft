@@ -81,17 +81,13 @@ note: '一张约 1920 年的明信片：多布斯费里（Dobbs Ferry）火车�
   看这张明信片先看版式：图像、题字与留白的排布，是二十年代社交通信的日用品设计；一张小卡片，承载的是地方的自我形象工程。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的明信片文献《Dobbs Ferry station 1920 postcard》，作者或署名为作者不详（源站未著录），年代著录为1920。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A circa 1920 postcard: Dobbs Ferry train station, postmarked 1920 on the reverse. The original is an early
-  "divided back" postcard. The image was scanned from an eBay auction and entered into circulation. The record is unsigned,
-  circa 1920, and is in the public domain via Wikimedia Commons.
-
-  The picture is a station scene: the station building, platform and possible trains form the main body; the postcard format
-  (the arrangement of images, inscriptions and blank spaces) and the postmarks together constitute a complete archive of daily
-  necessities - it has been sent, read and retained, and now i'
-why_here_zh: 《Dobbs Ferry station 1920 postcard》（作者不详（源站未著录），1920）为跨地域序列提供一件明信片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Dobbs Ferry station 1920 postcard (作者不详（源站未著录）, 1920) adds a 明信片 sample to the 跨地域 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: 跨地域的人间主题下收有街巷题材的明信片作品Dobbs Ferry station 1920 postcard（佚名，1920）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: Dobbs Ferry station 1920 postcard, made by an unknown maker in 1920, is from a transregional context, in postcard,
+  on the streets theme. It sits within the human world and the transregional sequence, to be read beside works of the same
+  region and of other periods; details follow the source page.
+why_here_zh: 选入Dobbs Ferry station 1920 postcard，是为了给跨地域序列的街巷题材补一件明信片（佚名，1920）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: Dobbs Ferry station 1920 postcard (an unknown maker, 1920) is in the transregional sequence because it turns
+  the streets theme into a postcard image; read with other entries, differences of period and medium come to the fore.
 story_routes:
 - workshop-workshop-collector
 technique_tags:
@@ -113,14 +109,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 明信片 sample to the 跨地域 sequence, dated 1920, for comparison with related works across periods.
+purpose_en: Adds an unknown maker's Dobbs Ferry station 1920 postcard (1920) to the transregional sequence as a further postcard
+  sample to read alongside related works.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件明信片样本，年代著录为1920，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Dobbs Ferry station 1920 postcard（1920）放在跨地域人间主题下，作为明信片样本与同序列作品互参。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Dobbs Ferry station 1920 postcard](https://photo20c.chenhua.net/photos/1920s/auto-cfd9f08e-f4cd4202.jpg)

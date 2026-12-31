@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Frederick_the_Great_and_his_staff_at_the_Battle_of_Leuthen_by_Hugo_Ungewitter.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Burnt_Church,_c._1768.jpg
 chapters:
 - title: 缘起
   text: 1763年法国、西班牙与英国签订的《巴黎和约》，以及萨克森、奥地利与普鲁士签订的《胡贝图斯堡条约》，共同标志着七年战争的结束。这次战争，在欧洲以攻城战、对城镇的纵火、以及造成惨重损失的野战而著称。战争总共造成约90万至140万人死亡。
@@ -43,9 +45,10 @@ chapters:
     caption: 七年战争 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 83
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 七年战争（英语：Seven Years' War）发生在1754年至1763年，主要冲突则集中于1756年至1763年。当时西方主要大国均参与这场战争，影响覆盖欧洲、北美、中美洲、西非海岸、印度及菲律宾。在有些国家的历史中，这场战争依照其所在区域发生的战斗，被赋予不同的名字：在北美称为“法国-印第安战争”；在普鲁士与瑞典之间称为“波美拉尼亚战争”；在印度次大陆称为“第三次卡那提克战争”；在普鲁士与奥地利之间称为“第三次西里西亚战争”。 七年战争由欧洲列强之间的对抗所驱动。英国与法国和西班牙在贸易与殖民地上相互竞争。日益崛起的普鲁士，正同时与奥地利在神圣罗马帝国的体系内外争夺霸权。奥地利王位继承战争之后不久，列强间“交换伙伴”：普鲁士与英国建立联盟，同时互为传统对手的法国和奥地利缔结同盟关系。英普同盟日后陆续有德意志小邦（特别是汉诺威选侯国）以及葡萄牙参与，而法奥同盟则包括瑞典、萨克森以及后来加入的西班牙。俄罗斯起初与奥地利同盟；但俄罗斯在1762年沙皇彼得三世即位后改变立场，并同瑞典一样与普鲁士单独缔结和约。

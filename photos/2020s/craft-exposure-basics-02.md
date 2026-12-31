@@ -72,17 +72,12 @@ note: '一张 2021 年 3 月 19 日下午拍摄的照片：富士 X-E4 顶部拨
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: e4a467259ef3ea46862cdb78c6ac2ad208ee0dd287bb5448f293d2ebeaa0e11f
-description_zh: 本页是一件收录于东亚图像序列的彩色照片文献《富士 X-E4 顶部拨盘》，作者或署名为金琛玮，年代著录为2021-03-19 16:56:18。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo taken on the afternoon of March 19, 2021: a close-up of the top dial of Fuji X-E4, photographed by
-  Jin Chenwei, licensed under CC BY-SA 4.0; the title of the source site is "Fuji X-E4 Top Dial".
-
-  The reading of the original note is "physical mapping of exposure logic": shutter speed and exposure compensation are directly
-  controlled with dials, which is an intuitive teaching aid for understanding "which one to decide first". The shutter, aperture,
-  and sensitivity are linked in the exposure triangle. Move one corner and the other two will pay for you. The turntable layout
-  on the top cover'
-why_here_zh: 《富士 X-E4 顶部拨盘》（金琛玮，2021-03-19 16:56:18）为东亚序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Fujifilm X-E4 top dial.jpg (金琛玮, 2021-03-19 16:56:18) adds a 彩色照片 sample to the 东亚 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: Fujifilm X-E4 top dial.jpg（金琛玮，2021-03-19 16:56:18）是一件东亚彩色照片作品，题材为技艺。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: Fujifilm X-E4 top dial.jpg (the maker, 2021-03-19 16:56:18) comes from East Asia and is made in colour photograph.
+  It belongs to the 技艺 theme under craft; read with other entries for differences in composition, light and material.
+why_here_zh: 在东亚序列中，Fujifilm X-E4 top dial.jpg（金琛玮，2021-03-19 16:56:18）被当作彩色照片与技艺题材的样本使用；同地区与跨地域条目都可与它对照，摄影传统在不同年代的变化由此显形。
+why_here_en: Fujifilm X-E4 top dial.jpg was chosen to give the East Asia sequence a colour photograph work on the 技艺 theme
+  (the maker, 2021-03-19 16:56:18); it reads well against entries from the same region and from other periods.
 story_routes:
 - cave-tomb-temple
 technique_tags:
@@ -104,7 +99,8 @@ related:
 - aic-articles-of-china-1843
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
-purpose_en: Adds a 彩色照片 sample to the 东亚 sequence, dated 2021-03-19 16:56:18, for comparison with related works across periods.
+purpose_en: Fujifilm X-E4 top dial.jpg (the maker, 2021-03-19 16:56:18) fills a colour photograph place in the East Asia sequence,
+  allowing comparison of composition and materials.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -115,10 +111,12 @@ image_bytes: 202387
 image_original_sha256: 45e552b90cdf3da3577e3df6d5068c0922b56a8ed051c829c03793f15dda4185
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为东亚图像序列补充一件彩色照片样本，年代著录为2021-03-19 16:56:18，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 在东亚技艺线索里加入Fujifilm X-E4 top dial.jpg（金琛玮，2021-03-19 16:56:18），作为彩色照片的一例与同序列作品互证。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

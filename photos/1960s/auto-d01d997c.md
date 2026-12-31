@@ -77,17 +77,13 @@ note: '一张 1969 年 7 月 20 日的航天影像：阿波罗 11 号月面行�
   看这张影像先看画面的质量：视频信号的颗粒、月面场景的构图——一场全球直播的中间帧，就是登月任务的另一条证据链；胶片与视频双轨记录，才拼出完整的月面行走；电视把登月变成直播事件，静帧是直播的证据，视频档案与胶片档案并列，两条证据链都收进任务档案。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《Apollo 11 video after moonwalk》，作者或署名为NASA，年代著录为1969。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A space image from July 20, 1969: a still frame from the video of Apollo 11 after the moonwalk - the source
-  station records indicate that this is a still frame from the "Apollo 11 video after moonwalk". Record attribution NASA,
-  image available via Wikimedia Commons, public domain.
-
-  On July 20, 1969, Armstrong and Aldrin were active on the moon for about two hours; a live television broadcast during the
-  mission transmitted images of the moon back to Earth, watched by hundreds of millions of people. This still frame belongs
-  to the record of television transmission - the moonwalk was not only capt'
-why_here_zh: 《Apollo 11 video after moonwalk》（NASA，1969）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Apollo 11 video after moonwalk (NASA, 1969) adds a 航天影像 sample to the 太空 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: Apollo 11 video after moonwalk（NASA，1969）是一件太空航天影像作品，题材为远方。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: 'Apollo 11 video after moonwalk (NASA, 1969) sits under the cosmos: space, spaceflight image, distance theme.
+  It can be set against works on the distance theme from other periods to see how a different spaceflight image treats the
+  same subject.'
+why_here_zh: Apollo 11 video after moonwalk（NASA，1969）在太空序列中的位置由两点决定：航天影像的媒材身份，以及远方题材上的可比性；与跨地区作品并置，可见摄影传统的流变。
+why_here_en: 'Adding Apollo 11 video after moonwalk (NASA, 1969) to the space sequence has to do with spaceflight image and
+  distance: it gives this thread one more comparable work and gives transregional comparison a foothold.'
 story_routes:
 - landscape-empire-survey
 technique_tags:
@@ -109,14 +105,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1969, for comparison with related works across periods.
+purpose_en: In the space sequence, Apollo 11 video after moonwalk (NASA, 1969) serves as a spaceflight image example of distance
+  imagery.
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1969，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Apollo 11 video after moonwalk为太空序列的航天影像注脚：NASA，1969，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Apollo 11 video after moonwalk](https://photo20c.chenhua.net/photos/1960s/auto-d01d997c-57d08a91.jpg)

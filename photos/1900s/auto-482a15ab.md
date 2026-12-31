@@ -79,17 +79,14 @@ note: '一张 1900 年的黑白纪实照片：西班牙圣伊尔德丰索拉格�
   看这张照片先找包厢：王室包厢的位置与朝向，就是一座剧院权力地图的中心。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Teatro La Granja 1900》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1900 black and white documentary photograph of the theater interior of La Granja de San Ildefonso, Spain,
-  unknown author (undocumented source), public domain. The source record is clear: Infanta Isabel de Borbón of the Bourbon
-  royal family is shown sitting in the royal box; the photo is from the commemorative album "Memories of Time: La Granja and
-  Varsain, 1850–1950".
-
-  La Granja Palace is the summer residence of the Spanish royal family, and the Chinese-style theater in the palace has been
-  preserved to this day. The source of the standing recording points out two key points: first, the pictur'
-why_here_zh: 《Teatro La Granja 1900》（作者不详（源站未著录），1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Teatro La Granja 1900 (作者不详（源站未著录）, 1900) adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: Teatro La Granja 1900（佚名，1900）为跨地域的纪实照片作品，题材属街巷，与同序列的人间主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: Teatro La Granja 1900 (an unknown maker, 1900) is a documentary photograph work from a transregional context
+  on the streets theme, set with the human world works of the sequence. Begin with the overall layout, then move to local
+  detail and surface.
+why_here_zh: Teatro La Granja 1900（佚名，1900）进入跨地域序列，补的是纪实照片与街巷题材交叉处的位置；它可与同序列的相邻年代作品相互印证。把它放回这一脉络，能看出材料与观看方式上的差别。
+why_here_en: Placed in the transregional sequence, Teatro La Granja 1900 (an unknown maker, 1900) adds a documentary photograph
+  sample and a reference point for the streets theme; read with works from the same region and beyond, the thread becomes
+  fuller.
 story_routes:
 - pilgrimage-trade-court
 technique_tags:
@@ -111,14 +108,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Brings Teatro La Granja 1900 (an unknown maker, 1900) into the transregional sequence as a documentary photograph
+  reference point for the streets theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Teatro La Granja 1900（佚名，1900）放进跨地域摄影的街巷线索，与同序列的纪实照片作品互相参看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Teatro La Granja 1900](https://photo20c.chenhua.net/photos/1900s/auto-482a15ab-c1c593df.jpg)

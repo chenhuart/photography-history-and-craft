@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Jiro_Horikoshi.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Hayao_and_Yoshiko_Miyazaki.png
 chapters:
 - title: 缘起
   text: 宫崎骏与高畑勋共同创立受到国际上广泛赞誉的动画工作室——吉卜力工作室。宫崎骏的作品获得相当大的成功，与美国动画师华特·迪士尼（Walt Disney）、英国动画师尼克·帕克以及动作捕捉先驱、美国动画师罗伯·湛米基斯相提并论，他也被《时代杂志》认为是最具影响力的人物。
@@ -44,9 +46,10 @@ chapters:
     caption: 宫崎骏 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 83
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 宫崎骏（日语：宫﨑 骏／みやざき はやお，罗马化：Miyazaki Hayao，1941年1月5日—）是日本动画师、动画导演、动画编剧及漫画家。毕业于杉并区立永福小学校、杉并区立大宫中学校、东京都立丰多摩高等学校及学习院大学政治经济学院。大学毕业后踏入动画制作工作，日后成为日本知名动画厂吉卜力工作室的核心人物之一。其执导过11部长篇动画电影，多次宣布退休，2013年9月时是第7次宣布退休，2016年再度复出。现任吉卜力工作室董事、德间纪念动画文化财团理事长、三鹰市立动画美术馆馆主。目前居住于埼玉县所泽市。 宫崎骏基本上以本名活动，不论日本国内外，普遍习惯用宫崎骏，2000年以后才逐渐正名宫﨑骏。曾经使用的化名包括秋津三朗（あきつ さぶろう）与照树务（てれこむ）。另外，在漫画作品《起风了 妄想重返》连载时的笔名则有宫﨑グズオ、宫﨑ノロオ、宫﨑ノビオ、宫﨑オソオ、宫﨑YASUMIGACHI骏、妄想骏及宫﨑妄想。

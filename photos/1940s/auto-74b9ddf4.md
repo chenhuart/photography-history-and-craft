@@ -84,17 +84,14 @@ note: '一张 1948 年的柏林空运纪实照片：英国皇家空军第 201 �
   看这张照片先找环境与飞机：桑德兰的船形机身泊在河上、机顶的人——一条河，也是柏林空运的第二跑道——没有跑道的水上飞机，靠河面起降。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Sunderland 201 Sqn on Havel during Berlin Airlift 1948》，作者或署名为RAF，年代著录为1948。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo of the Berlin airlift in 1948: a Short Sunderland GR Mark 5 seaplane of No. 201 Squadron,
-  RAF, parked on the Havel River in Germany; the source station record states that the Havel River and Wannsee (Wannsee) were
-  used by Sunderland seaplanes of the RAF Coastal Command from July 1948 until 12 Operation was suspended due to the threat
-  of winter ice in mid-month; in the photo, the crew can be seen relaxing on top of the aircraft, with the river and tree
-  shadows in the background.
-
-  During the Berlin Airlift, the Royal Air Force used Sunderland seaplanes to perform transport and'
-why_here_zh: 《Sunderland 201 Sqn on Havel during Berlin Airlift 》（RAF，1948）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Sunderland 201 Sqn on Havel during Berlin Airlift 1948 (RAF, 1948) adds a 纪实照片 sample to the 欧洲 sequence for
-  comparison across periods, media and visual conventions.
+description_zh: RAF的Sunderland 201 Sqn on Havel during Berlin Airlift 1948（1948）以纪实照片呈现战火题材，属于欧洲的世事一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: 'Sunderland 201 Sqn on Havel during Berlin Airlift 1948 (RAF, 1948) is executed in documentary photograph
+  and belongs to the war theme of Europe. There is much to compare: the placing of the subject, the handling of empty space
+  and the texture of the material.'
+why_here_zh: 在欧洲序列里，Sunderland 201 Sqn on Havel during Berlin Airlift 1948（RAF，1948）是纪实照片与战火题材的一件样本；与同地区及跨地域的作品对读，可看出欧洲摄影在年代与媒介上的延续。
+why_here_en: The Europe sequence keeps Sunderland 201 Sqn on Havel during Berlin Airlift 1948 (RAF, 1948) for its documentary
+  photograph handling of the war theme; set beside neighbouring periods in the same sequence, both change and continuity come
+  into view.
 story_routes:
 - pilgrimage-trade-colonization
 technique_tags:
@@ -116,14 +113,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1948, for comparison with related works across periods.
+purpose_en: 'A documentary photograph entry for the Europe sequence: Sunderland 201 Sqn on Havel during Berlin Airlift 1948
+  (RAF, 1948), set beside works of the same region and period.'
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1948，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Sunderland 201 Sqn on Havel during Berlin Airlift 1948（RAF，1948）是欧洲序列新收的纪实照片样本，可与世事主题下的其他作品互看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Sunderland 201 Sqn on Havel during Ber](https://photo20c.chenhua.net/photos/1940s/auto-74b9ddf4-367c6642.jpg)

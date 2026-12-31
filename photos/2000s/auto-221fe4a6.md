@@ -78,17 +78,12 @@ note: '一帧 2000 年 12 月的航天影像：STS-97 任务安装 P6 桁架后�
   看这帧影像先找桁架与太阳翼的连接：空间站的「骨架」比舱体更能说明它是什么——一个在太空里搭起来的工地；工地没有围墙，只有轨道。工地没有围墙只有轨道，骨架一节节长成了家。骨架一节节长成了家，桁架是空间站最先长出的 bones。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《ISS on 9 December 2000》，作者或署名为NASA，年代著录为2000。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A spaceflight image from December 2000: The International Space Station after the P6 truss was installed
-  on the STS-97 mission, recorded attributable to NASA, public domain. The source recording states that the shooting date
-  was December 9, 2000.
-
-  The P6 truss is the core component of the International Space Station''s power system: with it installed, the solar wing''s
-  power generation capacity is greatly expanded - the truss is not a decoration, but a "skeleton plus blood vessels." December
-  2000 was an intensive period for space station assembly: Dawn and Unity had just completed docking in Nove'
-why_here_zh: 《ISS on 9 December 2000》（NASA，2000）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: ISS on 9 December 2000 (NASA, 2000) adds a 航天影像 sample to the 太空 sequence for comparison across periods, media
-  and visual conventions.
+description_zh: ISS on 9 December 2000（NASA，2000）是太空的一件航天影像作品，题材属街巷，归在人间主题之下。看的时候可留意它怎样安排画面主体、如何处理航天影像的表面与层次；题名、作者与年代均依来源页著录。
+description_en: 'ISS on 9 December 2000 (NASA, 2000) is executed in spaceflight image and belongs to the streets theme of
+  space. There is much to compare: the placing of the subject, the handling of empty space and the texture of the material.'
+why_here_zh: 在太空序列里，ISS on 9 December 2000（NASA，2000）是航天影像与街巷题材的一件样本；与同地区及跨地域的作品对读，可看出太空摄影在年代与媒介上的延续。
+why_here_en: 'Adding ISS on 9 December 2000 (NASA, 2000) to the space sequence has to do with spaceflight image and streets:
+  it gives this thread one more comparable work and gives transregional comparison a foothold.'
 story_routes:
 - children-mothers-family
 technique_tags:
@@ -110,14 +105,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 2000, for comparison with related works across periods.
+purpose_en: Within the space sequence, ISS on 9 December 2000 (NASA, 2000) provides a spaceflight image point of comparison
+  on the streets theme.
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为2000，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 太空序列的航天影像一栏里添上ISS on 9 December 2000（NASA，2000），供同题材作品交错参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![ISS on 9 December 2000](https://photo21c.chenhua.net/photos/2000s/auto-221fe4a6-d8aabb5a.jpg)

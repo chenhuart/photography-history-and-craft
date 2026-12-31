@@ -70,17 +70,14 @@ note: '一张 2026 年 10 月 15 日上传的照片：绿色荧光屏上跑着�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: f75a01f2210e04457612a09dc950873798508355ca6c4bd7106bbbc28cbfad5c
-description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《绿色荧光屏上的波形》，作者或署名为Sébastien Pourcel，年代著录为2026-10-15。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo uploaded on October 15, 2026: the waveform interface of the audio sampling software running on the
-  green fluorescent screen, photographed by Sébastien Pourcel, licensed under CC BY-SA 4.0; the title of the source site is
-  "Greengate DS3 Apple II software audio waveform display".
-
-  The reading of the original note is "default solves repetitive labor": the old-school combination of parameter setting and
-  output preview - default solves this kind of repetitive labor. Early editing machines solidified parameters and processes
-  into presets. Today''s exported presets work the same way: save repea'
-why_here_zh: 《绿色荧光屏上的波形》（Sébastien Pourcel，2026-10-15）为欧洲序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Greengate DS3 Apple II software audio waveform display.jpg (Sébastien Pourcel, 2026-10-15) adds a 彩色照片 sample
-  to the 欧洲 sequence for comparison across periods, media and visual conventions.
+description_zh: Greengate DS3 Apple II software audio waveform display.jpg（Sébastien Pourcel，2026-10-15）——欧洲的彩色照片，技艺题材，列在技艺主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: The Europe work Greengate DS3 Apple II software audio waveform display.jpg (Sébastien Pourcel, 2026-10-15)
+  is made in colour photograph. Note the arrangement of the subject, the setting behind it, and the grain and marks particular
+  to the colour photograph.
+why_here_zh: 选入Greengate DS3 Apple II software audio waveform display.jpg，是为了给欧洲序列的技艺题材补一件彩色照片（Sébastien Pourcel，2026-10-15）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: In the Europe sequence, Greengate DS3 Apple II software audio waveform display.jpg (Sébastien Pourcel, 2026-10-15)
+  serves as an example of colour photograph and 技艺 imagery; set against works from the same region and elsewhere, it shows
+  how photography conventions carried on and changed over time.
 story_routes:
 - cave-tomb-temple
 technique_tags:
@@ -102,7 +99,8 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated 2026-10-15, for comparison with related works across periods.
+purpose_en: Greengate DS3 Apple II software audio waveform display.jpg (Sébastien Pourcel, 2026-10-15) fills a colour photograph
+  place in the Europe sequence, allowing comparison of composition and materials.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -113,10 +111,12 @@ image_bytes: 74793
 image_original_sha256: 2ae3c63ee2dba06d3a6a80644c09aee0fdeff01b6fe3f038630c2e25e2c6471d
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件彩色照片样本，年代著录为2026-10-15，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Greengate DS3 Apple II software audio waveform display.jpg为欧洲序列的彩色照片注脚：Sébastien Pourcel，2026-10-15，可与同地区及跨地域条目并读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

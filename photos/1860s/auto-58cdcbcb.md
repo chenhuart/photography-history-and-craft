@@ -81,16 +81,14 @@ note: '一帧约 1860 年的纪实影像：《圣体升天游行》（Corpus Chr
   补充：画面为圣体升天游行的队列，人物与街道构成场景；观看时先找队列的走向，再看人物排布。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Corpus Christi Procession - Google Art》，作者或署名为作者不详（源站未著录），年代著录为1860。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary image from about 1860: "Corpus Christi Procession", from the title series "Aboriginal Weddings/Funerals/Honeymoons/Corpus
-  Christi Processions". The record is signed anonymously, and the source site relates to a group of Cajamarca photographers
-  (circa 1860–1900). It is open to the public domain through Wikimedia Commons. The image was scanned by the Google Art Project.
-
-  The Blessing of the Eucharist and the procession of Corpus Christi are one of the most important public festivals of Catholicism:
-  the monstrance is ushered out of the church and the faithful process it along the str'
-why_here_zh: 《Corpus Christi Procession - Google Art》（作者不详（源站未著录），1860）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Corpus Christi Procession - Google Art (作者不详（源站未著录）, 1860) adds a 纪实照片 sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: 跨地域的人间主题下收有街巷题材的纪实照片作品Corpus Christi Procession - Google Art（佚名，1860）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: 'Corpus Christi Procession - Google Art (an unknown maker, 1860) is executed in documentary photograph and
+  belongs to the streets theme of transregional. There is much to compare: the placing of the subject, the handling of empty
+  space and the texture of the material.'
+why_here_zh: Corpus Christi Procession - Google Art归入跨地域序列，着眼点在纪实照片与街巷两个面向：1860的这件作品可与同序列跨时段条目对照，也让跨地域摄影的脉络多一个坐标。
+why_here_en: In the transregional sequence, Corpus Christi Procession - Google Art (an unknown maker, 1860) is used as a documentary
+  photograph sample of the streets theme; entries from the same region and from elsewhere can be set against it, making shifts
+  in photography tradition visible.
 story_routes:
 - rock-to-canvas
 technique_tags:
@@ -112,14 +110,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1860, for comparison with related works across periods.
+purpose_en: Corpus Christi Procession - Google Art (an unknown maker, 1860) takes a documentary photograph spot in the transregional
+  sequence, linking works of the same region across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1860，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Corpus Christi Procession - Google Art（佚名，1860）在跨地域序列中占一个纪实照片的位置，便于比较同题材作品的构图与材料。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Corpus Christi Procession - Google Art](https://photo19c.chenhua.net/photos/1860s/auto-58cdcbcb-ac3a4f05.jpg)

@@ -69,16 +69,14 @@ note: '一张 2008 年 10 月 21 日由 ManoSeca 拍摄的喀仑丁山脉（Cali
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: c3e79880487e6c05ada60b10b0ce33e26588773a9a91bd68a71da474a587f5ba
-description_zh: 本页是一件收录于北美图像序列的彩色照片文献《喀仑丁山脉的岩群》，作者或署名为ManoSeca，年代著录为2008-10-21。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo of the Caliente Range rock formations taken by ManoSeca on October 21, 2008: Record titled "View
-  from the Caliente Range towards Selby Camp", source Wikimedia Commons, public domain. The picture shows the nearby rock
-  group and the distant ridge - looking towards the Carentine Mountains from Selby Campground: the nearby rock group is the
-  entrance, the distant ridge is the destination, and the foreground opens the door to the picture; low camera position, near
-  foreground, distant sea and sky, three layers of depth are arranged in one stone. The foreground is the "opening" that is
-  most ea'
-why_here_zh: 《喀仑丁山脉的岩群》（ManoSeca，2008-10-21）为北美序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Selby Campground, Selby Rocks from Caliente Range.jpg (ManoSeca, 2008-10-21) adds a 彩色照片 sample to the 北美 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Selby Campground, Selby Rocks from Caliente Range.jpg（ManoSeca，2008-10-21）——北美的彩色照片，风景题材，列在技艺主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: 'Selby Campground, Selby Rocks from Caliente Range.jpg (ManoSeca, 2008-10-21) sits under craft: North America,
+  colour photograph, landscape theme. It can be set against works on the landscape theme from other periods to see how a different
+  colour photograph treats the same subject.'
+why_here_zh: 在北美的风景题材条目之间，Selby Campground, Selby Rocks from Caliente Range.jpg（ManoSeca，2008-10-21）以彩色照片的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: Selby Campground, Selby Rocks from Caliente Range.jpg was chosen to give the North America sequence a colour
+  photograph work on the landscape theme (ManoSeca, 2008-10-21); it reads well against entries from the same region and from
+  other periods.
 story_routes:
 - body-fashion-gaze
 technique_tags:
@@ -100,7 +98,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 北美 sequence, dated 2008-10-21, for comparison with related works across periods.
+purpose_en: 'A colour photograph entry for the North America sequence: Selby Campground, Selby Rocks from Caliente Range.jpg
+  (ManoSeca, 2008-10-21), set beside works of the same region and period.'
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -111,10 +110,12 @@ image_bytes: 597832
 image_original_sha256: c48b95541766cdd085b3c0edae671f3c9b4f9ef4871d09540428616da94706e7
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件彩色照片样本，年代著录为2008-10-21，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Selby Campground, Selby Rocks from Caliente Range.jpg（ManoSeca，2008-10-21）补入北美序列，用来观察彩色照片在同一地区不同年代的变化。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

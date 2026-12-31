@@ -75,17 +75,14 @@ note: '一张 1900 年的纪实照片：波多黎各阿瓜迪亚（Aguadilla）�
   源站著录很简短：阿瓜迪亚的送葬队伍，1900 年。葬礼是社区生活的重大仪式，队列影像是社会史的珍贵材料：参与者、服饰、路线，记录的是一个社区如何面对死亡。世纪之交的波多黎各正处在美国接管后的社会转型期，这类影像记录了地方传统的延续。看这张照片先注意队列的排布与人物服饰，再找街道与建筑的背景——葬礼的秩序本身就是一种文化记录。葬礼队列的影像在加勒比社会史里是社区凝聚力的记录：参与者的人数、服饰与路线，都反映着地方的宗教与社会结构。私人收藏的这帧照片让一个小镇的仪式留存至今。加勒比小镇的葬礼影像记录了地方宗教与社区的交织：送葬队伍经过的街道与建筑，是社区空间的仪式性使用。这类照片在私人收藏里保存至今，说明影像在家族记忆里的分量。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Aguadilla - Funeral Procession》，作者或署名为R.Y. Young，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo from 1900: a funeral procession in Aguadilla, Puerto Rico. Record signed R.Y. Young,
-  from a private collection, made available via Wikimedia Commons, in the public domain.
-
-  The source account is brief: Funeral Procession at Aguadilla, 1900. Funerals are important rituals in community life, and
-  procession images are precious materials of social history: participants, costumes, and routes record how a community faces
-  death. At the turn of the century, Puerto Rico was in the midst of a period of social transition following the U.S. takeover,
-  and such images document the continu'
-why_here_zh: 《Aguadilla - Funeral Procession》（R.Y. Young，1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Aguadilla - Funeral Procession (R.Y. Young, 1900) adds a 纪实照片 sample to the 跨地域 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: Aguadilla - Funeral Procession（R.Y. Young，1900）以纪实照片完成，属于跨地域的街巷题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: Aguadilla - Funeral Procession (R.Y. Young, 1900) is a work from a transregional context in documentary photograph
+  on the streets theme. Composition, light and the handling of the material all reward a close look; catalogue details follow
+  the source page.
+why_here_zh: Aguadilla - Funeral Procession（R.Y. Young，1900）进入跨地域序列，补的是纪实照片与街巷题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: 'Two things secure Aguadilla - Funeral Procession (R.Y. Young, 1900) its place in the transregional sequence:
+  its documentary photograph medium and its comparability on the streets theme; set with works from elsewhere, photography
+  traditions can be seen in flux.'
 story_routes:
 - cave-tomb-temple
 technique_tags:
@@ -107,14 +104,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Adds R.Y. Young's Aguadilla - Funeral Procession (1900) to the transregional sequence as a further documentary
+  photograph sample to read alongside related works.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看跨地域纪实照片在这一时期的样子，可以把Aguadilla - Funeral Procession（R.Y. Young，1900）与同序列作品对照着读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Aguadilla - Funeral Procession](https://photo20c.chenhua.net/photos/1900s/auto-cb425c25-af5cab9a.jpg)

@@ -7,7 +7,7 @@ review_status: clean
 title: Market photographer, 1890s.jpg
 title_zh: 1890 年代市场摄影师
 year: 1890
-date_label: 1890s date QS:P571,+1890-00-00T00:00:00Z/8
+date_label: 1890s
 era: 19世纪
 kind: 历史影像
 theme: 历史
@@ -70,15 +70,13 @@ note: '一张 1890 年代的市场摄影师工作照：记录署名作者不详�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: e23fef5c1c3d734817caf432d5210c5425c6a6513a197af9435820686aa1e3c2
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《1890 年代市场摄影师》，作者或署名为Unknown author Unknown author，年代著录为1890s date QS:P571,+1890-00-00T00:00:00Z。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph of a market photographer at work from the 1890s: Attribution to unknown author, Wikimedia Commons,
-  public domain. The scene shows a photographer operating a landline camera in a market environment - in the 1890s, market
-  photography was part of the travel business: travelers and citizens were photographed in the market, and the photographer
-  set up a stall in the crowd with a full set of equipment. "Photography" itself was a service at the market. The landline
-  camera (view camera) was the standard form at the time: a wooden frame and a leather chamber connected the lens and frosted'
-why_here_zh: 《1890 年代市场摄影师》（Unknown author Unknown autho，1890s date QS:P571,+1890-00-00T00:00:00Z/8）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Market photographer, 1890s.jpg (Unknown author Unknown author, 1890s date QS:P571,+1890-00-00T00:00:00Z/8) adds
-  a 纪实照片 sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+description_zh: Market photographer, 1890s.jpg（佚名，1890）收在历史主题之下，欧洲，纪实照片，街巷题材。它可与同地区及跨年代的街巷题材作品对照，看同一种题材怎样被不同的纪实照片处理。
+description_en: an unknown maker's Market photographer, 1890s.jpg (1890) renders the streets theme in documentary photograph,
+  within the history line of Europe. Note how the view is framed, what is kept and what is left out, and the marks the material
+  leaves.
+why_here_zh: Market photographer, 1890s.jpg归入欧洲序列，着眼点在纪实照片与街巷两个面向：1890的这件作品可与同序列跨时段条目对照，也让欧洲摄影的脉络多一个坐标。
+why_here_en: 'Adding Market photographer, 1890s.jpg (an unknown maker, 1890) to the Europe sequence has to do with documentary
+  photograph and streets: it gives this thread one more comparable work and gives transregional comparison a foothold.'
 story_routes:
 - myth-epic-fable
 technique_tags:
@@ -100,8 +98,8 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1890s date QS:P571,+1890-00-00T00:00:00Z/8, for comparison with related
-  works across periods.
+purpose_en: Within the Europe sequence, Market photographer, 1890s.jpg (an unknown maker, 1890) provides a documentary photograph
+  point of comparison on the streets theme.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 19century
@@ -112,10 +110,13 @@ image_bytes: 120404
 image_original_sha256: ee71161a6158cb342e348e5c468b76dff8fcaadd7cbcd4df68fe85d6e36401d9
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1890s date QS:P571,+1890-00-00T00:00:00Z/8，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Market photographer, 1890s.jpg（佚名，1890）补入欧洲序列，用来观察纪实照片在同一地区不同年代的变化。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+date_label_en: 1890s
 ---
 
 

@@ -81,17 +81,14 @@ note: '一帧 1981 年的航天影像：STS-1 任务中「哥伦比亚号」抛�
   补充：画面中外挂箱底面与分离缝清晰，涂层色橙；帧出自 NASA 档案，由脐带舱内电影相机拍摄。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《STS-1 Space Shuttle Columbia discarded》，作者或署名为NASA，年代著录为1981。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A frame of aerospace image from 1981: Columbia jettisoned its external fuel tank during the STS-1 mission.
-  The source station record states: After the three main engines were shut down, the external tank separated from the orbiter.
-  The bottom of the external tank was photographed by a movie camera in the umbilical module. The crew was John Young and
-  Robert Crippen, NASA, public domain.
-
-  The external fuel tank is the only large "disposable" part of the space shuttle: it contains liquid hydrogen and liquid
-  oxygen for the seven main engines. After it is exhausted, it falls into the atmosphere and'
-why_here_zh: 《STS-1 Space Shuttle Columbia discarded》（NASA，1981）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: STS-1 Space Shuttle Columbia discarded (NASA, 1981) adds a 航天影像 sample to the 太空 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: STS-1 Space Shuttle Columbia discarded（NASA，1981）——太空的航天影像，远方题材，列在天地主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: STS-1 Space Shuttle Columbia discarded, made by NASA in 1981, is from space, in spaceflight image, on the
+  distance theme. It sits within the cosmos and the space sequence, to be read beside works of the same region and of other
+  periods; details follow the source page.
+why_here_zh: 在太空序列里，STS-1 Space Shuttle Columbia discarded（NASA，1981）是航天影像与远方题材的一件样本；与同地区及跨地域的作品对读，可看出太空摄影在年代与媒介上的延续。
+why_here_en: NASA's STS-1 Space Shuttle Columbia discarded (1981) appears in the space sequence for the texture of its spaceflight
+  image and its handling of the distance theme; placed with works from other periods, lines of continuity and break become
+  clearer.
 story_routes:
 - light
 technique_tags:
@@ -113,14 +110,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1981, for comparison with related works across periods.
+purpose_en: Adds NASA's STS-1 Space Shuttle Columbia discarded (1981) to the space sequence as a further spaceflight image
+  sample to read alongside related works.
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1981，便于与同地区及跨时段条目对照阅读。
+purpose_zh: STS-1 Space Shuttle Columbia discarded（NASA，1981）收入太空序列，让航天影像在这一段年代里有了可比对的一件。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![STS-1 Space Shuttle Columbia discarded](https://photo20c.chenhua.net/photos/1980s/auto-539c5adb-bf06475c.jpg)

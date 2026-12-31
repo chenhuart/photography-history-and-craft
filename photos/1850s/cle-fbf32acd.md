@@ -66,12 +66,14 @@ image_original_sha256: 3f8624b7823899422157965abd5b823ddb7d93e705b14bf9e483240c0
 image_processing: long-edge-1600-q85
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Dead Child On a Sofa》，作者或署名为作者不详（源站未著录），年代著录为c. 1855。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'c. 1855, across regions. Author unknown (original site not listed); Source: Cleveland Museum of Art, collection
-  number 2002.35. This is a photographic image.'
-why_here_zh: 《Dead Child On a Sofa》（作者不详（源站未著录），c. 1855）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Dead Child On a Sofa (作者不详（源站未著录）, c. 1855) adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: Dead Child On a Sofa（佚名，c. 1855）出自佚名之手，跨地域，纪实照片。它属于面孔题材，归在人间主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: Dead Child On a Sofa (an unknown maker, c. 1855) is a documentary photograph work from a transregional context
+  on the faces theme, set with the human world works of the sequence. Begin with the overall layout, then move to local detail
+  and surface.
+why_here_zh: 在跨地域序列中，Dead Child On a Sofa（佚名，c. 1855）被当作纪实照片与面孔题材的样本使用；同地区与跨地域条目都可与它对照，摄影传统在不同年代的变化由此显形。
+why_here_en: 'Two things secure Dead Child On a Sofa (an unknown maker, c. 1855) its place in the transregional sequence:
+  its documentary photograph medium and its comparability on the faces theme; set with works from elsewhere, photography traditions
+  can be seen in flux.'
 story_routes:
 - body-fashion-gaze
 technique_tags:
@@ -93,16 +95,19 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated c. 1855, for comparison with related works across periods.
+purpose_en: Adds an unknown maker's Dead Child On a Sofa (c. 1855) to the transregional sequence as a further documentary
+  photograph sample to read alongside related works.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为c. 1855，便于与同地区及跨时段条目对照阅读。
+purpose_zh: c. 1855的跨地域纪实照片参照：Dead Child On a Sofa，可与相邻时段的作品并置阅读。
 note: 《沙发上的死去的孩子》（Dead Child On a Sofa），约1855年摄于欧洲，作者不详，现藏美国克利夫兰艺术博物馆，馆藏编号 2002.35。这是一张典型的十九世纪中叶“逝者肖像”（post-mortem portrait）：在摄影术问世不久、曝光仍需数十秒的年代，家境尚可的家庭会请摄影师上门，为刚刚离世的孩子整理衣襟、安放在沙发或床榻上，拍下宛如沉睡的最后一幅肖像。它既是对夭折儿童的哀悼纪念，也折射出当时婴幼儿死亡率高企的社会现实。画面构图克制，光线柔和，乍看与普通家庭合影无异，正因如此常被摄影史与艺术史课程用来说明：摄影自诞生起就深深介入人类面对死亡与记忆的方式。克利夫兰艺术博物馆将其作为十九世纪摄影收藏的样本公开展示，图像属公有领域，可供教学与研究自由使用。据馆方著录，此件为十九世纪蛋白印相，入藏编号
   2002.35，属该馆摄影部藏品。读者若想核对尺寸、材质与递藏信息，可查阅克利夫兰艺术博物馆官网的开放数据页面；该馆以开放获取方式释出藏品数据与图像，方便教学与再使用。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Dead Child On a Sofa](https://photo19c.chenhua.net/photos/1850s/cle-fbf32acd-3f8624b7.jpg)

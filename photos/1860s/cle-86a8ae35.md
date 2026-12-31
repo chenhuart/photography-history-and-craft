@@ -77,17 +77,14 @@ note: '一帧摄于 1863 至 1870 年间的阿格拉照片：《阿格拉。泰�
   看这张照片先找泰姬陵与城市建筑的边界：白色大理石与红砂岩城市的对比；再看画面中的河流或道路——城市与陵墓的连接方式，就是 1860 年代阿格拉的空间逻辑。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Agra. The Taj, the Central of Principal City》，作者或署名为Samuel Bourne，年代著录为1863–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph of Agra taken between 1863 and 1870: "Agra. Agra. The Taj, the Central of Principal City. The
-  record is signed by Samuel Bourne (1834–1912, English). Currently in the collection of the Cleveland Museum of Art, accession
-  number 2024.5.38, open under CC0.
-
-  The source site does not attach a separate description of the scene; from the title, we can see that the scene juxtaposes
-  the Taj Mahal with the city of Agra: the mausoleum building and the city landscape are in the same frame, suggesting that
-  the Taj Mahal is not just in the wilderness, but a part of urban life. Judging from the a'
-why_here_zh: 《Agra. The Taj, the Central of Principal City》（Samuel Bourne，1863–70）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Agra. The Taj, the Central of Principal City (Samuel Bourne, 1863–70) adds a 纪实照片 sample to the 南亚 sequence for
-  comparison across periods, media and visual conventions.
+description_zh: 作为南亚的一件纪实照片，Agra. The Taj, the Central of Principal City（Samuel Bourne，1863–70）把街巷题材放在人间主题里呈现。看画面时可先找到视线落点，再看纪实照片的材质怎样改变观看的节奏。
+description_en: Under the human world comes the documentary photograph work Agra. The Taj, the Central of Principal City (Samuel
+  Bourne, 1863–70) from South Asia, on the streets theme. Watch how the eye is led, how light and dark are spread, and how
+  the surface of the material reads.
+why_here_zh: Samuel Bourne的Agra. The Taj, the Central of Principal City（1863–70）出现在南亚序列，凭的是纪实照片的质地与街巷的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。
+why_here_en: In the South Asia sequence, Agra. The Taj, the Central of Principal City (Samuel Bourne, 1863–70) serves as an
+  example of documentary photograph and streets imagery; set against works from the same region and elsewhere, it shows how
+  photography conventions carried on and changed over time.
 story_routes:
 - orientalism-countergaze
 technique_tags:
@@ -109,14 +106,17 @@ related:
 - aic-darjeeling-india-1860
 - cma-bullock-cart-delhi-1863
 - cma-shimla-and-the-taj-mahal-1860
-purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated 1863–70, for comparison with related works across periods.
+purpose_en: Brings Agra. The Taj, the Central of Principal City (Samuel Bourne, 1863–70) into the South Asia sequence as a
+  documentary photograph reference point for the streets theme.
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为1863–70，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 1863–70的南亚纪实照片参照：Agra. The Taj, the Central of Principal City，可与相邻时段的作品并置阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Agra. The Taj, the Central of Principal City](https://photo19c.chenhua.net/photos/1860s/cle-86a8ae35-ed632fb1.jpg)

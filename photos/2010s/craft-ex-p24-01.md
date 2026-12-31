@@ -72,17 +72,16 @@ note: '一张 2019 年 9 月 13 日拍摄的桌面照片：木桌上摊着文具
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 0bd4aee6d46b43573df762848ac5fcd630a3ae40045ffd4060af209513890154
-description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《计划会桌面》，作者或署名为Shixart1985，年代著录为2019-09-13 09:54:20。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A desktop photo taken on September 13, 2019: Stationery, notebooks and colored pencils are spread out on
-  a wooden table. Photographed by Shixart1985, licensed under CC BY 2.0; the title of the source site is "Planning meeting
-  on wooden table with stationery, notebooks and colored pencils".
-
-  The original note reads "the predecessor of the shooting plan": the tabletop of a planning meeting - what to shoot, how
-  to shoot, and in what order, written down on paper before shooting. Notebooks, sticky notes and colored pens are all the
-  props for this scene, and they are also the minimum configuration fo'
-why_here_zh: 《计划会桌面》（Shixart1985，2019-09-13 09:54:20）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Working on a planning session with stationery items, notebook, and col (Shixart1985, 2019-09-13 09:54:20) adds
-  a 彩色照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: Working on a planning session with stationery items, notebook, and colorful pencils on a wooden desk.jpg（Shixart1985，2019-09-13
+  09:54:20）收在技艺主题之下，跨地域，彩色照片，技艺题材。它可与同地区及跨年代的技艺题材作品对照，看同一种题材怎样被不同的彩色照片处理。
+description_en: The transregional work Working on a planning session with stationery items, notebook, and colorful pencils
+  on a wooden desk.jpg (Shixart1985, 2019-09-13 09:54:20) is made in colour photograph. Note the arrangement of the subject,
+  the setting behind it, and the grain and marks particular to the colour photograph.
+why_here_zh: 在跨地域序列中，Working on a planning session with stationery items, notebook, and colorful pencils on a wooden desk.jpg（Shixart1985，2019-09-13
+  09:54:20）被当作彩色照片与技艺题材的样本使用；同地区与跨地域条目都可与它对照，摄影传统在不同年代的变化由此显形。
+why_here_en: In the transregional sequence, Working on a planning session with stationery items, notebook, and colorful pencils
+  on a wooden desk.jpg (Shixart1985, 2019-09-13 09:54:20) is used as a colour photograph sample of the 技艺 theme; entries from
+  the same region and from elsewhere can be set against it, making shifts in photography tradition visible.
 story_routes:
 - body
 technique_tags:
@@ -104,7 +103,9 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2019-09-13 09:54:20, for comparison with related works across periods.
+purpose_en: Working on a planning session with stationery items, notebook, and colorful pencils on a wooden desk.jpg (Shixart1985,
+  2019-09-13 09:54:20) fills a colour photograph place in the transregional sequence, allowing comparison of composition and
+  materials.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -115,10 +116,13 @@ image_bytes: 299361
 image_original_sha256: fe54020a9f28b27bdfd00055ba0d99f90699b0f26c6b00c7376342b9603e838f
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2019-09-13 09:54:20，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Working on a planning session with stationery items, notebook, and colorful pencils on a wooden desk.jpg（Shixart1985，2019-09-13
+  09:54:20）在跨地域序列中占一个彩色照片的位置，便于比较同题材作品的构图与材料。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

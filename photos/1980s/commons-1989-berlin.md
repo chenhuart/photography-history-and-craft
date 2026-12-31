@@ -79,17 +79,12 @@ note: '一张 1989 年 11 月的纪实照片：柏林墙尚未倒塌，有人已
   补充：画面中表演者立于墙顶，下方黑红三色涂鸦横幅绘有冲锋锤与喷绘文字；帧出自维基共享资源档案影像。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《有人在柏林墙上玩杂耍》，作者或署名为作者不详（源站未著录），年代著录为1989-11。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo from November 1989: The Berlin Wall has not yet fallen, but someone is already standing
-  on it and juggling. Uncredited author, sourced from Wikimedia Commons, licensed under CC BY-SA 3.0. The source station record
-  states: The black and red graffiti banner under the wall is painted with a pair of assault hammers, alluding to the movie
-  "The Wall", and there is also spray-painted text on the banner.
-
-  After the wall opened on November 9, 1989, the Berlin Wall transformed from a "death strip" into a square: some climbed
-  up to dance, some spray-painted, and some performed. This va'
-why_here_zh: 《有人在柏林墙上玩杂耍》（作者不详（源站未著录），1989-11）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 有人在柏林墙上玩杂耍 (作者不详（源站未著录）, 1989-11) adds a 纪实照片 sample to the 欧洲 sequence for comparison across periods, media
-  and visual conventions.
+description_zh: 有人在柏林墙上玩杂耍（佚名，1989-11）——欧洲的纪实照片，权利题材，列在世事主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: Under human affairs comes the documentary photograph work 有人在柏林墙上玩杂耍 (an unknown maker, 1989-11) from Europe,
+  on the rights theme. Watch how the eye is led, how light and dark are spread, and how the surface of the material reads.
+why_here_zh: 选入有人在柏林墙上玩杂耍，是为了给欧洲序列的权利题材补一件纪实照片（佚名，1989-11）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。同地区与跨年代的作品都可以与它并读。
+why_here_en: Placed in the Europe sequence, 有人在柏林墙上玩杂耍 (an unknown maker, 1989-11) adds a documentary photograph sample and
+  a reference point for the rights theme; read with works from the same region and beyond, the thread becomes fuller.
 story_routes:
 - material
 technique_tags:
@@ -111,14 +106,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1989-11, for comparison with related works across periods.
+purpose_en: 有人在柏林墙上玩杂耍 (an unknown maker, 1989-11) fills a documentary photograph place in the Europe sequence, allowing comparison
+  of composition and materials.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1989-11，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为欧洲序列添一件纪实照片：有人在柏林墙上玩杂耍，佚名，1989-11——可与跨年代条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![有人在柏林墙上玩杂耍](https://photo20c.chenhua.net/photos/1980s/commons-1989-berlin-d5de7b51.jpg)

@@ -75,17 +75,14 @@ note: '一张 1855 年的照片：题名「卢浮宫，里沃利街立面，巴�
   看这张照片先找立面的重复单元：拱廊、窗洞与屋顶线的连续节奏——鲍尔多斯拍的是「秩序感」，第二帝国的巴黎正需要这种被拍摄的秩序。这张立面记录同时是城市规划史的档案——里沃利街改造前的巴黎街景，在鲍尔多斯之后只存在于照片里。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Louvre, Façade rue de Rivoli, Paris》，作者或署名为Édouard Baldus，年代著录为1855。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo from 1855: titled "Louvre, Façade rue de Rivoli, Paris" (Louvre, Façade rue de Rivoli, Paris), the
-  subject of the picture is the Rivoli Street facade of the Louvre in Paris. Record signed Édouard Baldus (1813–1889), Cleveland
-  Museum of Art, no. 2021.214, open CC0.
-
-  The Rue Rivoli facade is the street frontage of the "Northern Wing" of the Louvre. It was designed by architects Lany and
-  Visconti in the mid-19th century. The long facade, arcades and continuous window openings form one of the most orderly streets
-  in Paris. Baldos was commissioned by the Second Republic to photograph French'
-why_here_zh: 《Louvre, Façade rue de Rivoli, Paris》（Édouard Baldus，1855）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Louvre, Façade rue de Rivoli, Paris (Édouard Baldus, 1855) adds a 纪实照片 sample to the 欧洲 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Louvre, Façade rue de Rivoli, Paris（Édouard Baldus，1855）收在人间主题之下，欧洲，纪实照片，街巷题材。它可与同地区及跨年代的街巷题材作品对照，看同一种题材怎样被不同的纪实照片处理。
+description_en: 'Louvre, Façade rue de Rivoli, Paris (Édouard Baldus, 1855) is executed in documentary photograph and belongs
+  to the streets theme of Europe. There is much to compare: the placing of the subject, the handling of empty space and the
+  texture of the material.'
+why_here_zh: Louvre, Façade rue de Rivoli, Paris（Édouard Baldus，1855）在欧洲序列中的位置由两点决定：纪实照片的媒材身份，以及街巷题材上的可比性；与跨地区作品并置，可见摄影传统的流变。
+why_here_en: In the Europe sequence, Louvre, Façade rue de Rivoli, Paris (Édouard Baldus, 1855) is used as a documentary photograph
+  sample of the streets theme; entries from the same region and from elsewhere can be set against it, making shifts in photography
+  tradition visible.
 story_routes:
 - workshop-workshop-collector
 technique_tags:
@@ -107,14 +104,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1855, for comparison with related works across periods.
+purpose_en: In the Europe sequence, Louvre, Façade rue de Rivoli, Paris (Édouard Baldus, 1855) serves as a documentary photograph
+  example of streets imagery.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1855，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看欧洲纪实照片在这一时期的样子，可以把Louvre, Façade rue de Rivoli, Paris（Édouard Baldus，1855）与同序列作品对照着读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Louvre, Façade rue de Rivoli, Paris](https://photo19c.chenhua.net/photos/1850s/cle-fd3e8dd1-5a5a1b02.jpg)

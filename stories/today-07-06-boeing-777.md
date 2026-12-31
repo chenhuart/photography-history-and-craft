@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Aviacionavion.png
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:American_Airlines_Boeing_777-200ER_N788AN_landing_gear_and_flaps.jpg
 chapters:
 - title: 缘起
   text: 波音777最大起飞重量（MTOW）为247—299吨（545,000—660,000磅）。波音777初始型号包含最先推出的777-200、1997年推出较长航程的-200ER、以及1998年推出加长10.13米（33.25英尺）的777-300。这些777经典客机由推力343—436千牛顿（77,200—98,000磅力）的通用电气GE90、普惠PW4000或罗尔斯罗伊斯遄达800发动机提供动力。后续在2004年推出777-300ER，其最大起飞重量为318—352吨（700,000—775,000磅），并在2006年和2009年分别推出777-200LR和777F货机。这些型号的唯一选项是推力110000磅的GE90发动机，还具有扩展的后掠式翼梢小翼。2013年11月，波音宣布开发777X-8和-9型号，并计划采用带折叠翼尖的复合材料机翼和通用电气GE9X发动机。
@@ -40,9 +42,10 @@ chapters:
     caption: 波音777 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 77
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 波音777（英语：Boeing 777，通常被称为“Triple Seven”）是由波音民用飞机集团开发和制造的长程宽体客机，也是世界上最大的双发动机喷气式客机。777旨在弥补波音其他宽体机型（双发动机767和四发动机747）之间的空缺，并取代麦道DC-10和洛克希德L-1011三发动机喷气机等旧机型。波音777计划是波音公司与八家主要航空公司协商制定的，并于1990年1月举行了第一次会议，随后在联合航空公司的订单下于10月启动。777原型机于1994年4月推出，并于6月首飞。1995年6月开始由启始客户美国联合航空公司运营777，其更长航程的型号777-300ER于2000年推出，并于2004年首次交付。 波音777客舱宽近6米，其设计可一排容纳十张座椅，其典型的三舱布局可搭载301至368名乘客，航程为5240-8555海里（9704-15844公里），777不但以其大直径涡扇发动机、六轮主起落架、全圆形机身横截面、和叶片形尾翼为特色，且为第一款配置电传的波音飞机。

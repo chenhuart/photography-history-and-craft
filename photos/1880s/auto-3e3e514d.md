@@ -87,17 +87,14 @@ note: '一幅 1883 年的版画：《New York and Brooklyn Bridge (1883) - Plate
   看这幅版画先找五条通道的分层——步行道居中、铁路与车行道分列两侧；再想俯瞰视角的稀缺：全貌只有一个视点能拍全。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的版画文献《New York and Brooklyn Bridge (1883) - Plate 2》，作者或署名为佚名，年代著录为1883。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1883 engraving: New York and Brooklyn Bridge (1883) - Plate 2, by unknown author; source Wikimedia Commons,
-  public domain.
-
-  The source station recording explains the perspective: the picture looks down from the top of the Brooklyn Tower to the
-  bridge and looks towards New York - the center is a pedestrian path, the two sides are railway tracks, and the outer two
-  are vehicle lanes; this is the only perspective that can capture the entire five channels of the bridge in one picture.
-  Printmaking (photograph printing) was the main method of image dissemination in the 19th century. The commemorati'
-why_here_zh: 《New York and Brooklyn Bridge (1883) - Plate 2》（佚名，1883）为北美序列提供一件版画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: New York and Brooklyn Bridge (1883) - Plate 2 (Anonymous, 1883) adds a 版画 sample to the 北美 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: New York and Brooklyn Bridge (1883) - Plate 2（佚名，1883）——北美的版画，街巷题材，列在人间主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: New York and Brooklyn Bridge (1883) - Plate 2, made by an unknown maker in 1883, is from North America, in
+  print, on the streets theme. It sits within the human world and the North America sequence, to be read beside works of the
+  same region and of other periods; details follow the source page.
+why_here_zh: 给北美序列添上New York and Brooklyn Bridge (1883) - Plate 2（佚名，1883），理由与版画和街巷有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: In the North America sequence, New York and Brooklyn Bridge (1883) - Plate 2 (an unknown maker, 1883) is used
+  as a print sample of the streets theme; entries from the same region and from elsewhere can be set against it, making shifts
+  in photography tradition visible.
 story_routes:
 - faith-visualized
 technique_tags:
@@ -119,14 +116,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 版画 sample to the 北美 sequence, dated 1883, for comparison with related works across periods.
+purpose_en: New York and Brooklyn Bridge (1883) - Plate 2 (an unknown maker, 1883) fills a print place in the North America
+  sequence, allowing comparison of composition and materials.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件版画样本，年代著录为1883，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看北美版画在这一时期的样子，可以把New York and Brooklyn Bridge (1883) - Plate 2（佚名，1883）与同序列作品对照着读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![New York and Brooklyn Bridge (1883) - Plate 2](https://photo19c.chenhua.net/photos/1880s/auto-3e3e514d-b5e0d5b4.jpg)

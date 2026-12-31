@@ -70,17 +70,13 @@ note: '一张 2020 年 1 月 23 日拍摄的测光表照片：高森（Gossen）
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 41ff31ba279205442868c4d3936c17fd475387d2ce203579f2888be2fb0df623
-description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《Gossen Sixtar 测光表》，作者或署名为Raimond Spekking，年代著录为2020-01-23。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo of a light meter taken on January 23, 2020: Gossen Sixtar light meter, photographed by Raimond Spekking,
-  licensed under CC BY-SA 4.0; the source site number contains "Sixtar-7592".
-
-  The original note reads "ETTR''s reading tool": the incident reading is non-reflective metering, and is more stable than
-  the reflective type in dark scenes and backlights. It is a common tool for ETTR to determine exposure. Expose To The Right
-  (ETTR, Expose To The Right): Try to keep the histogram to the right without overexposing it to maximize the signal-to-noise
-  ratio. The incident light meter reads the li'
-why_here_zh: 《Gossen Sixtar 测光表》（Raimond Spekking，2020-01-23）为欧洲序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Gossen Sixtar-7592.jpg (Raimond Spekking, 2020-01-23) adds a 彩色照片 sample to the 欧洲 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: Gossen Sixtar-7592.jpg（Raimond Spekking，2020-01-23）为欧洲的彩色照片作品，题材属技艺，与同序列的技艺主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: Gossen Sixtar-7592.jpg (Raimond Spekking, 2020-01-23) is a colour photograph work from Europe on the 技艺 theme,
+  set with the craft works of the sequence. Begin with the overall layout, then move to local detail and surface.
+why_here_zh: 在欧洲序列里，Gossen Sixtar-7592.jpg（Raimond Spekking，2020-01-23）是彩色照片与技艺题材的一件样本；与同地区及跨地域的作品对读，可看出欧洲摄影在年代与媒介上的延续。
+why_here_en: In the Europe sequence, Gossen Sixtar-7592.jpg (Raimond Spekking, 2020-01-23) serves as an example of colour
+  photograph and 技艺 imagery; set against works from the same region and elsewhere, it shows how photography conventions carried
+  on and changed over time.
 story_routes:
 - orientalism-countergaze
 technique_tags:
@@ -102,7 +98,8 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated 2020-01-23, for comparison with related works across periods.
+purpose_en: Gossen Sixtar-7592.jpg (Raimond Spekking, 2020-01-23) takes a colour photograph spot in the Europe sequence, linking
+  works of the same region across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -113,10 +110,12 @@ image_bytes: 460208
 image_original_sha256: 76a784e04de819732d07507b5ccfc5a6bf601af0528a133e8b3ea50f8c4446ed
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件彩色照片样本，年代著录为2020-01-23，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Gossen Sixtar-7592.jpg（Raimond Spekking，2020-01-23）在欧洲序列中占一个彩色照片的位置，便于比较同题材作品的构图与材料。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

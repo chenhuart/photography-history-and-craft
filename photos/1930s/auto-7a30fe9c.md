@@ -85,17 +85,16 @@ note: '一张 1930 年代的施工纪实照片：双层巴士，用于把 Six Co
   看这张照片先找巴士的容量标识与路线——一张照片里的班车，是万人工程的后勤史；大萧条时期最大工程的运转，靠的就是这类不起眼的记录。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Double-decked coach used in transporting Six Companies, Inc., workmen from Bould》，作者或署名为作者不详（源站未著录），年代著录为1930s。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary construction photo from the 1930s: a double-decker bus used to transport Six Companies, Inc.
-  workers from Boulder City to the dam site, capacity 150 people. Image from the U.S. National Archives (NARA 293924), part
-  of the series documenting dam construction. Unattributed record, released via Wikimedia Commons, public domain.
-
-  The main body of the picture is a double-decker bus: the vehicle, possible workers, and the road at the construction site
-  constitute the scene; the logistics nature of the project in the photo is clear - it is a construction record, recording
-  the "blood vesse'
-why_here_zh: 《Double-decked coach used in transporting Six Compa》（作者不详（源站未著录），1930s）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Double-decked coach used in transporting Six Companies, Inc., workmen  (作者不详（源站未著录）, 1930s) adds a 纪实照片 sample
-  to the 北美 sequence for comparison across periods, media and visual conventions.
+description_zh: 北美的劳作题材作品Double-decked coach used in transporting Six Companies, Inc., workmen from Boulder City to dam, Capacity
+  150 men - NARA - 293924（佚名，1930s）以纪实照片完成。读这张图时不妨留意主体的安排、背景的衬托，以及纪实照片特有的质感与痕迹。
+description_en: Double-decked coach used in transporting Six Companies, Inc., workmen from Boulder City to dam, Capacity 150
+  men - NARA - 293924 (an unknown maker, 1930s) — documentary photograph from North America, labour theme, listed under the
+  human world. Composition, light and material can all serve as entry points for comparison with other works in the sequence.
+why_here_zh: Double-decked coach used in transporting Six Companies, Inc., workmen from Boulder City to dam, Capacity 150
+  men - NARA - 293924归入北美序列，着眼点在纪实照片与劳作两个面向：1930s的这件作品可与同序列跨时段条目对照，也让北美摄影的脉络多一个坐标。
+why_here_en: 'Adding Double-decked coach used in transporting Six Companies, Inc., workmen from Boulder City to dam, Capacity
+  150 men - NARA - 293924 (an unknown maker, 1930s) to the North America sequence has to do with documentary photograph and
+  labour: it gives this thread one more comparable work and gives transregional comparison a foothold.'
 story_routes:
 - pilgrimage-trade-court
 technique_tags:
@@ -117,14 +116,19 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1930s, for comparison with related works across periods.
+purpose_en: Double-decked coach used in transporting Six Companies, Inc., workmen from Boulder City to dam, Capacity 150 men
+  - NARA - 293924 (an unknown maker, 1930s) is added to the North America sequence for its documentary photograph treatment
+  of the labour theme.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1930s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Double-decked coach used in transporting Six Companies, Inc., workmen from Boulder City to dam, Capacity 150
+  men - NARA - 293924（佚名，1930s）放进北美摄影的劳作线索，与同序列的纪实照片作品互相参看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Double-decked coach used in transporting Six Companies, Inc., workmen from Boulder City to dam, Capacity 150 men - NARA - 293924](https://photo20c.chenhua.net/photos/1930s/auto-7a30fe9c-65026804.jpg)

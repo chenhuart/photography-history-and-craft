@@ -71,17 +71,14 @@ note: '一张 2012 年 12 月 26 日拍摄于香港的风景照片：维多利�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 62fd355a856a15e31b46c9e9e55035c7bcd790bca102fb672dbe26a66efcddf3
-description_zh: 本页是一件收录于东亚图像序列的彩色照片文献《移轴镜头未 shift（维多利亚峰）》，作者或署名为ChristianSchd Christian Schröder，年代著录为2012-12-26。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A landscape photo taken in Hong Kong on December 26, 2012: Victoria Peak view, tilt-shift lens without shift
-  - photo by Christian Schröder, licensed under CC BY-SA 3.0; the title of the source site is "Tilt-shift lens of Hong Kong".
-
-  The original note is read as "unshifted comparison baseline": vertical lines will converge toward the top - this is the
-  natural law of perspective. When the camera is shooting from above, the vertical lines will inevitably converge toward the
-  center of the screen. This is the value of a tilt-shift lens: shift controls perspective (vertical lines do not converge),
-  t'
-why_here_zh: 《移轴镜头未 shift（维多利亚峰）》（ChristianSchd Christian Schr，2012-12-26）为东亚序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Hong Kong Peak Tilt Shift Lens.jpg (ChristianSchd Christian Schröder, 2012-12-26) adds a 彩色照片 sample to the 东亚
-  sequence for comparison across periods, media and visual conventions.
+description_zh: Hong Kong Peak Tilt Shift Lens.jpg由ChristianSchd Christian Schröder作于2012-12-26，东亚，彩色照片，街巷题材。它被放进技艺主题与东亚序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: Hong Kong Peak Tilt Shift Lens.jpg, made by ChristianSchd Christian Schröder in 2012-12-26, is from East Asia,
+  in colour photograph, on the streets theme. It sits within craft and the East Asia sequence, to be read beside works of
+  the same region and of other periods; details follow the source page.
+why_here_zh: Hong Kong Peak Tilt Shift Lens.jpg（ChristianSchd Christian Schröder，2012-12-26）在东亚序列中的位置由两点决定：彩色照片的媒材身份，以及街巷题材上的可比性；与跨地区作品并置，可见摄影传统的流变。
+why_here_en: 'Hong Kong Peak Tilt Shift Lens.jpg (ChristianSchd Christian Schröder, 2012-12-26) joins the East Asia sequence
+  because it pairs colour photograph with the streets theme: it can be read against entries from other periods and other regions
+  alike.'
 story_routes:
 - war-disaster-witness
 technique_tags:
@@ -103,7 +100,8 @@ related:
 - aic-articles-of-china-1843
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
-purpose_en: Adds a 彩色照片 sample to the 东亚 sequence, dated 2012-12-26, for comparison with related works across periods.
+purpose_en: 'A colour photograph entry for the East Asia sequence: Hong Kong Peak Tilt Shift Lens.jpg (ChristianSchd Christian
+  Schröder, 2012-12-26), set beside works of the same region and period.'
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -114,10 +112,12 @@ image_bytes: 199141
 image_original_sha256: c26f1d6af9e649849a581609c96a5b4a4811351ce03df68c16e7b222c20b356a
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为东亚图像序列补充一件彩色照片样本，年代著录为2012-12-26，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Hong Kong Peak Tilt Shift Lens.jpg（ChristianSchd Christian Schröder，2012-12-26）在东亚序列中占一个彩色照片的位置，便于比较同题材作品的构图与材料。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

@@ -84,17 +84,14 @@ note: '一帧 1975 年 7 月的航天影像：阿波罗-联盟测试计划期间
   看这帧影像先找舱口的宽度：两个人与一台相机，挤在两个国家飞船的接缝处——太空握手的物理尺寸。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《Cosmonaut Lenov and Astronaut Stafford during ASTP visit (ast-3-191)》，作者或署名为NASA，年代著录为1975-07。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A space image from July 1975: American astronaut Stafford meets Soviet cosmonaut Leonov at the hatch during
-  the Apollo-Soyuz test program, number AST-03-191, taken between July 17 and 19. The source station record stated: Leonov
-  was in the Soyuz orbital module, Stafford was in the Apollo docking module, and Leonov was holding a camera in his hand.
-  Record attribution NASA, public domain.
-
-  The "visit" after the docking is completed is the most watched part of this mission: for the first time, people from the
-  two systems entered each other''s cabins in orbit. Leonov was the Soviet Union''s first ext'
-why_here_zh: 《Cosmonaut Lenov and Astronaut Stafford during ASTP》（NASA，1975-07）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Cosmonaut Lenov and Astronaut Stafford during ASTP visit (ast-3-191) (NASA, 1975-07) adds a 航天影像 sample to the
-  太空 sequence for comparison across periods, media and visual conventions.
+description_zh: 作为太空的一件航天影像，Cosmonaut Lenov and Astronaut Stafford during ASTP visit (ast-3-191)（NASA，1975-07）把远方题材放在天地主题里呈现。看画面时可先找到视线落点，再看航天影像的材质怎样改变观看的节奏。
+description_en: Under the cosmos comes the spaceflight image work Cosmonaut Lenov and Astronaut Stafford during ASTP visit
+  (ast-3-191) (NASA, 1975-07) from space, on the distance theme. Watch how the eye is led, how light and dark are spread,
+  and how the surface of the material reads.
+why_here_zh: 在太空序列中，Cosmonaut Lenov and Astronaut Stafford during ASTP visit (ast-3-191)（NASA，1975-07）被当作航天影像与远方题材的样本使用；同地区与跨地域条目都可与它对照，摄影传统在不同年代的变化由此显形。
+why_here_en: Placed in the space sequence, Cosmonaut Lenov and Astronaut Stafford during ASTP visit (ast-3-191) (NASA, 1975-07)
+  adds a spaceflight image sample and a reference point for the distance theme; read with works from the same region and beyond,
+  the thread becomes fuller.
 story_routes:
 - landscape-empire-survey
 technique_tags:
@@ -116,14 +113,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1975-07, for comparison with related works across periods.
+purpose_en: 'A spaceflight image entry for the space sequence: Cosmonaut Lenov and Astronaut Stafford during ASTP visit (ast-3-191)
+  (NASA, 1975-07), set beside works of the same region and period.'
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1975-07，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Cosmonaut Lenov and Astronaut Stafford during ASTP visit (ast-3-191)——太空序列中的航天影像条目（1975-07），供与同地区及跨区域的远方题材作品对读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Cosmonaut Lenov and Astronaut Stafford during ASTP visit (ast-3-191)](https://photo20c.chenhua.net/photos/1970s/auto-a1f442c5-15c19b90.jpg)

@@ -7,7 +7,7 @@ review_status: clean
 title: George Washington Carver c1910 - Restoration.jpg
 title_zh: 乔治·华盛顿·卡普弗（约1910）
 year: 1910
-date_label: circa 1910 date QS:P,+1910-00-00T00:00:00Z/9,P1480,Q5727902
+date_label: 约1910
 era: 20世纪
 kind: 历史影像
 theme: 历史
@@ -68,15 +68,13 @@ note: '一张乔治·华盛顿·卡弗肖像的棕调修复版照片，约 1910 
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: e039bde18e8ba7335c89304768292cc763bf4ec5f27dc2e421e233d84954f9b7
-description_zh: 本页是一件收录于北美图像序列的摄影文献《乔治·华盛顿·卡普弗（约1910）》，作者或署名为Adam Cuerden，年代著录为circa 1910 date QS:P,+1910-00-00T00:00:0。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: A sepia-toned restoration of the portrait of George Washington Carver, circa 1910, credited to Adam Cuerden
-  (restorer), from Wikimedia Commons, public domain. In the picture, Carver is in formal attire, with a cane and a gentle
-  gaze. He is an African-American professor of agriculture at Alabama Tech. He is famous for his research on peanuts and soybeans.
-  He is one of the most public researchers in the history of American science and civil rights. The restored version presents
-  a two-tone process in which the dark parts are cooler and the bright parts are warmer. This is an intuitive example of
-why_here_zh: 《乔治·华盛顿·卡普弗（约1910）》（Adam Cuerden，circa 1910 date QS:P,+1910-00-00T00:00:00Z/9,P1480,Q5727902）为北美序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: George Washington Carver c1910 - Restoration.jpg (Adam Cuerden, circa 1910 date QS:P,+1910-00-00T00:00:00Z/9,P1480,Q5727902)
-  adds a 摄影 sample to the 北美 sequence for comparison across periods, media and visual conventions.
+description_zh: 北美的历史主题下收有面孔题材的摄影作品George Washington Carver c1910 - Restoration.jpg（Adam Cuerden，1910）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: 'George Washington Carver c1910 - Restoration.jpg (Adam Cuerden, 1910) sits under history: North America,
+  photography, faces theme. It can be set against works on the faces theme from other periods to see how a different photography
+  treats the same subject.'
+why_here_zh: 选入George Washington Carver c1910 - Restoration.jpg，是为了给北美序列的面孔题材补一件摄影（Adam Cuerden，1910）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: 'George Washington Carver c1910 - Restoration.jpg (Adam Cuerden, 1910) joins the North America sequence because
+  it pairs photography with the faces theme: it can be read against entries from other periods and other regions alike.'
 story_routes:
 - myth-epic-fable
 technique_tags:
@@ -98,8 +96,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 摄影 sample to the 北美 sequence, dated circa 1910 date QS:P,+1910-00-00T00:00:00Z/9,P1480,Q5727902, for comparison
-  with related works across periods.
+purpose_en: George Washington Carver c1910 - Restoration.jpg (Adam Cuerden, 1910) takes a photography spot in the North America
+  sequence, linking works of the same region across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 20century
@@ -110,10 +108,13 @@ image_bytes: 401787
 image_original_sha256: de25ff3cb9b7c0e1c8a69d4ed35f75f814be0da3c0406574a07cad0821f44c8e
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件摄影样本，年代著录为circa 1910 date QS:P,+1910-00-00T00:00:00Z/9,P1480,Q5727902，便于与同地区及跨时段条目对照阅读。
+purpose_zh: George Washington Carver c1910 - Restoration.jpg（Adam Cuerden，1910）是北美序列新收的摄影样本，可与历史主题下的其他作品互看。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+date_label_en: 约1910
 ---
 
 

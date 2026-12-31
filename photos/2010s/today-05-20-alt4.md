@@ -47,19 +47,14 @@ event_group_topic: 2013年穆尔龙卷风
 event_group_size: 12
 event_audit_review_status: ai_heuristic
 image_sha256: c6651cfa06e14bcccf87b1d7deb8fdb9134bff40ad7c2000f80c86a01bc58112
-description_zh: 本页是一件收录于世界图像序列的摄影文献《2013年穆尔龙卷风 · 影像 4》，作者或署名为SFC Kendall James，年代著录为2013-05-20。它来自Commons，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Historical images related to the 2013 Moore Tornado. Source: Wikimedia Commons. Second theme: Another historical
-  clue from the same day.
-
-  This is a related historical image of the May 20, 2013 "Moore Tornado" theme, but the image itself is eight days after the
-  theme anchor: from the file name, it is of May 28, 2013, Oklahoma Governor Mary Fallin (second from right) standing with
-  a family who survived the tornado. Record signed by Army Sergeant Major Kendall James, source Wikimedia Commons, public
-  domain.
-
-  Topic Anchor Story: An EF5 tornado struck Moore on May 20, killing 24 people and injuring 2'
-why_here_zh: 《2013年穆尔龙卷风 · 影像 4》（SFC Kendall James，2013-05-20）为世界序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 2013年穆尔龙卷风 · 影像 4 (SFC Kendall James, 2013-05-20) adds a 摄影 sample to the 世界 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: 2013年穆尔龙卷风 · 影像 4（SFC Kendall James，2013-05-20）为世界的摄影作品，题材属事件，与同序列的历史主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: 2013年穆尔龙卷风 · 影像 4, made by SFC Kendall James in 2013-05-20, is from around the world, in photography, on the
+  events theme. It sits within history and the worldwide sequence, to be read beside works of the same region and of other
+  periods; details follow the source page.
+why_here_zh: 世界序列用2013年穆尔龙卷风 · 影像 4（SFC Kendall James，2013-05-20）来代表摄影在事件题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: In the worldwide sequence, 2013年穆尔龙卷风 · 影像 4 (SFC Kendall James, 2013-05-20) is used as a photography sample
+  of the events theme; entries from the same region and from elsewhere can be set against it, making shifts in photography
+  tradition visible.
 story_routes:
 - light
 technique_tags:
@@ -81,7 +76,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 摄影 sample to the 世界 sequence, dated 2013-05-20, for comparison with related works across periods.
+purpose_en: 2013年穆尔龙卷风 · 影像 4 (SFC Kendall James, 2013-05-20) joins the worldwide sequence as a photography point of reference
+  on the events theme.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -92,10 +88,12 @@ image_bytes: 306739
 image_original_sha256: c29fd5ed9b139a78b8029ed361c86dba510d34ed67596065c363d466e3499d3a
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为世界图像序列补充一件摄影样本，年代著录为2013-05-20，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把2013年穆尔龙卷风 · 影像 4（2013-05-20）放在世界历史主题下，作为摄影样本与同序列作品互参。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 与「2013年穆尔龙卷风」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。

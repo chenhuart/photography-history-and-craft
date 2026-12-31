@@ -80,17 +80,13 @@ note: '一帧 2011 年 7 月的航天影像：灯光照亮的 STS-135 任务「�
   看这帧影像先找被推回的服务结构：退场的是设备，留下的是「最后一次」的重量；最后一次的重量，靠照片来称。最后一次的重量靠照片来称，这帧影像就是秤。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《Brightly lit STS-135 on launch pad 39a》，作者或署名为Bill Ingalls，年代著录为2011。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A July 2011 spaceflight image of the illuminated STS-135 mission Atlantis on launch pad 39A. Source station
-  recording shows the Rotating Service Structure (RSS) being pushed back on Thursday, July 7, 2011. Record attributed to Bill
-  Ingalls, NASA work, public domain.
-
-  STS-135 is the last flight of the space shuttle program: Atlantis''s mission is not to deploy anything, but to "leave the
-  opportunity to the next one" - it can be a rescue ship if something goes wrong with the space station. Pushing back the
-  service structure is the last ritual before launch: the machine gets out of the way, and the'
-why_here_zh: 《Brightly lit STS-135 on launch pad 39a》（Bill Ingalls，2011）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Brightly lit STS-135 on launch pad 39a (Bill Ingalls, 2011) adds a 航天影像 sample to the 太空 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Bill Ingalls的Brightly lit STS-135 on launch pad 39a（2011）以航天影像呈现街巷题材，属于太空的人间一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: Brightly lit STS-135 on launch pad 39a, made by Bill Ingalls in 2011, is from space, in spaceflight image,
+  on the streets theme. It sits within the human world and the space sequence, to be read beside works of the same region
+  and of other periods; details follow the source page.
+why_here_zh: 在太空序列里，Brightly lit STS-135 on launch pad 39a（Bill Ingalls，2011）是航天影像与街巷题材的一件样本；与同地区及跨地域的作品对读，可看出太空摄影在年代与媒介上的延续。
+why_here_en: Brightly lit STS-135 on launch pad 39a (Bill Ingalls, 2011) is in the space sequence because it turns the streets
+  theme into a spaceflight image image; read with other entries, differences of period and medium come to the fore.
 story_routes:
 - city-architecture
 technique_tags:
@@ -112,14 +108,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 2011, for comparison with related works across periods.
+purpose_en: Brightly lit STS-135 on launch pad 39a (Bill Ingalls, 2011) enters the space sequence as a spaceflight image specimen
+  for comparison across periods.
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为2011，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Brightly lit STS-135 on launch pad 39a（Bill Ingalls，2011）放进太空摄影的街巷线索，与同序列的航天影像作品互相参看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Brightly lit STS-135 on launch pad 39a](https://photo21c.chenhua.net/photos/2010s/auto-acfa8d97-96379871.jpg)

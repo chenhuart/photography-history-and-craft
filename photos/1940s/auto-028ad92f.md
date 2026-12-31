@@ -80,16 +80,14 @@ note: '一张 1944 年的诺曼底纪实照片：1944 年 6 月 7 日，一辆�
   看这张照片先看坦克与登陆艇的关系：车辆从艇内驶出的姿态、海滩的坡度与远景里的船只，都在说明两栖登陆的技术细节——一场战役，首先是一支船队的工程。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《The Invasion of Normandy 1944 B5258》，作者或署名为Midgley , No 5 Army Film & Photographic ，年代著录为1944。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo of Normandy in 1944: A Sherman tank rolls out of a landing craft onto France''s Golden
-  Beach on June 7, 1944. The record is signed by Sgt Midgley, a member of the British Army''s 5th Army Film and Photography
-  Unit. The image is from the collection of the Imperial War Museum and is open to the public domain through Wikimedia Commons.
-
-  The Normandy landing was the most significant turning point on the Western Front of World War II: On June 6, the Allied
-  forces launched a large-scale amphibious landing on five beaches in northern France, and reinforcements and equipment continued'
-why_here_zh: 《The Invasion of Normandy 1944 B5258》（Midgley , No 5 Army Film & P，1944）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The Invasion of Normandy 1944 B5258 (Midgley , No 5 Army Film & Photogra, 1944) adds a 纪实照片 sample to the 欧洲
-  sequence for comparison across periods, media and visual conventions.
+description_zh: The Invasion of Normandy 1944 B5258（Midgley , No 5 Army Film & Photographic Unit，1944）——欧洲的纪实照片，战火题材，列在世事主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: 'The Invasion of Normandy 1944 B5258 (Midgley , No 5 Army Film & Photographic Unit, 1944) sits under human
+  affairs: Europe, documentary photograph, war theme. It can be set against works on the war theme from other periods to see
+  how a different documentary photograph treats the same subject.'
+why_here_zh: The Invasion of Normandy 1944 B5258（Midgley , No 5 Army Film & Photographic Unit，1944）被收进欧洲序列，看重的是它的纪实照片质地与战火题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: 'Two things secure The Invasion of Normandy 1944 B5258 (Midgley , No 5 Army Film & Photographic Unit, 1944) its
+  place in the Europe sequence: its documentary photograph medium and its comparability on the war theme; set with works from
+  elsewhere, photography traditions can be seen in flux.'
 story_routes:
 - body
 technique_tags:
@@ -111,14 +109,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1944, for comparison with related works across periods.
+purpose_en: Adds Midgley , No 5 Army Film & Photographic Unit's The Invasion of Normandy 1944 B5258 (1944) to the Europe sequence
+  as a further documentary photograph sample to read alongside related works.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1944，便于与同地区及跨时段条目对照阅读。
+purpose_zh: The Invasion of Normandy 1944 B5258（Midgley , No 5 Army Film & Photographic Unit，1944）在欧洲序列中占一个纪实照片的位置，便于比较同题材作品的构图与材料。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![The Invasion of Normandy 1944 B5258](https://photo20c.chenhua.net/photos/1940s/auto-028ad92f-8cab3cfb.jpg)

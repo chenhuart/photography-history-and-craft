@@ -79,16 +79,14 @@ note: 一张 1912 年拍摄的纪实照片：埃尔默·库克在多米格斯山
   年的航空表演是新兴运动的大众展示：柯蒂斯是美国航空先驱之一，与莱特兄弟的专利纠纷同期进行，这类飞行表演既是竞赛也是广告。照片属于当时常见的新闻或档案摄影，多为银盐印相。看这张照片先看飞行员的装备——夹克、手套、护耳帽，那是没有座舱保暖与防护年代的标准配置；再看操纵杆的形态，那是早期飞机操纵系统的实物形态。
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Elmer Cooke in a Curtiss biplane at the Dominguez Hills Air Meet 1912 CHS-11707》，作者或署名为作者不详（源站未著录），年代著录为1912。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1912 documentary photo of Elmer Cook flying a Curtiss biplane at the Domiguez Air Field, documenting a
-  1912 air show. Cook is in the center of the screen, facing to the right, holding a joystick in one hand and reaching for
-  another controller with the other hand. He is wearing a heavy jacket, gloves, and a hat with ear protection. Author unknown,
-  source from Southern California Historical Society collection, open via Wikimedia Commons, public domain. The air shows
-  of 1912 were mass showcases for the emerging sport: Curtis was one of the pioneers of American aviation, contemporaneous
-  with the'
-why_here_zh: 《Elmer Cooke in a Curtiss biplane at the Dominguez 》（作者不详（源站未著录），1912）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Elmer Cooke in a Curtiss biplane at the Dominguez Hills Air Meet 1912  (作者不详（源站未著录）, 1912) adds a 纪实照片 sample
-  to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: Elmer Cooke in a Curtiss biplane at the Dominguez Hills Air Meet 1912 CHS-11707（佚名，1912）——跨地域的纪实照片，街巷题材，列在人间主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: The transregional work Elmer Cooke in a Curtiss biplane at the Dominguez Hills Air Meet 1912 CHS-11707 (an
+  unknown maker, 1912) is made in documentary photograph. Note the arrangement of the subject, the setting behind it, and
+  the grain and marks particular to the documentary photograph.
+why_here_zh: 选入Elmer Cooke in a Curtiss biplane at the Dominguez Hills Air Meet 1912 CHS-11707，是为了给跨地域序列的街巷题材补一件纪实照片（佚名，1912）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: an unknown maker's Elmer Cooke in a Curtiss biplane at the Dominguez Hills Air Meet 1912 CHS-11707 (1912) appears
+  in the transregional sequence for the texture of its documentary photograph and its handling of the streets theme; placed
+  with works from other periods, lines of continuity and break become clearer.
 story_routes:
 - gold-screen-decoration
 technique_tags:
@@ -110,14 +108,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1912, for comparison with related works across periods.
+purpose_en: In the transregional sequence, Elmer Cooke in a Curtiss biplane at the Dominguez Hills Air Meet 1912 CHS-11707
+  (an unknown maker, 1912) serves as a documentary photograph example of streets imagery.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1912，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 在跨地域街巷线索里加入Elmer Cooke in a Curtiss biplane at the Dominguez Hills Air Meet 1912 CHS-11707（佚名，1912），作为纪实照片的一例与同序列作品互证。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Elmer Cooke in a Curtiss biplane at th](https://photo20c.chenhua.net/photos/1910s/auto-0defcf86-37e1f3a1.jpg)

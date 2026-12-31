@@ -78,17 +78,13 @@ note: '一张 1910 年的纪实照片：东京日本赤十字病院。记录署�
   来源为维基共享资源，公有领域。看这张照片先注意建筑的形制与庭院布局：西式病院建筑与日式庭院环境的结合，正是明治日本『和魂洋才』在医疗设施上的体现——一张照片拍下了一个国家的自我更新，也拍下了它希望被看见的样子。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于东亚图像序列的纪实照片文献《Red cross hospital, Tokyo, Japan 1910》，作者或署名为望月小太郎，年代著录为1910。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1910 documentary photo of the Japanese Red Cross Hospital in Tokyo. Record signed by Kotaro Mochizuki,
-  published in the commemorative album of the 1910 Anglo-Japanese Exposition in London, "Japan to-day", published by "The
-  Liberal news agency" in Tokyo, open to the public domain via Wikimedia Commons.
-
-  The 1910 Anglo-Japanese Exposition in London was an exhibition organized by the United Kingdom to showcase the modern achievements
-  of the Japanese Empire. The commemorative album presented "Today''s Japan" to the British public with pictures and texts;
-  this photo of the Red Cross Hospital was on'
-why_here_zh: 《Red cross hospital, Tokyo, Japan 1910》（望月小太郎，1910）为东亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Red cross hospital, Tokyo, Japan 1910 (望月小太郎, 1910) adds a 纪实照片 sample to the 东亚 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: 望月小太郎的Red cross hospital, Tokyo, Japan 1910（1910）以纪实照片呈现街巷题材，属于东亚的人间一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: Red cross hospital, Tokyo, Japan 1910 (the maker, 1910) — documentary photograph from East Asia, streets theme,
+  listed under the human world. Composition, light and material can all serve as entry points for comparison with other works
+  in the sequence.
+why_here_zh: 东亚序列用Red cross hospital, Tokyo, Japan 1910（望月小太郎，1910）来代表纪实照片在街巷题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: 'Red cross hospital, Tokyo, Japan 1910 (the maker, 1910) joins the East Asia sequence because it pairs documentary
+  photograph with the streets theme: it can be read against entries from other periods and other regions alike.'
 story_routes:
 - children-mothers-family
 technique_tags:
@@ -110,14 +106,17 @@ related:
 - aic-articles-of-china-1843
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
-purpose_en: Adds a 纪实照片 sample to the 东亚 sequence, dated 1910, for comparison with related works across periods.
+purpose_en: Adds a documentary photograph work to the East Asia sequence — Red cross hospital, Tokyo, Japan 1910 (the maker,
+  1910) — for comparison with related entries.
 collection_tier: core
-purpose_zh: 为东亚图像序列补充一件纪实照片样本，年代著录为1910，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进东亚序列的纪实照片：Red cross hospital, Tokyo, Japan 1910（望月小太郎，1910），与同一脉络的其他条目互相参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Red cross hospital, Tokyo, Japan 1910](https://photo20c.chenhua.net/photos/1910s/auto-ba9b0fb6-daf7798f.jpg)

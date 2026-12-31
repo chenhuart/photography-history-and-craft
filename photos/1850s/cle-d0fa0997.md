@@ -74,18 +74,14 @@ note: '一张约 1850 年的盐纸照片：题名「卢森堡宫喷泉（玛丽�
   看这张照片先找岩石堆叠与水的关系：人工「自然」是 19 世纪园林的语法——凉洞里的每个假石头都认真地讲着真故事。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的盐纸文献《Fontaine du Jardin du Luxembourg (grotte de Marie de Médécis)》，作者或署名为Charles Marville，年代著录为c.
-  1850。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A salt paper photograph from about 1850: titled "Fontaine du Jardin du Luxembourg, grotte de Marie de Médécis"
-  (Fontaine du Jardin du Luxembourg, grotte de Marie de Médécis). The main subject of the picture is the fountain landscape
-  in the Luxembourg Gardens in Paris. Record signed by Charles Marville (1813–1879), French photographer, famous for his systematic
-  documentation of Old Paris, now in the collection of the Cleveland Museum of Art, No. 2021.65, open to CC0.
-
-  The Luxembourg Palace and Park were built by Marie de'' Medici in the early 17th century. The grotte in the palace is an
-  artificia'
-why_here_zh: 《Fontaine du Jardin du Luxembourg (grotte de Marie 》（Charles Marville，c. 1850）为欧洲序列提供一件盐纸样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Fontaine du Jardin du Luxembourg (grotte de Marie de Médécis) (Charles Marville, c. 1850) adds a 盐纸 sample to
-  the 欧洲 sequence for comparison across periods, media and visual conventions.
+description_zh: 欧洲的街巷题材作品Fontaine du Jardin du Luxembourg (grotte de Marie de Médécis)（Charles Marville，c. 1850）以盐纸完成。读这张图时不妨留意主体的安排、背景的衬托，以及盐纸特有的质感与痕迹。
+description_en: Fontaine du Jardin du Luxembourg (grotte de Marie de Médécis) (Charles Marville, c. 1850) — salted paper from
+  Europe, streets theme, listed under the human world. Composition, light and material can all serve as entry points for comparison
+  with other works in the sequence.
+why_here_zh: 给欧洲序列添上Fontaine du Jardin du Luxembourg (grotte de Marie de Médécis)（Charles Marville，c. 1850），理由与盐纸和街巷有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: 'Fontaine du Jardin du Luxembourg (grotte de Marie de Médécis) (Charles Marville, c. 1850) joins the Europe sequence
+  because it pairs salted paper with the streets theme: it can be read against entries from other periods and other regions
+  alike.'
 story_routes:
 - gold-screen-decoration
 technique_tags:
@@ -107,14 +103,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 盐纸 sample to the 欧洲 sequence, dated c. 1850, for comparison with related works across periods.
+purpose_en: Adds Fontaine du Jardin du Luxembourg (grotte de Marie de Médécis) (Charles Marville, c. 1850) to the Europe sequence
+  as a salted paper sample for comparison across periods.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件盐纸样本，年代著录为c. 1850，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Fontaine du Jardin du Luxembourg (grotte de Marie de Médécis)（Charles Marville，c. 1850）补入欧洲序列，用来观察盐纸在同一地区不同年代的变化。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Fontaine du Jardin du Luxembourg (grotte de Marie de Médécis)](https://photo19c.chenhua.net/photos/1850s/cle-d0fa0997-6b291865.jpg)

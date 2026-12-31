@@ -81,17 +81,13 @@ note: '一帧 2006 年的航天影像：从国际空间站拍摄的苏伊士运�
   看这帧影像先找船队的间距：船与船的距离，是运河繁忙程度的刻度。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于西亚·北非图像序列的航天影像文献《Suez Canal, Port Said - ISS 2》，作者或署名为NASA，年代著录为2006。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A space image from 2006: Suez Canal and Port Said taken from the International Space Station, with the same
-  title as another frame from the same mission. The source station record shows a cargo ship fleet heading north into the
-  Mediterranean. The record is signed by a NASA astronaut. Public domain.
-
-  The same route is photographed repeatedly, which is how space station photography works: Earth observation has a set goal,
-  and the same goal is recorded multiple times in different orbits to compare changes - the position of the fleet, cloud cover,
-  and channel congestion are all variables. This imag'
-why_here_zh: 《Suez Canal, Port Said - ISS 2》（NASA，2006）为西亚·北非序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Suez Canal, Port Said - ISS 2 (NASA, 2006) adds a 航天影像 sample to the 西亚·北非 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: Suez Canal, Port Said - ISS 2（NASA，2006）是西亚·北非的一件航天影像作品，题材属劳作，归在人间主题之下。看的时候可留意它怎样安排画面主体、如何处理航天影像的表面与层次；题名、作者与年代均依来源页著录。
+description_en: Suez Canal, Port Said - ISS 2 (NASA, 2006) comes from West Asia and North Africa and is made in spaceflight
+  image. It belongs to the labour theme under the human world; read with other entries for differences in composition, light
+  and material.
+why_here_zh: 在西亚·北非序列里，Suez Canal, Port Said - ISS 2（NASA，2006）是航天影像与劳作题材的一件样本；与同地区及跨地域的作品对读，可看出西亚·北非摄影在年代与媒介上的延续。
+why_here_en: Suez Canal, Port Said - ISS 2 (NASA, 2006) is in the West Asia and North Africa sequence because it turns the
+  labour theme into a spaceflight image image; read with other entries, differences of period and medium come to the fore.
 story_routes:
 - faces
 technique_tags:
@@ -113,14 +109,17 @@ related:
 - aic-ibsamboul-colosse-medial-enfoui-du-speos-d-1849
 - aic-karnak-propylone-du-temple-de-khons-thebes-1849
 - aic-le-sphynx-vu-de-face-egypte-moyenne-plate-1849
-purpose_en: Adds a 航天影像 sample to the 西亚·北非 sequence, dated 2006, for comparison with related works across periods.
+purpose_en: Adds a spaceflight image work to the West Asia and North Africa sequence — Suez Canal, Port Said - ISS 2 (NASA,
+  2006) — for comparison with related entries.
 collection_tier: core
-purpose_zh: 为西亚·北非图像序列补充一件航天影像样本，年代著录为2006，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 西亚·北非序列的航天影像一栏里添上Suez Canal, Port Said - ISS 2（NASA，2006），供同题材作品交错参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Suez Canal, Port Said - ISS 2](https://photo21c.chenhua.net/photos/2000s/auto-c4fc0293-29b8fec0.jpg)

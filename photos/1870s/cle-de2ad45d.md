@@ -80,17 +80,13 @@ note: '一张约 1870 至 1880 年代的摄影影像，题名《Baveno, Lake Mag
   看这张照片先找湖岸线与远山的关系，再看湖畔建筑与树影——马焦雷湖题材的味道，多半在水光、别墅与山坡的层次里。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Baveno, Lake Maggiore, Italy》，作者或署名为作者不详（源站未著录），年代著录为c. 1870–80s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photographic image from around the 1870s and 1880s, titled "Baveno, Lake Maggiore, Italy" (Baveno, Lake
-  Maggiore, Italy), author unknown (source not listed); sourced from the Cleveland Museum of Art (Collection No. 1998.190),
-  open to CC0 1.0.
-
-  The source site does not provide a description of the scene, and the confirmable information comes from the title and age:
-  Baveno is a small town on the shores of Lake Maggiore in northwest Italy. It has been a favorite vacation spot for nobles
-  and travelers since the 19th century. Lakeside villas and gardens appear repeatedly in travel notes and images'
-why_here_zh: 《Baveno, Lake Maggiore, Italy》（作者不详（源站未著录），c. 1870–80s）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Baveno, Lake Maggiore, Italy (作者不详（源站未著录）, c. 1870–80s) adds a 纪实照片 sample to the 欧洲 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Baveno, Lake Maggiore, Italy（佚名，c. 1870–80s）为欧洲的纪实照片作品，题材属风景，与同序列的天地主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: an unknown maker's Baveno, Lake Maggiore, Italy (c. 1870–80s) renders the landscape theme in documentary photograph,
+  within the cosmos line of Europe. Note how the view is framed, what is kept and what is left out, and the marks the material
+  leaves.
+why_here_zh: 给欧洲序列添上Baveno, Lake Maggiore, Italy（佚名，c. 1870–80s），理由与纪实照片和风景有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: Baveno, Lake Maggiore, Italy was chosen to give the Europe sequence a documentary photograph work on the landscape
+  theme (an unknown maker, c. 1870–80s); it reads well against entries from the same region and from other periods.
 story_routes:
 - light
 technique_tags:
@@ -112,14 +108,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated c. 1870–80s, for comparison with related works across periods.
+purpose_en: Baveno, Lake Maggiore, Italy (an unknown maker, c. 1870–80s) joins the Europe sequence as a documentary photograph
+  point of reference on the landscape theme.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为c. 1870–80s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 佚名的Baveno, Lake Maggiore, Italy（c. 1870–80s）为欧洲序列补上一件纪实照片，可与同代及后世的同类作品对看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Baveno, Lake Maggiore, Italy](https://photo19c.chenhua.net/photos/1870s/cle-de2ad45d-36bae387.jpg)

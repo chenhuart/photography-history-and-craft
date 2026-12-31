@@ -76,18 +76,14 @@ note: '一张 1864 至 1866 年间拍摄的巴黎纪实照片： Cité 街一家
   看这张照片先找招牌与店面的细节：店名、货品、门面的装饰，都是读一个行业与一条街的具体入口；再看脚手架或破损的墙面——拆除进行到哪一步，照片就是哪一步。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: '本页是一件收录于欧洲图像序列的纪实照片文献《La Belle Jardinère: le magasin de la rue de la Cité pendant sa demolition, Paris》，作者或署名为Charles
-  Marville，年代著录为1864–66。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。'
-description_en: 'A documentary photograph of Paris taken between 1864 and 1866: the demolition of a florist''s shop (La Belle
-  Jardinère) on the rue Cité. Attributed to French photographer Charles Marville (1813–1879), now in the collection of the
-  Cleveland Museum of Art (No. 2021.64), available under CC0.
-
-  Marville was the most important documenter of the Haussmann transformation of Paris: starting in the 1860s, he was commissioned
-  by the city to systematically photograph the old streets that were about to disappear, and this photo is one of the archives
-  of this massive demolition. The main subject of the pictur'
-why_here_zh: '《La Belle Jardinère: le magasin de la rue de la Cit》（Charles Marville，1864–66）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。'
-why_here_en: 'La Belle Jardinère: le magasin de la rue de la Cité pendant sa demolit (Charles Marville, 1864–66) adds a 纪实照片
-  sample to the 欧洲 sequence for comparison across periods, media and visual conventions.'
+description_zh: 'La Belle Jardinère: le magasin de la rue de la Cité pendant sa demolition, Paris（Charles Marville，1864–66）为欧洲的纪实照片作品，题材属街巷，与同序列的人间主题作品并置。可先看整体布局，再看局部细节与材料质感。'
+description_en: 'The Europe work La Belle Jardinère: le magasin de la rue de la Cité pendant sa demolition, Paris (Charles
+  Marville, 1864–66) is made in documentary photograph. Note the arrangement of the subject, the setting behind it, and the
+  grain and marks particular to the documentary photograph.'
+why_here_zh: 'Charles Marville的La Belle Jardinère: le magasin de la rue de la Cité pendant sa demolition, Paris（1864–66）出现在欧洲序列，凭的是纪实照片的质地与街巷的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。'
+why_here_en: 'Two things secure La Belle Jardinère: le magasin de la rue de la Cité pendant sa demolition, Paris (Charles
+  Marville, 1864–66) its place in the Europe sequence: its documentary photograph medium and its comparability on the streets
+  theme; set with works from elsewhere, photography traditions can be seen in flux.'
 story_routes:
 - city-streets
 technique_tags:
@@ -109,14 +105,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1864–66, for comparison with related works across periods.
+purpose_en: 'La Belle Jardinère: le magasin de la rue de la Cité pendant sa demolition, Paris (Charles Marville, 1864–66)
+  takes a documentary photograph spot in the Europe sequence, linking works of the same region across periods.'
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1864–66，便于与同地区及跨时段条目对照阅读。
+purpose_zh: '把La Belle Jardinère: le magasin de la rue de la Cité pendant sa demolition, Paris（Charles Marville，1864–66）放进欧洲摄影的街巷线索，与同序列的纪实照片作品互相参看。'
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![La Belle Jardinère: le magasin de la rue de la Cité pendant sa demolit](https://photo19c.chenhua.net/photos/1860s/cle-cfd1a70d-d5369fb2.jpg)

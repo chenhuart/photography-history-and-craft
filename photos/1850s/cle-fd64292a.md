@@ -74,17 +74,14 @@ note: '一张约 1854 至 1855 年的照片：题名「德保利斯收藏的石�
   看这张照片先找石膏表面的明暗过渡：如何在二维照片里表现三维的白——布光决定体积感，这是石膏静物给摄影的「考试」。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Plaster Cast from the Depaulis Collection》，作者或署名为Henri Le Secq，年代著录为c. 1854–55。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph circa 1854-55 titled "Plaster Cast from the Depaulis Collection" shows a plaster cast of a sculpture.
-  Attribution to Henri Le Secq (1818–1882), French photographer, Cleveland Museum of Art, no. 1999.7, open CC0.
-
-  Le Secq was one of the representatives of "art photography" in the 19th century, a contemporary of Baldos and Marvell: they
-  advocated that photography could manage light and composition like painting. Plaster models were a standard teaching tool
-  for art education in the 19th century—museums and studios used plaster to replicate classical sculptures for students to
-  study. P'
-why_here_zh: 《Plaster Cast from the Depaulis Collection》（Henri Le Secq，c. 1854–55）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Plaster Cast from the Depaulis Collection (Henri Le Secq, c. 1854–55) adds a 纪实照片 sample to the 跨地域 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: 作为跨地域的一件纪实照片，Plaster Cast from the Depaulis Collection（Henri Le Secq，c. 1854–55）把街巷题材放在人间主题里呈现。看画面时可先找到视线落点，再看纪实照片的材质怎样改变观看的节奏。
+description_en: Plaster Cast from the Depaulis Collection, made by Henri Le Secq in c. 1854–55, is from a transregional context,
+  in documentary photograph, on the streets theme. It sits within the human world and the transregional sequence, to be read
+  beside works of the same region and of other periods; details follow the source page.
+why_here_zh: 跨地域序列用Plaster Cast from the Depaulis Collection（Henri Le Secq，c. 1854–55）来代表纪实照片在街巷题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: Plaster Cast from the Depaulis Collection was chosen to give the transregional sequence a documentary photograph
+  work on the streets theme (Henri Le Secq, c. 1854–55); it reads well against entries from the same region and from other
+  periods.
 story_routes:
 - nature
 technique_tags:
@@ -106,14 +103,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated c. 1854–55, for comparison with related works across periods.
+purpose_en: Plaster Cast from the Depaulis Collection (Henri Le Secq, c. 1854–55) takes a documentary photograph spot in the
+  transregional sequence, linking works of the same region across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为c. 1854–55，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Plaster Cast from the Depaulis Collection（Henri Le Secq，c. 1854–55）在跨地域序列中占一个纪实照片的位置，便于比较同题材作品的构图与材料。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Plaster Cast from the Depaulis Collection](https://photo19c.chenhua.net/photos/1850s/cle-fd64292a-9a04aa8b.jpg)

@@ -71,17 +71,16 @@ note: '一张 2018 年 7 月 25 日合成的耧斗菜照片：23 帧焦点堆栈
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 8836547808e5e0e4d7231eed87efe725132c1e28318a7095e0b9043c54be526d
-description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《耧斗菜 23 帧焦点堆栈》，作者或署名为Franz van Duns，年代著录为2018-07-25 12:30:28。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo of columbine synthesized on July 25, 2018: 23 frames synthesized by focus stacking, photographed
-  by Franz van Duns, licensed under CC BY-SA 4.0; the title of the source site indicates "23 images synthesized by focus stacking".
-
-  The positioning of the original note is the only solution to macro depth of field: the entire process from flower bud to
-  dead pod is clear. In macro photography, the panoramic depth cannot be obtained even at the maximum aperture of a single
-  frame. It relies on layer-by-layer clarity and post-production synthesis. Plants span a great depth from buds to withered
-  p'
-why_here_zh: 《耧斗菜 23 帧焦点堆栈》（Franz van Duns，2018-07-25 12:30:28）为欧洲序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Aquilegia vulgaris - 2018-07-25 composite of 23 images via focus stack (Franz van Duns, 2018-07-25 12:30:28)
-  adds a 彩色照片 sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+description_zh: 欧洲的技艺主题下收有技艺题材的彩色照片作品Aquilegia vulgaris - 2018-07-25 composite of 23 images via focus stacking.jpg（Franz van
+  Duns，2018-07-25 12:30:28）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: 'Aquilegia vulgaris - 2018-07-25 composite of 23 images via focus stacking.jpg (Franz van Duns, 2018-07-25
+  12:30:28) sits under craft: Europe, colour photograph, 技艺 theme. It can be set against works on the 技艺 theme from other
+  periods to see how a different colour photograph treats the same subject.'
+why_here_zh: 在欧洲序列里，Aquilegia vulgaris - 2018-07-25 composite of 23 images via focus stacking.jpg（Franz van Duns，2018-07-25
+  12:30:28）是彩色照片与技艺题材的一件样本；与同地区及跨地域的作品对读，可看出欧洲摄影在年代与媒介上的延续。
+why_here_en: 'Adding Aquilegia vulgaris - 2018-07-25 composite of 23 images via focus stacking.jpg (Franz van Duns, 2018-07-25
+  12:30:28) to the Europe sequence has to do with colour photograph and 技艺: it gives this thread one more comparable work
+  and gives transregional comparison a foothold.'
 story_routes:
 - pilgrimage-trade-court
 technique_tags:
@@ -103,7 +102,8 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated 2018-07-25 12:30:28, for comparison with related works across periods.
+purpose_en: Brings Aquilegia vulgaris - 2018-07-25 composite of 23 images via focus stacking.jpg (Franz van Duns, 2018-07-25
+  12:30:28) into the Europe sequence as a colour photograph reference point for the 技艺 theme.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -114,10 +114,13 @@ image_bytes: 179241
 image_original_sha256: 4b0b743a2d85f40dbec424fd4bc6c54112b0d7072d5deaed9708bf3424625725
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件彩色照片样本，年代著录为2018-07-25 12:30:28，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 欧洲序列又多了一件彩色照片：Aquilegia vulgaris - 2018-07-25 composite of 23 images via focus stacking.jpg（Franz van Duns，2018-07-25
+  12:30:28），可与技艺题材的其他作品对照。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

@@ -71,17 +71,14 @@ note: '一张约 1882 至 1887 年间的纪实照片「The Viceregal Council」�
   「副总督」（Viceregal）指英属印度总督（Viceroy）的幕府——总督衙门里的议事场合；总督定期召集成员议事，Deen Dayal 的工作室承接这类官方场合的记录，与 1887 年他拍摄的达夫林伯爵夫妇随行影像属同一脉络——摄影师能进入权力核心，本身说明其工作室在殖民官方体系中的位置。议事会照的价值在于空间政治：谁坐在哪、谁站着，位次即权力，人物表情反而是次要的——座次表先于会议记录。看这张照片先找房间的中心与桌案的布局——会议影像的全部信息都在座次里，那是一张用椅子摆出的权力地图；散会之后，椅子回到原处，位次却留在照片里。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《The Viceregal Council》，作者或署名为Raja Deen Dayal，年代著录为c. 1882–87。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo "The Viceregal Council" from about 1882 to 1887: a scene of the Lieutenant Governor''s
-  Council, with the discussants and the venue in the same frame. Recorded as Raja Deen Dayal (1844–1905), now in the collection
-  of the Cleveland Museum of Art (No. 2023.121.21), open to CC0.
-
-  "Viceregal" refers to the meeting place in the Governor''s Office, the shogunate of the Viceroy of British India. The Viceroy
-  regularly convened members for discussions, and Deen Dayal''s studio took over the recording of such official occasions.
-  This is in the same context as the accompanying images he to'
-why_here_zh: 《The Viceregal Council》（Raja Deen Dayal，c. 1882–87）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The Viceregal Council (Raja Deen Dayal, c. 1882–87) adds a 纪实照片 sample to the 跨地域 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: 跨地域的街巷题材作品The Viceregal Council（Raja Deen Dayal，c. 1882–87）以纪实照片完成。读这张图时不妨留意主体的安排、背景的衬托，以及纪实照片特有的质感与痕迹。
+description_en: 'The Viceregal Council (Raja Deen Dayal, c. 1882–87) sits under the human world: transregional, documentary
+  photograph, streets theme. It can be set against works on the streets theme from other periods to see how a different documentary
+  photograph treats the same subject.'
+why_here_zh: 在跨地域序列里，The Viceregal Council（Raja Deen Dayal，c. 1882–87）是纪实照片与街巷题材的一件样本；与同地区及跨地域的作品对读，可看出跨地域摄影在年代与媒介上的延续。
+why_here_en: In the transregional sequence, The Viceregal Council (Raja Deen Dayal, c. 1882–87) is used as a documentary photograph
+  sample of the streets theme; entries from the same region and from elsewhere can be set against it, making shifts in photography
+  tradition visible.
 story_routes:
 - renaissance-world
 technique_tags:
@@ -103,14 +100,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated c. 1882–87, for comparison with related works across periods.
+purpose_en: Adds The Viceregal Council (Raja Deen Dayal, c. 1882–87) to the transregional sequence as a documentary photograph
+  sample for comparison across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为c. 1882–87，便于与同地区及跨时段条目对照阅读。
+purpose_zh: The Viceregal Council（Raja Deen Dayal，c. 1882–87）在跨地域序列中占一个纪实照片的位置，便于比较同题材作品的构图与材料。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![The Viceregal Council](https://photo19c.chenhua.net/photos/1880s/cle-30f13fe4-7b1bbb5a.jpg)

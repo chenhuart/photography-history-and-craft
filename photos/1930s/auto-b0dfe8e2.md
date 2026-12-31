@@ -82,17 +82,13 @@ note: '一张 1930 年 11 月 10 日的新闻照片：Maria Rasputin 接受采�
   看这张照片先找采访的场景设置——记者与被访者的位置；一张照片里的采访，是历史人物流亡期的形象工程。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Maria Rasputin 1930》，作者或署名为Agence de presse Meurisse，年代著录为1930。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A press photo from November 10, 1930: Maria Rasputin being interviewed. The image was taken by the French
-  Mcurisse News Agency (Agence de presse Meurisse); source station records: Maria Rasputin (1898–1977), the daughter of Grigory
-  Rasputin, was interviewed by a reporter from the Spanish magazine "Estampa". Image from circulation in the Bibliothèque
-  Nationale de France. Open domain via Wikimedia Commons.
-
-  The main part of the picture is an interview scene: Maria Rasputin''s conversation with the reporter constitutes the scene;
-  her identity (the daughter of Rasputin, the monstrous monk of Tsarist'
-why_here_zh: 《Maria Rasputin 1930》（Agence de presse Meurisse，1930）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Maria Rasputin 1930 (Agence de presse Meurisse, 1930) adds a 纪实照片 sample to the 跨地域 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: Maria Rasputin 1930（Agence de presse Meurisse，1930）为跨地域的纪实照片作品，题材属街巷，与同序列的人间主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: Maria Rasputin 1930 (Agence de presse Meurisse, 1930) is a documentary photograph work from a transregional
+  context, belonging to the streets theme under the human world. Look first at how the subject is arranged and how the surface
+  of the documentary photograph is handled; title, maker and date follow the source record.
+why_here_zh: 给跨地域序列添上Maria Rasputin 1930（Agence de presse Meurisse，1930），理由与纪实照片和街巷有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: Maria Rasputin 1930 (Agence de presse Meurisse, 1930) is in the transregional sequence because it turns the streets
+  theme into a documentary photograph image; read with other entries, differences of period and medium come to the fore.
 story_routes:
 - body
 technique_tags:
@@ -114,14 +110,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1930, for comparison with related works across periods.
+purpose_en: Adds a documentary photograph work to the transregional sequence — Maria Rasputin 1930 (Agence de presse Meurisse,
+  1930) — for comparison with related entries.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1930，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 作为跨地域的纪实照片例证，Maria Rasputin 1930（1930）可与本序列人间主题下的作品并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Maria Rasputin 1930](https://photo20c.chenhua.net/photos/1930s/auto-b0dfe8e2-7deb3985.jpg)

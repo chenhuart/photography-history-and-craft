@@ -75,17 +75,13 @@ note: '一张 1854 年的照片：题名「卢克索景观」（View of Luxor）
   格林是这批藏品里少数英年早逝的摄影师，存世影像因此几乎每一帧都有文献分量。看这张照片先找神庙柱廊的进深：格林的镜头会把「空间」拍成「结构」——你能数出柱距，就触摸到了他的考古学。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于西亚·北非图像序列的纪实照片文献《View of Luxor》，作者或署名为John Beasley Greene，年代著录为1854。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo from 1854: titled "View of Luxor", the subject of the picture is the landscape of Luxor (ancient
-  Thebes), Egypt. Recorded as John Beasley Greene (1832–1856), American photographer, now in the collection of the Cleveland
-  Museum of Art, No. 1995.34, open under CC0; the source site is not attached.
-
-  Green is a genius who died young in the history of photography: he shot a large number of images of ancient monuments during
-  his expeditions to Egypt and Syria. His works are known for his "archaeological eyes" - not only taking pictures of landscapes,
-  but also architectural details and inscrip'
-why_here_zh: 《View of Luxor》（John Beasley Greene，1854）为西亚·北非序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: View of Luxor (John Beasley Greene, 1854) adds a 纪实照片 sample to the 西亚·北非 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: 作为西亚·北非的一件纪实照片，View of Luxor（John Beasley Greene，1854）把风景题材放在天地主题里呈现。看画面时可先找到视线落点，再看纪实照片的材质怎样改变观看的节奏。
+description_en: View of Luxor (John Beasley Greene, 1854) is a work from West Asia and North Africa in documentary photograph
+  on the landscape theme. Composition, light and the handling of the material all reward a close look; catalogue details follow
+  the source page.
+why_here_zh: View of Luxor归入西亚·北非序列，着眼点在纪实照片与风景两个面向：1854的这件作品可与同序列跨时段条目对照，也让西亚·北非摄影的脉络多一个坐标。把它放回这一脉络，能看出材料与观看方式上的差别。
+why_here_en: 'Adding View of Luxor (John Beasley Greene, 1854) to the West Asia and North Africa sequence has to do with documentary
+  photograph and landscape: it gives this thread one more comparable work and gives transregional comparison a foothold.'
 story_routes:
 - orientalism-countergaze
 technique_tags:
@@ -107,14 +103,17 @@ related:
 - aic-ibsamboul-colosse-medial-enfoui-du-speos-d-1849
 - aic-karnak-propylone-du-temple-de-khons-thebes-1849
 - aic-le-sphynx-vu-de-face-egypte-moyenne-plate-1849
-purpose_en: Adds a 纪实照片 sample to the 西亚·北非 sequence, dated 1854, for comparison with related works across periods.
+purpose_en: View of Luxor (John Beasley Greene, 1854) enters the West Asia and North Africa sequence as a documentary photograph
+  specimen for comparison across periods.
 collection_tier: core
-purpose_zh: 为西亚·北非图像序列补充一件纪实照片样本，年代著录为1854，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为西亚·北非序列添一件纪实照片：View of Luxor，John Beasley Greene，1854——可与跨年代条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![View of Luxor](https://photo19c.chenhua.net/photos/1850s/cle-d60188ee-92c18267.jpg)

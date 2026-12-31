@@ -80,17 +80,14 @@ note: '一张 1977 年的纪实照片：旅行者号金唱片的层压粘合工�
   补充：画面中工序台面与设备环绕，双手正在压合唱片与保护结构；帧出自 JPL 金唱片制作档案。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的纪实照片文献《Voyager-golden-record-lamination-bonding-8-31-1977 30812615156 o》，作者或署名为NASA，年代著录为1977。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1977 documentary photo of the laminating and bonding process for the Voyager Golden Record, dated August
-  31, 1977, from the Jet Propulsion Laboratory (JPL) Golden Record Production Archives, NASA Works, Public Domain.
-
-  The Golden Record is the "business card of humanity" that flew out of the solar system with the Voyager: a gold-plated copper
-  record that contains greetings, music and images from various earth cultures, and comes with a protective sleeve and playback
-  instructions. Laminating and bonding is a key process for laminating the record and the protective structure together -
-  the busi'
-why_here_zh: 《Voyager-golden-record-lamination-bonding-8-31-1977》（NASA，1977）为太空序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Voyager-golden-record-lamination-bonding-8-31-1977 30812615156 o (NASA, 1977) adds a 纪实照片 sample to the 太空 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Voyager-golden-record-lamination-bonding-8-31-1977 30812615156 o（NASA，1977）收在天地主题之下，太空，纪实照片，远方题材。它可与同地区及跨年代的远方题材作品对照，看同一种题材怎样被不同的纪实照片处理。
+description_en: 'Voyager-golden-record-lamination-bonding-8-31-1977 30812615156 o (NASA, 1977) is executed in documentary
+  photograph and belongs to the distance theme of space. There is much to compare: the placing of the subject, the handling
+  of empty space and the texture of the material.'
+why_here_zh: 在太空序列中，Voyager-golden-record-lamination-bonding-8-31-1977 30812615156 o（NASA，1977）被当作纪实照片与远方题材的样本使用；同地区与跨地域条目都可与它对照，摄影传统在不同年代的变化由此显形。
+why_here_en: Placed in the space sequence, Voyager-golden-record-lamination-bonding-8-31-1977 30812615156 o (NASA, 1977) adds
+  a documentary photograph sample and a reference point for the distance theme; read with works from the same region and beyond,
+  the thread becomes fuller.
 story_routes:
 - body
 technique_tags:
@@ -112,14 +109,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 太空 sequence, dated 1977, for comparison with related works across periods.
+purpose_en: Voyager-golden-record-lamination-bonding-8-31-1977 30812615156 o (NASA, 1977) is added to the space sequence for
+  its documentary photograph treatment of the distance theme.
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件纪实照片样本，年代著录为1977，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 太空序列的一件纪实照片样本：Voyager-golden-record-lamination-bonding-8-31-1977 30812615156 o，1977，可与同地区及跨时段的远方题材作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Voyager-golden-record-lamination-bondi](https://photo20c.chenhua.net/photos/1970s/auto-6cf249e6-75fbeff7.jpg)

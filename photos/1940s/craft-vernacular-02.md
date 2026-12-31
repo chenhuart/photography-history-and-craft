@@ -7,7 +7,7 @@ review_status: clean
 title: 1947-07-24a vykort Helsingborg Terrassen och Kärnan.jpg
 title_zh: 1947 年赫尔辛堡明信片
 year: 1947
-date_label: before July 1947 date QS:P,+1947-07-00T00:00:00Z/7,P1326,+19
+date_label: 1947年7月前
 era: 20世纪
 kind: 历史影像
 theme: 历史
@@ -70,16 +70,14 @@ note: '一张 1947 年 7 月邮戳的瑞典赫尔辛堡明信片照片：内容�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: c0365ae53cb490aad60a320411159381c61153743bfada78d40f751470d3f7e4
-description_zh: 本页是一件收录于欧洲图像序列的明信片文献《1947 年赫尔辛堡明信片》，作者或署名为Unknown author Unknown author，年代著录为before July 1947 date QS:P,+1947-07-00T0。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph of a postcard from Helsingborg, Sweden, dated July 1947: Street view of the Terrassen and Kärnan
-  towers, credited to unknown author, Wikimedia Commons, public domain. The picture shows the seaside landscape of Helsingborg
-  - Kärnan is the medieval tower, and Terrassen is the bathing beach and leisure area. The front of the postcard is printed
-  with the city scenery, and the back is left for the sender to write. The postcard is the most typical civilian image carrier
-  in the early 20th century: a printed landscape plus a few lines of handwritten words, sent from a small town to a big'
-why_here_zh: 《1947 年赫尔辛堡明信片》（Unknown author Unknown autho，before July 1947 date QS:P,+1947-07-00T00:00:00Z/7,P1326,+19）为欧洲序列提供一件明信片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 1947-07-24a vykort Helsingborg Terrassen och Kärnan.jpg (Unknown author Unknown author, before July 1947 date
-  QS:P,+1947-07-00T00:00:00Z/7,P1326,+19) adds a 明信片 sample to the 欧洲 sequence for comparison across periods, media and visual
-  conventions.
+description_zh: 佚名的1947-07-24a vykort Helsingborg Terrassen och Kärnan.jpg（1947）以明信片呈现街巷题材，属于欧洲的历史一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: 1947-07-24a vykort Helsingborg Terrassen och Kärnan.jpg (an unknown maker, 1947) — postcard from Europe, streets
+  theme, listed under history. Composition, light and material can all serve as entry points for comparison with other works
+  in the sequence.
+why_here_zh: 给欧洲序列添上1947-07-24a vykort Helsingborg Terrassen och Kärnan.jpg（佚名，1947），理由与明信片和街巷有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: 'Two things secure 1947-07-24a vykort Helsingborg Terrassen och Kärnan.jpg (an unknown maker, 1947) its place
+  in the Europe sequence: its postcard medium and its comparability on the streets theme; set with works from elsewhere, photography
+  traditions can be seen in flux.'
 story_routes:
 - renaissance-world
 technique_tags:
@@ -101,8 +99,8 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 明信片 sample to the 欧洲 sequence, dated before July 1947 date QS:P,+1947-07-00T00:00:00Z/7,P1326,+19, for
-  comparison with related works across periods.
+purpose_en: Brings 1947-07-24a vykort Helsingborg Terrassen och Kärnan.jpg (an unknown maker, 1947) into the Europe sequence
+  as a postcard reference point for the streets theme.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 20century
@@ -113,10 +111,13 @@ image_bytes: 438431
 image_original_sha256: 267ce10fe9f097efe12493a93f65d18d10cf84a108982ea512d30a2fdd62fd4d
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件明信片样本，年代著录为before July 1947 date QS:P,+1947-07-00T00:00:00Z/7,P1326,+19，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 在欧洲街巷线索里加入1947-07-24a vykort Helsingborg Terrassen och Kärnan.jpg（佚名，1947），作为明信片的一例与同序列作品互证。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+date_label_en: before July 1947
 ---
 
 

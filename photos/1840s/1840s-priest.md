@@ -77,17 +77,12 @@ note: '一张约 1840 至 1850 年代法国的银版肖像：画面是一位神�
   看这张照片先侧过来找画面「显影」的角度——那是 19 世纪看银版的日常仪式：角度对了，五官才浮出来，错了就是一片灰亮的镜面。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的银版文献《一位神父的银版肖像》，作者或署名为作者不详（源站未著录），年代著录为1840s–50s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A daguerreotype portrait from France, circa 1840s and 1850s: The scene is a bust of a priest. The source
-  is only listed as "Daguerreotype Portrait of a Priest". The author is unknown. It is now in the collection of the Cleveland
-  Museum of Art, open under CC0.
-
-  The daguerreotype was the first commercial photography process after it was announced in 1839: each picture is a unique
-  positive image on a silver-plated copper plate. Without a negative, a second picture cannot be developed, and the picture
-  will reverse between positive and negative images depending on the viewing angle. Exposures in the'
-why_here_zh: 《一位神父的银版肖像》（作者不详（源站未著录），1840s–50s）为欧洲序列提供一件银版样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 一位神父的银版肖像 (作者不详（源站未著录）, 1840s–50s) adds a 银版 sample to the 欧洲 sequence for comparison across periods, media and
-  visual conventions.
+description_zh: 佚名的一位神父的银版肖像（1840s–50s）以银版呈现面孔题材，属于欧洲的人间一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: 一位神父的银版肖像 (an unknown maker, 1840s–50s) comes from Europe and is made in daguerreotype plate. It belongs to
+  the faces theme under the human world; read with other entries for differences in composition, light and material.
+why_here_zh: 一位神父的银版肖像归入欧洲序列，着眼点在银版与面孔两个面向：1840s–50s的这件作品可与同序列跨时段条目对照，也让欧洲摄影的脉络多一个坐标。与跨地域的条目并置时，年代与媒介造成的差异更清楚。
+why_here_en: 一位神父的银版肖像 was chosen to give the Europe sequence a daguerreotype plate work on the faces theme (an unknown maker,
+  1840s–50s); it reads well against entries from the same region and from other periods.
 story_routes:
 - workshop-workshop-collector
 technique_tags:
@@ -109,14 +104,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 银版 sample to the 欧洲 sequence, dated 1840s–50s, for comparison with related works across periods.
+purpose_en: Within the Europe sequence, 一位神父的银版肖像 (an unknown maker, 1840s–50s) provides a daguerreotype plate point of comparison
+  on the faces theme.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件银版样本，年代著录为1840s–50s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 一位神父的银版肖像（佚名，1840s–50s）在欧洲序列中占一个银版的位置，便于比较同题材作品的构图与材料。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![一位神父的银版肖像](https://photo19c.chenhua.net/photos/1840s/1840s-priest-061ea286.jpg)

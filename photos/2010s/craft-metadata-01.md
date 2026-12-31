@@ -74,18 +74,15 @@ note: '一张 2010 年 9 月 13 日拍摄的相机照片：索尼 Cyber-shot DSC
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 83ba31040ada4cd4a5e71345d42b52e777587597bedcbbccd0a2aafedd549f7d
-description_zh: 本页是一件收录于东亚图像序列的彩色照片文献《索尼 Cyber-shot DSC-S650》，作者或署名为Alistair Paterson from Dunedin, New Zeal，年代著录为2010-09-13
-  15:25。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A camera photo taken on September 13, 2010: the front of the Sony Cyber-shot DSC-S650, taken by Alistair
-  Paterson from Dunedin, New Zealand, licensed under CC BY-SA 2.0; the title of the source site is "Sony Cyber-shot DSC-S650
-  face".
-
-  The original note reads it as a visual entrance to metadata: the shooting parameters on the camera screen are the visual
-  entrance to metadata - EXIF ​​records shutter, aperture, ISO and time. Metadata lives in the file header: shooting parameters,
-  time, location, copyright information; without metadata, the time and location of the photo are all guesswork. The sc'
-why_here_zh: 《索尼 Cyber-shot DSC-S650》（Alistair Paterson from Duned，2010-09-13 15:25）为东亚序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Sony Cyber-shot DSC-S650 face 2010-09-13.jpg (Alistair Paterson from Dunedin, New, 2010-09-13 15:25) adds a 彩色照片
-  sample to the 东亚 sequence for comparison across periods, media and visual conventions.
+description_zh: 作为东亚的一件彩色照片，Sony Cyber-shot DSC-S650 face 2010-09-13.jpg（Alistair Paterson from Dunedin, New Zealand，2010-09-13
+  15:25）把技艺题材放在技艺主题里呈现。看画面时可先找到视线落点，再看彩色照片的材质怎样改变观看的节奏。
+description_en: The East Asia work Sony Cyber-shot DSC-S650 face 2010-09-13.jpg (Alistair Paterson from Dunedin, New Zealand,
+  2010-09-13 15:25) is made in colour photograph. Note the arrangement of the subject, the setting behind it, and the grain
+  and marks particular to the colour photograph.
+why_here_zh: 东亚序列收下Sony Cyber-shot DSC-S650 face 2010-09-13.jpg（Alistair Paterson from Dunedin, New Zealand，2010-09-13 15:25），看的是它以彩色照片处理技艺题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: In the East Asia sequence, Sony Cyber-shot DSC-S650 face 2010-09-13.jpg (Alistair Paterson from Dunedin, New
+  Zealand, 2010-09-13 15:25) is used as a colour photograph sample of the 技艺 theme; entries from the same region and from
+  elsewhere can be set against it, making shifts in photography tradition visible.
 story_routes:
 - landscape-empire-survey
 technique_tags:
@@ -107,7 +104,8 @@ related:
 - aic-articles-of-china-1843
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
-purpose_en: Adds a 彩色照片 sample to the 东亚 sequence, dated 2010-09-13 15:25, for comparison with related works across periods.
+purpose_en: In the East Asia sequence, Sony Cyber-shot DSC-S650 face 2010-09-13.jpg (Alistair Paterson from Dunedin, New Zealand,
+  2010-09-13 15:25) serves as a colour photograph example of 技艺 imagery.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -118,10 +116,12 @@ image_bytes: 263130
 image_original_sha256: f6a1ac873402f700ca8d8d3deb5344402d678e3a376500922592c41d1a4f36d1
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为东亚图像序列补充一件彩色照片样本，年代著录为2010-09-13 15:25，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Sony Cyber-shot DSC-S650 face 2010-09-13.jpg（Alistair Paterson from Dunedin, New Zealand，2010-09-13 15:25）收入东亚序列，让彩色照片在这一段年代里有了可比对的一件。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

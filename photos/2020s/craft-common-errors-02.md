@@ -70,17 +70,16 @@ note: '一张 2023 年 4 月 22 日下午拍摄的照片：举起相机准备拍
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 3a931563f009ac1ddb103127cbee120d1f0e07740b79946b14773e9151b192ef
-description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《拍摄前检查相机》，作者或署名为Shixart1985，年代著录为2023-04-22 13:31:01。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo taken on the afternoon of April 22, 2023: a check gesture before raising the camera to prepare for
-  shooting, photographed by Shixart1985, licensed under CC BY 2.0; the title of the source site is "A person preparing to
-  capture a moment in a comfortable room holds a modern camera."
-
-  The original note is read as "step by step before pressing the shutter": going through the framing, focus point and exposure
-  parameters one by one before pressing the shutter can prevent most low-level mistakes. Checking the camera before shooting
-  is the most underestimated habit: battery, memory card, date,'
-why_here_zh: 《拍摄前检查相机》（Shixart1985，2023-04-22 13:31:01）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Person holds a modern camera while preparing to capture moments in a c (Shixart1985, 2023-04-22 13:31:01) adds
-  a 彩色照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: Person holds a modern camera while preparing to capture moments in a cozy indoor setting.jpg（Shixart1985，2023-04-22
+  13:31:01）——跨地域的彩色照片，技艺题材，列在技艺主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: 'Person holds a modern camera while preparing to capture moments in a cozy indoor setting.jpg (Shixart1985,
+  2023-04-22 13:31:01) is executed in colour photograph and belongs to the 技艺 theme of transregional. There is much to compare:
+  the placing of the subject, the handling of empty space and the texture of the material.'
+why_here_zh: 在跨地域的技艺题材条目之间，Person holds a modern camera while preparing to capture moments in a cozy indoor setting.jpg（Shixart1985，2023-04-22
+  13:31:01）以彩色照片的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: 'Adding Person holds a modern camera while preparing to capture moments in a cozy indoor setting.jpg (Shixart1985,
+  2023-04-22 13:31:01) to the transregional sequence has to do with colour photograph and 技艺: it gives this thread one more
+  comparable work and gives transregional comparison a foothold.'
 story_routes:
 - landscape-empire-survey
 technique_tags:
@@ -102,7 +101,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2023-04-22 13:31:01, for comparison with related works across periods.
+purpose_en: Adds Person holds a modern camera while preparing to capture moments in a cozy indoor setting.jpg (Shixart1985,
+  2023-04-22 13:31:01) to the transregional sequence as a colour photograph sample for comparison across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -113,10 +113,13 @@ image_bytes: 116234
 image_original_sha256: 2ae1ef054d0215a0d2b835811627ebeadffeb2b7815f36dedb58bf0e02ac2823
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2023-04-22 13:31:01，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Person holds a modern camera while preparing to capture moments in a cozy indoor setting.jpg（Shixart1985，2023-04-22
+  13:31:01）收入跨地域序列，让彩色照片在这一段年代里有了可比对的一件。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

@@ -74,17 +74,14 @@ note: '一张约 1853 至 1857 年的照片：题名「持烟斗的艺术家（�
   看这张照片先找烟斗与手的配合：持烟斗的姿势是否自然——如果是影室练习，破绽藏在肌肉记忆里；如果是真实肖像，气质藏在不刻意的从容里。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Artist (or Assistant) with Pipe》，作者或署名为Frank Chauvassaignes，年代著录为1853–1857。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph from about 1853 to 1857: titled "Artist, or Assistant, with Pipe", the subject of the picture
-  is a figure holding a pipe, whose identity is questionable - he may be the artist or the photographer''s assistant. Attributed
-  to Frank Chauvassaignes (French photographer), now in the collection of the Cleveland Museum of Art, no. 1998.174, open
-  to CC0.
-
-  The questionable title "Artist or Assistant" itself reflects the honesty of the photographic archives: in studios in the
-  mid-19th century, assistants were often involved in posing, holding props and even taking the camera, and their identi'
-why_here_zh: 《Artist (or Assistant) with Pipe》（Frank Chauvassaignes，1853–1857）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Artist (or Assistant) with Pipe (Frank Chauvassaignes, 1853–1857) adds a 纪实照片 sample to the 跨地域 sequence for
-  comparison across periods, media and visual conventions.
+description_zh: Artist (or Assistant) with Pipe（Frank Chauvassaignes，1853–1857）出自Frank Chauvassaignes之手，跨地域，纪实照片。它属于街巷题材，归在人间主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: A documentary photograph work from a transregional context, Artist (or Assistant) with Pipe (Frank Chauvassaignes,
+  1853–1857) presents the streets theme under the human world. Find where the eye settles first, then see how the documentary
+  photograph surface changes the pace of looking.
+why_here_zh: Artist (or Assistant) with Pipe（Frank Chauvassaignes，1853–1857）在跨地域序列中的位置由两点决定：纪实照片的媒材身份，以及街巷题材上的可比性；与跨地区作品并置，可见摄影传统的流变。
+why_here_en: In the transregional sequence, Artist (or Assistant) with Pipe (Frank Chauvassaignes, 1853–1857) is used as a
+  documentary photograph sample of the streets theme; entries from the same region and from elsewhere can be set against it,
+  making shifts in photography tradition visible.
 story_routes:
 - sky-sea-mountain-sublime
 technique_tags:
@@ -106,14 +103,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1853–1857, for comparison with related works across periods.
+purpose_en: Adds Frank Chauvassaignes's Artist (or Assistant) with Pipe (1853–1857) to the transregional sequence as a further
+  documentary photograph sample to read alongside related works.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1853–1857，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 作为跨地域的纪实照片例证，Artist (or Assistant) with Pipe（1853–1857）可与本序列人间主题下的作品并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Artist (or Assistant) with Pipe](https://photo19c.chenhua.net/photos/1850s/cle-e6a72d67-4080d8c9.jpg)

@@ -54,19 +54,13 @@ event_group_topic: 得克萨斯农工大学
 event_group_size: 18
 event_audit_review_status: ai_heuristic
 image_sha256: a202375347b12b3c7af6811bb2bf7869130a22050a2699f7f57d27c6f0b5c553
-description_zh: 本页是一件收录于世界图像序列的摄影文献《得克萨斯农工大学 · 影像 5》，作者或署名为Agencia de Noticias ANDES，年代著录为1999-11-18。它来自Commons，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Historical images related to "Texas A&M University". Source: Wikimedia Commons. Second theme: Another historical
-  clue from the same day.
-
-  This picture is not directly related to the theme of "Texas A&M University" on 1999-11-18: Judging from the file name, it
-  is a portrait of Martin Torrijos, President of Panama (b. 1949, in office from 2004 to 2009). Attribution of record to Agencia
-  de Noticias ANDES, sourced from Wikimedia Commons, licensed under CC BY-SA 2.0.
-
-  It belongs to the occasion image of Latin American politicians: follow-up affairs and regional diplomacy in promoting the
-  transfer of'
-why_here_zh: 《得克萨斯农工大学 · 影像 5》（Agencia de Noticias ANDES，1999-11-18）为世界序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 得克萨斯农工大学 · 影像 5 (Agencia de Noticias ANDES, 1999-11-18) adds a 摄影 sample to the 世界 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: 得克萨斯农工大学 · 影像 5（Agencia de Noticias ANDES，1999-11-18）以摄影完成，属于世界的事件题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: '得克萨斯农工大学 · 影像 5 (Agencia de Noticias ANDES, 1999-11-18) is executed in photography and belongs to the events
+  theme of worldwide. There is much to compare: the placing of the subject, the handling of empty space and the texture of
+  the material.'
+why_here_zh: 得克萨斯农工大学 · 影像 5（Agencia de Noticias ANDES，1999-11-18）在世界序列中的位置由两点决定：摄影的媒材身份，以及事件题材上的可比性；与跨地区作品并置，可见摄影传统的流变。
+why_here_en: 得克萨斯农工大学 · 影像 5 (Agencia de Noticias ANDES, 1999-11-18) is in the worldwide sequence because it turns the events
+  theme into a photography image; read with other entries, differences of period and medium come to the fore.
 story_routes:
 - city-streets
 technique_tags:
@@ -88,7 +82,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 摄影 sample to the 世界 sequence, dated 1999-11-18, for comparison with related works across periods.
+purpose_en: 得克萨斯农工大学 · 影像 5 (Agencia de Noticias ANDES, 1999-11-18) enters the worldwide sequence as a photography specimen
+  for comparison across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 20century
@@ -99,10 +94,12 @@ image_bytes: 275398
 image_original_sha256: fa962949da0a371f001ef3a1e0ab455eb8ce34840b7d707033c22f5250a57849
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为世界图像序列补充一件摄影样本，年代著录为1999-11-18，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 世界序列又多了一件摄影：得克萨斯农工大学 · 影像 5（Agencia de Noticias ANDES，1999-11-18），可与事件题材的其他作品对照。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 与「得克萨斯农工大学」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。

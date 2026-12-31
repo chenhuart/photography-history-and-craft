@@ -86,17 +86,14 @@ note: '一张约 1900 年的纪实照片：圣地亚哥县圣玛格丽塔牧场�
   看这张照片先量空间的空旷：没有建筑、没有围栏的画面就是牧场本身；再看牛仔的站位——独处的劳动者是牧场影像的常见主角。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Lone mounted cowboy on the Santa Margarita cattle ranch, San Diego County (CHS-2》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo, circa 1900, of a cowboy riding alone on the Santa Margarita cattle ranch in San Diego
-  County. The author of the record is unknown, sourced from Wikimedia Commons, public domain, number CHS-2359; the source
-  record completely records the scene: the cowboy stands alone in an open pasture, with rolling hills and scattered trees
-  in the distance.
-
-  In the image tradition of California''s ranch era, "a single cowboy and horse" is the most typical image: the working radius
-  of the ranch is measured by horses, and the cowboy''s daily routine consists of patrolling, grazing, and repairin'
-why_here_zh: 《Lone mounted cowboy on the Santa Margarita cattle 》（作者不详（源站未著录），1900）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Lone mounted cowboy on the Santa Margarita cattle ranch, San Diego Cou (作者不详（源站未著录）, 1900) adds a 纪实照片 sample
-  to the 北美 sequence for comparison across periods, media and visual conventions.
+description_zh: Lone mounted cowboy on the Santa Margarita cattle ranch, San Diego County (CHS-2359)（佚名，1900）以纪实照片完成，属于北美的面孔题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: Lone mounted cowboy on the Santa Margarita cattle ranch, San Diego County (CHS-2359) (an unknown maker, 1900)
+  is a documentary photograph work from North America on the faces theme, set with the human world works of the sequence.
+  Begin with the overall layout, then move to local detail and surface.
+why_here_zh: 把Lone mounted cowboy on the Santa Margarita cattle ranch, San Diego County (CHS-2359)（佚名，1900）放进北美序列，既补纪实照片样本，也给面孔题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: Lone mounted cowboy on the Santa Margarita cattle ranch, San Diego County (CHS-2359) (an unknown maker, 1900)
+  is in the North America sequence because it turns the faces theme into a documentary photograph image; read with other entries,
+  differences of period and medium come to the fore.
 story_routes:
 - continuous-narrative
 technique_tags:
@@ -118,14 +115,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Lone mounted cowboy on the Santa Margarita cattle ranch, San Diego County (CHS-2359) (an unknown maker, 1900)
+  is added to the North America sequence for its documentary photograph treatment of the faces theme.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 作为北美的纪实照片例证，Lone mounted cowboy on the Santa Margarita cattle ranch, San Diego County (CHS-2359)（1900）可与本序列人间主题下的作品并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Lone mounted cowboy on the Santa Marga](https://photo20c.chenhua.net/photos/1900s/auto-e5d52cbe-5144efc9.jpg)

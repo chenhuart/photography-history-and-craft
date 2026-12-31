@@ -77,17 +77,14 @@ note: '一张 1900 年的纪实照片：苏黎世 Seefeld 湖区的最后一班�
   是 19 世纪后半叶欧洲城市交通改造的产物：马车驶上铁轨，运量与速度都超过公共马车。苏黎世的这条线路在世纪之交被电气化取代，这张照片记录的正是技术换代前夜的最后一班。技术换代前夜的照片往往带着告别的意味：马车仍在运行，但电气时代已在轨道尽头。看这类照片可以问一个问题：如果电车明天就来，今天的马车乘客在想什么——照片里的人不会回答，但姿态里有答案。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Rösslitram Seefeld 1900》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo from 1900: The last horse-drawn tram (Rösslitram) in the Seefeld Lake District of Zurich,
-  August 5, 1900, in front of the Friedensburg restaurant. Record attributed by unknown author, from the digital collection
-  of the ETH Zurich Library, open via Wikimedia Commons, in the public domain.
-
-  The source stood and recorded the historical moment: "Zurich''s last Rösslitram" - the moment when the horse-drawn rail
-  car was handed over to electric transportation was captured in the photo. The Rösslitram was an early form of public transportation
-  with horse-drawn carriages running on tr'
-why_here_zh: 《Rösslitram Seefeld 1900》（作者不详（源站未著录），1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Rösslitram Seefeld 1900 (作者不详（源站未著录）, 1900) adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: 跨地域的街巷题材作品Rösslitram Seefeld 1900（佚名，1900）以纪实照片完成。读这张图时不妨留意主体的安排、背景的衬托，以及纪实照片特有的质感与痕迹。
+description_en: Rösslitram Seefeld 1900 (an unknown maker, 1900) is a documentary photograph work from a transregional context,
+  belonging to the streets theme under the human world. Look first at how the subject is arranged and how the surface of the
+  documentary photograph is handled; title, maker and date follow the source record.
+why_here_zh: Rösslitram Seefeld 1900（佚名，1900）在跨地域序列中的位置由两点决定：纪实照片的媒材身份，以及街巷题材上的可比性；与跨地区作品并置，可见摄影传统的流变。
+why_here_en: The transregional sequence keeps Rösslitram Seefeld 1900 (an unknown maker, 1900) for its documentary photograph
+  handling of the streets theme; set beside neighbouring periods in the same sequence, both change and continuity come into
+  view.
 story_routes:
 - material
 technique_tags:
@@ -109,14 +106,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Adds a documentary photograph work to the transregional sequence — Rösslitram Seefeld 1900 (an unknown maker,
+  1900) — for comparison with related entries.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Rösslitram Seefeld 1900（佚名，1900）是跨地域序列新收的纪实照片样本，可与人间主题下的其他作品互看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Rösslitram Seefeld 1900](https://photo20c.chenhua.net/photos/1900s/auto-a8cb42e3-c51c16da.jpg)

@@ -77,17 +77,12 @@ note: '一帧摄于 1865 年的山站照片：《西姆拉》（Shimla）。记�
   看这张照片先找建筑与自然的比例：山站的房屋如何嵌进山谷；再看道路与空地的规划痕迹——1865 年的西姆拉，照片里能读出「正在形成」的状态。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Shimla》，作者或署名为Dr. John Murray，年代著录为1865。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph of the hill station taken in 1865: Shimla. The record is signed by Dr. John Murray (1809–1898,
-  Scotsman) - the son of publisher John Murray. He is also a mountaineering and photography enthusiast, and records images
-  along with his Himalayan journey. Currently in the collection of the Cleveland Museum of Art, accession number 2021.206,
-  available under CC0.
-
-  The source station does not include a separate description of the scene; from the title, we can know that the scene is a
-  panoramic or partial view of Shimla: the hill station buildings, tree-lined avenues and surrounding mountain'
-why_here_zh: 《Shimla》（Dr. John Murray，1865）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Shimla (Dr. John Murray, 1865) adds a 纪实照片 sample to the 南亚 sequence for comparison across periods, media and
-  visual conventions.
+description_zh: 南亚的街巷题材作品Shimla（Dr. John Murray，1865）以纪实照片完成。读这张图时不妨留意主体的安排、背景的衬托，以及纪实照片特有的质感与痕迹。
+description_en: The South Asia work Shimla (Dr. John Murray, 1865) is made in documentary photograph. Note the arrangement
+  of the subject, the setting behind it, and the grain and marks particular to the documentary photograph.
+why_here_zh: 在南亚的街巷题材条目之间，Shimla（Dr. John Murray，1865）以纪实照片的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。同序列的相邻年代条目都可以拿来与它对照。
+why_here_en: 'Shimla (Dr. John Murray, 1865) joins the South Asia sequence because it pairs documentary photograph with the
+  streets theme: it can be read against entries from other periods and other regions alike.'
 story_routes:
 - body
 technique_tags:
@@ -109,14 +104,17 @@ related:
 - aic-darjeeling-india-1860
 - cma-bullock-cart-delhi-1863
 - cma-shimla-and-the-taj-mahal-1860
-purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated 1865, for comparison with related works across periods.
+purpose_en: Adds Dr. John Murray's Shimla (1865) to the South Asia sequence as a further documentary photograph sample to
+  read alongside related works.
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为1865，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Shimla——南亚序列中的纪实照片条目（1865），供与同地区及跨区域的街巷题材作品对读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Shimla](https://photo19c.chenhua.net/photos/1860s/cle-bf98d746-2bf15535.jpg)

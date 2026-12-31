@@ -73,16 +73,17 @@ note: '一张 2013 年 6 月 21 日由 Joe Haupt from USA 拍摄的美能达 SR-
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 3a189ee7f99351db20c31a1575996f50c93350afea0c7c97a5814eb53729a066
-description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《美能达 SR-T 101》，作者或署名为Joe Haupt from USA，年代著录为2013-06-21 05:15。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo of a Minolta SR-T 101 DSLR camera taken by Joe Haupt from USA on June 21, 2013: Record source Wikimedia
-  Commons, licensed under CC BY-SA 2.0. The picture shows the Minolta SR-T 101 SLR and matching lenses (MC Rokkor-PF 58mm
-  f/1.4, 35mm f/2.8, 135mm f/2.8) - TTL metering in the viewfinder: the light meter lives in the camera, the readings are
-  visible along the line of sight, and the partition judgment is completed on the spot; SR-T 101 is a classic body of the
-  1960s, "TTL "Viewfinder Metering" made it one of the pioneers in integrating light metering and framing - the pointer and
-  scale'
-why_here_zh: 《美能达 SR-T 101》（Joe Haupt from USA，2013-06-21 05:15）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Vintage Minolta SR-T 101 35mm SLR Camera with MC Rokkor, PF 1-14, f =  (Joe Haupt from USA, 2013-06-21 05:15)
-  adds a 彩色照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: Vintage Minolta SR-T 101 35mm SLR Camera with MC Rokkor, PF 1-14, f = 58 Minolta Lens, Also 35mm F2.8 and
+  135mm F2.8 Lens (9102234387).jpg（Joe Haupt from USA，2013-06-21 05:15）收在技艺主题之下，跨地域，彩色照片，技艺题材。它可与同地区及跨年代的技艺题材作品对照，看同一种题材怎样被不同的彩色照片处理。
+description_en: Vintage Minolta SR-T 101 35mm SLR Camera with MC Rokkor, PF 1-14, f = 58 Minolta Lens, Also 35mm F2.8 and
+  135mm F2.8 Lens (9102234387).jpg (Joe Haupt from USA, 2013-06-21 05:15) is a colour photograph work from a transregional
+  context on the 技艺 theme, set with the craft works of the sequence. Begin with the overall layout, then move to local detail
+  and surface.
+why_here_zh: Vintage Minolta SR-T 101 35mm SLR Camera with MC Rokkor, PF 1-14, f = 58 Minolta Lens, Also 35mm F2.8 and 135mm
+  F2.8 Lens (9102234387).jpg归入跨地域序列，着眼点在彩色照片与技艺两个面向：2013-06-21 05:15的这件作品可与同序列跨时段条目对照，也让跨地域摄影的脉络多一个坐标。
+why_here_en: Vintage Minolta SR-T 101 35mm SLR Camera with MC Rokkor, PF 1-14, f = 58 Minolta Lens, Also 35mm F2.8 and 135mm
+  F2.8 Lens (9102234387).jpg was chosen to give the transregional sequence a colour photograph work on the 技艺 theme (Joe Haupt
+  from USA, 2013-06-21 05:15); it reads well against entries from the same region and from other periods.
 story_routes:
 - pilgrimage-trade-colonization
 technique_tags:
@@ -104,7 +105,9 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2013-06-21 05:15, for comparison with related works across periods.
+purpose_en: Vintage Minolta SR-T 101 35mm SLR Camera with MC Rokkor, PF 1-14, f = 58 Minolta Lens, Also 35mm F2.8 and 135mm
+  F2.8 Lens (9102234387).jpg (Joe Haupt from USA, 2013-06-21 05:15) takes a colour photograph spot in the transregional sequence,
+  linking works of the same region across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -115,10 +118,13 @@ image_bytes: 311331
 image_original_sha256: b65e1151bccc19cbca6ca38787e5d36714fa5f22f0b0fbee5bda5f92dab49824
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2013-06-21 05:15，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Vintage Minolta SR-T 101 35mm SLR Camera with MC Rokkor, PF 1-14, f = 58 Minolta Lens, Also 35mm F2.8 and 135mm
+  F2.8 Lens (9102234387).jpg（Joe Haupt from USA，2013-06-21 05:15）是跨地域序列新收的彩色照片样本，可与技艺主题下的其他作品互看。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![美能达 SR-T 101](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Vintage_Minolta_SR-T_101_35mm_SLR_Camera_with_MC_Rokkor%2C_PF_1-14%2C_f_%3D_58_Minolta_Lens%2C_Also_35mm_F2.8_and_135mm_F2.8_Lens_%289102234387%29.jpg/1920px-Vintage_Minolta_SR-T_101_35mm_SLR_Camera_with_MC_Rokkor%2C_PF_1-14%2C_f_%3D_58_Minolta_Lens%2C_Also_35mm_F2.8_and_135mm_F2.8_Lens_%289102234387%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)

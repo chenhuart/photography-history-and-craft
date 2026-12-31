@@ -73,16 +73,14 @@ note: '一张约 1857 年的照片，源站题名「Dark Landscape with Hills」
   看这张照片先找明暗交界：丘陵的剪影与天空的灰阶——一张「暗风景」考验的是曝光与印相的平衡，暗得有层次，才是技术；暗得发闷，就只是底片的问题——这张暗风景因此既考曝光，也考眼光。看这张照片先找明暗交界：丘陵的剪影与天空的灰阶——一张「暗风景」考验的是曝光与印相的平衡，暗得有层次，才是技术；暗得发闷，就只是底片的问题——这张暗风景因此既考曝光，也考眼光。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Dark Landscape with Hills》，作者或署名为Frank Chauvassaignes，年代著录为c. 1857。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo from about 1857, titled "Dark Landscape with Hills" on the source site - a dark-toned hilly landscape.
-  Record signed Frank Chauvassaignes (France), now in the collection of the Cleveland Museum of Art (No. 1999.196), open CC0.
-
-  In the landscape photography of the 1850s, "dark tone" was not a failure but a style: the tolerance of early printing processes
-  was limited, and dark areas were easily stacked into black. Photographers took advantage of the trend and made "dark" into
-  tones - hills, twilight, and backlighting are all common recipes for "Dark Landscape". Chauvassaignes is a French'
-why_here_zh: 《Dark Landscape with Hills》（Frank Chauvassaignes，c. 1857）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Dark Landscape with Hills (Frank Chauvassaignes, c. 1857) adds a 纪实照片 sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Dark Landscape with Hills（Frank Chauvassaignes，c. 1857）以纪实照片完成，属于跨地域的风景题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: 'Dark Landscape with Hills (Frank Chauvassaignes, c. 1857) is executed in documentary photograph and belongs
+  to the landscape theme of transregional. There is much to compare: the placing of the subject, the handling of empty space
+  and the texture of the material.'
+why_here_zh: 选入Dark Landscape with Hills，是为了给跨地域序列的风景题材补一件纪实照片（Frank Chauvassaignes，c. 1857）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: Dark Landscape with Hills (Frank Chauvassaignes, c. 1857) is in the transregional sequence because it turns the
+  landscape theme into a documentary photograph image; read with other entries, differences of period and medium come to the
+  fore.
 story_routes:
 - workshop-workshop-collector
 technique_tags:
@@ -104,14 +102,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated c. 1857, for comparison with related works across periods.
+purpose_en: Dark Landscape with Hills (Frank Chauvassaignes, c. 1857) joins the transregional sequence as a documentary photograph
+  point of reference on the landscape theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为c. 1857，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进跨地域序列的纪实照片：Dark Landscape with Hills（Frank Chauvassaignes，c. 1857），与同一脉络的其他条目互相参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Dark Landscape with Hills](https://photo19c.chenhua.net/photos/1850s/cle-2169a0ee-29aaa59d.jpg)

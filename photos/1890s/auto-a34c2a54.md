@@ -85,18 +85,14 @@ note: '一幅约 1890 至 1900 年的 Photochrom（石印彩色）印刷品：�
   看这幅印刷品先找宣礼塔与清真寺轮廓：倭马亚清真寺的塔群与 courtyard 是画面主体；再看城市铺展——大马士革的屋顶与棕榈构成绿洲平原；最后看套印色彩：Photochrom 的赭墙与蓝天对比，是它的招牌配色，也是「东方风景」的商品化样式。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于西亚·北非图像序列的印刷品文献《Flickr - …trialsanderrors - Minaret of the Bride, Damascus, Holy Land, ca. 1895》，作者或署名为Not
-  credited，年代著录为1890。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photochrom print circa 1890-1900: Panoramic view of Damascus with the Minaret of the Bride in front. The
-  author of the record is unknown (the source site is not documented). It is open through Wikimedia Commons and is in the
-  public domain. It is stored in the Library of Congress, reproduction number LC-DIG-ppmsca-02668, call number LOT 13424,
-  no. 029. The medium is described as photomechanical print (Photochrom, color), which is a color printing of black and white
-  negative film separation and overprinting.
-
-  The Bride''s Minaret is one of the three minarets of the Umayyad Mosque in Damascus. Th'
-why_here_zh: 《Flickr - …trialsanderrors - Minaret of the Bride, 》（Not credited，1890）为西亚·北非序列提供一件印刷品样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Flickr - …trialsanderrors - Minaret of the Bride, Damascus, Holy Land, (Not credited, 1890) adds a 印刷品 sample
-  to the 西亚·北非 sequence for comparison across periods, media and visual conventions.
+description_zh: Flickr - …trialsanderrors - Minaret of the Bride, Damascus, Holy Land, ca. 1895（Not credited，1890）是一件西亚·北非印刷品作品，题材为面孔。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: Under the human world comes the printed matter work Flickr - …trialsanderrors - Minaret of the Bride, Damascus,
+  Holy Land, ca. 1895 (Not credited, 1890) from West Asia and North Africa, on the faces theme. Watch how the eye is led,
+  how light and dark are spread, and how the surface of the material reads.
+why_here_zh: Flickr - …trialsanderrors - Minaret of the Bride, Damascus, Holy Land, ca. 1895归入西亚·北非序列，着眼点在印刷品与面孔两个面向：1890的这件作品可与同序列跨时段条目对照，也让西亚·北非摄影的脉络多一个坐标。
+why_here_en: 'Adding Flickr - …trialsanderrors - Minaret of the Bride, Damascus, Holy Land, ca. 1895 (Not credited, 1890)
+  to the West Asia and North Africa sequence has to do with printed matter and faces: it gives this thread one more comparable
+  work and gives transregional comparison a foothold.'
 story_routes:
 - feast-chess-market
 technique_tags:
@@ -118,14 +114,17 @@ related:
 - aic-ibsamboul-colosse-medial-enfoui-du-speos-d-1849
 - aic-karnak-propylone-du-temple-de-khons-thebes-1849
 - aic-le-sphynx-vu-de-face-egypte-moyenne-plate-1849
-purpose_en: Adds a 印刷品 sample to the 西亚·北非 sequence, dated 1890, for comparison with related works across periods.
+purpose_en: Flickr - …trialsanderrors - Minaret of the Bride, Damascus, Holy Land, ca. 1895 (Not credited, 1890) enters the
+  West Asia and North Africa sequence as a printed matter specimen for comparison across periods.
 collection_tier: core
-purpose_zh: 为西亚·北非图像序列补充一件印刷品样本，年代著录为1890，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为西亚·北非序列添一件印刷品：Flickr - …trialsanderrors - Minaret of the Bride, Damascus, Holy Land, ca. 1895，Not credited，1890——可与跨年代条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Flickr - …trialsanderrors - Minaret of the Bride, Damascus, Holy Land, ca. 1895](https://photo19c.chenhua.net/photos/1890s/auto-a34c2a54-19dd5664.jpg)

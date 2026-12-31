@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Walt_Disney_with_Company_at_Press_Conference.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Walt_Disney_and_Dr._Wernher_von_Braun_-_GPN-2000-000060.jpg
 chapters:
 - title: 缘起
   text: 1950年代，迪士尼进军主题乐园产业，并于1955年在加利福尼亚州安那罕开设迪士尼乐园。为筹措资金，他同时拓展电视节目业务，如《华特迪士尼的迪士尼乐园》与《米老鼠俱乐部》。此外，他亦参与规划美国国家展览会（1959年莫斯科展）、1960年冬季奥林匹克运动会以及1964年纽约世界博览会。1965年，他开始开发另一座主题乐园迪士尼世界，其核心构想为一座新型城市——“EPCOT”。
@@ -42,9 +44,10 @@ chapters:
     caption: 华特·迪士尼 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 83
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 沃尔特·伊利亚斯·“华特”·迪士尼（英语：Walter Elias "Walt" Disney、/ˈdɪzni/，1901年12月5日—1966年12月15日）是一位美国动画师、电影制片人、配音员及企业家。他是美国动画黄金时代的重要先驱之一，为卡通制作引入多项创新技术。作为电影制片人，他保持着个人获得最多奥斯卡金像奖（22座）及提名（59次）的纪录。他亦曾获颁两项金球奖特别成就奖及一项艾美奖等多项荣誉。他的多部作品被美国国会图书馆列入国家影片登记表，亦被美国电影学会评选为影史最伟大电影之一。 迪士尼于1901年出生于芝加哥，主要在密苏里州成长，自幼即对绘画产生浓厚兴趣。他童年时曾接受艺术课程训练，18岁即投入商业插画工作。1920年代初，他迁居加利福尼亚州，与兄长洛伊·O·迪士尼共同创立迪士尼兄弟工作室（后发展为华特迪士尼公司）。1928年，他与乌布·伊沃克斯共同创造角色米老鼠，该角色亦成为其首个广受欢迎的代表作；在早期制作中，迪士尼本人亦曾为米老鼠配音。随着工作室逐步壮大，他在创作与技术上持续突破，推动同步声音、三色特艺彩色全彩技术、长篇动画电影制作以及摄影技术的革新。相关成果体现在《白雪公主》（1937）、《木偶奇遇记》与《幻想曲》（均为1940）、《小飞象》（1941）及《小鹿斑比》（1942）等作品中，对动画电影的发展产生深远影响。

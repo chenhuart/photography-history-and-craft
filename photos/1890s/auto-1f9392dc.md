@@ -80,17 +80,13 @@ note: '一幅约 1890 至 1900 年的 Photochrom（石印彩色）印刷品：�
   看这幅印刷品先找湖面与山体的倒影关系：Photochrom 的静水常画成镜面；再看湖畔有没有码头与小船——卢塞恩的「可抵达性」正是它的卖点；最后看色彩的分层，套印网纹是工艺指纹。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的彩色印刷文献《The Alps, Lucerne, Switzerland-LCCN200》，作者或署名为Photochrom Print Collection，年代著录为1890。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A Photochrom print circa 1890-1900: Alpine scene from Lucerne, Switzerland. Record from the Photochrom Print
-  Collection, no. 16558, Library of Congress; cataloged 1905 by the Detroit Publishing Company, now in the public domain via
-  Wikimedia Commons.
-
-  Lucerne is a transportation and tourism hub in central Switzerland: Lake Lucerne, the Rigi and the Capel Bridge have been
-  classic stops on the "Grand Tour" since the 19th century. Railways and ships take tourists from the German-speaking area
-  directly to the lakeside. The Photochrom process allowed Lucerne''s landscapes to be widely circulated in t'
-why_here_zh: 《The Alps, Lucerne, Switzerland-LCCN200》（Photochrom Print Collection，1890）为欧洲序列提供一件彩色印刷样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The Alps, Lucerne, Switzerland-LCCN200 (Photochrom Print Collection, 1890) adds a 彩色印刷 sample to the 欧洲 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: 作为欧洲的一件彩色印刷，The Alps, Lucerne, Switzerland-LCCN200（Photochrom Print Collection，1890）把街巷题材放在人间主题里呈现。看画面时可先找到视线落点，再看彩色印刷的材质怎样改变观看的节奏。
+description_en: The Europe work The Alps, Lucerne, Switzerland-LCCN200 (Photochrom Print Collection, 1890) is made in colour
+  print. Note the arrangement of the subject, the setting behind it, and the grain and marks particular to the colour print.
+why_here_zh: 给欧洲序列添上The Alps, Lucerne, Switzerland-LCCN200（Photochrom Print Collection，1890），理由与彩色印刷和街巷有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: The Europe sequence keeps The Alps, Lucerne, Switzerland-LCCN200 (Photochrom Print Collection, 1890) for its
+  colour print handling of the streets theme; set beside neighbouring periods in the same sequence, both change and continuity
+  come into view.
 story_routes:
 - city-architecture
 technique_tags:
@@ -112,14 +108,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 彩色印刷 sample to the 欧洲 sequence, dated 1890, for comparison with related works across periods.
+purpose_en: Adds The Alps, Lucerne, Switzerland-LCCN200 (Photochrom Print Collection, 1890) to the Europe sequence as a colour
+  print sample for comparison across periods.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件彩色印刷样本，年代著录为1890，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 在欧洲街巷线索里加入The Alps, Lucerne, Switzerland-LCCN200（Photochrom Print Collection，1890），作为彩色印刷的一例与同序列作品互证。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![The Alps, Lucerne, Switzerland-LCCN200](https://photo19c.chenhua.net/photos/1890s/auto-1f9392dc-2f971bed.jpg)

@@ -70,16 +70,14 @@ note: '一张 2018 年 6 月 14 日夜间拍摄的器材杂项照片，Alex Star
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 01a97481b4f6014dd52e8c1a2626be5c63ce7c4393b21b0c5568266b3421ab6e
-description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《广角镜头器材杂项》，作者或署名为Alex Stargazer，年代著录为14 June 2018, 21:21:56 (UTC)。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo of miscellaneous equipment taken on the night of June 14, 2018, taken by Alex Stargazer, licensed
-  under CC BY-SA 3.0; the title of the source site is "Odd Paraphernalia" - a collection of strange equipment.
-
-  The original note reads "The Power and Price of Wide Angle": A miscellaneous collection of camera equipment, including wide-angle
-  lenses - wide-angle lenses capture more of the scene at the same distance and have greater edge distortion. The ultra-wide-angle
-  zoom (11-22mm) is equivalent to about 22-44mm on APS-C; the power of wide-angle is tolerance, at the expense of edge stretchin'
-why_here_zh: 《广角镜头器材杂项》（Alex Stargazer，14 June 2018, 21:21:56 (UTC)）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Odd Paraphernalia (262284947).jpeg (Alex Stargazer, 14 June 2018, 21:21:56 (UTC)) adds a 彩色照片 sample to the 跨地域
-  sequence for comparison across periods, media and visual conventions.
+description_zh: Odd Paraphernalia (262284947).jpeg（Alex Stargazer，14 June 2018, 21:21:56 (UTC)）——跨地域的彩色照片，技艺题材，列在技艺主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: Odd Paraphernalia (262284947).jpeg, made by Alex Stargazer in 14 June 2018, 21:21:56 (UTC), is from a transregional
+  context, in colour photograph, on the 技艺 theme. It sits within craft and the transregional sequence, to be read beside works
+  of the same region and of other periods; details follow the source page.
+why_here_zh: 把Odd Paraphernalia (262284947).jpeg（Alex Stargazer，14 June 2018, 21:21:56 (UTC)）放进跨地域序列，既补彩色照片样本，也给技艺题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: 'Adding Odd Paraphernalia (262284947).jpeg (Alex Stargazer, 14 June 2018, 21:21:56 (UTC)) to the transregional
+  sequence has to do with colour photograph and 技艺: it gives this thread one more comparable work and gives transregional
+  comparison a foothold.'
 story_routes:
 - landscape-empire-survey
 technique_tags:
@@ -101,8 +99,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 14 June 2018, 21:21:56 (UTC), for comparison with related works
-  across periods.
+purpose_en: Adds Alex Stargazer's Odd Paraphernalia (262284947).jpeg (14 June 2018, 21:21:56 (UTC)) to the transregional sequence
+  as a further colour photograph sample to read alongside related works.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -113,10 +111,12 @@ image_bytes: 338136
 image_original_sha256: 086dd596d4ea2d7f4136610822d8c6d57d9e4f8bbe7a977dd80cbc6b29d8cbf1
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为14 June 2018, 21:21:56 (UTC)，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Odd Paraphernalia (262284947).jpeg（Alex Stargazer，14 June 2018, 21:21:56 (UTC)）放进跨地域摄影的技艺线索，与同序列的彩色照片作品互相参看。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

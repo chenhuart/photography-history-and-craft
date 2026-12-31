@@ -82,19 +82,13 @@ note: '一张 1935 年的东京纪实照片：荞麦面送货员。摄影出自�
   看这张照片先找肩上堆叠的碗数——送货员的职业技巧与负荷；一张照片里的职业姿态，是都市服务业的早期形态。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于东亚图像序列的纪实照片文献《Soba-Noodles-Deliveryman-Tokyo-1935》，作者或署名为Mainichi Shimbun，年代著录为1935。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo of Tokyo in 1935: Soba delivery boy. Photography by Mainichi Shimbun; Source: Bicycle
-  deliveryman with soba bowls piled on his shoulders. Image from Lavenberg Japanese Print Collection website circulation,
-  1935. Open domain via Wikimedia Commons.
-
-  The main subject of the picture is the deliveryman: the bicycle and the soba bowls stacked on the shoulders form the scene;
-  the details of the "bowls stacked on the shoulders" are the visual memory point of this photo - the load and skill of the
-  deliveryman are clearly visible in the photo.
-
-  In 1935, soba takeout in Tokyo was usuall'
-why_here_zh: 《Soba-Noodles-Deliveryman-Tokyo-1935》（Mainichi Shimbun，1935）为东亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Soba-Noodles-Deliveryman-Tokyo-1935 (Mainichi Shimbun, 1935) adds a 纪实照片 sample to the 东亚 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: 东亚的街巷题材作品Soba-Noodles-Deliveryman-Tokyo-1935（Mainichi Shimbun，1935）以纪实照片完成。读这张图时不妨留意主体的安排、背景的衬托，以及纪实照片特有的质感与痕迹。
+description_en: 'Soba-Noodles-Deliveryman-Tokyo-1935 (Mainichi Shimbun, 1935) is executed in documentary photograph and belongs
+  to the streets theme of East Asia. There is much to compare: the placing of the subject, the handling of empty space and
+  the texture of the material.'
+why_here_zh: 在东亚的街巷题材条目之间，Soba-Noodles-Deliveryman-Tokyo-1935（Mainichi Shimbun，1935）以纪实照片的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: Soba-Noodles-Deliveryman-Tokyo-1935 was chosen to give the East Asia sequence a documentary photograph work on
+  the streets theme (Mainichi Shimbun, 1935); it reads well against entries from the same region and from other periods.
 story_routes:
 - fresco-mosaic-manuscript
 technique_tags:
@@ -116,14 +110,17 @@ related:
 - aic-articles-of-china-1843
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
-purpose_en: Adds a 纪实照片 sample to the 东亚 sequence, dated 1935, for comparison with related works across periods.
+purpose_en: Adds Mainichi Shimbun's Soba-Noodles-Deliveryman-Tokyo-1935 (1935) to the East Asia sequence as a further documentary
+  photograph sample to read alongside related works.
 collection_tier: core
-purpose_zh: 为东亚图像序列补充一件纪实照片样本，年代著录为1935，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Soba-Noodles-Deliveryman-Tokyo-1935（Mainichi Shimbun，1935）补入东亚序列，用来观察纪实照片在同一地区不同年代的变化。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Soba-Noodles-Deliveryman-Tokyo-1935](https://photo20c.chenhua.net/photos/1930s/auto-5c9dcb88-def8af4b.png)

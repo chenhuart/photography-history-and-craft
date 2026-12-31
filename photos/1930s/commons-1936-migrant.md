@@ -84,17 +84,13 @@ note: '一张 1936 年 3 月 6 日的纪实照片：《移民母亲》（Migrant
   看这张照片先看母亲别开的脸——拒绝被看与被迫被看的张力；一张照片里的母亲，是那个年代沉默的大多数，也是摄影史上最著名的无名者。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《移民母亲》，作者或署名为Dorothea Lange，年代著录为1936-03-06。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo from March 6, 1936: "Migrant Mother." Photograph by Dorothea Lange, a Farm Security Administration
-  (FSA) project; source site description: Shows Florence Thompson with her children, described by the Library of Congress
-  as "Poor pea picker, California. Mother of seven months old. Age 32. Nipomo, California." Record from Wikimedia Commons,
-  public domain.
-
-  The main subject of the picture is mother and child: Florence Thompson''s portrait with her children, the mother turns her
-  face away, and the child cuddles; Lange''s photo uses close-up and character relationships to form the m'
-why_here_zh: 《移民母亲》（Dorothea Lange，1936-03-06）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 移民母亲 (Dorothea Lange, 1936-03-06) adds a 纪实照片 sample to the 北美 sequence for comparison across periods, media
-  and visual conventions.
+description_zh: 移民母亲由Dorothea Lange作于1936-03-06，北美，纪实照片，面孔题材。它被放进人间主题与北美序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: 移民母亲, made by Dorothea Lange in 1936-03-06, is from North America, in documentary photograph, on the faces
+  theme. It sits within the human world and the North America sequence, to be read beside works of the same region and of
+  other periods; details follow the source page.
+why_here_zh: 选入移民母亲，是为了给北美序列的面孔题材补一件纪实照片（Dorothea Lange，1936-03-06）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: Dorothea Lange's 移民母亲 (1936-03-06) appears in the North America sequence for the texture of its documentary photograph
+  and its handling of the faces theme; placed with works from other periods, lines of continuity and break become clearer.
 story_routes:
 - pilgrimage-trade-court
 technique_tags:
@@ -116,14 +112,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1936-03-06, for comparison with related works across periods.
+purpose_en: 移民母亲 (Dorothea Lange, 1936-03-06) is added to the North America sequence for its documentary photograph treatment
+  of the faces theme.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1936-03-06，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 北美序列的纪实照片一栏里添上移民母亲（Dorothea Lange，1936-03-06），供同题材作品交错参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![移民母亲](https://photo20c.chenhua.net/photos/1930s/commons-1936-migrant-95b09023.jpg)

@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Apollo_8_Image_of_the_Moon_(AS08-14-2506).jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Artemis_I_Orion_October_12,_2020.jpg
 chapters:
 - title: 缘起
   text: NASA透过地球观测系统提升对地球的了解，透过太阳圈物理学研究计划精进太阳圈物理学。美国国家航空航天局注重于利用先进的机器人航天器如新视野号任务探索太阳系中的所有天体，并利用大型轨道天文台计划及相关计划研究天体物理学中的主题，例如大爆炸理论。美国国家航空航天局与许多美国国内及国际的组织分享其研究数据。是世界上最大的政府性质航天机构。
@@ -43,9 +45,10 @@ chapters:
     caption: 美国国家航空航天局 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 83
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 美国国家航空航天局（英语：National Aeronautics and Space Administration，缩写作NASA，/ˈnæsə/，音译：纳萨）是美国联邦政府的独立机构，负责制定执行美国的民用太空计划及进行航空科学和空间科学研究。 1958年7月29日，美国总统艾森豪威尔签署《美国国家航空航天法案》创立NASA，1958年10月开始运作，取代前身美国国家航空咨询委员会（NACA）。自此，NASA负责管理阿波罗登月计划、天空实验室和航天飞机等美国太空探索任务。自2006年2月，美国国家航空航天局的愿景是“开拓未来的太空探索，科学发现及航空研究”。美国国家航空航天局的使命是“理解并保护我们依赖生存的行星；探索宇宙，找到地球外的生命；启示我们的下一代去探索宇宙”。在太空计划之外，美国国家航空航天局还长期研究民用和军用航空航天技术。

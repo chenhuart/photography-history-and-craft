@@ -81,17 +81,14 @@ note: '一帧 1998 年 12 月的航天影像：「统一号」连接舱在「奋
   补充：画面中舱段固定在货舱支架上，门与接口未被使用；帧编号 GPN-2000-000825，出自 NASA 档案影像。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《Unity Module in the Payload Bay for STS-88 - GPN-2000-000825》，作者或署名为NASA，年代著录为1998-12。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A space image from December 1998: the "Unity" connection module in the cargo bay of the space shuttle Endeavor,
-  STS-88 mission, number GPN-2000-000825. The source station record states: Endeavor is scheduled to carry out the first space
-  shuttle assembly mission to the International Space Station on December 3, 1998. The main payload, Unity, will dock with
-  the Russian Zarya control module that is already in orbit. Record attribution NASA, public domain.
-
-  The appearance of the Unity in the cargo bay is a "prequel to the space station": an independent module, transported separately
-  by the rocket a'
-why_here_zh: 《Unity Module in the Payload Bay for STS-88 - GPN-2》（NASA，1998-12）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Unity Module in the Payload Bay for STS-88 - GPN-2000-000825 (NASA, 1998-12) adds a 航天影像 sample to the 太空 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Unity Module in the Payload Bay for STS-88 - GPN-2000-000825（NASA，1998-12）收在天地主题之下，太空，航天影像，远方题材。它可与同地区及跨年代的远方题材作品对照，看同一种题材怎样被不同的航天影像处理。
+description_en: Unity Module in the Payload Bay for STS-88 - GPN-2000-000825, made by NASA in 1998-12, is from space, in spaceflight
+  image, on the distance theme. It sits within the cosmos and the space sequence, to be read beside works of the same region
+  and of other periods; details follow the source page.
+why_here_zh: 在太空序列中，Unity Module in the Payload Bay for STS-88 - GPN-2000-000825（NASA，1998-12）被当作航天影像与远方题材的样本使用；同地区与跨地域条目都可与它对照，摄影传统在不同年代的变化由此显形。
+why_here_en: NASA's Unity Module in the Payload Bay for STS-88 - GPN-2000-000825 (1998-12) appears in the space sequence for
+  the texture of its spaceflight image and its handling of the distance theme; placed with works from other periods, lines
+  of continuity and break become clearer.
 story_routes:
 - garden-still-life-seasons
 technique_tags:
@@ -113,14 +110,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1998-12, for comparison with related works across periods.
+purpose_en: Unity Module in the Payload Bay for STS-88 - GPN-2000-000825 (NASA, 1998-12) is added to the space sequence for
+  its spaceflight image treatment of the distance theme.
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1998-12，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 在太空远方线索里加入Unity Module in the Payload Bay for STS-88 - GPN-2000-000825（NASA，1998-12），作为航天影像的一例与同序列作品互证。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Unity Module in the Payload Bay for STS-88 - GPN-2000-000825](https://photo20c.chenhua.net/photos/1990s/auto-bbcdcffc-fa8a4e66.jpg)

@@ -82,17 +82,13 @@ note: '一张 1918 年 11 月 11 日的纪实照片：伦敦白金汉宫外的�
   来源为帝国战争博物馆藏第一次世界大战摄影档案，公有领域。看这张照片先注意人群的方向与密度：所有目光都朝向宫殿——停战消息由王室宣布，人群的身体语言（聚集、仰头、挥手）就是那一刻集体情绪的直接显影；数一数画面里的人头，那是欢呼的规模。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Armistice Day in London, 11 November 1918 Q47852》，作者或署名为American，年代著录为1918。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo from 11 November 1918: Armistice Day crowds outside Buckingham Palace, London. Recorded
-  attribution to the Official Photographer of the United States, Imperial War Museum (No. Q47852), public domain.
-
-  When the Armistice Agreement came into effect on November 11, 1918, large-scale celebrations broke out in the streets of
-  London; Buckingham Palace, as a symbol of the royal family, gathered a large number of citizens waiting for the news and
-  cheering. This photo was recorded by an official U.S. war photographer, indicating that all the Allied Powers were systematically
-  taking p'
-why_here_zh: 《Armistice Day in London, 11 November 1918 Q47852》（American，1918）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Armistice Day in London, 11 November 1918 Q47852 (American, 1918) adds a 纪实照片 sample to the 欧洲 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Armistice Day in London, 11 November 1918 Q47852（American，1918）是一件欧洲纪实照片作品，题材为战火。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: Under human affairs comes the documentary photograph work Armistice Day in London, 11 November 1918 Q47852
+  (American, 1918) from Europe, on the war theme. Watch how the eye is led, how light and dark are spread, and how the surface
+  of the material reads.
+why_here_zh: 欧洲序列用Armistice Day in London, 11 November 1918 Q47852（American，1918）来代表纪实照片在战火题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: 'Adding Armistice Day in London, 11 November 1918 Q47852 (American, 1918) to the Europe sequence has to do with
+  documentary photograph and war: it gives this thread one more comparable work and gives transregional comparison a foothold.'
 story_routes:
 - faith-visualized
 technique_tags:
@@ -114,14 +110,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1918, for comparison with related works across periods.
+purpose_en: Armistice Day in London, 11 November 1918 Q47852 (American, 1918) fills a documentary photograph place in the
+  Europe sequence, allowing comparison of composition and materials.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1918，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 欧洲序列的一件纪实照片样本：Armistice Day in London, 11 November 1918 Q47852，1918，可与同地区及跨时段的战火题材作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Armistice Day in London, 11 November 1](https://photo20c.chenhua.net/photos/1910s/auto-d415edb0-acf9f263.jpg)

@@ -72,17 +72,13 @@ note: '一张 2020 年 1 月 9 日拍摄的对比照片：各类相机并排对�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 8f18f5dd45b0fe032911ceefba05340663890ba9dcdb336731315bbf951b545f
-description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《相机类型对比》，作者或署名为MikeRun，年代著录为2020-01-09。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A comparison photo taken on January 9, 2020: Side-by-side comparison of various cameras - SLR, mirrorless,
-  rangefinder, and medium format each occupy one line. Photo by Mike Run, licensed under CC BY-SA 4.0; the title of the source
-  site is "Camera Comparison".
-
-  The reading of the original note is "form precedes parameters": the form differences between SLR, mirrorless, rangefinder
-  and medium format precede parameters - the mirror box determines the viewing method, the flange distance determines the
-  freedom of lens design, and the format determines the trade-off between image quality and volume.'
-why_here_zh: 《相机类型对比》（MikeRun，2020-01-09）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Camera-comparison.jpg (MikeRun, 2020-01-09) adds a 彩色照片 sample to the 跨地域 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: MikeRun的Camera-comparison.jpg（2020-01-09）以彩色照片呈现技艺题材，属于跨地域的技艺一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: Camera-comparison.jpg, made by MikeRun in 2020-01-09, is from a transregional context, in colour photograph,
+  on the 技艺 theme. It sits within craft and the transregional sequence, to be read beside works of the same region and of
+  other periods; details follow the source page.
+why_here_zh: 给跨地域序列添上Camera-comparison.jpg（MikeRun，2020-01-09），理由与彩色照片和技艺有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: Camera-comparison.jpg (MikeRun, 2020-01-09) is in the transregional sequence because it turns the 技艺 theme into
+  a colour photograph image; read with other entries, differences of period and medium come to the fore.
 story_routes:
 - children-mothers-family
 technique_tags:
@@ -104,7 +100,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2020-01-09, for comparison with related works across periods.
+purpose_en: Camera-comparison.jpg (MikeRun, 2020-01-09) enters the transregional sequence as a colour photograph specimen
+  for comparison across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -115,10 +112,12 @@ image_bytes: 118835
 image_original_sha256: 4eaf8d6b0750ff1eef30d11b13a3011b90be45fee0a96f40e72f6dbe77cd5e64
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2020-01-09，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Camera-comparison.jpg（MikeRun，2020-01-09）补入跨地域序列，用来观察彩色照片在同一地区不同年代的变化。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

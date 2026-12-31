@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Crab_Nebula.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:COTS2_Dragon_is_berthed.jpg
 chapters:
 - title: 缘起
   text: SpaceX具备制造、发射、回收、复用运载火箭的能力，并且能够发射载人飞船以及卫星系统进入各种轨道，是全球最大的商业火箭发射服务供应商，常与NASA等政府机构展开合作。2023年12月，SpaceX估值约为1800亿美元。 2001年，埃隆·马斯克产生了“火星绿洲”（Mars
@@ -41,9 +43,10 @@ chapters:
     caption: SpaceX · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 79
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 太空探索技术公司（英语：Space Exploration Technologies Corp.），商业名称“SpaceX”，是美国一家民营航空航天及人工智能公司，总部位于美国得克萨斯州卡梅伦县的星础市。其由企业家埃隆·马斯克于2002年创办，其目标是降低太空运输的成本，并最终进行火星殖民，目前则专注于月球永久基地。SpaceX目前已开发出可重复利用的猎鹰系列运载火箭及龙系列飞船，并正在研发SpaceX星舰和星链，该公司另外计划建造基于廉价太阳能的太空数据中心。2026年2月，SpaceX收购了xAI。 SpaceX公司在航天领域取得不少可观的成就。2008年，其设计、制造并发射了世界首个由私人投资的轨道级液体燃料火箭猎鹰1号。2012年，其使用货运龙飞船为国际空间站运送货物，龙飞船也是世界上第一艘商业运营的货运飞船。2015年12月，猎鹰9号运载火箭一级助推器首次成功着陆并回收，并于次年成功在海上着船回收。2017年3月，SpaceX首次重复使用回收过的猎鹰9号助推器，并再次着陆回收，猎鹰9号亦成为第一枚可以多次重复使用的液体燃料火箭。2018年2月，猎鹰重型运载火箭首飞成功，该火箭成为推力和运载量最大的现役运载火箭。2019年，SpaceX开始建造庞大的低轨网络卫星系统“星链”，并在2020年1月成为世界上最大的商业卫星运营商。

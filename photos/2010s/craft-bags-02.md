@@ -67,16 +67,13 @@ note: '一张 2019 年 5 月 2 日由 Dmitry Makeev 拍摄的相机内胆包（F
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 9ec40096297da4abd2d075c92e84f96d15710d76a6e6ddc2d74d028d35a3779b
-description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《相机内胆包》，作者或署名为Dmitry Makeev，年代著录为2019-05-02 09:07:24。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo of a camera sleeve (FKD 13x30) taken by Dmitry Makeev on May 2, 2019: Record source Wikimedia Commons,
-  licensed under CC BY-SA 4.0. The picture shows a camera insert - a bag in a soft bag, which separates the body from the
-  lens. The FKD 13x30 is a classic model of a Russian camera bag. The insert is the "bag within a bag" in a large bag. It
-  divides equipment into compartments and maintains the order in a large bag. A bag without an insert is a pocket, while a
-  bag with an insert is a system. The carrying system of the camera bag determines the feel of the day''s shooting: the center
-  of g'
-why_here_zh: 《相机内胆包》（Dmitry Makeev，2019-05-02 09:07:24）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Camera FKD 13x30. Bag.jpg (Dmitry Makeev, 2019-05-02 09:07:24) adds a 彩色照片 sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Camera FKD 13x30. Bag.jpg（Dmitry Makeev，2019-05-02 09:07:24）出自Dmitry Makeev之手，跨地域，彩色照片。它属于技艺题材，归在技艺主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: Camera FKD 13x30. Bag.jpg, made by Dmitry Makeev in 2019-05-02 09:07:24, is from a transregional context,
+  in colour photograph, on the 技艺 theme. It sits within craft and the transregional sequence, to be read beside works of the
+  same region and of other periods; details follow the source page.
+why_here_zh: 跨地域序列用Camera FKD 13x30. Bag.jpg（Dmitry Makeev，2019-05-02 09:07:24）来代表彩色照片在技艺题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: 'Adding Camera FKD 13x30. Bag.jpg (Dmitry Makeev, 2019-05-02 09:07:24) to the transregional sequence has to do
+  with colour photograph and 技艺: it gives this thread one more comparable work and gives transregional comparison a foothold.'
 story_routes:
 - war-disaster-witness
 technique_tags:
@@ -98,7 +95,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2019-05-02 09:07:24, for comparison with related works across periods.
+purpose_en: Camera FKD 13x30. Bag.jpg (Dmitry Makeev, 2019-05-02 09:07:24) enters the transregional sequence as a colour photograph
+  specimen for comparison across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -109,10 +107,12 @@ image_bytes: 544975
 image_original_sha256: da752434e30260b1c135fd6a11c221014d8fab2ea42969d020a060d7a4a39f3d
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2019-05-02 09:07:24，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Camera FKD 13x30. Bag.jpg（Dmitry Makeev，2019-05-02 09:07:24）补入跨地域序列，用来观察彩色照片在同一地区不同年代的变化。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

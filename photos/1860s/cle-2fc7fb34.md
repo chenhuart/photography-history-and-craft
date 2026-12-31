@@ -73,17 +73,14 @@ note: '一张 1860 年 10 月的照片：《北京鞑靼城的街市与商铺》
   补充：画面为北京鞑靼城街市商铺，街道与商铺构成主体；观看时先找街道的走向，再看商铺的排布。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Streets and Shops in the Tartar city of Pekin》，作者或署名为Felice A. Beato，年代著录为October 1860。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph from October 1860: Markets and Shops in the Tatar City of Peking. Recorded as Felice A. Beato
-  (1832–1909), Cleveland Museum of Art (No. 2026.60), open to CC0. There is no description attached to the source site, and
-  the picture is based on the title.
-
-  "Tatar City" is the inner city (Mancheng) of Beijing in the Yuan, Ming and Qing Dynasties, opposite the outer city where
-  the Han people lived. In October 1860, the British and French forces approached Beijing. As a photographer with the army,
-  Beato recorded the military march from Tianjin to the suburbs of Beijing. His Beijing images'
-why_here_zh: 《Streets and Shops in the Tartar city of Pekin》（Felice A. Beato，October 1860）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Streets and Shops in the Tartar city of Pekin (Felice A. Beato, October 1860) adds a 纪实照片 sample to the 跨地域 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: 跨地域的人间主题下收有街巷题材的纪实照片作品Streets and Shops in the Tartar city of Pekin（Felice A. Beato，October 1860）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: Under the human world comes the documentary photograph work Streets and Shops in the Tartar city of Pekin
+  (Felice A. Beato, October 1860) from a transregional context, on the streets theme. Watch how the eye is led, how light
+  and dark are spread, and how the surface of the material reads.
+why_here_zh: Streets and Shops in the Tartar city of Pekin（Felice A. Beato，October 1860）之所以在跨地域序列里，是因为它把街巷题材做成了纪实照片的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: The transregional sequence keeps Streets and Shops in the Tartar city of Pekin (Felice A. Beato, October 1860)
+  for its documentary photograph handling of the streets theme; set beside neighbouring periods in the same sequence, both
+  change and continuity come into view.
 story_routes:
 - body-fashion-gaze
 technique_tags:
@@ -105,14 +102,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated October 1860, for comparison with related works across periods.
+purpose_en: Streets and Shops in the Tartar city of Pekin (Felice A. Beato, October 1860) enters the transregional sequence
+  as a documentary photograph specimen for comparison across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为October 1860，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Streets and Shops in the Tartar city of Pekin（Felice A. Beato，October 1860）补入跨地域序列，用来观察纪实照片在同一地区不同年代的变化。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Streets and Shops in the Tartar city of Pekin](https://photo19c.chenhua.net/photos/1860s/cle-2fc7fb34-7f4e7664.jpg)

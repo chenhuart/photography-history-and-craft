@@ -74,17 +74,14 @@ note: '一张约 1870 年的蛋白印相照片：「Female Peasant Carrying a Ba
   看这张照片先读负重：人物的姿态如何交代重量，再看篮筐与干草的质感——类型片的看点，正在于日常劳作被拍成「典型」的那一刻。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的蛋白印相文献《Female Peasant Carrying a Basket and Hay》，作者或署名为Auguste Giraudon，年代著录为c. 1870。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An albumen print from about 1870: "Female Peasant Carrying a Basket and Hay" - a peasant woman carrying a
-  basket and hay. Record signed Auguste Giraudon (France), Source: Cleveland Museum of Art, Accession No. 1999.27, Open CC0
-  1.0. The source station is recorded in a simplified form, and the pictures are described in accordance with the title and
-  the conventions of this batch of photos.
-
-  Giraudon is a photography and engraving family in Paris: Auguste Giraudon and his colleagues are famous for undertaking
-  reproductions of artworks, landscapes and folklore images for institutions such as the Lo'
-why_here_zh: 《Female Peasant Carrying a Basket and Hay》（Auguste Giraudon，c. 1870）为跨地域序列提供一件蛋白印相样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Female Peasant Carrying a Basket and Hay (Auguste Giraudon, c. 1870) adds a 蛋白印相 sample to the 跨地域 sequence for
-  comparison across periods, media and visual conventions.
+description_zh: Female Peasant Carrying a Basket and Hay（Auguste Giraudon，c. 1870）——跨地域的蛋白印相，街巷题材，列在人间主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: Under the human world comes the albumen print work Female Peasant Carrying a Basket and Hay (Auguste Giraudon,
+  c. 1870) from a transregional context, on the streets theme. Watch how the eye is led, how light and dark are spread, and
+  how the surface of the material reads.
+why_here_zh: 在跨地域的街巷题材条目之间，Female Peasant Carrying a Basket and Hay（Auguste Giraudon，c. 1870）以蛋白印相的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: Female Peasant Carrying a Basket and Hay (Auguste Giraudon, c. 1870) is in the transregional sequence because
+  it turns the streets theme into an albumen print image; read with other entries, differences of period and medium come to
+  the fore.
 story_routes:
 - gold-screen-decoration
 technique_tags:
@@ -106,14 +103,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 蛋白印相 sample to the 跨地域 sequence, dated c. 1870, for comparison with related works across periods.
+purpose_en: 'An albumen print entry for the transregional sequence: Female Peasant Carrying a Basket and Hay (Auguste Giraudon,
+  c. 1870), set beside works of the same region and period.'
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件蛋白印相样本，年代著录为c. 1870，便于与同地区及跨时段条目对照阅读。
+purpose_zh: c. 1870的跨地域蛋白印相参照：Female Peasant Carrying a Basket and Hay，可与相邻时段的作品并置阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Female Peasant Carrying a Basket and Hay](https://photo19c.chenhua.net/photos/1870s/cle-125bbf04-1cc7b370.jpg)

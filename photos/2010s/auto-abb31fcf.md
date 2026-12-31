@@ -85,17 +85,14 @@ note: '一帧 2015 年 10 月的影像：好奇号火星车在「Big Sky」钻�
   看这帧自拍先找钻探痕迹：地面上的孔与旁边松散的尾料——一台机器在另一颗行星上留下的「施工现场」。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《Curiosity Self-Portrait at 'Big Sky' Drilling Site》，作者或署名为NASA，年代著录为2015。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An image from October 2015: a selfie taken by the Curiosity rover at the "Big Sky" drilling site. The source
-  station record states that this is a composite of dozens of frames taken by the Mars Handheld Lens Imager (MAHLI) at the
-  end of the robotic arm on Martian Sol 1126 (October 6, 2015, Pacific Daylight Time). The mission was to drill the "Fifth
-  Port" sample of Mount Sharp. The record is signed NASA and is in the public domain.
-
-  "Big Sky" is a drilling site on Mount Sharp: Curiosity drilled holes here to sample changes in the composition of the Gale
-  Crater rock formations. A selfie is taken'
-why_here_zh: 《Curiosity Self-Portrait at 'Big Sky' Drilling Site》（NASA，2015）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Curiosity Self-Portrait at 'Big Sky' Drilling Site (NASA, 2015) adds a 航天影像 sample to the 太空 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Curiosity Self-Portrait at 'Big Sky' Drilling Site（NASA，2015）出自NASA之手，太空，航天影像。它属于面孔题材，归在人间主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: Curiosity Self-Portrait at 'Big Sky' Drilling Site (NASA, 2015) is a work from space in spaceflight image
+  on the faces theme. Composition, light and the handling of the material all reward a close look; catalogue details follow
+  the source page.
+why_here_zh: 在太空的面孔题材条目之间，Curiosity Self-Portrait at 'Big Sky' Drilling Site（NASA，2015）以航天影像的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: The space sequence keeps Curiosity Self-Portrait at 'Big Sky' Drilling Site (NASA, 2015) for its spaceflight
+  image handling of the faces theme; set beside neighbouring periods in the same sequence, both change and continuity come
+  into view.
 story_routes:
 - body-fashion-gaze
 technique_tags:
@@ -117,14 +114,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 2015, for comparison with related works across periods.
+purpose_en: Curiosity Self-Portrait at 'Big Sky' Drilling Site (NASA, 2015) joins the space sequence as a spaceflight image
+  point of reference on the faces theme.
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为2015，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Curiosity Self-Portrait at 'Big Sky' Drilling Site（NASA，2015）补入太空序列，用来观察航天影像在同一地区不同年代的变化。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Curiosity Self-Portrait at 'Big Sky' D](https://photo21c.chenhua.net/photos/2010s/auto-abb31fcf-c90e61e6.jpg)

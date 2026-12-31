@@ -68,15 +68,14 @@ note: '一张安塞尔·亚当斯 1942 年拍摄的特顿山与蛇河黑白照�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 83ef4afc2df1f0714ea8cf9a096f3a6cbe1e7e84682f96f3e474c8d82396da35
-description_zh: 本页是一件收录于北美图像序列的摄影文献《特顿山与蛇河（亚当斯）》，作者或署名为Ansel Adams，年代著录为1942。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1942 black-and-white photograph of the Teton Mountains and Snake River by Ansel Adams: Documented Source
-  Wikimedia Commons, Public Domain. The picture shows the sharp ridges of the Teton Mountains and the winding waters of the
-  Snake River - this is one of Adams'' most famous works: he shot it from a helicopter in 1942. The ridges of the ridges and
-  the curves of the river form a rare geometric composition; the area exposure method pushed the black and white tonal grading
-  to the extreme, setting a benchmark for black and white conversion. Black and white does not remove color, but redistributes'
-why_here_zh: 《特顿山与蛇河（亚当斯）》（Ansel Adams，1942）为北美序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Adams The Tetons and the Snake River.jpg (Ansel Adams, 1942) adds a 摄影 sample to the 北美 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Adams The Tetons and the Snake River.jpg由Ansel Adams作于1942，北美，摄影，风景题材。它被放进历史主题与北美序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: Adams The Tetons and the Snake River.jpg (Ansel Adams, 1942) is a work from North America in photography on
+  the landscape theme. Composition, light and the handling of the material all reward a close look; catalogue details follow
+  the source page.
+why_here_zh: 在北美序列中，Adams The Tetons and the Snake River.jpg（Ansel Adams，1942）被当作摄影与风景题材的样本使用；同地区与跨地域条目都可与它对照，摄影传统在不同年代的变化由此显形。
+why_here_en: In the North America sequence, Adams The Tetons and the Snake River.jpg (Ansel Adams, 1942) is used as a photography
+  sample of the landscape theme; entries from the same region and from elsewhere can be set against it, making shifts in photography
+  tradition visible.
 story_routes:
 - nature
 technique_tags:
@@ -98,7 +97,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 摄影 sample to the 北美 sequence, dated 1942, for comparison with related works across periods.
+purpose_en: Adams The Tetons and the Snake River.jpg (Ansel Adams, 1942) is added to the North America sequence for its photography
+  treatment of the landscape theme.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 20century
@@ -109,10 +109,12 @@ image_bytes: 396297
 image_original_sha256: da9e2f054a9b2907971245d3d6152366fc6dc4e4b97753fa47ffb19e41956f9d
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件摄影样本，年代著录为1942，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看北美摄影在这一时期的样子，可以把Adams The Tetons and the Snake River.jpg（Ansel Adams，1942）与同序列作品对照着读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

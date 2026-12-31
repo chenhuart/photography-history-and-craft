@@ -83,18 +83,14 @@ note: '一张约 1913 年的明胶银盐照片：巴拿马运河的伊士密地�
   来源为美国国会图书馆藏巴拿马运河影像（复制号 LC-USZ62-121883），明胶银盐印相，公有领域。看这张照片先注意 10×58.5 英寸的超宽画幅——这种横幅格式适合呈现峡道的绵延纵深，画面的『长』本身就是工程规模的证据；沿水平方向找蒸汽铲与运土轨道，它们是主角。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于中南美图像序列的纪实照片文献《Construction of Panama Canal, Isthmian》，作者或署名为Appears to form part of Panama Canal
-  Com，年代著录为1913。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A circa 1913 gelatin silver photograph of the Panama Canal''s Isthmus construction scene. The record is suspected
-  to be from the archives of the Panama Canal Commission, stored in the Library of Congress, and is in the public domain;
-  the source site records indicate that the scene may be of the Culebra Cut, and the print size is 10 × 58.5 inches.
-
-  The Culebra Channel is the most arduous section of the Panama Canal project: it took several years of steam shovels and
-  explosives to dig through the rock formations of the Continental Divide and continue to remove hundreds of millions of cubic
-  meters'
-why_here_zh: 《Construction of Panama Canal, Isthmian》（Appears to form part of Pana，1913）为中南美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Construction of Panama Canal, Isthmian (Appears to form part of Panama Cana, 1913) adds a 纪实照片 sample to the
-  中南美 sequence for comparison across periods, media and visual conventions.
+description_zh: Construction of Panama Canal, Isthmian（Appears to form part of Panama Canal Commission collection.，1913）是中南美的一件纪实照片作品，题材属劳作，归在人间主题之下。看的时候可留意它怎样安排画面主体、如何处理纪实照片的表面与层次；题名、作者与年代均依来源页著录。
+description_en: 'Construction of Panama Canal, Isthmian (Appears to form part of Panama Canal Commission collection., 1913)
+  sits under the human world: Central and South America, documentary photograph, labour theme. It can be set against works
+  on the labour theme from other periods to see how a different documentary photograph treats the same subject.'
+why_here_zh: 在中南美序列里，Construction of Panama Canal, Isthmian（Appears to form part of Panama Canal Commission collection.，1913）是纪实照片与劳作题材的一件样本；与同地区及跨地域的作品对读，可看出中南美摄影在年代与媒介上的延续。
+why_here_en: 'Construction of Panama Canal, Isthmian (Appears to form part of Panama Canal Commission collection., 1913) joins
+  the Central and South America sequence because it pairs documentary photograph with the labour theme: it can be read against
+  entries from other periods and other regions alike.'
 story_routes:
 - material
 technique_tags:
@@ -116,14 +112,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 中南美 sequence, dated 1913, for comparison with related works across periods.
+purpose_en: In the Central and South America sequence, Construction of Panama Canal, Isthmian (Appears to form part of Panama
+  Canal Commission collection., 1913) serves as a documentary photograph example of labour imagery.
 collection_tier: core
-purpose_zh: 为中南美图像序列补充一件纪实照片样本，年代著录为1913，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Construction of Panama Canal, Isthmian为中南美序列的纪实照片注脚：Appears to form part of Panama Canal Commission collection.，1913，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Construction of Panama Canal, Isthmian](https://photo20c.chenhua.net/photos/1910s/auto-77d71c5a-313d374c.jpg)

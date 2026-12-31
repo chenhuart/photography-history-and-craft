@@ -81,16 +81,17 @@ note: 一张约 1915 年的照片：公园内的儿童游乐场与戏水池，�
   年建水塔，公园最初名为城市公园后改名。儿童游乐场与戏水池是二十世纪初城市公共设施的产物：随着公共卫生与城市改革运动推进，公园开始为儿童配备专门的设施，戏水池尤其反映了当时的卫生观念——让儿童在受控的水域中消暑。这类照片多为银盐印相或明信片图像，画面记录性强。看这张照片先找戏水池与游乐设施的布局，再看儿童与背景中公园景观的关系——那是世纪初城市公园的新型配置，也是公共生活为儿童让出空间的记录。
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Children's playground and wading pool in Volunteer Park, ca. 1915 - DPLA - 43940》，作者或署名为Nowell
-  & Rognon，年代著录为1915。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph of a children''s playground and paddling pool in a park, circa 1915, by Nowell and Ronnion,
-  from the Digital Public Library Consortium, public domain via Wikimedia Commons. The source station records record the history
-  of the park: the city purchased the land in 1876, construction of the park began in the 1890s, a cistern was built in 1901,
-  and a water tower was built in 1906. The park was originally named City Park and then renamed. Children''s playgrounds and
-  paddling pools are the product of urban public facilities in the early 20th century: as public health and urban reform move'
-why_here_zh: 《Children's playground and wading pool in Volunteer》（Nowell & Rognon，1915）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Children's playground and wading pool in Volunteer Park, ca. 1915 - DP (Nowell & Rognon, 1915) adds a 纪实照片 sample
-  to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: Nowell & Rognon的Children's playground and wading pool in Volunteer Park, ca. 1915 - DPLA - 43940abe3b7fbb5fd779118b01024e44
+  (page 1)（1915）以纪实照片呈现面孔题材，属于跨地域的人间一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: Children's playground and wading pool in Volunteer Park, ca. 1915 - DPLA - 43940abe3b7fbb5fd779118b01024e44
+  (page 1) (Nowell & Rognon, 1915) is a documentary photograph work from a transregional context, belonging to the faces theme
+  under the human world. Look first at how the subject is arranged and how the surface of the documentary photograph is handled;
+  title, maker and date follow the source record.
+why_here_zh: Children's playground and wading pool in Volunteer Park, ca. 1915 - DPLA - 43940abe3b7fbb5fd779118b01024e44 (page
+  1)归入跨地域序列，着眼点在纪实照片与面孔两个面向：1915的这件作品可与同序列跨时段条目对照，也让跨地域摄影的脉络多一个坐标。
+why_here_en: Nowell & Rognon's Children's playground and wading pool in Volunteer Park, ca. 1915 - DPLA - 43940abe3b7fbb5fd779118b01024e44
+  (page 1) (1915) appears in the transregional sequence for the texture of its documentary photograph and its handling of
+  the faces theme; placed with works from other periods, lines of continuity and break become clearer.
 story_routes:
 - myth-epic-fable
 technique_tags:
@@ -112,14 +113,19 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1915, for comparison with related works across periods.
+purpose_en: Brings Children's playground and wading pool in Volunteer Park, ca. 1915 - DPLA - 43940abe3b7fbb5fd779118b01024e44
+  (page 1) (Nowell & Rognon, 1915) into the transregional sequence as a documentary photograph reference point for the faces
+  theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1915，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Children's playground and wading pool in Volunteer Park, ca. 1915 - DPLA - 43940abe3b7fbb5fd779118b01024e44 (page
+  1)——跨地域序列中的纪实照片条目（1915），供与同地区及跨区域的面孔题材作品对读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Children's playground and wading pool in Volunteer Park, ca. 1915 - DPLA - 43940abe3b7fbb5fd779118b01024e44 (page 1)](https://photo20c.chenhua.net/photos/1910s/auto-5173df5b-b576f52f.jpg)

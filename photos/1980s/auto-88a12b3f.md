@@ -80,17 +80,13 @@ note: '一帧航天影像：挑战者号残骸中的气闸舱段，编号 GPN-20
   补充：画面中舱段变形与编号标记清晰，周边散落其他残骸；帧编号 GPN-2004-00015，出自 NASA 档案影像。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《STS-51-L Debris (Airlock) - GPN-2004-00015》，作者或署名为NASA，年代著录为1986。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A frame of aerospace image: the airlock section in the Challenger wreckage, numbered GPN-2004-00015. The
-  source station record states: On January 28, 1986, the Challenger and seven crew members crashed due to the failure of the
-  O-ring of the right solid rocket booster. The search and rescue team later salvaged the wreckage from the Atlantic Ocean;
-  the airlock section connecting the payload module and the crew module was stored together with other wreckage for subsequent
-  investigation.
-
-  Salvage and storage are the physical basis of accident investigation: every piece of the wreckage must be loca'
-why_here_zh: 《STS-51-L Debris (Airlock) - GPN-2004-00015》（NASA，1986）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: STS-51-L Debris (Airlock) - GPN-2004-00015 (NASA, 1986) adds a 航天影像 sample to the 太空 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: STS-51-L Debris (Airlock) - GPN-2004-00015（NASA，1986）——太空的航天影像，灾变题材，列在天地主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: STS-51-L Debris (Airlock) - GPN-2004-00015 (NASA, 1986) comes from space and is made in spaceflight image.
+  It belongs to the disasters theme under the cosmos; read with other entries for differences in composition, light and material.
+why_here_zh: 在太空序列中，STS-51-L Debris (Airlock) - GPN-2004-00015（NASA，1986）被当作航天影像与灾变题材的样本使用；同地区与跨地域条目都可与它对照，摄影传统在不同年代的变化由此显形。
+why_here_en: 'Two things secure STS-51-L Debris (Airlock) - GPN-2004-00015 (NASA, 1986) its place in the space sequence: its
+  spaceflight image medium and its comparability on the disasters theme; set with works from elsewhere, photography traditions
+  can be seen in flux.'
 story_routes:
 - body
 technique_tags:
@@ -112,14 +108,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1986, for comparison with related works across periods.
+purpose_en: 'A spaceflight image entry for the space sequence: STS-51-L Debris (Airlock) - GPN-2004-00015 (NASA, 1986), set
+  beside works of the same region and period.'
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1986，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 作为太空的航天影像例证，STS-51-L Debris (Airlock) - GPN-2004-00015（1986）可与本序列天地主题下的作品并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![STS-51-L Debris (Airlock) - GPN-2004-00015](https://photo20c.chenhua.net/photos/1980s/auto-88a12b3f-448ebe7f.jpg)

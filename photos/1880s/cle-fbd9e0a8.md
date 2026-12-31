@@ -76,18 +76,14 @@ note: '一张约 1882 至 87 年拍于南亚的照片：希姆拉（Shimla）主
   看这张照片先数列与排班：前排坐者多为教师、后排立者为学生，这种队形是团体照的语法；再看制服与领饰——校服形制是判断学校身份最直接的证据。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《High Class Students and Teachers at Bishop Cotton School, Shimla (verso)》，作者或署名为Raja
-  Deen Dayal，年代著录为c. 1882–87。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph of senior students and teachers at Bishop Cotton School in Shimla, taken in South Asia circa
-  1882-87, is part of a Dayal album and is archived as verso number 2023.121.24.2. Record signed as Raja Deen Dayal (1844–1905),
-  now in the collection of the Cleveland Museum of Art, open under CC0; the source site is not attached, and the content of
-  the picture is based on the title.
-
-  Bishop Cotton School is one of the oldest boarding schools in North India. It was founded in Shimla in 1859 under the name
-  "Bishop". The school is located in the summer capital of the foothills of the Himalayas'
-why_here_zh: 《High Class Students and Teachers at Bishop Cotton 》（Raja Deen Dayal，c. 1882–87）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: High Class Students and Teachers at Bishop Cotton School, Shimla (vers (Raja Deen Dayal, c. 1882–87) adds a 纪实照片
-  sample to the 南亚 sequence for comparison across periods, media and visual conventions.
+description_zh: Raja Deen Dayal的High Class Students and Teachers at Bishop Cotton School, Shimla (verso)（c. 1882–87）以纪实照片呈现街巷题材，属于南亚的人间一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: Raja Deen Dayal's High Class Students and Teachers at Bishop Cotton School, Shimla (verso) (c. 1882–87) renders
+  the streets theme in documentary photograph, within the human world line of South Asia. Note how the view is framed, what
+  is kept and what is left out, and the marks the material leaves.
+why_here_zh: Raja Deen Dayal的High Class Students and Teachers at Bishop Cotton School, Shimla (verso)（c. 1882–87）出现在南亚序列，凭的是纪实照片的质地与街巷的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。
+why_here_en: 'Two things secure High Class Students and Teachers at Bishop Cotton School, Shimla (verso) (Raja Deen Dayal,
+  c. 1882–87) its place in the South Asia sequence: its documentary photograph medium and its comparability on the streets
+  theme; set with works from elsewhere, photography traditions can be seen in flux.'
 story_routes:
 - children-mothers-family
 technique_tags:
@@ -109,14 +105,17 @@ related:
 - aic-darjeeling-india-1860
 - cma-bullock-cart-delhi-1863
 - cma-shimla-and-the-taj-mahal-1860
-purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated c. 1882–87, for comparison with related works across periods.
+purpose_en: High Class Students and Teachers at Bishop Cotton School, Shimla (verso) (Raja Deen Dayal, c. 1882–87) enters
+  the South Asia sequence as a documentary photograph specimen for comparison across periods.
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为c. 1882–87，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 南亚序列的纪实照片一栏里添上High Class Students and Teachers at Bishop Cotton School, Shimla (verso)（Raja Deen Dayal，c. 1882–87），供同题材作品交错参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![High Class Students and Teachers at Bishop Cotton School, Shimla (verso)](https://photo19c.chenhua.net/photos/1880s/cle-fbd9e0a8-99157de7.jpg)

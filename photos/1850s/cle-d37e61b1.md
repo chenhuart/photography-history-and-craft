@@ -74,17 +74,14 @@ note: '一张 1858 年的蛋白印相照片：题名「马杜赖米纳克希·�
   看这张照片先找门楼的垂直层次：底座、塔身、顶饰的收分——印度教门楼的「向上」是宇宙观的翻译，Tripe 把它拍成了立面的语法。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的蛋白印相文献《Entrance to the Minakshi Sundareshvara Temple, Madurai》，作者或署名为Captain Linnaeus Tripe，年代著录为1858。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1858 albumen print titled "Entrance to the Minakshi Sundareshvara Temple, Madurai" shows the entrance
-  gatehouse of the temple in Madurai. Recorded signed Captain Linnaeus Tripe (1822–1902), now in the collection of the Cleveland
-  Museum of Art, no. 2020.212, open to CC0.
-
-  Meenakshi Sundeshwara Temple is dedicated to Meenakshi, the wife of Shiva. It is the city center of Madurai. The temple
-  complex has been expanded through the ages, and the gatehouse (gopuram) is as tall as a tower. Tripe''s records of Indian
-  architecture are based on the standard of "one temple, many frames": the entrance, co'
-why_here_zh: 《Entrance to the Minakshi Sundareshvara Temple, Mad》（Captain Linnaeus Tripe，1858）为跨地域序列提供一件蛋白印相样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Entrance to the Minakshi Sundareshvara Temple, Madurai (Captain Linnaeus Tripe, 1858) adds a 蛋白印相 sample to the
-  跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: Entrance to the Minakshi Sundareshvara Temple, Madurai（Captain Linnaeus Tripe，1858）出自Captain Linnaeus Tripe之手，跨地域，蛋白印相。它属于街巷题材，归在人间主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: Entrance to the Minakshi Sundareshvara Temple, Madurai (Captain Linnaeus Tripe, 1858) is an albumen print
+  work from a transregional context, belonging to the streets theme under the human world. Look first at how the subject is
+  arranged and how the surface of the albumen print is handled; title, maker and date follow the source record.
+why_here_zh: 跨地域序列收下Entrance to the Minakshi Sundareshvara Temple, Madurai（Captain Linnaeus Tripe，1858），看的是它以蛋白印相处理街巷题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: 'Two things secure Entrance to the Minakshi Sundareshvara Temple, Madurai (Captain Linnaeus Tripe, 1858) its
+  place in the transregional sequence: its albumen print medium and its comparability on the streets theme; set with works
+  from elsewhere, photography traditions can be seen in flux.'
 story_routes:
 - africa-latinamerica-oceania
 technique_tags:
@@ -106,14 +103,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 蛋白印相 sample to the 跨地域 sequence, dated 1858, for comparison with related works across periods.
+purpose_en: Entrance to the Minakshi Sundareshvara Temple, Madurai (Captain Linnaeus Tripe, 1858) takes an albumen print spot
+  in the transregional sequence, linking works of the same region across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件蛋白印相样本，年代著录为1858，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Entrance to the Minakshi Sundareshvara Temple, Madurai为跨地域序列的蛋白印相注脚：Captain Linnaeus Tripe，1858，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Entrance to the Minakshi Sundareshvara Temple, Madurai](https://photo19c.chenhua.net/photos/1850s/cle-d37e61b1-de79e7dd.jpg)

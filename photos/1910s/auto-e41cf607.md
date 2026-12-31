@@ -83,18 +83,16 @@ note: '一张 1910 年 2 月 19 日的体育新闻照片：法国体育协会（
   来源为法国国家图书馆 Rol 影像档案，公有领域。看这张照片先注意球员动作与场地环境：早期的足球照片多为静止摆拍或抢球瞬间，跑位与战术构图尚未出现——这张照片里的『乱』，正是运动摄影语言形成前的自然状态；注意场地边界与球门的简陋程度。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Association sportive française ((football) association) le 19-2-1910 (match de f》，作者或署名为Agence
-  Rol. Agence photographique，年代著录为1910。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A sports press photo from February 19, 1910: an Association sportive française football match. Record attribution
-  Agence Rol Press Photo Agency, collected by the French National Library (No. Rol, 8995), public domain; the source keywords
-  are football matches and French sports federation players.
-
-  Around 1910, French football clubs and sports associations were rapidly organized, and match photos became a regular supply
-  of newspaper sports pages; the records of the ROL Photo Agency left images of this match in February 1910 - French football
-  at the turn of the century was moving from a private cl'
-why_here_zh: 《Association sportive française ((football) associa》（Agence Rol. Agence photograp，1910）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Association sportive française ((football) association) le 19-2-1910 ( (Agence Rol. Agence photographique, 1910)
-  adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: Association sportive française ((football) association) le 19-2-1910 (match de football) - btv1b531107388（Agence
+  Rol. Agence photographique，1910）为跨地域的纪实照片作品，题材属街巷，与同序列的人间主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: A documentary photograph work from a transregional context, Association sportive française ((football) association)
+  le 19-2-1910 (match de football) - btv1b531107388 (Agence Rol. Agence photographique, 1910) presents the streets theme under
+  the human world. Find where the eye settles first, then see how the documentary photograph surface changes the pace of looking.
+why_here_zh: 在跨地域序列中，Association sportive française ((football) association) le 19-2-1910 (match de football) - btv1b531107388（Agence
+  Rol. Agence photographique，1910）被当作纪实照片与街巷题材的样本使用；同地区与跨地域条目都可与它对照，摄影传统在不同年代的变化由此显形。
+why_here_en: Association sportive française ((football) association) le 19-2-1910 (match de football) - btv1b531107388 was
+  chosen to give the transregional sequence a documentary photograph work on the streets theme (Agence Rol. Agence photographique,
+  1910); it reads well against entries from the same region and from other periods.
 story_routes:
 - garden-still-life-seasons
 technique_tags:
@@ -116,14 +114,19 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1910, for comparison with related works across periods.
+purpose_en: Adds Agence Rol. Agence photographique's Association sportive française ((football) association) le 19-2-1910
+  (match de football) - btv1b531107388 (1910) to the transregional sequence as a further documentary photograph sample to
+  read alongside related works.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1910，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Association sportive française ((football) association) le 19-2-1910 (match de football) - btv1b531107388（Agence
+  Rol. Agence photographique，1910）收入跨地域序列，让纪实照片在这一段年代里有了可比对的一件。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Association sportive française ((football) association) le 19-2-1910 (match de football) - btv1b531107388](https://photo20c.chenhua.net/photos/1910s/auto-e41cf607-bc28a530.jpg)

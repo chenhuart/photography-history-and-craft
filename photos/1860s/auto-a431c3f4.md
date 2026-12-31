@@ -85,17 +85,18 @@ note: '一帧 1860 年代苏伊士地峡 album 照片：《苏伊士地峡相册
   补充：画面为苏伊士地峡相册第 43 幅，地峡工程与沙漠构成主体；观看时先找工程的走向，再看地貌的分布。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于西亚·北非图像序列的纪实照片文献《Album de l'Isthme de Suez - A. Couvreux entrepreneur à Vigneux (S&O) - Cuvier, p》，作者或署名为Cuvier，年代著录为1860s。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A frame of the Isthmus of Suez album from the 1860s: Isthmus of Suez Album No. 43 of 48. Record attributed
-  to Cuvier, photographer stationed in Egypt in the 1860s, for the French contractor Entreprise Couvreux, Vignes; available
-  via Wikimedia Commons, in the public domain, from the Bibliothèque Nationale de France (no. btv1b84514946).
-
-  Album number 43 is nearing completion - the French subject headings of the source site show that the album covers various
-  processes of canal construction and settlements such as Port Said and Ismailia, and the latter part is mostly scenes of
-  the completion stage.'
-why_here_zh: 《Album de l'Isthme de Suez - A. Couvreux entreprene》（Cuvier，1860s）为西亚·北非序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Album de l'Isthme de Suez - A. Couvreux entrepreneur à Vigneux (S&O) - (Cuvier, 1860s) adds a 纪实照片 sample to
-  the 西亚·北非 sequence for comparison across periods, media and visual conventions.
+description_zh: Album de l'Isthme de Suez - A. Couvreux entrepreneur à Vigneux (S&O) - Cuvier, photographe à El-Guisr (Egypte)
+  - btv1b84514946 (43 of 48)（Cuvier，1860s）——西亚·北非的纪实照片，劳作题材，列在人间主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: Under the human world comes the documentary photograph work Album de l'Isthme de Suez - A. Couvreux entrepreneur
+  à Vigneux (S&O) - Cuvier, photographe à El-Guisr (Egypte) - btv1b84514946 (43 of 48) (Cuvier, 1860s) from West Asia and
+  North Africa, on the labour theme. Watch how the eye is led, how light and dark are spread, and how the surface of the material
+  reads.
+why_here_zh: 在西亚·北非序列里，Album de l'Isthme de Suez - A. Couvreux entrepreneur à Vigneux (S&O) - Cuvier, photographe à El-Guisr
+  (Egypte) - btv1b84514946 (43 of 48)（Cuvier，1860s）是纪实照片与劳作题材的一件样本；与同地区及跨地域的作品对读，可看出西亚·北非摄影在年代与媒介上的延续。
+why_here_en: The West Asia and North Africa sequence keeps Album de l'Isthme de Suez - A. Couvreux entrepreneur à Vigneux
+  (S&O) - Cuvier, photographe à El-Guisr (Egypte) - btv1b84514946 (43 of 48) (Cuvier, 1860s) for its documentary photograph
+  handling of the labour theme; set beside neighbouring periods in the same sequence, both change and continuity come into
+  view.
 story_routes:
 - cave-tomb-temple
 technique_tags:
@@ -117,14 +118,19 @@ related:
 - aic-ibsamboul-colosse-medial-enfoui-du-speos-d-1849
 - aic-karnak-propylone-du-temple-de-khons-thebes-1849
 - aic-le-sphynx-vu-de-face-egypte-moyenne-plate-1849
-purpose_en: Adds a 纪实照片 sample to the 西亚·北非 sequence, dated 1860s, for comparison with related works across periods.
+purpose_en: Adds a documentary photograph work to the West Asia and North Africa sequence — Album de l'Isthme de Suez - A.
+  Couvreux entrepreneur à Vigneux (S&O) - Cuvier, photographe à El-Guisr (Egypte) - btv1b84514946 (43 of 48) (Cuvier, 1860s)
+  — for comparison with related entries.
 collection_tier: core
-purpose_zh: 为西亚·北非图像序列补充一件纪实照片样本，年代著录为1860s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Album de l'Isthme de Suez - A. Couvreux entrepreneur à Vigneux (S&O) - Cuvier, photographe à El-Guisr (Egypte)
+  - btv1b84514946 (43 of 48)为西亚·北非序列的纪实照片注脚：Cuvier，1860s，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Album de l'Isthme de Suez - A. Couvreux entrepreneur à Vigneux (S&O) - Cuvier, photographe à El-Guisr (Egypte) - btv1b84514946 (43 of 48)](https://photo19c.chenhua.net/photos/1860s/auto-a431c3f4-d1a449b5.jpg)

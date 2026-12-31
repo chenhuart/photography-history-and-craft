@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Dame_Ingrid_Simler_2013.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Lord_Hamblen_of_Kersey_2020.jpg
 chapters:
 - title: 缘起
   text: 英国最高法院无权审理来自苏格兰的刑事案件，这些案件一概由苏格兰的高等刑事法院（High Court of Justiciary）审理，因此苏格兰高等刑事法院是当地最高的刑事法院。然而，英国最高法院则一如昔日的上议院，继续有权审理来自苏格兰高等民事法院（Court
@@ -46,9 +48,10 @@ chapters:
     caption: 英国最高法院 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 83
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 英国最高法院，正式称为联合王国最高法院（英语：Supreme Court of the United Kingdom），是英国的最高法院，对于英格兰和威尔士及北爱尔兰两个司法管辖区下的事务拥有终审权，也是这些司法管辖地区的最高上诉司法机关。最高法院在苏格兰法律担当的角色则相对有限。此外，对于因权力下放而衍生的诉讼，最高法院亦拥有审判权。这些涉及权力下放而衍生的诉讼，是指关于北爱尔兰行政院、苏格兰政府及威尔士政府三个权力下放政府，涉及其法律权力的诉讼、以及由这三个地方政府的立法机关因制定法律而导致的诉讼。最高法院现址位于伦敦威斯敏斯特的前米德尔塞克斯市政厅（Middlesex Guildhall）。 英国最高法院乃依据《2005年宪制改革法令》第3部而设立，并于2009年10月1日起开始运作。它的司法权力主要继承自上议院，这些权力过往一直由12位同时拥有上院议员身份的常任上诉法官（Lord of Appeal in Ordinary，或译“上议院高等法官”）组成的上议院司法委员会行使。至于涉及权力下放事务的审判权，过往则由枢密院司法委员会执掌。

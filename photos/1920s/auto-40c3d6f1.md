@@ -83,18 +83,17 @@ note: '一张约 1920 年的照片：加州普莱森顿 Phoebe Apperson Hearst �
   来源为美国国会图书馆 Prints & Photographs 部门，公有领域。看这张照片先注意餐桌布置与室内装饰：餐具的规整、织物的质感与窗外的光线，说明照片的记录目的是呈现宅邸的体面——一张餐厅照，就是一份生活方式的说明书；注意家具的风格混搭，那是加州牧场贵族的趣味。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Mrs. Phoebe Apperson Hearst's home, Pleasanton, Cal.- dining room with table set》，作者或署名为Johnston,
-  Frances Benjamin, 1864-1952，年代著录为1920。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A circa 1920 photograph of a table setting for four in the dining room of Mrs. Phoebe Apperson Hearst''s
-  house in Pleasanton, California. Attributed to Frances Benjamin Johnston (1864–1952, pioneer of American documentary and
-  portrait photography), Library of Congress (No. LCCN2004677152), public domain.
-
-  Johnston was one of the most important early professional women photographers in the United States, documenting everything
-  from the Reconstruction South to Hollywood; Phoebe Hearst was a publishing magnate and philanthropist whose Pleasanton ranch
-  home was the center of California social life.'
-why_here_zh: 《Mrs. Phoebe Apperson Hearst's home, Pleasanton, Ca》（Johnston, Frances Benjamin, ，1920）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Mrs. Phoebe Apperson Hearst's home, Pleasanton, Cal.- dining room with (Johnston, Frances Benjamin, 1864-19,
-  1920) adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: Mrs. Phoebe Apperson Hearst's home, Pleasanton, Cal.- dining room with table setting for four（Johnston, Frances
+  Benjamin, 1864-1952，1920）以纪实照片完成，属于跨地域的街巷题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: Mrs. Phoebe Apperson Hearst's home, Pleasanton, Cal.- dining room with table setting for four, made by Johnston,
+  Frances Benjamin, 1864-1952 in 1920, is from a transregional context, in documentary photograph, on the streets theme. It
+  sits within the human world and the transregional sequence, to be read beside works of the same region and of other periods;
+  details follow the source page.
+why_here_zh: 跨地域序列用Mrs. Phoebe Apperson Hearst's home, Pleasanton, Cal.- dining room with table setting for four（Johnston,
+  Frances Benjamin, 1864-1952，1920）来代表纪实照片在街巷题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: Johnston, Frances Benjamin, 1864-1952's Mrs. Phoebe Apperson Hearst's home, Pleasanton, Cal.- dining room with
+  table setting for four (1920) appears in the transregional sequence for the texture of its documentary photograph and its
+  handling of the streets theme; placed with works from other periods, lines of continuity and break become clearer.
 story_routes:
 - baroque-global
 technique_tags:
@@ -116,14 +115,19 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1920, for comparison with related works across periods.
+purpose_en: Mrs. Phoebe Apperson Hearst's home, Pleasanton, Cal.- dining room with table setting for four (Johnston, Frances
+  Benjamin, 1864-1952, 1920) enters the transregional sequence as a documentary photograph specimen for comparison across
+  periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1920，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Mrs. Phoebe Apperson Hearst's home, Pleasanton, Cal.- dining room with table setting for four（Johnston, Frances
+  Benjamin, 1864-1952，1920）补入跨地域序列，用来观察纪实照片在同一地区不同年代的变化。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Mrs. Phoebe Apperson Hearst's home, Pl](https://photo20c.chenhua.net/photos/1920s/auto-40c3d6f1-6b153d02.jpg)

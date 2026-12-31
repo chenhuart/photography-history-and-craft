@@ -69,17 +69,14 @@ note: '一张 2022 年 3 月 26 日拍摄的照片：创见 256GB CFexpress Type
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 42cf4115a9c1908c4931e2e30dbf65e0d153c24e6b0bef0ae7f781706026f88c
-description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《CFexpress 存储卡》，作者或署名为D-Kuru，年代著录为Taken on 26 March 2022。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo taken on March 26, 2022: Transcend 256GB CFexpress Type B card, recorded with signature D-Kuru, licensed
-  under CC BY-SA 4.0; the title of the source site is "Top of Transcend CFexpress card, PNr°0910".
-
-  The original note reads "the confidence of on-site simultaneous recording": the speed and capacity of high-speed cards are
-  the confidence of on-site simultaneous recording - dual cards are recorded at the same time, and replacement of cards means
-  backup. The high speed of CFexpress allows RAW continuous shooting without lag, but the discipline of on-site backup remains
-  unchanged: take on'
-why_here_zh: 《CFexpress 存储卡》（D-Kuru，Taken on 26 March 2022）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Transcend Information CFexpress card-top PNr°0910.jpg (D-Kuru, Taken on 26 March 2022) adds a 彩色照片 sample to
-  the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: Transcend Information CFexpress card-top PNr°0910.jpg（D-Kuru，Taken on 26 March 2022）出自D-Kuru之手，跨地域，彩色照片。它属于技艺题材，归在技艺主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: Under craft comes the colour photograph work Transcend Information CFexpress card-top PNr°0910.jpg (D-Kuru,
+  Taken on 26 March 2022) from a transregional context, on the 技艺 theme. Watch how the eye is led, how light and dark are
+  spread, and how the surface of the material reads.
+why_here_zh: Transcend Information CFexpress card-top PNr°0910.jpg归入跨地域序列，着眼点在彩色照片与技艺两个面向：Taken on 26 March 2022的这件作品可与同序列跨时段条目对照，也让跨地域摄影的脉络多一个坐标。
+why_here_en: Transcend Information CFexpress card-top PNr°0910.jpg was chosen to give the transregional sequence a colour
+  photograph work on the 技艺 theme (D-Kuru, Taken on 26 March 2022); it reads well against entries from the same region and
+  from other periods.
 story_routes:
 - body-fashion-gaze
 technique_tags:
@@ -101,8 +98,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated Taken on 26 March 2022, for comparison with related works across
-  periods.
+purpose_en: Transcend Information CFexpress card-top PNr°0910.jpg (D-Kuru, Taken on 26 March 2022) is added to the transregional
+  sequence for its colour photograph treatment of the 技艺 theme.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -113,10 +110,12 @@ image_bytes: 523580
 image_original_sha256: f95e2644a71f64bf90fd98dafe3b1e40c398b0c85385362e270d1acfd999c300
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为Taken on 26 March 2022，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Transcend Information CFexpress card-top PNr°0910.jpg（D-Kuru，Taken on 26 March 2022）放进跨地域摄影的技艺线索，与同序列的彩色照片作品互相参看。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

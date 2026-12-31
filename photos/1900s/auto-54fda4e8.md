@@ -79,17 +79,13 @@ note: '一张 1900 年的明信片：古巴哈瓦那的政府宫（Palacio de Go
   看这张明信片先找广场与立面：一座政府宫的姿态，是由它与广场的关系决定的——台阶、柱廊与广场的进深，就是权力的空间语法。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于中南美图像序列的明信片文献《Havana - Palacio de Gobierno》，作者或署名为Detroit Photographic Company，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1900 postcard: Palacio de Gobierno, Havana, Cuba, No. 5388, mechanical engraving by the Detroit Photographic
-  Company, uncolumn verso, public domain. The source site directory indicates that it is a digital scan of the postcard.
-
-  The Havana Government Palace is located next to the Plaza de Armas and was the center of administrative power in Havana
-  during the Spanish colonial period. At the turn of the century, after the Spanish-American War (1898), Cuba entered the
-  U.S. military occupation and the preparatory period for the republic. The symbolic significance of government buildings
-  was amplif'
-why_here_zh: 《Havana - Palacio de Gobierno》（Detroit Photographic Company，1900）为中南美序列提供一件明信片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Havana - Palacio de Gobierno (Detroit Photographic Company, 1900) adds a 明信片 sample to the 中南美 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: 中南美的街巷题材作品Havana - Palacio de Gobierno（Detroit Photographic Company，1900）以明信片完成。读这张图时不妨留意主体的安排、背景的衬托，以及明信片特有的质感与痕迹。
+description_en: 'Havana - Palacio de Gobierno (Detroit Photographic Company, 1900) is executed in postcard and belongs to
+  the streets theme of Central and South America. There is much to compare: the placing of the subject, the handling of empty
+  space and the texture of the material.'
+why_here_zh: 把Havana - Palacio de Gobierno（Detroit Photographic Company，1900）放进中南美序列，既补明信片样本，也给街巷题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: Havana - Palacio de Gobierno was chosen to give the Central and South America sequence a postcard work on the
+  streets theme (Detroit Photographic Company, 1900); it reads well against entries from the same region and from other periods.
 story_routes:
 - faith
 technique_tags:
@@ -111,14 +107,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 明信片 sample to the 中南美 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: 'A postcard entry for the Central and South America sequence: Havana - Palacio de Gobierno (Detroit Photographic
+  Company, 1900), set beside works of the same region and period.'
 collection_tier: core
-purpose_zh: 为中南美图像序列补充一件明信片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 在中南美街巷线索里加入Havana - Palacio de Gobierno（Detroit Photographic Company，1900），作为明信片的一例与同序列作品互证。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Havana - Palacio de Gobierno](https://photo20c.chenhua.net/photos/1900s/auto-54fda4e8-9cf12837.jpg)

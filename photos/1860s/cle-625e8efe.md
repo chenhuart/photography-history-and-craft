@@ -77,17 +77,14 @@ note: '一帧约 1860 年的男性肖像照片。记录题名直白：Unknown Ma
   看这张肖像先找主光的位置与阴影的边界：面部哪一侧亮、哪一侧没入阴影——那正是摄影师雕塑感的来源；再看衣领与姿态的摆布，那是那个年代的体面。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Unknown Male Sitter》，作者或署名为Antoine-Samuel Adam-Salomon，年代著录为c. 1860。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A male portrait circa 1860. The title of the record is straightforward: Unknown Male Sitter (unidentified
-  male subject). The record is signed by Antoine-Samuel Adam-Salomon (1818–1881, French) - one of the most successful portrait
-  photographers in Paris during the Second Empire, known for his sculptural light manipulation. Currently in the collection
-  of the Cleveland Museum of Art, accession number 1996.356, available under CC0.
-
-  The source site does not include a separate description of the scene; inferring from the category, this is a studio portrait:
-  a bust or bust of the subject, with a pla'
-why_here_zh: 《Unknown Male Sitter》（Antoine-Samuel Adam-Salomon，c. 1860）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Unknown Male Sitter (Antoine-Samuel Adam-Salomon, c. 1860) adds a 纪实照片 sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Unknown Male Sitter（Antoine-Samuel Adam-Salomon，c. 1860）是跨地域的一件纪实照片作品，题材属街巷，归在人间主题之下。看的时候可留意它怎样安排画面主体、如何处理纪实照片的表面与层次；题名、作者与年代均依来源页著录。
+description_en: Unknown Male Sitter (Antoine-Samuel Adam-Salomon, c. 1860) comes from a transregional context and is made
+  in documentary photograph. It belongs to the streets theme under the human world; read with other entries for differences
+  in composition, light and material.
+why_here_zh: Unknown Male Sitter（Antoine-Samuel Adam-Salomon，c. 1860）进入跨地域序列，补的是纪实照片与街巷题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: In the transregional sequence, Unknown Male Sitter (Antoine-Samuel Adam-Salomon, c. 1860) serves as an example
+  of documentary photograph and streets imagery; set against works from the same region and elsewhere, it shows how photography
+  conventions carried on and changed over time.
 story_routes:
 - workshop-workshop-collector
 technique_tags:
@@ -109,14 +106,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated c. 1860, for comparison with related works across periods.
+purpose_en: Unknown Male Sitter (Antoine-Samuel Adam-Salomon, c. 1860) enters the transregional sequence as a documentary
+  photograph specimen for comparison across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为c. 1860，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Unknown Male Sitter（Antoine-Samuel Adam-Salomon，c. 1860）是跨地域序列新收的纪实照片样本，可与人间主题下的其他作品互看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Unknown Male Sitter](https://photo19c.chenhua.net/photos/1860s/cle-625e8efe-3f9047cf.jpg)

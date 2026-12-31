@@ -70,17 +70,14 @@ note: '一张 2026 年 8 月 27 日下午拍摄的照片：闪灯加慢门拖影
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: f792507de3b72ebeebd3fadf0f4d70c28d7a197da6fe3c238d592e97fb69a2de
-description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《闪灯慢门的玳瑁猫》，作者或署名为Yoshyoshyoshyosh，年代著录为2026-08-27 15:14:48。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo taken on the afternoon of August 27, 2026: a tortoiseshell cat with flash and slow shutter shadow,
-  taken by Yoshyoshyoshyosh, licensed under CC0; the title of the source site is "Flash, slow shutter shutter and a tortoiseshell
-  cat".
-
-  The reading of the original note is "a demonstration of fill light and smear in the same frame": the subject is frozen by
-  the flash, and the environment is recorded by the slow door - flash plus slow door smear, the subject is frozen by the flash,
-  and the environment is pulled into a strip of light by the slow door. Front curtain synchronization and rear cu'
-why_here_zh: 《闪灯慢门的玳瑁猫》（Yoshyoshyoshyosh，2026-08-27 15:14:48）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Flash shutter dragging with a tortoiseshell cat.jpg (Yoshyoshyoshyosh, 2026-08-27 15:14:48) adds a 彩色照片 sample
-  to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: Flash shutter dragging with a tortoiseshell cat.jpg由Yoshyoshyoshyosh作于2026-08-27 15:14:48，跨地域，彩色照片，技艺题材。它被放进技艺主题与跨地域序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: Flash shutter dragging with a tortoiseshell cat.jpg (Yoshyoshyoshyosh, 2026-08-27 15:14:48) — colour photograph
+  from a transregional context, 技艺 theme, listed under craft. Composition, light and material can all serve as entry points
+  for comparison with other works in the sequence.
+why_here_zh: 在跨地域序列中，Flash shutter dragging with a tortoiseshell cat.jpg（Yoshyoshyoshyosh，2026-08-27 15:14:48）被当作彩色照片与技艺题材的样本使用；同地区与跨地域条目都可与它对照，摄影传统在不同年代的变化由此显形。
+why_here_en: Flash shutter dragging with a tortoiseshell cat.jpg was chosen to give the transregional sequence a colour photograph
+  work on the 技艺 theme (Yoshyoshyoshyosh, 2026-08-27 15:14:48); it reads well against entries from the same region and from
+  other periods.
 story_routes:
 - continuous-narrative
 technique_tags:
@@ -102,7 +99,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2026-08-27 15:14:48, for comparison with related works across periods.
+purpose_en: Flash shutter dragging with a tortoiseshell cat.jpg (Yoshyoshyoshyosh, 2026-08-27 15:14:48) takes a colour photograph
+  spot in the transregional sequence, linking works of the same region across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -113,10 +111,12 @@ image_bytes: 344532
 image_original_sha256: ad3c299915abca6062c0a90753cdfee391fc333b659e3b643c330f03faa09a27
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2026-08-27 15:14:48，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Flash shutter dragging with a tortoiseshell cat.jpg（Yoshyoshyoshyosh，2026-08-27 15:14:48）在跨地域序列中占一个彩色照片的位置，便于比较同题材作品的构图与材料。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

@@ -86,17 +86,16 @@ note: '一帧 2022 年 7 月的影像：韦布空间望远镜首批影像发布�
   看这帧影像先找与前一帧的连续性：同一个人、同一块屏、不同的图——系列的「连续感」，就是发布会的「节奏感」。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《The James Webb Space Telescope First Image Release Broadcast July 12, 2022 (SVS1》，作者或署名为NASA，年代著录为2022。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A frame of images from July 2022: Part 5 of the media briefing for the release broadcast of the first images
-  from the Webb Space Telescope. The source site record states that it was released on July 12, 2022. The upload date was
-  July 25. The record is attributed to NASA Scientific Visualization Studio and KBR Wyle Services Team. Public domain.
-
-  The fifth part of the briefing enters the second half of the release: moving from deep fields and nebulae to exoplanets
-  and further cosmological issues. NASA split the press conference into six archives, which itself shows the density of information
-  in t'
-why_here_zh: 《The James Webb Space Telescope First Image Release》（NASA，2022）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The James Webb Space Telescope First Image Release Broadcast July 12,  (NASA, 2022) adds a 航天影像 sample to the
-  太空 sequence for comparison across periods, media and visual conventions.
+description_zh: The James Webb Space Telescope First Image Release Broadcast July 12, 2022 (SVS14180 - Webb First Image Broadcast
+  Media Briefing Pt 5)由NASA作于2022，太空，航天影像，远方题材。它被放进天地主题与太空序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: The James Webb Space Telescope First Image Release Broadcast July 12, 2022 (SVS14180 - Webb First Image Broadcast
+  Media Briefing Pt 5) (NASA, 2022) comes from space and is made in spaceflight image. It belongs to the distance theme under
+  the cosmos; read with other entries for differences in composition, light and material.
+why_here_zh: 选入The James Webb Space Telescope First Image Release Broadcast July 12, 2022 (SVS14180 - Webb First Image Broadcast
+  Media Briefing Pt 5)，是为了给太空序列的远方题材补一件航天影像（NASA，2022）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: 'Adding The James Webb Space Telescope First Image Release Broadcast July 12, 2022 (SVS14180 - Webb First Image
+  Broadcast Media Briefing Pt 5) (NASA, 2022) to the space sequence has to do with spaceflight image and distance: it gives
+  this thread one more comparable work and gives transregional comparison a foothold.'
 story_routes:
 - death-afterlife-dream
 technique_tags:
@@ -118,14 +117,18 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 2022, for comparison with related works across periods.
+purpose_en: Adds The James Webb Space Telescope First Image Release Broadcast July 12, 2022 (SVS14180 - Webb First Image Broadcast
+  Media Briefing Pt 5) (NASA, 2022) to the space sequence as a spaceflight image sample for comparison across periods.
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为2022，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 太空序列的航天影像一栏里添上The James Webb Space Telescope First Image Release Broadcast July 12, 2022 (SVS14180 - Webb First
+  Image Broadcast Media Briefing Pt 5)（NASA，2022），供同题材作品交错参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![The James Webb Space Telescope First I](https://photo21c.chenhua.net/photos/2020s/auto-cefcf93c-27e15c84.png)

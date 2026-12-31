@@ -82,17 +82,13 @@ note: '一张 1948 年 11 月的柏林空运纪实照片：一架民航注册的
   看这张照片先认机型：图多尔的机身与机翼布局、加油的态势——一架民航客机，就这样成了空运的输油管——机身挂民航牌，肚子里装的是燃料。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Avro Tudor - The Berlin Airlift 1948 -》，作者或署名为作者不详（源站未著录），年代著录为1948。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo of the airlift in Berlin in November 1948: a civilian-registered Avro Tudor V-type transport
-  aircraft G-AKBY, owned by Airflight (owned by Air Commodore Donald Bennett, commander of No. 8 Group RAF during World War
-  II), refueling at Winsdorf Airport. Source records state that the Tudor V was used as a fuel transport aircraft during airlifts.
-  The author of the record is unknown (the source site does not record it). The image belongs to the collection of the Imperial
-  War Museum (No. HU 98410), and is open to the public domain through Wikimedia Commons.
-
-  Berlin''s air transport'
-why_here_zh: 《Avro Tudor - The Berlin Airlift 1948 -》（作者不详（源站未著录），1948）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Avro Tudor - The Berlin Airlift 1948 - (作者不详（源站未著录）, 1948) adds a 纪实照片 sample to the 欧洲 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: 作为欧洲的一件纪实照片，Avro Tudor - The Berlin Airlift 1948 -（佚名，1948）把战火题材放在世事主题里呈现。看画面时可先找到视线落点，再看纪实照片的材质怎样改变观看的节奏。
+description_en: Avro Tudor - The Berlin Airlift 1948 - (an unknown maker, 1948) is a documentary photograph work from Europe
+  on the war theme, set with the human affairs works of the sequence. Begin with the overall layout, then move to local detail
+  and surface.
+why_here_zh: 选入Avro Tudor - The Berlin Airlift 1948 -，是为了给欧洲序列的战火题材补一件纪实照片（佚名，1948）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: Avro Tudor - The Berlin Airlift 1948 - (an unknown maker, 1948) is in the Europe sequence because it turns the
+  war theme into a documentary photograph image; read with other entries, differences of period and medium come to the fore.
 story_routes:
 - feast-chess-market
 technique_tags:
@@ -114,14 +110,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1948, for comparison with related works across periods.
+purpose_en: Avro Tudor - The Berlin Airlift 1948 - (an unknown maker, 1948) enters the Europe sequence as a documentary photograph
+  specimen for comparison across periods.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1948，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Avro Tudor - The Berlin Airlift 1948 -（佚名，1948）收入欧洲序列，让纪实照片在这一段年代里有了可比对的一件。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Avro Tudor - The Berlin Airlift 1948 -](https://photo20c.chenhua.net/photos/1940s/auto-98b7d8e1-50e3c703.jpg)

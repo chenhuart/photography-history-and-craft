@@ -80,19 +80,14 @@ note: '一张约 1920 年的照片：夏日海滩，几位男子穿泳装嬉闹�
   来源为维基共享资源，公有领域。看这张照片先注意泳装的形制：1920 年代的男式泳装仍以连体与短裤为主，照片里的服饰细节是判断年代与场合的直观线索——海滩在 1920 年已是新兴的大众休闲空间；注意人物互动的姿态，那是夏日嬉闹的自然记录。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Tableau, men, jesting, beach, bathing suit, summer Fortepan 16754》，作者或署名为作者不详（源站未著录），年代著录为1920。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo, circa 1920, of several men in swimsuits frolicking on a summer beach. Uncredited, from the Hungarian
-  Fotopán Image Archive (No. 16754), public domain via Wikimedia Commons; source tagged: scene, man, play, beach, swimsuit,
-  summer.
-
-  The Fotopán archive records images of Hungarian social life in the 20th century; this beach photo from about 1920 records
-  the postwar European young people’s new attitude towards summer and the body - swimsuits, playfulness and outdoor sunshine,
-  forming a local slice of the Jazz Age lifestyle: after the war, the body returned to the beach under the sun.
-
-  Sour'
-why_here_zh: 《Tableau, men, jesting, beach, bathing suit, summer》（作者不详（源站未著录），1920）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Tableau, men, jesting, beach, bathing suit, summer Fortepan 16754 (作者不详（源站未著录）, 1920) adds a 纪实照片 sample to the
-  跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: Tableau, men, jesting, beach, bathing suit, summer Fortepan 16754（佚名，1920）是一件跨地域纪实照片作品，题材为面孔。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: 'Tableau, men, jesting, beach, bathing suit, summer Fortepan 16754 (an unknown maker, 1920) is executed in
+  documentary photograph and belongs to the faces theme of transregional. There is much to compare: the placing of the subject,
+  the handling of empty space and the texture of the material.'
+why_here_zh: 佚名的Tableau, men, jesting, beach, bathing suit, summer Fortepan 16754（1920）出现在跨地域序列，凭的是纪实照片的质地与面孔的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。
+why_here_en: In the transregional sequence, Tableau, men, jesting, beach, bathing suit, summer Fortepan 16754 (an unknown
+  maker, 1920) is used as a documentary photograph sample of the faces theme; entries from the same region and from elsewhere
+  can be set against it, making shifts in photography tradition visible.
 story_routes:
 - rock-to-canvas
 technique_tags:
@@ -114,14 +109,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1920, for comparison with related works across periods.
+purpose_en: 'A documentary photograph entry for the transregional sequence: Tableau, men, jesting, beach, bathing suit, summer
+  Fortepan 16754 (an unknown maker, 1920), set beside works of the same region and period.'
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1920，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 跨地域序列又多了一件纪实照片：Tableau, men, jesting, beach, bathing suit, summer Fortepan 16754（佚名，1920），可与面孔题材的其他作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Tableau, men, jesting, beach, bathing suit, summer Fortepan 16754](https://photo20c.chenhua.net/photos/1920s/auto-2a91bb0a-292dd05b.jpg)

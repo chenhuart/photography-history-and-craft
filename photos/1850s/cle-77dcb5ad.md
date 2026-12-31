@@ -74,17 +74,14 @@ note: '一张约 1854 年的照片：题名「索菲喷泉，君士坦丁堡」�
   看这张照片先找喷泉的拱与水的轨迹：建筑几何与水的无序在一帧里共存，这是喷泉题材永远的看点；再看远景——1854 年的城市天际线里有什么。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于西亚·北非图像序列的纪实照片文献《Fountaine de la Sophie, Constantinople》，作者或署名为Ernest de Caranza，年代著录为c. 1854。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph from about 1854: titled "Fountaine de la Sophie, Constantinople" (Fountaine de la Sophie, Constantinople),
-  the subject of the picture is a fountain in Istanbul. Attributed to Ernest de Caranza (1837–1863), French photographer.
-  Cleveland Museum of Art, no. 2001.148, open to CC0.
-
-  Constantinople in the 1850s was a must-stop for European travellers: the Crimean War (1853–56) was fought right next door,
-  making the city particularly visible to Western readers. "Oriental" themes - fountains, minarets, markets - formed the mainstream
-  shelves of early travel photography. Photographers dist'
-why_here_zh: 《Fountaine de la Sophie, Constantinople》（Ernest de Caranza，c. 1854）为西亚·北非序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Fountaine de la Sophie, Constantinople (Ernest de Caranza, c. 1854) adds a 纪实照片 sample to the 西亚·北非 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Fountaine de la Sophie, Constantinople（Ernest de Caranza，c. 1854）为西亚·北非的纪实照片作品，题材属街巷，与同序列的人间主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: 'Fountaine de la Sophie, Constantinople (Ernest de Caranza, c. 1854) is executed in documentary photograph
+  and belongs to the streets theme of West Asia and North Africa. There is much to compare: the placing of the subject, the
+  handling of empty space and the texture of the material.'
+why_here_zh: Fountaine de la Sophie, Constantinople（Ernest de Caranza，c. 1854）进入西亚·北非序列，补的是纪实照片与街巷题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: 'Two things secure Fountaine de la Sophie, Constantinople (Ernest de Caranza, c. 1854) its place in the West
+  Asia and North Africa sequence: its documentary photograph medium and its comparability on the streets theme; set with works
+  from elsewhere, photography traditions can be seen in flux.'
 story_routes:
 - continuous-narrative
 technique_tags:
@@ -106,14 +103,17 @@ related:
 - aic-ibsamboul-colosse-medial-enfoui-du-speos-d-1849
 - aic-karnak-propylone-du-temple-de-khons-thebes-1849
 - aic-le-sphynx-vu-de-face-egypte-moyenne-plate-1849
-purpose_en: Adds a 纪实照片 sample to the 西亚·北非 sequence, dated c. 1854, for comparison with related works across periods.
+purpose_en: Fountaine de la Sophie, Constantinople (Ernest de Caranza, c. 1854) joins the West Asia and North Africa sequence
+  as a documentary photograph point of reference on the streets theme.
 collection_tier: core
-purpose_zh: 为西亚·北非图像序列补充一件纪实照片样本，年代著录为c. 1854，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 西亚·北非序列的一件纪实照片样本：Fountaine de la Sophie, Constantinople，c. 1854，可与同地区及跨时段的街巷题材作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Fountaine de la Sophie, Constantinople](https://photo19c.chenhua.net/photos/1850s/cle-77dcb5ad-171c4ae7.jpg)

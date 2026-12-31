@@ -7,7 +7,7 @@ review_status: clean
 title: Mona Lisa, by Leonardo da Vinci, from C2RMF retouched.jpg
 title_zh: C2RMF 修复版蒙娜丽莎
 year: 1503
-date_label: between 1503 and 1506 date QS:P,+1503-00-00T00:00:00Z/8,P131
+date_label: 1503–1506
 era: 19世纪前
 kind: 历史影像
 theme: 历史
@@ -68,15 +68,14 @@ note: '一张法国博物馆修复研究中心（C2RMF）修复版蒙娜丽莎�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: bc7e67bc8d775b9cf7569efb69a56696a8e35afd391cbf8574b897fbee4c3c34
-description_zh: 本页是一件收录于欧洲图像序列的摄影文献《C2RMF 修复版蒙娜丽莎》，作者或署名为Leonardo da Vinci，年代著录为between 1503 and 1506 date QS:P,+1503-00。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photographic image of the Mona Lisa restored by the French Center for Research on the Restoration of Museums
-  (C2RMF). The original painting was painted around 1503-1506 and is attributed to Leonardo da Vinci. Source: Wikimedia Commons,
-  public domain. The picture shows the appearance of the Mona Lisa in the Louvre Museum after restoration and cleaning - the
-  yellowed old varnish and later repaint layers have been removed, and the image is brighter and more transparent than the
-  version before restoration. Retouching and alteration have been indistinguishable from classical times: cleaning can r'
-why_here_zh: 《C2RMF 修复版蒙娜丽莎》（Leonardo da Vinci，between 1503 and 1506 date QS:P,+1503-00-00T00:00:00Z/8,P131）为欧洲序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Mona Lisa, by Leonardo da Vinci, from C2RMF retouched.jpg (Leonardo da Vinci, between 1503 and 1506 date QS:P,+1503-00-00T00:00:00Z/8,P131)
-  adds a 摄影 sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+description_zh: Mona Lisa, by Leonardo da Vinci, from C2RMF retouched.jpg（Leonardo da Vinci，1503）为欧洲的摄影作品，题材属面孔，与同序列的历史主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: Mona Lisa, by Leonardo da Vinci, from C2RMF retouched.jpg (Leonardo da Vinci, 1503) comes from Europe and
+  is made in photography. It belongs to the faces theme under history; read with other entries for differences in composition,
+  light and material.
+why_here_zh: 把Mona Lisa, by Leonardo da Vinci, from C2RMF retouched.jpg（Leonardo da Vinci，1503）放进欧洲序列，既补摄影样本，也给面孔题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: In the Europe sequence, Mona Lisa, by Leonardo da Vinci, from C2RMF retouched.jpg (Leonardo da Vinci, 1503) serves
+  as an example of photography and faces imagery; set against works from the same region and elsewhere, it shows how photography
+  conventions carried on and changed over time.
 story_routes:
 - feast-chess-market
 technique_tags:
@@ -98,8 +97,8 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 摄影 sample to the 欧洲 sequence, dated between 1503 and 1506 date QS:P,+1503-00-00T00:00:00Z/8,P131, for comparison
-  with related works across periods.
+purpose_en: Mona Lisa, by Leonardo da Vinci, from C2RMF retouched.jpg (Leonardo da Vinci, 1503) is added to the Europe sequence
+  for its photography treatment of the faces theme.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: pre19century
@@ -110,10 +109,13 @@ image_bytes: 526928
 image_original_sha256: ad434a66c87576024d809d77f6984025b2889c98cc1f9810367c99b1874a2d63
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件摄影样本，年代著录为between 1503 and 1506 date QS:P,+1503-00-00T00:00:00Z/8,P131，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 作为欧洲的摄影例证，Mona Lisa, by Leonardo da Vinci, from C2RMF retouched.jpg（1503）可与本序列历史主题下的作品并读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+date_label_en: 1503–1506
 ---
 
 

@@ -73,18 +73,14 @@ note: '一张约 1862 至 1865 年间拍摄的北美纪实照片：俄亥俄州�
   看这张照片先看那把柯尔特：转轮手枪在内战中的普及是那个年代军事史的侧影；再看士兵的姿态——武器与身体如何构成一张「平安」的肖像。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Ohio Civil War soldier Hanson J. Cochran with Colt revolver》，作者或署名为作者不详（源站未著录），年代著录为c.
-  1862–65。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photograph of North America taken circa 1862-1865: Portrait of Ohio Civil War soldier Hanson
-  J. Cochran holding a Colt revolver. Author unknown, now in the collection of the Cleveland Museum of Art (no. 2021.78),
-  open under CC0.
-
-  The title gives the character and date: Cochran, an Ohio volunteer during the Civil War, armed with a Colt revolver. The
-  1860s was a time when American photography and war intertwined. There was still little battlefield photography, but the
-  studios and personal equipment within the camp area left a large number of images of soldiers. Portraits were the mo'
-why_here_zh: 《Ohio Civil War soldier Hanson J. Cochran with Colt》（作者不详（源站未著录），c. 1862–65）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Ohio Civil War soldier Hanson J. Cochran with Colt revolver (作者不详（源站未著录）, c. 1862–65) adds a 纪实照片 sample to the
-  北美 sequence for comparison across periods, media and visual conventions.
+description_zh: Ohio Civil War soldier Hanson J. Cochran with Colt revolver由佚名作于c. 1862–65，北美，纪实照片，战火题材。它被放进世事主题与北美序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: 'Ohio Civil War soldier Hanson J. Cochran with Colt revolver (an unknown maker, c. 1862–65) sits under human
+  affairs: North America, documentary photograph, war theme. It can be set against works on the war theme from other periods
+  to see how a different documentary photograph treats the same subject.'
+why_here_zh: 佚名的Ohio Civil War soldier Hanson J. Cochran with Colt revolver（c. 1862–65）出现在北美序列，凭的是纪实照片的质地与战火的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。
+why_here_en: In the North America sequence, Ohio Civil War soldier Hanson J. Cochran with Colt revolver (an unknown maker,
+  c. 1862–65) serves as an example of documentary photograph and war imagery; set against works from the same region and elsewhere,
+  it shows how photography conventions carried on and changed over time.
 story_routes:
 - gold-screen-decoration
 technique_tags:
@@ -106,14 +102,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated c. 1862–65, for comparison with related works across periods.
+purpose_en: Ohio Civil War soldier Hanson J. Cochran with Colt revolver (an unknown maker, c. 1862–65) fills a documentary
+  photograph place in the North America sequence, allowing comparison of composition and materials.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为c. 1862–65，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Ohio Civil War soldier Hanson J. Cochran with Colt revolver（c. 1862–65）放在北美世事主题下，作为纪实照片样本与同序列作品互参。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Ohio Civil War soldier Hanson J. Cochran with Colt revolver](https://photo19c.chenhua.net/photos/1860s/cle-c5806cfd-342ff81f.jpg)

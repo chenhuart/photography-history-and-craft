@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Javelins_at_St_Pancras_International,_July_2020.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Eurostar_trains_at_St_Pancras.jpg
 chapters:
 - title: 缘起
   text: 圣潘克拉斯站常被称作“铁路大教堂”，因为它拥有两座维多利亚时代的著名建筑。这座车站的主车库是在1868年由工程师威廉·亨利·巴罗建造的，是当时最大的单跨建筑。车站的正面是伦敦圣潘克拉斯万丽酒店，是一座典型的维多利亚式、哥特复兴式建筑。
@@ -43,9 +45,10 @@ chapters:
     caption: 圣潘克拉斯站 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 83
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 圣潘克拉斯站（英语：St Pancras railway station），亦称圣潘克拉斯国际车站（St Pancras International），是位于英国首都伦敦圣潘克拉斯地区的一座大型铁路车站，坐落在大英图书馆和国王十字车站之间。它最初于1868年由米德兰铁路公司启用。当时它是该公司米德兰干线西南部的终点站，来自东米德兰和约克郡的列车在此停靠。 这座车站以建筑结构闻名。在2000年代，这座车站修缮和扩建，并更名为“圣潘克拉斯国际车站”。作为欧洲之星在英国的终点站，车站新建了一个供欧洲之星列车停靠的安全密封区域。列车自圣潘克拉斯站出发，经英国南部的1号高速铁路，穿过英伦海峡隧道，即到达欧洲大陆。为这座车站和邻近的国王十字车站提供城市轨道交通服务的是伦敦地铁的国王十字圣潘克拉斯站。

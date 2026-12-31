@@ -93,18 +93,15 @@ note: '一张 1888 年的摄影影像：埃菲尔铁塔施工中的状态，记�
   看这张照片先找钢架的格构与脚手架，再对照完工后的形象——施工照片的价值，正在于它记录了「不可能」如何一层层变成「可能」。施工照片的价值，正在于它记录了「不可能」如何一层层变成「可能」。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Louis-Emile Durandelle, The Eiffel Tower - State of the Construction, 1888》，作者或署名为Louis-Emile
-  Durandelle，年代著录为1888。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1888 photographic image of the Eiffel Tower under construction, documented by Louis-Emile Durandelle,
-  Paris; Source Wikimedia Commons, public domain.
-
-  The source station records explain the background: the 1889 Universal Exposition was organized by the French government
-  to commemorate the centenary of the Revolution. Gustave Eiffel''s hollow lattice wrought iron tower (about 300 meters high)
-  was selected in the competition as a commemorative building for the Exposition; Durandel was commissioned by the company
-  to take a series of photos of the construction site, and this is one of them - the'
-why_here_zh: 《Louis-Emile Durandelle, The Eiffel Tower - State o》（Louis-Emile Durandelle，1888）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Louis-Emile Durandelle, The Eiffel Tower - State of the Construction,  (Louis-Emile Durandelle, 1888) adds a
-  纪实照片 sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+description_zh: 欧洲的人间主题下收有街巷题材的纪实照片作品Louis-Emile Durandelle, The Eiffel Tower - State of the Construction, 1888（Louis-Emile
+  Durandelle，1888）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: Louis-Emile Durandelle, The Eiffel Tower - State of the Construction, 1888 (Louis-Emile Durandelle, 1888)
+  comes from Europe and is made in documentary photograph. It belongs to the streets theme under the human world; read with
+  other entries for differences in composition, light and material.
+why_here_zh: 在欧洲序列中，Louis-Emile Durandelle, The Eiffel Tower - State of the Construction, 1888（Louis-Emile Durandelle，1888）被当作纪实照片与街巷题材的样本使用；同地区与跨地域条目都可与它对照，摄影传统在不同年代的变化由此显形。
+why_here_en: 'Louis-Emile Durandelle, The Eiffel Tower - State of the Construction, 1888 (Louis-Emile Durandelle, 1888) joins
+  the Europe sequence because it pairs documentary photograph with the streets theme: it can be read against entries from
+  other periods and other regions alike.'
 story_routes:
 - fresco-mosaic-manuscript
 technique_tags:
@@ -126,14 +123,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1888, for comparison with related works across periods.
+purpose_en: Louis-Emile Durandelle, The Eiffel Tower - State of the Construction, 1888 (Louis-Emile Durandelle, 1888) fills
+  a documentary photograph place in the Europe sequence, allowing comparison of composition and materials.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1888，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Louis-Emile Durandelle的Louis-Emile Durandelle, The Eiffel Tower - State of the Construction, 1888（1888）为欧洲序列补上一件纪实照片，可与同代及后世的同类作品对看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Louis-Emile Durandelle, The Eiffel Tower - State of the Construction, 1888](https://photo19c.chenhua.net/photos/1880s/auto-bdf8d9f7-9c67de36.jpg)

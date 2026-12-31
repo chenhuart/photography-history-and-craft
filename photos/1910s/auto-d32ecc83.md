@@ -78,17 +78,14 @@ note: '一张约 1910 年的纪实照片：一场棒球赛（源站题名标注 
   来源为多伦多市档案收藏，公有领域。看这张照片先找球员的装备与场地条件：手套、球棒与土场的质感，能判断这是正式比赛还是业余聚会——档案照片的价值正在于记录『非著名』的比赛；注意观众的衣着与位置，那是社区体育的社交结构。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Baseball game - 1908 (21449833746)》，作者或署名为Roman Boldyrev from Oakville, ON, Canada，年代著录为1910。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo of a baseball game circa 1910 (original title 1908, archive date 1910). Record association
-  Roman Boldyrev (Oakville, Ontario, Canada), from City of Toronto Archives Fonds 1244 (No. 1057), public domain via Wikimedia
-  Commons.
-
-  At the turn of the century in North America, baseball was a popular sport across borders, and games played by small-town
-  teams were often recorded in local archives and private collections. This photo comes from a baseball video sequence in
-  the Toronto city archives, recording the daily scenes of community sports in that era - there were no big-name sta'
-why_here_zh: 《Baseball game - 1908 (21449833746)》（Roman Boldyrev from Oakville，1910）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Baseball game - 1908 (21449833746) (Roman Boldyrev from Oakville, ON, C, 1910) adds a 纪实照片 sample to the 跨地域
-  sequence for comparison across periods, media and visual conventions.
+description_zh: Baseball game - 1908 (21449833746)（Roman Boldyrev from Oakville, ON, Canada，1910）——跨地域的纪实照片，街巷题材，列在人间主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: Baseball game - 1908 (21449833746) (Roman Boldyrev from Oakville, ON, Canada, 1910) is a work from a transregional
+  context in documentary photograph on the streets theme. Composition, light and the handling of the material all reward a
+  close look; catalogue details follow the source page.
+why_here_zh: Roman Boldyrev from Oakville, ON, Canada的Baseball game - 1908 (21449833746)（1910）出现在跨地域序列，凭的是纪实照片的质地与街巷的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。
+why_here_en: 'Baseball game - 1908 (21449833746) (Roman Boldyrev from Oakville, ON, Canada, 1910) joins the transregional
+  sequence because it pairs documentary photograph with the streets theme: it can be read against entries from other periods
+  and other regions alike.'
 story_routes:
 - death-afterlife-dream
 technique_tags:
@@ -110,14 +107,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1910, for comparison with related works across periods.
+purpose_en: Adds a documentary photograph work to the transregional sequence — Baseball game - 1908 (21449833746) (Roman Boldyrev
+  from Oakville, ON, Canada, 1910) — for comparison with related entries.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1910，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Baseball game - 1908 (21449833746)（Roman Boldyrev from Oakville, ON, Canada，1910）放进跨地域摄影的街巷线索，与同序列的纪实照片作品互相参看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Baseball game - 1908 (21449833746)](https://photo20c.chenhua.net/photos/1910s/auto-d32ecc83-461d9cca.jpg)

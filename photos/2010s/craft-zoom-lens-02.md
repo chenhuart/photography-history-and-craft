@@ -70,17 +70,13 @@ note: '一张 2012 年 9 月 18 日拍摄的镜头器材照片：Olympus 11-22mm
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: cd1038465c87350a9d5302d9bfd496ef5d21f5516481a955427e2fd45ddb12ba
-description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《Olympus 11-22mm 广角变焦》，作者或署名为Kreuzschnabel，年代著录为2012-09-18。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo of lens equipment taken on September 18, 2012: Olympus 11-22mm ultra-wide-angle zoom lens, signed
-  Kreuzschnabel, licensed under CC BY-SA 3.0; the title of the source site is "Olympus lens EZ1122".
-
-  The original note reads "super wide-angle equivalent viewing angle": this lens is equivalent to about 22-44mm on an APS-C
-  body. One zoom lens covers multiple focal lengths: 70-200mm f/2.8 is a universal focal length for sports and activities,
-  and the ultra-wide-angle zoom is an alternative for landscapes and architecture. The convenience of zoom is freedom of composition,
-  but the price is usu'
-why_here_zh: 《Olympus 11-22mm 广角变焦》（Kreuzschnabel，2012-09-18）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Olympus lens EZ1122.jpg (Kreuzschnabel, 2012-09-18) adds a 彩色照片 sample to the 跨地域 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: Kreuzschnabel的Olympus lens EZ1122.jpg（2012-09-18）以彩色照片呈现技艺题材，属于跨地域的技艺一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: A colour photograph work from a transregional context, Olympus lens EZ1122.jpg (Kreuzschnabel, 2012-09-18)
+  presents the 技艺 theme under craft. Find where the eye settles first, then see how the colour photograph surface changes
+  the pace of looking.
+why_here_zh: 在跨地域序列中，Olympus lens EZ1122.jpg（Kreuzschnabel，2012-09-18）被当作彩色照片与技艺题材的样本使用；同地区与跨地域条目都可与它对照，摄影传统在不同年代的变化由此显形。
+why_here_en: Olympus lens EZ1122.jpg (Kreuzschnabel, 2012-09-18) is in the transregional sequence because it turns the 技艺
+  theme into a colour photograph image; read with other entries, differences of period and medium come to the fore.
 story_routes:
 - cave-tomb-temple
 technique_tags:
@@ -102,7 +98,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2012-09-18, for comparison with related works across periods.
+purpose_en: Olympus lens EZ1122.jpg (Kreuzschnabel, 2012-09-18) enters the transregional sequence as a colour photograph specimen
+  for comparison across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -113,10 +110,12 @@ image_bytes: 270410
 image_original_sha256: 352bd3071650916b137a0a88c0a1f9ec58b4167f85629b89b4dff4f7bd261440
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2012-09-18，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看跨地域彩色照片在这一时期的样子，可以把Olympus lens EZ1122.jpg（Kreuzschnabel，2012-09-18）与同序列作品对照着读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

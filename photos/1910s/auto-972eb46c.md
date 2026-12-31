@@ -88,17 +88,18 @@ note: '一张约 1913 年的纪实照片：密西西比州劳雷尔一家棉纺�
   来源为美国国会图书馆 Prints & Photographs 部门，公有领域。看这张照片先注意人身与纺机的比例：机器远高于人，手在机器间的动作说明这不是摆拍——海因的照片里，每个童工都有名字、年龄与工种，这种著录本身就是照片的武器；照片的愤怒不在表情里，在数据的精确里。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Charlie Lott a thirteen year old doffer in cotton mill at West. His Family Recor》，作者或署名为Hine,
-  Lewis Wickes，年代著录为1913。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo, circa 1913, of thirteen-year-old doffer Charlie Lott at a cotton mill in Laurel, Mississippi.
-  Record signed Lewis Hine, National Committee on Child Labor Collection, Library of Congress (cph.3b21320), public domain.
-
-  In the 1910s, Heine went to southern textile mills for the National Child Labor Committee to photograph the working scenes
-  of child workers; yarn changer was one of the most common positions for child labor - the short ones could run and wire
-  between textile machines. The source station recorded Lott''s family record: born on March 12, 1900, had been working for'
-why_here_zh: 《Charlie Lott a thirteen year old doffer in cotton 》（Hine, Lewis Wickes，1913）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Charlie Lott a thirteen year old doffer in cotton mill at West. His Fa (Hine, Lewis Wickes, 1913) adds a 纪实照片
-  sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: Charlie Lott a thirteen year old doffer in cotton mill at West. His Family Record says born March 12, 1900.
+  Has been working for a year in the mill at Laurel, Miss. Came here recently and LOC cph.3b21320（Hine, Lewis Wickes，1913）是跨地域的一件纪实照片作品，题材属面孔，归在人间主题之下。看的时候可留意它怎样安排画面主体、如何处理纪实照片的表面与层次；题名、作者与年代均依来源页著录。
+description_en: Charlie Lott a thirteen year old doffer in cotton mill at West. His Family Record says born March 12, 1900.
+  Has been working for a year in the mill at Laurel, Miss. Came here recently and LOC cph.3b21320 (Hine, Lewis Wickes, 1913)
+  is a work from a transregional context in documentary photograph on the faces theme. Composition, light and the handling
+  of the material all reward a close look; catalogue details follow the source page.
+why_here_zh: Charlie Lott a thirteen year old doffer in cotton mill at West. His Family Record says born March 12, 1900. Has
+  been working for a year in the mill at Laurel, Miss. Came here recently and LOC cph.3b21320（Hine, Lewis Wickes，1913）进入跨地域序列，补的是纪实照片与面孔题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: Charlie Lott a thirteen year old doffer in cotton mill at West. His Family Record says born March 12, 1900. Has
+  been working for a year in the mill at Laurel, Miss. Came here recently and LOC cph.3b21320 was chosen to give the transregional
+  sequence a documentary photograph work on the faces theme (Hine, Lewis Wickes, 1913); it reads well against entries from
+  the same region and from other periods.
 story_routes:
 - faces
 technique_tags:
@@ -120,14 +121,19 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1913, for comparison with related works across periods.
+purpose_en: Charlie Lott a thirteen year old doffer in cotton mill at West. His Family Record says born March 12, 1900. Has
+  been working for a year in the mill at Laurel, Miss. Came here recently and LOC cph.3b21320 (Hine, Lewis Wickes, 1913) is
+  added to the transregional sequence for its documentary photograph treatment of the faces theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1913，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 跨地域序列的纪实照片一栏里添上Charlie Lott a thirteen year old doffer in cotton mill at West. His Family Record says born March
+  12, 1900. Has been working for a year in the mill at Laurel, Miss. Came here recently and LOC cph.3b21320（Hine, Lewis Wickes，1913），供同题材作品交错参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Charlie Lott a thirteen year old doffe](https://photo20c.chenhua.net/photos/1910s/auto-972eb46c-fa87de2d.jpg)

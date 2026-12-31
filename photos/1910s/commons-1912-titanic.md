@@ -77,17 +77,13 @@ note: '一张 1912 年 4 月 10 日的纪实照片：泰坦尼克号驶离南安
   来源为维基共享资源，公有领域。看这张照片先注意船与码头的比例：庞大船体在画面中的压迫感，是那个时代对『不可沉没之船』的集体想象；今天再看，这种平常反而成了最沉重的部分——注意画面里的每个人，他们都不知道四天后的结局。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《泰坦尼克号驶离南安普敦》，作者或署名为作者不详（源站未著录），年代著录为1912-04-10。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo of the Titanic leaving Southampton on 10 April 1912. The record is unattributed and is
-  in the public domain via Wikimedia Commons. The source record is minimal and only reads "Titanic departing Southampton".
-
-  This is an image of the day the Titanic set sail on its maiden voyage: there are no icebergs, no bands, just a ship leaving
-  the dock as usual. Stories that have been told for hundreds of years are all contained in this departure photo where nothing
-  happened - this is the most silent foreshadowing of the image: the departure is a daily routine, the sinking is a legend,
-  a'
-why_here_zh: 《泰坦尼克号驶离南安普敦》（作者不详（源站未著录），1912-04-10）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 泰坦尼克号驶离南安普敦 (作者不详（源站未著录）, 1912-04-10) adds a 纪实照片 sample to the 欧洲 sequence for comparison across periods, media
-  and visual conventions.
+description_zh: 泰坦尼克号驶离南安普敦（佚名，1912-04-10）是欧洲的一件纪实照片作品，题材属灾变，归在世事主题之下。看的时候可留意它怎样安排画面主体、如何处理纪实照片的表面与层次；题名、作者与年代均依来源页著录。
+description_en: 泰坦尼克号驶离南安普敦 (an unknown maker, 1912-04-10) — documentary photograph from Europe, disasters theme, listed under
+  human affairs. Composition, light and material can all serve as entry points for comparison with other works in the sequence.
+why_here_zh: 泰坦尼克号驶离南安普敦（佚名，1912-04-10）被收进欧洲序列，看重的是它的纪实照片质地与灾变题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。同地区与跨年代的作品都可以与它并读。
+why_here_en: In the Europe sequence, 泰坦尼克号驶离南安普敦 (an unknown maker, 1912-04-10) serves as an example of documentary photograph
+  and disasters imagery; set against works from the same region and elsewhere, it shows how photography conventions carried
+  on and changed over time.
 story_routes:
 - faces
 technique_tags:
@@ -109,14 +105,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1912-04-10, for comparison with related works across periods.
+purpose_en: 泰坦尼克号驶离南安普敦 (an unknown maker, 1912-04-10) enters the Europe sequence as a documentary photograph specimen for
+  comparison across periods.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1912-04-10，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以泰坦尼克号驶离南安普敦（佚名，1912-04-10）补入欧洲序列，用来观察纪实照片在同一地区不同年代的变化。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![泰坦尼克号驶离南安普敦](https://photo20c.chenhua.net/photos/1910s/commons-1912-titanic-b33c2b16.png)

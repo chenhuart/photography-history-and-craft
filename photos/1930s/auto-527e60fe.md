@@ -80,18 +80,12 @@ note: '一张 1930 年的东京街景照片：霞关（Kasumigaseki）左侧街�
   霞关一带的官署建筑在世纪三十年代初已具规模，街道比商业区更规整；写真帖的编辑意识是把各区登记为城市档案，霞关照片与银座、神保町等照片互为对照，构成东京分区图谱。看这张照片先看建筑立面与街道尺度——官署区的街道比商业区更规整；一张照片里的霞关，是东京权力地理的起点。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于东亚图像序列的纪实照片文献《Kasumigaseki》，作者或署名为大東京写真帖，年代著录为1930。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1930 Tokyo street photo: Kasumigaseki, left. Image from "Grand Tokyo Photo Post" (1930). Unattributed record,
-  released via Wikimedia Commons, public domain.
-
-  The main part of the picture is streets and buildings: a street view of government agencies in the Kasumigaseki area; Kasumigaseki
-  was already a gathering place for bureaucracy in the early 1930s, so the streets recorded in the photos have a political
-  and geographical meaning - although the picture itself may be just an ordinary street scene.
-
-  In 1930, the Kasumigaseki area of ​​Tokyo was the center of central government offices; the "Gre'
-why_here_zh: 《Kasumigaseki》（大東京写真帖，1930）为东亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Kasumigaseki (大東京写真帖, 1930) adds a 纪实照片 sample to the 东亚 sequence for comparison across periods, media and visual
-  conventions.
+description_zh: Kasumigaseki（大東京写真帖，1930）出自大東京写真帖之手，东亚，纪实照片。它属于街巷题材，归在人间主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: Kasumigaseki (the maker, 1930) is a work from East Asia in documentary photograph on the streets theme. Composition,
+  light and the handling of the material all reward a close look; catalogue details follow the source page.
+why_here_zh: Kasumigaseki归入东亚序列，着眼点在纪实照片与街巷两个面向：1930的这件作品可与同序列跨时段条目对照，也让东亚摄影的脉络多一个坐标。同序列的相邻年代条目都可以拿来与它对照。
+why_here_en: 'Kasumigaseki (the maker, 1930) joins the East Asia sequence because it pairs documentary photograph with the
+  streets theme: it can be read against entries from other periods and other regions alike.'
 story_routes:
 - war-disaster-witness
 technique_tags:
@@ -113,14 +107,17 @@ related:
 - aic-articles-of-china-1843
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
-purpose_en: Adds a 纪实照片 sample to the 东亚 sequence, dated 1930, for comparison with related works across periods.
+purpose_en: Kasumigaseki (the maker, 1930) takes a documentary photograph spot in the East Asia sequence, linking works of
+  the same region across periods.
 collection_tier: core
-purpose_zh: 为东亚图像序列补充一件纪实照片样本，年代著录为1930，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Kasumigaseki（1930）放在东亚人间主题下，作为纪实照片样本与同序列作品互参。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Kasumigaseki](https://photo20c.chenhua.net/photos/1930s/auto-527e60fe-674c3479.jpg)

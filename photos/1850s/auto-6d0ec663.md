@@ -81,17 +81,14 @@ note: '一张约 1850 年的银版肖像，源站题名「Robert Louis Stevenson
   看这张照片先对比童年与后来的著名肖像：同一张脸在不同年代的样子——这张约 1850 年的银版里，未来的作家还是个婴儿，而镜头已经替他记下了第一份「出生证明」的影像版。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的银版文献《Robert Louis Stevenson daguerreotype portrait as a child》，作者或署名为作者不详（源站未著录），年代著录为1850。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A daguerreotype portrait circa 1850, titled "Robert Louis Stevenson daguerreotype portrait as a child": a
-  childhood portrait of the Scottish novelist and poet Robert Louis Stevenson (1850–1894). Author unknown, now in the Beinecke
-  Rare Book and Manuscript Library at Yale University, open via Wikimedia Commons, public domain.
-
-  Stevenson was born in Edinburgh and would later become famous for his works such as "Treasure Island" and "Dr. Jekyll";
-  this daguerreotype was taken in the same year he was born - eleven years after the birth of photography. A writer who was
-  not yet born had already left h'
-why_here_zh: 《Robert Louis Stevenson daguerreotype portrait as a》（作者不详（源站未著录），1850）为跨地域序列提供一件银版样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Robert Louis Stevenson daguerreotype portrait as a child (作者不详（源站未著录）, 1850) adds a 银版 sample to the 跨地域 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Robert Louis Stevenson daguerreotype portrait as a child（佚名，1850）——跨地域的银版，面孔题材，列在人间主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: Robert Louis Stevenson daguerreotype portrait as a child (an unknown maker, 1850) comes from a transregional
+  context and is made in daguerreotype plate. It belongs to the faces theme under the human world; read with other entries
+  for differences in composition, light and material.
+why_here_zh: Robert Louis Stevenson daguerreotype portrait as a child（佚名，1850）之所以在跨地域序列里，是因为它把面孔题材做成了银版的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: 'Robert Louis Stevenson daguerreotype portrait as a child (an unknown maker, 1850) joins the transregional sequence
+  because it pairs daguerreotype plate with the faces theme: it can be read against entries from other periods and other regions
+  alike.'
 story_routes:
 - war-disaster-witness
 technique_tags:
@@ -113,14 +110,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 银版 sample to the 跨地域 sequence, dated 1850, for comparison with related works across periods.
+purpose_en: Adds a daguerreotype plate work to the transregional sequence — Robert Louis Stevenson daguerreotype portrait
+  as a child (an unknown maker, 1850) — for comparison with related entries.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件银版样本，年代著录为1850，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看跨地域银版在这一时期的样子，可以把Robert Louis Stevenson daguerreotype portrait as a child（佚名，1850）与同序列作品对照着读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Robert Louis Stevenson daguerreotype p](https://photo19c.chenhua.net/photos/1850s/auto-6d0ec663-84868a22.jpg)

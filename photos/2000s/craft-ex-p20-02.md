@@ -67,17 +67,17 @@ note: '一张 2006 年 1 月 8 日由 Lozère（推定）拍摄的负片与正�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 270961d73df918e63415a7dc5e85123506bb30cbbc0ccddb489d2a77629299b2
-description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《负片与正片对照》，作者或署名为No machine-readable author provided. Loz，年代著录为8 January 2006 (original
-  upload date)。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A negative versus positive photo taken by Lozère (presumed) on January 8, 2006: record from English Wikipedia,
-  source Wikimedia Commons, public domain. The picture shows a side-by-side comparison of color negatives and positives -
-  the output end of the scan is the right side of the comparison table: the left is the negative image (the color negative
-  wrapped in an orange base), and the right is the positive image after inversion; the black and white field is determined,
-  and the right side is established - the orange in the negative is the color of the base, not the color of the image, and
-  the t'
-why_here_zh: 《负片与正片对照》（No machine-readable author p，8 January 2006 (original upload date)）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Negative Positive-Picture.jpg (No machine-readable author provided, 8 January 2006 (original upload date)) adds
-  a 彩色照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: Negative Positive-Picture.jpg（No machine-readable author provided. Lozère assumed (based on copyright claims).，8
+  January 2006 (original upload date)）是跨地域的一件彩色照片作品，题材属技艺，归在技艺主题之下。看的时候可留意它怎样安排画面主体、如何处理彩色照片的表面与层次；题名、作者与年代均依来源页著录。
+description_en: Negative Positive-Picture.jpg, made by No machine-readable author provided. Lozère assumed (based on copyright
+  claims). in 8 January 2006 (original upload date), is from a transregional context, in colour photograph, on the 技艺 theme.
+  It sits within craft and the transregional sequence, to be read beside works of the same region and of other periods; details
+  follow the source page.
+why_here_zh: 在跨地域序列中，Negative Positive-Picture.jpg（No machine-readable author provided. Lozère assumed (based on copyright
+  claims).，8 January 2006 (original upload date)）被当作彩色照片与技艺题材的样本使用；同地区与跨地域条目都可与它对照，摄影传统在不同年代的变化由此显形。
+why_here_en: 'Two things secure Negative Positive-Picture.jpg (No machine-readable author provided. Lozère assumed (based
+  on copyright claims)., 8 January 2006 (original upload date)) its place in the transregional sequence: its colour photograph
+  medium and its comparability on the 技艺 theme; set with works from elsewhere, photography traditions can be seen in flux.'
 story_routes:
 - cave-tomb-temple
 technique_tags:
@@ -99,8 +99,9 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 8 January 2006 (original upload date), for comparison with related
-  works across periods.
+purpose_en: Within the transregional sequence, Negative Positive-Picture.jpg (No machine-readable author provided. Lozère
+  assumed (based on copyright claims)., 8 January 2006 (original upload date)) provides a colour photograph point of comparison
+  on the 技艺 theme.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -111,10 +112,12 @@ image_bytes: 123800
 image_original_sha256: 141474b5c2cb30e5d1442e482b6e5acb7500e2320701b5451149106fd418394c
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为8 January 2006 (original upload date)，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 作为跨地域的彩色照片例证，Negative Positive-Picture.jpg（8 January 2006 (original upload date)）可与本序列技艺主题下的作品并读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

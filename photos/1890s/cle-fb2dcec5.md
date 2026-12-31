@@ -73,17 +73,13 @@ note: '一张约 1890 年代末的照片：「Fish Porters」——鱼贩搬运�
   看这张照片先注意人与货物的关系：搬运的姿态、担子与筐的位置——劳动照片的看点不在人物表情，而在动作的结构；这张照片记录的是一个行业最重的那一段。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Fish Porters》，作者或署名为Paul Géniaux，年代著录为late 1890s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo of "Fish Porters" circa late 1890s. Attributed to Paul Géniaux, Cleveland Museum of Art, No. 1999.108,
-  open CC0 1.0. The source station is recorded in a simplified form, and the pictures are described in accordance with the
-  title and the conventions of this batch of images.
-
-  Genia is a French photographer who is famous for his images of fishing villages and ports in Brittany at the end of the
-  century. He is regarded as one of the pioneers of French social documentary photography; his fish market-themed photos record
-  the daily life of loading, unloading, trading and manual labor. Fishmon'
-why_here_zh: 《Fish Porters》（Paul Géniaux，late 1890s）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Fish Porters (Paul Géniaux, late 1890s) adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: Fish Porters（Paul Géniaux，late 1890s）——跨地域的纪实照片，劳作题材，列在人间主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: 'Fish Porters (Paul Géniaux, late 1890s) is executed in documentary photograph and belongs to the labour theme
+  of transregional. There is much to compare: the placing of the subject, the handling of empty space and the texture of the
+  material.'
+why_here_zh: 选入Fish Porters，是为了给跨地域序列的劳作题材补一件纪实照片（Paul Géniaux，late 1890s）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: Placed in the transregional sequence, Fish Porters (Paul Géniaux, late 1890s) adds a documentary photograph sample
+  and a reference point for the labour theme; read with works from the same region and beyond, the thread becomes fuller.
 story_routes:
 - workshop-workshop-collector
 technique_tags:
@@ -105,14 +101,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated late 1890s, for comparison with related works across periods.
+purpose_en: Brings Fish Porters (Paul Géniaux, late 1890s) into the transregional sequence as a documentary photograph reference
+  point for the labour theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为late 1890s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Fish Porters（Paul Géniaux，late 1890s）收入跨地域序列，让纪实照片在这一段年代里有了可比对的一件。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Fish Porters](https://photo19c.chenhua.net/photos/1890s/cle-fb2dcec5-e690ef65.jpg)

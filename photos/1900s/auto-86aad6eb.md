@@ -85,17 +85,14 @@ note: '一张 1900 年的里约热内卢商业区地图（Rio de Janeiro city - 
   看这张图先找索引表与图上编号的对应关系，再对照相邻的城市全图——同一座城，一张看轮廓，一张看生意。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于中南美图像序列的纪实照片文献《Rio de Janeiro city - Commercial Distric.》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1900 map of Rio de Janeiro city - Commercial District, from the Library of Congress, No. 2012593123, unknown
-  author, available via Wikimedia Commons. Description of the source station: Points to the north and toward the lower right;
-  mounted on cloth, with the handwritten information and title on the back obscured by the cloth; attached is a building index
-  comparison table; the Library of Congress also provides a raster image.
-
-  This is a thematic map focusing on the city''s business district: unlike the panoramic city map, the business district map
-  is denser and comes with a comparison table of'
-why_here_zh: 《Rio de Janeiro city - Commercial Distric.》（作者不详（源站未著录），1900）为中南美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Rio de Janeiro city - Commercial Distric. (作者不详（源站未著录）, 1900) adds a 纪实照片 sample to the 中南美 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Rio de Janeiro city - Commercial Distric.（佚名，1900）为中南美的纪实照片作品，题材属街巷，与同序列的人间主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: Rio de Janeiro city - Commercial Distric. (an unknown maker, 1900) is a work from Central and South America
+  in documentary photograph on the streets theme. Composition, light and the handling of the material all reward a close look;
+  catalogue details follow the source page.
+why_here_zh: 在中南美序列中，Rio de Janeiro city - Commercial Distric.（佚名，1900）被当作纪实照片与街巷题材的样本使用；同地区与跨地域条目都可与它对照，摄影传统在不同年代的变化由此显形。
+why_here_en: 'Rio de Janeiro city - Commercial Distric. (an unknown maker, 1900) joins the Central and South America sequence
+  because it pairs documentary photograph with the streets theme: it can be read against entries from other periods and other
+  regions alike.'
 story_routes:
 - faith
 technique_tags:
@@ -117,14 +114,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 中南美 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Rio de Janeiro city - Commercial Distric. (an unknown maker, 1900) enters the Central and South America sequence
+  as a documentary photograph specimen for comparison across periods.
 collection_tier: core
-purpose_zh: 为中南美图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进中南美序列的纪实照片：Rio de Janeiro city - Commercial Distric.（佚名，1900），与同一脉络的其他条目互相参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Rio de Janeiro city - Commercial Distr](https://photo20c.chenhua.net/photos/1900s/auto-86aad6eb-6e22334b.jpg)

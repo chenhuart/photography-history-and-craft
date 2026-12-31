@@ -71,18 +71,14 @@ note: '一张约 1882 至 1887 年间的多帧拼页相片：一纸两面各载�
   1880 年代西姆拉是英属印度官员的夏季度假地，摄影师为过往军官与文官拍摄单帧肖像，是工作室的主要业务之一；把多张肖像拼在一页纸上出售，既方便携带又压低单价，是那个年代影像商品化的直接证据——一张相纸卖出多份肖像。看这张照片先比较上下两帧的姿态与背景：都是正面端坐的正式肖像，但布景与服装的差异，透露出度假地与驻地的分别；同一页上的两个名字，也提示顾客可能互不相识——拼页是生产方式，不是社交关系。一纸两帧的拼页，把两位顾客的肖像钉在同一张纸上——商品时代影像的第一次批量流通。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Col. F. G. Oldham (recto, top); Mr. Nowell, Shimla (recto, bottom)》，作者或署名为Raja Deen
-  Dayal，年代著录为c. 1882–87。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A multi-frame photograph circa 1882-1887: a sheet containing multiple frames on each side - portraits of
-  Col. F. G. Oldham and Mr. Nowell of Simla, front and bottom. Recorded as Raja Deen Dayal (1844–1905), now in the collection
-  of the Cleveland Museum of Art (No. 2023.121.19), open to CC0.
-
-  In the 1880s, Shimla was a summer resort for British Indian officials. Photographers took single-frame portraits of passing
-  military officers and civil servants, which was one of the studio''s main businesses. Putting multiple portraits on one
-  page for sale was both convenient to carry and kept the unit pric'
-why_here_zh: 《Col. F. G. Oldham (recto, top); Mr. Nowell, Shimla》（Raja Deen Dayal，c. 1882–87）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Col. F. G. Oldham (recto, top); Mr. Nowell, Shimla (recto, bottom) (Raja Deen Dayal, c. 1882–87) adds a 纪实照片
-  sample to the 南亚 sequence for comparison across periods, media and visual conventions.
+description_zh: Col. F. G. Oldham (recto, top); Mr. Nowell, Shimla (recto, bottom)（Raja Deen Dayal，c. 1882–87）收在人间主题之下，南亚，纪实照片，街巷题材。它可与同地区及跨年代的街巷题材作品对照，看同一种题材怎样被不同的纪实照片处理。
+description_en: Col. F. G. Oldham (recto, top); Mr. Nowell, Shimla (recto, bottom) (Raja Deen Dayal, c. 1882–87) comes from
+  South Asia and is made in documentary photograph. It belongs to the streets theme under the human world; read with other
+  entries for differences in composition, light and material.
+why_here_zh: Col. F. G. Oldham (recto, top); Mr. Nowell, Shimla (recto, bottom)归入南亚序列，着眼点在纪实照片与街巷两个面向：c. 1882–87的这件作品可与同序列跨时段条目对照，也让南亚摄影的脉络多一个坐标。
+why_here_en: Col. F. G. Oldham (recto, top); Mr. Nowell, Shimla (recto, bottom) was chosen to give the South Asia sequence
+  a documentary photograph work on the streets theme (Raja Deen Dayal, c. 1882–87); it reads well against entries from the
+  same region and from other periods.
 story_routes:
 - mountains-landscape
 technique_tags:
@@ -104,14 +100,17 @@ related:
 - aic-darjeeling-india-1860
 - cma-bullock-cart-delhi-1863
 - cma-shimla-and-the-taj-mahal-1860
-purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated c. 1882–87, for comparison with related works across periods.
+purpose_en: In the South Asia sequence, Col. F. G. Oldham (recto, top); Mr. Nowell, Shimla (recto, bottom) (Raja Deen Dayal,
+  c. 1882–87) serves as a documentary photograph example of streets imagery.
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为c. 1882–87，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进南亚序列的纪实照片：Col. F. G. Oldham (recto, top); Mr. Nowell, Shimla (recto, bottom)（Raja Deen Dayal，c. 1882–87），与同一脉络的其他条目互相参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Col. F. G. Oldham (recto, top); Mr. Nowell, Shimla (recto, bottom)](https://photo19c.chenhua.net/photos/1880s/cle-0bd5785a-9df88338.jpg)

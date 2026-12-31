@@ -74,17 +74,14 @@ note: '一张 1852 年的照片：题名「让-奥古斯特-多米尼克·安格
   看这张照片先找眼神：画家用画笔定义了古典的「静」，镜头却记录了一个老人的「动」——皱纹、微表情、目光的方向，绘画里从不容许的东西，照片全给了。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Jean Auguste Dominique Ingres》，作者或署名为Victor Laisné，年代著录为1852。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo from 1852: titled "Jean Auguste Dominique Ingres", the person in the painting is the neoclassical
-  master Ingres - David''s student and Delacroix''s opponent. At that time, he was more than seventy years old and his reputation
-  was at the peak of his popularity. Attribution to Victor Laisné (1825–1897), French photographer, Cleveland Museum of Art,
-  no. 1999.272, open CC0.
-
-  Taking a picture of Ingres was a cultural event in Paris in the 1850s: the old man who had spent half his life painting
-  "eternal silhouettes" was captured by a mechanical lens for the first time - the mutual borrowing of'
-why_here_zh: 《Jean Auguste Dominique Ingres》（Victor Laisné，1852）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Jean Auguste Dominique Ingres (Victor Laisné, 1852) adds a 纪实照片 sample to the 跨地域 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: Jean Auguste Dominique Ingres（Victor Laisné，1852）——跨地域的纪实照片，街巷题材，列在人间主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: Jean Auguste Dominique Ingres (Victor Laisné, 1852) is a documentary photograph work from a transregional
+  context on the streets theme, set with the human world works of the sequence. Begin with the overall layout, then move to
+  local detail and surface.
+why_here_zh: 跨地域序列用Jean Auguste Dominique Ingres（Victor Laisné，1852）来代表纪实照片在街巷题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: Victor Laisné's Jean Auguste Dominique Ingres (1852) appears in the transregional sequence for the texture of
+  its documentary photograph and its handling of the streets theme; placed with works from other periods, lines of continuity
+  and break become clearer.
 story_routes:
 - faith-visualized
 technique_tags:
@@ -106,14 +103,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1852, for comparison with related works across periods.
+purpose_en: Adds Jean Auguste Dominique Ingres (Victor Laisné, 1852) to the transregional sequence as a documentary photograph
+  sample for comparison across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1852，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Jean Auguste Dominique Ingres（Victor Laisné，1852）是跨地域序列新收的纪实照片样本，可与人间主题下的其他作品互看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Jean Auguste Dominique Ingres](https://photo19c.chenhua.net/photos/1850s/cle-d3fcf7df-532e76e7.jpg)

@@ -72,17 +72,14 @@ note: '一张 1886 年的照片「Rowing Home the Schoof-Stuff」：把收割的
   的劳作影像把日常动作拍成构图，劳动在镜头下第一次有了「如画」的尊严——劳动者成了画面的主角。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Rowing Home the Schoof-Stuff》，作者或署名为Peter Henry Emerson，年代著录为1886。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1886 photo of "Rowing Home the Schoof-Stuff" showing harvested hay being brought back by rowing boats.
-  Recorded as Peter Henry Emerson (1856–1936), British-American photographer and advocate of the "naturalistic photography"
-  movement; now in the collection of the Cleveland Museum of Art (No. 1983.206), open to CC0.
-
-  In the mid-1880s, Emerson photographed farmers working in the swamps of Norwich, England - hauling grass, punting, and harvesting
-  - and used photography to practice his "naturalism" proposition: photos should be as faithful to what is seen as the artist''s
-  sketches, and the daily'
-why_here_zh: 《Rowing Home the Schoof-Stuff》（Peter Henry Emerson，1886）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Rowing Home the Schoof-Stuff (Peter Henry Emerson, 1886) adds a 纪实照片 sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Rowing Home the Schoof-Stuff（Peter Henry Emerson，1886）为跨地域的纪实照片作品，题材属街巷，与同序列的人间主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: Under the human world comes the documentary photograph work Rowing Home the Schoof-Stuff (Peter Henry Emerson,
+  1886) from a transregional context, on the streets theme. Watch how the eye is led, how light and dark are spread, and how
+  the surface of the material reads.
+why_here_zh: Rowing Home the Schoof-Stuff（Peter Henry Emerson，1886）在跨地域序列中的位置由两点决定：纪实照片的媒材身份，以及街巷题材上的可比性；与跨地区作品并置，可见摄影传统的流变。
+why_here_en: In the transregional sequence, Rowing Home the Schoof-Stuff (Peter Henry Emerson, 1886) is used as a documentary
+  photograph sample of the streets theme; entries from the same region and from elsewhere can be set against it, making shifts
+  in photography tradition visible.
 story_routes:
 - city-architecture
 technique_tags:
@@ -104,14 +101,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1886, for comparison with related works across periods.
+purpose_en: In the transregional sequence, Rowing Home the Schoof-Stuff (Peter Henry Emerson, 1886) serves as a documentary
+  photograph example of streets imagery.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1886，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Peter Henry Emerson的Rowing Home the Schoof-Stuff（1886）为跨地域序列补上一件纪实照片，可与同代及后世的同类作品对看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Rowing Home the Schoof-Stuff](https://photo19c.chenhua.net/photos/1880s/cle-b5cd91a5-9fd8d999.jpg)

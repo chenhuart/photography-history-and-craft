@@ -82,17 +82,13 @@ note: '一张 1945 年的纪实照片：魁北克省蒙特利尔的圣凯瑟琳�
   看这张照片先看夜色与灯火：街上的庆祝如何布置、建筑的照明状态——一场庆典，就是城市情绪的直播——灯火管制结束后的夜晚，灯光本身就是庆典的一部分。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《News. V.E. Day BAnQ P48S1P12271》，作者或署名为Conrad Poirier，年代著录为1945。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo from 1945: Crowds on St. Catherine Street in Montreal, Quebec, celebrate Victory in Europe
-  Day (V-E Day) - celebrations begin immediately after news of Germany''s surrender arrives, marking the end of the war in
-  Europe. The record is signed by Conrad Poirier. The image belongs to the collection of the National Library and Archives
-  of Canada (BAnQ) and is open to the public domain through Wikimedia Commons.
-
-  When Germany signed the instrument of surrender on May 8, 1945, the Allied forces and the streets of Canadian cities immediately
-  burst into celebration crowds; Montreal''s'
-why_here_zh: 《News. V.E. Day BAnQ P48S1P12271》（Conrad Poirier，1945）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: News. V.E. Day BAnQ P48S1P12271 (Conrad Poirier, 1945) adds a 纪实照片 sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: News. V.E. Day BAnQ P48S1P12271（Conrad Poirier，1945）是一件跨地域纪实照片作品，题材为战火。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: News. V.E. Day BAnQ P48S1P12271 (Conrad Poirier, 1945) is a documentary photograph work from a transregional
+  context on the war theme, set with the human affairs works of the sequence. Begin with the overall layout, then move to
+  local detail and surface.
+why_here_zh: News. V.E. Day BAnQ P48S1P12271（Conrad Poirier，1945）之所以在跨地域序列里，是因为它把战火题材做成了纪实照片的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: The transregional sequence keeps News. V.E. Day BAnQ P48S1P12271 (Conrad Poirier, 1945) for its documentary photograph
+  handling of the war theme; set beside neighbouring periods in the same sequence, both change and continuity come into view.
 story_routes:
 - children-mothers-family
 technique_tags:
@@ -114,14 +110,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1945, for comparison with related works across periods.
+purpose_en: News. V.E. Day BAnQ P48S1P12271 (Conrad Poirier, 1945) takes a documentary photograph spot in the transregional
+  sequence, linking works of the same region across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1945，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以News. V.E. Day BAnQ P48S1P12271（Conrad Poirier，1945）补入跨地域序列，用来观察纪实照片在同一地区不同年代的变化。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![News. V.E. Day BAnQ P48S1P12271](https://photo20c.chenhua.net/photos/1940s/auto-8440bef5-cfde394a.jpg)

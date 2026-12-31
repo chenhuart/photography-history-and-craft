@@ -68,16 +68,14 @@ note: '一张 2014 年 9 月 4 日由 Oliver Propst 拍摄的旧金山过街照�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 91a1f0240ba3c6492b9e90775d2f4f1b31ff5c15aa2e0d5ee2e8a9834158cb5d
-description_zh: 本页是一件收录于北美图像序列的彩色照片文献《旧金山过街》，作者或署名为Oliver Propst，年代著录为4 September 2014, 18:15:22。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo of a street in San Francisco taken by Oliver Propst on September 4, 2014: Recorded via Wikimedia
-  Commons, licensed under CC BY-SA 3.0. The picture shows the moment of crossing the street in San Francisco: umbrellas, shadows
-  and pedestrians brushing against each other - the relationship happens in half a second of misalignment; the ramp and the
-  foggy light and shadow in San Francisco make the crossing scene dramatic: the umbrella is a rainproof prop, the shadow is
-  the handwriting of light, the rubbing is an accidental relationship on the street, the fog grinds the distant buildings
-  into'
-why_here_zh: 《旧金山过街》（Oliver Propst，4 September 2014, 18:15:22）为北美序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Crossing In Central San Francisco (84006163).jpeg (Oliver Propst, 4 September 2014, 18:15:22) adds a 彩色照片 sample
-  to the 北美 sequence for comparison across periods, media and visual conventions.
+description_zh: Oliver Propst的Crossing In Central San Francisco (84006163).jpeg（4 September 2014, 18:15:22）以彩色照片呈现街巷题材，属于北美的技艺一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: Crossing In Central San Francisco (84006163).jpeg, made by Oliver Propst in 4 September 2014, 18:15:22, is
+  from North America, in colour photograph, on the streets theme. It sits within craft and the North America sequence, to
+  be read beside works of the same region and of other periods; details follow the source page.
+why_here_zh: 给北美序列添上Crossing In Central San Francisco (84006163).jpeg（Oliver Propst，4 September 2014, 18:15:22），理由与彩色照片和街巷有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: In the North America sequence, Crossing In Central San Francisco (84006163).jpeg (Oliver Propst, 4 September
+  2014, 18:15:22) serves as an example of colour photograph and streets imagery; set against works from the same region and
+  elsewhere, it shows how photography conventions carried on and changed over time.
 story_routes:
 - body-fashion-gaze
 technique_tags:
@@ -99,8 +97,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 北美 sequence, dated 4 September 2014, 18:15:22, for comparison with related works across
-  periods.
+purpose_en: Crossing In Central San Francisco (84006163).jpeg (Oliver Propst, 4 September 2014, 18:15:22) takes a colour photograph
+  spot in the North America sequence, linking works of the same region across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -111,10 +109,12 @@ image_bytes: 317343
 image_original_sha256: 96dc4eab2a13f8e4c926abee645dfb4bce90598d9ff5338051aadc7c07b8d5f4
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件彩色照片样本，年代著录为4 September 2014, 18:15:22，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 北美序列又多了一件彩色照片：Crossing In Central San Francisco (84006163).jpeg（Oliver Propst，4 September 2014, 18:15:22），可与街巷题材的其他作品对照。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

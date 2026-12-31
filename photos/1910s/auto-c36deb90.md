@@ -84,17 +84,14 @@ note: '一张约 1912 年的纪实照片：新西兰『新发现号』（Terra N
   来源为美国国会图书馆 Prints & Photographs 部门，公有领域。看这张照片先注意五人在雪原上的站位与装备：拖橇、雪橇犬与毛皮服装构成极地探险的标准形象——照片拍下的不是风景，而是人类向极点最后的一次集体抵达；五个人站成一排的姿态，是这次探险最著名的画面之一。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于极地图像序列的纪实照片文献《Terra Nova expedition at the South Pole》，作者或署名为Henry Bowers，年代著录为1912。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo circa 1912: New Zealand''s Terra Nova expedition at the South Pole - Robert F. Scott,
-  Lawrence Oates, Henry R. Bowers, Edward A. Wilson and Edgar Evans. Record signed Henry Bowers (1883–1912), Library of Congress
-  (cph.3a18826), public domain.
-
-  The Scott expedition arrived at the South Pole in January 1912 and found that Amundsen had arrived a month earlier; on the
-  return trip, all members died due to depletion of supplies and extreme weather. These images taken by team member Bowers
-  and collected by the Library of Congress record the last days of the five-person team at the P'
-why_here_zh: 《Terra Nova expedition at the South Pole》（Henry Bowers，1912）为极地序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Terra Nova expedition at the South Pole (Henry Bowers, 1912) adds a 纪实照片 sample to the 极地 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Terra Nova expedition at the South Pole（Henry Bowers，1912）以纪实照片完成，属于极地的街巷题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: Terra Nova expedition at the South Pole (Henry Bowers, 1912) is a documentary photograph work from the polar
+  regions, belonging to the streets theme under the human world. Look first at how the subject is arranged and how the surface
+  of the documentary photograph is handled; title, maker and date follow the source record.
+why_here_zh: Terra Nova expedition at the South Pole（Henry Bowers，1912）进入极地序列，补的是纪实照片与街巷题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: 'Two things secure Terra Nova expedition at the South Pole (Henry Bowers, 1912) its place in the polar sequence:
+  its documentary photograph medium and its comparability on the streets theme; set with works from elsewhere, photography
+  traditions can be seen in flux.'
 story_routes:
 - gold-screen-decoration
 technique_tags:
@@ -116,14 +113,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 极地 sequence, dated 1912, for comparison with related works across periods.
+purpose_en: Adds a documentary photograph work to the polar sequence — Terra Nova expedition at the South Pole (Henry Bowers,
+  1912) — for comparison with related entries.
 collection_tier: core
-purpose_zh: 为极地图像序列补充一件纪实照片样本，年代著录为1912，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进极地序列的纪实照片：Terra Nova expedition at the South Pole（Henry Bowers，1912），与同一脉络的其他条目互相参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Terra Nova expedition at the South Pol](https://photo20c.chenhua.net/photos/1910s/auto-c36deb90-0da605bf.jpg)

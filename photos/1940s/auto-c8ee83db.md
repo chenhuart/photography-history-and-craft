@@ -88,18 +88,15 @@ note: '一张约 1948 年 7 月的纽约彩色纪实照片：雨夜中的西 52 
   看这张照片先看雨与光：霓虹在湿路面上的倒影、街面的色温——一张雨夜街景，就是 1948 年纽约夜晚的颜色——雨、霓虹与街面，一张照片装下整条 52 街的夜——彩色底片让夜晚有了温度——霓虹的彩色在雨里晕开。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Neon lights reflect off rain-soaked street, (52nd Street, New York, N.Y., ca. Ju》，作者或署名为Library
-  of Congress，年代著录为1948。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A color documentary photo of New York City, circa July 1948: West 52nd Street on a rainy night, with neon
-  lights reflecting off the wet street surface. The record is attributed to the Library of Congress and belongs to the Photography
-  Collection of Sir William P. Gottlieb. The negative is color, 3¼ × 4¼ inches, and is open to the public domain through Wikimedia
-  Commons.
-
-  In 1948, 52nd Street in New York was the center of jazz and nightlife, and neon signs were the nighttime signs of this street.
-  Gottlieb is famous for his portraits of jazz musicians, but this batch of negatives also contains ci'
-why_here_zh: 《Neon lights reflect off rain-soaked street, (52nd 》（Library of Congress，1948）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Neon lights reflect off rain-soaked street, (52nd Street, New York, N. (Library of Congress, 1948) adds a 纪实照片
-  sample to the 北美 sequence for comparison across periods, media and visual conventions.
+description_zh: 作为北美的一件纪实照片，Neon lights reflect off rain-soaked street, (52nd Street, New York, N.Y., ca. July 1948) (LOC)
+  (4977075418) (cropped)（Library of Congress，1948）把街巷题材放在人间主题里呈现。看画面时可先找到视线落点，再看纪实照片的材质怎样改变观看的节奏。
+description_en: Under the human world comes the documentary photograph work Neon lights reflect off rain-soaked street, (52nd
+  Street, New York, N.Y., ca. July 1948) (LOC) (4977075418) (cropped) (Library of Congress, 1948) from North America, on the
+  streets theme. Watch how the eye is led, how light and dark are spread, and how the surface of the material reads.
+why_here_zh: Neon lights reflect off rain-soaked street, (52nd Street, New York, N.Y., ca. July 1948) (LOC) (4977075418) (cropped)归入北美序列，着眼点在纪实照片与街巷两个面向：1948的这件作品可与同序列跨时段条目对照，也让北美摄影的脉络多一个坐标。
+why_here_en: 'Neon lights reflect off rain-soaked street, (52nd Street, New York, N.Y., ca. July 1948) (LOC) (4977075418)
+  (cropped) (Library of Congress, 1948) joins the North America sequence because it pairs documentary photograph with the
+  streets theme: it can be read against entries from other periods and other regions alike.'
 story_routes:
 - war-disaster-witness
 technique_tags:
@@ -121,14 +118,19 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1948, for comparison with related works across periods.
+purpose_en: Adds Neon lights reflect off rain-soaked street, (52nd Street, New York, N.Y., ca. July 1948) (LOC) (4977075418)
+  (cropped) (Library of Congress, 1948) to the North America sequence as a documentary photograph sample for comparison across
+  periods.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1948，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 北美序列的一件纪实照片样本：Neon lights reflect off rain-soaked street, (52nd Street, New York, N.Y., ca. July 1948) (LOC) (4977075418)
+  (cropped)，1948，可与同地区及跨时段的街巷题材作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Neon lights reflect off rain-soaked st](https://photo20c.chenhua.net/photos/1940s/auto-c8ee83db-5eb1c074.jpg)

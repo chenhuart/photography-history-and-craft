@@ -77,17 +77,14 @@ note: '一帧摄于 1860 至 70 年代的自然题材照片：枫丹白露森林
   看这张照片先找树干的垂直线与背景的层次：摄影怎样把一棵树拍成「研究」——边缘光、树皮的颗粒、天空的留白；再想巴比松的画家们当时就在旁边写生，两种媒介正在互相学习。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Study of a Birch Tree, Barbizon》，作者或署名为Constant Alexandre Famin，年代著录为1860s-1870s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A natural photograph taken in the 1860s and 1870s: Study of a Birch Tree, Barbizon on the edge of the Fontainebleau
-  forest. The record is signed Constant Alexandre Famin (1827–1888, French). Currently in the collection of the Cleveland
-  Museum of Art, accession number 1994.93, available under CC0.
-
-  The source site does not include a separate description of the scene; from the title, we can tell that the scene is dominated
-  by a white birch: the texture of the bark, the posture of the branches, and the surrounding woodland constitute a "study
-  of trees." Barbizon is a gathering place for painters -'
-why_here_zh: 《Study of a Birch Tree, Barbizon》（Constant Alexandre Famin，1860s-1870s）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Study of a Birch Tree, Barbizon (Constant Alexandre Famin, 1860s-1870s) adds a 纪实照片 sample to the 跨地域 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Study of a Birch Tree, Barbizon（Constant Alexandre Famin，1860s-1870s）收在人间主题之下，跨地域，纪实照片，街巷题材。它可与同地区及跨年代的街巷题材作品对照，看同一种题材怎样被不同的纪实照片处理。
+description_en: Study of a Birch Tree, Barbizon (Constant Alexandre Famin, 1860s-1870s) is a documentary photograph work from
+  a transregional context, belonging to the streets theme under the human world. Look first at how the subject is arranged
+  and how the surface of the documentary photograph is handled; title, maker and date follow the source record.
+why_here_zh: 选入Study of a Birch Tree, Barbizon，是为了给跨地域序列的街巷题材补一件纪实照片（Constant Alexandre Famin，1860s-1870s）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: Study of a Birch Tree, Barbizon was chosen to give the transregional sequence a documentary photograph work on
+  the streets theme (Constant Alexandre Famin, 1860s-1870s); it reads well against entries from the same region and from other
+  periods.
 story_routes:
 - cave-tomb-temple
 technique_tags:
@@ -109,14 +106,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1860s-1870s, for comparison with related works across periods.
+purpose_en: Study of a Birch Tree, Barbizon (Constant Alexandre Famin, 1860s-1870s) fills a documentary photograph place in
+  the transregional sequence, allowing comparison of composition and materials.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1860s-1870s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Study of a Birch Tree, Barbizon（Constant Alexandre Famin，1860s-1870s）放进跨地域摄影的街巷线索，与同序列的纪实照片作品互相参看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Study of a Birch Tree, Barbizon](https://photo19c.chenhua.net/photos/1860s/cle-64ea69b2-8afe831e.jpg)

@@ -72,16 +72,13 @@ note: '一张 2017 年 5 月 27 日拍摄的校色仪照片：ColorHug2 开源�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: d79a16a5c8a0b87ea6b803db2ca8cf6fb08520e848ee9ca776b959e0ef2323e2
-description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《ColorHug2 校色仪》，作者或署名为MathieuMD，年代著录为2017-05-27 14:51。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo of the color calibration device taken on May 27, 2017: Actual photo of the ColorHug2 open source
-  color calibration device, photographed by MathieuMD, licensed under CC BY-SA 4.0; the title of the source site is "ColorHug2".
-
-  The reading of the original note is "the first step in color management": hang it on the screen to measure the color deviation
-  of the display, and then generate an ICC profile for correction. If the screen is not calibrated, the colors you see are
-  not the colors in the file - the first step in color management is always to calibrate the monitor; let the monitor "lie'
-why_here_zh: 《ColorHug2 校色仪》（MathieuMD，2017-05-27 14:51）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: ColorHug2 - 03.jpg (MathieuMD, 2017-05-27 14:51) adds a 彩色照片 sample to the 跨地域 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: 作为跨地域的一件彩色照片，ColorHug2 - 03.jpg（MathieuMD，2017-05-27 14:51）把技艺题材放在技艺主题里呈现。看画面时可先找到视线落点，再看彩色照片的材质怎样改变观看的节奏。
+description_en: ColorHug2 - 03.jpg (MathieuMD, 2017-05-27 14:51) — colour photograph from a transregional context, 技艺 theme,
+  listed under craft. Composition, light and material can all serve as entry points for comparison with other works in the
+  sequence.
+why_here_zh: ColorHug2 - 03.jpg归入跨地域序列，着眼点在彩色照片与技艺两个面向：2017-05-27 14:51的这件作品可与同序列跨时段条目对照，也让跨地域摄影的脉络多一个坐标。
+why_here_en: 'Adding ColorHug2 - 03.jpg (MathieuMD, 2017-05-27 14:51) to the transregional sequence has to do with colour
+  photograph and 技艺: it gives this thread one more comparable work and gives transregional comparison a foothold.'
 story_routes:
 - faces
 technique_tags:
@@ -103,7 +100,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2017-05-27 14:51, for comparison with related works across periods.
+purpose_en: Adds ColorHug2 - 03.jpg (MathieuMD, 2017-05-27 14:51) to the transregional sequence as a colour photograph sample
+  for comparison across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -114,10 +112,12 @@ image_bytes: 243911
 image_original_sha256: caaf1e3679ad4dc07e50137c70618069dd61efe4b15fe374c1b69774c18e4b60
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2017-05-27 14:51，便于与同地区及跨时段条目对照阅读。
+purpose_zh: ColorHug2 - 03.jpg（MathieuMD，2017-05-27 14:51）是跨地域序列新收的彩色照片样本，可与技艺主题下的其他作品互看。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

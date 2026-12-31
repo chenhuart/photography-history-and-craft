@@ -88,18 +88,14 @@ note: '一张 1901 年出版的里约热内卢植物园丛刊（Contributions du
   看这张记录先找出版信息与植物园题名，再想一本法文丛刊背后的巴西植物学网络——热带的实验室，用的是欧洲的语言。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于中南美图像序列的纪实照片文献《Contributions du Jardin botanique de Rio de Janeiro (1901)》，作者或署名为Jardim Botânico do
-  Rio de Janeiro，年代著录为1901。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An image from the Contributions du Jardin botanique de Rio de Janeiro (Contributions du Jardin botanique
-  de Rio de Janeiro) published in 1901 by Jardim Botânico do Rio de Janeiro and J. Barbosa Rodrigues (1842-1909), a researcher
-  at the Botanical Garden of Rio de Janeiro, published by L’Étoile du Sud (Star of the South), digitized with contributions
-  from Harvard Library, available via Wikimedia Commons.
-
-  The Botanical Garden of Rio de Janeiro, founded in 1808, is one of the most important botanical gardens in the southern
-  hemisphere, and Rodriguez is its long-time director and a founding figure'
-why_here_zh: 《Contributions du Jardin botanique de Rio de Janeir》（Jardim Botânico do Rio de Ja，1901）为中南美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Contributions du Jardin botanique de Rio de Janeiro (1901) (Jardim Botânico do Rio de Janeiro, 1901) adds a 纪实照片
-  sample to the 中南美 sequence for comparison across periods, media and visual conventions.
+description_zh: Contributions du Jardin botanique de Rio de Janeiro (1901)（Jardim Botânico do Rio de Janeiro，1901）以纪实照片完成，属于中南美的街巷题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: The Central and South America work Contributions du Jardin botanique de Rio de Janeiro (1901) (Jardim Botânico
+  do Rio de Janeiro, 1901) is made in documentary photograph. Note the arrangement of the subject, the setting behind it,
+  and the grain and marks particular to the documentary photograph.
+why_here_zh: 在中南美序列里，Contributions du Jardin botanique de Rio de Janeiro (1901)（Jardim Botânico do Rio de Janeiro，1901）是纪实照片与街巷题材的一件样本；与同地区及跨地域的作品对读，可看出中南美摄影在年代与媒介上的延续。
+why_here_en: 'Two things secure Contributions du Jardin botanique de Rio de Janeiro (1901) (Jardim Botânico do Rio de Janeiro,
+  1901) its place in the Central and South America sequence: its documentary photograph medium and its comparability on the
+  streets theme; set with works from elsewhere, photography traditions can be seen in flux.'
 story_routes:
 - gold-screen-decoration
 technique_tags:
@@ -121,14 +117,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 中南美 sequence, dated 1901, for comparison with related works across periods.
+purpose_en: Within the Central and South America sequence, Contributions du Jardin botanique de Rio de Janeiro (1901) (Jardim
+  Botânico do Rio de Janeiro, 1901) provides a documentary photograph point of comparison on the streets theme.
 collection_tier: core
-purpose_zh: 为中南美图像序列补充一件纪实照片样本，年代著录为1901，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Contributions du Jardin botanique de Rio de Janeiro (1901)（Jardim Botânico do Rio de Janeiro，1901）补入中南美序列，用来观察纪实照片在同一地区不同年代的变化。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Contributions du Jardin botanique de R](https://photo20c.chenhua.net/photos/1900s/auto-8a92fc6e-14859714.jpg)

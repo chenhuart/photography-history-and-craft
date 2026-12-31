@@ -82,17 +82,12 @@ note: '一帧 1972 年 12 月的航天影像：「蓝色弹珠」的另一个存
   补充：画面中多语种标签位于图侧，蓝色球体居中，云系与陆块清晰；帧出自 NASA 档案影像，摄于 1972 年 12 月 7 日，为多语种存档版本。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《The Earth seen from Apollo 17》，作者或署名为NASA，年代著录为1972。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A frame of aerospace images from December 1972: Another archived version of "The Blue Marble". The source
-  site description also gives multilingual labels (including Arabic "الگُلَّة الزرقاء" and English The Blue Marble): December
-  7, 1972 The Apollo 17 crew was on its way to the moon, about 29,400 meters away from the earth. Kilometers of Earth, covering
-  Africa, Antarctica and the Arabian Peninsula, public domain. According to the archives, the photographer was either Shemet
-  or Evans.
-
-  The appearance of multilingual labels is information in itself: this photo of the Earth has long transcended th'
-why_here_zh: 《The Earth seen from Apollo 17》（NASA，1972）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The Earth seen from Apollo 17 (NASA, 1972) adds a 航天影像 sample to the 太空 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: The Earth seen from Apollo 17（NASA，1972）是太空的一件航天影像作品，题材属远方，归在天地主题之下。看的时候可留意它怎样安排画面主体、如何处理航天影像的表面与层次；题名、作者与年代均依来源页著录。
+description_en: The space work The Earth seen from Apollo 17 (NASA, 1972) is made in spaceflight image. Note the arrangement
+  of the subject, the setting behind it, and the grain and marks particular to the spaceflight image.
+why_here_zh: 把The Earth seen from Apollo 17（NASA，1972）放进太空序列，既补航天影像样本，也给远方题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: The Earth seen from Apollo 17 (NASA, 1972) is in the space sequence because it turns the distance theme into
+  a spaceflight image image; read with other entries, differences of period and medium come to the fore.
 story_routes:
 - cave-tomb-temple
 technique_tags:
@@ -114,14 +109,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1972, for comparison with related works across periods.
+purpose_en: The Earth seen from Apollo 17 (NASA, 1972) fills a spaceflight image place in the space sequence, allowing comparison
+  of composition and materials.
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1972，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把The Earth seen from Apollo 17（NASA，1972）放进太空摄影的远方线索，与同序列的航天影像作品互相参看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![The Earth seen from Apollo 17](https://photo20c.chenhua.net/photos/1970s/auto-ff97f9c4-16eaa544.jpg)

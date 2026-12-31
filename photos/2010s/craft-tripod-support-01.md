@@ -69,17 +69,14 @@ note: '一张 2018 年 4 月 25 日（依 EXIF 数据著录）拍摄的器材照
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 6620ff7e6bbe55776cd4555563f278d585b6f3876785960aeb189c58056bee73
-description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《相机与三脚架》，作者或署名为Bert_Niehaus，年代著录为25 April 2018 (according to Exif data)。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An equipment photo taken on April 25, 2018 (recorded according to EXIF ​​data): the camera is mounted on
-  a tripod, photographed by Bert_Niehaus, licensed under CC BY-SA 3.0; the title of the source site is "Tripod and Camera".
-
-  The original note reads "the foundation of the support system": the camera is mounted on a tripod - the foundation for long
-  exposure and time-lapse. The platform''s damping and central axis locking determine the accuracy of the composition. A tripod
-  is the foundation for long exposures and time-lapses: the damping of the head determines the accuracy of fine-tuning, and
-  th'
-why_here_zh: 《相机与三脚架》（Bert_Niehaus，25 April 2018 (according to Exif data)）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Tripod with Camera.jpg (Bert_Niehaus, 25 April 2018 (according to Exif data)) adds a 彩色照片 sample to the 跨地域 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Tripod with Camera.jpg（Bert_Niehaus，25 April 2018 (according to Exif data)）是跨地域的一件彩色照片作品，题材属技艺，归在技艺主题之下。看的时候可留意它怎样安排画面主体、如何处理彩色照片的表面与层次；题名、作者与年代均依来源页著录。
+description_en: Tripod with Camera.jpg (Bert_Niehaus, 25 April 2018 (according to Exif data)) is a work from a transregional
+  context in colour photograph on the 技艺 theme. Composition, light and the handling of the material all reward a close look;
+  catalogue details follow the source page.
+why_here_zh: Tripod with Camera.jpg（Bert_Niehaus，25 April 2018 (according to Exif data)）之所以在跨地域序列里，是因为它把技艺题材做成了彩色照片的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: Tripod with Camera.jpg was chosen to give the transregional sequence a colour photograph work on the 技艺 theme
+  (Bert_Niehaus, 25 April 2018 (according to Exif data)); it reads well against entries from the same region and from other
+  periods.
 story_routes:
 - who-paints-anonymous-women
 technique_tags:
@@ -101,8 +98,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 25 April 2018 (according to Exif data), for comparison with related
-  works across periods.
+purpose_en: Adds Tripod with Camera.jpg (Bert_Niehaus, 25 April 2018 (according to Exif data)) to the transregional sequence
+  as a colour photograph sample for comparison across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -113,10 +110,12 @@ image_bytes: 453756
 image_original_sha256: 6d7259d245168cf110ae7d84a8446a1a314caffb560dc0984ea6619e5a8368f8
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为25 April 2018 (according to Exif data)，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 跨地域序列又多了一件彩色照片：Tripod with Camera.jpg（Bert_Niehaus，25 April 2018 (according to Exif data)），可与技艺题材的其他作品对照。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

@@ -46,19 +46,12 @@ event_group_topic: 英法海底隧道
 event_group_size: 6
 event_audit_review_status: ai_heuristic
 image_sha256: 2ba93f6dd441171bda57713ae6749a8e8016aec9ad3f60082f2bcf20c2e2d1a3
-description_zh: 本页是一件收录于世界图像序列的摄影文献《英法海底隧道 · 影像 6》，作者或署名为Jim，年代著录为1994-05-06。它来自Commons，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Historical images related to the Channel Tunnel. Source: Wikimedia Commons. Second theme: Another historical
-  clue from the same day.
-
-  This is a related historical image on the theme of "Championship Tunnel" on May 6, 1994. The image itself is not directly
-  related to the theme: from the file name, it can be inferred that it photographed a train in Bedford, England - record signed
-  Jim, sourced from Wikimedia Commons, licensed CC BY 2.0.
-
-  The theme is about the Channel Tunnel; judging from the file name, the place name recorded in this frame is Bedford - a
-  town in central England, far away from the'
-why_here_zh: 《英法海底隧道 · 影像 6》（Jim，1994-05-06）为世界序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 英法海底隧道 · 影像 6 (Jim, 1994-05-06) adds a 摄影 sample to the 世界 sequence for comparison across periods, media and
-  visual conventions.
+description_zh: 英法海底隧道 · 影像 6（Jim，1994-05-06）以摄影完成，属于世界的事件题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: 英法海底隧道 · 影像 6 (Jim, 1994-05-06) is a work from around the world in photography on the events theme. Composition,
+  light and the handling of the material all reward a close look; catalogue details follow the source page.
+why_here_zh: 在世界的事件题材条目之间，英法海底隧道 · 影像 6（Jim，1994-05-06）以摄影的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。把它放回这一脉络，能看出材料与观看方式上的差别。
+why_here_en: In the worldwide sequence, 英法海底隧道 · 影像 6 (Jim, 1994-05-06) serves as an example of photography and events imagery;
+  set against works from the same region and elsewhere, it shows how photography conventions carried on and changed over time.
 story_routes:
 - africa-latinamerica-oceania
 technique_tags:
@@ -80,7 +73,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 摄影 sample to the 世界 sequence, dated 1994-05-06, for comparison with related works across periods.
+purpose_en: Adds a photography work to the worldwide sequence — 英法海底隧道 · 影像 6 (Jim, 1994-05-06) — for comparison with related
+  entries.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 20century
@@ -91,10 +85,12 @@ image_bytes: 278461
 image_original_sha256: 0f276e552d77c976ac708fa1e3e7f3a1fb21af9c0667a76bf5448104fc8ff593
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为世界图像序列补充一件摄影样本，年代著录为1994-05-06，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 作为世界的摄影例证，英法海底隧道 · 影像 6（1994-05-06）可与本序列历史主题下的作品并读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 与「英法海底隧道」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。

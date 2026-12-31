@@ -74,18 +74,16 @@ note: '一张约 1882 至 1887 年间的多帧拼页相片：正面顶部为雷�
   19 世纪的工作室里普遍适用；而不同社群的影像同页并存，也让这册页成为土邦社会构成的直观标本。一页纸上是小镇的社会结构——不同社群同框的瞬间，被工作室随手记下。一页纸上拼出小镇的社会结构——拼页的深意尽在其中。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Ramkishore Singh, Rewa (recto, top); Mowhri Rahman Alli Khan family, Rewa (recto》，作者或署名为Raja
-  Deen Dayal，年代著录为c. 1882–87。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A multi-frame photograph circa 1882-1887: Ramkishore Singh of Rewa (top front) and Mowhri Rahman Alli Khan
-  family (bottom). Record signed as Raja Deen Dayal (1844–1905), now in the collection of the Cleveland Museum of Art (No.
-  2023.121.2), open to CC0.
-
-  On the front of the same page are images of two different clients of Rewa - personal portraits and family photos are juxtaposed,
-  visually showing the studio''s clientele in the rural towns: there are both single frame orders and entire family files.
-  When looking at this photo, first compare the pomp and circumstance of the two frames: the backgr'
-why_here_zh: 《Ramkishore Singh, Rewa (recto, top); Mowhri Rahman》（Raja Deen Dayal，c. 1882–87）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Ramkishore Singh, Rewa (recto, top); Mowhri Rahman Alli Khan family, R (Raja Deen Dayal, c. 1882–87) adds a 纪实照片
-  sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: 跨地域的人间主题下收有面孔题材的纪实照片作品Ramkishore Singh, Rewa (recto, top); Mowhri Rahman Alli Khan family, Rewa (recto, bottom)（Raja
+  Deen Dayal，c. 1882–87）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: 'Ramkishore Singh, Rewa (recto, top); Mowhri Rahman Alli Khan family, Rewa (recto, bottom) (Raja Deen Dayal,
+  c. 1882–87) sits under the human world: transregional, documentary photograph, faces theme. It can be set against works
+  on the faces theme from other periods to see how a different documentary photograph treats the same subject.'
+why_here_zh: 跨地域序列用Ramkishore Singh, Rewa (recto, top); Mowhri Rahman Alli Khan family, Rewa (recto, bottom)（Raja Deen Dayal，c.
+  1882–87）来代表纪实照片在面孔题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: 'Two things secure Ramkishore Singh, Rewa (recto, top); Mowhri Rahman Alli Khan family, Rewa (recto, bottom)
+  (Raja Deen Dayal, c. 1882–87) its place in the transregional sequence: its documentary photograph medium and its comparability
+  on the faces theme; set with works from elsewhere, photography traditions can be seen in flux.'
 story_routes:
 - sky-sea-mountain-sublime
 technique_tags:
@@ -107,14 +105,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated c. 1882–87, for comparison with related works across periods.
+purpose_en: Ramkishore Singh, Rewa (recto, top); Mowhri Rahman Alli Khan family, Rewa (recto, bottom) (Raja Deen Dayal, c.
+  1882–87) fills a documentary photograph place in the transregional sequence, allowing comparison of composition and materials.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为c. 1882–87，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 作为跨地域的纪实照片例证，Ramkishore Singh, Rewa (recto, top); Mowhri Rahman Alli Khan family, Rewa (recto, bottom)（c. 1882–87）可与本序列人间主题下的作品并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Ramkishore Singh, Rewa (recto, top); Mowhri Rahman Alli Khan family, R](https://photo19c.chenhua.net/photos/1880s/cle-6c314e4b-6bd64484.jpg)

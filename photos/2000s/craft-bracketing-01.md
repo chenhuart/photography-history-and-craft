@@ -69,15 +69,14 @@ note: '一张 2008 年 11 月 23 日由 David from Colorado Springs 拍摄的红
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 446bae9b63504b8bd40d361dd9eecdaff9095b1d1fdb9ee7a58659f31d478e60
-description_zh: 本页是一件收录于北美图像序列的彩色照片文献《红外 HDR 山景》，作者或署名为David from Colorado Springs, United Stat，年代著录为2008-11-23 11:31。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An infrared HDR mountain view photograph taken by David from Colorado Springs on November 23, 2008: Recorded
-  via Wikimedia Commons, licensed under CC BY 2.0. The picture presents a mountainous scene with dark sky and bright mountain
-  while retaining details - an infrared high dynamic range image synthesized by multi-frame bracketing exposure: dark sky
-  with bright vegetation, which is the signature tone of infrared HDR; a typical result of bracketing exposure plus HDR synthesis
-  - the light ratio is incomplete in a single frame, synthesized with a bracketing exposure sequence, the sky and the gro'
-why_here_zh: 《红外 HDR 山景》（David from Colorado Springs,，2008-11-23 11:31）为北美序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: IR HDR (3053247687).jpg (David from Colorado Springs, United, 2008-11-23 11:31) adds a 彩色照片 sample to the 北美
-  sequence for comparison across periods, media and visual conventions.
+description_zh: IR HDR (3053247687).jpg由David from Colorado Springs, United States作于2008-11-23 11:31，北美，彩色照片，风景题材。它被放进技艺主题与北美序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: 'IR HDR (3053247687).jpg (David from Colorado Springs, United States, 2008-11-23 11:31) sits under craft:
+  North America, colour photograph, landscape theme. It can be set against works on the landscape theme from other periods
+  to see how a different colour photograph treats the same subject.'
+why_here_zh: 选入IR HDR (3053247687).jpg，是为了给北美序列的风景题材补一件彩色照片（David from Colorado Springs, United States，2008-11-23 11:31）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: IR HDR (3053247687).jpg was chosen to give the North America sequence a colour photograph work on the landscape
+  theme (David from Colorado Springs, United States, 2008-11-23 11:31); it reads well against entries from the same region
+  and from other periods.
 story_routes:
 - fresco-mosaic-manuscript
 technique_tags:
@@ -99,7 +98,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 北美 sequence, dated 2008-11-23 11:31, for comparison with related works across periods.
+purpose_en: 'A colour photograph entry for the North America sequence: IR HDR (3053247687).jpg (David from Colorado Springs,
+  United States, 2008-11-23 11:31), set beside works of the same region and period.'
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -110,10 +110,12 @@ image_bytes: 432268
 image_original_sha256: 33659e2820c78d04c1e1619f1c54e6306a95e544ea44786cfa1bc39a7b9c4bb3
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件彩色照片样本，年代著录为2008-11-23 11:31，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 北美序列的一件彩色照片样本：IR HDR (3053247687).jpg，2008-11-23 11:31，可与同地区及跨时段的风景题材作品对照。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

@@ -76,17 +76,16 @@ image_processing: long-edge-1600-q82
 note: 一张 1913 年拍摄的纪实照片：巴拿马运河建设中的船闸工程，从地面朝闸门方向看的视角。来源为美国国会图书馆，编号 LCCN2006684538，经维基共享资源开放，公有领域。1913 年巴拿马运河接近完工，加通船闸是运河工程的核心部分——船闸通过水位升降让船只翻越地峡，是整条运河技术难度的集中体现。这类工程照片多为银盐印相，属于国会图书馆「高需求零星收藏」的一部分，记录了运河建设的关键阶段；当时从勘察、开挖到船闸浇筑历时十余年，数十万工人在热带丛林与山地中施工，照片是这个浩大工程留在纸面上的少数证据。看这张照片先找闸门与混凝土结构的尺度——船闸的巨型尺寸就是这项工程的规模；再看施工机械与人员的位置关系，那是建设现场的日常，也是这项世纪工程被记录的方式。
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于中南美图像序列的纪实照片文献《Panama Canal construction, 1913- construction of lock; ground view toward gates》，作者或署名为Library
-  of Congress，年代著录为1913。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo taken in 1913 of lock construction during the construction of the Panama Canal, viewed
-  from the ground toward the locks. Source: Library of Congress, accession number LCCN2006684538, open via Wikimedia Commons,
-  public domain. The Panama Canal was nearing completion in 1913. The Gatun Locks were the core part of the canal project—the
-  locks allowed ships to cross the isthmus by raising and lowering water levels, embodying the technical difficulty of the
-  entire canal. Most of these project photos are silver salt prints and are part of the "High Demand Fragmentary Collection"
-  o'
-why_here_zh: 《Panama Canal construction, 1913- construction of l》（Library of Congress，1913）为中南美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Panama Canal construction, 1913- construction of lock; ground view tow (Library of Congress, 1913) adds a 纪实照片
-  sample to the 中南美 sequence for comparison across periods, media and visual conventions.
+description_zh: Panama Canal construction, 1913- construction of lock; ground view toward gates由Library of Congress作于1913，中南美，纪实照片，战火题材。它被放进世事主题与中南美序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: Panama Canal construction, 1913- construction of lock; ground view toward gates (Library of Congress, 1913)
+  is a documentary photograph work from Central and South America, belonging to the war theme under human affairs. Look first
+  at how the subject is arranged and how the surface of the documentary photograph is handled; title, maker and date follow
+  the source record.
+why_here_zh: 选入Panama Canal construction, 1913- construction of lock; ground view toward gates，是为了给中南美序列的战火题材补一件纪实照片（Library
+  of Congress，1913）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: Library of Congress's Panama Canal construction, 1913- construction of lock; ground view toward gates (1913)
+  appears in the Central and South America sequence for the texture of its documentary photograph and its handling of the
+  war theme; placed with works from other periods, lines of continuity and break become clearer.
 story_routes:
 - pilgrimage-trade-court
 technique_tags:
@@ -108,14 +107,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 中南美 sequence, dated 1913, for comparison with related works across periods.
+purpose_en: Panama Canal construction, 1913- construction of lock; ground view toward gates (Library of Congress, 1913) fills
+  a documentary photograph place in the Central and South America sequence, allowing comparison of composition and materials.
 collection_tier: core
-purpose_zh: 为中南美图像序列补充一件纪实照片样本，年代著录为1913，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Panama Canal construction, 1913- construction of lock; ground view toward gates为中南美序列的纪实照片注脚：Library of Congress，1913，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Panama Canal construction, 1913- const](https://photo20c.chenhua.net/photos/1910s/auto-11c8b8be-0b659e25.jpg)

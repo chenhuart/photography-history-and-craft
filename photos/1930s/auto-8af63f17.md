@@ -86,16 +86,14 @@ note: '一张 1932 年的纪实照片：旧金山「白衣天使」施粥队列�
   看这张照片先比较裁剪与未裁剪版的差异——画幅如何改变叙事；一张照片的两个版本，是摄影编辑史的微型案例。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《White Angel Breadline, San Francisco, 1932, by Dorothea Lange, 4》，作者或署名为Dorothea Lange，年代著录为1932。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1932 documentary photo of the White Angel Breadline soup kitchen in San Francisco, uncropped version. Photography
-  by Dorothea Lange; Source website description: Lois Jordan, a wealthy widow known as the "Angel in White" who set up a soup
-  kitchen and fed more than one million hungry men in three years; this version is uncropped (Version not cropped). The images
-  are collected and circulated by institutions such as the Museum of Modern Art. Open domain via Wikimedia Commons.
-
-  The main part of the picture is a soup kitchen queue: the team, faces and the environment of the soup kitchen constitute'
-why_here_zh: 《White Angel Breadline, San Francisco, 1932, by Dor》（Dorothea Lange，1932）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: White Angel Breadline, San Francisco, 1932, by Dorothea Lange, 4 (Dorothea Lange, 1932) adds a 纪实照片 sample to
-  the 北美 sequence for comparison across periods, media and visual conventions.
+description_zh: White Angel Breadline, San Francisco, 1932, by Dorothea Lange, 4（Dorothea Lange，1932）出自Dorothea Lange之手，北美，纪实照片。它属于街巷题材，归在人间主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: White Angel Breadline, San Francisco, 1932, by Dorothea Lange, 4 (Dorothea Lange, 1932) — documentary photograph
+  from North America, streets theme, listed under the human world. Composition, light and material can all serve as entry
+  points for comparison with other works in the sequence.
+why_here_zh: 在北美序列里，White Angel Breadline, San Francisco, 1932, by Dorothea Lange, 4（Dorothea Lange，1932）是纪实照片与街巷题材的一件样本；与同地区及跨地域的作品对读，可看出北美摄影在年代与媒介上的延续。
+why_here_en: Dorothea Lange's White Angel Breadline, San Francisco, 1932, by Dorothea Lange, 4 (1932) appears in the North
+  America sequence for the texture of its documentary photograph and its handling of the streets theme; placed with works
+  from other periods, lines of continuity and break become clearer.
 story_routes:
 - renaissance-world
 technique_tags:
@@ -117,14 +115,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1932, for comparison with related works across periods.
+purpose_en: White Angel Breadline, San Francisco, 1932, by Dorothea Lange, 4 (Dorothea Lange, 1932) takes a documentary photograph
+  spot in the North America sequence, linking works of the same region across periods.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1932，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 作为北美的纪实照片例证，White Angel Breadline, San Francisco, 1932, by Dorothea Lange, 4（1932）可与本序列人间主题下的作品并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![White Angel Breadline, San Francisco, 1932, by Dorothea Lange, 4](https://photo20c.chenhua.net/photos/1930s/auto-8af63f17-956a762e.jpg)

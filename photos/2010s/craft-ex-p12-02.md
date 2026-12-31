@@ -71,17 +71,14 @@ note: '一张 2015 年 3 月 8 日拍摄的桌面静物照片：各种物件摆�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: bfcf4f4e7a1a134d5fb43dc7bf81ac3805ec358a64c15687d5bbb6bfcf85a910
-description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《桌面静物》，作者或署名为Ruth Hartnup from Vancouver, Canada，年代著录为2015-03-08 10:34。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A tabletop still life with various objects on the table, taken on March 8, 2015, by Ruth Hartnup from Vancouver,
-  licensed under CC BY 2.0.
-
-  The original note reads this photo as a lighting exercise: a still life of miscellaneous objects on the table - one main
-  item, a few supporting items, and a board, which is the lowest cost configuration for single-light lighting. The minimum
-  lighting arrangement for still life photography is a single lamp on the side, and a reflector to fill in the darkness; the
-  transparency and reflection of the crystal bowl, and the primary and secondary relationship betw'
-why_here_zh: 《桌面静物》（Ruth Hartnup from Vancouver,，2015-03-08 10:34）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Still life - various objects on table.jpg (Ruth Hartnup from Vancouver, Canada, 2015-03-08 10:34) adds a 彩色照片
-  sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: Still life - various objects on table.jpg（Ruth Hartnup from Vancouver, Canada，2015-03-08 10:34）为跨地域的彩色照片作品，题材属技艺，与同序列的技艺主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: Ruth Hartnup from Vancouver, Canada's Still life - various objects on table.jpg (2015-03-08 10:34) renders
+  the 技艺 theme in colour photograph, within the craft line of transregional. Note how the view is framed, what is kept and
+  what is left out, and the marks the material leaves.
+why_here_zh: Still life - various objects on table.jpg（Ruth Hartnup from Vancouver, Canada，2015-03-08 10:34）在跨地域序列中的位置由两点决定：彩色照片的媒材身份，以及技艺题材上的可比性；与跨地区作品并置，可见摄影传统的流变。
+why_here_en: Still life - various objects on table.jpg (Ruth Hartnup from Vancouver, Canada, 2015-03-08 10:34) is in the transregional
+  sequence because it turns the 技艺 theme into a colour photograph image; read with other entries, differences of period and
+  medium come to the fore.
 story_routes:
 - material
 technique_tags:
@@ -103,7 +100,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2015-03-08 10:34, for comparison with related works across periods.
+purpose_en: Within the transregional sequence, Still life - various objects on table.jpg (Ruth Hartnup from Vancouver, Canada,
+  2015-03-08 10:34) provides a colour photograph point of comparison on the 技艺 theme.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -114,10 +112,12 @@ image_bytes: 271042
 image_original_sha256: 7dfdc71b22143a175e5c2d8a0146fa43c8c651ae6034ee8468e514b04b3638f2
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2015-03-08 10:34，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Still life - various objects on table.jpg——跨地域序列中的彩色照片条目（2015-03-08 10:34），供与同地区及跨区域的技艺题材作品对读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

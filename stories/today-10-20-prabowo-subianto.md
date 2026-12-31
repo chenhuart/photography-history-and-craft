@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:APEC_Peru_2024_family_photo.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Darjah_Utama_Bakti_Cemerlang_(Tentera)_ribbon.png
 chapters:
 - title: 缘起
   text: 普拉博沃家中排名第三，大姐比安蒂（Bianti Djiwandono），二姐玛丽亚尼（Maryani Djojohadikusumo），弟弟哈希姆（Hashim S. Djojohadikusumo）。所有兄弟姐妹都是基督教徒，除了身份是前印尼银行行长夫人的妹妹是天主教徒。
@@ -45,9 +47,10 @@ chapters:
     caption: 普拉博沃·苏比延多 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 83
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 普拉博沃·苏比延多·佐约哈迪库苏莫（印尼语：Prabowo Subianto Djojohadikusumo，1951年10月17日—），印度尼西亚政治人物、退役将军，现任（第8任）印度尼西亚总统，曾任印度尼西亚国防部部长、亦曾经是前总统苏哈托的二女婿。他在2014年、2019年两度代表大印尼运动党参选总统，皆败给原雅加达省长、第7任总统佐科·维多多，直至2024年第三次参选才成功当选，并于同年10月20日宣誓就职。他曾因涉嫌违反人权和在黑色五月暴动中绑架与刑求异议人士饱受争议。 普拉博沃的祖父马戈诺·佐约哈迪库苏莫是印尼国家银行的创始人，历任独立准备调查会委员、临时最高评议院主席；父亲苏米特罗·佐约哈迪库苏莫（Sumitro Djojohadikusumo）是经济学家，苏卡诺、苏哈托时期的内阁成员，历任研究部长，贸易部长，财政部长和工业和贸易部长。母亲多拉·玛丽·西格尔（Dora Marie Sigar）来自北苏拉威西省万鸦老，拥有米纳哈萨族和德国血统，是一位虔诚的基督教徒。两人相识在荷兰鹿特丹举行的印尼基督教学生活动中，多拉在荷兰乌得勒支市的外科护理科学学院学习。而后两人于1946年1月7日在德国结婚，并得到了德国教会牧师的祝福。两人有4个孩子，两个女孩和两个男孩。

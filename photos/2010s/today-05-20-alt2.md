@@ -47,19 +47,13 @@ event_group_topic: 2013年穆尔龙卷风
 event_group_size: 12
 event_audit_review_status: ai_heuristic
 image_sha256: 504c60bbc790958391b821eb72b265f3068836e4f36414ee0c365df98c2331ce
-description_zh: 本页是一件收录于世界图像序列的摄影文献《2013年穆尔龙卷风 · 影像 2》，作者或署名为TSgt Bradley Church，年代著录为2013-05-20。它来自Commons，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Historical images related to the 2013 Moore Tornado. Source: Wikimedia Commons. Second theme: Another historical
-  clue from the same day.
-
-  This is a related historical image of the "Moore Tornado" theme of May 20, 2013, but the image itself is two days later
-  than the theme anchor: as inferred from the file name, it is an aerial panorama of the residential area destroyed by the
-  tornado in Moore on May 22, 2013. Attribution of record to Air Force Technical Sergeant TSgt Bradley Church, Source Wikimedia
-  Commons, Public Domain.
-
-  Topic Anchor Story: An EF5 tornado hit Moore on May 20, impacting an are'
-why_here_zh: 《2013年穆尔龙卷风 · 影像 2》（TSgt Bradley Church，2013-05-20）为世界序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 2013年穆尔龙卷风 · 影像 2 (TSgt Bradley Church, 2013-05-20) adds a 摄影 sample to the 世界 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: 2013年穆尔龙卷风 · 影像 2（TSgt Bradley Church，2013-05-20）是世界的一件摄影作品，题材属事件，归在历史主题之下。看的时候可留意它怎样安排画面主体、如何处理摄影的表面与层次；题名、作者与年代均依来源页著录。
+description_en: Under history comes the photography work 2013年穆尔龙卷风 · 影像 2 (TSgt Bradley Church, 2013-05-20) from around the
+  world, on the events theme. Watch how the eye is led, how light and dark are spread, and how the surface of the material
+  reads.
+why_here_zh: TSgt Bradley Church的2013年穆尔龙卷风 · 影像 2（2013-05-20）出现在世界序列，凭的是摄影的质地与事件的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。
+why_here_en: '2013年穆尔龙卷风 · 影像 2 (TSgt Bradley Church, 2013-05-20) joins the worldwide sequence because it pairs photography
+  with the events theme: it can be read against entries from other periods and other regions alike.'
 story_routes:
 - africa-latinamerica-oceania
 technique_tags:
@@ -81,7 +75,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 摄影 sample to the 世界 sequence, dated 2013-05-20, for comparison with related works across periods.
+purpose_en: 2013年穆尔龙卷风 · 影像 2 (TSgt Bradley Church, 2013-05-20) joins the worldwide sequence as a photography point of reference
+  on the events theme.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -92,10 +87,12 @@ image_bytes: 527325
 image_original_sha256: 050e5bc671337755441c712e0838306d0b36e6a7ed2c542d6a9a0ff20edeaf26
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为世界图像序列补充一件摄影样本，年代著录为2013-05-20，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 作为世界的摄影例证，2013年穆尔龙卷风 · 影像 2（2013-05-20）可与本序列历史主题下的作品并读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 与「2013年穆尔龙卷风」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。

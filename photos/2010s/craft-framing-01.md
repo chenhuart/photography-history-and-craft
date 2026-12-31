@@ -72,17 +72,16 @@ note: '一张 2017 年 5 月 28 日拍摄于美国纽约州特洛伊的画框工
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 4aeb456fae7177239aa28c5574e1bb75037c078b32cef812cec99121aa785b08
-description_zh: 本页是一件收录于北美图像序列的彩色照片文献《画框工坊的框样墙》，作者或署名为Henry Bellagnome from Troy, New York, Un，年代著录为2017-05-28 09:57。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo of a picture frame workshop in Troy, New York, USA, taken on May 28, 2017, photographed by Henry
-  Bellagnome, licensed under CC BY-SA 2.0; the title of the source site is "Alacrity Frame''s Frame Sample", and the original
-  note was the Albany frame workshop.
-
-  The original note reads this as the display logic of framing: frame samples of various styles, colors and shapes fill the
-  workbench - selecting frames is like selecting paper, you must first see all the options clearly before making a decision.
-  The picture frame is the last layer of packaging for the work: the cardboard window presses'
-why_here_zh: 《画框工坊的框样墙》（Henry Bellagnome from Troy, ，2017-05-28 09:57）为北美序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Frame styles at Alacrity Frame (34945184885).jpg (Henry Bellagnome from Troy, New Yor, 2017-05-28 09:57) adds
-  a 彩色照片 sample to the 北美 sequence for comparison across periods, media and visual conventions.
+description_zh: Henry Bellagnome from Troy, New York, United States的Frame styles at Alacrity Frame (34945184885).jpg（2017-05-28
+  09:57）以彩色照片呈现技艺题材，属于北美的技艺一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: Frame styles at Alacrity Frame (34945184885).jpg (Henry Bellagnome from Troy, New York, United States, 2017-05-28
+  09:57) is a colour photograph work from North America, belonging to the 技艺 theme under craft. Look first at how the subject
+  is arranged and how the surface of the colour photograph is handled; title, maker and date follow the source record.
+why_here_zh: Frame styles at Alacrity Frame (34945184885).jpg（Henry Bellagnome from Troy, New York, United States，2017-05-28
+  09:57）被收进北美序列，看重的是它的彩色照片质地与技艺题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: Frame styles at Alacrity Frame (34945184885).jpg was chosen to give the North America sequence a colour photograph
+  work on the 技艺 theme (Henry Bellagnome from Troy, New York, United States, 2017-05-28 09:57); it reads well against entries
+  from the same region and from other periods.
 story_routes:
 - faces
 technique_tags:
@@ -104,7 +103,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 北美 sequence, dated 2017-05-28 09:57, for comparison with related works across periods.
+purpose_en: Frame styles at Alacrity Frame (34945184885).jpg (Henry Bellagnome from Troy, New York, United States, 2017-05-28
+  09:57) fills a colour photograph place in the North America sequence, allowing comparison of composition and materials.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -115,10 +115,13 @@ image_bytes: 247641
 image_original_sha256: 68c5e6bd11f91cc9fc1d1569fd88ab4649e86f55f378cdd35e98ec19203022a0
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件彩色照片样本，年代著录为2017-05-28 09:57，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Frame styles at Alacrity Frame (34945184885).jpg（Henry Bellagnome from Troy, New York, United States，2017-05-28
+  09:57）是北美序列新收的彩色照片样本，可与技艺主题下的其他作品互看。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

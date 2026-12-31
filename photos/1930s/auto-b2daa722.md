@@ -82,19 +82,14 @@ note: '一张 1930 年 4 月 29 日的新闻照片：Camille du Gast（-du Gast 
   -du Gast 夫人是世纪 early 著名的女驾驶员与航空先驱，也是时尚人物；Rol 通讯社的这张照片记录了她的公众形象，裁剪版与原版另存 Gallica，版本信息是档案的一部分。看这张照片先找人物的姿态与服饰——先驱女性的公众形象；一张照片里的名人，是媒体时代的形象样本。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Camille du Gast (Rol, 1930-04-30) cropped》，作者或署名为Agence Rol，年代著录为1930。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A press photo from April 29, 1930: Camille du Gast (Mrs. -du Gast). The image was taken by the French Rol
-  news agency (Agence Rol) and circulated through Gallica (digital library of the National Library of France). The frame has
-  been cropped. Unattributed record, released via Wikimedia Commons, public domain.
-
-  The main body of the picture is portraits: the image of Madame du Gast forms the scene; she was a famous female pilot and
-  aviation pioneer in the early part of the century, as well as a fashion figure; this photo from the Rol news agency records
-  her public image.
-
-  1930 - Madame du Gast is'
-why_here_zh: 《Camille du Gast (Rol, 1930-04-30) cropped》（Agence Rol，1930）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Camille du Gast (Rol, 1930-04-30) cropped (Agence Rol, 1930) adds a 纪实照片 sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Camille du Gast (Rol, 1930-04-30) cropped（Agence Rol，1930）——跨地域的纪实照片，劳作题材，列在人间主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: Camille du Gast (Rol, 1930-04-30) cropped (Agence Rol, 1930) is a documentary photograph work from a transregional
+  context, belonging to the labour theme under the human world. Look first at how the subject is arranged and how the surface
+  of the documentary photograph is handled; title, maker and date follow the source record.
+why_here_zh: 在跨地域的劳作题材条目之间，Camille du Gast (Rol, 1930-04-30) cropped（Agence Rol，1930）以纪实照片的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: 'Two things secure Camille du Gast (Rol, 1930-04-30) cropped (Agence Rol, 1930) its place in the transregional
+  sequence: its documentary photograph medium and its comparability on the labour theme; set with works from elsewhere, photography
+  traditions can be seen in flux.'
 story_routes:
 - war-disaster-witness
 technique_tags:
@@ -116,14 +111,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1930, for comparison with related works across periods.
+purpose_en: Camille du Gast (Rol, 1930-04-30) cropped (Agence Rol, 1930) enters the transregional sequence as a documentary
+  photograph specimen for comparison across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1930，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Camille du Gast (Rol, 1930-04-30) cropped（Agence Rol，1930）补入跨地域序列，用来观察纪实照片在同一地区不同年代的变化。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Camille du Gast (Rol, 1930-04-30) crop](https://photo20c.chenhua.net/photos/1930s/auto-b2daa722-b7358e39.jpg)

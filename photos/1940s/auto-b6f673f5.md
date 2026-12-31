@@ -82,18 +82,14 @@ note: '一张 1948 年的纪实照片：马歇尔计划妻子基金（Marshall P
   看这张照片先找场景的细节：活动或人物的状态、背景的环境——一场经济计划的另一面，是人对人的照顾——援助的不只是物资，还有家属与社群——人道的维度藏在名目里——基金的名字比物资清单更软。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的航天影像文献《Marshall Plan Wives Fund - DPLA - 1e0c523e634ca471d71eb889fe68d7f0》，作者或署名为U.S. Department
-  of State，年代著录为1948。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1948 documentary photo of a scene from the Marshall Plan Wives Fund. Record attributed to the U.S. Department
-  of State, image transferred from the U.S. National Archives (digitized through the Digital Public Library DPLA Collaboration,
-  Accession No. 20002056), public domain via Wikimedia Commons.
-
-  The 1948 Marshall Plan was not only oriented to the state and machines, but also to people: family benefits and community
-  support for diplomats and aid personnel stationed in Europe were on the softer side of the plan. Names such as the "Wife
-  Fund" reflected the attention of the aid system to accomp'
-why_here_zh: 《Marshall Plan Wives Fund - DPLA - 1e0c523e634ca471》（U.S. Department of State，1948）为跨地域序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Marshall Plan Wives Fund - DPLA - 1e0c523e634ca471d71eb889fe68d7f0 (U.S. Department of State, 1948) adds a 航天影像
-  sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: Marshall Plan Wives Fund - DPLA - 1e0c523e634ca471d71eb889fe68d7f0由U.S. Department of State作于1948，跨地域，航天影像，远方题材。它被放进天地主题与跨地域序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: Marshall Plan Wives Fund - DPLA - 1e0c523e634ca471d71eb889fe68d7f0 (U.S. Department of State, 1948) is a spaceflight
+  image work from a transregional context on the distance theme, set with the cosmos works of the sequence. Begin with the
+  overall layout, then move to local detail and surface.
+why_here_zh: Marshall Plan Wives Fund - DPLA - 1e0c523e634ca471d71eb889fe68d7f0（U.S. Department of State，1948）在跨地域序列中的位置由两点决定：航天影像的媒材身份，以及远方题材上的可比性；与跨地区作品并置，可见摄影传统的流变。
+why_here_en: 'Two things secure Marshall Plan Wives Fund - DPLA - 1e0c523e634ca471d71eb889fe68d7f0 (U.S. Department of State,
+  1948) its place in the transregional sequence: its spaceflight image medium and its comparability on the distance theme;
+  set with works from elsewhere, photography traditions can be seen in flux.'
 story_routes:
 - landscape-empire-survey
 technique_tags:
@@ -115,14 +111,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 跨地域 sequence, dated 1948, for comparison with related works across periods.
+purpose_en: In the transregional sequence, Marshall Plan Wives Fund - DPLA - 1e0c523e634ca471d71eb889fe68d7f0 (U.S. Department
+  of State, 1948) serves as a spaceflight image example of distance imagery.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件航天影像样本，年代著录为1948，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 作为跨地域的航天影像例证，Marshall Plan Wives Fund - DPLA - 1e0c523e634ca471d71eb889fe68d7f0（1948）可与本序列天地主题下的作品并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Marshall Plan Wives Fund - DPLA - 1e0c](https://photo20c.chenhua.net/photos/1940s/auto-b6f673f5-fc240bc1.jpg)

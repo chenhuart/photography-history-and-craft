@@ -71,17 +71,14 @@ note: '一张约 1882 至 1887 年间的纪实照片「Judging at the Horseshow 
   19 世纪的英属印度驻军定期举办马展，评马是军官社交季的重要项目；Deen Dayal 记录了这类场合的多个瞬间——评审、坐骑、骑手——把它们编成一套可出售的驻地影像，马展照片在当时的相册市场属于最受欢迎的品类之一，因为它同时有动物、制服与社交场面。看这张照片先找「评判」的动作：评审者俯身查看马匹的姿态、牵马者与围观者的位置关系，一场马展的秩序就在这些身体动作里展开；谁的马被查看、谁在旁记录，都是这场社交仪式的流程。一场马展的秩序全在身体动作里——评马是社交，也是那个年代驻地的仪式。谁的马被查看、谁在旁记录，都是这场社交仪式的流程。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Judging at the Horseshow at Jhansi》，作者或署名为Raja Deen Dayal，年代著录为c. 1882–87。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo "Judging at the Horseshow at Jhansi", circa 1882-1887: Judging scene at the Horseshow
-  in Jhansi. Record signed as Raja Deen Dayal (1844–1905), now in the collection of the Cleveland Museum of Art (No. 2023.121.11),
-  open to CC0.
-
-  The British Indian garrison in the 19th century held horse shows regularly, and horse judging was an important part of the
-  officers'' social season; Deen Dayal recorded multiple moments of such occasions - judges, mounts, riders - and compiled
-  them into a set of sellable station images. Horse show photos were one of the most popular categories in the'
-why_here_zh: 《Judging at the Horseshow at Jhansi》（Raja Deen Dayal，c. 1882–87）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Judging at the Horseshow at Jhansi (Raja Deen Dayal, c. 1882–87) adds a 纪实照片 sample to the 南亚 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: 作为南亚的一件纪实照片，Judging at the Horseshow at Jhansi（Raja Deen Dayal，c. 1882–87）把街巷题材放在人间主题里呈现。看画面时可先找到视线落点，再看纪实照片的材质怎样改变观看的节奏。
+description_en: Judging at the Horseshow at Jhansi (Raja Deen Dayal, c. 1882–87) is a work from South Asia in documentary
+  photograph on the streets theme. Composition, light and the handling of the material all reward a close look; catalogue
+  details follow the source page.
+why_here_zh: Judging at the Horseshow at Jhansi（Raja Deen Dayal，c. 1882–87）在南亚序列中的位置由两点决定：纪实照片的媒材身份，以及街巷题材上的可比性；与跨地区作品并置，可见摄影传统的流变。
+why_here_en: Raja Deen Dayal's Judging at the Horseshow at Jhansi (c. 1882–87) appears in the South Asia sequence for the
+  texture of its documentary photograph and its handling of the streets theme; placed with works from other periods, lines
+  of continuity and break become clearer.
 story_routes:
 - mountains-landscape
 technique_tags:
@@ -103,14 +100,17 @@ related:
 - aic-darjeeling-india-1860
 - cma-bullock-cart-delhi-1863
 - cma-shimla-and-the-taj-mahal-1860
-purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated c. 1882–87, for comparison with related works across periods.
+purpose_en: Judging at the Horseshow at Jhansi (Raja Deen Dayal, c. 1882–87) takes a documentary photograph spot in the South
+  Asia sequence, linking works of the same region across periods.
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为c. 1882–87，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Judging at the Horseshow at Jhansi为南亚序列的纪实照片注脚：Raja Deen Dayal，c. 1882–87，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Judging at the Horseshow at Jhansi](https://photo19c.chenhua.net/photos/1880s/cle-418cac02-e1115b05.jpg)

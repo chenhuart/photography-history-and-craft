@@ -79,17 +79,14 @@ note: '一张 1878 至 1880 年的蛋白印相照片，题名《Dakka Fort and L
   看这张照片先找堡垒的城墙轮廓与周边地势，再看画面边缘有没有随行人员或营地痕迹——随军摄影师的记录常常顺带留下行军的一角。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的蛋白印相文献《Dakka Fort and Lalpura》，作者或署名为John Burke，年代著录为1878–80。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1878-1880 albumen print titled Dakka Fort and Lalpura, recorded as John Burke, now in the collection of
-  the Cleveland Museum of Art (Acquisition No. 2024.6.z), available under CC0 1.0.
-
-  There is no picture description on the source site. The confirmable information comes from the title and the background
-  of the photographer: Burke is an Irish photographer based in India. He took pictures with the British army during the Second
-  Anglo-Afghan War (1878–1880). These photos record the fortresses, mountain passes and city walls along the way. "Dakka Fort"
-  is the fortress of Dhaka, and "Lalpura" is'
-why_here_zh: 《Dakka Fort and Lalpura》（John Burke，1878–80）为跨地域序列提供一件蛋白印相样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Dakka Fort and Lalpura (John Burke, 1878–80) adds a 蛋白印相 sample to the 跨地域 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: John Burke的Dakka Fort and Lalpura（1878–80）以蛋白印相呈现街巷题材，属于跨地域的人间一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: Dakka Fort and Lalpura, made by John Burke in 1878–80, is from a transregional context, in albumen print,
+  on the streets theme. It sits within the human world and the transregional sequence, to be read beside works of the same
+  region and of other periods; details follow the source page.
+why_here_zh: John Burke的Dakka Fort and Lalpura（1878–80）出现在跨地域序列，凭的是蛋白印相的质地与街巷的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。
+why_here_en: In the transregional sequence, Dakka Fort and Lalpura (John Burke, 1878–80) is used as an albumen print sample
+  of the streets theme; entries from the same region and from elsewhere can be set against it, making shifts in photography
+  tradition visible.
 story_routes:
 - cave-tomb-temple
 technique_tags:
@@ -111,14 +108,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 蛋白印相 sample to the 跨地域 sequence, dated 1878–80, for comparison with related works across periods.
+purpose_en: Adds an albumen print work to the transregional sequence — Dakka Fort and Lalpura (John Burke, 1878–80) — for
+  comparison with related entries.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件蛋白印相样本，年代著录为1878–80，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Dakka Fort and Lalpura（John Burke，1878–80）放进跨地域摄影的街巷线索，与同序列的蛋白印相作品互相参看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Dakka Fort and Lalpura](https://photo19c.chenhua.net/photos/1870s/cle-b4531eee-d4af47f4.jpg)

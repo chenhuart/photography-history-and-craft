@@ -83,17 +83,14 @@ note: '一张 1871 年的欧洲纪实照片：巴黎公社期间卡斯蒂廖内�
   看这张照片先找街垒与广场的关系：封锁的角度与材料；再看周边建筑的体量——中心区的街垒，比边缘区更壮观，也更说明冲突的规模。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Commune de Paris barricade rue de Castiglione 2》，作者或署名为Bruno Braquehais，年代著录为1871。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photograph of Europe from 1871: barricades on rue de Castiglione, towards Place Vendôme, during
-  the Paris Commune. Record signed Bruno Braquehais, open via Wikimedia Commons, public domain; from the Bibliothèque des
-  Historiques de Paris, used in the 2011 "Paris Commune" exhibition at the Hôtel de Ville, Paris.
-
-  The original station log states: The barricade was located at Place Vendôme, entrance from Via Castiglione; photo taken
-  by Braquehais. Braquehais was one of the earliest recorders of commune barricades. This photo and another frame on the same
-  street form a series: the same'
-why_here_zh: 《Commune de Paris barricade rue de Castiglione 2》（Bruno Braquehais，1871）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Commune de Paris barricade rue de Castiglione 2 (Bruno Braquehais, 1871) adds a 纪实照片 sample to the 欧洲 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Commune de Paris barricade rue de Castiglione 2（Bruno Braquehais，1871）——欧洲的纪实照片，战火题材，列在世事主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: Commune de Paris barricade rue de Castiglione 2 (Bruno Braquehais, 1871) is a documentary photograph work
+  from Europe on the war theme, set with the human affairs works of the sequence. Begin with the overall layout, then move
+  to local detail and surface.
+why_here_zh: 欧洲序列用Commune de Paris barricade rue de Castiglione 2（Bruno Braquehais，1871）来代表纪实照片在战火题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: In the Europe sequence, Commune de Paris barricade rue de Castiglione 2 (Bruno Braquehais, 1871) serves as an
+  example of documentary photograph and war imagery; set against works from the same region and elsewhere, it shows how photography
+  conventions carried on and changed over time.
 story_routes:
 - renaissance-world
 technique_tags:
@@ -115,14 +112,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1871, for comparison with related works across periods.
+purpose_en: In the Europe sequence, Commune de Paris barricade rue de Castiglione 2 (Bruno Braquehais, 1871) serves as a documentary
+  photograph example of war imagery.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1871，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 1871的欧洲纪实照片参照：Commune de Paris barricade rue de Castiglione 2，可与相邻时段的作品并置阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Commune de Paris barricade rue de Cast](https://photo19c.chenhua.net/photos/1870s/auto-edc794f7-73802807.jpg)

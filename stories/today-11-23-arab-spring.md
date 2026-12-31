@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Months_after_an_airstrike_on_a_neighborhood_populated_by_black_Yemenis_or_%22Muhamasheen%22_more_than_a_hundred_buildings_still_remain_in_rubble_and_survivors_continue_to_search_for_any_valuables_-_Sanaa_-_Yemen_-_Oct-9-2015.png
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Anti-coup_protesters_with_R4bia_sign_in_Nasr_City-Cairo_11-Oct-2013.jpg
 chapters:
 - title: 缘起
   text: “阿拉伯之春”一词是由人民之春和布拉格之春引用而来。在伊拉克战争之后，各界评论家和网络部落格作者开始使用这个名词，来形容阿拉伯民主主义的重大运动。第一个正式使用的媒体可能是美国《外交政策》杂志。 阿拉伯之春，又称“阿拉伯的觉醒”、“阿拉伯起义”、“阿拉伯革命”，是指自2010年年底在北非和西亚的阿拉伯国家和其它地区的一些国家发生的一系列以“民主”和“经济”等为主题的社会运动，这些运动多采取公开示威游行和网络串连的方式，其影响之深、范围之广使全世界十分关注。从2011年初开始，其带来的影响与后续效应至今尚未完全结束。
@@ -41,9 +43,10 @@ chapters:
     caption: 阿拉伯之春 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 83
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 阿拉伯之春（阿拉伯语：الربيع العربي，罗马化：ar-rabīʻ al-ʻarabī）是指自2010年底开始的，阿拉伯世界的一次革命浪潮。自从2010年12月17日突尼斯爆发茉莉花革命以来，阿拉伯世界的一些国家民众纷纷走上街头，要求推翻本国专制政体，并乐观地把“一个新中东即将诞生”预见为这个运动的前景，认为“阿拉伯之春”属于“谙熟互联网、要求和世界其它大部分地区一样享有基本民主权利的年轻一代”。 然而各穆斯林国家的命运不同，使得这场波及多国的民主化运动蒙上阴影。除了极端恐怖组织伊斯兰国趁乱局崛起，控制大片区域外，其他多个国家也纷纷陷入长期动乱，并引发了欧洲移民危机。

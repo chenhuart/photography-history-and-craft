@@ -85,18 +85,14 @@ note: '一张约 1911 至 1912 年的照片：Scott 船长的南极点队伍，�
   来源为维基共享资源，公有领域。看这张照片先注意五人的站位与风雪中的衣着：毛皮与护目镜的包裹方式说明了极地的严酷，而旗帜与标语的缺席让画面显得克制——这是一张关于『人』而非『风景』的照片；注意每个人的面部，五张脸之后是五种不同的死亡方式。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于极地图像序列的纪实照片文献《Captain Robert F. Scott's party "at the south pole", 1911 (exbt-iceberg-46)》，作者或署名为Bowers,
-  H. R. , 1883-1912，年代著录为1911。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo circa 1911-1912: Captain Scott''s South Pole team, from left to right, Oates, Bowers, Scott, Dr.
-  Wilson and Evans. Record association Published images of Antarctica by H. R. Bowers (1883–1912) and Herbert Ponting, published
-  in Ponting''s The Great White South, p. 280, in the public domain via Wikimedia Commons.
-
-  The Scott expedition arrived at the South Pole in January 1912 and returned after discovering Amundsen''s flag. All members
-  died when supplies ran out. These images taken by Bowers, Ponting and others were published with the book and became the
-  main visual source for the public to'
-why_here_zh: 《Captain Robert F. Scott's party "at the south pole》（Bowers, H. R. , 1883-1912，1911）为极地序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Captain Robert F. Scott's party "at the south pole", 1911 (exbt-iceber (Bowers, H. R. , 1883-1912, 1911) adds
-  a 纪实照片 sample to the 极地 sequence for comparison across periods, media and visual conventions.
+description_zh: Captain Robert F. Scott's party "at the south pole", 1911 (exbt-iceberg-46)（Bowers, H. R. , 1883-1912，1911）——极地的纪实照片，街巷题材，列在人间主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: Captain Robert F. Scott's party "at the south pole", 1911 (exbt-iceberg-46) (Bowers, H. R. , 1883-1912, 1911)
+  is a work from the polar regions in documentary photograph on the streets theme. Composition, light and the handling of
+  the material all reward a close look; catalogue details follow the source page.
+why_here_zh: 在极地序列里，Captain Robert F. Scott's party "at the south pole", 1911 (exbt-iceberg-46)（Bowers, H. R. , 1883-1912，1911）是纪实照片与街巷题材的一件样本；与同地区及跨地域的作品对读，可看出极地摄影在年代与媒介上的延续。
+why_here_en: Placed in the polar sequence, Captain Robert F. Scott's party "at the south pole", 1911 (exbt-iceberg-46) (Bowers,
+  H. R. , 1883-1912, 1911) adds a documentary photograph sample and a reference point for the streets theme; read with works
+  from the same region and beyond, the thread becomes fuller.
 story_routes:
 - baroque-global
 technique_tags:
@@ -118,14 +114,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 极地 sequence, dated 1911, for comparison with related works across periods.
+purpose_en: Captain Robert F. Scott's party "at the south pole", 1911 (exbt-iceberg-46) (Bowers, H. R. , 1883-1912, 1911)
+  enters the polar sequence as a documentary photograph specimen for comparison across periods.
 collection_tier: core
-purpose_zh: 为极地图像序列补充一件纪实照片样本，年代著录为1911，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为极地序列添一件纪实照片：Captain Robert F. Scott's party "at the south pole", 1911 (exbt-iceberg-46)，Bowers, H. R. , 1883-1912，1911——可与跨年代条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Captain Robert F. Scott's party "at th](https://photo20c.chenhua.net/photos/1910s/auto-9db41e2d-a1b55fe2.jpg)

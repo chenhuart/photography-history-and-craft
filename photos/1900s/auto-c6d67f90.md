@@ -82,17 +82,14 @@ note: '一张 1906 年的纪实照片：旧金山地震废墟中的士兵。记�
   士兵进驻废墟的日期可以被精确锚定，让这张照片成为灾难时间轴上的一个节点。 soldiers 与圆顶地标同框，空间关系因此可以反推拍摄位置。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Soldiers in San Francisco 1906 ruins DA-SN-03-00962》，作者或署名为U.S. Department of Defense，年代著录为1906。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1906 documentary photo of soldiers amid the earthquake ruins of San Francisco. Record from the U.S. Department
-  of Defense, No. DA-SN-03-00962, in the public domain via Wikimedia Commons.
-
-  The original station record illustrates the scene: soldiers from the Presidio standing among the ruins of a collapsed building,
-  with the domed Hall of Records on the right in the background. An earthquake measuring 8.25 on the Richter scale struck
-  San Francisco at 5:15 a.m. on April 18, 1906, and subsequent fires devastated the city for three days, destroying approximately
-  490 blocks. The military was one of'
-why_here_zh: 《Soldiers in San Francisco 1906 ruins DA-SN-03-0096》（U.S. Department of Defense，1906）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Soldiers in San Francisco 1906 ruins DA-SN-03-00962 (U.S. Department of Defense, 1906) adds a 纪实照片 sample to
-  the 北美 sequence for comparison across periods, media and visual conventions.
+description_zh: Soldiers in San Francisco 1906 ruins DA-SN-03-00962（U.S. Department of Defense，1906）收在世事主题之下，北美，纪实照片，战火题材。它可与同地区及跨年代的战火题材作品对照，看同一种题材怎样被不同的纪实照片处理。
+description_en: U.S. Department of Defense's Soldiers in San Francisco 1906 ruins DA-SN-03-00962 (1906) renders the war theme
+  in documentary photograph, within the human affairs line of North America. Note how the view is framed, what is kept and
+  what is left out, and the marks the material leaves.
+why_here_zh: Soldiers in San Francisco 1906 ruins DA-SN-03-00962归入北美序列，着眼点在纪实照片与战火两个面向：1906的这件作品可与同序列跨时段条目对照，也让北美摄影的脉络多一个坐标。
+why_here_en: The North America sequence keeps Soldiers in San Francisco 1906 ruins DA-SN-03-00962 (U.S. Department of Defense,
+  1906) for its documentary photograph handling of the war theme; set beside neighbouring periods in the same sequence, both
+  change and continuity come into view.
 story_routes:
 - body
 technique_tags:
@@ -114,14 +111,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1906, for comparison with related works across periods.
+purpose_en: Adds U.S. Department of Defense's Soldiers in San Francisco 1906 ruins DA-SN-03-00962 (1906) to the North America
+  sequence as a further documentary photograph sample to read alongside related works.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1906，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看北美纪实照片在这一时期的样子，可以把Soldiers in San Francisco 1906 ruins DA-SN-03-00962（U.S. Department of Defense，1906）与同序列作品对照着读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Soldiers in San Francisco 1906 ruins D](https://photo20c.chenhua.net/photos/1900s/auto-c6d67f90-4f58e854.jpg)

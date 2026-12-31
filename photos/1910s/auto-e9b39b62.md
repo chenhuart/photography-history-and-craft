@@ -81,17 +81,13 @@ note: '一张 1910 年的三色照片：齐柏林伯爵在斯匹次卑尔根（�
   来源为维基共享资源，公有领域。看这张照片先注意三色印刷的网点痕迹：红绿蓝三色分版叠印出彩色，颗粒感与色偏是工艺特征——照片拍的是北极，但印刷工艺本身也是 1910 年科技水平的一部分；注意人物在舱内的位置，那是飞艇旅行的内部视角。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Zeppelin Spitzbergen 1910》，作者或署名为Adolf Miethe，年代著录为1910。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1910 three-color photograph: images of Graf Zeppelin from his expedition to Spitsbergen (Arctic Svalbard).
-  Attribution to Adolf Miethe (1862–1927), published in Mit Zeppelin nach Spitzbergen (Miethe and Hugo Hergesell), three-color
-  print, public domain via Wikimedia Commons.
-
-  In July 1910, the Zeppelin carried the German Arctic expedition to Spitsbergen for a scientific expedition for polar research;
-  Miethe, an authority on German photographic chemistry, accompanied the team to record the journey using three-color technology.
-  This batch of color plate photos is a rare representative of early'
-why_here_zh: 《Zeppelin Spitzbergen 1910》（Adolf Miethe，1910）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Zeppelin Spitzbergen 1910 (Adolf Miethe, 1910) adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: Zeppelin Spitzbergen 1910由Adolf Miethe作于1910，跨地域，纪实照片，街巷题材。它被放进人间主题与跨地域序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: The transregional work Zeppelin Spitzbergen 1910 (Adolf Miethe, 1910) is made in documentary photograph. Note
+  the arrangement of the subject, the setting behind it, and the grain and marks particular to the documentary photograph.
+why_here_zh: Zeppelin Spitzbergen 1910（Adolf Miethe，1910）进入跨地域序列，补的是纪实照片与街巷题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: In the transregional sequence, Zeppelin Spitzbergen 1910 (Adolf Miethe, 1910) is used as a documentary photograph
+  sample of the streets theme; entries from the same region and from elsewhere can be set against it, making shifts in photography
+  tradition visible.
 story_routes:
 - faces
 technique_tags:
@@ -113,14 +109,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1910, for comparison with related works across periods.
+purpose_en: Zeppelin Spitzbergen 1910 (Adolf Miethe, 1910) takes a documentary photograph spot in the transregional sequence,
+  linking works of the same region across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1910，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Zeppelin Spitzbergen 1910——跨地域序列中的纪实照片条目（1910），供与同地区及跨区域的街巷题材作品对读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Zeppelin Spitzbergen 1910](https://photo20c.chenhua.net/photos/1910s/auto-e9b39b62-34a541e4.png)

@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Max_Br%C3%BCckner_-_Otto_Henning_-_Richard_Wagner_-_Final_scene_of_G%C3%B6tterd%C3%A4mmerung_-_crop.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Siegfried_and_the_Twilight_of_the_Gods_p_162.jpg
 chapters:
 - title: 缘起
   text: 神秘的夜晚，诺恩三女神在布伦希尔德所在的山崖，编织著命运之线，说着过去与未来的故事。其中一位预言道，沃坦将用那支被齐格弗里德砍断的长枪刺死火神洛戈，瓦尔哈拉将变成一片火海，代表神界的末日来临。这时金线缠绕起来，为了理清线，三人向不同方向用力，命运之线突然断开（“众神黄昏的动机”）。惊恐的女神拾起断线，去找她们的母亲智慧女神埃尔达。
@@ -43,9 +45,10 @@ chapters:
     caption: 诸神的黄昏 (歌剧) · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 83
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 《诸神的黄昏》（德语：Götterdämmerung，德语发音：[ˈɡœtɐˌdɛməʁʊŋ]），WWV 86D，是理查德·瓦格纳第四部、也是最后一部以尼伯龙根的指环为题的歌剧。这部作品在1876年8月17日于拜罗伊特节日剧院首次上演。 歌剧的德文标题“Götterdämmerung”译自古诺斯语词汇“Ragnarök”。后者是北欧神话预言中会造成世界燃烧、沉入水中但最终复苏的大战。不过，和另外三部以指环为题的歌剧一样，瓦格纳对原本的神话作出了较大改动。

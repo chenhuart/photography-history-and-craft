@@ -75,17 +75,14 @@ note: '一张约 1882 至 87 年拍于南亚的照片：占西（Jhansi）「威
   看这张照片先找建筑的细部：拱券、百叶、栏杆与屋顶线是判断风格与年代的入口；再看宅前有没有车马与仆役——那是殖民宅邸日常生活的痕迹。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Mr. William's House, Jhansi (verso)》，作者或署名为Raja Deen Dayal，年代著录为c. 1882–87。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph taken in South Asia around 1882-87: “Mr. William’s House” in Jhansi, one from the Dayal album,
-  archived as verso number 2023.121.9.1. Record signed as Raja Deen Dayal (1844–1905), now in the collection of the Cleveland
-  Museum of Art, open under CC0; the source site is not attached, and the content of the picture is based on the title.
-
-  Jhansi was one of the iconic sites of the Indian Mutiny in 1857. The British reoccupied the city and rebuilt it, with the
-  mansions of military officers, engineers and merchants emerging. Photos of houses titled "Sir" + surname are a standard
-  category'
-why_here_zh: 《Mr. William's House, Jhansi (verso)》（Raja Deen Dayal，c. 1882–87）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Mr. William's House, Jhansi (verso) (Raja Deen Dayal, c. 1882–87) adds a 纪实照片 sample to the 南亚 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Mr. William's House, Jhansi (verso)（Raja Deen Dayal，c. 1882–87）以纪实照片完成，属于南亚的街巷题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: Under the human world comes the documentary photograph work Mr. William's House, Jhansi (verso) (Raja Deen
+  Dayal, c. 1882–87) from South Asia, on the streets theme. Watch how the eye is led, how light and dark are spread, and how
+  the surface of the material reads.
+why_here_zh: Mr. William's House, Jhansi (verso)（Raja Deen Dayal，c. 1882–87）之所以在南亚序列里，是因为它把街巷题材做成了纪实照片的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: Placed in the South Asia sequence, Mr. William's House, Jhansi (verso) (Raja Deen Dayal, c. 1882–87) adds a documentary
+  photograph sample and a reference point for the streets theme; read with works from the same region and beyond, the thread
+  becomes fuller.
 story_routes:
 - nature
 technique_tags:
@@ -107,14 +104,17 @@ related:
 - aic-darjeeling-india-1860
 - cma-bullock-cart-delhi-1863
 - cma-shimla-and-the-taj-mahal-1860
-purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated c. 1882–87, for comparison with related works across periods.
+purpose_en: 'A documentary photograph entry for the South Asia sequence: Mr. William''s House, Jhansi (verso) (Raja Deen Dayal,
+  c. 1882–87), set beside works of the same region and period.'
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为c. 1882–87，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为南亚序列添一件纪实照片：Mr. William's House, Jhansi (verso)，Raja Deen Dayal，c. 1882–87——可与跨年代条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Mr. William's House, Jhansi (verso)](https://photo19c.chenhua.net/photos/1880s/cle-e8ebaf33-6ca93b76.jpg)

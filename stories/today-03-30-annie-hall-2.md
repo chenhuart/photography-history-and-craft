@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Annie_Hall_te_Lissadell,_Surrey_Rijksmuseum_SK-C-1666.jpeg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Daisy_Hall_Cudlip.png
 chapters:
 - title: 缘起
   text: 艾伦饰演的Alvy Singer是一个被死亡困扰的滑稽角色，他的对手角色是神经质、充满活力、热爱生命的安妮·霍尔（黛安·基顿饰）。电影记述了他们的数年关系，加插了几段两人各自生命中的奇妙旅程（当Alvy还是小时候，安妮能够“看”到
@@ -43,9 +45,10 @@ chapters:
     caption: 安妮·霍尔 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 80
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 《安妮·霍尔》（英语：Annie Hall，香港、新加坡译《安妮荷尔》，马来西亚、中国台湾地区译名《安妮霍尔》）是1977年(第50届)奥斯卡最佳影片奖作品，属浪漫喜剧类。该片由伍迪·艾伦执导，而剧本则由艾伦与马歇尔·布里克曼合力写成。艾伦创作此剧本时片名本叫“Anhedonia”，但此片名被认为不会卖座。布里克曼则建议另一片名“It Had to Be Jew”，却被认为更不可能卖座，最终《安妮·霍尔》成为了发行时的片名。由于片中角色Alvy和艾伦在经历上的相似（包括艾伦和饰演角色安妮·霍尔的黛安·基顿（原名黛安·霍尔）之前的关系），《安妮·霍尔》经常被认为是半自传电影，但此说法已被艾伦否认。 此片在Bravo的100部最有趣电影（Bravo's 100 Funniest Movies）中名列廿八。

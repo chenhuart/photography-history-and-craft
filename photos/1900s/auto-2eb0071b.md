@@ -81,17 +81,13 @@ note: '一张约 1900 年的纪实照片：纽约州奥斯威戈（Oswego）的�
   看这张照片先找灯塔与堡垒的位置关系——谁在岸上、谁在水中；再想湖面的开阔：一座港镇的安全感，就系在这两个石砌结构上。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Lighthouse in Oswego2》，作者或署名为Detroit Publishing Co，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo, circa 1900, of the lighthouse and Fort Ontario in Oswego, New York. Record from Detroit
-  Publishing Co., Library of Congress, accession number det.4a07737, public domain via Wikimedia Commons.
-
-  The source''s standing recording points out a later date: the lighthouse was dismantled in 1929 - meaning this photo preserves
-  its original appearance. Oswego is located at the outlet of Lake Ontario and is a key port in the Lake Erie-Ontario water
-  system; the lighthouse and the fort are in the same frame because there are both waterways and military history: Fort Ontario
-  has been a fo'
-why_here_zh: 《Lighthouse in Oswego2》（Detroit Publishing Co，1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Lighthouse in Oswego2 (Detroit Publishing Co, 1900) adds a 纪实照片 sample to the 跨地域 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: 跨地域的人间主题下收有街巷题材的纪实照片作品Lighthouse in Oswego2（Detroit Publishing Co，1900）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: Lighthouse in Oswego2 (Detroit Publishing Co, 1900) — documentary photograph from a transregional context,
+  streets theme, listed under the human world. Composition, light and material can all serve as entry points for comparison
+  with other works in the sequence.
+why_here_zh: 在跨地域的街巷题材条目之间，Lighthouse in Oswego2（Detroit Publishing Co，1900）以纪实照片的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: 'Adding Lighthouse in Oswego2 (Detroit Publishing Co, 1900) to the transregional sequence has to do with documentary
+  photograph and streets: it gives this thread one more comparable work and gives transregional comparison a foothold.'
 story_routes:
 - light
 technique_tags:
@@ -113,14 +109,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Lighthouse in Oswego2 (Detroit Publishing Co, 1900) fills a documentary photograph place in the transregional
+  sequence, allowing comparison of composition and materials.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Lighthouse in Oswego2（Detroit Publishing Co，1900）补入跨地域序列，用来观察纪实照片在同一地区不同年代的变化。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Lighthouse in Oswego2](https://photo20c.chenhua.net/photos/1900s/auto-2eb0071b-68e6d0df.jpg)

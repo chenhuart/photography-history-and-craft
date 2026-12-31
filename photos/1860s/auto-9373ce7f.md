@@ -79,18 +79,14 @@ note: '一张 1863 年的全景照片：《贝尔普莱恩的邦联战俘营》�
   补充：画面为贝尔普莱恩邦联战俘营全景，营房与人物构成场景；观看时先找营房的排布，再看人物的活动。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Camp of Confederate Prisoners at Belle》，作者或署名为Timothy H. O'Sullivan / Mathew Benjamin
-  ，年代著录为1863。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1863 panorama: Confederate Prisoner of War Camp at Belle Plaine (May 12, 1863). Recorded as Sullivan/Brady,
-  donated to Wikimedia Commons by the Metropolitan Museum of Art, CC0. The source site description identifies it as panorama
-  photography.
-
-  Belle Plaine was a logistical port on the Potomac River in Virginia where Union troops were transferring troops and supplies
-  in the spring of 1863, and a prisoner of war camp was located nearby—hence the intertwining of prisoner of war images with
-  supply line photography. Panoramic photography uses multiple frames to stitch together to expand a wide f'
-why_here_zh: 《Camp of Confederate Prisoners at Belle》（Timothy H. O'Sullivan / Math，1863）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Camp of Confederate Prisoners at Belle (Timothy H. O'Sullivan / Mathew Benj, 1863) adds a 纪实照片 sample to the
-  北美 sequence for comparison across periods, media and visual conventions.
+description_zh: 北美的街巷题材作品Camp of Confederate Prisoners at Belle（Timothy H. O'Sullivan / Mathew Benjamin Brady，1863）以纪实照片完成。读这张图时不妨留意主体的安排、背景的衬托，以及纪实照片特有的质感与痕迹。
+description_en: Camp of Confederate Prisoners at Belle (Timothy H. O'Sullivan / Mathew Benjamin Brady, 1863) comes from North
+  America and is made in documentary photograph. It belongs to the streets theme under the human world; read with other entries
+  for differences in composition, light and material.
+why_here_zh: Timothy H. O'Sullivan / Mathew Benjamin Brady的Camp of Confederate Prisoners at Belle（1863）出现在北美序列，凭的是纪实照片的质地与街巷的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。
+why_here_en: 'Camp of Confederate Prisoners at Belle (Timothy H. O''Sullivan / Mathew Benjamin Brady, 1863) joins the North
+  America sequence because it pairs documentary photograph with the streets theme: it can be read against entries from other
+  periods and other regions alike.'
 story_routes:
 - nature
 technique_tags:
@@ -112,14 +108,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1863, for comparison with related works across periods.
+purpose_en: Camp of Confederate Prisoners at Belle (Timothy H. O'Sullivan / Mathew Benjamin Brady, 1863) joins the North America
+  sequence as a documentary photograph point of reference on the streets theme.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1863，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 北美序列的一件纪实照片样本：Camp of Confederate Prisoners at Belle，1863，可与同地区及跨时段的街巷题材作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Camp of Confederate Prisoners at Belle](https://photo19c.chenhua.net/photos/1860s/auto-9373ce7f-ddcd796c.jpg)

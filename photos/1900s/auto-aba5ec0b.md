@@ -81,17 +81,14 @@ note: '一张约 1900 年的纪实照片：十二名士兵在俯瞰墨西哥萨�
   cannons 的分布——画面里的火药味是解读场景的关键。这类山顶炮阵的影像在世纪之交的拉美多与军事政变、起义或庆典相关，拍摄者往往是随军摄影师或本地报馆人员。白烟遮城的画面有一种偶然的美感，但照片背后的火药史值得追问。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于中南美图像序列的纪实照片文献《Group of soldiers firing cannons over city of Zacateca, Mexico, ca.1900 (CHS-631》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo from around 1900 of twelve soldiers on a hill overlooking the city of Zacateca, Mexico,
-  blasting cannons in the direction of the city. Record attribution unknown, Source: Wikimedia Commons, Public Domain, accession
-  number CHS-631.
-
-  The source recorded the scene while standing: soldiers stood on the top of a hill overlooking the city, and the white smoke
-  from a cannon that had just fired blocked half of the city''s view. Such images are mostly related to military operations
-  or celebrations - Mexico was in a period of turmoil around 1900, and the scene of soldiers firing cannon'
-why_here_zh: 《Group of soldiers firing cannons over city of Zaca》（作者不详（源站未著录），1900）为中南美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Group of soldiers firing cannons over city of Zacateca, Mexico, ca.190 (作者不详（源站未著录）, 1900) adds a 纪实照片 sample
-  to the 中南美 sequence for comparison across periods, media and visual conventions.
+description_zh: 佚名的Group of soldiers firing cannons over city of Zacateca, Mexico, ca.1900 (CHS-631)（1900）以纪实照片呈现战火题材，属于中南美的世事一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: Group of soldiers firing cannons over city of Zacateca, Mexico, ca.1900 (CHS-631) (an unknown maker, 1900)
+  — documentary photograph from Central and South America, war theme, listed under human affairs. Composition, light and material
+  can all serve as entry points for comparison with other works in the sequence.
+why_here_zh: 在中南美序列里，Group of soldiers firing cannons over city of Zacateca, Mexico, ca.1900 (CHS-631)（佚名，1900）是纪实照片与战火题材的一件样本；与同地区及跨地域的作品对读，可看出中南美摄影在年代与媒介上的延续。
+why_here_en: Placed in the Central and South America sequence, Group of soldiers firing cannons over city of Zacateca, Mexico,
+  ca.1900 (CHS-631) (an unknown maker, 1900) adds a documentary photograph sample and a reference point for the war theme;
+  read with works from the same region and beyond, the thread becomes fuller.
 story_routes:
 - rock-to-canvas
 technique_tags:
@@ -113,14 +110,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 中南美 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Brings Group of soldiers firing cannons over city of Zacateca, Mexico, ca.1900 (CHS-631) (an unknown maker, 1900)
+  into the Central and South America sequence as a documentary photograph reference point for the war theme.
 collection_tier: core
-purpose_zh: 为中南美图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Group of soldiers firing cannons over city of Zacateca, Mexico, ca.1900 (CHS-631)为中南美序列的纪实照片注脚：佚名，1900，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Group of soldiers firing cannons over city of Zacateca, Mexico, ca.1900 (CHS-631)](https://photo20c.chenhua.net/photos/1900s/auto-aba5ec0b-419e5a99.jpg)

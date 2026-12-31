@@ -85,17 +85,14 @@ note: '一张约 1897 至 1900 年的纪实照片：「Cowboys on horseback at a
   看这张照片先数人与马：十一名骑手如何分组、树在哪、房在哪——合影的站位里，有牧场组织的秩序；这张照片就是那份秩序的图像名册。 ——合影里没有文字说明，但画面本身已经交代了人数、马匹与场地：这就是牧场班组照的全部信息量。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Cowboys on horseback at a northern California cattle ranch, ca.1897-1900 (CHS-20》，作者或署名为Clendenen，年代著录为1897。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo from about 1897 to 1900: “Cowboys on horseback at a northern California cattle ranch.”
-  Record attributed Clendenen, available via Wikimedia Commons, in the public domain. The source record states: The picture
-  shows eleven cowboys on horses (two of them are not riding), with ranch buildings behind them, and a tall deciduous tree
-  facing two men riding with one of them; collection number CHS-2019.
-
-  At the end of the 19th century, California ranches operated both cattle and sheep. The daily routine of cowboys consisted
-  of grazing, driving and inspecting; group photos were a comm'
-why_here_zh: 《Cowboys on horseback at a northern California catt》（Clendenen，1897）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Cowboys on horseback at a northern California cattle ranch, ca.1897-19 (Clendenen, 1897) adds a 纪实照片 sample to
-  the 北美 sequence for comparison across periods, media and visual conventions.
+description_zh: 北美的人间主题下收有面孔题材的纪实照片作品Cowboys on horseback at a northern California cattle ranch, ca.1897-1900 (CHS-2019)（Clendenen，1897）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: 'Cowboys on horseback at a northern California cattle ranch, ca.1897-1900 (CHS-2019) (Clendenen, 1897) is
+  executed in documentary photograph and belongs to the faces theme of North America. There is much to compare: the placing
+  of the subject, the handling of empty space and the texture of the material.'
+why_here_zh: Cowboys on horseback at a northern California cattle ranch, ca.1897-1900 (CHS-2019)（Clendenen，1897）之所以在北美序列里，是因为它把面孔题材做成了纪实照片的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: The North America sequence keeps Cowboys on horseback at a northern California cattle ranch, ca.1897-1900 (CHS-2019)
+  (Clendenen, 1897) for its documentary photograph handling of the faces theme; set beside neighbouring periods in the same
+  sequence, both change and continuity come into view.
 story_routes:
 - sky-sea-mountain-sublime
 technique_tags:
@@ -117,14 +114,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1897, for comparison with related works across periods.
+purpose_en: Cowboys on horseback at a northern California cattle ranch, ca.1897-1900 (CHS-2019) (Clendenen, 1897) enters the
+  North America sequence as a documentary photograph specimen for comparison across periods.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1897，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Cowboys on horseback at a northern California cattle ranch, ca.1897-1900 (CHS-2019)（Clendenen，1897）在北美序列中占一个纪实照片的位置，便于比较同题材作品的构图与材料。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Cowboys on horseback at a northern Cal](https://photo19c.chenhua.net/photos/1890s/auto-ff44a48a-72d7d87f.jpg)

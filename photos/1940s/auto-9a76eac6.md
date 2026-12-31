@@ -81,17 +81,13 @@ note: '一张 1945 年 7 月 16 日的柏林纪实照片：英国首相温斯顿
   看这张照片先看人物与废墟的关系：丘吉尔在希特勒总理府前的站位、断墙的高度——一个人站在独裁者的废墟前，构图本身就是历史——独裁者的权力中枢，成了胜利者拍照的背景板——废墟即胜利。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Winston Churchill in Berlin, July 1945》，作者或署名为作者不详（源站未著录），年代著录为1945。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo of Berlin on July 16, 1945: British Prime Minister Winston Churchill emerging from the
-  ruins of Adolf Hitler''s Chancellery. Record by the British Army''s 5th Army Film and Photography Unit, signed Captains
-  Lockeyear W T and Malindine E G. Image from the collection of the Imperial War Museum (No. BU 8962) and is in the public
-  domain via Wikimedia Commons.
-
-  Before and after the Potsdam Conference in July 1945, Churchill, Truman and Stalin held talks in the suburbs of Berlin.
-  During this trip, Churchill walked into the ruins of Hitler''s Chancellery, and the victor''s posture was'
-why_here_zh: 《Winston Churchill in Berlin, July 1945》（作者不详（源站未著录），1945）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Winston Churchill in Berlin, July 1945 (作者不详（源站未著录）, 1945) adds a 纪实照片 sample to the 欧洲 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Winston Churchill in Berlin, July 1945（佚名，1945）为欧洲的纪实照片作品，题材属战火，与同序列的世事主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: Winston Churchill in Berlin, July 1945 (an unknown maker, 1945) is a documentary photograph work from Europe
+  on the war theme, set with the human affairs works of the sequence. Begin with the overall layout, then move to local detail
+  and surface.
+why_here_zh: 佚名的Winston Churchill in Berlin, July 1945（1945）出现在欧洲序列，凭的是纪实照片的质地与战火的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。
+why_here_en: 'Adding Winston Churchill in Berlin, July 1945 (an unknown maker, 1945) to the Europe sequence has to do with
+  documentary photograph and war: it gives this thread one more comparable work and gives transregional comparison a foothold.'
 story_routes:
 - baroque-global
 technique_tags:
@@ -113,14 +109,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1945, for comparison with related works across periods.
+purpose_en: Winston Churchill in Berlin, July 1945 (an unknown maker, 1945) joins the Europe sequence as a documentary photograph
+  point of reference on the war theme.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1945，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进欧洲序列的纪实照片：Winston Churchill in Berlin, July 1945（佚名，1945），与同一脉络的其他条目互相参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Winston Churchill in Berlin, July 1945](https://photo20c.chenhua.net/photos/1940s/auto-9a76eac6-dfcb922d.jpg)

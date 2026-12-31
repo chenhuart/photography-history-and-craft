@@ -84,17 +84,14 @@ note: '一张约 1930 年的悉尼纪实照片：悉尼渡轮 KUBU 号在正在�
   KUBU 号是悉尼港渡轮船队成员，船名以澳洲原住民语源命名；施工中的桥体钢架与日常渡轮同框，这张照片因此记录了建设与通勤并行的港口年代。看这张照片先找桥拱与渡轮的比例——施工中大桥的体量与日常渡轮的尺度对比；一张照片里的 harbor，是城市建设的现场直播。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于大洋洲图像序列的纪实照片文献《Sydney ferry KUBU under the Sydney Harbour Bridge under construction circa 1930》，作者或署名为作者不详（源站未著录），年代著录为1930。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photograph of Sydney, circa 1930: Sydney ferry KUBU sailing beneath the Sydney Harbor Bridge
-  under construction. The image was circulated through the Facebook page "Ferries of Sydney" and the source was recorded around
-  1930. Unattributed record, released via Wikimedia Commons, public domain.
-
-  The main part of the picture is the ferry and the bridge: the KUBU sails under the bridge arch, and the bridge structure
-  under construction occupies the upper part of the picture; the ferry and the bridge are in the same frame, which is a classic
-  perspective of Sydney Harbor, and the bridge d'
-why_here_zh: 《Sydney ferry KUBU under the Sydney Harbour Bridge 》（作者不详（源站未著录），1930）为大洋洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Sydney ferry KUBU under the Sydney Harbour Bridge under construction c (作者不详（源站未著录）, 1930) adds a 纪实照片 sample
-  to the 大洋洲 sequence for comparison across periods, media and visual conventions.
+description_zh: Sydney ferry KUBU under the Sydney Harbour Bridge under construction circa 1930（佚名，1930）为大洋洲的纪实照片作品，题材属劳作，与同序列的人间主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: Sydney ferry KUBU under the Sydney Harbour Bridge under construction circa 1930 (an unknown maker, 1930) is
+  a work from Oceania in documentary photograph on the labour theme. Composition, light and the handling of the material all
+  reward a close look; catalogue details follow the source page.
+why_here_zh: 大洋洲序列用Sydney ferry KUBU under the Sydney Harbour Bridge under construction circa 1930（佚名，1930）来代表纪实照片在劳作题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: an unknown maker's Sydney ferry KUBU under the Sydney Harbour Bridge under construction circa 1930 (1930) appears
+  in the Oceania sequence for the texture of its documentary photograph and its handling of the labour theme; placed with
+  works from other periods, lines of continuity and break become clearer.
 story_routes:
 - faith-visualized
 technique_tags:
@@ -116,14 +113,17 @@ related:
 - curated-oce-1850-young-girl-with-portrait-of-geor-fd6bb5
 - curated-oce-1867-2405-clifton-suspension-bridge-a-05d8b6
 - curated-oce-1871-american-photographic-company-au-852c55
-purpose_en: Adds a 纪实照片 sample to the 大洋洲 sequence, dated 1930, for comparison with related works across periods.
+purpose_en: 'A documentary photograph entry for the Oceania sequence: Sydney ferry KUBU under the Sydney Harbour Bridge under
+  construction circa 1930 (an unknown maker, 1930), set beside works of the same region and period.'
 collection_tier: core
-purpose_zh: 为大洋洲图像序列补充一件纪实照片样本，年代著录为1930，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Sydney ferry KUBU under the Sydney Harbour Bridge under construction circa 1930为大洋洲序列的纪实照片注脚：佚名，1930，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Sydney ferry KUBU under the Sydney Har](https://photo20c.chenhua.net/photos/1930s/auto-2dc79ca2-22aec6e2.jpg)

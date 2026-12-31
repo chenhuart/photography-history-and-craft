@@ -80,18 +80,15 @@ note: '一张约 1910 年的纪实照片：宾夕法尼亚煤矿深处、距地�
   来源为维基共享资源，公有领域。看这张照片先找光源的方向：唯一的亮来自矿工头灯，四周是纯黑——这种以黑暗包围微光的构图，是海因矿区摄影的标志性手法，也是劳工影像史上被引用最多的画面之一；注意矿工弯腰的姿态，空间的压迫感全靠它传达。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《"Follow The Gleam", (Welsh Miner In Pennsylvania Coal Mine A Mile From Daylight)》，作者或署名为Lewis
-  Hine，年代著录为1910。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A circa 1910 documentary photo of Welsh miners a mile above the ground deep in a Pennsylvania coal mine,
-  titled "Follow The Gleam." Record attributed to Lewis Hine, Art Institute of Chicago (No. 23331), public domain via Wikimedia
-  Commons.
-
-  Among the series of mining areas that Heine photographed for the National Child Labor Commission and social reform causes,
-  "Follow The Gleam" is one of the most famous works: the miners are walking along the dim light of the mining lamp deep in
-  the mine tunnel, and the title is a poetic summary of the action in the picture. The exposure and composition of th'
-why_here_zh: 《"Follow The Gleam", (Welsh Miner In Pennsylvania C》（Lewis Hine，1910）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: '"Follow The Gleam", (Welsh Miner In Pennsylvania Coal Mine A Mile From (Lewis Hine, 1910) adds a 纪实照片 sample
-  to the 北美 sequence for comparison across periods, media and visual conventions.'
+description_zh: 作为北美的一件纪实照片，"Follow The Gleam", (Welsh Miner In Pennsylvania Coal Mine A Mile From Daylight) by Lewis Hine（Lewis
+  Hine，1910）把劳作题材放在人间主题里呈现。看画面时可先找到视线落点，再看纪实照片的材质怎样改变观看的节奏。
+description_en: A documentary photograph work from North America, "Follow The Gleam", (Welsh Miner In Pennsylvania Coal Mine
+  A Mile From Daylight) by Lewis Hine (Lewis Hine, 1910) presents the labour theme under the human world. Find where the eye
+  settles first, then see how the documentary photograph surface changes the pace of looking.
+why_here_zh: '"Follow The Gleam", (Welsh Miner In Pennsylvania Coal Mine A Mile From Daylight) by Lewis Hine（Lewis Hine，1910）在北美序列中的位置由两点决定：纪实照片的媒材身份，以及劳作题材上的可比性；与跨地区作品并置，可见摄影传统的流变。'
+why_here_en: '"Follow The Gleam", (Welsh Miner In Pennsylvania Coal Mine A Mile From Daylight) by Lewis Hine was chosen to
+  give the North America sequence a documentary photograph work on the labour theme (Lewis Hine, 1910); it reads well against
+  entries from the same region and from other periods.'
 story_routes:
 - children-mothers-family
 technique_tags:
@@ -113,14 +110,18 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1910, for comparison with related works across periods.
+purpose_en: '"Follow The Gleam", (Welsh Miner In Pennsylvania Coal Mine A Mile From Daylight) by Lewis Hine (Lewis Hine, 1910)
+  fills a documentary photograph place in the North America sequence, allowing comparison of composition and materials.'
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1910，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以"Follow The Gleam", (Welsh Miner In Pennsylvania Coal Mine A Mile From Daylight) by Lewis Hine为北美序列的纪实照片注脚：Lewis
+  Hine，1910，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 !["Follow The Gleam", (Welsh Miner In Pennsylvania Coal Mine A Mile From Daylight) by Lewis Hine](https://photo20c.chenhua.net/photos/1910s/auto-98ea22d5-7a27f455.jpg)

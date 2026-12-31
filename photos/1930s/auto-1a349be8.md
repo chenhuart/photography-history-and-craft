@@ -85,20 +85,16 @@ note: '一张 1930 年的凯恩斯纪实照片：凯恩斯铁路乐队（Cairns 
   看这张照片先找乐器与队列的位置——乐队的编制与游行序列，是社区组织力的可视化；一张照片里的乐队，是小镇的公共生活样板。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《StateLibQld 2 123771 Cairns Railway Band in a procession in Cairns and District 》，作者或署名为State
-  Library of Queensland，年代著录为1930。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photograph of Cairns in 1930: the Cairns Railway Band marching in the Cairns and District Street
-  March. Image held in the John Oxley Library, State Library of Queensland (No. StateLibQld 2 123771). Unattributed record,
-  released via Wikimedia Commons, public domain.
-
-  The main part of the picture is a band: musicians, musical instruments and parade formations constitute the scene; railway
-  bands are a common organization in local Australian towns, and band participation in parades is a fixed program in community
-  life.
-
-  In 1930 Cairns was the regional center of northern Queensland, and'
-why_here_zh: 《StateLibQld 2 123771 Cairns Railway Band in a proc》（State Library of Queensland，1930）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: StateLibQld 2 123771 Cairns Railway Band in a procession in Cairns and (State Library of Queensland, 1930) adds
-  a 纪实照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: State Library of Queensland的StateLibQld 2 123771 Cairns Railway Band in a procession in Cairns and District
+  Street March, 1930（1930）以纪实照片呈现街巷题材，属于跨地域的人间一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: Under the human world comes the documentary photograph work StateLibQld 2 123771 Cairns Railway Band in a
+  procession in Cairns and District Street March, 1930 (State Library of Queensland, 1930) from a transregional context, on
+  the streets theme. Watch how the eye is led, how light and dark are spread, and how the surface of the material reads.
+why_here_zh: 给跨地域序列添上StateLibQld 2 123771 Cairns Railway Band in a procession in Cairns and District Street March, 1930（State
+  Library of Queensland，1930），理由与纪实照片和街巷有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: Placed in the transregional sequence, StateLibQld 2 123771 Cairns Railway Band in a procession in Cairns and
+  District Street March, 1930 (State Library of Queensland, 1930) adds a documentary photograph sample and a reference point
+  for the streets theme; read with works from the same region and beyond, the thread becomes fuller.
 story_routes:
 - light
 technique_tags:
@@ -120,14 +116,19 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1930, for comparison with related works across periods.
+purpose_en: 'A documentary photograph entry for the transregional sequence: StateLibQld 2 123771 Cairns Railway Band in a
+  procession in Cairns and District Street March, 1930 (State Library of Queensland, 1930), set beside works of the same region
+  and period.'
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1930，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 在跨地域街巷线索里加入StateLibQld 2 123771 Cairns Railway Band in a procession in Cairns and District Street March, 1930（State
+  Library of Queensland，1930），作为纪实照片的一例与同序列作品互证。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![StateLibQld 2 123771 Cairns Railway Ba](https://photo20c.chenhua.net/photos/1930s/auto-1a349be8-6234118c.jpg)

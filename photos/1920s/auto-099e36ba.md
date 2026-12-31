@@ -78,17 +78,12 @@ note: '一张约 1920 年的照片：久邇宮邦彦王一家在久邇宮邸的�
   来源为维基共享资源，公有领域。看这张照片先按著录顺序找人物位置：前排坐者、中后排立者的排布是皇室合影的标准格式，每个人的位次都有礼制含义——照片的秩序就是家族的秩序。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于东亚图像序列的纪实照片文献《Kuni-no-miya Family》，作者或署名为投稿者がスキャン，年代著录为1920。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo circa 1920: Prince Kunihiko and his family at the Jiure Palace. The record comes from the memorial
-  temporary supplement "Her Majesty the Empress Dowager" of "Sunday Every Day". The scanned by an anonymous person, opened
-  through Wikimedia Commons, and is in the public domain; the source site records the list of members from the front row to
-  the back row: Queen Nobuko, Queen Xiangjun, King Bangjiu, King Bangying, King Chaorong, Concubine Haozi, King Kunihiko Kunihiko
-  and Queen Tomoko.
-
-  The Kuga family is an important branch of the Japanese royal family, and Empress Kojun (later Empress Sh'
-why_here_zh: 《Kuni-no-miya Family》（投稿者がスキャン，1920）为东亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Kuni-no-miya Family (投稿者がスキャン, 1920) adds a 纪实照片 sample to the 东亚 sequence for comparison across periods, media
-  and visual conventions.
+description_zh: Kuni-no-miya Family（投稿者がスキャン，1920）收在人间主题之下，东亚，纪实照片，面孔题材。它可与同地区及跨年代的面孔题材作品对照，看同一种题材怎样被不同的纪实照片处理。
+description_en: 'Kuni-no-miya Family (the maker, 1920) is executed in documentary photograph and belongs to the faces theme
+  of East Asia. There is much to compare: the placing of the subject, the handling of empty space and the texture of the material.'
+why_here_zh: Kuni-no-miya Family（投稿者がスキャン，1920）进入东亚序列，补的是纪实照片与面孔题材交叉处的位置；它可与同序列的相邻年代作品相互印证。同地区与跨年代的作品都可以与它并读。
+why_here_en: Kuni-no-miya Family was chosen to give the East Asia sequence a documentary photograph work on the faces theme
+  (the maker, 1920); it reads well against entries from the same region and from other periods.
 story_routes:
 - faith-visualized
 technique_tags:
@@ -110,14 +105,17 @@ related:
 - aic-articles-of-china-1843
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
-purpose_en: Adds a 纪实照片 sample to the 东亚 sequence, dated 1920, for comparison with related works across periods.
+purpose_en: 'A documentary photograph entry for the East Asia sequence: Kuni-no-miya Family (the maker, 1920), set beside
+  works of the same region and period.'
 collection_tier: core
-purpose_zh: 为东亚图像序列补充一件纪实照片样本，年代著录为1920，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Kuni-no-miya Family——东亚序列中的纪实照片条目（1920），供与同地区及跨区域的面孔题材作品对读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Kuni-no-miya Family](https://photo20c.chenhua.net/photos/1920s/auto-099e36ba-d3c8a4c3.jpg)

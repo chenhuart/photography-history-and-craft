@@ -74,17 +74,13 @@ note: '一张约 1858 至 1862 年的照片：题名「泰姬陵」（The Taj Ma
   这类影像经维基共享资源等渠道流通，许可多为公有领域，被无数书籍与论文反复征用——它早已不只是照片，而是一种被全球观看的「姿势」。看这张照片先找倒影与对称：泰姬陵的经典视角是水面加正面对称——你看到的「东方奇迹」，其实是 19 世纪摄影反复定制的姿势。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《The Taj Mahal》，作者或署名为Dr. John Murray，年代著录为c. 1858–62。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph circa 1858-1862: titled "The Taj Mahal", showing the Taj Mahal in Agra. Record signed Dr. John
-  Murray (1809–1898), a Scotsman who has been active in India for a long time. Now in the collection of the Cleveland Museum
-  of Art, No. 2022.10, open to CC0.
-
-  The Taj Mahal is a mausoleum built by the Mughal Emperor Shah Jahan in memory of his late wife Mumtaz Mahal. It was completed
-  in the mid-17th century. In the 19th century, it became a universal nickname for "the wonder of the world". After the British
-  took over India, the Taj Mahal entered the visual consumption of the colonists: its'
-why_here_zh: 《The Taj Mahal》（Dr. John Murray，c. 1858–62）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The Taj Mahal (Dr. John Murray, c. 1858–62) adds a 纪实照片 sample to the 南亚 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: The Taj Mahal（Dr. John Murray，c. 1858–62）收在人间主题之下，南亚，纪实照片，街巷题材。它可与同地区及跨年代的街巷题材作品对照，看同一种题材怎样被不同的纪实照片处理。
+description_en: Under the human world comes the documentary photograph work The Taj Mahal (Dr. John Murray, c. 1858–62) from
+  South Asia, on the streets theme. Watch how the eye is led, how light and dark are spread, and how the surface of the material
+  reads.
+why_here_zh: 在南亚序列里，The Taj Mahal（Dr. John Murray，c. 1858–62）是纪实照片与街巷题材的一件样本；与同地区及跨地域的作品对读，可看出南亚摄影在年代与媒介上的延续。
+why_here_en: 'Adding The Taj Mahal (Dr. John Murray, c. 1858–62) to the South Asia sequence has to do with documentary photograph
+  and streets: it gives this thread one more comparable work and gives transregional comparison a foothold.'
 story_routes:
 - mountains-landscape
 technique_tags:
@@ -106,14 +102,17 @@ related:
 - aic-darjeeling-india-1860
 - cma-bullock-cart-delhi-1863
 - cma-shimla-and-the-taj-mahal-1860
-purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated c. 1858–62, for comparison with related works across periods.
+purpose_en: Adds The Taj Mahal (Dr. John Murray, c. 1858–62) to the South Asia sequence as a documentary photograph sample
+  for comparison across periods.
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为c. 1858–62，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把The Taj Mahal（c. 1858–62）放在南亚人间主题下，作为纪实照片样本与同序列作品互参。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![The Taj Mahal](https://photo19c.chenhua.net/photos/1850s/cle-cef046bc-47b95dc0.jpg)

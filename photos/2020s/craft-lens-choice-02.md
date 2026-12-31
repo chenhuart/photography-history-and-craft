@@ -70,17 +70,16 @@ note: '一张 2026 年 5 月 19 日傍晚拍摄的照片：华沙皇家浴场公
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 28caab44a1e0123b03af255a7da86149911b76d28dcbbd879cb7fd277d7cd6da
-description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《华沙公园的长焦拍鸮者》，作者或署名为Siarhei V，年代著录为2026-05-19 19:34:36。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo taken on the evening of May 19, 2026: a photographer photographing an owl in the Royal Baths Park
-  in Warsaw with a 200-400 telephoto, taken by Siarhei V, licensed under CC BY-SA 4.0; the title of the source site fully
-  describes the equipment (Nikon D850 and Nikkor 200-400) and location.
-
-  The original note reads "Focal Length Anxiety in Ecological Photography": the farther the distance, the longer the focal
-  length - the 200-400 super telephoto zoom is designed for distances that "cannot be photographed". Each lens is a way to
-  see the world: telephoto compresses space, wide-angle exaggera'
-why_here_zh: 《华沙公园的长焦拍鸮者》（Siarhei V，2026-05-19 19:34:36）为欧洲序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Owl Photographer Volha Nikon D850 Nikkor 200-400 Łazienki Królewskie W (Siarhei V, 2026-05-19 19:34:36) adds
-  a 彩色照片 sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+description_zh: 作为欧洲的一件彩色照片，Owl Photographer Volha Nikon D850 Nikkor 200-400 Łazienki Królewskie Warsaw May 2026.jpg（Siarhei
+  V，2026-05-19 19:34:36）把技艺题材放在技艺主题里呈现。看画面时可先找到视线落点，再看彩色照片的材质怎样改变观看的节奏。
+description_en: Owl Photographer Volha Nikon D850 Nikkor 200-400 Łazienki Królewskie Warsaw May 2026.jpg (Siarhei V, 2026-05-19
+  19:34:36) is a colour photograph work from Europe on the 技艺 theme, set with the craft works of the sequence. Begin with
+  the overall layout, then move to local detail and surface.
+why_here_zh: 欧洲序列收下Owl Photographer Volha Nikon D850 Nikkor 200-400 Łazienki Królewskie Warsaw May 2026.jpg（Siarhei V，2026-05-19
+  19:34:36），看的是它以彩色照片处理技艺题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: The Europe sequence keeps Owl Photographer Volha Nikon D850 Nikkor 200-400 Łazienki Królewskie Warsaw May 2026.jpg
+  (Siarhei V, 2026-05-19 19:34:36) for its colour photograph handling of the 技艺 theme; set beside neighbouring periods in
+  the same sequence, both change and continuity come into view.
 story_routes:
 - continuous-narrative
 technique_tags:
@@ -102,7 +101,8 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated 2026-05-19 19:34:36, for comparison with related works across periods.
+purpose_en: Owl Photographer Volha Nikon D850 Nikkor 200-400 Łazienki Królewskie Warsaw May 2026.jpg (Siarhei V, 2026-05-19
+  19:34:36) fills a colour photograph place in the Europe sequence, allowing comparison of composition and materials.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -113,10 +113,12 @@ image_bytes: 241357
 image_original_sha256: 911681c9eb98f788864fd25469a8d4a9990ff90e4b1577fe760ecea86ca32a8f
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件彩色照片样本，年代著录为2026-05-19 19:34:36，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 2026-05-19 19:34:36的欧洲彩色照片参照：Owl Photographer Volha Nikon D850 Nikkor 200-400 Łazienki Królewskie Warsaw May 2026.jpg，可与相邻时段的作品并置阅读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

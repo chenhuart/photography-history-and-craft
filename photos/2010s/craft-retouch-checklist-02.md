@@ -71,17 +71,16 @@ note: '一张 2013 年 11 月 4 日拍摄的工作场景照片：研究员在戴
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 59f2b5a11c4e3d1148f2025e93573ed61a1b868c869553e10f37b104618b6a8e
-description_zh: '本页是一件收录于大洋洲图像序列的彩色照片文献《工作站前的研究员》，作者或署名为Flickr user ipasadelaide (artist: Jennie，年代著录为2013-11-04 15:25:48。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。'
-description_en: 'A photo of a researcher working at a Dell Precision T3500 workstation, taken on November 4, 2013, uploaded
-  by Flickr user ipasadelaide (artist Jennie Groom), licensed under CC BY 2.0.
-
-  The original note reads "process quality maintenance": a process where you stare at the screen for a long time and rely
-  on fixed sequences and lists to maintain quality. The researchers at the workstation are doing exactly this kind of long-term,
-  highly repetitive screen process - the same as quality inspection of image retouching: the order is fixed and the list is
-  passed item by item so that the quality will no'
-why_here_zh: 《工作站前的研究员》（Flickr user ipasadelaide (ar，2013-11-04 15:25:48）为大洋洲序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 'Scientist working with personal computer, 2013 (Dell Precision T3500 W (Flickr user ipasadelaide (artist: J,
-  2013-11-04 15:25:48) adds a 彩色照片 sample to the 大洋洲 sequence for comparison across periods, media and visual conventions.'
+description_zh: '作为大洋洲的一件彩色照片，Scientist working with personal computer, 2013 (Dell Precision T3500 Workstation).jpeg（Flickr
+  user ipasadelaide (artist: Jennie Groom)，2013-11-04 15:25:48）把技艺题材放在技艺主题里呈现。看画面时可先找到视线落点，再看彩色照片的材质怎样改变观看的节奏。'
+description_en: 'Scientist working with personal computer, 2013 (Dell Precision T3500 Workstation).jpeg (Flickr user ipasadelaide
+  (artist: Jennie Groom), 2013-11-04 15:25:48) sits under craft: Oceania, colour photograph, 技艺 theme. It can be set against
+  works on the 技艺 theme from other periods to see how a different colour photograph treats the same subject.'
+why_here_zh: '大洋洲序列收下Scientist working with personal computer, 2013 (Dell Precision T3500 Workstation).jpeg（Flickr user ipasadelaide
+  (artist: Jennie Groom)，2013-11-04 15:25:48），看的是它以彩色照片处理技艺题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。'
+why_here_en: 'The Oceania sequence keeps Scientist working with personal computer, 2013 (Dell Precision T3500 Workstation).jpeg
+  (Flickr user ipasadelaide (artist: Jennie Groom), 2013-11-04 15:25:48) for its colour photograph handling of the 技艺 theme;
+  set beside neighbouring periods in the same sequence, both change and continuity come into view.'
 story_routes:
 - faith-visualized
 technique_tags:
@@ -103,7 +102,9 @@ related:
 - curated-oce-1850-young-girl-with-portrait-of-geor-fd6bb5
 - curated-oce-1867-2405-clifton-suspension-bridge-a-05d8b6
 - curated-oce-1871-american-photographic-company-au-852c55
-purpose_en: Adds a 彩色照片 sample to the 大洋洲 sequence, dated 2013-11-04 15:25:48, for comparison with related works across periods.
+purpose_en: 'Scientist working with personal computer, 2013 (Dell Precision T3500 Workstation).jpeg (Flickr user ipasadelaide
+  (artist: Jennie Groom), 2013-11-04 15:25:48) fills a colour photograph place in the Oceania sequence, allowing comparison
+  of composition and materials.'
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -114,10 +115,13 @@ image_bytes: 256115
 image_original_sha256: 51f8794693877e718853c983d9eabb04b22777bd43f6d1e9d1cafc0cf48d49c4
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为大洋洲图像序列补充一件彩色照片样本，年代著录为2013-11-04 15:25:48，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 'Scientist working with personal computer, 2013 (Dell Precision T3500 Workstation).jpeg（Flickr user ipasadelaide
+  (artist: Jennie Groom)，2013-11-04 15:25:48）是大洋洲序列新收的彩色照片样本，可与技艺主题下的其他作品互看。'
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![工作站前的研究员](https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Scientist_working_with_personal_computer%2C_2013_%28Dell_Precision_T3500_Workstation%29.jpeg/1920px-Scientist_working_with_personal_computer%2C_2013_%28Dell_Precision_T3500_Workstation%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)

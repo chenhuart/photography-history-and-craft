@@ -7,7 +7,7 @@ review_status: clean
 title: 541 Cameron reviewing contract documents - USACE-p15141coll5-15675.jpeg
 title_zh: 审阅合同文件
 year: 1968
-date_label: January 1968 date QS:P571,+1968-01-00T00:00:00Z/10
+date_label: 1968-01
 era: 20世纪
 kind: 当代
 theme: 技艺
@@ -67,16 +67,14 @@ note: '一张 1968 年 1 月美国陆军工兵队审阅合同文件的照片：�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: f375322cdf0695ce2d683cb12fc6d302f79240117c74895415b58e5be90a6239
-description_zh: 本页是一件收录于亚洲图像序列的彩色照片文献《审阅合同文件》，作者或署名为Cameron, Harry F.，年代著录为January 1968 date QS:P571,+1968-01-00T00。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A January 1968 photo of the U.S. Army Corps of Engineers reviewing contract documents: Recorded as Cameron,
-  Harry F., in the U.S. Army Corps of Engineers Image Archive (No. USACE-p15141coll5-15675), from Wikimedia Commons, in the
-  public domain. The picture shows a scene of project representatives reviewing contract documents - the last page before
-  signing. Quotations and authorizations are counted only when they are written on paper; photography authorization and royalties
-  are written between the contract and the page: signature, purpose, term, and region. Four dimensions determine how a photo'
-why_here_zh: 《审阅合同文件》（Cameron, Harry F.，January 1968 date QS:P571,+1968-01-00T00:00:00Z/10）为亚洲序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 541 Cameron reviewing contract documents - USACE-p15141coll5-15675.jpe (Cameron, Harry F., January 1968 date
-  QS:P571,+1968-01-00T00:00:00Z/10) adds a 彩色照片 sample to the 亚洲 sequence for comparison across periods, media and visual
-  conventions.
+description_zh: 亚洲的技艺题材作品541 Cameron reviewing contract documents - USACE-p15141coll5-15675.jpeg（Cameron, Harry F.，1968）以彩色照片完成。读这张图时不妨留意主体的安排、背景的衬托，以及彩色照片特有的质感与痕迹。
+description_en: '541 Cameron reviewing contract documents - USACE-p15141coll5-15675.jpeg (Cameron, Harry F., 1968) is executed
+  in colour photograph and belongs to the 技艺 theme of Asia. There is much to compare: the placing of the subject, the handling
+  of empty space and the texture of the material.'
+why_here_zh: 给亚洲序列添上541 Cameron reviewing contract documents - USACE-p15141coll5-15675.jpeg（Cameron, Harry F.，1968），理由与彩色照片和技艺有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: Placed in the Asia sequence, 541 Cameron reviewing contract documents - USACE-p15141coll5-15675.jpeg (Cameron,
+  Harry F., 1968) adds a colour photograph sample and a reference point for the 技艺 theme; read with works from the same region
+  and beyond, the thread becomes fuller.
 story_routes:
 - rock-to-canvas
 technique_tags:
@@ -98,8 +96,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 亚洲 sequence, dated January 1968 date QS:P571,+1968-01-00T00:00:00Z/10, for comparison
-  with related works across periods.
+purpose_en: Brings 541 Cameron reviewing contract documents - USACE-p15141coll5-15675.jpeg (Cameron, Harry F., 1968) into
+  the Asia sequence as a colour photograph reference point for the 技艺 theme.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 20century
@@ -110,10 +108,13 @@ image_bytes: 256736
 image_original_sha256: 1fec226f4c3e92ff69d1bb43f1771fddd00f6af3f1e2ae0345ad87ab8be6b58d
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为亚洲图像序列补充一件彩色照片样本，年代著录为January 1968 date QS:P571,+1968-01-00T00:00:00Z/10，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 亚洲序列又多了一件彩色照片：541 Cameron reviewing contract documents - USACE-p15141coll5-15675.jpeg（Cameron, Harry F.，1968），可与技艺题材的其他作品对照。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+date_label_en: 1968-01
 ---
 
 

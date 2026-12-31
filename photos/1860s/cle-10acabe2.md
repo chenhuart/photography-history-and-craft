@@ -75,18 +75,14 @@ note: '一张 1863–70 年间的照片：《希姆拉：自贾科山西望教�
   补充：画面为希姆拉冬季教堂与围场，雪景与教堂构成主体；观看时先找教堂的位置，再看围场的排布。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Shimla. View of the Church from Mount Jakko Looking West with Part of the Mall i》，作者或署名为Samuel
-  Bourne，年代著录为1863–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph from 1863–70: Shimla: looking west towards the church from Jaco Hill, with part of the paddock
-  in the foreground (winter). Recorded as Samuel Bourne (1834–1912), Cleveland Museum of Art (No. 2024.5.10), open CC0. There
-  is no description attached to the source site, and the picture is based on the title.
-
-  Shimla was the mountainous summer capital of British India. Churches, clubs and malls formed the core of the colonial town;
-  the highlight of this photo is the season - the title indicates winter. The winter scenery in the Himalayas is completely
-  different from the summer summer sce'
-why_here_zh: 《Shimla. View of the Church from Mount Jakko Lookin》（Samuel Bourne，1863–70）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Shimla. View of the Church from Mount Jakko Looking West with Part of  (Samuel Bourne, 1863–70) adds a 纪实照片 sample
-  to the 南亚 sequence for comparison across periods, media and visual conventions.
+description_zh: Shimla. View of the Church from Mount Jakko Looking West with Part of the Mall in Winter（Samuel Bourne，1863–70）以纪实照片完成，属于南亚的街巷题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: 'Shimla. View of the Church from Mount Jakko Looking West with Part of the Mall in Winter (Samuel Bourne,
+  1863–70) is executed in documentary photograph and belongs to the streets theme of South Asia. There is much to compare:
+  the placing of the subject, the handling of empty space and the texture of the material.'
+why_here_zh: Shimla. View of the Church from Mount Jakko Looking West with Part of the Mall in Winter（Samuel Bourne，1863–70）进入南亚序列，补的是纪实照片与街巷题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: The South Asia sequence keeps Shimla. View of the Church from Mount Jakko Looking West with Part of the Mall
+  in Winter (Samuel Bourne, 1863–70) for its documentary photograph handling of the streets theme; set beside neighbouring
+  periods in the same sequence, both change and continuity come into view.
 story_routes:
 - city-architecture
 technique_tags:
@@ -108,14 +104,17 @@ related:
 - aic-darjeeling-india-1860
 - cma-bullock-cart-delhi-1863
 - cma-shimla-and-the-taj-mahal-1860
-purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated 1863–70, for comparison with related works across periods.
+purpose_en: Adds a documentary photograph work to the South Asia sequence — Shimla. View of the Church from Mount Jakko Looking
+  West with Part of the Mall in Winter (Samuel Bourne, 1863–70) — for comparison with related entries.
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为1863–70，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 作为南亚的纪实照片例证，Shimla. View of the Church from Mount Jakko Looking West with Part of the Mall in Winter（1863–70）可与本序列人间主题下的作品并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Shimla. View of the Church from Mount Jakko Looking West with Part of the Mall in Winter](https://photo19c.chenhua.net/photos/1860s/cle-10acabe2-f4b8bfd7.jpg)

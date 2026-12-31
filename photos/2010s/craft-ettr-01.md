@@ -67,16 +67,14 @@ note: '一张 2011 年 4 月 23 日由 marsupium photography 拍摄的手持测�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: b2915e5cdde241cdfc36a1ba839de5a384a8ebccfe395a8136e0785e3317b3f4
-description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《手持测光表实拍》，作者或署名为marsupium photography，年代著录为2011-04-23 16:35:23。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An actual photo of a handheld light meter taken by marsupium photography on April 23, 2011: Recorded via
-  Wikimedia Commons, licensed under CC BY-SA 2.0. The screen shows the photographer holding a light meter reading to make
-  an exposure plan for shooting - the core of exposure to the right (ETTR) is to first look at the metering and histogram,
-  and then determine the overall exposure; the light meter reads the amount of light, and the histogram reads the distribution.
-  The combination of the two can determine "which way to expose". The light meter is the starting point of the plan, and the
-  histo'
-why_here_zh: 《手持测光表实拍》（marsupium photography，2011-04-23 16:35:23）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Jack and the light meter (5659601382).jpg (marsupium photography, 2011-04-23 16:35:23) adds a 彩色照片 sample to
-  the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: Jack and the light meter (5659601382).jpg（marsupium photography，2011-04-23 16:35:23）收在技艺主题之下，跨地域，彩色照片，技艺题材。它可与同地区及跨年代的技艺题材作品对照，看同一种题材怎样被不同的彩色照片处理。
+description_en: Jack and the light meter (5659601382).jpg (marsupium photography, 2011-04-23 16:35:23) is a colour photograph
+  work from a transregional context, belonging to the 技艺 theme under craft. Look first at how the subject is arranged and
+  how the surface of the colour photograph is handled; title, maker and date follow the source record.
+why_here_zh: marsupium photography的Jack and the light meter (5659601382).jpg（2011-04-23 16:35:23）出现在跨地域序列，凭的是彩色照片的质地与技艺的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。
+why_here_en: marsupium photography's Jack and the light meter (5659601382).jpg (2011-04-23 16:35:23) appears in the transregional
+  sequence for the texture of its colour photograph and its handling of the 技艺 theme; placed with works from other periods,
+  lines of continuity and break become clearer.
 story_routes:
 - city-architecture
 technique_tags:
@@ -98,7 +96,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2011-04-23 16:35:23, for comparison with related works across periods.
+purpose_en: Jack and the light meter (5659601382).jpg (marsupium photography, 2011-04-23 16:35:23) takes a colour photograph
+  spot in the transregional sequence, linking works of the same region across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -109,10 +108,12 @@ image_bytes: 281168
 image_original_sha256: 7f9ae47015db1a8d56e29902da5cea0a55ad4306346c3c034f15606158b1c413
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2011-04-23 16:35:23，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Jack and the light meter (5659601382).jpg（marsupium photography，2011-04-23 16:35:23）补入跨地域序列，用来观察彩色照片在同一地区不同年代的变化。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

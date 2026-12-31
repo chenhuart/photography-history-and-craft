@@ -83,17 +83,14 @@ note: '一张 1891 年的照片：法国圣布里亚克（Saint-Briac）的坚�
   看这张照片先找游行的队列：神职人员、旗帜与信众的次序是仪式的语法；再看服饰——白色坚振衣与乡村日常服装的对比；最后找建筑背景：圣布里亚克的教堂与石墙是布列塔尼的标准布景。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Émile Bernard - Confirmand's Procession (1891) Google Art Project》，作者或署名为Émile Bernard，年代著录为1891。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1891 photo: Procession à Saint-Briac / Confirmand’s Procession in Saint-Briac, France. Record signed by
-  Émile Bernard, digitized by Google Arts & Culture (no. cQEswkefpRCJww), now in the public domain via Wikimedia Commons;
-  the source site only bears the year and French title.
-
-  Emile Bernard was a French painter, a pioneer of Cloisonnism, a close friend of Gauguin and a correspondent of Cezanne -
-  but the record category of this frame is a photographic image, most likely a historical photo based on the composition or
-  subject of the painting: the Catholic procession in Brittany - Saint-Brillac'
-why_here_zh: 《Émile Bernard - Confirmand's Procession (1891) Goo》（Émile Bernard，1891）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Émile Bernard - Confirmand's Procession (1891) Google Art Project (Émile Bernard, 1891) adds a 纪实照片 sample to
-  the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: Émile Bernard - Confirmand's Procession (1891) Google Art Project（Émile Bernard，1891）——跨地域的纪实照片，街巷题材，列在人间主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: Émile Bernard - Confirmand's Procession (1891) Google Art Project (Émile Bernard, 1891) is a documentary photograph
+  work from a transregional context on the streets theme, set with the human world works of the sequence. Begin with the overall
+  layout, then move to local detail and surface.
+why_here_zh: 在跨地域序列中，Émile Bernard - Confirmand's Procession (1891) Google Art Project（Émile Bernard，1891）被当作纪实照片与街巷题材的样本使用；同地区与跨地域条目都可与它对照，摄影传统在不同年代的变化由此显形。
+why_here_en: In the transregional sequence, Émile Bernard - Confirmand's Procession (1891) Google Art Project (Émile Bernard,
+  1891) serves as an example of documentary photograph and streets imagery; set against works from the same region and elsewhere,
+  it shows how photography conventions carried on and changed over time.
 story_routes:
 - workshop-workshop-collector
 technique_tags:
@@ -115,14 +112,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1891, for comparison with related works across periods.
+purpose_en: Adds Émile Bernard - Confirmand's Procession (1891) Google Art Project (Émile Bernard, 1891) to the transregional
+  sequence as a documentary photograph sample for comparison across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1891，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 在跨地域街巷线索里加入Émile Bernard - Confirmand's Procession (1891) Google Art Project（Émile Bernard，1891），作为纪实照片的一例与同序列作品互证。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Émile Bernard - Confirmand's Processio](https://photo19c.chenhua.net/photos/1890s/auto-9dceed6b-01cf9835.jpg)

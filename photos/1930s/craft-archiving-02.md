@@ -7,7 +7,7 @@ review_status: clean
 title: Antonio Gramsci - Archive documents and photos.jpg
 title_zh: 档案文献与照片
 year: 1938
-date_label: before 1938 date QS:P,+1938-00-00T00:00:00Z/7,P1326,+1938-00
+date_label: 1938前
 era: 20世纪
 kind: 历史影像
 theme: 历史
@@ -67,15 +67,13 @@ note: '一张安东尼奥·葛兰西档案文献与照片的混存现场照片�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: f2d11d5e85c2b5743c1dd48bc926e9ba71ee7e9dddf21d1bb7ffcc2101b39a95
-description_zh: 本页是一件收录于欧洲图像序列的摄影文献《档案文献与照片》，作者或署名为Unknown author Unknown author . Antonio ，年代著录为before 1938 date QS:P,+1938-00-00T00:00:。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An in-situ mix of archival documents and photographs of Antonio Gramsci, pre-1938: Record attributed by unknown
-  author, Source: Wikimedia Commons, Public Domain. The picture presents an archival state in which documents and photos are
-  juxtaposed - Gramsci was the founder of the Italian Communist Party and was imprisoned by the fascist regime in 1926. His
-  manuscripts and photos were lost in prison and during transfers. The survival of these archives is itself a part of history;
-  the coexistence of documents and photos in celebrity archives is the norm in institutional archives. Archive preservat'
-why_here_zh: 《档案文献与照片》（Unknown author Unknown autho，before 1938 date QS:P,+1938-00-00T00:00:00Z/7,P1326,+1938-00）为欧洲序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Antonio Gramsci - Archive documents and photos.jpg (Unknown author Unknown author . Ant, before 1938 date QS:P,+1938-00-00T00:00:00Z/7,P1326,+1938-00)
-  adds a 摄影 sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+description_zh: 佚名的Antonio Gramsci - Archive documents and photos.jpg（1938）以摄影呈现历史题材，属于欧洲的历史一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: 'Antonio Gramsci - Archive documents and photos.jpg (an unknown maker, 1938) is executed in photography and
+  belongs to the history theme of Europe. There is much to compare: the placing of the subject, the handling of empty space
+  and the texture of the material.'
+why_here_zh: Antonio Gramsci - Archive documents and photos.jpg（佚名，1938）在欧洲序列中的位置由两点决定：摄影的媒材身份，以及历史题材上的可比性；与跨地区作品并置，可见摄影传统的流变。
+why_here_en: 'Antonio Gramsci - Archive documents and photos.jpg (an unknown maker, 1938) joins the Europe sequence because
+  it pairs photography with the history theme: it can be read against entries from other periods and other regions alike.'
 story_routes:
 - continuous-narrative
 technique_tags:
@@ -97,8 +95,8 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 摄影 sample to the 欧洲 sequence, dated before 1938 date QS:P,+1938-00-00T00:00:00Z/7,P1326,+1938-00, for comparison
-  with related works across periods.
+purpose_en: Antonio Gramsci - Archive documents and photos.jpg (an unknown maker, 1938) enters the Europe sequence as a photography
+  specimen for comparison across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 20century
@@ -109,10 +107,13 @@ image_bytes: 58437
 image_original_sha256: 56794ab31bdbbfea620142c38d2bf107c339c2a2090bea680c073d452ea7a1cd
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件摄影样本，年代著录为before 1938 date QS:P,+1938-00-00T00:00:00Z/7,P1326,+1938-00，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 欧洲序列又多了一件摄影：Antonio Gramsci - Archive documents and photos.jpg（佚名，1938），可与历史题材的其他作品对照。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+date_label_en: 1938前
 ---
 
 

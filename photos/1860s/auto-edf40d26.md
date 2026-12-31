@@ -82,17 +82,14 @@ note: '一张 1868 年的蛋白照片：《阿根廷的潘帕斯人》（Gaucho 
   补充：画面为阿根廷潘帕斯人蛋白照片，修复版影像；观看时先找人物姿态，再看服饰与背景。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于中南美图像序列的纪实照片文献《Gaucho1868b》，作者或署名为Eugenio Courret，年代著录为1868。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1868 albumen: Gaucho of the Argentine Republic. Recorded and signed by Eugenio Courret, collected by the
-  Photographic Prints Division of the Library of Congress, open to the public domain through Wikimedia Commons; this is a
-  restored version: cropped, damaged and scratched, partially repaired on the character''s clothing, and adjusted histogram
-  and color.
-
-  The Cooley brothers were a family of French-Peruvian photographers in Lima and Paris in the late 19th century. Their images
-  covered many countries in South America. This "Pampas" was produced with an albumen print, which was the mainstream'
-why_here_zh: 《Gaucho1868b》（Eugenio Courret，1868）为中南美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Gaucho1868b (Eugenio Courret, 1868) adds a 纪实照片 sample to the 中南美 sequence for comparison across periods, media
-  and visual conventions.
+description_zh: Gaucho1868b（Eugenio Courret，1868）收在人间主题之下，中南美，纪实照片，劳作题材。它可与同地区及跨年代的劳作题材作品对照，看同一种题材怎样被不同的纪实照片处理。
+description_en: Gaucho1868b (Eugenio Courret, 1868) is a documentary photograph work from Central and South America on the
+  labour theme, set with the human world works of the sequence. Begin with the overall layout, then move to local detail and
+  surface.
+why_here_zh: 中南美序列收下Gaucho1868b（Eugenio Courret，1868），看的是它以纪实照片处理劳作题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: 'Two things secure Gaucho1868b (Eugenio Courret, 1868) its place in the Central and South America sequence: its
+  documentary photograph medium and its comparability on the labour theme; set with works from elsewhere, photography traditions
+  can be seen in flux.'
 story_routes:
 - orientalism-countergaze
 technique_tags:
@@ -114,14 +111,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 中南美 sequence, dated 1868, for comparison with related works across periods.
+purpose_en: Gaucho1868b (Eugenio Courret, 1868) is added to the Central and South America sequence for its documentary photograph
+  treatment of the labour theme.
 collection_tier: core
-purpose_zh: 为中南美图像序列补充一件纪实照片样本，年代著录为1868，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 作为中南美的纪实照片例证，Gaucho1868b（1868）可与本序列人间主题下的作品并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Gaucho1868b](https://photo19c.chenhua.net/photos/1860s/auto-edf40d26-6524a35c.jpg)

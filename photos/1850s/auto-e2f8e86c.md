@@ -85,17 +85,14 @@ note: '一张约 1850–1900 年间的蛋白印相照片，源站荷兰文题名
   看这张照片先找建筑与花园的中轴线：对称是这张照片的全部语言——泰姬陵被拍成「完美对称」的图腾，而这种拍法本身，就是它被纳入全球图像史的方式；19 世纪的每张正面照，都在为这个图腾添一块砖。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Gezicht op de Taj Mahal in Agra Agra-Taj-Mahal front view》，作者或署名为Rijksmuseum，年代著录为1850。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An albumen print from about 1850–1900, with the Dutch title "Gezicht op de Taj Mahal in Agra" - front view
-  of the Taj Mahal. The author is unknown, the shooting location is not recorded, the collection of the Rijksmuseum of the
-  Netherlands (No. RP-F-F02432), open through Wikimedia Commons, CC0; the carrier is an albumen print, mounted on paper and
-  cardboard.
-
-  The frontal photo is the most standard image of the Taj Mahal: white marble, central dome, four minarets, symmetrical gardens
-  and waterways - in the mid-to-late 19th century, this was a must-photograph for tourists, and it was also the def'
-why_here_zh: 《Gezicht op de Taj Mahal in Agra Agra-Taj-Mahal fro》（Rijksmuseum，1850）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Gezicht op de Taj Mahal in Agra Agra-Taj-Mahal front view (Rijksmuseum, 1850) adds a 纪实照片 sample to the 南亚 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Gezicht op de Taj Mahal in Agra Agra-Taj-Mahal front view（Rijksmuseum，1850）收在人间主题之下，南亚，纪实照片，街巷题材。它可与同地区及跨年代的街巷题材作品对照，看同一种题材怎样被不同的纪实照片处理。
+description_en: The South Asia work Gezicht op de Taj Mahal in Agra Agra-Taj-Mahal front view (Rijksmuseum, 1850) is made
+  in documentary photograph. Note the arrangement of the subject, the setting behind it, and the grain and marks particular
+  to the documentary photograph.
+why_here_zh: 南亚序列用Gezicht op de Taj Mahal in Agra Agra-Taj-Mahal front view（Rijksmuseum，1850）来代表纪实照片在街巷题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: 'Two things secure Gezicht op de Taj Mahal in Agra Agra-Taj-Mahal front view (Rijksmuseum, 1850) its place in
+  the South Asia sequence: its documentary photograph medium and its comparability on the streets theme; set with works from
+  elsewhere, photography traditions can be seen in flux.'
 story_routes:
 - children-mothers-family
 technique_tags:
@@ -117,14 +114,17 @@ related:
 - aic-darjeeling-india-1860
 - cma-bullock-cart-delhi-1863
 - cma-shimla-and-the-taj-mahal-1860
-purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated 1850, for comparison with related works across periods.
+purpose_en: In the South Asia sequence, Gezicht op de Taj Mahal in Agra Agra-Taj-Mahal front view (Rijksmuseum, 1850) serves
+  as a documentary photograph example of streets imagery.
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为1850，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Gezicht op de Taj Mahal in Agra Agra-Taj-Mahal front view为南亚序列的纪实照片注脚：Rijksmuseum，1850，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Gezicht op de Taj Mahal in Agra Agra-T](https://photo19c.chenhua.net/photos/1850s/auto-e2f8e86c-9317440d.jpg)

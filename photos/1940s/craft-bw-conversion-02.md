@@ -7,7 +7,7 @@ review_status: clean
 title: Ansel Adams - Farm workers and Mt. Williamson.jpg
 title_zh: 亚当斯：农工与威廉姆森山
 year: 1943
-date_label: 1943 date QS:P571,+1943-00-00T00:00:00Z/9
+date_label: '1943'
 era: 20世纪
 kind: 历史影像
 theme: 历史
@@ -67,16 +67,14 @@ note: '一张安塞尔·亚当斯 1943 年拍摄的农工与威廉姆森山黑�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 45a1ad2ab80b519b79d84d7154535938c1198cd8fd38c43c5b5ca6491012a2ec
-description_zh: 本页是一件收录于北美图像序列的摄影文献《亚当斯：农工与威廉姆森山》，作者或署名为Ansel Adams，年代著录为1943 date QS:P571,+1943-00-00T00:00:00Z/。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An Ansel Adams 1943 black and white photograph of farmworkers and Mount Williamson: Record source Wikimedia
-  Commons, public domain. The picture shows agricultural and industrial scenes at the foot of Mount Williamson in the Sierra
-  Nevada Mountains - Adams shot a large number of agricultural and labor images for the Farm Security Administration (FSA''s
-  visual archive extension) and personal projects in the 1940s; the conversion from color scenes to black and white tones
-  is essentially a weighted reorganization of red, green and blue channels: green vegetation darkens in black and white, red
-  and'
-why_here_zh: 《亚当斯：农工与威廉姆森山》（Ansel Adams，1943 date QS:P571,+1943-00-00T00:00:00Z/9）为北美序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Ansel Adams - Farm workers and Mt. Williamson.jpg (Ansel Adams, 1943 date QS:P571,+1943-00-00T00:00:00Z/9) adds
-  a 摄影 sample to the 北美 sequence for comparison across periods, media and visual conventions.
+description_zh: Ansel Adams - Farm workers and Mt. Williamson.jpg（Ansel Adams，1943）是一件北美摄影作品，题材为风景。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: Ansel Adams - Farm workers and Mt. Williamson.jpg (Ansel Adams, 1943) is a work from North America in photography
+  on the landscape theme. Composition, light and the handling of the material all reward a close look; catalogue details follow
+  the source page.
+why_here_zh: Ansel Adams - Farm workers and Mt. Williamson.jpg（Ansel Adams，1943）进入北美序列，补的是摄影与风景题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: 'Adding Ansel Adams - Farm workers and Mt. Williamson.jpg (Ansel Adams, 1943) to the North America sequence has
+  to do with photography and landscape: it gives this thread one more comparable work and gives transregional comparison a
+  foothold.'
 story_routes:
 - children-mothers-family
 technique_tags:
@@ -98,8 +96,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 摄影 sample to the 北美 sequence, dated 1943 date QS:P571,+1943-00-00T00:00:00Z/9, for comparison with related
-  works across periods.
+purpose_en: Adds a photography work to the North America sequence — Ansel Adams - Farm workers and Mt. Williamson.jpg (Ansel
+  Adams, 1943) — for comparison with related entries.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 20century
@@ -110,10 +108,13 @@ image_bytes: 613084
 image_original_sha256: f8a87d0716ab48b1d91622a5b429c436e112e65095e76d602e8d406ba98225e5
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件摄影样本，年代著录为1943 date QS:P571,+1943-00-00T00:00:00Z/9，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Ansel Adams - Farm workers and Mt. Williamson.jpg（Ansel Adams，1943）是北美序列新收的摄影样本，可与历史主题下的其他作品互看。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+date_label_en: '1943'
 ---
 
 

@@ -84,18 +84,15 @@ note: '一张约 1890 至 1900 年的照片：三个孩子在后院玩玩具。�
   看这张照片先找玩具的形制：三轮车的木轮与黄包车的拉杆，都是 1890 年代工业设计的儿童版；再看孩子的姿势差异——坐者、拉者、旁观者，游戏的分工一目了然；最后看后院的植被与围栏，那是殖民地家庭的户外空间。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《StateLibQld 2 201815 Three children playing with their toys in the backyard, 189》，作者或署名为Muller,
-  E，年代著录为1890。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo circa 1890-1900 of three children playing with toys in the backyard. Record signed M. Muller (E),
-  John Oxley Library, State Library of Queensland, accession number StateLibQld 2 201815, available via Wikimedia Commons,
-  in the public domain. The source station description describes: The boy on the right is sitting on a tricycle, and another
-  child is pulling his younger brother in a rickshaw (rickshaw); toys on the ground include rocking horses.
-
-  Children''s photography at the end of the 19th century was shifting from "commemorative portraits" to "life snapshots":
-  the tricycle was a new ty'
-why_here_zh: 《StateLibQld 2 201815 Three children playing with t》（Muller, E，1890）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: StateLibQld 2 201815 Three children playing with their toys in the bac (Muller, E, 1890) adds a 纪实照片 sample to
-  the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: 作为跨地域的一件纪实照片，StateLibQld 2 201815 Three children playing with their toys in the backyard, 1890-1900（Muller,
+  E，1890）把面孔题材放在人间主题里呈现。看画面时可先找到视线落点，再看纪实照片的材质怎样改变观看的节奏。
+description_en: 'StateLibQld 2 201815 Three children playing with their toys in the backyard, 1890-1900 (Muller, E, 1890)
+  is executed in documentary photograph and belongs to the faces theme of transregional. There is much to compare: the placing
+  of the subject, the handling of empty space and the texture of the material.'
+why_here_zh: StateLibQld 2 201815 Three children playing with their toys in the backyard, 1890-1900归入跨地域序列，着眼点在纪实照片与面孔两个面向：1890的这件作品可与同序列跨时段条目对照，也让跨地域摄影的脉络多一个坐标。
+why_here_en: 'Adding StateLibQld 2 201815 Three children playing with their toys in the backyard, 1890-1900 (Muller, E, 1890)
+  to the transregional sequence has to do with documentary photograph and faces: it gives this thread one more comparable
+  work and gives transregional comparison a foothold.'
 story_routes:
 - orientalism-countergaze
 technique_tags:
@@ -117,14 +114,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1890, for comparison with related works across periods.
+purpose_en: In the transregional sequence, StateLibQld 2 201815 Three children playing with their toys in the backyard, 1890-1900
+  (Muller, E, 1890) serves as a documentary photograph example of faces imagery.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1890，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 1890的跨地域纪实照片参照：StateLibQld 2 201815 Three children playing with their toys in the backyard, 1890-1900，可与相邻时段的作品并置阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![StateLibQld 2 201815 Three children pl](https://photo19c.chenhua.net/photos/1890s/auto-66dbad66-e58ac13b.jpg)

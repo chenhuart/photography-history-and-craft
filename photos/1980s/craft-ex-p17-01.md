@@ -8,7 +8,7 @@ title: A photographer uses a print enlarger while processing film inside a lab a
   Tara II (Big Pine) operation - DPLA - debcbfcbd9a9b0848113bf584ada760d.jpeg
 title_zh: 实验室里的放大机操作
 year: 1983
-date_label: 23 October 1983 date QS:P571,+1983-10-23T00:00:00Z/11
+date_label: '1983-10-23'
 era: 20世纪
 kind: 当代
 theme: 技艺
@@ -71,17 +71,18 @@ note: '一张 1983 年 10 月 23 日洪都拉斯 Ahuas Tara II（Big Pine）行�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: aac3ca7666744323cba78c1684883689f7a03a52dd4fda16a5769b4084e89746
-description_zh: 本页是一件收录于北美图像序列的彩色照片文献《实验室里的放大机操作》，作者或署名为Department of Defense. American Forces I，年代著录为23 October 1983 date
-  QS:P571,+1983-10-23。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo enlarged by a photographer in the laboratory of the U.S. Consulate in Honduras during Operation Ahuas
-  Tara II (Big Pine) on October 23, 1983: Records from the U.S. Department of Defense (DOD 1994), made public domain via Wikimedia
-  Commons via the Digital Public Library (DPLA). The picture shows a photographer using an enlarger to print pictures in the
-  laboratory - the test strips are at hand: the enlarged exposure starts with the test strips, which is the iron law of the
-  darkroom; the printing conditions in the consulate laboratory are limited, and the photographer completes the entire'
-why_here_zh: 《实验室里的放大机操作》（Department of Defense. Ameri，23 October 1983 date QS:P571,+1983-10-23T00:00:00Z/11）为北美序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: A photographer uses a print enlarger while processing film inside a la (Department of Defense. American For,
-  23 October 1983 date QS:P571,+1983-10-23T00:00:00Z/11) adds a 彩色照片 sample to the 北美 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: Department of Defense. American Forces Information Service. Defense Visual Information Center. 1994的A photographer
+  uses a print enlarger while processing film inside a lab at the American Consulate during the Ahuas Tara II (Big Pine) operation
+  - DPLA - debcbfcbd9a9b0848113bf584ada760d.jpeg（1983）以彩色照片呈现技艺题材，属于北美的技艺一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: A photographer uses a print enlarger while processing film inside a lab at the American Consulate during the
+  Ahuas Tara II (Big Pine) operation - DPLA - debcbfcbd9a9b0848113bf584ada760d.jpeg (Department of Defense. American Forces
+  Information Service. Defense Visual Information Center. 1994, 1983) is a colour photograph work from North America on the
+  技艺 theme, set with the craft works of the sequence. Begin with the overall layout, then move to local detail and surface.
+why_here_zh: 在北美序列中，这件彩色照片被当作技艺题材的样本；同地区与跨地域条目都可与它对照，摄影传统在不同年代的变化由此显形。同序列的相邻年代条目都可以拿来与它对照。把它放回这一脉络，能看出材料与观看方式上的差别。
+why_here_en: 'A photographer uses a print enlarger while processing film inside a lab at the American Consulate during the
+  Ahuas Tara II (Big Pine) operation - DPLA - debcbfcbd9a9b0848113bf584ada760d.jpeg (Department of Defense. American Forces
+  Information Service. Defense Visual Information Center. 1994, 1983) joins the North America sequence because it pairs colour
+  photograph with the 技艺 theme: it can be read against entries from other periods and other regions alike.'
 story_routes:
 - pilgrimage-trade-colonization
 technique_tags:
@@ -103,8 +104,10 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 北美 sequence, dated 23 October 1983 date QS:P571,+1983-10-23T00:00:00Z/11, for comparison
-  with related works across periods.
+purpose_en: Adds A photographer uses a print enlarger while processing film inside a lab at the American Consulate during
+  the Ahuas Tara II (Big Pine) operation - DPLA - debcbfcbd9a9b0848113bf584ada760d.jpeg (Department of Defense. American Forces
+  Information Service. Defense Visual Information Center. 1994, 1983) to the North America sequence as a colour photograph
+  sample for comparison across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 20century
@@ -115,10 +118,15 @@ image_bytes: 276569
 image_original_sha256: feae62775d349e6f93ba7738a038c1b02555d3aeaa78173ba50002f01d12d169
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件彩色照片样本，年代著录为23 October 1983 date QS:P571,+1983-10-23T00:00:00Z/11，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以A photographer uses a print enlarger while processing film inside a lab at the American Consulate during the
+  Ahuas Tara II (Big Pine) operation - DPLA - debcbfcbd9a9b0848113bf584ada760d.jpeg为北美序列的彩色照片注脚：Department of Defense. American
+  Forces Information Service. Defense Visual Information Center. 1994，1983，可与同地区及跨地域条目并读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+date_label_en: '1983-10-23'
 ---
 
 ![实验室里的放大机操作](https://upload.wikimedia.org/wikipedia/commons/8/83/A_photographer_uses_a_print_enlarger_while_processing_film_inside_a_lab_at_the_American_Consulate_during_the_Ahuas_Tara_II_%28Big_Pine%29_operation_-_DPLA_-_debcbfcbd9a9b0848113bf584ada760d.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)

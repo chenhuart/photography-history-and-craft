@@ -74,17 +74,14 @@ note: '一张 1879 年的纪实照片：「Untitled (Portrait of a Woman)」—�
   看这张照片先看光与背景：面部哪一侧受光、背景如何把人物「切」出来——Carjat 一脉的肖像传统，是把一张脸当舞台来打光；再留意人物的手或饰物，那往往是摄影师留给性格的线索。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Untitled (Portrait of a Woman)》，作者或署名为Etienne Carjat，年代著录为1879。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1879 documentary photograph: "Untitled (Portrait of a Woman)" - an untitled portrait of a woman. Recorded
-  as Etienne Carjat (French, 1828–1906), Source: Cleveland Museum of Art, Accession No. 2017.8.2, Open CC0 1.0. The source
-  station is recorded in a simplified form, and the pictures are described in accordance with the title and the conventions
-  of this batch of photos.
-
-  Carjat is a famous portrait photographer and cartoonist in Paris. His studio has long been engaged in portraits of celebrities.
-  His clients include poets, actors and dignitaries. His portraits were made into prints and wide'
-why_here_zh: 《Untitled (Portrait of a Woman)》（Etienne Carjat，1879）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Untitled (Portrait of a Woman) (Etienne Carjat, 1879) adds a 纪实照片 sample to the 跨地域 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: Untitled (Portrait of a Woman)（Etienne Carjat，1879）是一件跨地域纪实照片作品，题材为面孔。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: A documentary photograph work from a transregional context, Untitled (Portrait of a Woman) (Etienne Carjat,
+  1879) presents the faces theme under the human world. Find where the eye settles first, then see how the documentary photograph
+  surface changes the pace of looking.
+why_here_zh: 在跨地域的面孔题材条目之间，Untitled (Portrait of a Woman)（Etienne Carjat，1879）以纪实照片的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: In the transregional sequence, Untitled (Portrait of a Woman) (Etienne Carjat, 1879) is used as a documentary
+  photograph sample of the faces theme; entries from the same region and from elsewhere can be set against it, making shifts
+  in photography tradition visible.
 story_routes:
 - body
 technique_tags:
@@ -106,14 +103,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1879, for comparison with related works across periods.
+purpose_en: Untitled (Portrait of a Woman) (Etienne Carjat, 1879) takes a documentary photograph spot in the transregional
+  sequence, linking works of the same region across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1879，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 跨地域序列的纪实照片一栏里添上Untitled (Portrait of a Woman)（Etienne Carjat，1879），供同题材作品交错参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Untitled (Portrait of a Woman)](https://photo19c.chenhua.net/photos/1870s/cle-12b15de1-757e2039.jpg)

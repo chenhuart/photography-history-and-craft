@@ -83,17 +83,14 @@ note: '一张 1930 年代的施工纪实照片：胡佛水坝工地上的印第�
   看这张照片先找劳工的工种与位置——施工中的族群构成；一张照片里的工人，是大型工程社会史的底层证据。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Indian laborer at Boulder Dam during construction - NARA - 298637》，作者或署名为作者不详（源站未著录），年代著录为1930s。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary construction photo from the 1930s: Indian laborers at the Hoover Dam site. Image from the U.S.
-  National Archives (No. NARA 298637); Source Note: Related records document George LaVatta''s activities as an Organizational
-  Field Agent in the 1930s, including agency construction records, Bureau of Indian Affairs reorganization documents, and
-  Indian school photos and reports. Unattributed record, released via Wikimedia Commons, public domain.
-
-  The main subject of the picture is labor: Indian workers in the construction environment constitute the scene; the archival
-  captions classify the'
-why_here_zh: 《Indian laborer at Boulder Dam during construction 》（作者不详（源站未著录），1930s）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Indian laborer at Boulder Dam during construction - NARA - 298637 (作者不详（源站未著录）, 1930s) adds a 纪实照片 sample to
-  the 北美 sequence for comparison across periods, media and visual conventions.
+description_zh: Indian laborer at Boulder Dam during construction - NARA - 298637（佚名，1930s）是一件北美纪实照片作品，题材为劳作。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: A documentary photograph work from North America, Indian laborer at Boulder Dam during construction - NARA
+  - 298637 (an unknown maker, 1930s) presents the labour theme under the human world. Find where the eye settles first, then
+  see how the documentary photograph surface changes the pace of looking.
+why_here_zh: 在北美的劳作题材条目之间，Indian laborer at Boulder Dam during construction - NARA - 298637（佚名，1930s）以纪实照片的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: Indian laborer at Boulder Dam during construction - NARA - 298637 was chosen to give the North America sequence
+  a documentary photograph work on the labour theme (an unknown maker, 1930s); it reads well against entries from the same
+  region and from other periods.
 story_routes:
 - pilgrimage-trade-court
 technique_tags:
@@ -115,14 +112,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1930s, for comparison with related works across periods.
+purpose_en: Adds an unknown maker's Indian laborer at Boulder Dam during construction - NARA - 298637 (1930s) to the North
+  America sequence as a further documentary photograph sample to read alongside related works.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1930s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为北美序列添一件纪实照片：Indian laborer at Boulder Dam during construction - NARA - 298637，佚名，1930s——可与跨年代条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Indian laborer at Boulder Dam during construction - NARA - 298637](https://photo20c.chenhua.net/photos/1930s/auto-6102eedb-95e7b121.jpg)

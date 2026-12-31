@@ -64,17 +64,18 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Lusha Nelson - a42491abce.jpg；Public domain；数字复制件。
-description_zh: 在美洲的美洲历史摄影脉络里，《Lusha Nelson - a42491abce》（Lusha Nelson，约1939年）是一件以画意摄影完成的日常题材作品。读图时可以把它当作一次视觉选择的记录：画面保留了哪些细节、舍弃了哪些信息，画意摄影的材质又如何改变观看节奏，都可以与来源页的档案说明互相印证。
-description_en: 'Lusha Nelson - a42491abce by Lusha Nelson (c. 1939) is a Pictorialist photograph work in the Historical photography
-  of The Americas tradition of the Americas. The image opens a everyday life theme: consider how the main subject is framed,
-  how space and colour are organised, and how the source record documents the object.'
-note: 在美洲的美洲历史摄影脉络里，《Lusha Nelson - a42491abce》（Lusha Nelson，约1939年）是一件以画意摄影完成的日常题材作品。读图时可以把它当作一次视觉选择的记录：画面保留了哪些细节、舍弃了哪些信息，画意摄影的材质又如何改变观看节奏，都可以与来源页的档案说明互相印证。
-purpose_zh: 为美洲序列补充一件画意摄影样本，扩展该地区在1939年前后的图像脉络，并与相关作品形成对读。
-purpose_en: Adds a Pictorialist photograph sample to the the Americas sequence, broadening the region's visual record around
-  1939 and supporting comparison with related works.
-why_here_zh: 《Lusha Nelson - a42491abce》（Lusha Nelson，约1939年）纳入美洲图像序列，作为画意摄影与日常题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察美洲历史摄影在不同年代与媒介条件下的延续与变化。
-why_here_en: In the the Americas sequence, Lusha Nelson - a42491abce (Lusha Nelson, 1939) serves as a Pictorialist photograph
-  example of everyday life imagery and a point of comparison with related works from the same region and across regions.
+description_zh: 作为美洲的一件画意摄影，《Lusha Nelson - a42491abce》（Lusha Nelson，1939）把日常题材放在人间主题里呈现。看画面时可先找到视线落点，再看画意摄影的材质怎样改变观看的节奏。
+description_en: Lusha Nelson's Lusha Nelson - a42491abce (1939) renders the daily life theme in pictorial photography, within
+  the human world line of the Americas. Note how the view is framed, what is kept and what is left out, and the marks the
+  material leaves.
+note: 作为美洲的一件画意摄影，《Lusha Nelson - a42491abce》（Lusha Nelson，1939）把日常题材放在人间主题里呈现。看画面时可先找到视线落点，再看画意摄影的材质怎样改变观看的节奏。
+purpose_zh: 作为美洲的画意摄影例证，《Lusha Nelson - a42491abce》（1939）可与本序列人间主题下的作品并读。
+purpose_en: In the Americas sequence, Lusha Nelson - a42491abce (Lusha Nelson, 1939) serves as a pictorial photography example
+  of daily life imagery.
+why_here_zh: 给美洲序列添上《Lusha Nelson - a42491abce》（Lusha Nelson，1939），理由与画意摄影和日常有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: Lusha Nelson's Lusha Nelson - a42491abce (1939) appears in the Americas sequence for the texture of its pictorial
+  photography and its handling of the daily life theme; placed with works from other periods, lines of continuity and break
+  become clearer.
 story_routes:
 - landscape-empire-survey
 - social-documentary
@@ -153,26 +154,31 @@ commons_verification:
   description: 'Lusha Nelson, Babs Lee, Vogue Beauty Editor, 1937, Vintage gelatin silver print, 10" x 8". Artist''s credit
     stamped on verso. Conde Nast stamps on verso with model and date in pencil. Numbered in pencil on verso. Artist Biography:
     Lusha Nels'
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+year_audit_round: 45
+year_audit_class: matched_creation_year
+year_audit_note: 年份与 Commons 文件页著的 created before 1939 一致。
 ---
 
 ## 中文
 
 ![《Lusha Nelson - a42491abce》](https://photo20c.chenhua.net/photos/1930s/curated-ame-1939-lusha-nelson-a42491abce-59c09f-1cb8da30.jpg)
 
-在美洲的美洲历史摄影脉络里，《Lusha Nelson - a42491abce》（Lusha Nelson，约1939年）是一件以画意摄影完成的日常题材作品。读图时可以把它当作一次视觉选择的记录：画面保留了哪些细节、舍弃了哪些信息，画意摄影的材质又如何改变观看节奏，都可以与来源页的档案说明互相印证。
+作为美洲的一件画意摄影，《Lusha Nelson - a42491abce》（Lusha Nelson，1939）把日常题材放在人间主题里呈现。看画面时可先找到视线落点，再看画意摄影的材质怎样改变观看的节奏。
 
 美洲的图像历史跨越多种媒介、语言与政治共同体。画意摄影作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 美洲图像史横跨前哥伦布时期的玛雅、特奥蒂瓦坎、莫切壁画与手抄本，殖民时期新西班牙、秘鲁/库斯科、基多和巴西的宗教画与种姓图，19世纪民族风景与历史画，以及美国现代主义、墨西哥壁画运动、拉美、加勒比和加拿大的现当代绘画。阅读时需要关注殖民权力、奴隶制、移民与土地问题如何进入图像。
 
-本条目为尘画全球绘画史与摄影史扩充计划（2026-12-29）收录条目，目的是补入美洲的画意摄影样本，用于扩展该地区在1939年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+条目信息据维基共享资源文件页与许可元数据核录（2026-12-29），作品的原作版权状态按其上的标注。本页不对公版或开放许可原作主张新的版权，亦不把图像当作真伪、断代或归属的最终结论。
 
 ## English
 
 ![Lusha Nelson - a42491abce](https://photo20c.chenhua.net/photos/1930s/curated-ame-1939-lusha-nelson-a42491abce-59c09f-1cb8da30.jpg)
 
-Lusha Nelson - a42491abce by Lusha Nelson (c. 1939) is a Pictorialist photograph work in the Historical photography of The Americas tradition of the Americas. The image opens a everyday life theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+Lusha Nelson's Lusha Nelson - a42491abce (1939) renders the daily life theme in pictorial photography, within the human world line of the Americas. Note how the view is framed, what is kept and what is left out, and the marks the material leaves.
 
 The visual history of The Americas spans many media, languages and political communities. Pictorialist photograph works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 
-The record was added in the 29 December 2026 global painting-history expansion and photography companion batch to broaden coverage of 美洲. It is compiled from the Wikimedia Commons file page and its license metadata (checked 29 December 2026); image rights follow the source page's marking (Public domain). The record does not claim a new copyright in the underlying work and is not a final attribution or dating judgement. Look first at framing, pose, dress and setting, then verify photographer, date, process and collection on the source page, attending to the relation between photographer and sitter.
+Source: the Wikimedia Commons file page and its licence metadata (checked 29 December 2026); title, maker, date and medium follow that page, and the copyright status of the underlying work is as marked there. This page claims no new copyright in the public-domain or openly licensed work and is not a final attribution or dating judgement.

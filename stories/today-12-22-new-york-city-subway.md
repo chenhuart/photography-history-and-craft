@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Heavily_tagged_subway_car_in_NY.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:City_Hall_Subway_station.jpg
 chapters:
 - title: 缘起
   text: 纽约地铁自开通以来在每天大部分时间里都提供全天候的服务，除非出现紧急情况和灾难。按年乘客量计算，纽约地铁是西半球和西方世界最繁忙的地铁系统，也是世界上第十一位最繁忙的地铁系统。纽约地铁在2025年运载了2,314,388,000无关联且非独立人次，于1985年开始计算每日运量后在2015年10月29日以超过620万人次写下单日运量最多纪录。
@@ -44,9 +46,10 @@ chapters:
     caption: 纽约地铁 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 83
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 纽约地铁（英语：New York City Subway）是美国纽约市的地铁系统，为曼哈顿、布鲁克林、皇后区和布朗克斯提供服务。纽约地铁于1904年10月27日开通，它是世界上最古老的公共交通系统之一，也是使用率最高的地铁系统之一，更是车站总数量第二多的地铁系统（仅次于北京地铁），目前拥有运营中的车站472个（如将通过换乘连接的车站算作一个站，则有423个）。 纽约地铁由纽约市政府所有，并出租予纽约市公共运输局使用，该局是州立大都会运输署（MTA）的辅属机构。

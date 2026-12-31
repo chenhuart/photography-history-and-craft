@@ -85,17 +85,14 @@ note: '一帧 1972 年 12 月的航天影像：阿波罗 17 号「蓝色弹珠�
   补充：画面中南极白色极冠在上，地中海区域可见，为原始朝向版本；帧编号 AS17-148-22727，出自 NASA 档案。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《Apollo 17 Blue Marble original orientation (AS17-148-22727)》，作者或署名为NASA，年代著录为1972。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A space image from December 1972: the original orientation version of the Apollo 17 "Blue Marble", numbered
-  AS17-148-22727. NASA''s original description stated: This is an image of the Earth as the spacecraft sails toward the moon.
-  The picture extends from the Mediterranean area to the Antarctic polar cap. This is the first time that the Apollo track
-  has brought the Antarctic polar cap into the lens. Record attribution NASA, public domain.
-
-  The common "blue marble" is a rotated version with the South Pole facing down; this frame retains the original orientation,
-  with the South Pole on top. There'
-why_here_zh: 《Apollo 17 Blue Marble original orientation (AS17-1》（NASA，1972）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Apollo 17 Blue Marble original orientation (AS17-148-22727) (NASA, 1972) adds a 航天影像 sample to the 太空 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: 太空的远方题材作品Apollo 17 Blue Marble original orientation (AS17-148-22727)（NASA，1972）以航天影像完成。读这张图时不妨留意主体的安排、背景的衬托，以及航天影像特有的质感与痕迹。
+description_en: Under the cosmos comes the spaceflight image work Apollo 17 Blue Marble original orientation (AS17-148-22727)
+  (NASA, 1972) from space, on the distance theme. Watch how the eye is led, how light and dark are spread, and how the surface
+  of the material reads.
+why_here_zh: Apollo 17 Blue Marble original orientation (AS17-148-22727)（NASA，1972）被收进太空序列，看重的是它的航天影像质地与远方题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: In the space sequence, Apollo 17 Blue Marble original orientation (AS17-148-22727) (NASA, 1972) serves as an
+  example of spaceflight image and distance imagery; set against works from the same region and elsewhere, it shows how photography
+  conventions carried on and changed over time.
 story_routes:
 - gold-screen-decoration
 technique_tags:
@@ -117,14 +114,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1972, for comparison with related works across periods.
+purpose_en: Within the space sequence, Apollo 17 Blue Marble original orientation (AS17-148-22727) (NASA, 1972) provides a
+  spaceflight image point of comparison on the distance theme.
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1972，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Apollo 17 Blue Marble original orientation (AS17-148-22727)（NASA，1972）收入太空序列，让航天影像在这一段年代里有了可比对的一件。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Apollo 17 Blue Marble original orienta](https://photo20c.chenhua.net/photos/1970s/auto-d4c0bef5-cb56ebaf.jpg)

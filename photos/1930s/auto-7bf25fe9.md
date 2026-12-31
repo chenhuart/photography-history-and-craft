@@ -82,17 +82,14 @@ note: '一张 1934 年 9 月 27 日的纪实照片：从亚利桑那侧望向 Ne
   看这张照片先数进水塔与起重机——四塔三吊的布局；一张照片里的水工群，是混凝土时代的空间逻辑。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Construction Intake Towers Hoover Dam 1934》，作者或署名为U.S. National Archives，年代著录为1934。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo from September 27, 1934: Looking from the Arizona side to the Nevada side, all four intake
-  towers, three cranes, Boulder Dam on the left and Nevada spillway on the right are visible. Image from the U.S. National
-  Archives (No. 31-al21-154), Boulder Canyon. Unattributed record, released via Wikimedia Commons, public domain.
-
-  The main body of the picture is the hydraulic construction complex: four water inlet towers, cranes, dams and spillways
-  are in the same frame; the recorded orientation label (looking from the Arizona side to the Nevada side) illustrates the
-  nature of the p'
-why_here_zh: 《Construction Intake Towers Hoover Dam 1934》（U.S. National Archives，1934）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Construction Intake Towers Hoover Dam 1934 (U.S. National Archives, 1934) adds a 纪实照片 sample to the 北美 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: 北美的人间主题下收有劳作题材的纪实照片作品Construction Intake Towers Hoover Dam 1934（U.S. National Archives，1934）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: Construction Intake Towers Hoover Dam 1934 (U.S. National Archives, 1934) is a documentary photograph work
+  from North America, belonging to the labour theme under the human world. Look first at how the subject is arranged and how
+  the surface of the documentary photograph is handled; title, maker and date follow the source record.
+why_here_zh: 在北美序列中，Construction Intake Towers Hoover Dam 1934（U.S. National Archives，1934）被当作纪实照片与劳作题材的样本使用；同地区与跨地域条目都可与它对照，摄影传统在不同年代的变化由此显形。
+why_here_en: In the North America sequence, Construction Intake Towers Hoover Dam 1934 (U.S. National Archives, 1934) serves
+  as an example of documentary photograph and labour imagery; set against works from the same region and elsewhere, it shows
+  how photography conventions carried on and changed over time.
 story_routes:
 - light
 technique_tags:
@@ -114,14 +111,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1934, for comparison with related works across periods.
+purpose_en: Construction Intake Towers Hoover Dam 1934 (U.S. National Archives, 1934) takes a documentary photograph spot
+  in the North America sequence, linking works of the same region across periods.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1934，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Construction Intake Towers Hoover Dam 1934（U.S. National Archives，1934）补入北美序列，用来观察纪实照片在同一地区不同年代的变化。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Construction Intake Towers Hoover Dam 1934](https://photo20c.chenhua.net/photos/1930s/auto-7bf25fe9-e6d68d39.jpg)

@@ -85,17 +85,13 @@ note: '一帧约 1900 年的照片：墨尔本与都市工程局（Melbourne and
   看这幅图先找板球场与周边街道：运动场是 1900 年社区生活的锚点；再看地块划分的密度——那是城市从乡村向街区过渡的证据。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于大洋洲图像序列的纪实照片文献《East Melbourne 1900》，作者或署名为Melbourne and Metropolitan Board of Work，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph circa 1900: A detailed map of East Melbourne published by the Melbourne and Metropolitan Board
-  of Works in 1900, covering Jolimont Street, Swan Street, Jolimont Road and the Scotch College Cricket Ground, and later
-  republished by the East Melbourne Historical Society. Recorded attributable to Melbourne and Metropolitan Works, source
-  Wikimedia Commons, public domain.
-
-  Strictly speaking, this is a map rather than a photograph: it charts a neighborhood''s distribution of streets, parcels,
-  and institutions. At the turn of the century, East Melbourne was transforming from suburbia to urb'
-why_here_zh: 《East Melbourne 1900》（Melbourne and Metropolitan B，1900）为大洋洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: East Melbourne 1900 (Melbourne and Metropolitan Board of, 1900) adds a 纪实照片 sample to the 大洋洲 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: East Melbourne 1900（Melbourne and Metropolitan Board of Works，1900）收在人间主题之下，大洋洲，纪实照片，街巷题材。它可与同地区及跨年代的街巷题材作品对照，看同一种题材怎样被不同的纪实照片处理。
+description_en: Melbourne and Metropolitan Board of Works's East Melbourne 1900 (1900) renders the streets theme in documentary
+  photograph, within the human world line of Oceania. Note how the view is framed, what is kept and what is left out, and
+  the marks the material leaves.
+why_here_zh: 在大洋洲序列里，East Melbourne 1900（Melbourne and Metropolitan Board of Works，1900）是纪实照片与街巷题材的一件样本；与同地区及跨地域的作品对读，可看出大洋洲摄影在年代与媒介上的延续。
+why_here_en: East Melbourne 1900 was chosen to give the Oceania sequence a documentary photograph work on the streets theme
+  (Melbourne and Metropolitan Board of Works, 1900); it reads well against entries from the same region and from other periods.
 story_routes:
 - orientalism-countergaze
 technique_tags:
@@ -117,14 +113,17 @@ related:
 - curated-oce-1850-young-girl-with-portrait-of-geor-fd6bb5
 - curated-oce-1867-2405-clifton-suspension-bridge-a-05d8b6
 - curated-oce-1871-american-photographic-company-au-852c55
-purpose_en: Adds a 纪实照片 sample to the 大洋洲 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: 'A documentary photograph entry for the Oceania sequence: East Melbourne 1900 (Melbourne and Metropolitan Board
+  of Works, 1900), set beside works of the same region and period.'
 collection_tier: core
-purpose_zh: 为大洋洲图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以East Melbourne 1900（Melbourne and Metropolitan Board of Works，1900）补入大洋洲序列，用来观察纪实照片在同一地区不同年代的变化。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![East Melbourne 1900](https://photo20c.chenhua.net/photos/1900s/auto-d8471a5e-0b6f8776.jpg)

@@ -71,17 +71,16 @@ note: '一张 2013 年 4 月 16 日拍摄的长曝光照片：ND400 减 13 档�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: be7f7be34674383cde24f31a5789d377fbe497ac77ac1a6899082349602c4df4
-description_zh: 本页是一件收录于东亚图像序列的彩色照片文献《ND400 六秒长曝》，作者或署名为See-ming Lee from Hong Kong SAR, China，年代著录为2013-04-16 15:11。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A long exposure photo taken on April 16, 2013: a six-second long exposure with ND400 minus 13 stops, taken
-  by See-ming Lee from Hong Kong, licensed under CC BY 2.0; the "6-sec ND400" in the source site number records the filter
-  and duration of this exposure.
-
-  The original positioning is "the ticket to long exposure during the day": the sea surface is turned into fog during the
-  day - the ND filter makes long exposure possible, the six-second ND400 is used to turn the water into fog, and slow shutter
-  speed is also possible during the day. ND400 reduces the exposure by about 13 stops, and can expo'
-why_here_zh: 《ND400 六秒长曝》（See-ming Lee from Hong Kong ，2013-04-16 15:11）为东亚序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Wu Kai Sha Serenity (6-sec ND400 LE) - SML.20130416.6D.00721.SQ (86538 (See-ming Lee from Hong Kong SAR, Ch,
-  2013-04-16 15:11) adds a 彩色照片 sample to the 东亚 sequence for comparison across periods, media and visual conventions.
+description_zh: Wu Kai Sha Serenity (6-sec ND400 LE) - SML.20130416.6D.00721.SQ (8653839299).jpg（See-ming Lee from Hong Kong
+  SAR, China，2013-04-16 15:11）收在技艺主题之下，东亚，彩色照片，风景题材。它可与同地区及跨年代的风景题材作品对照，看同一种题材怎样被不同的彩色照片处理。
+description_en: The East Asia work Wu Kai Sha Serenity (6-sec ND400 LE) - SML.20130416.6D.00721.SQ (8653839299).jpg (See-ming
+  Lee from Hong Kong SAR, China, 2013-04-16 15:11) is made in colour photograph. Note the arrangement of the subject, the
+  setting behind it, and the grain and marks particular to the colour photograph.
+why_here_zh: 给东亚序列添上Wu Kai Sha Serenity (6-sec ND400 LE) - SML.20130416.6D.00721.SQ (8653839299).jpg（See-ming Lee from Hong
+  Kong SAR, China，2013-04-16 15:11），理由与彩色照片和风景有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: 'Wu Kai Sha Serenity (6-sec ND400 LE) - SML.20130416.6D.00721.SQ (8653839299).jpg (See-ming Lee from Hong Kong
+  SAR, China, 2013-04-16 15:11) joins the East Asia sequence because it pairs colour photograph with the landscape theme:
+  it can be read against entries from other periods and other regions alike.'
 story_routes:
 - faith
 technique_tags:
@@ -103,7 +102,8 @@ related:
 - aic-articles-of-china-1843
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
-purpose_en: Adds a 彩色照片 sample to the 东亚 sequence, dated 2013-04-16 15:11, for comparison with related works across periods.
+purpose_en: In the East Asia sequence, Wu Kai Sha Serenity (6-sec ND400 LE) - SML.20130416.6D.00721.SQ (8653839299).jpg (See-ming
+  Lee from Hong Kong SAR, China, 2013-04-16 15:11) serves as a colour photograph example of landscape imagery.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -114,10 +114,12 @@ image_bytes: 364105
 image_original_sha256: 27c884f408a524b0865d59bfec75630aeb354b7fddfb9285e57aedb55bb4342c
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为东亚图像序列补充一件彩色照片样本，年代著录为2013-04-16 15:11，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Wu Kai Sha Serenity (6-sec ND400 LE) - SML.20130416.6D.00721.SQ (8653839299).jpg（2013-04-16 15:11）放在东亚技艺主题下，作为彩色照片样本与同序列作品互参。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

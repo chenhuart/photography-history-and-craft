@@ -83,17 +83,14 @@ note: '一张 1909 年 4 月 7 日的纪实照片：「Robert Peary Sledge Party
   看这张照片先注意五面旗的位置与持旗人：冰面、旗、人与雪橇装备——一张合影里，一场远征的最高调时刻被定格；照片是证词，但不是裁决。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于极地图像序列的纪实照片文献《Photograph of the Robert Peary Sledge Party Posing with Flags at the North Pole》，作者或署名为作者不详（源站未著录），年代著录为1909。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo from April 7, 1909: "Robert Peary Sledge Party Posing with Flags at the North Pole" -
-  Robert Peary''s expedition sled party posing with flags at the North Pole. Record from the U.S. National Archives, Accession
-  No. 542472, in the public domain via Wikimedia Commons. The original standing record indicates the original caption: Ooqueh
-  carried the Naval Confederate flag, Ootah carried the D.K.E. Brotherhood flag, Matthew Henson carried the Polar flag, Egingwah
-  carried the D.A.R. Peace flag, and Seeglo carried the Red Cross flag.
-
-  The Pirie Expedition was the central event in the'
-why_here_zh: 《Photograph of the Robert Peary Sledge Party Posing》（作者不详（源站未著录），1909）为极地序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Photograph of the Robert Peary Sledge Party Posing with Flags at the N (作者不详（源站未著录）, 1909) adds a 纪实照片 sample
-  to the 极地 sequence for comparison across periods, media and visual conventions.
+description_zh: Photograph of the Robert Peary Sledge Party Posing with Flags at the North Pole（佚名，1909）收在人间主题之下，极地，纪实照片，街巷题材。它可与同地区及跨年代的街巷题材作品对照，看同一种题材怎样被不同的纪实照片处理。
+description_en: Photograph of the Robert Peary Sledge Party Posing with Flags at the North Pole (an unknown maker, 1909) comes
+  from the polar regions and is made in documentary photograph. It belongs to the streets theme under the human world; read
+  with other entries for differences in composition, light and material.
+why_here_zh: 在极地序列里，Photograph of the Robert Peary Sledge Party Posing with Flags at the North Pole（佚名，1909）是纪实照片与街巷题材的一件样本；与同地区及跨地域的作品对读，可看出极地摄影在年代与媒介上的延续。
+why_here_en: In the polar sequence, Photograph of the Robert Peary Sledge Party Posing with Flags at the North Pole (an unknown
+  maker, 1909) is used as a documentary photograph sample of the streets theme; entries from the same region and from elsewhere
+  can be set against it, making shifts in photography tradition visible.
 story_routes:
 - feast-chess-market
 technique_tags:
@@ -115,14 +112,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 极地 sequence, dated 1909, for comparison with related works across periods.
+purpose_en: Brings Photograph of the Robert Peary Sledge Party Posing with Flags at the North Pole (an unknown maker, 1909)
+  into the polar sequence as a documentary photograph reference point for the streets theme.
 collection_tier: core
-purpose_zh: 为极地图像序列补充一件纪实照片样本，年代著录为1909，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 极地序列又多了一件纪实照片：Photograph of the Robert Peary Sledge Party Posing with Flags at the North Pole（佚名，1909），可与街巷题材的其他作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Photograph of the Robert Peary Sledge Party Posing with Flags at the North Pole](https://photo20c.chenhua.net/photos/1900s/auto-0fdfe916-44f8c770.jpg)

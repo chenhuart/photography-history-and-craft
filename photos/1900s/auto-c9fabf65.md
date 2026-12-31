@@ -75,17 +75,13 @@ note: '一张 1900 年的纪实照片：圣彼得斯堡的 Sennaya 广场（Senn
   广场周边在 19 世纪末是干草市场与手工业区，人流混杂。世纪之交的圣彼得堡影像多由职业摄影师拍摄，用于相册与明信片发行，是研究帝国首都城市面貌的常用材料。圣彼得堡的中心广场在世纪之交是帝国权力的展示面：建筑立面、广场铺装与人流共同构成首都的形象。这类照片经相册与明信片发行，是研究沙俄末期城市面貌的常用图像。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Sennaia-1900》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo from 1900: Sennaya Square in St. Petersburg. Record attributed to unknown author, public
-  domain via Wikimedia Commons; taken in 1900.
-
-  The source station description is brief: Sennaya Square in St. Petersburg, 1900. Sennaya Square is one of the old city centers
-  of St. Petersburg. It was surrounded by Haymarket and densely populated areas at the end of the 19th century. Most of the
-  images of Russian cities at the turn of the century were taken by professional photographers and used for photo albums and
-  postcards. When looking at this photo, first notice the openness of the sq'
-why_here_zh: 《Sennaia-1900》（作者不详（源站未著录），1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Sennaia-1900 (作者不详（源站未著录）, 1900) adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods, media
-  and visual conventions.
+description_zh: 作为跨地域的一件纪实照片，Sennaia-1900（佚名，1900）把街巷题材放在人间主题里呈现。看画面时可先找到视线落点，再看纪实照片的材质怎样改变观看的节奏。
+description_en: Sennaia-1900 (an unknown maker, 1900) — documentary photograph from a transregional context, streets theme,
+  listed under the human world. Composition, light and material can all serve as entry points for comparison with other works
+  in the sequence.
+why_here_zh: Sennaia-1900（佚名，1900）之所以在跨地域序列里，是因为它把街巷题材做成了纪实照片的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。与跨地域的条目并置时，年代与媒介造成的差异更清楚。
+why_here_en: Sennaia-1900 (an unknown maker, 1900) is in the transregional sequence because it turns the streets theme into
+  a documentary photograph image; read with other entries, differences of period and medium come to the fore.
 story_routes:
 - continuous-narrative
 technique_tags:
@@ -107,14 +103,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Sennaia-1900 (an unknown maker, 1900) joins the transregional sequence as a documentary photograph point of reference
+  on the streets theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为跨地域序列添一件纪实照片：Sennaia-1900，佚名，1900——可与跨年代条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Sennaia-1900](https://photo20c.chenhua.net/photos/1900s/auto-c9fabf65-87a4b84d.jpg)

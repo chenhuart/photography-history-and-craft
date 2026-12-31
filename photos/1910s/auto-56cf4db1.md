@@ -74,15 +74,14 @@ title_note: 按源站描述补全题名
 note: 一张 1910 年拍摄的纪实照片：日本赤十字社总部，东京，作者为望月小太郎。照片出自《今日日本：1910 年伦敦英日博览会纪念册》，由东京的自由新闻社出版，来源为维基共享资源，公有领域。1910 年伦敦英日博览会展出日本的商品、工艺与文化，纪念册是面向英国读者的图像介绍；日本赤十字社总部是这家机构在东京的办公地点，照片中世纪末的西方建筑样式反映了明治时代日本「和洋折中」的建筑潮流——公共机构多采用西式砖石或木构洋风建筑。望月小太郎是当时活跃的东京摄影者，这类纪念册照片多为银盐印相，属于机构影像档案的常见形态。看这张照片先找建筑的立面样式——窗户、山墙与入口的配置暗示着西式建筑语言；再看门前的人物与车辆，那是机构日常的记录方式，也是明治日本向西方展示自己的媒介之一。
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于东亚图像序列的纪实照片文献《The headquater of Red cross society of Japan, Tokyo 1910》，作者或署名为望月小太郎，年代著录为1910。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo taken in 1910: Japan Red Cross Society Headquarters, Tokyo, by Kotaro Mochizuki. Photo
-  from Japan Today: A Commemorative Book of the 1910 Anglo-Japanese Exposition in London, published by the Free Press of Tokyo,
-  from Wikimedia Commons, in the public domain. The 1910 Anglo-Japanese Exposition in London exhibited Japanese goods, crafts
-  and culture. The commemorative booklet is a graphic introduction to British readers; the headquarters of the Japanese Red
-  Cross Society is the office of this organization in Tokyo. The Western architectural styles at the end of the Middle Ages'
-why_here_zh: 《The headquater of Red cross society of Japan, Toky》（望月小太郎，1910）为东亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The headquater of Red cross society of Japan, Tokyo 1910 (望月小太郎, 1910) adds a 纪实照片 sample to the 东亚 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: The headquater of Red cross society of Japan, Tokyo 1910（望月小太郎，1910）收在人间主题之下，东亚，纪实照片，街巷题材。它可与同地区及跨年代的街巷题材作品对照，看同一种题材怎样被不同的纪实照片处理。
+description_en: The headquater of Red cross society of Japan, Tokyo 1910 (the maker, 1910) is a documentary photograph work
+  from East Asia on the streets theme, set with the human world works of the sequence. Begin with the overall layout, then
+  move to local detail and surface.
+why_here_zh: The headquater of Red cross society of Japan, Tokyo 1910归入东亚序列，着眼点在纪实照片与街巷两个面向：1910的这件作品可与同序列跨时段条目对照，也让东亚摄影的脉络多一个坐标。
+why_here_en: 'Adding The headquater of Red cross society of Japan, Tokyo 1910 (the maker, 1910) to the East Asia sequence
+  has to do with documentary photograph and streets: it gives this thread one more comparable work and gives transregional
+  comparison a foothold.'
 story_routes:
 - rock-to-canvas
 technique_tags:
@@ -104,14 +103,17 @@ related:
 - aic-articles-of-china-1843
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
-purpose_en: Adds a 纪实照片 sample to the 东亚 sequence, dated 1910, for comparison with related works across periods.
+purpose_en: In the East Asia sequence, The headquater of Red cross society of Japan, Tokyo 1910 (the maker, 1910) serves as
+  a documentary photograph example of streets imagery.
 collection_tier: core
-purpose_zh: 为东亚图像序列补充一件纪实照片样本，年代著录为1910，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以The headquater of Red cross society of Japan, Tokyo 1910为东亚序列的纪实照片注脚：望月小太郎，1910，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![The headquater of Red cross society of Japan, Tokyo 1910](https://photo20c.chenhua.net/photos/1910s/auto-56cf4db1-51598e29.jpg)

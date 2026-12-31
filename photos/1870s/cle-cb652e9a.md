@@ -81,17 +81,13 @@ note: '一张 1878 至 1880 年的蛋白印相照片，题名《Fort Battye and 
   看这张照片先找堡垒的轮廓与平原的地势关系，再注意画面中有没有营地、道路或人群——随军摄影的记录里，行军痕迹常与风景并存。边境堡垒与平原的并置，正是军事地理记录的标准构图。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的蛋白印相文献《Fort Battye and Plains of Futtiabad》，作者或署名为John Burke，年代著录为1878–80。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1878-1880 albumen print titled "Fort Battye and Plains of Futtiabad," recorded attribution to John Burke;
-  from the Cleveland Museum of Art (Collection 2024.6.oo), open to CC0 1.0.
-
-  The source website does not provide a description of the scene. The confirmable information comes from the title and the
-  background of the photographer: Burke was an Irish photographer based in India. From 1878 to 1880, he accompanied the British
-  army on the northwest frontier (today’s Pakistan). This batch of photos recorded the forts, camps, mountain passes and towns
-  along the way. Fort Battye is the border fort'
-why_here_zh: 《Fort Battye and Plains of Futtiabad》（John Burke，1878–80）为跨地域序列提供一件蛋白印相样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Fort Battye and Plains of Futtiabad (John Burke, 1878–80) adds a 蛋白印相 sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Fort Battye and Plains of Futtiabad（John Burke，1878–80）以蛋白印相完成，属于跨地域的街巷题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: An albumen print work from a transregional context, Fort Battye and Plains of Futtiabad (John Burke, 1878–80)
+  presents the streets theme under the human world. Find where the eye settles first, then see how the albumen print surface
+  changes the pace of looking.
+why_here_zh: Fort Battye and Plains of Futtiabad（John Burke，1878–80）之所以在跨地域序列里，是因为它把街巷题材做成了蛋白印相的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: Fort Battye and Plains of Futtiabad was chosen to give the transregional sequence an albumen print work on the
+  streets theme (John Burke, 1878–80); it reads well against entries from the same region and from other periods.
 story_routes:
 - africa-latinamerica-oceania
 technique_tags:
@@ -113,14 +109,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 蛋白印相 sample to the 跨地域 sequence, dated 1878–80, for comparison with related works across periods.
+purpose_en: Within the transregional sequence, Fort Battye and Plains of Futtiabad (John Burke, 1878–80) provides an albumen
+  print point of comparison on the streets theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件蛋白印相样本，年代著录为1878–80，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进跨地域序列的蛋白印相：Fort Battye and Plains of Futtiabad（John Burke，1878–80），与同一脉络的其他条目互相参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Fort Battye and Plains of Futtiabad](https://photo19c.chenhua.net/photos/1870s/cle-cb652e9a-84c0aa78.jpg)

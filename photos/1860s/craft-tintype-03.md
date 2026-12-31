@@ -69,16 +69,17 @@ note: '一张约 1860 年代的锡版小照照片：一位青年男子的肖像�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 27feb70f9f06c77826fa6878250151fa2c785512bec99dd134b97c8389517987
-description_zh: 本页是一件收录于跨地域图像序列的锡版文献《青年男子锡版小照》，作者或署名为Unknown author，年代著录为ca 1860s。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A small tintype photograph from around the 1860s: a portrait of a young man, measuring only about 1.5 x 1
-  inches. The record''s title suggests that the subject may have been Edwin Brown; the record is attributed to an unknown
-  author. It is in the public domain via Wikimedia Commons through the Digital Public Library (DPLA). This kind of miniaturized
-  tinplate is a product of the popularization of craftsmanship: the smaller the iron plate, the lower the cost. It can be
-  put in a wallet or carried as a keepsake. The small size and low price are the reasons for the popularity of tinplates.
-  The deman'
-why_here_zh: 《青年男子锡版小照》（Unknown author，ca 1860s）为跨地域序列提供一件锡版样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Tintype photographic portrait of young man, likely Edwin Brown, ca 186 (Unknown author, ca 1860s) adds a 锡版 sample
-  to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: Tintype photographic portrait of young man, likely Edwin Brown, ca 1860s - DPLA - 9cf403975edf7e1439483780d84002ad.jpg（佚名，ca
+  1860s）为跨地域的锡版作品，题材属面孔，与同序列的历史主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: Tintype photographic portrait of young man, likely Edwin Brown, ca 1860s - DPLA - 9cf403975edf7e1439483780d84002ad.jpg
+  (an unknown maker, ca 1860s) is a tintype work from a transregional context, belonging to the faces theme under history.
+  Look first at how the subject is arranged and how the surface of the tintype is handled; title, maker and date follow the
+  source record.
+why_here_zh: Tintype photographic portrait of young man, likely Edwin Brown, ca 1860s - DPLA - 9cf403975edf7e1439483780d84002ad.jpg（佚名，ca
+  1860s）被收进跨地域序列，看重的是它的锡版质地与面孔题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: The transregional sequence keeps Tintype photographic portrait of young man, likely Edwin Brown, ca 1860s - DPLA
+  - 9cf403975edf7e1439483780d84002ad.jpg (an unknown maker, ca 1860s) for its tintype handling of the faces theme; set beside
+  neighbouring periods in the same sequence, both change and continuity come into view.
 story_routes:
 - africa-latinamerica-oceania
 technique_tags:
@@ -100,7 +101,9 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 锡版 sample to the 跨地域 sequence, dated ca 1860s, for comparison with related works across periods.
+purpose_en: Within the transregional sequence, Tintype photographic portrait of young man, likely Edwin Brown, ca 1860s -
+  DPLA - 9cf403975edf7e1439483780d84002ad.jpg (an unknown maker, ca 1860s) provides a tintype point of comparison on the faces
+  theme.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 19century
@@ -111,10 +114,13 @@ image_bytes: 200303
 image_original_sha256: af078df0fb256a823cde72e82391a7ce40bfec377bfc193f66aabee8deedd72f
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件锡版样本，年代著录为ca 1860s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Tintype photographic portrait of young man, likely Edwin Brown, ca 1860s - DPLA - 9cf403975edf7e1439483780d84002ad.jpg——跨地域序列中的锡版条目（ca
+  1860s），供与同地区及跨区域的面孔题材作品对读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![青年男子锡版小照](https://upload.wikimedia.org/wikipedia/commons/d/df/Tintype_photographic_portrait_of_young_man%2C_likely_Edwin_Brown%2C_ca_1860s_-_DPLA_-_9cf403975edf7e1439483780d84002ad.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)

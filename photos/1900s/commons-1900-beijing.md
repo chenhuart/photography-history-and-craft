@@ -74,16 +74,12 @@ image_processing: long-edge-1600-q82
 note: 一张 1900 年的纪实照片：义和团运动期间的北京城，记录了城墙、街口与行人的场景。作者为日本摄影师笠原仲二郎，来源为维基共享资源，公有领域。源站日文说明记载了北京城一带的战事，画面把城墙、街口与行人一起收进底片。1900 年是列强在华军事与外交活动最密集的年份之一，北京城内的战事与占领被多国的随军或随使摄影者记录；笠原仲二郎是日本随军摄影师，这类照片之所以散落在多国馆藏中，正是因为那个年代列强在华都有类似的活动。笠原仲二郎的日本随军摄影记录，是这批影像中少数由东亚摄影者留下的现场记录。看这张照片先找城墙与建筑的轮廓，再注意画面中人物的活动——那是那个动荡年代的现场感，也是这座城市被镜头记录的早期时刻之一。
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于中国图像序列的纪实照片文献《1900 年的北京城》，作者或署名为Kasai Torajirō，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo from 1900: Beijing during the Boxer Rebellion, recording scenes of city walls, street
-  intersections and pedestrians. The author is Japanese photographer Kasahara Nakajiro, the source is Wikimedia Commons, public
-  domain. The Japanese description of the source website records the war in the Beijing city. The picture includes the city
-  walls, street intersections and pedestrians in the negative. 1900 was one of the years with the most intensive military
-  and diplomatic activities of the great powers in China. The war and occupation in Beijing were recorded by photographers
-  who a'
-why_here_zh: 《1900 年的北京城》（Kasai Torajirō，1900）为中国序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 1900 年的北京城 (Kasai Torajirō, 1900) adds a 纪实照片 sample to the 中国 sequence for comparison across periods, media
-  and visual conventions.
+description_zh: 1900 年的北京城（Kasai Torajirō，1900）——中国的纪实照片，战火题材，列在世事主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: '1900 年的北京城 (Kasai Torajirō, 1900) is executed in documentary photograph and belongs to the war theme of China.
+  There is much to compare: the placing of the subject, the handling of empty space and the texture of the material.'
+why_here_zh: 1900 年的北京城（Kasai Torajirō，1900）之所以在中国序列里，是因为它把战火题材做成了纪实照片的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: 1900 年的北京城 was chosen to give the China sequence a documentary photograph work on the war theme (Kasai Torajirō,
+  1900); it reads well against entries from the same region and from other periods.
 story_routes:
 - gold-screen-decoration
 technique_tags:
@@ -105,14 +101,17 @@ related:
 - curated-chn-1900-a-cantonese-boat-girl-john-thoms-649d5c
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
-purpose_en: Adds a 纪实照片 sample to the 中国 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Adds Kasai Torajirō's 1900 年的北京城 (1900) to the China sequence as a further documentary photograph sample to read
+  alongside related works.
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 1900的中国纪实照片参照：1900 年的北京城，可与相邻时段的作品并置阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![1900 年的北京城](https://photo20c.chenhua.net/photos/1900s/commons-1900-beijing-07f10adf.jpg)

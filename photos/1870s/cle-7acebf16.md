@@ -74,17 +74,13 @@ note: '一张 1870 年代的照片：「未题名：家庭合影（工作室）�
   看这张合影先排座次：谁坐中间、谁立两侧——工作室合影的位置就是家庭秩序的图；再看背景幕与道具，那是摄影师用来营造「庄重」的语法，人物反而成了布景里的定点。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Untitled (studio portrait of a family)》，作者或署名为Emil Tiedemann，年代著录为1870s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo from the 1870s: "Untitled: Family Portrait (Studio)" - Untitled studio family portrait. Recorded
-  as Emil Tiedemann (German, active 1858–c. 1892), from Cleveland Museum of Art, Collection No. 2022.357, open CC0 1.0. The
-  source station is recorded in a simplified form, and the pictures are described in accordance with the title and the conventions
-  of this batch of photos.
-
-  Emil Tiedemann was a German photographer active in China. He operated photography in Guangzhou and Shantou in the mid-to-late
-  19th century. Most of his works were sold in photo albums for export. His family photos belon'
-why_here_zh: 《Untitled (studio portrait of a family)》（Emil Tiedemann，1870s）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Untitled (studio portrait of a family) (Emil Tiedemann, 1870s) adds a 纪实照片 sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Untitled (studio portrait of a family)由Emil Tiedemann作于1870s，跨地域，纪实照片，面孔题材。它被放进人间主题与跨地域序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: Untitled (studio portrait of a family) (Emil Tiedemann, 1870s) is a documentary photograph work from a transregional
+  context, belonging to the faces theme under the human world. Look first at how the subject is arranged and how the surface
+  of the documentary photograph is handled; title, maker and date follow the source record.
+why_here_zh: Untitled (studio portrait of a family)（Emil Tiedemann，1870s）进入跨地域序列，补的是纪实照片与面孔题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: Untitled (studio portrait of a family) was chosen to give the transregional sequence a documentary photograph
+  work on the faces theme (Emil Tiedemann, 1870s); it reads well against entries from the same region and from other periods.
 story_routes:
 - faces
 technique_tags:
@@ -106,14 +102,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1870s, for comparison with related works across periods.
+purpose_en: Adds a documentary photograph work to the transregional sequence — Untitled (studio portrait of a family) (Emil
+  Tiedemann, 1870s) — for comparison with related entries.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1870s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Untitled (studio portrait of a family)（1870s）放在跨地域人间主题下，作为纪实照片样本与同序列作品互参。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Untitled (studio portrait of a family)](https://photo19c.chenhua.net/photos/1870s/cle-7acebf16-7b1a5402.jpg)

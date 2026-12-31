@@ -79,17 +79,14 @@ note: '一张约 1850–1900 年间的照片，源站题名「Bookbinders’ Fil
   看这张照片先看轮盘与木柄的比例：一件手工工具的完整形制——烫金线轮在今天的精装书里已绝迹，这张照片是它作为「行业文物」的最后形象之一。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Bookbinder's Fillet》，作者或署名为作者不详（源站未著录），年代著录为1850。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph circa 1850–1900, titled “Bookbinders’ Fillet” from the source: A bookbinder’s gilding wire wheel—an
-  angled single-wire ironing set with a brass wheel about 3 ⅞ inches in diameter and a 17-inch wooden handle. Collection of
-  the Missouri Museum of History (collection image archive), open via Wikimedia Commons, public domain.
-
-  This is not a portrait or a landscape, but an archival photo of a tool: the "fillet" of book binding is an ironing wheel
-  that embosses decorative lines on the cover. The brass rim is engraved with thin lines, which are heated to create golden
-  lines on the leather'
-why_here_zh: 《Bookbinder's Fillet》（作者不详（源站未著录），1850）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Bookbinder's Fillet (作者不详（源站未著录）, 1850) adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: Bookbinder's Fillet（佚名，1850）是一件跨地域纪实照片作品，题材为街巷。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: Bookbinder's Fillet (an unknown maker, 1850) is a documentary photograph work from a transregional context,
+  belonging to the streets theme under the human world. Look first at how the subject is arranged and how the surface of the
+  documentary photograph is handled; title, maker and date follow the source record.
+why_here_zh: Bookbinder's Fillet（佚名，1850）之所以在跨地域序列里，是因为它把街巷题材做成了纪实照片的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: Placed in the transregional sequence, Bookbinder's Fillet (an unknown maker, 1850) adds a documentary photograph
+  sample and a reference point for the streets theme; read with works from the same region and beyond, the thread becomes
+  fuller.
 story_routes:
 - gold-screen-decoration
 technique_tags:
@@ -111,14 +108,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1850, for comparison with related works across periods.
+purpose_en: Bookbinder's Fillet (an unknown maker, 1850) is added to the transregional sequence for its documentary photograph
+  treatment of the streets theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1850，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进跨地域序列的纪实照片：Bookbinder's Fillet（佚名，1850），与同一脉络的其他条目互相参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Bookbinder's Fillet](https://photo19c.chenhua.net/photos/1850s/auto-f432e0f9-10a31054.jpg)

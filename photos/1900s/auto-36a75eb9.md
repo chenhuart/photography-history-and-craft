@@ -80,17 +80,13 @@ note: '一张 1900 年的明信片影像：突尼斯凯鲁万大清真寺（Grea
   看这张明信片先读门的形制：拱券、雕刻与门板的材质；再想明信片的媒介：一张卡片的尺寸里，一座千年清真寺被压缩成旅游纪念品。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的明信片文献《Entry - Great Mosque of Kairouan - Postcard 1900》，作者或署名为Orientalist，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1900 postcard image of the entrance to the Great Mosque of Kairouan, Tunisia. Documented by an undocumented
-  photographer, the postcard is signed "Orientalist" and is open to the public domain via Wikimedia Commons.
-
-  Kairouan is one of the oldest cities in the Islamic world, built at the end of the sixth century AD; its Great Mosque is
-  the most important Islamic building in the Maghreb region of North Africa, with its courtyard, minaret and arches forming
-  standard examples. In 1900, Tunisia was a French protectorate (since 1881), and "Orientalist" images from a European perspective
-  were widely'
-why_here_zh: 《Entry - Great Mosque of Kairouan - Postcard 1900》（Orientalist，1900）为跨地域序列提供一件明信片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Entry - Great Mosque of Kairouan - Postcard 1900 (Orientalist, 1900) adds a 明信片 sample to the 跨地域 sequence for
-  comparison across periods, media and visual conventions.
+description_zh: Entry - Great Mosque of Kairouan - Postcard 1900由Orientalist作于1900，跨地域，明信片，街巷题材。它被放进人间主题与跨地域序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: Entry - Great Mosque of Kairouan - Postcard 1900 (Orientalist, 1900) comes from a transregional context and
+  is made in postcard. It belongs to the streets theme under the human world; read with other entries for differences in composition,
+  light and material.
+why_here_zh: 给跨地域序列添上Entry - Great Mosque of Kairouan - Postcard 1900（Orientalist，1900），理由与明信片和街巷有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: Entry - Great Mosque of Kairouan - Postcard 1900 was chosen to give the transregional sequence a postcard work
+  on the streets theme (Orientalist, 1900); it reads well against entries from the same region and from other periods.
 story_routes:
 - orientalism-countergaze
 technique_tags:
@@ -112,14 +108,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 明信片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Brings Entry - Great Mosque of Kairouan - Postcard 1900 (Orientalist, 1900) into the transregional sequence as
+  a postcard reference point for the streets theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件明信片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Orientalist的Entry - Great Mosque of Kairouan - Postcard 1900（1900）为跨地域序列补上一件明信片，可与同代及后世的同类作品对看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Entry - Great Mosque of Kairouan - Pos](https://photo20c.chenhua.net/photos/1900s/auto-36a75eb9-df9715f1.jpg)

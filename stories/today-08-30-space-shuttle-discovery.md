@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Concluding_the_STS-133_mission,_Space_Shuttle_Discovery_touches_down_at_the_Shuttle_Landing_Facility_-_cropped.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Discovery_rollout_ceremony.jpg
 chapters:
 - title: 缘起
   text: 随着挑战者号航天飞机灾难与哥伦比亚号航天飞机灾难发生后，发现号成为现存最古老的存世轨道舱。它于2011年2月24日展开最后一次任务STS-133，并于3月9日在肯尼迪航天中心着陆，累计在太空中停留时间接近一年。发现号曾执行研究任务及国际空间站组装任务，并将哈勃空间望远镜及其他卫星送入轨道。发现号是第一架退役的运作航天飞机，其后依序退役的分别为奋进号航天飞机与亚特兰提斯号航天飞机。目前，该航天飞机展示于国家航空与太空博物馆所属的史蒂芬·F·乌德瓦-海兹中心展示。
@@ -44,9 +46,10 @@ chapters:
     caption: 发现号太空梭 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 83
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 发现号航天飞机（英语：STS Discovery/OV-103）是美国国家航空航天局操作的航天飞机轨道器，其名称源自一艘17世纪探索新大陆的三艘船只之一及18世纪的英国探险船。属于航天飞机计划的多架轨道舱之一，也是五架完全投入运作的轨道舱中第三架建造完成的。其首航任务为STS-41-D，执行期间为1984年8月30日至9月5日。在27年的服役期间，发现号共执行39次升空与降落，累计飞行次数超过其他任何航天飞机（截至2026年1月）。 发现号的航天飞机发射系统由三个主要组件构成：航天飞机轨道舱、一次性中央燃料箱以及两个可重复使用的固体火箭助推器。轨道舱外部覆盖近25,000片航天飞机热防护瓦片，用以抵御再入大气层时的高温。发现号是第三架投入运作的航天飞机，前两架分别为哥伦比亚号航天飞机与挑战者号航天飞机。

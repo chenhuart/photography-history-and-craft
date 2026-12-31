@@ -75,17 +75,13 @@ note: '一张 1878–80 年间的蛋白印相照片：「The Khan of Lalpura and
   看这张照片先排座位与站位：英军军官与地方首领的位置关系如何安排——合影的构图就是外交的构图；再看服饰细节：军装的徽章与地方的头巾、佩饰，是两种权力语言的并置。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的蛋白印相文献《The Khan of Lalpura and Officers》，作者或署名为John Burke，年代著录为1878–80。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An albumen print from 1878–80: "The Khan of Lalpura and Officers" - The Khan of Lalpura with his officers.
-  Recorded signed as John Burke (Irish, 1845–1915), from Cleveland Museum of Art, Collection No. 2024.6.dd, open to CC0 1.0.
-  The source station is recorded in a simplified form, and the pictures are described in accordance with the title and the
-  conventions of this batch of images.
-
-  Most of these photos are records of the march of the British Indian Army in the northwest frontier between 1878 and 1880:
-  Lalpura is a village and fortress in the Khyber Pass area. The British army dealt with loc'
-why_here_zh: 《The Khan of Lalpura and Officers》（John Burke，1878–80）为跨地域序列提供一件蛋白印相样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The Khan of Lalpura and Officers (John Burke, 1878–80) adds a 蛋白印相 sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: The Khan of Lalpura and Officers由John Burke作于1878–80，跨地域，蛋白印相，劳作题材。它被放进人间主题与跨地域序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: The Khan of Lalpura and Officers (John Burke, 1878–80) is a work from a transregional context in albumen print
+  on the labour theme. Composition, light and the handling of the material all reward a close look; catalogue details follow
+  the source page.
+why_here_zh: John Burke的The Khan of Lalpura and Officers（1878–80）出现在跨地域序列，凭的是蛋白印相的质地与劳作的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。
+why_here_en: The Khan of Lalpura and Officers was chosen to give the transregional sequence an albumen print work on the labour
+  theme (John Burke, 1878–80); it reads well against entries from the same region and from other periods.
 story_routes:
 - nature
 technique_tags:
@@ -107,14 +103,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 蛋白印相 sample to the 跨地域 sequence, dated 1878–80, for comparison with related works across periods.
+purpose_en: The Khan of Lalpura and Officers (John Burke, 1878–80) fills an albumen print place in the transregional sequence,
+  allowing comparison of composition and materials.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件蛋白印相样本，年代著录为1878–80，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为跨地域序列添一件蛋白印相：The Khan of Lalpura and Officers，John Burke，1878–80——可与跨年代条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![The Khan of Lalpura and Officers](https://photo19c.chenhua.net/photos/1870s/cle-178ec7b9-bed777a9.jpg)

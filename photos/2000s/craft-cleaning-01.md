@@ -66,15 +66,12 @@ note: '一张 2008 年 2 月 29 日由 CMBJ 拍摄的镜头清洁套装照片：
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 5bb2f2634d1306907eabfe780c17a58d788e5d17cd483ae75425274ad83ee19f
-description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《镜头清洁套装》，作者或署名为CMBJ，年代著录为2008-02-29。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo of a lens cleaning kit taken by CMBJ on February 29, 2008: Record source Wikimedia Commons, licensed
-  under CC BY-SA 2.5. The picture shows an air blower, cleaning fluid, lens paper and a swab - each tool in the lens cleaning
-  kit performs its own duties: the air blower blows away particles, the cleaning fluid and lens paper deal with fingerprint
-  oil, and the cotton swab cleans edges and gaps; the meaning of the set is "complete". If any one piece is missing, people
-  will make do with their hands or corners of clothes, which is the number one killer of coating. The iron rule of lens clean'
-why_here_zh: 《镜头清洁套装》（CMBJ，2008-02-29）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Lens Cleaning Kit.jpg (CMBJ, 2008-02-29) adds a 彩色照片 sample to the 跨地域 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: Lens Cleaning Kit.jpg（CMBJ，2008-02-29）是跨地域的一件彩色照片作品，题材属技艺，归在技艺主题之下。看的时候可留意它怎样安排画面主体、如何处理彩色照片的表面与层次；题名、作者与年代均依来源页著录。
+description_en: Lens Cleaning Kit.jpg (CMBJ, 2008-02-29) comes from a transregional context and is made in colour photograph.
+  It belongs to the 技艺 theme under craft; read with other entries for differences in composition, light and material.
+why_here_zh: Lens Cleaning Kit.jpg（CMBJ，2008-02-29）被收进跨地域序列，看重的是它的彩色照片质地与技艺题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: Lens Cleaning Kit.jpg (CMBJ, 2008-02-29) is in the transregional sequence because it turns the 技艺 theme into
+  a colour photograph image; read with other entries, differences of period and medium come to the fore.
 story_routes:
 - faces
 technique_tags:
@@ -96,7 +93,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2008-02-29, for comparison with related works across periods.
+purpose_en: In the transregional sequence, Lens Cleaning Kit.jpg (CMBJ, 2008-02-29) serves as a colour photograph example
+  of 技艺 imagery.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -107,10 +105,12 @@ image_bytes: 521383
 image_original_sha256: fa59562c69a321e2d2956ea38d166f822446b2c4eb9fa910d0219ec8ae49b6b8
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2008-02-29，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Lens Cleaning Kit.jpg（2008-02-29）放在跨地域技艺主题下，作为彩色照片样本与同序列作品互参。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

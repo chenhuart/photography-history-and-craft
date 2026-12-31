@@ -74,17 +74,13 @@ note: '一张 1876 至 1877 年间的纪实照片：街头广告（Street Advert
   看这张照片先找招牌与幌子的层次：文字、图形与位置的组合；再看人流与摊贩——广告的效力，最终要看它被谁看见。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Street Advertising》，作者或署名为John Thomson，年代著录为1876–77。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photograph from 1876 to 1877: Street Advertising. Attribution to Scottish photographer John
-  Thomson (1837–1921), now in the collection of the Cleveland Museum of Art (no. 2022.78), open under CC0.
-
-  Thomson was one of the most important documentary photographers of China and Southeast Asia in the 19th century: he shot
-  in China and the Straits Settlements from the 1860s to the 1970s, and his works were included in atlases such as "Portraits
-  of Chinese Figures" and are the image cornerstones of the study of late Chinese society. Street advertising photos belong
-  to his "urban everyday'
-why_here_zh: 《Street Advertising》（John Thomson，1876–77）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Street Advertising (John Thomson, 1876–77) adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: Street Advertising（John Thomson，1876–77）以纪实照片完成，属于跨地域的街巷题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: Street Advertising (John Thomson, 1876–77) comes from a transregional context and is made in documentary photograph.
+  It belongs to the streets theme under the human world; read with other entries for differences in composition, light and
+  material.
+why_here_zh: 在跨地域序列里，Street Advertising（John Thomson，1876–77）是纪实照片与街巷题材的一件样本；与同地区及跨地域的作品对读，可看出跨地域摄影在年代与媒介上的延续。
+why_here_en: The transregional sequence keeps Street Advertising (John Thomson, 1876–77) for its documentary photograph handling
+  of the streets theme; set beside neighbouring periods in the same sequence, both change and continuity come into view.
 story_routes:
 - rock-to-canvas
 technique_tags:
@@ -106,14 +102,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1876–77, for comparison with related works across periods.
+purpose_en: Within the transregional sequence, Street Advertising (John Thomson, 1876–77) provides a documentary photograph
+  point of comparison on the streets theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1876–77，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看跨地域纪实照片在这一时期的样子，可以把Street Advertising（John Thomson，1876–77）与同序列作品对照着读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Street Advertising](https://photo19c.chenhua.net/photos/1870s/cle-06deaf23-3bca3f80.jpg)

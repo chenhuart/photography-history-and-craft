@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Crab_Nebula.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Galileo_Preparations_-_GPN-2000-000672.jpg
 chapters:
 - title: 缘起
   text: 由于燃料的消耗，且在发射前并未通过无菌处理，为免与木卫二碰撞，造成污染，伽利略号被安排撞向木星摧毁，它于2003年9月21日以每秒50公里的速度坠落木星大气层，结束它长达14年的任务。 伽利略号的首要任务是要对木星系统进行为期两年的研究，而事实上，伽利略号从1995年进入木星的轨道直到2003年坠毁，它一共在木星工作了8年之久。它环绕木星公转，约两个月公转一周。在木星的不同位置上，得到其磁层的数据。此外它的轨道也是预留作近距观测卫星的，在1997年12月7日，它开始执行其额外任务，多次近距在木卫一和木卫二上越过，最近的一次是于2001年12月15日，距卫星表面仅180公里。
@@ -37,9 +39,10 @@ chapters:
     caption: 伽利略号探测器 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 77
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 伽利略号（英语：Galileo）是美国国家航空航天局一艘无人航天器，专门用作研究木星及其卫星。它以文艺复兴时期意大利天文学家伽利略的名字来命名，于1989年10月18日由航天飞机亚特兰蒂斯号运送升空，任务名称为STS-34，它于1995年12月7日接近木星。 伽利略号是首个围绕木星公转，对木星大气作出探测的航天器。在前往木星的旅程中，它发现了首个属于小行星的卫星。

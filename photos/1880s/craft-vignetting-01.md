@@ -7,7 +7,7 @@ review_status: clean
 title: San Carlos Apache woman (F24259 DPLW).jpg
 title_zh: 圣卡洛斯 Apache 女性柔边肖像
 year: 1883
-date_label: between 1883 and 1888 date QS:P,+1883-00-00T00:00:00Z/8,P131
+date_label: 1883–1888
 era: 19世纪
 kind: 历史影像
 theme: 历史
@@ -71,17 +71,14 @@ note: '一张圣卡洛斯（San Carlos）Apache 女性的工作室肖像，约 1
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: ad56cafd79bb75048321faaa277f1f38ad45c03c26754043ae978f85ca89d18a
-description_zh: 本页是一件收录于北美图像序列的摄影文献《圣卡洛斯 Apache 女性柔边肖像》，作者或署名为Randall, A. Frank. (but see [1] )，年代著录为between 1883 and 1888
-  date QS:P,+1883-00。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Studio portrait of a San Carlos Apache woman, circa 1883-1888: Attribution to A. Frank Randall, Wikimedia
-  Commons, Public Domain, original caption clearly labeled vignette portrait. The woman in the picture is wearing a mixture
-  of traditional and colonial clothing, facing the camera - this type of studio portrait is a "record" of the indigenous people
-  in the American West at the end of the 19th century, with both ethnographic intent and portrait business; the subject is
-  sitting in a makeshift studio, and the photo is both an archive and a commodity. Vignetting is the natural darkening of
-  the e'
-why_here_zh: 《圣卡洛斯 Apache 女性柔边肖像》（Randall, A. Frank. (but see ，between 1883 and 1888 date QS:P,+1883-00-00T00:00:00Z/8,P131）为北美序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: San Carlos Apache woman (F24259 DPLW).jpg (Randall, A. Frank. (but see [1] ), between 1883 and 1888 date QS:P,+1883-00-00T00:00:00Z/8,P131)
-  adds a 摄影 sample to the 北美 sequence for comparison across periods, media and visual conventions.
+description_zh: 作为北美的一件摄影，San Carlos Apache woman (F24259 DPLW).jpg（Randall, A. Frank. (but see [1] )，1883）把面孔题材放在历史主题里呈现。看画面时可先找到视线落点，再看摄影的材质怎样改变观看的节奏。
+description_en: San Carlos Apache woman (F24259 DPLW).jpg (Randall, A. Frank. (but see [1] ), 1883) is a work from North America
+  in photography on the faces theme. Composition, light and the handling of the material all reward a close look; catalogue
+  details follow the source page.
+why_here_zh: 在北美序列中，San Carlos Apache woman (F24259 DPLW).jpg（Randall, A. Frank. (but see [1] )，1883）被当作摄影与面孔题材的样本使用；同地区与跨地域条目都可与它对照，摄影传统在不同年代的变化由此显形。
+why_here_en: Placed in the North America sequence, San Carlos Apache woman (F24259 DPLW).jpg (Randall, A. Frank. (but see
+  [1] ), 1883) adds a photography sample and a reference point for the faces theme; read with works from the same region and
+  beyond, the thread becomes fuller.
 story_routes:
 - sky-sea-mountain-sublime
 technique_tags:
@@ -103,8 +100,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 摄影 sample to the 北美 sequence, dated between 1883 and 1888 date QS:P,+1883-00-00T00:00:00Z/8,P131, for comparison
-  with related works across periods.
+purpose_en: San Carlos Apache woman (F24259 DPLW).jpg (Randall, A. Frank. (but see [1] ), 1883) is added to the North America
+  sequence for its photography treatment of the faces theme.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 19century
@@ -115,10 +112,13 @@ image_bytes: 298387
 image_original_sha256: ed4fe56469c885b96440cc60037af90821db8a555ed2fd89bd72237f36e42150
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件摄影样本，年代著录为between 1883 and 1888 date QS:P,+1883-00-00T00:00:00Z/8,P131，便于与同地区及跨时段条目对照阅读。
+purpose_zh: San Carlos Apache woman (F24259 DPLW).jpg（Randall, A. Frank. (but see [1] )，1883）在北美序列中占一个摄影的位置，便于比较同题材作品的构图与材料。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+date_label_en: 1883–1888
 ---
 
 

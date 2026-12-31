@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Stockholms_slott_Rehn_1770.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Suecia_1-017_;_Tre_kronor.jpg
 chapters:
 - title: 缘起
   text: 三王冠宫（瑞典语：Tre Kronor，瑞典语发音：[ˈtreː ˈkrûːnʊr]；直译：“三王冠”）是一座位于瑞典斯德哥尔摩的城堡，原址位于今天的斯德哥尔摩王宫的所在地。 传说这座城堡最初是比尔耶尔伯爵在13世纪中叶建造的王家城堡。在14世纪的马格努斯七世国王统治期间，这座城堡被赋予了“三王冠”的名称。
@@ -39,7 +41,7 @@ chapters:
     年以来丹麦、瑞典和挪威之间的一系列个人联盟）中解放出来时，特雷克朗城堡成为他最重要的王室所在地。古斯塔夫·瓦萨扩大了城堡的防御措施，而他的儿子瑞典国王约翰三世后来对城堡进行了重建和美学改进，将其变成了文艺复兴风格的城堡，并增设了城堡教堂。该城堡可能早在
     16 世纪就已存在，但其形式比 16 世纪初期和 17 世纪末的照片中看到的要小得多。该塔当时的高度约为 16 世纪末的一半。城堡由两部分组成，主城堡 (högborgen) 和周围有围墙的花园 (ekonomigården)，中间是高塔。古斯塔夫·阿道夫（Gustavus
     Adolphus，1594-1632 年），英语也称为古斯塔夫二世阿道夫或古斯塔夫二世阿道夫出生于城堡。他于 1611 年至 1632 年间担任瑞典国王。 火灾 1697 年 5 月 7 日，Tre Kronor 发生一场大火，完全摧毁了城堡的大部​​分。火灾是由城堡守护者乔治·斯蒂恩霍夫发现的。消防队长斯文·林德伯格
-    (Sven Lindberg)'
+    (Sven Lindberg)。三王冠宫是斯德哥尔摩王宫原址上的中世纪城堡。13世纪中叶，比尔耶尔伯爵在此建起王家的城堡，14世纪马格努斯七世时期得名“三王冠”。1697年5月7日，城堡发生大火，几乎全部烧毁，瑞典国家图书馆与皇家档案馆的大量文献也一并被毁。此后，建筑师尼科德穆斯·泰辛在旧城堡的地基上修建了今日的斯德哥尔摩王宫。这座城堡最初名为“王宫”，后来以三顶王冠的塔楼著称。'
   items:
   - id: today-05-07-img5
     caption: 三王冠宫 · 影像 5
@@ -47,9 +49,10 @@ chapters:
     caption: 三王冠宫 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 74
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 三王冠宫（瑞典语：Tre Kronor，瑞典语发音：[ˈtreː ˈkrûːnʊr]；直译：“三王冠”）是一座位于瑞典斯德哥尔摩的城堡，原址位于今天的斯德哥尔摩王宫的所在地。 传说这座城堡最初是比尔耶尔伯爵在13世纪中叶建造的王家城堡。在14世纪的马格努斯七世国王统治期间，这座城堡被赋予了“三王冠”的名称。 瑞典国家图书馆和皇家档案馆的大部分档案都在1697年三王冠宫大火时被毁，这使得该国的早期历史的记录非常难以追溯。

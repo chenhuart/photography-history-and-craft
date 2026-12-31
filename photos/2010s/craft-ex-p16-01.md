@@ -71,17 +71,12 @@ note: '一张 2010 年 6 月 20 日的接触样张（contact sheet）示例照�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 91a33dfc78b2883e74dedad3fef75c3944cfab285ab028efe5f27e45915ce2c8
-description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《接触样张示例》，作者或署名为Ggia，年代著录为2010-06-20。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An example photo of a contact sheet on June 20, 2010, taken by Ggia, licensed under CC BY-SA 3.0; the title
-  of the source site is "Example of contact sheet printing".
-
-  The original note said that it is a "desktop form of film selection": the entire scroll is arranged in a grid, and the candidates
-  and discards are clear at a glance. Contact proofs are a traditional process in the film era—the negative is exposed close
-  to photographic paper, the entire roll is printed out in miniature, and the photographer does the first round of screening
-  on the paper. The original note also mentioned the exampl'
-why_here_zh: 《接触样张示例》（Ggia，2010-06-20）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Example of contact sheet print.jpg (Ggia, 2010-06-20) adds a 彩色照片 sample to the 跨地域 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: Example of contact sheet print.jpg（Ggia，2010-06-20）是跨地域的一件彩色照片作品，题材属技艺，归在技艺主题之下。看的时候可留意它怎样安排画面主体、如何处理彩色照片的表面与层次；题名、作者与年代均依来源页著录。
+description_en: Example of contact sheet print.jpg (Ggia, 2010-06-20) comes from a transregional context and is made in colour
+  photograph. It belongs to the 技艺 theme under craft; read with other entries for differences in composition, light and material.
+why_here_zh: Example of contact sheet print.jpg归入跨地域序列，着眼点在彩色照片与技艺两个面向：2010-06-20的这件作品可与同序列跨时段条目对照，也让跨地域摄影的脉络多一个坐标。
+why_here_en: 'Adding Example of contact sheet print.jpg (Ggia, 2010-06-20) to the transregional sequence has to do with colour
+  photograph and 技艺: it gives this thread one more comparable work and gives transregional comparison a foothold.'
 story_routes:
 - who-paints-anonymous-women
 technique_tags:
@@ -103,7 +98,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2010-06-20, for comparison with related works across periods.
+purpose_en: Example of contact sheet print.jpg (Ggia, 2010-06-20) is added to the transregional sequence for its colour photograph
+  treatment of the 技艺 theme.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -114,10 +110,12 @@ image_bytes: 486644
 image_original_sha256: 84da67f871b5889593abe44e595dfc89b610fb61b194d7b363c0d54558febea9
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2010-06-20，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Example of contact sheet print.jpg为跨地域序列的彩色照片注脚：Ggia，2010-06-20，可与同地区及跨地域条目并读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

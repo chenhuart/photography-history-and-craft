@@ -80,18 +80,14 @@ note: '一张 1933 年的纪实照片：金门大桥在 Fort Point 上空的早�
   画面还包含海湾水面与施工船位的细节：1933 年开工初期，桥塔基础与钢缆作业刚刚开始，照片因此记录了大桥最初始的形态。看这张照片先找 Fort Point 的拱顶与桥塔的对比——两种工程时代在同一画面里并置；一张照片里的时间差，是旧金山港最直观的层次。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Early construction of the Golden Gate Bridge over Fort Point》，作者或署名为US Army，年代著录为1933。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1933 documentary photo of early construction of the Golden Gate Bridge over Fort Point. The image is from
-  the U.S. Army records system and was recorded in San Francisco. Open domain via Wikimedia Commons.
-
-  The footage records the early stages of bridge construction: the bridge structure is in the same frame as Fort Point, and
-  the construction facilities and the bay constitute the scene; this perspective juxtaposes two projects - the Civil War-era
-  fort and the most avant-garde bridge project of the time, facing each other across the water in the camera.
-
-  In the early days of the bridge''s constr'
-why_here_zh: 《Early construction of the Golden Gate Bridge over 》（US Army，1933）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Early construction of the Golden Gate Bridge over Fort Point (US Army, 1933) adds a 纪实照片 sample to the 北美 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Early construction of the Golden Gate Bridge over Fort Point（US Army，1933）以纪实照片完成，属于北美的街巷题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: Early construction of the Golden Gate Bridge over Fort Point, made by US Army in 1933, is from North America,
+  in documentary photograph, on the streets theme. It sits within the human world and the North America sequence, to be read
+  beside works of the same region and of other periods; details follow the source page.
+why_here_zh: 在北美的街巷题材条目之间，Early construction of the Golden Gate Bridge over Fort Point（US Army，1933）以纪实照片的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: 'Early construction of the Golden Gate Bridge over Fort Point (US Army, 1933) joins the North America sequence
+  because it pairs documentary photograph with the streets theme: it can be read against entries from other periods and other
+  regions alike.'
 story_routes:
 - mountains-landscape
 technique_tags:
@@ -113,14 +109,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1933, for comparison with related works across periods.
+purpose_en: In the North America sequence, Early construction of the Golden Gate Bridge over Fort Point (US Army, 1933) serves
+  as a documentary photograph example of streets imagery.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1933，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Early construction of the Golden Gate Bridge over Fort Point为北美序列的纪实照片注脚：US Army，1933，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Early construction of the Golden Gate Bridge over Fort Point](https://photo20c.chenhua.net/photos/1930s/auto-06c36db3-18a5138f.jpg)

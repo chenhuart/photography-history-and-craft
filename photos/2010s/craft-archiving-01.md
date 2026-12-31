@@ -66,15 +66,14 @@ note: '一张 2011 年 3 月 5 日由 Maggie Jones 拍摄的伦敦博物馆库�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 019627519a08cc9f07841c36fce7c11be8eebefea818dbc89acc4d6d66b9c4a4
-description_zh: 本页是一件收录于欧洲图像序列的摄影文献《伦敦博物馆库房》，作者或署名为Maggie Jones，年代著录为2011-03-05 11:55:32。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph of the London Museum Stores box collection area by Maggie Jones on 5 March 2011: Record source
-  Wikimedia Commons, public domain. The picture shows rows of archive boxes stored in a controlled environment - the collection
-  warehouse of the Museum of London: the long-term preservation of paper carriers and photos relies on this kind of space
-  and system; the archive boxes are arranged according to shelves, each box has a number and label, and the retrieval relies
-  on a retrieval system rather than memory. The warehouse is the "behind the scenes" of the museum. The core of archive prese'
-why_here_zh: 《伦敦博物馆库房》（Maggie Jones，2011-03-05 11:55:32）为欧洲序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: General view of the box storage area, London Museum Stores.jpg (Maggie Jones, 2011-03-05 11:55:32) adds a 摄影
-  sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+description_zh: General view of the box storage area, London Museum Stores.jpg（Maggie Jones，2011-03-05 11:55:32）以摄影完成，属于欧洲的历史题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: 'General view of the box storage area, London Museum Stores.jpg (Maggie Jones, 2011-03-05 11:55:32) is executed
+  in photography and belongs to the history theme of Europe. There is much to compare: the placing of the subject, the handling
+  of empty space and the texture of the material.'
+why_here_zh: 欧洲序列收下General view of the box storage area, London Museum Stores.jpg（Maggie Jones，2011-03-05 11:55:32），看的是它以摄影处理历史题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: Maggie Jones's General view of the box storage area, London Museum Stores.jpg (2011-03-05 11:55:32) appears in
+  the Europe sequence for the texture of its photography and its handling of the history theme; placed with works from other
+  periods, lines of continuity and break become clearer.
 story_routes:
 - pilgrimage-trade-colonization
 technique_tags:
@@ -96,7 +95,8 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 摄影 sample to the 欧洲 sequence, dated 2011-03-05 11:55:32, for comparison with related works across periods.
+purpose_en: Within the Europe sequence, General view of the box storage area, London Museum Stores.jpg (Maggie Jones, 2011-03-05
+  11:55:32) provides a photography point of comparison on the history theme.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -107,10 +107,12 @@ image_bytes: 361796
 image_original_sha256: 691ad62f775cf3627cd138a3f63626aa7b198b49ca95be97c6219eba31d2e0c2
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件摄影样本，年代著录为2011-03-05 11:55:32，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 欧洲序列又多了一件摄影：General view of the box storage area, London Museum Stores.jpg（Maggie Jones，2011-03-05 11:55:32），可与历史题材的其他作品对照。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

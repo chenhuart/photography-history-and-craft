@@ -78,15 +78,14 @@ note: 一张 1912 年拍摄的纪实照片：一架莱特双翼机停在多米�
   年的多米格斯山飞行场是加州早期航空活动的重要场地，这类飞行表演既是竞赛也是广告；莱特兄弟的飞机以链条传动与前置升降舵为特征，这张照片记录的正是这种机械配置的实物形态。看这张照片先找飞机双翼与链条传动的结构细节，再看五名男子跑向飞机的方式——那是地勤人员推动与稳定飞机的标准动作，也是早期航空运动现场感的来源。
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Wright biplane on the runway at the Dominguez Hills Air Meet 1912 CHS-14212》，作者或署名为作者不详（源站未著录），年代著录为1912。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo taken in 1912: a Wright biplane parked on the runway of the Domiguez Airfield. The aircraft
-  is in the center of the frame, a fragile structure of wood and canvas, with two propellers connected to the engine by bicycle
-  chains. Five men were running toward the plane, on a dirt runway marked with wide chalk lines and a large scoreboard in
-  the background. Author unknown, source from Southern California Historical Society collection, open via Wikimedia Commons,
-  public domain. The 1912 Domiguez Air Field was an important venue for early aviation activities in California. Such air'
-why_here_zh: 《Wright biplane on the runway at the Dominguez Hill》（作者不详（源站未著录），1912）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Wright biplane on the runway at the Dominguez Hills Air Meet 1912 CHS- (作者不详（源站未著录）, 1912) adds a 纪实照片 sample
-  to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: Wright biplane on the runway at the Dominguez Hills Air Meet 1912 CHS-14212（佚名，1912）以纪实照片完成，属于跨地域的街巷题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: Wright biplane on the runway at the Dominguez Hills Air Meet 1912 CHS-14212 (an unknown maker, 1912) is a
+  documentary photograph work from a transregional context on the streets theme, set with the human world works of the sequence.
+  Begin with the overall layout, then move to local detail and surface.
+why_here_zh: Wright biplane on the runway at the Dominguez Hills Air Meet 1912 CHS-14212归入跨地域序列，着眼点在纪实照片与街巷两个面向：1912的这件作品可与同序列跨时段条目对照，也让跨地域摄影的脉络多一个坐标。
+why_here_en: 'Adding Wright biplane on the runway at the Dominguez Hills Air Meet 1912 CHS-14212 (an unknown maker, 1912)
+  to the transregional sequence has to do with documentary photograph and streets: it gives this thread one more comparable
+  work and gives transregional comparison a foothold.'
 story_routes:
 - feast-chess-market
 technique_tags:
@@ -108,14 +107,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1912, for comparison with related works across periods.
+purpose_en: Wright biplane on the runway at the Dominguez Hills Air Meet 1912 CHS-14212 (an unknown maker, 1912) is added
+  to the transregional sequence for its documentary photograph treatment of the streets theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1912，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为跨地域序列添一件纪实照片：Wright biplane on the runway at the Dominguez Hills Air Meet 1912 CHS-14212，佚名，1912——可与跨年代条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Wright biplane on the runway at the Do](https://photo20c.chenhua.net/photos/1910s/auto-6c5baf4a-7bf25534.jpg)

@@ -77,17 +77,14 @@ note: '一张 1900 年的纪实照片：布宜诺斯艾利斯博埃多区（Boed
   世纪之交的布宜诺斯艾利斯正经历铁路与城市的同步扩张，博埃多是当时新兴的工人街区的代表。车站机车库是铁路系统的基础设施：机车在此整备、加水、检修，城市的对外交通从这里起步。看这张照片先找库房的门洞与屋面节奏——一排门洞对应几条股道，就能大致读出车站的规模；再留意画面边缘有没有蒸汽与人群，那是运营年代的体温。阿根廷国家档案馆的这批车站影像多摄于铁路公司自行记录的档案，用途是运营存档与向总部汇报。看这类照片可以顺着一个问题看：一家车站的门洞、雨棚与仓库如何组合成一套交通机器——机器的大小不在砖瓦，而在调度。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于中南美图像序列的纪实照片文献《Buenos Aires - Boedo - Naves estación Vail en 1900》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo from 1900: the facade of the Vail station locomotive garage in the Boedo district of
-  Buenos Aires. There is only one sentence in the source station description: "Facade of Vail Station Locomotive Garage, 1900",
-  and the image is of a row of station building facades. Record from the collection of the National Archives of Argentina
-  (AGN), author unknown, open via Wikimedia Commons, public domain.
-
-  At the turn of the century, Buenos Aires was experiencing simultaneous expansion of railroads and the city, and Boedo was
-  a representative of the emerging working-class neighborhoods'
-why_here_zh: 《Buenos Aires - Boedo - Naves estación Vail en 1900》（作者不详（源站未著录），1900）为中南美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Buenos Aires - Boedo - Naves estación Vail en 1900 (作者不详（源站未著录）, 1900) adds a 纪实照片 sample to the 中南美 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Buenos Aires - Boedo - Naves estación Vail en 1900（佚名，1900）为中南美的纪实照片作品，题材属街巷，与同序列的人间主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: Buenos Aires - Boedo - Naves estación Vail en 1900 (an unknown maker, 1900) is a documentary photograph work
+  from Central and South America, belonging to the streets theme under the human world. Look first at how the subject is arranged
+  and how the surface of the documentary photograph is handled; title, maker and date follow the source record.
+why_here_zh: 在中南美的街巷题材条目之间，Buenos Aires - Boedo - Naves estación Vail en 1900（佚名，1900）以纪实照片的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: The Central and South America sequence keeps Buenos Aires - Boedo - Naves estación Vail en 1900 (an unknown maker,
+  1900) for its documentary photograph handling of the streets theme; set beside neighbouring periods in the same sequence,
+  both change and continuity come into view.
 story_routes:
 - gold-screen-decoration
 technique_tags:
@@ -109,14 +106,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 中南美 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Buenos Aires - Boedo - Naves estación Vail en 1900 (an unknown maker, 1900) fills a documentary photograph place
+  in the Central and South America sequence, allowing comparison of composition and materials.
 collection_tier: core
-purpose_zh: 为中南美图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Buenos Aires - Boedo - Naves estación Vail en 1900（佚名，1900）收入中南美序列，让纪实照片在这一段年代里有了可比对的一件。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Buenos Aires - Boedo - Naves estación Vail en 1900](https://photo20c.chenhua.net/photos/1900s/auto-a076e0bf-27813f0a.jpg)

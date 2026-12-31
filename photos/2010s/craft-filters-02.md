@@ -71,17 +71,14 @@ note: '一张 2012 年 4 月 29 日拍摄的器材照片：Tiffen 55mm 圆偏振
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 670c7333d32c45feb4b011b4fe321366f149e5d1fe0aacf07e4d791a3dfb64c8
-description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《Tiffen 55mm 偏振镜》，作者或署名为teresatrimm from Olympia, USA，年代著录为2012-04-29 10:49。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An equipment photo taken on April 29, 2012: Tiffen 55mm circular polarizer, taken by teresatrimm from Olympia,
-  USA, licensed under CC BY-SA 2.0; the title of the source site directly records the caliber and brand.
-
-  The original note reads it as a demonstration of the standard usage of filters: suppressing reflections, increasing saturation,
-  penetrating the atmosphere, and rotating around to see changes are its standard usage. Polarizing filters are one of the
-  few filters whose effects can only be known by turning them by hand: rotating the front frame changes the polarization direction,
-  suppres'
-why_here_zh: 《Tiffen 55mm 偏振镜》（teresatrimm from Olympia, US，2012-04-29 10:49）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 55mm Tiffen Polarizing filter (6979503930).jpg (teresatrimm from Olympia, USA, 2012-04-29 10:49) adds a 彩色照片
-  sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: 跨地域的技艺题材作品55mm Tiffen Polarizing filter (6979503930).jpg（teresatrimm from Olympia, USA，2012-04-29 10:49）以彩色照片完成。读这张图时不妨留意主体的安排、背景的衬托，以及彩色照片特有的质感与痕迹。
+description_en: 55mm Tiffen Polarizing filter (6979503930).jpg (teresatrimm from Olympia, USA, 2012-04-29 10:49) is a work
+  from a transregional context in colour photograph on the 技艺 theme. Composition, light and the handling of the material all
+  reward a close look; catalogue details follow the source page.
+why_here_zh: 在跨地域的技艺题材条目之间，55mm Tiffen Polarizing filter (6979503930).jpg（teresatrimm from Olympia, USA，2012-04-29 10:49）以彩色照片的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: The transregional sequence keeps 55mm Tiffen Polarizing filter (6979503930).jpg (teresatrimm from Olympia, USA,
+  2012-04-29 10:49) for its colour photograph handling of the 技艺 theme; set beside neighbouring periods in the same sequence,
+  both change and continuity come into view.
 story_routes:
 - gold-screen-decoration
 technique_tags:
@@ -103,7 +100,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2012-04-29 10:49, for comparison with related works across periods.
+purpose_en: 55mm Tiffen Polarizing filter (6979503930).jpg (teresatrimm from Olympia, USA, 2012-04-29 10:49) takes a colour
+  photograph spot in the transregional sequence, linking works of the same region across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -114,10 +112,12 @@ image_bytes: 96970
 image_original_sha256: 44b030afe32a66286780d1c1db01f1495ad2c2875cbd4251e2bf2fde99926f5b
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2012-04-29 10:49，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 2012-04-29 10:49的跨地域彩色照片参照：55mm Tiffen Polarizing filter (6979503930).jpg，可与相邻时段的作品并置阅读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

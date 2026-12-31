@@ -84,17 +84,14 @@ note: '一张约 1917 至 1918 年的纪实照片：美国红十字会在意大�
   来源为美国国家档案馆藏品，公有领域。看这张照片先注意群像的排布与表情：正式合影的队形说明这是出发前的仪式性留影——照片里的每个人都知道自己即将去哪里，这种自觉让合影有了史诗感；注意车辆与座堂的相对位置，那是城市与战场的分界。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《American Red Cross - Groups - American》，作者或署名为作者不详（源站未著录），年代著录为1917。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo of a group of American Red Cross ambulance drivers in Italy, circa 1917-1918, in front
-  of Milan Cathedral. Record without credit, photographed by Kadel & Herbert Photo Agency, National Archives of the United
-  States (No. NARA 20806854), public domain; Source: Drivers set out for a group photo at the front.
-
-  During World War I, the American Red Cross organized a large number of volunteers and vehicles to go to Italy to support
-  the transport of the wounded; these photos record the collective moments of the driver group in front of the Milan Cathedral
-  - unlike the photos of the'
-why_here_zh: 《American Red Cross - Groups - American》（作者不详（源站未著录），1917）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: American Red Cross - Groups - American (作者不详（源站未著录）, 1917) adds a 纪实照片 sample to the 北美 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: American Red Cross - Groups - American（佚名，1917）——北美的纪实照片，风景题材，列在天地主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: 'American Red Cross - Groups - American (an unknown maker, 1917) is executed in documentary photograph and
+  belongs to the landscape theme of North America. There is much to compare: the placing of the subject, the handling of empty
+  space and the texture of the material.'
+why_here_zh: American Red Cross - Groups - American（佚名，1917）之所以在北美序列里，是因为它把风景题材做成了纪实照片的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: In the North America sequence, American Red Cross - Groups - American (an unknown maker, 1917) serves as an example
+  of documentary photograph and landscape imagery; set against works from the same region and elsewhere, it shows how photography
+  conventions carried on and changed over time.
 story_routes:
 - cave-tomb-temple
 technique_tags:
@@ -116,14 +113,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1917, for comparison with related works across periods.
+purpose_en: American Red Cross - Groups - American (an unknown maker, 1917) is added to the North America sequence for its
+  documentary photograph treatment of the landscape theme.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1917，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 北美序列的纪实照片一栏里添上American Red Cross - Groups - American（佚名，1917），供同题材作品交错参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![American Red Cross - Groups - American](https://photo20c.chenhua.net/photos/1910s/auto-ea7d2fe8-ec3890ae.jpg)

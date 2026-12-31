@@ -85,17 +85,14 @@ note: '一张 1920 年的湖滨纪实照片：泳装、戏水、码头、躺椅�
   看这张照片先找码头与躺椅的位置——水的用法决定了岸的形状，也决定了度假的节奏；无名者的夏天，比名人的旅行更接近时代。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Bathing suit, bathing, river, pier, deck chair, shore, lake, water surface, summ》，作者或署名为作者不详（源站未著录），年代著录为1920。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo of the lakeside in 1920: swimsuits, water play, pier, deck chairs, lake shore and water,
-  summer theme. The image comes from the Hungarian Fortepong Open Image Library (No. 18212). The source site records the elements
-  with tags - bathing suit, bathing, river, pier, deck chair, shore, lake, water surface, summer. The unnamed author is recorded.
-  It is open to the public domain through Wikimedia Commons.
-
-  The label is the picture: swimsuits and water players are the main subjects, while piers, deck chairs, lake shores and water
-  surface constitute the environment; the photo and a'
-why_here_zh: 《Bathing suit, bathing, river, pier, deck chair, sh》（作者不详（源站未著录），1920）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Bathing suit, bathing, river, pier, deck chair, shore, lake, water sur (作者不详（源站未著录）, 1920) adds a 纪实照片 sample
-  to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: Bathing suit, bathing, river, pier, deck chair, shore, lake, water surface, summer Fortepan 18212（佚名，1920）是跨地域的一件纪实照片作品，题材属风景，归在天地主题之下。看的时候可留意它怎样安排画面主体、如何处理纪实照片的表面与层次；题名、作者与年代均依来源页著录。
+description_en: Bathing suit, bathing, river, pier, deck chair, shore, lake, water surface, summer Fortepan 18212 (an unknown
+  maker, 1920) comes from a transregional context and is made in documentary photograph. It belongs to the landscape theme
+  under the cosmos; read with other entries for differences in composition, light and material.
+why_here_zh: 把Bathing suit, bathing, river, pier, deck chair, shore, lake, water surface, summer Fortepan 18212（佚名，1920）放进跨地域序列，既补纪实照片样本，也给风景题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: 'Adding Bathing suit, bathing, river, pier, deck chair, shore, lake, water surface, summer Fortepan 18212 (an
+  unknown maker, 1920) to the transregional sequence has to do with documentary photograph and landscape: it gives this thread
+  one more comparable work and gives transregional comparison a foothold.'
 story_routes:
 - body-fashion-gaze
 technique_tags:
@@ -117,14 +114,18 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1920, for comparison with related works across periods.
+purpose_en: 'A documentary photograph entry for the transregional sequence: Bathing suit, bathing, river, pier, deck chair,
+  shore, lake, water surface, summer Fortepan 18212 (an unknown maker, 1920), set beside works of the same region and period.'
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1920，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看跨地域纪实照片在这一时期的样子，可以把Bathing suit, bathing, river, pier, deck chair, shore, lake, water surface, summer Fortepan
+  18212（佚名，1920）与同序列作品对照着读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Bathing suit, bathing, river, pier, de](https://photo20c.chenhua.net/photos/1920s/auto-d5c40d3a-1eeada89.jpg)

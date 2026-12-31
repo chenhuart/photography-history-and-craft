@@ -75,17 +75,14 @@ note: '一张 1844 年之前的照片：源站题名「Westminster Abbey」—�
   看这张照片先找西塔的轮廓与立面细节：一块版把千年建筑的重量压成平面——1844 年的照片是这座教堂最早的影像之一，此后它每被拍一次，就多一层时间的沉积。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Westminster Abbey》，作者或署名为Nicholas Henneman，年代著录为before 1844。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo from before 1844: The source title is "Westminster Abbey" - Westminster Abbey, London. Record signed
-  Nicholas Henneman (British, 1813–1898), now in the collection of the Cleveland Museum of Art (no. 1998.72), open to CC0.
-
-  Westminster Abbey is the coronation and burial place for British monarchs. In the mid-19th century, it was both a religious
-  center and a national "shrine of fame." Commemorative plaques of poets, scientists, and politicians from past generations
-  are embedded in the walls. In the early days of photography, this type of Gothic architecture was one of the most popular
-  su'
-why_here_zh: 《Westminster Abbey》（Nicholas Henneman，before 1844）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Westminster Abbey (Nicholas Henneman, before 1844) adds a 纪实照片 sample to the 欧洲 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: 欧洲的街巷题材作品Westminster Abbey（Nicholas Henneman，before 1844）以纪实照片完成。读这张图时不妨留意主体的安排、背景的衬托，以及纪实照片特有的质感与痕迹。
+description_en: Westminster Abbey, made by Nicholas Henneman in before 1844, is from Europe, in documentary photograph, on
+  the streets theme. It sits within the human world and the Europe sequence, to be read beside works of the same region and
+  of other periods; details follow the source page.
+why_here_zh: 给欧洲序列添上Westminster Abbey（Nicholas Henneman，before 1844），理由与纪实照片和街巷有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: In the Europe sequence, Westminster Abbey (Nicholas Henneman, before 1844) serves as an example of documentary
+  photograph and streets imagery; set against works from the same region and elsewhere, it shows how photography conventions
+  carried on and changed over time.
 story_routes:
 - orientalism-countergaze
 technique_tags:
@@ -107,14 +104,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated before 1844, for comparison with related works across periods.
+purpose_en: 'A documentary photograph entry for the Europe sequence: Westminster Abbey (Nicholas Henneman, before 1844), set
+  beside works of the same region and period.'
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为before 1844，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 欧洲序列又多了一件纪实照片：Westminster Abbey（Nicholas Henneman，before 1844），可与街巷题材的其他作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Westminster Abbey](https://photo19c.chenhua.net/photos/1840s/cle-bd9c5815-2e294009.jpg)

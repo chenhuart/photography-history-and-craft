@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Patricia_2015_path.png
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Patricia_2015-10-23_2035Z_EVL.png
 chapters:
 - title: 缘起
   text: 2015年10月11日，一个扰动天气区横穿中美洲并出现在东太平洋上空。在接下来的几天里，扰动缓慢移动，后来于10月15日与东风波合并。这些系统的合并以及同时发生的特万特佩克间隙风事件的影响刺激了大范围低气压域的形成。该特征在10月20日00:00UTC后不久逐渐巩固并成为热带低气压；此时，低气压位于萨利纳克鲁斯南偏东约205英里（335公里）处，
@@ -43,9 +45,10 @@ chapters:
     caption: 飓风派翠莎 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 80
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 飓风帕特丽夏（英语：Hurricane Patricia，西班牙语发音：[paˈtɾisia]）为2015年太平洋飓风季第24个被命名的风暴，是2015年度全球最强及西半球有记录以来最强的热带气旋，亦是全球有记录以来第二强的热带气旋。帕特丽夏的接近中心最高持续风速为每小时345公里（以1分钟平均风速计算），打破2013年台风海燕之每小时315公里纪录，是全球有记录以来1分钟平均风速最高的热带气旋。帕特丽夏的海平面气压为872毫巴（百帕，25.75英寸汞柱），是全球有记录以来气压第二低的热带气旋，仅次于1979年台风泰培的870毫巴（百帕，25.69英寸汞柱）。 帕特丽夏为中美洲带来了广泛暴雨，数十万人受到风暴影响。帕特丽夏对墨西哥造成严重影响，损失估计超过54亿墨西哥比索（3.25亿美元），金塔纳罗奥州和韦拉克鲁斯州的降雨量超过500毫米，切图马尔的损失达到14亿墨西哥比索（8530万美元）。帕特丽夏造成的损失估计至少为4.628亿美元（2015年美元）。

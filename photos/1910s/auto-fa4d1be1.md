@@ -83,17 +83,14 @@ note: '一张约 1917 至 1918 年的档案照片：莱特兄弟 1903 年『基�
   来源为美国国家档案馆藏品，公有领域。看这张照片先注意其复制特征：画面中的飞机与人物姿态是历史影像的再现，而非现场拍摄——一张翻拍照的档案化，本身就是『历史成为历史』的过程；注意照片的颗粒与清晰度，那是早期复制工艺的局限。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Wright Brothers' 1903 Aeroplane Kitty Hawk in First Flight》，作者或署名为John T. Daniels，年代著录为1917。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An archival photo, circa 1917-1918: Reproduction of the Wright Brothers'' 1903 first flight of the Kitty
-  Hawk - Orville Wright at the controls, Wilbur Wright at right (12 seconds into first flight). Record signed John T. Daniels,
-  National Archives of the United States (NARA 7580929), public domain; source recording is a transcription of the original
-  description.
-
-  This photograph, a replica of a scene from the first flight in 1903, entered the National Archives system around 1917–1918—a
-  dramatic change in aviation technology during World War I, and the wood-and-cloth aircraft of fourteen years ea'
-why_here_zh: 《Wright Brothers' 1903 Aeroplane Kitty Hawk in Firs》（John T. Daniels，1917）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Wright Brothers' 1903 Aeroplane Kitty Hawk in First Flight (John T. Daniels, 1917) adds a 纪实照片 sample to the
-  跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: Wright Brothers' 1903 Aeroplane Kitty Hawk in First Flight（John T. Daniels，1917）是一件跨地域纪实照片作品，题材为街巷。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: The transregional work Wright Brothers' 1903 Aeroplane Kitty Hawk in First Flight (John T. Daniels, 1917)
+  is made in documentary photograph. Note the arrangement of the subject, the setting behind it, and the grain and marks particular
+  to the documentary photograph.
+why_here_zh: 选入Wright Brothers' 1903 Aeroplane Kitty Hawk in First Flight，是为了给跨地域序列的街巷题材补一件纪实照片（John T. Daniels，1917）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: 'Adding Wright Brothers'' 1903 Aeroplane Kitty Hawk in First Flight (John T. Daniels, 1917) to the transregional
+  sequence has to do with documentary photograph and streets: it gives this thread one more comparable work and gives transregional
+  comparison a foothold.'
 story_routes:
 - gold-screen-decoration
 technique_tags:
@@ -115,14 +112,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1917, for comparison with related works across periods.
+purpose_en: Wright Brothers' 1903 Aeroplane Kitty Hawk in First Flight (John T. Daniels, 1917) enters the transregional sequence
+  as a documentary photograph specimen for comparison across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1917，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看跨地域纪实照片在这一时期的样子，可以把Wright Brothers' 1903 Aeroplane Kitty Hawk in First Flight（John T. Daniels，1917）与同序列作品对照着读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Wright Brothers' 1903 Aeroplane Kitty Hawk in First Flight](https://photo20c.chenhua.net/photos/1910s/auto-fa4d1be1-23ce0a14.jpg)

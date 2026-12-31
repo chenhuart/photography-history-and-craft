@@ -73,16 +73,14 @@ note: '一张约 1865 年的纪实照片：一位来自广州的女性肖像。�
   看这张照片先看服饰与发式：衣料、首饰、发型是判断身份与地域的线索；再看背景与光位——室内还是室外、自然光还是人工光，都是读一张 1860 年代照片的具体入口。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于中国图像序列的纪实照片文献《Portrait of a Woman from Guanzhou》，作者或署名为William Thomas Saunders，年代著录为c. 1865。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo circa 1865: Portrait of a woman from Canton. Attribution to British photographer William
-  Thomas Saunders (1832–1892), now in the collection of the Cleveland Museum of Art (No. 2026.70), available under CC0.
-
-  The source station description only gives the title, and the details of the picture need to be verified. In the 1860s, Guangzhou
-  was a treaty port, and foreign photographers had frequent daily contact with local residents. Female portraits and street
-  scenes were the two most common subjects of such images. Due to restrictions in etiquette and concepts, far fewer Chinese'
-why_here_zh: 《Portrait of a Woman from Guanzhou》（William Thomas Saunders，c. 1865）为中国序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Portrait of a Woman from Guanzhou (William Thomas Saunders, c. 1865) adds a 纪实照片 sample to the 中国 sequence for
-  comparison across periods, media and visual conventions.
+description_zh: 作为中国的一件纪实照片，Portrait of a Woman from Guanzhou（William Thomas Saunders，c. 1865）把面孔题材放在人间主题里呈现。看画面时可先找到视线落点，再看纪实照片的材质怎样改变观看的节奏。
+description_en: Portrait of a Woman from Guanzhou (William Thomas Saunders, c. 1865) is a documentary photograph work from
+  China on the faces theme, set with the human world works of the sequence. Begin with the overall layout, then move to local
+  detail and surface.
+why_here_zh: Portrait of a Woman from Guanzhou归入中国序列，着眼点在纪实照片与面孔两个面向：c. 1865的这件作品可与同序列跨时段条目对照，也让中国摄影的脉络多一个坐标。
+why_here_en: Placed in the China sequence, Portrait of a Woman from Guanzhou (William Thomas Saunders, c. 1865) adds a documentary
+  photograph sample and a reference point for the faces theme; read with works from the same region and beyond, the thread
+  becomes fuller.
 story_routes:
 - africa-latinamerica-oceania
 technique_tags:
@@ -104,14 +102,17 @@ related:
 - curated-chn-1900-a-cantonese-boat-girl-john-thoms-649d5c
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
-purpose_en: Adds a 纪实照片 sample to the 中国 sequence, dated c. 1865, for comparison with related works across periods.
+purpose_en: Portrait of a Woman from Guanzhou (William Thomas Saunders, c. 1865) is added to the China sequence for its documentary
+  photograph treatment of the faces theme.
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件纪实照片样本，年代著录为c. 1865，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 作为中国的纪实照片例证，Portrait of a Woman from Guanzhou（c. 1865）可与本序列人间主题下的作品并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Portrait of a Woman from Guanzhou](https://photo19c.chenhua.net/photos/1860s/cle-cb0abc08-f9b1ac54.jpg)

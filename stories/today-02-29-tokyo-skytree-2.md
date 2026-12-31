@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Tokyo_Sky_Tree_under_construction_(4121825262).jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Mt.Fuji_%26_Tokyo_SkyTree_(6906783193)b.jpg
 chapters:
 - title: 缘起
   text: 2003年12月，日本广播协会（NHK）和日本5大民营电视台建议在东京新建高600米的电波塔，并以“在京6社新塔推进项目”（在京6社新タワー推进プロジェクト）为名来推动，但迟至2006年3月才正式决定新塔的基地位置。2008年开工时，预定建设的高度为610米，2009年10月16日变更项目为634.0米，兴建完成后，将会成为全世界最高的自立式电波塔，超越中国大陆广州的广州塔（600米）（但世界最高的人工构造物纪录已先被阿拉伯联合酋长国的哈里发塔（828米）超越）。而最终高度会定在634米，乃因“634”在日语的发音，与东京在近代以前所属的令制国“武藏”的发音（むさし，mu-sa-shi）相近。
@@ -44,9 +46,10 @@ chapters:
     caption: 东京晴空塔 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 80
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 东京晴空塔（日语：东京スカイツリー／とうきょうスカイツリー，罗马化：Tōkyō sukai tsurī；英语译名：Tokyo Skytree），又译称东京天空树、新东京铁塔，是位于日本东京都墨田区的电波塔，由东武铁道及其子公司东武塔晴空塔共同筹建，于2008年7月14日动工，2012年2月29日完工、同年5月22日正式激活。其高度为634米，于2011年11月17日获得吉尼斯世界纪录认证为“世界第一高塔”，成为全世界最高的塔式建筑；目前亦为世界第三高的人工构造物，仅次于哈里发塔及默迪卡118。其兼具游憩等复合式机能，并连同周围街区开发为“东京晴空塔城”。 东京晴空塔的建造目的，是为了降低东京市中心内高楼林立而造成的电波传输障碍；并且因应日本的模拟电视服务于2011年7月24日终止后，需要建造一座高度达600米等级的高塔取代东京铁塔（333米）作为数字地面电视的信号发射站。

@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:-G7Biarritz_(48616362963).jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Donald_Trump_NYMA.jpg
 chapters:
 - title: 缘起
   text: 特朗普在1987年首次公开表达对竞选公职的兴趣，并于2000年赢得美国改革党在加利福尼亚州和密歇根州举行的总统初选，后因党内分裂退出。2015年6月，他宣布参加2016年美国总统选举，吸引到大量媒体报道和国际关注。2016年11月，特朗普作为共和党总统候选人击败民主党对手希拉里·克林顿；他虽在普选票中落后约290万张，但赢得多数选举人票，当选美国第45任总统。当时他是美国历史上最富有的总统，亦是首位未曾担任任何军职或公职的总统。
@@ -43,9 +45,10 @@ chapters:
     caption: 唐纳·川普 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 83
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 唐纳德·约翰·特朗普（英语：Donald John Trump；1946年6月14日—），美国企业家、政治人物，第45任、第47任美国总统。他以商界成就、媒体经历及以共和党人身份参与政治并出任总统而著名。 唐纳德·特朗普出身自纽约的德裔特朗普家族，早年毕业于纽约军事学院及宾夕法尼亚大学沃顿商学院，获经济学学士学位。1971年时值25岁开始担任家族企业特朗普集团的董事长兼总裁，后又创办特朗普娱乐公司，在全球经营房地产、赌场和酒店。1996年至2015年间，特朗普旗下主办有美国小姐和环球小姐等大型选美比赛，并在2004年至2015年间主持NBC的电视真人秀节目《学徒》。截至2026年，他的净资产约70亿美元。

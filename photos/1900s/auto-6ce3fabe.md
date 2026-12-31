@@ -81,17 +81,14 @@ note: '一张 1906 年的黑白纪实照片：爱丽丝·罗斯福·朗沃思（
   看这张照片先找礼服的廓形与细节：1906 年的婚纱廓形——S 形裙身、蕾丝与拖尾——就是一个爱德华时代上流婚礼的全部语法。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Alice Roosevelt Longworth wedding gown》，作者或署名为Frances Benjamin Johnston，年代著录为1906。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1906 black-and-white documentary photograph of Alice Roosevelt Longworth''s wedding dress, attributed to
-  Frances Benjamin Johnston (1864–1952, American photographer), from the Library of Congress, Prints and Photographs Division,
-  cph.3b29772, Public Domain. The source record states: This is Alice Roosevelt Longworth''s wedding dress.
-
-  Alice Roosevelt was the daughter of President Theodore Roosevelt. Her 1906 wedding to congressional staffer Nicholas Longworth
-  was the first White House event in U.S. history to be broadcast by congressional radio. The "Washington wedding" became
-  a national topic;'
-why_here_zh: 《Alice Roosevelt Longworth wedding gown》（Frances Benjamin Johnston，1906）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Alice Roosevelt Longworth wedding gown (Frances Benjamin Johnston, 1906) adds a 纪实照片 sample to the 跨地域 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Alice Roosevelt Longworth wedding gown由Frances Benjamin Johnston作于1906，跨地域，纪实照片，面孔题材。它被放进人间主题与跨地域序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: 'Alice Roosevelt Longworth wedding gown (Frances Benjamin Johnston, 1906) sits under the human world: transregional,
+  documentary photograph, faces theme. It can be set against works on the faces theme from other periods to see how a different
+  documentary photograph treats the same subject.'
+why_here_zh: Alice Roosevelt Longworth wedding gown（Frances Benjamin Johnston，1906）在跨地域序列中的位置由两点决定：纪实照片的媒材身份，以及面孔题材上的可比性；与跨地区作品并置，可见摄影传统的流变。
+why_here_en: 'Alice Roosevelt Longworth wedding gown (Frances Benjamin Johnston, 1906) joins the transregional sequence because
+  it pairs documentary photograph with the faces theme: it can be read against entries from other periods and other regions
+  alike.'
 story_routes:
 - faith-visualized
 technique_tags:
@@ -113,14 +110,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1906, for comparison with related works across periods.
+purpose_en: Within the transregional sequence, Alice Roosevelt Longworth wedding gown (Frances Benjamin Johnston, 1906) provides
+  a documentary photograph point of comparison on the faces theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1906，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Alice Roosevelt Longworth wedding gown（Frances Benjamin Johnston，1906）收入跨地域序列，让纪实照片在这一段年代里有了可比对的一件。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Alice Roosevelt Longworth wedding gown](https://photo20c.chenhua.net/photos/1900s/auto-6ce3fabe-0656387d.jpg)

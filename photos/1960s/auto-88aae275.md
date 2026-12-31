@@ -85,17 +85,14 @@ note: '一张 1969 年 7 月 20 日的航天影像：宇航员埃德温·奥尔�
   看这张影像先看人与登月舱：奥尔德林的位置、舱腿的比例——第一次登月的现场坐标，就立在这张画面里；70 毫米相机的细节让舱外服的褶皱都清晰，登月影像的质感来自胶片。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《Astronaut Edwin Aldrin walks on lunar surface near leg of Lunar Module (as11-40-》，作者或署名为NASA，年代著录为1969。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Astronaut Edwin E. Aldrin Jr. walks on the lunar surface, near the lunar module cradle, in this July 20,
-  1969, spacecraft image taken by Commander Neil A. Armstrong with the 70mm Lunar Surface Camera during the Apollo 11 extravehicular
-  activity (EVA). Image number AS11-40-5902, attribution NASA Johnson Space Center, public domain via Wikimedia Commons.
-
-  Apollo 11 walked on the lunar surface for about two hours. Aldrin and Armstrong collected samples, deployed instruments,
-  and took pictures. The bracket of the lunar module "Eagle" was the permanent coordinate for photos of the lunar surface.
-  Thi'
-why_here_zh: 《Astronaut Edwin Aldrin walks on lunar surface near》（NASA，1969）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Astronaut Edwin Aldrin walks on lunar surface near leg of Lunar Module (NASA, 1969) adds a 航天影像 sample to the
-  太空 sequence for comparison across periods, media and visual conventions.
+description_zh: Astronaut Edwin Aldrin walks on lunar surface near leg of Lunar Module (as11-40-5902)（NASA，1969）收在天地主题之下，太空，航天影像，远方题材。它可与同地区及跨年代的远方题材作品对照，看同一种题材怎样被不同的航天影像处理。
+description_en: A spaceflight image work from space, Astronaut Edwin Aldrin walks on lunar surface near leg of Lunar Module
+  (as11-40-5902) (NASA, 1969) presents the distance theme under the cosmos. Find where the eye settles first, then see how
+  the spaceflight image surface changes the pace of looking.
+why_here_zh: Astronaut Edwin Aldrin walks on lunar surface near leg of Lunar Module (as11-40-5902)归入太空序列，着眼点在航天影像与远方两个面向：1969的这件作品可与同序列跨时段条目对照，也让太空摄影的脉络多一个坐标。
+why_here_en: 'Two things secure Astronaut Edwin Aldrin walks on lunar surface near leg of Lunar Module (as11-40-5902) (NASA,
+  1969) its place in the space sequence: its spaceflight image medium and its comparability on the distance theme; set with
+  works from elsewhere, photography traditions can be seen in flux.'
 story_routes:
 - sky-sea-mountain-sublime
 technique_tags:
@@ -117,14 +114,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1969, for comparison with related works across periods.
+purpose_en: Adds NASA's Astronaut Edwin Aldrin walks on lunar surface near leg of Lunar Module (as11-40-5902) (1969) to the
+  space sequence as a further spaceflight image sample to read alongside related works.
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1969，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 太空序列又多了一件航天影像：Astronaut Edwin Aldrin walks on lunar surface near leg of Lunar Module (as11-40-5902)（NASA，1969），可与远方题材的其他作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Astronaut Edwin Aldrin walks on lunar surface near leg of Lunar Module (as11-40-5902)](https://photo20c.chenhua.net/photos/1960s/auto-88aae275-7d136c02.jpg)

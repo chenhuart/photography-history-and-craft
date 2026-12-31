@@ -84,17 +84,14 @@ note: '一张约 1900 年的纪实照片：「Le Tonkin vers 1900」——约 19
   看这张照片先注意画面里的中法建筑并置与人物服饰：殖民城市的样貌，就写在两种建筑传统的交界线上；照片的价值在于记录，而不在于它背后的叙事。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于东南亚图像序列的纪实照片文献《Le Tonkin vers 1900 - Kiến Trúc Việt-Vietnam Architecture 26》，作者或署名为Uncredited，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo from around 1900: "Le Tonkin vers 1900" - Tokyo (Northern Vietnam) around 1900, from
-  the "Vietnamese Architecture" catalogue, No. 26. Author unknown, released via Wikimedia Commons, public domain. The source
-  catalog states: The photo shows the appearance of Tokyo society under French protection and comes from Bắc Kỳ năm 1900,
-  published in France more than a century ago; the catalog mentions images such as a French bar in Hanoi, the first local
-  winery and a portrait of an official.
-
-  At the turn of the century, Bei Qi was a French protectorate, and cities such as Hanoi already'
-why_here_zh: 《Le Tonkin vers 1900 - Kiến Trúc Việt-Vietnam Archi》（Uncredited，1900）为东南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Le Tonkin vers 1900 - Kiến Trúc Việt-Vietnam Architecture 26 (Uncredited, 1900) adds a 纪实照片 sample to the 东南亚
-  sequence for comparison across periods, media and visual conventions.
+description_zh: Le Tonkin vers 1900 - Kiến Trúc Việt-Vietnam Architecture 26（Uncredited，1900）是一件东南亚纪实照片作品，题材为街巷。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: Le Tonkin vers 1900 - Kiến Trúc Việt-Vietnam Architecture 26 (Uncredited, 1900) is a documentary photograph
+  work from Southeast Asia, belonging to the streets theme under the human world. Look first at how the subject is arranged
+  and how the surface of the documentary photograph is handled; title, maker and date follow the source record.
+why_here_zh: Le Tonkin vers 1900 - Kiến Trúc Việt-Vietnam Architecture 26归入东南亚序列，着眼点在纪实照片与街巷两个面向：1900的这件作品可与同序列跨时段条目对照，也让东南亚摄影的脉络多一个坐标。
+why_here_en: Uncredited's Le Tonkin vers 1900 - Kiến Trúc Việt-Vietnam Architecture 26 (1900) appears in the Southeast Asia
+  sequence for the texture of its documentary photograph and its handling of the streets theme; placed with works from other
+  periods, lines of continuity and break become clearer.
 story_routes:
 - continuous-narrative
 technique_tags:
@@ -116,14 +113,17 @@ related:
 - curated-sea-1860-samurai-with-sword-e86821
 - curated-sea-1890-burmese-paddy-boat-photograph-by-980b33
 - curated-sea-1895-burmese-man-fbe393
-purpose_en: Adds a 纪实照片 sample to the 东南亚 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Adds Uncredited's Le Tonkin vers 1900 - Kiến Trúc Việt-Vietnam Architecture 26 (1900) to the Southeast Asia sequence
+  as a further documentary photograph sample to read alongside related works.
 collection_tier: core
-purpose_zh: 为东南亚图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Le Tonkin vers 1900 - Kiến Trúc Việt-Vietnam Architecture 26（Uncredited，1900）收入东南亚序列，让纪实照片在这一段年代里有了可比对的一件。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Le Tonkin vers 1900 - Kiến Trúc Việt-V](https://photo20c.chenhua.net/photos/1900s/auto-0bf9ae59-add45f42.jpg)

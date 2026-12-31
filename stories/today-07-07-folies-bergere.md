@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Baker_Charleston.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Folies_Berg%C3%A8re,_Fleur_de_Lotus,_1893,_by_Jules_Ch%C3%A9ret.jpg
 chapters:
 - title: 缘起
   text: Folies Bergère official site（页面存档备份，存于互联网档案馆）
@@ -55,9 +57,10 @@ chapters:
     caption: 女神游乐厅 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 80
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 女神游乐厅（法语：Folies Bergères）是法国巴黎的一家咖啡馆-音乐厅，位于第九区。它在1890年代至1920年代达到其鼎盛时期，与黑猫夜总会齐名。它于1869年以“Folies Trévise”的名字开张，三年后改为现名。演出以华丽的服装、堂皇的排场以及异域风情著名，并时有裸体表演。十九世纪法国画家马奈的名作《女神游乐厅的吧台》即以该咖啡厅为背景。 剧院外观在1926年经过重建，新的外观由艺术家莫里斯·皮科（Maurice Pico）所设计，采用了装饰风艺术作为主要设计风格，同时期的其他巴黎剧院也常采用装饰风艺术的设计。

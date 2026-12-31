@@ -69,17 +69,14 @@ note: '一张 2025 年 7 月 21 日中午拍摄的照片：从相机取出、正
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: ac43e6ad0a4040c69fc011dfec5e6807d7f374c68839533530cbcd47727168c5
-description_zh: 本页是一件收录于北美图像序列的彩色照片文献《数据传输中的 SD 卡》，作者或署名为Magpieturtle，年代著录为2025-07-21 11:57:34。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo taken at noon on July 21, 2025: the SD card was taken out of the camera and was transferring data,
-  taken by Magpieturtle, licensed under CC BY 4.0; the title of the source site is "Nikon Coolpics camera 8GB SanDisk SD card
-  transferring data."
-
-  The original note reads "the first mile of the RAW process": don''t format the card before backing it up. This is an iron
-  rule. The first lesson of the RAW workflow is importing: memory card, card reader, computer interface. The bandwidth of
-  each link determines efficiency; RAW files are large, and importing is a frequent bottleneck - the frames in'
-why_here_zh: 《数据传输中的 SD 卡》（Magpieturtle，2025-07-21 11:57:34）为北美序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 8 gb sandisk SD card from a Nikon coolpics camera during data transfer (Magpieturtle, 2025-07-21 11:57:34) adds
-  a 彩色照片 sample to the 北美 sequence for comparison across periods, media and visual conventions.
+description_zh: 8 gb sandisk SD card from a Nikon coolpics camera during data transfer.jpg（Magpieturtle，2025-07-21 11:57:34）为北美的彩色照片作品，题材属技艺，与同序列的技艺主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: The North America work 8 gb sandisk SD card from a Nikon coolpics camera during data transfer.jpg (Magpieturtle,
+  2025-07-21 11:57:34) is made in colour photograph. Note the arrangement of the subject, the setting behind it, and the grain
+  and marks particular to the colour photograph.
+why_here_zh: 把8 gb sandisk SD card from a Nikon coolpics camera during data transfer.jpg（Magpieturtle，2025-07-21 11:57:34）放进北美序列，既补彩色照片样本，也给技艺题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: 'Two things secure 8 gb sandisk SD card from a Nikon coolpics camera during data transfer.jpg (Magpieturtle,
+  2025-07-21 11:57:34) its place in the North America sequence: its colour photograph medium and its comparability on the
+  技艺 theme; set with works from elsewhere, photography traditions can be seen in flux.'
 story_routes:
 - africa-latinamerica-oceania
 technique_tags:
@@ -101,7 +98,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 北美 sequence, dated 2025-07-21 11:57:34, for comparison with related works across periods.
+purpose_en: 8 gb sandisk SD card from a Nikon coolpics camera during data transfer.jpg (Magpieturtle, 2025-07-21 11:57:34)
+  fills a colour photograph place in the North America sequence, allowing comparison of composition and materials.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -112,10 +110,12 @@ image_bytes: 277889
 image_original_sha256: ec32c23f0b926ebe5ce37efbb5f62882d869194958e1836af72aab4017ffe211
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件彩色照片样本，年代著录为2025-07-21 11:57:34，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 8 gb sandisk SD card from a Nikon coolpics camera during data transfer.jpg（Magpieturtle，2025-07-21 11:57:34）收入北美序列，让彩色照片在这一段年代里有了可比对的一件。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

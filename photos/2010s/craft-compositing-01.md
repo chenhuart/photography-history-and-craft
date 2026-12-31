@@ -69,16 +69,15 @@ note: '一张 2016 年 7 月 28 日前由 Toomore Chiang 拍摄的台北双重�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: a2dbea43bd0a7140c79d85416dccca44e9405b75aa40001e2f60964f3160f57f
-description_zh: 本页是一件收录于东亚图像序列的彩色照片文献《双重曝光（Splitzer）》，作者或署名为Toomore Chiang，年代著录为before 28 July 2016, 15:22:53 (UTC)。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A double-exposure photo of Taipei taken by Toomore Chiang before July 28, 2016: Documented source Wikimedia
-  Commons, licensed CC BY 3.0. The picture shows a street scene in Taipei that was exposed twice on the same film using a
-  Splitzer. The double exposure experiment: instead of adding a filter, the two scenes were developed at the same time. The
-  Splitzer is a semi-blocking accessory installed in front of the lens. It covers half of the frame and takes one shot, then
-  turns the direction and takes another shot. The two exposures are superimposed on the same frame of film. Double exposure
-  and i'
-why_here_zh: 《双重曝光（Splitzer）》（Toomore Chiang，before 28 July 2016, 15:22:53 (UTC)）为东亚序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Double Exposure Splitzer Taipei Taiwan Fujifi (165248943).jpeg (Toomore Chiang, before 28 July 2016, 15:22:53
-  (UTC)) adds a 彩色照片 sample to the 东亚 sequence for comparison across periods, media and visual conventions.
+description_zh: Double Exposure Splitzer Taipei Taiwan Fujifi (165248943).jpeg（Toomore Chiang，before 28 July 2016, 15:22:53
+  (UTC)）是一件东亚彩色照片作品，题材为街巷。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: 'Double Exposure Splitzer Taipei Taiwan Fujifi (165248943).jpeg (Toomore Chiang, before 28 July 2016, 15:22:53
+  (UTC)) sits under craft: East Asia, colour photograph, streets theme. It can be set against works on the streets theme from
+  other periods to see how a different colour photograph treats the same subject.'
+why_here_zh: Toomore Chiang的Double Exposure Splitzer Taipei Taiwan Fujifi (165248943).jpeg（before 28 July 2016, 15:22:53 (UTC)）出现在东亚序列，凭的是彩色照片的质地与街巷的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。
+why_here_en: Toomore Chiang's Double Exposure Splitzer Taipei Taiwan Fujifi (165248943).jpeg (before 28 July 2016, 15:22:53
+  (UTC)) appears in the East Asia sequence for the texture of its colour photograph and its handling of the streets theme;
+  placed with works from other periods, lines of continuity and break become clearer.
 story_routes:
 - fresco-mosaic-manuscript
 technique_tags:
@@ -100,8 +99,8 @@ related:
 - aic-articles-of-china-1843
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
-purpose_en: Adds a 彩色照片 sample to the 东亚 sequence, dated before 28 July 2016, 15:22:53 (UTC), for comparison with related
-  works across periods.
+purpose_en: Brings Double Exposure Splitzer Taipei Taiwan Fujifi (165248943).jpeg (Toomore Chiang, before 28 July 2016, 15:22:53
+  (UTC)) into the East Asia sequence as a colour photograph reference point for the streets theme.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -112,10 +111,13 @@ image_bytes: 255096
 image_original_sha256: de4865e21996d6678560020a7cbec203425a70a986f31c273aec8dd9b2c8aa4e
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为东亚图像序列补充一件彩色照片样本，年代著录为before 28 July 2016, 15:22:53 (UTC)，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 东亚序列又多了一件彩色照片：Double Exposure Splitzer Taipei Taiwan Fujifi (165248943).jpeg（Toomore Chiang，before 28 July 2016,
+  15:22:53 (UTC)），可与街巷题材的其他作品对照。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

@@ -85,18 +85,17 @@ note: '一张 1908 年 11 月 10 日拍摄的纪实照片：北卡罗来纳州�
   看这张照片先看人物的年纪与工位——纺机前的站姿、手上的活；再想标题那句反问：摄影在当时不是审美，是证词。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Spinner in Vivian Cotton Mills. Been at it 2 years. Where will her good looks be》，作者或署名为Lewis
-  Hine，年代著录为1908。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Documentary photo of a spinner at the Vivian Cotton Mills in Cherryville, North Carolina, November 10, 1908,
-  Detroit Publishing Company Archives, National Archives, NARA 523111. Record attributed to Lewis Hine, image leader of the
-  U.S. child labor movement. Open domain via Wikimedia Commons.
-
-  The source website record retains the accompanying text: "She has been working for two years. Where will her beauty be in
-  ten years?" - Heine photographed child labor in factories for the National Committee on Child Labor, letting the camera
-  ask questions for the silent workers. At the turn of the century,'
-why_here_zh: 《Spinner in Vivian Cotton Mills. Been at it 2 years》（Lewis Hine，1908）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Spinner in Vivian Cotton Mills. Been at it 2 years. Where will her goo (Lewis Hine, 1908) adds a 纪实照片 sample
-  to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: 跨地域的人间主题下收有劳作题材的纪实照片作品Spinner in Vivian Cotton Mills. Been at it 2 years. Where will her good looks be in
+  10 years^ Cherryville, N.C. - NARA - 523111（Lewis Hine，1908）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: A documentary photograph work from a transregional context, Spinner in Vivian Cotton Mills. Been at it 2 years.
+  Where will her good looks be in 10 years^ Cherryville, N.C. - NARA - 523111 (Lewis Hine, 1908) presents the labour theme
+  under the human world. Find where the eye settles first, then see how the documentary photograph surface changes the pace
+  of looking.
+why_here_zh: 在跨地域序列里，Spinner in Vivian Cotton Mills. Been at it 2 years. Where will her good looks be in 10 years^ Cherryville,
+  N.C. - NARA - 523111（Lewis Hine，1908）是纪实照片与劳作题材的一件样本；与同地区及跨地域的作品对读，可看出跨地域摄影在年代与媒介上的延续。
+why_here_en: 'Adding Spinner in Vivian Cotton Mills. Been at it 2 years. Where will her good looks be in 10 years^ Cherryville,
+  N.C. - NARA - 523111 (Lewis Hine, 1908) to the transregional sequence has to do with documentary photograph and labour:
+  it gives this thread one more comparable work and gives transregional comparison a foothold.'
 story_routes:
 - cave-tomb-temple
 technique_tags:
@@ -118,14 +117,19 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1908, for comparison with related works across periods.
+purpose_en: Spinner in Vivian Cotton Mills. Been at it 2 years. Where will her good looks be in 10 years^ Cherryville, N.C.
+  - NARA - 523111 (Lewis Hine, 1908) joins the transregional sequence as a documentary photograph point of reference on the
+  labour theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1908，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Spinner in Vivian Cotton Mills. Been at it 2 years. Where will her good looks be in 10 years^ Cherryville, N.C.
+  - NARA - 523111（Lewis Hine，1908）收入跨地域序列，让纪实照片在这一段年代里有了可比对的一件。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Spinner in Vivian Cotton Mills. Been a](https://photo20c.chenhua.net/photos/1900s/auto-1ee48dde-05a2144d.jpg)

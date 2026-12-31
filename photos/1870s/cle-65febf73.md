@@ -75,17 +75,13 @@ note: '一张约 1870 年的照片：「Dragon Boat Race」——龙舟竞渡。
   看这张照片先读动势：桨的倾斜方向与水花的形态如何交代「竞」——龙舟照的看点是速度的瞬间凝固；再看舟与岸的关系：观看的人群在画面里占多大位置，那决定了它是赛事记录还是节景。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Dragon Boat Race》，作者或署名为A Chan，年代著录为c. 1870。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo from around 1870: Dragon Boat Race. Record signed A Chan (also Ya Zhen?, China, active 1870s–80s),
-  from Cleveland Museum of Art, Collection No. 2026.73, open to CC0 1.0. The source station is recorded in a simplified form,
-  and the pictures are described in accordance with the title and the conventions of this batch of photos.
-
-  A Chan was a Chinese photographer in Guangzhou in the late 19th century. He was one of the first Chinese people to make
-  a career in photography. His works, together with those of Lai Fong and others, were mostly sold through export channels,
-  and he was an early re'
-why_here_zh: 《Dragon Boat Race》（A Chan，c. 1870）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Dragon Boat Race (A Chan, c. 1870) adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods, media
-  and visual conventions.
+description_zh: 作为跨地域的一件纪实照片，Dragon Boat Race（A Chan，c. 1870）把街巷题材放在人间主题里呈现。看画面时可先找到视线落点，再看纪实照片的材质怎样改变观看的节奏。
+description_en: Under the human world comes the documentary photograph work Dragon Boat Race (A Chan, c. 1870) from a transregional
+  context, on the streets theme. Watch how the eye is led, how light and dark are spread, and how the surface of the material
+  reads.
+why_here_zh: 在跨地域序列里，Dragon Boat Race（A Chan，c. 1870）是纪实照片与街巷题材的一件样本；与同地区及跨地域的作品对读，可看出跨地域摄影在年代与媒介上的延续。
+why_here_en: The transregional sequence keeps Dragon Boat Race (A Chan, c. 1870) for its documentary photograph handling of
+  the streets theme; set beside neighbouring periods in the same sequence, both change and continuity come into view.
 story_routes:
 - material
 technique_tags:
@@ -107,14 +103,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated c. 1870, for comparison with related works across periods.
+purpose_en: Dragon Boat Race (A Chan, c. 1870) fills a documentary photograph place in the transregional sequence, allowing
+  comparison of composition and materials.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为c. 1870，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 跨地域序列的一件纪实照片样本：Dragon Boat Race，c. 1870，可与同地区及跨时段的街巷题材作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Dragon Boat Race](https://photo19c.chenhua.net/photos/1870s/cle-65febf73-a138d7d5.jpg)

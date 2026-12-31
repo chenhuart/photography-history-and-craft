@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Carte_de_France_divis%C3%A9e_suivant_les_quatre_d%C3%A9partements_de_Messieurs_les_secretaires_d%27Etat_-_par_Philippe_Buache_-_btv1b8593230j.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Cruikshank_-_The_Radical%27s_Arms.png
 chapters:
 - title: 缘起
   text: 与此同时，法军于各战线势如破竹，攻下比利时、莱茵兰、萨伏依等地，并于1793年2月至3月对英国、荷兰与西班牙宣战。同年6月，法国再度爆发起义，宪法随即中止，国民公会将政权移交给罗伯斯庇尔领导的雅各宾派把持的救国委员会。恐怖统治时期，约有1.6万人经革命法庭判决后处决，后因1794年7月的热月政变终止。此后，受困于内忧外患的救国委员会，于1795年11月被督政府取代。1797年，第一次反法同盟战争结束，法国已征服奥属尼德兰、荷兰、莱茵河左岸与整个意大利北部。1798年，第二次反法同盟战争爆发，法国于战争前期一度陷入绝境，但在瑞士及荷兰地区大胜后局势好转，而拿破仑亦于1799年10月发动雾月政变建立执政府，结束大革命时期。
@@ -41,9 +43,10 @@ chapters:
     caption: 法国大革命 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 80
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 法国大革命（法语：Révolution française）是法国历史上的重大政治与社会变革，始于1789年召开三级会议，终于1799年拿破仑发动雾月政变。这场革命对法国以及全世界都留下了深远影响，其诸多构想被视为是“民主自由”的基石，至今仍在法国政治中举足轻重。 法国大革命的爆发源自法兰西王国社会、政治与经济的多重危机。1789年5月，法王路易十六为解决严峻的财政危机与普遍的社会动荡，召开自1614年以来从未召开的三级会议。然而第三等级代表随后自立门户，于6月重组为国民议会。7月14日，巴黎革命者攻占巴士底狱，促使议会采取一系列激进措施，包括废除封建制度、将法国天主教会纳入国家管控，以及颁布《人权和公民权宣言》。1791年6月，路易十六企图逃往瓦雷讷，导致王室声誉进一步下滑。1792年4月，法国大革命战争爆发。然而初组建的法兰西革命军屡战屡败，导致巴黎爆发八月十日事件，于9月废止君主制建立共和国，并于1793年1月处决路易十六。

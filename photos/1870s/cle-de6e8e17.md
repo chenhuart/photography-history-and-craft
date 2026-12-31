@@ -80,17 +80,14 @@ note: '一张约 1870 年代的摄影影像，题名《Jade Belt Bridge, Beijing
   看这张照片先看桥拱的弧度与水面倒影，再看岸边柳线与远山——玉带桥题材的关键在水与桥的呼应。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于中国图像序列的纪实照片文献《Jade Belt Bridge, Beijing》，作者或署名为Thomas Child，年代著录为1870s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photographic image from about the 1870s, titled "Jade Belt Bridge, Beijing" (Beijing Jade Belt Bridge),
-  by the British photographer Thomas Child (1841–1898); source is the Cleveland Museum of Art (collection number 2026.65),
-  open to CC0 1.0.
-
-  The source site does not provide a description of the scene. The confirmable information comes from the title and author:
-  Child is a Western photographer who has lived in China for a long time and is famous for his Chinese architecture, landscapes
-  and social images. The Jade Belt Bridge is located on Kunming Lake in the Summer Palace in Beijing. It is na'
-why_here_zh: 《Jade Belt Bridge, Beijing》（Thomas Child，1870s）为中国序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Jade Belt Bridge, Beijing (Thomas Child, 1870s) adds a 纪实照片 sample to the 中国 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: Jade Belt Bridge, Beijing（Thomas Child，1870s）以纪实照片完成，属于中国的街巷题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: Jade Belt Bridge, Beijing (Thomas Child, 1870s) is a documentary photograph work from China, belonging to
+  the streets theme under the human world. Look first at how the subject is arranged and how the surface of the documentary
+  photograph is handled; title, maker and date follow the source record.
+why_here_zh: 给中国序列添上Jade Belt Bridge, Beijing（Thomas Child，1870s），理由与纪实照片和街巷有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: In the China sequence, Jade Belt Bridge, Beijing (Thomas Child, 1870s) serves as an example of documentary photograph
+  and streets imagery; set against works from the same region and elsewhere, it shows how photography conventions carried
+  on and changed over time.
 story_routes:
 - mountains-landscape
 technique_tags:
@@ -112,14 +109,17 @@ related:
 - curated-chn-1900-a-cantonese-boat-girl-john-thoms-649d5c
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
-purpose_en: Adds a 纪实照片 sample to the 中国 sequence, dated 1870s, for comparison with related works across periods.
+purpose_en: In the China sequence, Jade Belt Bridge, Beijing (Thomas Child, 1870s) serves as a documentary photograph example
+  of streets imagery.
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件纪实照片样本，年代著录为1870s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 作为中国的纪实照片例证，Jade Belt Bridge, Beijing（1870s）可与本序列人间主题下的作品并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Jade Belt Bridge, Beijing](https://photo19c.chenhua.net/photos/1870s/cle-de6e8e17-27d22ff0.jpg)

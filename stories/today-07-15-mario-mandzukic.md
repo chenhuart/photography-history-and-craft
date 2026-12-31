@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Juventus_Coppa_Italia_2017_-_Mario_Mand%C5%BEuki%C4%87.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Mario_Mand%C5%BEuki%C4%87_(left)_after_scoring_in_2018_WC-Final_(cropped).jpg
 chapters:
 - title: 缘起
   text: 在国际赛方面，曼朱基奇在2007年11月被当时国家队的教练斯拉文·比利奇选入国家队。他更代表克罗地亚参加2012年欧洲足球锦标赛和2014年世界杯这两个重要赛事，他已经为国家队上场超过50场比赛。他在2012和2013年连续两年当选克罗地亚足球先生。2018年8月14日，曼朱基奇透过社交媒体宣布退出国家队。
@@ -43,9 +45,10 @@ chapters:
     caption: 马里奥·曼朱基奇 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 83
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 马里奥·曼朱基奇（克罗地亚语：Mario Mandžukić，发音：[mâːrio mǎndʒukitɕ]，1986年5月21日—），克罗地亚退役足球运动员，司职前锋，现任克罗地亚国家足球队助理教练。是前克罗地亚国家足球队的一员。他除了是一名多产的射手之外，他为人所知的是他的积极的防守贡献和制空力量。 曼朱基奇在自己的家乡俱乐部马尔索尼亚展开其职业生涯，后来他加盟到克里地亚首都两支大俱乐部，首先他加盟萨格勒布队。其后在2007年加盟萨格勒布迪纳摩，他在2008-09赛季成为克罗地亚足球甲级联赛最佳射手。他的多产进球能力令他在2010年夏季转会加盟到沃尔夫斯堡。在经过2012年欧洲足球锦标赛打入三球并成为最佳射手之一的出色表现后， 他被德甲班霸拜仁慕尼黑签入。曼朱基奇在加盟俱乐部首个赛季就为拜仁夺得三个奖杯：德甲冠军，德国杯以及欧洲冠军联赛冠军，当中，他在欧洲冠军联赛决赛打进第一个进球。

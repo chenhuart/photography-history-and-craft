@@ -77,17 +77,14 @@ note: '一帧摄于 1866 至 1873 年间的中国风景照片：馆藏题名无�
   看这张照片先分辨墓园的空间层：碑石与围墙构成中景，华南的植被与天光垫出远景——那是 1860 年代通商口岸边缘的安静一角，再看影像的暖调与边角痕迹，判断印相的老化状态。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于中国图像序列的纪实照片文献《Untitled (Happy Valley Cemetery, Hong Kong)》，作者或署名为William Pryor Floyd，年代著录为1866–73。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph of a Chinese landscape taken between 1866 and 1873: Collection title Untitled, with parenthetical
-  note pointing to Happy Valley Cemetery. Record signed as William Pryor Floyd (English, 1834-c.1900), from Cleveland Museum
-  of Art, Collection No. 2020.232, open under CC0.
-
-  The source site does not include a description of the scene. You can refer to this: Most of the foreign photographers active
-  in South China in the 1860s were professional employees of foreign companies, customs, and foreigners traveling in China.
-  Cemeteries, port markets, and suburbs were the most common subjects of'
-why_here_zh: 《Untitled (Happy Valley Cemetery, Hong Kong)》（William Pryor Floyd，1866–73）为中国序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Untitled (Happy Valley Cemetery, Hong Kong) (William Pryor Floyd, 1866–73) adds a 纪实照片 sample to the 中国 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Untitled (Happy Valley Cemetery, Hong Kong)（William Pryor Floyd，1866–73）以纪实照片完成，属于中国的风景题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: William Pryor Floyd's Untitled (Happy Valley Cemetery, Hong Kong) (1866–73) renders the landscape theme in
+  documentary photograph, within the cosmos line of China. Note how the view is framed, what is kept and what is left out,
+  and the marks the material leaves.
+why_here_zh: 选入Untitled (Happy Valley Cemetery, Hong Kong)，是为了给中国序列的风景题材补一件纪实照片（William Pryor Floyd，1866–73）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: 'Two things secure Untitled (Happy Valley Cemetery, Hong Kong) (William Pryor Floyd, 1866–73) its place in the
+  China sequence: its documentary photograph medium and its comparability on the landscape theme; set with works from elsewhere,
+  photography traditions can be seen in flux.'
 story_routes:
 - children-mothers-family
 technique_tags:
@@ -109,14 +106,17 @@ related:
 - curated-chn-1900-a-cantonese-boat-girl-john-thoms-649d5c
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
-purpose_en: Adds a 纪实照片 sample to the 中国 sequence, dated 1866–73, for comparison with related works across periods.
+purpose_en: Untitled (Happy Valley Cemetery, Hong Kong) (William Pryor Floyd, 1866–73) enters the China sequence as a documentary
+  photograph specimen for comparison across periods.
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件纪实照片样本，年代著录为1866–73，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 作为中国的纪实照片例证，Untitled (Happy Valley Cemetery, Hong Kong)（1866–73）可与本序列天地主题下的作品并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Untitled (Happy Valley Cemetery, Hong Kong)](https://photo19c.chenhua.net/photos/1860s/cle-5595cea5-3ca4068d.jpg)

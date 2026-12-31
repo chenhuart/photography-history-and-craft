@@ -80,17 +80,14 @@ note: '一张约 1920 年的照片：夏日海滩，穿泳装的男女嬉闹场�
   来源为维基共享资源，公有领域。看这张照片先注意人物互动与泳装形制：男女泳装的差异与嬉闹的姿态，说明这是休闲而非运动场合——照片拍下的是一代人在战后的松弛感；注意背景的地貌与植被，那是海滩的地方特征。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Tableau, beach, bathing suit, jesting, fun, summer Fortepan 16755》，作者或署名为作者不详（源站未著录），年代著录为1920。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo circa 1920 showing men and women in swimsuits frolicking on a summer beach. Uncredited, from the
-  Hungarian Fotopán Image Archive (No. 16755), public domain via Wikimedia Commons; source tagged: scene, beach, swimsuit,
-  play, fun, summer.
-
-  A series documenting the same occasion as the photo numbered 16754: Beach photos from the 1920s record the leisure style
-  of young people in post-war Europe - swimsuits, frolics and sunshine, forming a local slice of Jazz Age lifestyle. The value
-  of the Fotopán archive lies in the preservation of these moments of everyday life: history is not just about'
-why_here_zh: 《Tableau, beach, bathing suit, jesting, fun, summer》（作者不详（源站未著录），1920）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Tableau, beach, bathing suit, jesting, fun, summer Fortepan 16755 (作者不详（源站未著录）, 1920) adds a 纪实照片 sample to the
-  跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: Tableau, beach, bathing suit, jesting, fun, summer Fortepan 16755（佚名，1920）出自佚名之手，跨地域，纪实照片。它属于街巷题材，归在人间主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: 'Tableau, beach, bathing suit, jesting, fun, summer Fortepan 16755 (an unknown maker, 1920) is executed in
+  documentary photograph and belongs to the streets theme of transregional. There is much to compare: the placing of the subject,
+  the handling of empty space and the texture of the material.'
+why_here_zh: Tableau, beach, bathing suit, jesting, fun, summer Fortepan 16755（佚名，1920）之所以在跨地域序列里，是因为它把街巷题材做成了纪实照片的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: 'Tableau, beach, bathing suit, jesting, fun, summer Fortepan 16755 (an unknown maker, 1920) joins the transregional
+  sequence because it pairs documentary photograph with the streets theme: it can be read against entries from other periods
+  and other regions alike.'
 story_routes:
 - garden-still-life-seasons
 technique_tags:
@@ -112,14 +109,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1920, for comparison with related works across periods.
+purpose_en: Adds Tableau, beach, bathing suit, jesting, fun, summer Fortepan 16755 (an unknown maker, 1920) to the transregional
+  sequence as a documentary photograph sample for comparison across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1920，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为跨地域序列添一件纪实照片：Tableau, beach, bathing suit, jesting, fun, summer Fortepan 16755，佚名，1920——可与跨年代条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Tableau, beach, bathing suit, jesting, fun, summer Fortepan 16755](https://photo20c.chenhua.net/photos/1920s/auto-6736fc4b-3aabf321.jpg)

@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Defense.gov_News_Photo_071019-D-9880W-005.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Donley_Global_Strike_Command_Press_Conference.jpg
 chapters:
 - title: 缘起
   text: 事件发生之后，美国国防部与美国空军共同展开了一次调查，并于2007年10月19日公布了调查结果报告。报告中指出，涉及此事的许多美国空军人员在处理核武器时没有严格遵守相应的标准与程序。结果，事件中4名指挥官被解职，许多美国空军人员被取消参与一些敏感任务的资格，而米诺特空军基地的一切其他巡航导弹运输以及核武器操作任务均被中止。此外，美国空军颁布了一系列新的核武器操作指南和程序。
@@ -44,9 +46,10 @@ chapters:
     caption: 2007年美国空军核武器事件 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 83
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 2007年美国空军核武器事件发生于2007年8月29日至30日。美国空军6枚装配了W80-1可变当量核弹头的AGM-129先进巡航导弹误挂到一架将从北达科他州米诺特空军基地（Minot Air Force Base）飞往路易斯安那州巴克斯代尔空军基地（Barksdale Air Force Base）的B-52H重型轰炸机上。根据相关的安全守则，将导弹从弹药库取出之前就已应卸下这些核弹头。36小时内，装配了核弹头的导弹脱离了种种核武器强制性的安保措施保护，更一直无人发现这批核弹头失踪。 该事件上报美军最高层，并被评论家归类为“弯矛”（Bent Spear）级别的事件。这一级别的核事件往往比较严重，但是并不会带来直接的核战争威胁。至今美国空军仍未对这一事件进行官方的定性归类。

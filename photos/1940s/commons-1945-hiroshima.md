@@ -77,17 +77,12 @@ note: '一张 1945 年 8 月的广岛航拍影像：从空中俯瞰原子弹爆�
   看这张航拍先找残存的轮廓：爆炸中心与边缘的界限在哪里、还立着的结构有哪些——一张被抹平的图，不需要任何细节就足够沉重——航拍档案因此成为原爆影像中最特殊的一类：不是现场，而是尺度。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于东亚图像序列的官方档案文献《广岛，轰炸之后》，作者或署名为U.S. Navy，年代著录为1945-08。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An aerial image of Hiroshima in August 1945: an aerial view of the city after the atomic bombing, showing
-  almost no detail, just a flattened area. The record is signed by the U.S. Navy and belongs to the official aerial photography
-  archive. It is open through Wikimedia Commons and is in the public domain.
-
-  On August 6, 1945, a U.S. Navy aircraft dropped an atomic bomb, instantly destroying the city of Hiroshima; this type of
-  aerial photography was performed by the military for mission recording and effect assessment. The "flatness" in the picture
-  is not the composition, but the scale of destruc'
-why_here_zh: 《广岛，轰炸之后》（U.S. Navy，1945-08）为东亚序列提供一件官方档案样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 广岛，轰炸之后 (U.S. Navy, 1945-08) adds a 官方档案 sample to the 东亚 sequence for comparison across periods, media and visual
-  conventions.
+description_zh: 东亚的战火题材作品广岛，轰炸之后（U.S. Navy，1945-08）以官方档案完成。读这张图时不妨留意主体的安排、背景的衬托，以及官方档案特有的质感与痕迹。
+description_en: An official record work from East Asia, 广岛，轰炸之后 (U.S. Navy, 1945-08) presents the war theme under human affairs.
+  Find where the eye settles first, then see how the official record surface changes the pace of looking.
+why_here_zh: 选入广岛，轰炸之后，是为了给东亚序列的战火题材补一件官方档案（U.S. Navy，1945-08）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。同序列的相邻年代条目都可以拿来与它对照。
+why_here_en: Placed in the East Asia sequence, 广岛，轰炸之后 (U.S. Navy, 1945-08) adds an official record sample and a reference
+  point for the war theme; read with works from the same region and beyond, the thread becomes fuller.
 story_routes:
 - faces
 technique_tags:
@@ -109,14 +104,17 @@ related:
 - aic-articles-of-china-1843
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
-purpose_en: Adds a 官方档案 sample to the 东亚 sequence, dated 1945-08, for comparison with related works across periods.
+purpose_en: Adds an official record work to the East Asia sequence — 广岛，轰炸之后 (U.S. Navy, 1945-08) — for comparison with related
+  entries.
 collection_tier: core
-purpose_zh: 为东亚图像序列补充一件官方档案样本，年代著录为1945-08，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 广岛，轰炸之后（U.S. Navy，1945-08）是东亚序列新收的官方档案样本，可与世事主题下的其他作品互看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![广岛，轰炸之后](https://photo20c.chenhua.net/photos/1940s/commons-1945-hiroshima-84bebe79.jpg)

@@ -74,18 +74,14 @@ note: '一张约 1867–78 年的照片：《贝鲁特的穆斯林妇女：城�
   补充：画面为贝鲁特穆斯林妇女城市装束，服饰与人物构成主体；观看时先找服饰的形制，再看人物的姿态。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Femmes musulmanes Syriennes à Beyrouth, Costume de Ville》，作者或署名为Félix Bonfils，年代著录为c.
-  1867–78。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph circa 1867–78: Muslim Women in Beirut: Urban Dress. Attributed to Félix Bonfils (1831–1885),
-  Cleveland Museum of Art (No. 2021.207), open CC0. There is no description attached to the source site, and the picture is
-  based on the title.
-
-  Bonfils was the founder of the Lebanese photography family: he opened a photo studio in Beirut in 1867, and his studio images
-  were famous for their "Oriental Genres" - photographing clothing and people classified by city, occupation, and religion
-  to provide the European market with the imagination of the "Near East." This "urban outfit" is one of his'
-why_here_zh: 《Femmes musulmanes Syriennes à Beyrouth, Costume de》（Félix Bonfils，c. 1867–78）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Femmes musulmanes Syriennes à Beyrouth, Costume de Ville (Félix Bonfils, c. 1867–78) adds a 纪实照片 sample to the
-  跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: Femmes musulmanes Syriennes à Beyrouth, Costume de Ville（Félix Bonfils，c. 1867–78）为跨地域的纪实照片作品，题材属街巷，与同序列的人间主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: 'Femmes musulmanes Syriennes à Beyrouth, Costume de Ville (Félix Bonfils, c. 1867–78) is executed in documentary
+  photograph and belongs to the streets theme of transregional. There is much to compare: the placing of the subject, the
+  handling of empty space and the texture of the material.'
+why_here_zh: 在跨地域序列里，Femmes musulmanes Syriennes à Beyrouth, Costume de Ville（Félix Bonfils，c. 1867–78）是纪实照片与街巷题材的一件样本；与同地区及跨地域的作品对读，可看出跨地域摄影在年代与媒介上的延续。
+why_here_en: Femmes musulmanes Syriennes à Beyrouth, Costume de Ville was chosen to give the transregional sequence a documentary
+  photograph work on the streets theme (Félix Bonfils, c. 1867–78); it reads well against entries from the same region and
+  from other periods.
 story_routes:
 - feast-chess-market
 technique_tags:
@@ -107,14 +103,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated c. 1867–78, for comparison with related works across periods.
+purpose_en: Femmes musulmanes Syriennes à Beyrouth, Costume de Ville (Félix Bonfils, c. 1867–78) enters the transregional
+  sequence as a documentary photograph specimen for comparison across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为c. 1867–78，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Femmes musulmanes Syriennes à Beyrouth, Costume de Ville（Félix Bonfils，c. 1867–78）在跨地域序列中占一个纪实照片的位置，便于比较同题材作品的构图与材料。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Femmes musulmanes Syriennes à Beyrouth, Costume de Ville](https://photo19c.chenhua.net/photos/1860s/cle-2ecf085c-d2eb30fe.jpg)

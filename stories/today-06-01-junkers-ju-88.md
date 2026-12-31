@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:JU-88D_Trop_USAFM.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-433-0881-25A,_Flugzeug_Junkers_Ju_88.jpg
 chapters:
 - title: 缘起
   text: 整个生产过程中，尽管Ju88有几十种衍生机种，但其基本架构却始终未曾更动，证明其原始设计品质的优越性。 1935年8月，帝国航空部认为空军需要一种三人座、可挂载800到1,000千克（1,760-2,200磅）炸弹的高速轰炸机。容克斯在1936年6月进行初步设计并且建造出2架原型机（工厂序号4941与4942），配备了2具戴姆勒·宾士DB
@@ -50,9 +52,10 @@ chapters:
     caption: Ju 88轰炸机 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 83
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 容克斯Ju 88（Junkers Ju 88）是第二次世界大战时纳粹德国空军所使用的双活塞式引擎中型军用机，从1939年开始服役到1945年。于1930年代中期由容克斯飞机与发动机制造厂的总设计师胡戈·容克斯亲手设计出来。 Ju 88是纳粹德国空军在二次大战期间所使用的标准战斗用飞机之一。在战争中担任过许多不同的任务，被昵称为全方位工作机，又被称为万能博士。它在大战期间成功地服务于多种目标，是用途最广泛的飞机之一。最初目标是作为快速轰炸机与俯冲轰炸机。后续的多种修改让它成为长程轰炸机、鱼雷轰炸机、布雷机、海面或长程侦察机、气象观察机、战斗轰炸机、驱逐机、夜间战斗机、坦克杀手、地面攻击机等角色，在战争末期甚至曾改装为飞行炸弹。尽管在开发过程受到种种的延误，但第二次世界大战期间德国总生产了14,882架Ju 88，其生产数量远超过德国任何其它双引擎军用机。Ju 88成为德国空军宝贵资产，也是德军在二次世界大战中最大的武器生产计划之一。

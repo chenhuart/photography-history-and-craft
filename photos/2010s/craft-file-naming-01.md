@@ -72,17 +72,14 @@ note: '一张 2014 年 10 月 30 日发布的桌面工作区照片，Luke Chesse
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: acffa12e77df14177030ab078ebc176f2261fd75e2346cfca254cc3d33697137
-description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《桌面工作区》，作者或署名为Luke Chesser lukechesser，年代著录为2014-10-30。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo of a desktop workspace posted on October 30, 2014, by Luke Chesser, licensed CC0, uploaded via Unsplash
-  via Wikimedia Commons - Unsplash is a free image platform, CC0 means free to use.
-
-  The original note uses it to talk about file management: in the organized desktop workspace, file naming is like desktop
-  organization - fixed location and fixed format. Only when you can find it can you talk about management. Date prefix plus
-  subject keywords is the minimum feasible solution; a confusingly named file library equals no file library. The physical
-  order of the desktop and the digital order'
-why_here_zh: 《桌面工作区》（Luke Chesser lukechesser，2014-10-30）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Desk Setup (Unsplash).jpg (Luke Chesser lukechesser, 2014-10-30) adds a 彩色照片 sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Desk Setup (Unsplash).jpg（Luke Chesser lukechesser，2014-10-30）是一件跨地域彩色照片作品，题材为技艺。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: 'Desk Setup (Unsplash).jpg (Luke Chesser lukechesser, 2014-10-30) is executed in colour photograph and belongs
+  to the 技艺 theme of transregional. There is much to compare: the placing of the subject, the handling of empty space and
+  the texture of the material.'
+why_here_zh: 给跨地域序列添上Desk Setup (Unsplash).jpg（Luke Chesser lukechesser，2014-10-30），理由与彩色照片和技艺有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: Placed in the transregional sequence, Desk Setup (Unsplash).jpg (Luke Chesser lukechesser, 2014-10-30) adds a
+  colour photograph sample and a reference point for the 技艺 theme; read with works from the same region and beyond, the thread
+  becomes fuller.
 story_routes:
 - light
 technique_tags:
@@ -104,7 +101,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2014-10-30, for comparison with related works across periods.
+purpose_en: In the transregional sequence, Desk Setup (Unsplash).jpg (Luke Chesser lukechesser, 2014-10-30) serves as a colour
+  photograph example of 技艺 imagery.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -115,10 +113,12 @@ image_bytes: 186903
 image_original_sha256: b98b6588afd3326c1f90eef6367e77eb76604f48bc9d947aa03e10207de1c512
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2014-10-30，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 跨地域序列的彩色照片一栏里添上Desk Setup (Unsplash).jpg（Luke Chesser lukechesser，2014-10-30），供同题材作品交错参照。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

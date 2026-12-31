@@ -65,8 +65,8 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Sergey Prokudin-Gorsky - S chilimom. Samarkand.jpg；Public domain；数字复制件。
 description_zh: 普罗库金-戈尔斯基《撒马尔罕墙边的水烟客》：一名男子靠着繁复的装饰墙面席地而坐，手中握着长管水烟壶，身穿浅色长袍与深色坎肩；人物姿态松弛，画面将中亚室内装饰与日常休闲并置。
-description_en: Prokudin-Gorskii's portrait shows a man seated against an ornate wall, holding the long stem of
-  a hookah, in pale robe and dark vest; his relaxed pose sets Central Asian interior ornament beside everyday leisure.
+description_en: Prokudin-Gorskii's portrait shows a man seated against an ornate wall, holding the long stem of a hookah,
+  in pale robe and dark vest; his relaxed pose sets Central Asian interior ornament beside everyday leisure.
 note: '普罗库金-戈尔斯基《撒马尔罕墙边的水烟客》：一名男子靠着繁复的装饰墙面席地而坐，手中握着长管水烟壶，身穿浅色长袍与深色坎肩；人物姿态松弛，画面将中亚室内装饰与日常休闲并置。
 
 
@@ -80,8 +80,8 @@ note: '普罗库金-戈尔斯基《撒马尔罕墙边的水烟客》：一名男
 purpose_zh: 补入中亚室内日常与人物肖像的早期彩色摄影，补足该区域人物近景样本。
 purpose_en: Adds an early colour indoor portrait from Central Asia, filling the region's close-up portrait gap.
 why_here_zh: 此前中亚摄影多为户外街景与建筑，缺少室内人物与生活器物；这张水烟客把人物姿态、长袍、水烟壶与装饰墙放在同一近景中，补强面孔与日常线索，并与瓜贩像共同构成普罗库金-戈尔斯基的中亚彩色日常组。
-why_here_en: Central Asian photography lacked indoor figures and everyday objects; this hookah portrait places posture,
-  robe, pipe and ornament in one close-up and joins the melon vendor as a colour everyday pair.
+why_here_en: Central Asian photography lacked indoor figures and everyday objects; this hookah portrait places posture, robe,
+  pipe and ornament in one close-up and joins the melon vendor as a colour everyday pair.
 story_routes:
 - faces
 - orientalism-countergaze
@@ -127,14 +127,14 @@ license_snapshot:
   credit: This image  is available from the United States  Library of Congress 's  Prints and Photographs division   under
     the digital ID  prokc.21779 .  This tag does not indicate the copyright status of the attached work.  A normal  copyright
     tag  is still required.   See  Commons:Licensing .
-  description: Prokudin-Gorskii's portrait shows a man seated against an ornate wall, holding the long stem of a
-    hookah, in pale robe and dark vest; his relaxed pose sets Central Asian interior ornament beside everyday leisure.
+  description: Prokudin-Gorskii's portrait shows a man seated against an ornate wall, holding the long stem of a hookah, in
+    pale robe and dark vest; his relaxed pose sets Central Asian interior ornament beside everyday leisure.
   date_original: 1905–1915
   source_ref: File:Sergey Prokudin-Gorsky - S chilimom. Samarkand.jpg
   file_or_record: File:Sergey Prokudin-Gorsky - S chilimom. Samarkand.jpg
 evidence:
-  claim: 'Man with a Hookah beside an Ornate Wall, Samarkand (1905–1915), Sergei Prokudin-Gorskii; Library of Congress,
-    Washington, D.C. (Prokudin-Gorskii Collection); source: Wikimedia Commons file page and license metadata.'
+  claim: 'Man with a Hookah beside an Ornate Wall, Samarkand (1905–1915), Sergei Prokudin-Gorskii; Library of Congress, Washington,
+    D.C. (Prokudin-Gorskii Collection); source: Wikimedia Commons file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
   catalog_id: File:Sergey Prokudin-Gorsky - S chilimom. Samarkand.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Sergey_Prokudin-Gorsky_-_S_chilimom._Samarkand.jpg
@@ -150,6 +150,10 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+year_audit_round: 45
+year_audit_class: mismatch
+year_audit_note: Commons DateTimeOriginal 为 between 1905 and 1915date QS:P571,+1950-00-00T00:00:00Z/7,P1319,+1905-00-00T00:0（年
+  1905），与记录年份 1910 不一致，待核。
 ---
 
 ## 中文

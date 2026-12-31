@@ -77,18 +77,14 @@ note: '一帧摄于 1863 至 1870 年间的加尔各答港景照片：海关码�
   看这张照片先找河面上的船：船型与桅杆数目透露航线与货类；再看码头建筑的立面——海关与仓库的尺度，就是一座港口城市的权力地图。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Calcutta. The Custom House Landing Place. Shipping in the River Hoogly》，作者或署名为Samuel
-  Bourne，年代著录为1863–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph of Calcutta harbor taken between 1863 and 1870: The Custom House Landing Place, ships on the
-  Hoogly River. The record is signed by Samuel Bourne (1834–1912, English). Currently in the collection of the Cleveland Museum
-  of Art, accession number 2024.5.49, open under CC0.
-
-  The source site does not include a separate description of the scene; from the title, we can tell that the scene is of daily
-  life in a colonial port: the dock shoreline, warehouse buildings and river sailing ships constitute the commercial landscape
-  of 19th-century Kolkata. The Hooghly River is the waterway leading'
-why_here_zh: 《Calcutta. The Custom House Landing Place. Shipping》（Samuel Bourne，1863–70）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Calcutta. The Custom House Landing Place. Shipping in the River Hoogly (Samuel Bourne, 1863–70) adds a 纪实照片 sample
-  to the 南亚 sequence for comparison across periods, media and visual conventions.
+description_zh: Samuel Bourne的Calcutta. The Custom House Landing Place. Shipping in the River Hoogly（1863–70）以纪实照片呈现街巷题材，属于南亚的人间一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: 'Calcutta. The Custom House Landing Place. Shipping in the River Hoogly (Samuel Bourne, 1863–70) is executed
+  in documentary photograph and belongs to the streets theme of South Asia. There is much to compare: the placing of the subject,
+  the handling of empty space and the texture of the material.'
+why_here_zh: 在南亚序列中，Calcutta. The Custom House Landing Place. Shipping in the River Hoogly（Samuel Bourne，1863–70）被当作纪实照片与街巷题材的样本使用；同地区与跨地域条目都可与它对照，摄影传统在不同年代的变化由此显形。
+why_here_en: Placed in the South Asia sequence, Calcutta. The Custom House Landing Place. Shipping in the River Hoogly (Samuel
+  Bourne, 1863–70) adds a documentary photograph sample and a reference point for the streets theme; read with works from
+  the same region and beyond, the thread becomes fuller.
 story_routes:
 - mountains-landscape
 technique_tags:
@@ -110,14 +106,17 @@ related:
 - aic-darjeeling-india-1860
 - cma-bullock-cart-delhi-1863
 - cma-shimla-and-the-taj-mahal-1860
-purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated 1863–70, for comparison with related works across periods.
+purpose_en: Calcutta. The Custom House Landing Place. Shipping in the River Hoogly (Samuel Bourne, 1863–70) joins the South
+  Asia sequence as a documentary photograph point of reference on the streets theme.
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为1863–70，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Calcutta. The Custom House Landing Place. Shipping in the River Hoogly——南亚序列中的纪实照片条目（1863–70），供与同地区及跨区域的街巷题材作品对读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Calcutta. The Custom House Landing Place. Shipping in the River Hoogly](https://photo19c.chenhua.net/photos/1860s/cle-69c9b11c-28aeec3e.jpg)

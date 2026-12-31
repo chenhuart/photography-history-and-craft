@@ -70,17 +70,14 @@ note: '一张 2024 年 11 月 8 日傍晚拍摄的色卡照片：2024 款 X-Rite
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 60a3bd2ac215f7a71352c836005650a2d28f15010205ae74b6ce1e2b9ab74ff9
-description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《ColorChecker Passport 2 色卡》，作者或署名为Jacek Halicki，年代著录为2024-11-08 17:08:25。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A color card photo taken on the evening of November 8, 2024: 2024 X-Rite ColorChecker Passport Photo 2, photographed
-  by Jacek Halicki, licensed under CC BY-SA 4.0; the title of the source site is "2024 X-Rite ColorChecker Passport Photo
-  2".
-
-  The reading of the original note is "the physical basis for color reproduction": 24 standard color patches plus grayscale,
-  the physical basis for color correction and white balance correction. The ColorChecker color card is the physical benchmark
-  for color reproduction: twenty-four standard color blocks cover common skin colors and materials. Take a picture'
-why_here_zh: 《ColorChecker Passport 2 色卡》（Jacek Halicki，2024-11-08 17:08:25）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 2024 X-Rite ColorChecker Passport Photo 2 (1).jpg (Jacek Halicki, 2024-11-08 17:08:25) adds a 彩色照片 sample to
-  the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: 跨地域的技艺主题下收有技艺题材的彩色照片作品2024 X-Rite ColorChecker Passport Photo 2 (1).jpg（Jacek Halicki，2024-11-08 17:08:25）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: 2024 X-Rite ColorChecker Passport Photo 2 (1).jpg, made by Jacek Halicki in 2024-11-08 17:08:25, is from a
+  transregional context, in colour photograph, on the 技艺 theme. It sits within craft and the transregional sequence, to be
+  read beside works of the same region and of other periods; details follow the source page.
+why_here_zh: 2024 X-Rite ColorChecker Passport Photo 2 (1).jpg（Jacek Halicki，2024-11-08 17:08:25）被收进跨地域序列，看重的是它的彩色照片质地与技艺题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: 'Two things secure 2024 X-Rite ColorChecker Passport Photo 2 (1).jpg (Jacek Halicki, 2024-11-08 17:08:25) its
+  place in the transregional sequence: its colour photograph medium and its comparability on the 技艺 theme; set with works
+  from elsewhere, photography traditions can be seen in flux.'
 story_routes:
 - mountains-landscape
 technique_tags:
@@ -102,7 +99,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2024-11-08 17:08:25, for comparison with related works across periods.
+purpose_en: 2024 X-Rite ColorChecker Passport Photo 2 (1).jpg (Jacek Halicki, 2024-11-08 17:08:25) is added to the transregional
+  sequence for its colour photograph treatment of the 技艺 theme.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -113,10 +111,12 @@ image_bytes: 226841
 image_original_sha256: 84e4328cfa23f4c44fe615b12812a55a192914eb6815944d57c8a791922e0767
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2024-11-08 17:08:25，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 2024 X-Rite ColorChecker Passport Photo 2 (1).jpg——跨地域序列中的彩色照片条目（2024-11-08 17:08:25），供与同地区及跨区域的技艺题材作品对读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

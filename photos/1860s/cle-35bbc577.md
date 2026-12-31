@@ -74,17 +74,14 @@ note: '一张约 1860 年代的照片：《阿布辛贝：拉美西斯二世神�
   补充：画面为阿布辛贝拉美西斯二世神庙，巨像与岩壁构成主体；观看时先找巨像的体量，再看岩壁的雕刻。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Temple of Ramesses II, Abu Simbel》，作者或署名为Antonio Beato，年代著录为c. 1860s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo circa 1860s: Abu Simbel: Temple of Ramses II. Attributed to British photographer Antonio Beato (c.
-  1825–1903), Cleveland Museum of Art (No. 1992.307), open CC0. There is no description attached to the source site, and the
-  picture is based on the title.
-
-  The Abu Simbel Temple is located in Nubia, southern Egypt today. It was re-discovered by Europe in 1813 and entered the
-  traveler''s bucket list in the 1830s. The four colossi and rock-cut temples of Ramses II are a core stop on the upper reaches
-  of the Nile. The Beato brothers (Felice and Antonio) were known for their images of the Middle'
-why_here_zh: 《Temple of Ramesses II, Abu Simbel》（Antonio Beato，c. 1860s）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Temple of Ramesses II, Abu Simbel (Antonio Beato, c. 1860s) adds a 纪实照片 sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Temple of Ramesses II, Abu Simbel（Antonio Beato，c. 1860s）出自Antonio Beato之手，跨地域，纪实照片。它属于街巷题材，归在人间主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: Antonio Beato's Temple of Ramesses II, Abu Simbel (c. 1860s) renders the streets theme in documentary photograph,
+  within the human world line of transregional. Note how the view is framed, what is kept and what is left out, and the marks
+  the material leaves.
+why_here_zh: 跨地域序列用Temple of Ramesses II, Abu Simbel（Antonio Beato，c. 1860s）来代表纪实照片在街巷题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: Temple of Ramesses II, Abu Simbel (Antonio Beato, c. 1860s) is in the transregional sequence because it turns
+  the streets theme into a documentary photograph image; read with other entries, differences of period and medium come to
+  the fore.
 story_routes:
 - faith-visualized
 technique_tags:
@@ -106,14 +103,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated c. 1860s, for comparison with related works across periods.
+purpose_en: Adds Antonio Beato's Temple of Ramesses II, Abu Simbel (c. 1860s) to the transregional sequence as a further documentary
+  photograph sample to read alongside related works.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为c. 1860s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进跨地域序列的纪实照片：Temple of Ramesses II, Abu Simbel（Antonio Beato，c. 1860s），与同一脉络的其他条目互相参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Temple of Ramesses II, Abu Simbel](https://photo19c.chenhua.net/photos/1860s/cle-35bbc577-bd6bdc9c.jpg)

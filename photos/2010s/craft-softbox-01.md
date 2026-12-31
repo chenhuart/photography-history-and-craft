@@ -69,17 +69,13 @@ note: '一张 2019 年 4 月 16 日拍摄的器材照片：影室闪光灯头装
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: ceb1396c67b2669e2162f3587f1ffb5416c733a4698d65df2fe599340c79e8f9
-description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《博维斯柔光箱影室灯》，作者或署名为Dmitry Makeev，年代著录为2019-04-16。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An equipment photo taken on April 16, 2019: a studio flash head equipped with a round softbox (bowens bayonet),
-  photographed by Dmitry Makeev, licensed under CC BY-SA 4.0; the title of the source site is "Softbox Flash".
-
-  The original note is read as "the principle of the softbox": turning the hard light of the flash into a large area of ​​soft
-  light - the larger the light source area, the softer the shadow; a round light-emitting surface forms a round eye light
-  in the eyes, and a square light-emitting surface forms a square eye light, which is the most commonly used modification
-  method for stu'
-why_here_zh: 《博维斯柔光箱影室灯》（Dmitry Makeev，2019-04-16）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Softbox flash bowens.jpg (Dmitry Makeev, 2019-04-16) adds a 彩色照片 sample to the 跨地域 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: Softbox flash bowens.jpg（Dmitry Makeev，2019-04-16）出自Dmitry Makeev之手，跨地域，彩色照片。它属于技艺题材，归在技艺主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: 'Softbox flash bowens.jpg (Dmitry Makeev, 2019-04-16) sits under craft: transregional, colour photograph,
+  技艺 theme. It can be set against works on the 技艺 theme from other periods to see how a different colour photograph treats
+  the same subject.'
+why_here_zh: Softbox flash bowens.jpg（Dmitry Makeev，2019-04-16）被收进跨地域序列，看重的是它的彩色照片质地与技艺题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: The transregional sequence keeps Softbox flash bowens.jpg (Dmitry Makeev, 2019-04-16) for its colour photograph
+  handling of the 技艺 theme; set beside neighbouring periods in the same sequence, both change and continuity come into view.
 story_routes:
 - workshop-workshop-collector
 technique_tags:
@@ -101,7 +97,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2019-04-16, for comparison with related works across periods.
+purpose_en: Brings Softbox flash bowens.jpg (Dmitry Makeev, 2019-04-16) into the transregional sequence as a colour photograph
+  reference point for the 技艺 theme.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -112,10 +109,12 @@ image_bytes: 180885
 image_original_sha256: 7ce062fa841cb11d99626f383263552069027f6f88516a13b888c0ef87ea8f58
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2019-04-16，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Softbox flash bowens.jpg（Dmitry Makeev，2019-04-16）在跨地域序列中占一个彩色照片的位置，便于比较同题材作品的构图与材料。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

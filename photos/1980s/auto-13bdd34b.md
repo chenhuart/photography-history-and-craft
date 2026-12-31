@@ -79,17 +79,12 @@ note: '一帧 1986 年 1 月 28 日的航天影像：STS-51-L 乘组的发射前
   补充：画面中桌面摆有餐具与食物，人物围坐交谈，表情松弛；帧出自 NASA 档案，摄于发射前数小时。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《STS-51-L preflight breakfast》，作者或署名为NASA，年代著录为1986-01-28。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A spaceflight image from January 28, 1986: the STS-51-L crew''s traditional pre-launch breakfast. The source
-  log lists those present as: Yayoi Onoda, McAuliffe, Smith, Scobie, Reske, McNair and Jarvis. Attribution of record NASA,
-  source Wikimedia Commons, public domain.
-
-  The pre-launch breakfast is a space tradition: the crew and the ground team have breakfast together in the launch building
-  or camp, and the tension before the mission is diluted by a meal. This ritual has been used since the Mercury era, and it
-  is also the last time the crew eats together as "ordinary people". Hours later, Chall'
-why_here_zh: 《STS-51-L preflight breakfast》（NASA，1986-01-28）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: STS-51-L preflight breakfast (NASA, 1986-01-28) adds a 航天影像 sample to the 太空 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: STS-51-L preflight breakfast（NASA，1986-01-28）是太空的一件航天影像作品，题材属灾变，归在天地主题之下。看的时候可留意它怎样安排画面主体、如何处理航天影像的表面与层次；题名、作者与年代均依来源页著录。
+description_en: Under the cosmos comes the spaceflight image work STS-51-L preflight breakfast (NASA, 1986-01-28) from space,
+  on the disasters theme. Watch how the eye is led, how light and dark are spread, and how the surface of the material reads.
+why_here_zh: STS-51-L preflight breakfast归入太空序列，着眼点在航天影像与灾变两个面向：1986-01-28的这件作品可与同序列跨时段条目对照，也让太空摄影的脉络多一个坐标。
+why_here_en: 'Adding STS-51-L preflight breakfast (NASA, 1986-01-28) to the space sequence has to do with spaceflight image
+  and disasters: it gives this thread one more comparable work and gives transregional comparison a foothold.'
 story_routes:
 - city-streets
 technique_tags:
@@ -111,14 +106,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1986-01-28, for comparison with related works across periods.
+purpose_en: STS-51-L preflight breakfast (NASA, 1986-01-28) enters the space sequence as a spaceflight image specimen for
+  comparison across periods.
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1986-01-28，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 太空序列又多了一件航天影像：STS-51-L preflight breakfast（NASA，1986-01-28），可与灾变题材的其他作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![STS-51-L preflight breakfast](https://photo20c.chenhua.net/photos/1980s/auto-13bdd34b-7db52efa.jpg)

@@ -70,17 +70,16 @@ note: '一张 2024 年 2 月 16 日拍摄的照片：圣加仑修道院档案馆
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 90a062a7f1d8151370b99863d3cd01b1be508261e208b34a51fd8b3104d3526b
-description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《档案馆前厅展陈》，作者或署名为Jules Verne Times Two，年代著录为2024-02-16。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo taken on February 16, 2024: Exhibition layout in the foyer of the St. Gallen Abbey Archives and the
-  former Cantonal Archives, photo by Jules Verne Times Two, licensed under CC BY-SA 4.0; the original title fully describes
-  the location: St. Gallen, Switzerland.
-
-  The reading of the original note is "the public form of portfolio editing": the arrangement and breathing of the works before
-  they are put on the wall - the display in the front hall is the public version of the portfolio editing: which works are
-  put on the wall, in what order, and how much space is left between each other, are a'
-why_here_zh: 《档案馆前厅展陈》（Jules Verne Times Two，2024-02-16）为欧洲序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Exhibition display in the foyer, Stiftsarchiv and Staatsarchiv St. Gal (Jules Verne Times Two, 2024-02-16) adds
-  a 彩色照片 sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+description_zh: Exhibition display in the foyer, Stiftsarchiv and Staatsarchiv St. Gallen, St. Gallen, Switzerland julesvernex2.jpg（Jules
+  Verne Times Two，2024-02-16）是欧洲的一件彩色照片作品，题材属技艺，归在技艺主题之下。看的时候可留意它怎样安排画面主体、如何处理彩色照片的表面与层次；题名、作者与年代均依来源页著录。
+description_en: Jules Verne Times Two's Exhibition display in the foyer, Stiftsarchiv and Staatsarchiv St. Gallen, St. Gallen,
+  Switzerland julesvernex2.jpg (2024-02-16) renders the 技艺 theme in colour photograph, within the craft line of Europe. Note
+  how the view is framed, what is kept and what is left out, and the marks the material leaves.
+why_here_zh: 把Exhibition display in the foyer, Stiftsarchiv and Staatsarchiv St. Gallen, St. Gallen, Switzerland julesvernex2.jpg（Jules
+  Verne Times Two，2024-02-16）放进欧洲序列，既补彩色照片样本，也给技艺题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: In the Europe sequence, Exhibition display in the foyer, Stiftsarchiv and Staatsarchiv St. Gallen, St. Gallen,
+  Switzerland julesvernex2.jpg (Jules Verne Times Two, 2024-02-16) serves as an example of colour photograph and 技艺 imagery;
+  set against works from the same region and elsewhere, it shows how photography conventions carried on and changed over time.
 story_routes:
 - rock-to-canvas
 technique_tags:
@@ -102,7 +101,9 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated 2024-02-16, for comparison with related works across periods.
+purpose_en: 'A colour photograph entry for the Europe sequence: Exhibition display in the foyer, Stiftsarchiv and Staatsarchiv
+  St. Gallen, St. Gallen, Switzerland julesvernex2.jpg (Jules Verne Times Two, 2024-02-16), set beside works of the same region
+  and period.'
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -113,10 +114,13 @@ image_bytes: 389606
 image_original_sha256: 0d3845564e351d5d0ce5242898ce856a957414d78fa80084231b47e6a7e34b02
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件彩色照片样本，年代著录为2024-02-16，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Exhibition display in the foyer, Stiftsarchiv and Staatsarchiv St. Gallen, St. Gallen, Switzerland julesvernex2.jpg为欧洲序列的彩色照片注脚：Jules
+  Verne Times Two，2024-02-16，可与同地区及跨地域条目并读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![档案馆前厅展陈](https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Exhibition_display_in_the_foyer%2C_Stiftsarchiv_and_Staatsarchiv_St._Gallen%2C_St._Gallen%2C_Switzerland_julesvernex2.jpg/1920px-Exhibition_display_in_the_foyer%2C_Stiftsarchiv_and_Staatsarchiv_St._Gallen%2C_St._Gallen%2C_Switzerland_julesvernex2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)

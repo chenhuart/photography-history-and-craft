@@ -85,17 +85,14 @@ note: '一张 1917 年 5 月 28 日的玻璃底片照片：瑞典印刷厂主 Gu
   来源为维基共享资源，公有领域。看这张照片先注意花园背景与人物衣着：五月末的北欧光线明亮而低角度，玻璃底片的宽容度让天空容易过曝——这种『过曝的夏天』正是小底片时代的影像特征；注意夫妇俩的姿态与距离，那是那个年代夫妻肖像的惯常分寸。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《055 glass plate photograph by Sven Gustaf Hellström》，作者或署名为Sven Gustaf Hellström，年代著录为1917。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A glass negative of 28 May 1917: Swedish printer owner Gustaf Adolf Petterson (1865–1942) with his wife Hedvig
-  (1869–1952) in the summer garden of Villa Viking in Malmö. Credited to photographer Sven Gustaf Hellström, 9×12 cm glass
-  negative, public domain via Wikimedia Commons.
-
-  The Pettersons moved to Malmö from Stockholm in 1904; Hellström was present when they hosted a party at their country house
-  on the day after Pentecost in 1917, and took these family photos. Glass dry plates were a common carrier for amateur and
-  professional photography at the turn of the century. The small format of 9 ×'
-why_here_zh: 《055 glass plate photograph by Sven Gustaf Hellströ》（Sven Gustaf Hellström，1917）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 055 glass plate photograph by Sven Gustaf Hellström (Sven Gustaf Hellström, 1917) adds a 纪实照片 sample to the 跨地域
-  sequence for comparison across periods, media and visual conventions.
+description_zh: 055 glass plate photograph by Sven Gustaf Hellström（Sven Gustaf Hellström，1917）出自Sven Gustaf Hellström之手，跨地域，纪实照片。它属于痕迹题材，归在技艺主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: 055 glass plate photograph by Sven Gustaf Hellström (Sven Gustaf Hellström, 1917) comes from a transregional
+  context and is made in documentary photograph. It belongs to the traces theme under craft; read with other entries for differences
+  in composition, light and material.
+why_here_zh: 055 glass plate photograph by Sven Gustaf Hellström（Sven Gustaf Hellström，1917）被收进跨地域序列，看重的是它的纪实照片质地与痕迹题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: In the transregional sequence, 055 glass plate photograph by Sven Gustaf Hellström (Sven Gustaf Hellström, 1917)
+  serves as an example of documentary photograph and traces imagery; set against works from the same region and elsewhere,
+  it shows how photography conventions carried on and changed over time.
 story_routes:
 - faith-visualized
 technique_tags:
@@ -117,14 +114,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1917, for comparison with related works across periods.
+purpose_en: Adds 055 glass plate photograph by Sven Gustaf Hellström (Sven Gustaf Hellström, 1917) to the transregional sequence
+  as a documentary photograph sample for comparison across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1917，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以055 glass plate photograph by Sven Gustaf Hellström为跨地域序列的纪实照片注脚：Sven Gustaf Hellström，1917，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![055 glass plate photograph by Sven Gus](https://photo20c.chenhua.net/photos/1910s/auto-c33c934c-6d03d542.jpg)

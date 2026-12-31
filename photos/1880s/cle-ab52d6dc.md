@@ -71,17 +71,14 @@ note: '一张约 1882 至 1887 年间的多帧拼页相片：莫里斯医生及�
   年代英属印度的医生兼具职业与社交角色，随队影像记录了他们在驻地社群中的活动半径——医生走村串户，随行人员就是他的工作记录。看这张照片先找团体中的个人：同一页上团体帧与单帧的对照，正是 19 世纪影像「档案与纪念双重功能」的直观样本——同一场拍摄，两种用途。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Dr. Morris and party, Jhansi (recto)》，作者或署名为Raja Deen Dayal，年代著录为c. 1882–87。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A multi-frame photograph circa 1882-1887: Dr. Morris and his entourage in Jhansi, front. Record signed as
-  Raja Deen Dayal (1844–1905), now in the collection of the Cleveland Museum of Art (No. 2023.121.12.1), open to CC0.
-
-  This frame and the image of Mr. McNair on the back form a group on the same page: one frame of a group and one frame of
-  a single image, which is an example of the studio providing additional shooting services to group customers; in the 1880s,
-  doctors in British India had both professional and social roles, and the accompanying images recorded the radius of their
-  activities in'
-why_here_zh: 《Dr. Morris and party, Jhansi (recto)》（Raja Deen Dayal，c. 1882–87）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Dr. Morris and party, Jhansi (recto) (Raja Deen Dayal, c. 1882–87) adds a 纪实照片 sample to the 南亚 sequence for
-  comparison across periods, media and visual conventions.
+description_zh: 南亚的人间主题下收有街巷题材的纪实照片作品Dr. Morris and party, Jhansi (recto)（Raja Deen Dayal，c. 1882–87）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: Dr. Morris and party, Jhansi (recto) (Raja Deen Dayal, c. 1882–87) comes from South Asia and is made in documentary
+  photograph. It belongs to the streets theme under the human world; read with other entries for differences in composition,
+  light and material.
+why_here_zh: Dr. Morris and party, Jhansi (recto)（Raja Deen Dayal，c. 1882–87）之所以在南亚序列里，是因为它把街巷题材做成了纪实照片的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: 'Two things secure Dr. Morris and party, Jhansi (recto) (Raja Deen Dayal, c. 1882–87) its place in the South
+  Asia sequence: its documentary photograph medium and its comparability on the streets theme; set with works from elsewhere,
+  photography traditions can be seen in flux.'
 story_routes:
 - material
 technique_tags:
@@ -103,14 +100,17 @@ related:
 - aic-darjeeling-india-1860
 - cma-bullock-cart-delhi-1863
 - cma-shimla-and-the-taj-mahal-1860
-purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated c. 1882–87, for comparison with related works across periods.
+purpose_en: Within the South Asia sequence, Dr. Morris and party, Jhansi (recto) (Raja Deen Dayal, c. 1882–87) provides a
+  documentary photograph point of comparison on the streets theme.
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为c. 1882–87，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 南亚序列的一件纪实照片样本：Dr. Morris and party, Jhansi (recto)，c. 1882–87，可与同地区及跨时段的街巷题材作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Dr. Morris and party, Jhansi (recto)](https://photo19c.chenhua.net/photos/1880s/cle-ab52d6dc-c9496d01.jpg)

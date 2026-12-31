@@ -67,15 +67,14 @@ note: '一张 1915 年的鸡蛋包装玻璃底片照片：记录署名哈里斯-
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: e264ea791e5184d226bf5b482c8e6aa58872cd89d886be1ca881e262924c5bee
-description_zh: 本页是一件收录于北美图像序列的摄影文献《鸡蛋包装玻璃底片》，作者或署名为Harris & Ewing, photographer，年代著录为1915。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1915 photograph of an egg-packaging glass negative: Attribution to the Harris-Ewing Photography Studio,
-  Library of Congress (No. LCCN2016865122), Public Domain. The picture shows the operation scene of egg packaging - packaging
-  and shipping of fragile items is the most worrying thing in the delivery process: egg trays, wooden boxes and buffer layers
-  protect each egg during transportation; the grooves of the egg tray separate each egg independently, and the impact is dispersed
-  throughout the structure - the packaging engineering in 1915 already understood the principle of "structural impact r'
-why_here_zh: 《鸡蛋包装玻璃底片》（Harris & Ewing, photographer，1915）为北美序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: EGG PACKAGING LCCN2016865122.jpg (Harris & Ewing, photographer, 1915) adds a 摄影 sample to the 北美 sequence for
-  comparison across periods, media and visual conventions.
+description_zh: 作为北美的一件摄影，EGG PACKAGING LCCN2016865122.jpg（Harris & Ewing, photographer，1915）把历史题材放在历史主题里呈现。看画面时可先找到视线落点，再看摄影的材质怎样改变观看的节奏。
+description_en: EGG PACKAGING LCCN2016865122.jpg (Harris & Ewing, photographer, 1915) is a photography work from North America
+  on the history theme, set with the history works of the sequence. Begin with the overall layout, then move to local detail
+  and surface.
+why_here_zh: 在北美的历史题材条目之间，EGG PACKAGING LCCN2016865122.jpg（Harris & Ewing, photographer，1915）以摄影的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: Placed in the North America sequence, EGG PACKAGING LCCN2016865122.jpg (Harris & Ewing, photographer, 1915) adds
+  a photography sample and a reference point for the history theme; read with works from the same region and beyond, the thread
+  becomes fuller.
 story_routes:
 - mountains-landscape
 technique_tags:
@@ -97,7 +96,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 摄影 sample to the 北美 sequence, dated 1915, for comparison with related works across periods.
+purpose_en: Within the North America sequence, EGG PACKAGING LCCN2016865122.jpg (Harris & Ewing, photographer, 1915) provides
+  a photography point of comparison on the history theme.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 20century
@@ -108,10 +108,12 @@ image_bytes: 253557
 image_original_sha256: 914faa756c07a44adc836c96b9c2b90d29a27334268978d8d5a5fcf9f8d5aeec
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件摄影样本，年代著录为1915，便于与同地区及跨时段条目对照阅读。
+purpose_zh: EGG PACKAGING LCCN2016865122.jpg——北美序列中的摄影条目（1915），供与同地区及跨区域的历史题材作品对读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

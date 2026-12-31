@@ -75,17 +75,13 @@ note: '一张 1878–80 年间的蛋白印相照片：「Major Cavagnari C.S.I. 
   看这张照片先排座次：卡瓦纳里与西尔达尔斯的位置关系如何安排——外交群像的看点是「距离的政治」；再看服饰的对照：军装与地方首领的装束并置，是两种身份的图像语法。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的蛋白印相文献《Major Cavagnari C.S.I. and Sirdars》，作者或署名为John Burke，年代著录为1878–80。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An albumen print from 1878–80: “Major Cavagnari C.S.I. and Sirdars.” Recorded signed as John Burke (Irish,
-  1845–1915), from Cleveland Museum of Art, Collection No. 2024.6.hh, open CC0 1.0. The source station is recorded in a simplified
-  form, and the pictures are described in accordance with the title and the conventions of this batch of images.
-
-  Most of these photos are records of the march of the British Indian Army in the northwest frontier between 1878 and 1880:
-  Kavanari was the head of the British Mission in Kabul, and Sirdars is a common name for leaders and leaders in the South
-  Asian cont'
-why_here_zh: 《Major Cavagnari C.S.I. and Sirdars》（John Burke，1878–80）为跨地域序列提供一件蛋白印相样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Major Cavagnari C.S.I. and Sirdars (John Burke, 1878–80) adds a 蛋白印相 sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: 作为跨地域的一件蛋白印相，Major Cavagnari C.S.I. and Sirdars（John Burke，1878–80）把街巷题材放在人间主题里呈现。看画面时可先找到视线落点，再看蛋白印相的材质怎样改变观看的节奏。
+description_en: The transregional work Major Cavagnari C.S.I. and Sirdars (John Burke, 1878–80) is made in albumen print.
+  Note the arrangement of the subject, the setting behind it, and the grain and marks particular to the albumen print.
+why_here_zh: 在跨地域序列里，Major Cavagnari C.S.I. and Sirdars（John Burke，1878–80）是蛋白印相与街巷题材的一件样本；与同地区及跨地域的作品对读，可看出跨地域摄影在年代与媒介上的延续。
+why_here_en: The transregional sequence keeps Major Cavagnari C.S.I. and Sirdars (John Burke, 1878–80) for its albumen print
+  handling of the streets theme; set beside neighbouring periods in the same sequence, both change and continuity come into
+  view.
 story_routes:
 - body-fashion-gaze
 technique_tags:
@@ -107,14 +103,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 蛋白印相 sample to the 跨地域 sequence, dated 1878–80, for comparison with related works across periods.
+purpose_en: 'An albumen print entry for the transregional sequence: Major Cavagnari C.S.I. and Sirdars (John Burke, 1878–80),
+  set beside works of the same region and period.'
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件蛋白印相样本，年代著录为1878–80，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 跨地域序列又多了一件蛋白印相：Major Cavagnari C.S.I. and Sirdars（John Burke，1878–80），可与街巷题材的其他作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Major Cavagnari C.S.I. and Sirdars](https://photo19c.chenhua.net/photos/1870s/cle-79a74e5d-bfca6cba.jpg)

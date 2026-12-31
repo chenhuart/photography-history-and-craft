@@ -64,17 +64,16 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Burmese man.jpg；Public domain；数字复制件。
-description_zh: 在东南亚的东南亚历史摄影脉络里，《Burmese man》（Philip Adolphe Klier，约1895年）是一件以蛋白印相完成的日常题材作品。读图时可以把它当作一次视觉选择的记录：画面保留了哪些细节、舍弃了哪些信息，蛋白印相的材质又如何改变观看节奏，都可以与来源页的档案说明互相印证。
-description_en: 'Burmese man by Philip Adolphe Klier (c. 1895) is a Albumen print work in the Historical photography of Southeast
-  Asia tradition of Southeast Asia. The image opens a everyday life theme: consider how the main subject is framed, how space
-  and colour are organised, and how the source record documents the object.'
-note: 在东南亚的东南亚历史摄影脉络里，《Burmese man》（Philip Adolphe Klier，约1895年）是一件以蛋白印相完成的日常题材作品。读图时可以把它当作一次视觉选择的记录：画面保留了哪些细节、舍弃了哪些信息，蛋白印相的材质又如何改变观看节奏，都可以与来源页的档案说明互相印证。
-purpose_zh: 为东南亚序列补充一件蛋白印相样本，扩展该地区在1895年前后的图像脉络，并与相关作品形成对读。
-purpose_en: Adds a Albumen print sample to the Southeast Asia sequence, broadening the region's visual record around 1895
-  and supporting comparison with related works.
-why_here_zh: 《Burmese man》（Philip Adolphe Klier，约1895年）纳入东南亚图像序列，作为蛋白印相与日常题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察东南亚历史摄影在不同年代与媒介条件下的延续与变化。
-why_here_en: In the Southeast Asia sequence, Burmese man (Philip Adolphe Klier, 1895) serves as a Albumen print example of
-  everyday life imagery and a point of comparison with related works from the same region and across regions.
+description_zh: 《Burmese man》（Philip Adolphe Klier，1895）是东南亚的一件蛋白印相作品，题材属日常，归在人间主题之下。看的时候可留意它怎样安排画面主体、如何处理蛋白印相的表面与层次；题名、作者与年代均依来源页著录。
+description_en: Burmese man (Philip Adolphe Klier, 1895) is an albumen print work from Southeast Asia on the daily life theme,
+  set with the human world works of the sequence. Begin with the overall layout, then move to local detail and surface.
+note: 《Burmese man》（Philip Adolphe Klier，1895）是东南亚的一件蛋白印相作品，题材属日常，归在人间主题之下。看的时候可留意它怎样安排画面主体、如何处理蛋白印相的表面与层次；题名、作者与年代均依来源页著录。
+purpose_zh: Philip Adolphe Klier的《Burmese man》（1895）为东南亚序列补上一件蛋白印相，可与同代及后世的同类作品对看。
+purpose_en: Brings Burmese man (Philip Adolphe Klier, 1895) into the Southeast Asia sequence as an albumen print reference
+  point for the daily life theme.
+why_here_zh: 《Burmese man》归入东南亚序列，着眼点在蛋白印相与日常两个面向：1895的这件作品可与同序列跨时段条目对照，也让东南亚摄影的脉络多一个坐标。把它放回这一脉络，能看出材料与观看方式上的差别。
+why_here_en: Placed in the Southeast Asia sequence, Burmese man (Philip Adolphe Klier, 1895) adds an albumen print sample
+  and a reference point for the daily life theme; read with works from the same region and beyond, the thread becomes fuller.
 story_routes:
 - landscape-empire-survey
 - social-documentary
@@ -153,26 +152,31 @@ commons_verification:
   description: Photograph of a Burmese man, Burma (Myanmar), taken by Philip Adolphe Klier in the 1890s. In this full-length
     studio portrait the man is shown posed with hand on hip holding a cigar in his left hand, against a painted backdrop of
     a woodland
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+year_audit_round: 45
+year_audit_class: matched_with_time
+year_audit_note: Commons DateTimeOriginal 为带时分的拍摄/上传时间（1895date QS:P571,+1895-00-00T00:00:00Z/9），记录年份 1895 疑取自该日期；创作年代待核。
 ---
 
 ## 中文
 
 ![《Burmese man》](https://photo19c.chenhua.net/photos/1890s/curated-sea-1895-burmese-man-fbe393-dd36ed0c.jpg)
 
-在东南亚的东南亚历史摄影脉络里，《Burmese man》（Philip Adolphe Klier，约1895年）是一件以蛋白印相完成的日常题材作品。读图时可以把它当作一次视觉选择的记录：画面保留了哪些细节、舍弃了哪些信息，蛋白印相的材质又如何改变观看节奏，都可以与来源页的档案说明互相印证。
+《Burmese man》（Philip Adolphe Klier，1895）是东南亚的一件蛋白印相作品，题材属日常，归在人间主题之下。看的时候可留意它怎样安排画面主体、如何处理蛋白印相的表面与层次；题名、作者与年代均依来源页著录。
 
 东南亚的图像历史跨越多种媒介、语言与政治共同体。蛋白印相作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 东南亚绘画传统横跨大陆与群岛：蒲甘、阿瑜陀耶、吴哥与爪哇的寺观壁画，越南绢画与漆画，马来与印尼宫廷图像，菲律宾宗教画和19世纪学院派，以及20世纪民族独立后的现代绘画。岛屿海洋贸易、印度化、伊斯兰化、西班牙与荷兰殖民体系及本地宫廷赞助共同塑造了多样风格。
 
-本条目为尘画全球绘画史与摄影史扩充计划（2026-12-29）收录条目，目的是补入东南亚的蛋白印相样本，用于扩展该地区在1895年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+资料来源：维基共享资源文件页与许可元数据（2026-12-29 核对）。题名、作者、年代与材质均依该页著录，原作版权状态见来源页。本页不主张对公版或开放许可原作的新版权，亦不作为真伪、断代或归属的最终鉴定。
 
 ## English
 
 ![Burmese man](https://photo19c.chenhua.net/photos/1890s/curated-sea-1895-burmese-man-fbe393-dd36ed0c.jpg)
 
-Burmese man by Philip Adolphe Klier (c. 1895) is a Albumen print work in the Historical photography of Southeast Asia tradition of Southeast Asia. The image opens a everyday life theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+Burmese man (Philip Adolphe Klier, 1895) is an albumen print work from Southeast Asia on the daily life theme, set with the human world works of the sequence. Begin with the overall layout, then move to local detail and surface.
 
 The visual history of Southeast Asia spans many media, languages and political communities. Albumen print works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 
-The record was added in the 29 December 2026 global painting-history expansion and photography companion batch to broaden coverage of 东南亚. It is compiled from the Wikimedia Commons file page and its license metadata (checked 29 December 2026); image rights follow the source page's marking (Public domain). The record does not claim a new copyright in the underlying work and is not a final attribution or dating judgement. Look first at framing, pose, dress and setting, then verify photographer, date, process and collection on the source page, attending to the relation between photographer and sitter.
+Source: the Wikimedia Commons file page and its licence metadata (checked 29 December 2026); title, maker, date and medium follow that page, and the copyright status of the underlying work is as marked there. This page claims no new copyright in the public-domain or openly licensed work and is not a final attribution or dating judgement.

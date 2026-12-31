@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:ElizabethIItroopingcolour_crop.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Elizabeth_II_outside_Warburton_Presbyterian_Church,_1954.jpg
 chapters:
 - title: 缘起
   text: 她的父亲在1952年2月去世后，当时25岁的伊丽莎白成为七个独立英联邦国家的女王，分别为英国、加拿大、澳大利亚、新西兰、南非、巴基斯坦和锡兰，同时也是英联邦的元首。她以立宪君主的身份经历了北爱尔兰问题、英国的权力下放、非洲的非殖民化等重大政治变革。随着一些领地独立以及一些领地成为共和国，她统治的领地数量也随之变化。伊丽莎白在位期间，她的领地共出现过170多位首相或总理。她进行过许多历史性访问和会晤，包括1986年对中华人民共和国的国事访问、1994年对俄罗斯的国事访问和2011年对爱尔兰共和国的国事访问，并会见了五位教宗和十四位美国总统。
@@ -43,9 +45,10 @@ chapters:
     caption: 伊丽莎白二世 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 80
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 伊丽莎白二世（英语：Elizabeth II；1926年4月21日—2022年9月8日），全名伊丽莎白·亚历山德拉·玛丽（英语：Elizabeth Alexandra Mary），是1952年至2022年间联合王国暨其他英联邦王国女王及英联邦元首。她生前曾担任32个主权国家的女王，逝世时则为15个王国的君主。其前后共在位70年余，是英国历史上在位时间最长的君主、全世界主权国家在位时间第二长的君主，也是世界历史上在位时间最长的女性君主。 伊丽莎白在伦敦梅费尔出生，当时其祖父乔治五世在位。她是约克公爵夫妇（后来的乔治六世和伊丽莎白王太后）的第一个孩子。1936年，爱德华八世退位，她的父亲乔治六世继承了王位后，十岁的伊丽莎白公主成为推定继承人。她在家中接受教育，并在第二次世界大战期间开始承担公共职责，在本土辅助部队服役。1947年11月，她与前希腊和丹麦王子菲利普·蒙巴顿结婚。他们的婚姻持续了73年，直到2021年夫逝。他们有四个孩子，分别是查尔斯、安妮、安德鲁和爱德华。

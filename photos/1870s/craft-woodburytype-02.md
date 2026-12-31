@@ -70,15 +70,13 @@ note: '一张 1877 年伦敦七岔街（Seven Dials）旧衣店的 woodburytype 
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: dd30c14796a45fc7e9fefcb2d8ba7ed090da47c6868070fe5de1c8b1d9512c27
-description_zh: 本页是一件收录于欧洲图像序列的印刷品文献《伦敦七岔街旧衣店》，作者或署名为John Thomson (Scottish, 1837–1921)，年代著录为1877。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1877 woodburytype photograph of a used clothing store in Seven Dials, London: attributed to Scottish photographer
-  John Thomson (1837–1921), Cleveland Museum of Art (No. 2019.51), CC0. The picture shows the facade of a second-hand clothing
-  store and the street scene - Qicha Street is one of the most crowded slum neighborhoods in London. Thomson''s 1877 "London
-  Street Scene" series focused the camera on the back streets, flower girls and washerwomen. It was the forerunner of documentary
-  photography in Victorian society; he allowed the lower-class workers to enter the album as "protagonists" fo'
-why_here_zh: 《伦敦七岔街旧衣店》（John Thomson (Scottish, 1837，1877）为欧洲序列提供一件印刷品样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: An Old Clothes Shop, Seven Dials (John Thomson (Scottish, 1837–1921), 1877) adds a 印刷品 sample to the 欧洲 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: An Old Clothes Shop, Seven Dials（John Thomson (Scottish, 1837–1921)，1877）——欧洲的印刷品，街巷题材，列在历史主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: An Old Clothes Shop, Seven Dials, made by John Thomson (Scottish, 1837–1921) in 1877, is from Europe, in printed
+  matter, on the streets theme. It sits within history and the Europe sequence, to be read beside works of the same region
+  and of other periods; details follow the source page.
+why_here_zh: An Old Clothes Shop, Seven Dials（John Thomson (Scottish, 1837–1921)，1877）被收进欧洲序列，看重的是它的印刷品质地与街巷题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: An Old Clothes Shop, Seven Dials was chosen to give the Europe sequence a printed matter work on the streets
+  theme (John Thomson (Scottish, 1837–1921), 1877); it reads well against entries from the same region and from other periods.
 story_routes:
 - city-architecture
 technique_tags:
@@ -100,7 +98,8 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 印刷品 sample to the 欧洲 sequence, dated 1877, for comparison with related works across periods.
+purpose_en: 'A printed matter entry for the Europe sequence: An Old Clothes Shop, Seven Dials (John Thomson (Scottish, 1837–1921),
+  1877), set beside works of the same region and period.'
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 19century
@@ -111,10 +110,12 @@ image_bytes: 128612
 image_original_sha256: 2ab74078a11ae419939569c89d488e9f8edf79378de064d903a87f1ae96876f5
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件印刷品样本，年代著录为1877，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 在欧洲街巷线索里加入An Old Clothes Shop, Seven Dials（John Thomson (Scottish, 1837–1921)，1877），作为印刷品的一例与同序列作品互证。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

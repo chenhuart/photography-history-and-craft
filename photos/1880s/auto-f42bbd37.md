@@ -80,17 +80,14 @@ note: '一幅 1883 年的木刻插图：《The Deadly Stampede on the Brooklyn B
   看这幅插图先找桥面人群的姿态与构图中心——踩踏事件的核心是人群的拥挤与失控，画家的笔触多半聚焦于此；再想新闻图像的立场：事件报道的画既是记录，也是叙事，构图决定读者如何「在场」。构图决定读者如何「在场」，这是新闻插图的叙事力量。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的木刻插图文献《The Deadly Stampede on the Brooklyn Bridge》，作者或署名为Frank Leslie，年代著录为1883。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1883 woodcut illustration of "The Deadly Stampede on the Brooklyn Bridge," from Frank Leslie Illustrated
-  Newspaper, New York; Source Wikimedia Commons, public domain.
-
-  The source site notes the source: This is the Frank Leslie Illustrated Newspaper''s depiction of the 1883 Bridge Stampede.
-  After the bridge was opened to traffic in May 1883, a crowd stampede occurred on the bridge on May 29, resulting in the
-  death of more than ten people. This was a heavy episode in the history of the bridge''s opening to traffic. The news pictorial
-  recorded the event with woodcut illustrations, and the images'
-why_here_zh: 《The Deadly Stampede on the Brooklyn Bridge》（Frank Leslie，1883）为北美序列提供一件木刻插图样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The Deadly Stampede on the Brooklyn Bridge (Frank Leslie, 1883) adds a 木刻插图 sample to the 北美 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: The Deadly Stampede on the Brooklyn Bridge由Frank Leslie作于1883，北美，木刻插图，街巷题材。它被放进人间主题与北美序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: 'The Deadly Stampede on the Brooklyn Bridge (Frank Leslie, 1883) is executed in woodcut illustration and belongs
+  to the streets theme of North America. There is much to compare: the placing of the subject, the handling of empty space
+  and the texture of the material.'
+why_here_zh: 把The Deadly Stampede on the Brooklyn Bridge（Frank Leslie，1883）放进北美序列，既补木刻插图样本，也给街巷题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: Frank Leslie's The Deadly Stampede on the Brooklyn Bridge (1883) appears in the North America sequence for the
+  texture of its woodcut illustration and its handling of the streets theme; placed with works from other periods, lines of
+  continuity and break become clearer.
 story_routes:
 - fresco-mosaic-manuscript
 technique_tags:
@@ -112,14 +109,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 木刻插图 sample to the 北美 sequence, dated 1883, for comparison with related works across periods.
+purpose_en: Adds Frank Leslie's The Deadly Stampede on the Brooklyn Bridge (1883) to the North America sequence as a further
+  woodcut illustration sample to read alongside related works.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件木刻插图样本，年代著录为1883，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Frank Leslie的The Deadly Stampede on the Brooklyn Bridge（1883）为北美序列补上一件木刻插图，可与同代及后世的同类作品对看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![The Deadly Stampede on the Brooklyn Bridge](https://photo19c.chenhua.net/photos/1880s/auto-f42bbd37-2bf8cdd6.png)

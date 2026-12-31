@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Able_Seaman_Maritime_Logistics-Support_Operations_Codie-Lee_Reid_on_HMAS_Canberra_at_RIMPAC_2016.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:CHC_Helicopter_S-76_helicopter_during_Exercise_Pitch_Black_in_August_2016.jpg
 chapters:
 - title: 缘起
   text: 澳大利亚军事上的亲密盟友包括：北约诸国、巴布亚新几内亚与日本。1951年澳大利亚与美国及新西兰共同签署太平洋安全保障条约；1971年，澳大利亚与英国、新西兰、马来西亚和新加坡共同签署五国联防（FPDA）协定。通过该协定，澳大利亚与英国以及新西兰将在马来西亚和新加坡任何一方受到军事滋扰时共同帮助防御，澳大利亚通过该协定迅速的扩大了自己在亚太地区的影响力，并逐渐开始将自己的军事以及经济势力扩展至东南亚地区，成为一个政治以及军事上的多边国家。2022年，日本与澳大利亚签署“日澳安全保障共同宣言”（Joint
@@ -43,9 +45,10 @@ chapters:
     caption: 澳大利亚国防军 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 80
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 澳大利亚国防军（英语：Australian Defence Force，缩写ADF）是负责澳大利亚国防的军事组织，包括澳大利亚陆军，澳大利亚皇家海军和澳大利亚皇家空军，总共有80,561名官兵在役（包括55,068名常规军和25,493名预备役士兵），其中澳大利亚皇家海军为现今太平洋地区最为先进的一只海军力量之一，配备纽澳军团级巡防舰和目前世界上最为先进的柴电潜艇柯林斯级潜艇。皇家海军于1940年代曾配备有墨尔本号航空母舰，该舰于1980年代退役。国防军总司令人选经内阁提出，由总督委任，负责军队日常行动。而其他行政上的工作，则由国防部及其部长负责。 2010年-2011年澳大利亚的年度军费开支为257亿美元，在全球各国中排名第14位，但其只占据全球军费总支出的1.2%。澳大利亚国防军在二战后一直有参与联合国维和部队在世界各地的救灾和各地武装冲突的维和任务；截止2009年，大约有3,300名澳大利亚国防军分布在包括所罗门群岛，阿富汗，东帝汶等12个国家和地区执行维和任务。

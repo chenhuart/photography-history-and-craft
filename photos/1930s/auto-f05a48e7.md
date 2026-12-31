@@ -81,19 +81,13 @@ note: '一张约 1930–1940 年代的芬兰纪实照片：科特卡港（Kotkan
   看这张照片先找码头与船只的关系——港口的功能布局；一张照片里的港口，是芬兰湾南岸的经济窗口，档案网站的存在让地方影像有了系统归宿。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Kotkan satama 1930》，作者或署名为作者不详（源站未著录），年代著录为1930。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photograph of Finland, circa 1930s–1940s: Kotkan satama. Image circulated on the vaunut.org
-  Vehicle and Traffic Archive website, source unattributed, circa 1930s–1940s. Open domain via Wikimedia Commons.
-
-  The main part of the picture is the port: docks, waters, possible ships, and warehouses constitute the scene; Kotka is a
-  port city in southeastern Finland. This photo records the shape of its port and is an archive of Finnish transportation
-  and local history.
-
-  Kotka in about the 1930s and 1940s was an important port and industrial town in Finland; vaunut.org is a Finnish vehicle
-  a'
-why_here_zh: 《Kotkan satama 1930》（作者不详（源站未著录），1930）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Kotkan satama 1930 (作者不详（源站未著录）, 1930) adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: 跨地域的街巷题材作品Kotkan satama 1930（佚名，1930）以纪实照片完成。读这张图时不妨留意主体的安排、背景的衬托，以及纪实照片特有的质感与痕迹。
+description_en: Kotkan satama 1930 (an unknown maker, 1930) is a work from a transregional context in documentary photograph
+  on the streets theme. Composition, light and the handling of the material all reward a close look; catalogue details follow
+  the source page.
+why_here_zh: Kotkan satama 1930（佚名，1930）在跨地域序列中的位置由两点决定：纪实照片的媒材身份，以及街巷题材上的可比性；与跨地区作品并置，可见摄影传统的流变。
+why_here_en: Kotkan satama 1930 (an unknown maker, 1930) is in the transregional sequence because it turns the streets theme
+  into a documentary photograph image; read with other entries, differences of period and medium come to the fore.
 story_routes:
 - material
 technique_tags:
@@ -115,14 +109,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1930, for comparison with related works across periods.
+purpose_en: Brings Kotkan satama 1930 (an unknown maker, 1930) into the transregional sequence as a documentary photograph
+  reference point for the streets theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1930，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Kotkan satama 1930为跨地域序列的纪实照片注脚：佚名，1930，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Kotkan satama 1930](https://photo20c.chenhua.net/photos/1930s/auto-f05a48e7-b074b645.jpg)

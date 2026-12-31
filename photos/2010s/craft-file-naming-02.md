@@ -71,17 +71,14 @@ note: '一张 2017 年 5 月 30 日发布的俯拍桌面工作区照片，Jeff S
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: d0b68faf83d82013232e613fac16acea1d656af397ca14c890d62f5eb84556ab
-description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《俯拍工作区》，作者或署名为Jeff Sheldon ugmonk，年代著录为2017-05-30。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An overhead photo of a desktop workspace posted on May 30, 2017, by Jeff Sheldon (ugmonk), licensed under
-  CC0, uploaded via Unsplash via Wikimedia Commons.
-
-  The original note reads as "a physical metaphor for a file management system": an overhead shot of a desktop workspace -
-  computers, mobile phones and notes are all in place, with order taking precedence over efficiency. The overhead perspective
-  turns the desktop into a plan view: the boundaries and location of each item are clearly visible, which is the core image
-  of organization. The same is true for file management - fixed location, fixed'
-why_here_zh: 《俯拍工作区》（Jeff Sheldon ugmonk，2017-05-30）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Overhead desktop workspace (Unsplash).jpg (Jeff Sheldon ugmonk, 2017-05-30) adds a 彩色照片 sample to the 跨地域 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Overhead desktop workspace (Unsplash).jpg（Jeff Sheldon ugmonk，2017-05-30）是一件跨地域彩色照片作品，题材为技艺。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: Overhead desktop workspace (Unsplash).jpg (Jeff Sheldon ugmonk, 2017-05-30) — colour photograph from a transregional
+  context, 技艺 theme, listed under craft. Composition, light and material can all serve as entry points for comparison with
+  other works in the sequence.
+why_here_zh: 跨地域序列用Overhead desktop workspace (Unsplash).jpg（Jeff Sheldon ugmonk，2017-05-30）来代表彩色照片在技艺题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: Overhead desktop workspace (Unsplash).jpg (Jeff Sheldon ugmonk, 2017-05-30) is in the transregional sequence
+  because it turns the 技艺 theme into a colour photograph image; read with other entries, differences of period and medium
+  come to the fore.
 story_routes:
 - africa-latinamerica-oceania
 technique_tags:
@@ -103,7 +100,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2017-05-30, for comparison with related works across periods.
+purpose_en: Adds a colour photograph work to the transregional sequence — Overhead desktop workspace (Unsplash).jpg (Jeff
+  Sheldon ugmonk, 2017-05-30) — for comparison with related entries.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -114,10 +112,12 @@ image_bytes: 201795
 image_original_sha256: 935ebd74a5040a6a22dc084c392630ed06c3de5d19896838b6e29adc31af10dc
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2017-05-30，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Overhead desktop workspace (Unsplash).jpg为跨地域序列的彩色照片注脚：Jeff Sheldon ugmonk，2017-05-30，可与同地区及跨地域条目并读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

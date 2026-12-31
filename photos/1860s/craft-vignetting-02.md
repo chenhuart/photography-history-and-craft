@@ -69,15 +69,14 @@ note: '一张 1864 年 2 月 9 日由华盛顿的安东尼·伯杰工作室拍�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 632a7c1ec68c39c06c205f9e9f06901be26989e1ba48c1884b09c3dc703a9cd8
-description_zh: 本页是一件收录于北美图像序列的摄影文献《Lincoln CDV 肖像（1864）》，作者或署名为Anthony Berger in Washington, D.C.，年代著录为1864-02-09。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A carte-de-visite portrait of Lincoln taken by Anthony Berger''s studio in Washington on February 9, 1864:
-  Record source Wikimedia Commons, Public Domain. CDV was the most popular portrait format in the 1860s - a small card of
-  about six by ten centimeters, with the image filling the front, cheap enough to be exchanged and collected in large quantities;
-  Lincoln''s portrait was mass-produced during the Civil War and was one of the earliest political image dissemination events:
-  soldiers on the front lines exchanged the same face with citizens at the rear, and the portrait became the glue of the pol'
-why_here_zh: 《Lincoln CDV 肖像（1864）》（Anthony Berger in Washington，1864-02-09）为北美序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Abraham Lincoln O-90 by Berger, 1864.jpg (Anthony Berger in Washington, D.C., 1864-02-09) adds a 摄影 sample to
-  the 北美 sequence for comparison across periods, media and visual conventions.
+description_zh: Abraham Lincoln O-90 by Berger, 1864.jpg（Anthony Berger in Washington, D.C.，1864-02-09）为北美的摄影作品，题材属面孔，与同序列的历史主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: The North America work Abraham Lincoln O-90 by Berger, 1864.jpg (Anthony Berger in Washington, D.C., 1864-02-09)
+  is made in photography. Note the arrangement of the subject, the setting behind it, and the grain and marks particular to
+  the photography.
+why_here_zh: 北美序列用Abraham Lincoln O-90 by Berger, 1864.jpg（Anthony Berger in Washington, D.C.，1864-02-09）来代表摄影在面孔题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: Placed in the North America sequence, Abraham Lincoln O-90 by Berger, 1864.jpg (Anthony Berger in Washington,
+  D.C., 1864-02-09) adds a photography sample and a reference point for the faces theme; read with works from the same region
+  and beyond, the thread becomes fuller.
 story_routes:
 - body-fashion-gaze
 technique_tags:
@@ -99,7 +98,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 摄影 sample to the 北美 sequence, dated 1864-02-09, for comparison with related works across periods.
+purpose_en: In the North America sequence, Abraham Lincoln O-90 by Berger, 1864.jpg (Anthony Berger in Washington, D.C., 1864-02-09)
+  serves as a photography example of faces imagery.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 19century
@@ -110,10 +110,12 @@ image_bytes: 194300
 image_original_sha256: bd571f2e3a26b82c774dff8b6963f52d20bf2d2381613580191cffb64a7f007f
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件摄影样本，年代著录为1864-02-09，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 1864-02-09的北美摄影参照：Abraham Lincoln O-90 by Berger, 1864.jpg，可与相邻时段的作品并置阅读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

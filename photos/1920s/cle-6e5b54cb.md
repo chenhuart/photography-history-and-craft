@@ -77,17 +77,13 @@ note: '一张 1922–1923 年的摄影作品：《睡莲》（Nymphéa）。作�
   看这件作品先分辨它是照片还是速写：Atget 的影像既是文档也是诗，边界模糊；CC0 开放让它成为可自由研究的样本，观看无门槛，正是公共馆藏的意义。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Nymphéa》，作者或署名为Eugène Atget，年代著录为1922–23。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph from 1922–1923: Nymphéa. The author, Eugène Atget (1857–1927), is a French photographer who
-  is famous for his systematic recording of old buildings, streets and handicrafts in Paris; this piece is now in the collection
-  of the Cleveland Museum of Art (collection number 2002.69) and is open under CC0. The source site does not have a detailed
-  description. The content is inferred based on the title and the context of the author.
-
-  "Water lilies" is a flower theme: Atget''s lens goes beyond the architecture and touches the natural details; his documentary
-  gaze has a calm physical quality'
-why_here_zh: 《Nymphéa》（Eugène Atget，1922–23）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Nymphéa (Eugène Atget, 1922–23) adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods, media and
-  visual conventions.
+description_zh: Eugène Atget的Nymphéa（1922–23）以纪实照片呈现街巷题材，属于跨地域的人间一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: Nymphéa (Eugène Atget, 1922–23) comes from a transregional context and is made in documentary photograph.
+  It belongs to the streets theme under the human world; read with other entries for differences in composition, light and
+  material.
+why_here_zh: 给跨地域序列添上Nymphéa（Eugène Atget，1922–23），理由与纪实照片和街巷有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: Placed in the transregional sequence, Nymphéa (Eugène Atget, 1922–23) adds a documentary photograph sample and
+  a reference point for the streets theme; read with works from the same region and beyond, the thread becomes fuller.
 story_routes:
 - body-fashion-gaze
 technique_tags:
@@ -109,14 +105,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1922–23, for comparison with related works across periods.
+purpose_en: Adds Nymphéa (Eugène Atget, 1922–23) to the transregional sequence as a documentary photograph sample for comparison
+  across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1922–23，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Nymphéa（Eugène Atget，1922–23）是跨地域序列新收的纪实照片样本，可与人间主题下的其他作品互看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Nymphéa](https://photo20c.chenhua.net/photos/1920s/cle-6e5b54cb-0e50ee9b.jpg)

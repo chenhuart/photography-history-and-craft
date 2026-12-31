@@ -88,17 +88,15 @@ note: '一张 1922 年的英国纪实照片：Louis Mountbatten（1900–1979）
   看这张照片先看婚礼的阵容与场合——一张照片里的财富与门第，比社论更直白；档案著录的后续评述提醒我们，照片只保存瞬间，命运在照片之外。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《In 1922 trouwt Lord Louis Mountbatten (1900-1979) met de destijds rijkste erfdoc》，作者或署名为作者不详（源站未著录），年代著录为1922。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A British documentary photograph from 1922: the wedding of Louis Mountbatten (1900–1979) to Edwina Ashley.
-  The Spaarnestad Image Archive in the Netherlands (No. SFA022002978) records: Ashley was the richest heiress in Britain at
-  the time, and Mountbatten later became the last Governor-General of India. The archive also mentions subsequent historical
-  facts. Record of unattributed author, 1922, public domain via Wikimedia Commons.
-
-  The picture is a record of the wedding scene: the newlyweds and the guests constitute the main body; the text description
-  in the archive explains the relationship betw'
-why_here_zh: 《In 1922 trouwt Lord Louis Mountbatten (1900-1979) 》（作者不详（源站未著录），1922）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: In 1922 trouwt Lord Louis Mountbatten (1900-1979) met de destijds rijk (作者不详（源站未著录）, 1922) adds a 纪实照片 sample
-  to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: 跨地域的街巷题材作品In 1922 trouwt Lord Louis Mountbatten (1900-1979) met de destijds rijkste erfdochter van Engeland,
+  SFA022002978（佚名，1922）以纪实照片完成。读这张图时不妨留意主体的安排、背景的衬托，以及纪实照片特有的质感与痕迹。
+description_en: Under the human world comes the documentary photograph work In 1922 trouwt Lord Louis Mountbatten (1900-1979)
+  met de destijds rijkste erfdochter van Engeland, SFA022002978 (an unknown maker, 1922) from a transregional context, on
+  the streets theme. Watch how the eye is led, how light and dark are spread, and how the surface of the material reads.
+why_here_zh: In 1922 trouwt Lord Louis Mountbatten (1900-1979) met de destijds rijkste erfdochter van Engeland, SFA022002978（佚名，1922）进入跨地域序列，补的是纪实照片与街巷题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: In the transregional sequence, In 1922 trouwt Lord Louis Mountbatten (1900-1979) met de destijds rijkste erfdochter
+  van Engeland, SFA022002978 (an unknown maker, 1922) is used as a documentary photograph sample of the streets theme; entries
+  from the same region and from elsewhere can be set against it, making shifts in photography tradition visible.
 story_routes:
 - cave-tomb-temple
 technique_tags:
@@ -120,14 +118,19 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1922, for comparison with related works across periods.
+purpose_en: Adds an unknown maker's In 1922 trouwt Lord Louis Mountbatten (1900-1979) met de destijds rijkste erfdochter van
+  Engeland, SFA022002978 (1922) to the transregional sequence as a further documentary photograph sample to read alongside
+  related works.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1922，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 在跨地域街巷线索里加入In 1922 trouwt Lord Louis Mountbatten (1900-1979) met de destijds rijkste erfdochter van Engeland,
+  SFA022002978（佚名，1922），作为纪实照片的一例与同序列作品互证。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![In 1922 trouwt Lord Louis Mountbatten (1900-1979) met de destijds rijkste erfdochter van Engeland, SFA022002978](https://photo20c.chenhua.net/photos/1920s/auto-ae21f7cb-af8fac08.jpg)

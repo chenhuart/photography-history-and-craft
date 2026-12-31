@@ -74,16 +74,15 @@ note: '一张约 1870 年的纪实照片：「月光下自圣马可广场望向�
   看这张照片先找光源：月光与岸边灯光如何分别落在穹顶与立面上——夜景照片的看点是「光的地图」；再看水面：圣乔治马焦雷的倒影是否完整，那是曝光时长的证据。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: '本页是一件收录于欧洲图像序列的纪实照片文献《Venice: Saint Mark''s Looking toward San Giorgio Maggiore, in Moonlight》，作者或署名为Carlo
-  Naya，年代著录为c. 1870。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。'
-description_en: 'A documentary photo from about 1870: "Moonlight looking from Piazza San Marco to San Giorgio Maggiore" (the
-  original English title was recorded between San Marco Basilica and San Giorgio Maggiore, taken from a moonlit night scene,
-  including a possessive apostrophe, and is omitted here) - Venice under the moonlight, looking from Piazza San Marco to San
-  Giorgio Maggiore. Recorded signed as Carlo Naya (Italian, 1816–1882), Source: Cleveland Museum of Art, Accession No. 2009.350,
-  Open CC0 1.0. The source station is recorded in a simplified form, and the pictures are described in accordance with th'
-why_here_zh: '《Venice: Saint Mark''s Looking toward San Giorgio Ma》（Carlo Naya，c. 1870）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。'
-why_here_en: 'Venice: Saint Mark''s Looking toward San Giorgio Maggiore, in Moonlight (Carlo Naya, c. 1870) adds a 纪实照片 sample
-  to the 欧洲 sequence for comparison across periods, media and visual conventions.'
+description_zh: 'Venice: Saint Mark''s Looking toward San Giorgio Maggiore, in Moonlight（Carlo Naya，c. 1870）出自Carlo Naya之手，欧洲，纪实照片。它属于战火题材，归在世事主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。'
+description_en: 'Venice: Saint Mark''s Looking toward San Giorgio Maggiore, in Moonlight (Carlo Naya, c. 1870) — documentary
+  photograph from Europe, war theme, listed under human affairs. Composition, light and material can all serve as entry points
+  for comparison with other works in the sequence.'
+why_here_zh: '选入Venice: Saint Mark''s Looking toward San Giorgio Maggiore, in Moonlight，是为了给欧洲序列的战火题材补一件纪实照片（Carlo Naya，c.
+  1870）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。'
+why_here_en: 'Venice: Saint Mark''s Looking toward San Giorgio Maggiore, in Moonlight (Carlo Naya, c. 1870) is in the Europe
+  sequence because it turns the war theme into a documentary photograph image; read with other entries, differences of period
+  and medium come to the fore.'
 story_routes:
 - mountains-landscape
 technique_tags:
@@ -105,14 +104,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated c. 1870, for comparison with related works across periods.
+purpose_en: 'Venice: Saint Mark''s Looking toward San Giorgio Maggiore, in Moonlight (Carlo Naya, c. 1870) enters the Europe
+  sequence as a documentary photograph specimen for comparison across periods.'
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为c. 1870，便于与同地区及跨时段条目对照阅读。
+purpose_zh: '把Venice: Saint Mark''s Looking toward San Giorgio Maggiore, in Moonlight（Carlo Naya，c. 1870）放进欧洲摄影的战火线索，与同序列的纪实照片作品互相参看。'
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Venice: Saint Mark's Looking toward San Giorgio Maggiore, in Moonlight](https://photo19c.chenhua.net/photos/1870s/cle-3f8c43da-b6052312.jpg)

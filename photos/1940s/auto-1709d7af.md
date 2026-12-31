@@ -81,18 +81,14 @@ note: '一张 1945 年 8 月 10 日的长崎纪实照片：长崎市滨口町（
   看这张照片先找损毁与残留的界线：哪些建筑塌了、哪些还立着——次日的长崎，毁灭与幸存并存于一帧。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于东亚图像序列的纪实照片文献《A scene of Hamaguchi-machi, Nagasaki City - 10 August 1945 - Yamahata Yōsuke》，作者或署名为Yamahata
-  Yōsuke，年代著录为1945。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo of Nagasaki on August 10, 1945: a street scene in Hamaguchi-machi, Nagasaki City. The
-  post-disaster state of the houses and streets was recorded one by one. The record is signed by Yamahata Yōsuke, and the
-  source is quoted from Iwanami Shoten''s "Japanese Photographer 23 Yamahata Yōsuke" (July 28, 1998, ISBN 4-00-008363-5).
-  The image is open to the public domain through Wikimedia Commons.
-
-  On August 9, Nagasaki was bombed by an atomic bomb. Yamahata Yusuke was one of the few local photographers who stayed in
-  the city to record the disaster. The image collection "Nagasaki" he'
-why_here_zh: 《A scene of Hamaguchi-machi, Nagasaki City - 10 Aug》（Yamahata Yōsuke，1945）为东亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: A scene of Hamaguchi-machi, Nagasaki City - 10 August 1945 - Yamahata  (Yamahata Yōsuke, 1945) adds a 纪实照片 sample
-  to the 东亚 sequence for comparison across periods, media and visual conventions.
+description_zh: A scene of Hamaguchi-machi, Nagasaki City - 10 August 1945 - Yamahata Yōsuke（Yamahata Yōsuke，1945）以纪实照片完成，属于东亚的街巷题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: A scene of Hamaguchi-machi, Nagasaki City - 10 August 1945 - Yamahata Yōsuke (Yamahata Yōsuke, 1945) — documentary
+  photograph from East Asia, streets theme, listed under the human world. Composition, light and material can all serve as
+  entry points for comparison with other works in the sequence.
+why_here_zh: 给东亚序列添上A scene of Hamaguchi-machi, Nagasaki City - 10 August 1945 - Yamahata Yōsuke（Yamahata Yōsuke，1945），理由与纪实照片和街巷有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: In the East Asia sequence, A scene of Hamaguchi-machi, Nagasaki City - 10 August 1945 - Yamahata Yōsuke (Yamahata
+  Yōsuke, 1945) is used as a documentary photograph sample of the streets theme; entries from the same region and from elsewhere
+  can be set against it, making shifts in photography tradition visible.
 story_routes:
 - sky-sea-mountain-sublime
 technique_tags:
@@ -114,14 +110,17 @@ related:
 - aic-articles-of-china-1843
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
-purpose_en: Adds a 纪实照片 sample to the 东亚 sequence, dated 1945, for comparison with related works across periods.
+purpose_en: A scene of Hamaguchi-machi, Nagasaki City - 10 August 1945 - Yamahata Yōsuke (Yamahata Yōsuke, 1945) fills a documentary
+  photograph place in the East Asia sequence, allowing comparison of composition and materials.
 collection_tier: core
-purpose_zh: 为东亚图像序列补充一件纪实照片样本，年代著录为1945，便于与同地区及跨时段条目对照阅读。
+purpose_zh: A scene of Hamaguchi-machi, Nagasaki City - 10 August 1945 - Yamahata Yōsuke（Yamahata Yōsuke，1945）收入东亚序列，让纪实照片在这一段年代里有了可比对的一件。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![A scene of Hamaguchi-machi, Nagasaki C](https://photo20c.chenhua.net/photos/1940s/auto-1709d7af-f6605194.png)

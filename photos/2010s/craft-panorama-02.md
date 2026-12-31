@@ -70,17 +70,14 @@ note: '一张 2014 年 8 月 17 日傍晚拍摄的全景照片：冰岛 Dyrhóla
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: b9cd5f67311720ceed1db1e30da81d4ddb9b9f63df24c7e78a04b3bc0e8bd4c2
-description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《冰岛 Dyrhólaey 全景》，作者或署名为Diego Delso，年代著录为Taken on 17 August 2014, 18:07:50。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A panoramic photo taken on the evening of August 17, 2014: a spliced ​​panorama of the Dyrhólaey sea arch
-  in Iceland, photographed by Diego Delso, licensed under CC BY-SA 4.0; the source site number contains "PAN" - that is, a
-  panoramic splice.
-
-  The original note is read as "the difficulty of joining the film": multiple frames are combined and perspective correction
-  is performed, so that the curvature of the coastline can be seen at a glance. Panoramic splicing uses multiple frames to
-  create a wide picture. The difficulty lies in the alignment of the overlapping area to be consistent with the p'
-why_here_zh: 《冰岛 Dyrhólaey 全景》（Diego Delso，Taken on 17 August 2014, 18:07:50）为欧洲序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Dyrhólaey, Suðurland, Islandia, 2014-08-17, DD 149-151 PAN.JPG (Diego Delso, Taken on 17 August 2014, 18:07:50)
-  adds a 彩色照片 sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+description_zh: Dyrhólaey, Suðurland, Islandia, 2014-08-17, DD 149-151 PAN.JPG（Diego Delso，Taken on 17 August 2014, 18:07:50）——欧洲的彩色照片，风景题材，列在技艺主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: A colour photograph work from Europe, Dyrhólaey, Suðurland, Islandia, 2014-08-17, DD 149-151 PAN.JPG (Diego
+  Delso, Taken on 17 August 2014, 18:07:50) presents the landscape theme under craft. Find where the eye settles first, then
+  see how the colour photograph surface changes the pace of looking.
+why_here_zh: 把Dyrhólaey, Suðurland, Islandia, 2014-08-17, DD 149-151 PAN.JPG（Diego Delso，Taken on 17 August 2014, 18:07:50）放进欧洲序列，既补彩色照片样本，也给风景题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: Dyrhólaey, Suðurland, Islandia, 2014-08-17, DD 149-151 PAN.JPG was chosen to give the Europe sequence a colour
+  photograph work on the landscape theme (Diego Delso, Taken on 17 August 2014, 18:07:50); it reads well against entries from
+  the same region and from other periods.
 story_routes:
 - faith
 technique_tags:
@@ -102,8 +99,8 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated Taken on 17 August 2014, 18:07:50, for comparison with related works
-  across periods.
+purpose_en: 'A colour photograph entry for the Europe sequence: Dyrhólaey, Suðurland, Islandia, 2014-08-17, DD 149-151 PAN.JPG
+  (Diego Delso, Taken on 17 August 2014, 18:07:50), set beside works of the same region and period.'
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -114,10 +111,13 @@ image_bytes: 171956
 image_original_sha256: 2743b9c92a47d9d44e73a0274fa45c6ae955551959ce5803d442847a1ca8dd8a
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件彩色照片样本，年代著录为Taken on 17 August 2014, 18:07:50，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看欧洲彩色照片在这一时期的样子，可以把Dyrhólaey, Suðurland, Islandia, 2014-08-17, DD 149-151 PAN.JPG（Diego Delso，Taken on 17 August
+  2014, 18:07:50）与同序列作品对照着读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

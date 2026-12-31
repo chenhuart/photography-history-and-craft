@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Arms_of_the_Foundling_Hospital_with_an_admission_ticket_(BM_1858,0417.578).jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Handel-Westminster.png
 chapters:
 - title: 缘起
   text: 亨德尔被誉为是巴洛克时期最伟大的作曲家之一，其作品《水上音乐》、《皇家烟火》和《弥赛亚》至今仍然广为人知。他创作了四首加冕颂歌，其中《牧师扎多克》（1727年）是为乔治二世的登基所作，后来在每次英皇加冕时演奏。亨德尔在三十年内创作了四十余首歌剧，1960年代以来，巴洛克音乐及复古风格演奏的复兴令人们对亨德尔的正歌剧重新燃起了兴趣。
@@ -42,9 +44,10 @@ chapters:
     caption: 格奥尔格·弗里德里希·亨德尔 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 82
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 格奥尔格·弗里德里希·亨德尔（德语：Georg Friedrich Händel，1685年2月23日—1759年4月14日），巴洛克音乐作曲家，创作作品类型有歌剧、清唱剧、颂歌及管风琴协奏曲，著名作品为《弥赛亚》。亨德尔出生于神圣罗马帝国，后来定居并入籍英国，名字英语化为乔治·弗雷德里克·亨德尔（英语：George Frideric (or Frederick) Handel）。 亨德尔的风格明显受到意大利巴洛克风格的作曲家以及德国中部传统复音音乐的影响。音乐家温顿·迪恩认为：“从亨德尔的歌剧中可以看出他不只是位伟大的作曲家，也是第一流的剧作家。”在歌剧《亚力山大的盛宴》（1736年）受到好评之后，他将合唱部分翻译为英文。在《弥赛亚》（1742年）成功之后，亨德尔没有再写过意大利文的歌剧。他在英国最后的十五年几乎眼盲，是一个受尊重的富人。亨德尔于1759年去世，人们为他举行隆重的国葬，安葬在威斯敏斯特教堂。

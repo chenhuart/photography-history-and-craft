@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:London_Blitz_791940.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Opening_of_Tower_Bridge_1895.jpg
 chapters:
 - title: 缘起
   text: 该桥总长940英尺（290米）（包括桥台），由两座高213英尺（65米）的桥塔组成，桥塔上层以两条横向步道相连；中央设有一对可开启的可动桥面以便大型船舶通过。桥梁最初使用液压动力系统运作，1972年改为电力液压混合系统。塔桥亦为伦敦内环路的一部分，亦为伦敦交通拥挤税区的边界，目前该桥梁仍为城市重要的交通干道，每日通行人数达4万人。桥面可供车辆与行人免费通行；而桥塔、高层步道与维多利亚时代的机房则作为“塔桥展览”的一部分对外开放。
@@ -45,9 +47,10 @@ chapters:
     caption: 伦敦塔桥 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 83
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 伦敦塔桥（英语：Tower Bridge）是一座位于英国伦敦的高塔式铁桥，为一座结合上开桥、悬索桥以及直到1960年前曾兼具悬臂桥功能的桥梁。该桥建于1886年至1894年间，由建筑师霍勒斯·琼斯设计，并由工程师约翰·沃尔夫·巴里与亨利·马克·布鲁内尔协力完成。该桥横跨泰晤士河，邻近伦敦塔，是由城市桥梁基金会拥有与维护的五座伦敦桥梁之一。 塔桥的兴建旨在连接当时居住在伦敦桥以东、占全伦敦人口39%的居民，人口规模相当于“一边是曼彻斯特，另一边是利物浦”。同时仍保留船只进入位于伦敦塔与伦敦桥之间的伦敦港池的通航权。塔桥于1894年6月30日由威尔士亲王爱德华与威尔士王妃亚历山德拉主持开幕。

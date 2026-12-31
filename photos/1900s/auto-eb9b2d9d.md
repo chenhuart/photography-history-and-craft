@@ -84,17 +84,14 @@ note: '一张 1900 年的立体照片：弗拉基米尔教堂（Vladimirskaya Ch
   看这张照片先对准双影：两幅略异的画面就是立体镜时代的「3D」；再找教堂与街道的关系——宗教建筑在 1900 年城市里的中心位置。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Vladimirskaya Church 1900》，作者或署名为Graves, C. H. , d. 1943., Philadeldelphi，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1900 stereogram of Vladimirskaya Church. Attributed to Carleton H. Graves (d. 1943), Philadelphia; Source:
-  Wikimedia Commons, Public Domain, Library of Congress (no. cph.3c01811); Source notes indicate this is a stereocard photo
-  print.
-
-  Stereoscopic card photos were the most popular viewing commodity in the United States at the turn of the century: photographers
-  took double-image photos, printed them on cards, and merged them into deep images when viewed through a stereoscope; travel,
-  cities, and religious buildings were the three major themes of stereoscopic photos. This stereoscopic photogr'
-why_here_zh: 《Vladimirskaya Church 1900》（Graves, C. H. , d. 1943., Ph，1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Vladimirskaya Church 1900 (Graves, C. H. , d. 1943., Philadeld, 1900) adds a 纪实照片 sample to the 跨地域 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Vladimirskaya Church 1900由Graves, C. H. , d. 1943., Philadeldelphia作于1900，跨地域，纪实照片，街巷题材。它被放进人间主题与跨地域序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: Vladimirskaya Church 1900 (Graves, C. H. , d. 1943., Philadeldelphia, 1900) is a work from a transregional
+  context in documentary photograph on the streets theme. Composition, light and the handling of the material all reward a
+  close look; catalogue details follow the source page.
+why_here_zh: 在跨地域序列里，Vladimirskaya Church 1900（Graves, C. H. , d. 1943., Philadeldelphia，1900）是纪实照片与街巷题材的一件样本；与同地区及跨地域的作品对读，可看出跨地域摄影在年代与媒介上的延续。
+why_here_en: 'Two things secure Vladimirskaya Church 1900 (Graves, C. H. , d. 1943., Philadeldelphia, 1900) its place in the
+  transregional sequence: its documentary photograph medium and its comparability on the streets theme; set with works from
+  elsewhere, photography traditions can be seen in flux.'
 story_routes:
 - baroque-global
 technique_tags:
@@ -116,14 +113,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: 'A documentary photograph entry for the transregional sequence: Vladimirskaya Church 1900 (Graves, C. H. , d.
+  1943., Philadeldelphia, 1900), set beside works of the same region and period.'
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Vladimirskaya Church 1900（Graves, C. H. , d. 1943., Philadeldelphia，1900）是跨地域序列新收的纪实照片样本，可与人间主题下的其他作品互看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Vladimirskaya Church 1900](https://photo20c.chenhua.net/photos/1900s/auto-eb9b2d9d-77b13e79.jpg)

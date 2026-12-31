@@ -74,17 +74,14 @@ note: '一张 1860 年代的照片：《卡尔纳克：荷鲁斯巨塔》（Karn
   补充：画面为卡尔纳克荷鲁斯巨塔，塔门与雕塑构成主体；观看时先找巨塔的体量，再看浮雕的分布。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于西亚·北非图像序列的纪实照片文献《Karnak, Les Pylônes d'Horus》，作者或署名为Henri Béchard，年代著录为1860s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo from the 1860s: Karnak, Les Pylônes d Horus. Attributed to French photographer Henri Béchard, Cleveland
-  Museum of Art (No. 2018.252), open CC0. There is no description attached to the source site, and the picture is based on
-  the title.
-
-  The Great Tower of Horus (first pylon) at Karnak is the first gate tower of the Temple of Amun in Luxor. Since the mid-19th
-  century, Egyptian archeology and tourism have driven the photography industry. French photographers such as Bechard have
-  left a large number of photo albums with the themes of Karnak and Luxor, which are sold to European readers. Th'
-why_here_zh: 《Karnak, Les Pylônes d'Horus》（Henri Béchard，1860s）为西亚·北非序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Karnak, Les Pylônes d'Horus (Henri Béchard, 1860s) adds a 纪实照片 sample to the 西亚·北非 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: Karnak, Les Pylônes d'Horus（Henri Béchard，1860s）出自Henri Béchard之手，西亚·北非，纪实照片。它属于街巷题材，归在人间主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: Henri Béchard's Karnak, Les Pylônes d'Horus (1860s) renders the streets theme in documentary photograph, within
+  the human world line of West Asia and North Africa. Note how the view is framed, what is kept and what is left out, and
+  the marks the material leaves.
+why_here_zh: 西亚·北非序列用Karnak, Les Pylônes d'Horus（Henri Béchard，1860s）来代表纪实照片在街巷题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: Karnak, Les Pylônes d'Horus (Henri Béchard, 1860s) is in the West Asia and North Africa sequence because it turns
+  the streets theme into a documentary photograph image; read with other entries, differences of period and medium come to
+  the fore.
 story_routes:
 - light
 technique_tags:
@@ -106,14 +103,17 @@ related:
 - aic-ibsamboul-colosse-medial-enfoui-du-speos-d-1849
 - aic-karnak-propylone-du-temple-de-khons-thebes-1849
 - aic-le-sphynx-vu-de-face-egypte-moyenne-plate-1849
-purpose_en: Adds a 纪实照片 sample to the 西亚·北非 sequence, dated 1860s, for comparison with related works across periods.
+purpose_en: Adds a documentary photograph work to the West Asia and North Africa sequence — Karnak, Les Pylônes d'Horus (Henri
+  Béchard, 1860s) — for comparison with related entries.
 collection_tier: core
-purpose_zh: 为西亚·北非图像序列补充一件纪实照片样本，年代著录为1860s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Karnak, Les Pylônes d'Horus——西亚·北非序列中的纪实照片条目（1860s），供与同地区及跨区域的街巷题材作品对读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Karnak, Les Pylônes d'Horus](https://photo19c.chenhua.net/photos/1860s/cle-13fdccec-cfae8ef3.jpg)

@@ -85,17 +85,14 @@ note: '一张 1893 年的纪实照片：「Spanish Government Building – Chica
   看这张照片先注意馆体的立面语言：拱券、瓷砖与塔楼的组合是西班牙风情的舞台化表达；再看它与周边展馆的尺度关系——在一排「白城」建筑里，西班牙馆如何让自己被认出来。 ——国家馆的照片因此不只是建筑记录，也是一份外交影像：馆子是给观众看的，照片是给历史看的。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Spanish Government Building - Chicago World's Fair 1893》，作者或署名为Aussie~mobs，年代著录为1893。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1893 documentary photo: “Spanish Government Building – Chicago World’s Fair” – the Spanish Government
-  Pavilion at the Chicago World’s Fair. From the Exhibition Catalog of the World''s Fair by J. W. Buel, published by the Historical
-  Publishing Company, January 1894, in the public domain via Wikimedia Commons.
-
-  At the 1893 Columbian Exposition, Spain built a national pavilion in the name of the government to participate in the exhibition.
-  This was part of the efforts of various countries to showcase their national image through the World Expo: the style of
-  the pavilion, exhibits and displays to'
-why_here_zh: 《Spanish Government Building - Chicago World's Fair》（Aussie~mobs，1893）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Spanish Government Building - Chicago World's Fair 1893 (Aussie~mobs, 1893) adds a 纪实照片 sample to the 北美 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Aussie~mobs的Spanish Government Building - Chicago World's Fair 1893（1893）以纪实照片呈现街巷题材，属于北美的人间一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: Aussie~mobs's Spanish Government Building - Chicago World's Fair 1893 (1893) renders the streets theme in
+  documentary photograph, within the human world line of North America. Note how the view is framed, what is kept and what
+  is left out, and the marks the material leaves.
+why_here_zh: Spanish Government Building - Chicago World's Fair 1893（Aussie~mobs，1893）在北美序列中的位置由两点决定：纪实照片的媒材身份，以及街巷题材上的可比性；与跨地区作品并置，可见摄影传统的流变。
+why_here_en: In the North America sequence, Spanish Government Building - Chicago World's Fair 1893 (Aussie~mobs, 1893) serves
+  as an example of documentary photograph and streets imagery; set against works from the same region and elsewhere, it shows
+  how photography conventions carried on and changed over time.
 story_routes:
 - rock-to-canvas
 technique_tags:
@@ -117,14 +114,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1893, for comparison with related works across periods.
+purpose_en: Adds a documentary photograph work to the North America sequence — Spanish Government Building - Chicago World's
+  Fair 1893 (Aussie~mobs, 1893) — for comparison with related entries.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1893，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 北美序列又多了一件纪实照片：Spanish Government Building - Chicago World's Fair 1893（Aussie~mobs，1893），可与街巷题材的其他作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Spanish Government Building - Chicago World's Fair 1893](https://photo19c.chenhua.net/photos/1890s/auto-ec9dc23e-7e267143.jpg)

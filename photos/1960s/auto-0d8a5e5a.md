@@ -82,17 +82,14 @@ note: '一张 1960 年 11 月的纪实照片：以色列赫尔兹利亚（Herzli
   看这张照片先看幼儿园场景：孩子的活动、成人的位置——一间 1960 年的街区幼儿园，就是以色列托育史的社区切片；劳动母亲组织的参与说明托育是公共政策议题，照片存于市档案馆。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Nof Yam Herzliya kindergarten 1960 Beit HaRishonim 37959》，作者或署名为לא ידוע，年代著录为1960。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo from November 1960 of a kindergarten in the Nof Yam neighborhood of Herzliya, Israel,
-  featuring Zehava Len of the Working Mothers organization. The author of the record is unknown (the source site is undocumented).
-  The image is from the Beit HaRishonim Archives in Herzliya (no. 37959). It is open to the public domain through Wikimedia
-  Commons.
-
-  In Israel in the 1960s, women entered the labor market on a large scale, and the "Working Mothers Organization" promoted
-  childcare facilities - kindergartens were part of this infrastructure. Novyam is a neighborhood in Herzliya, and'
-why_here_zh: 《Nof Yam Herzliya kindergarten 1960 Beit HaRishonim》（לא ידוע，1960）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Nof Yam Herzliya kindergarten 1960 Beit HaRishonim 37959 (לא ידוע, 1960) adds a 纪实照片 sample to the 跨地域 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Nof Yam Herzliya kindergarten 1960 Beit HaRishonim 37959（לא ידוע，1960）以纪实照片完成，属于跨地域的街巷题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: Nof Yam Herzliya kindergarten 1960 Beit HaRishonim 37959 (לא ידוע, 1960) is a documentary photograph work
+  from a transregional context on the streets theme, set with the human world works of the sequence. Begin with the overall
+  layout, then move to local detail and surface.
+why_here_zh: 跨地域序列用Nof Yam Herzliya kindergarten 1960 Beit HaRishonim 37959（לא ידוע，1960）来代表纪实照片在街巷题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: Nof Yam Herzliya kindergarten 1960 Beit HaRishonim 37959 (לא ידוע, 1960) is in the transregional sequence because
+  it turns the streets theme into a documentary photograph image; read with other entries, differences of period and medium
+  come to the fore.
 story_routes:
 - city-streets
 technique_tags:
@@ -114,14 +111,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1960, for comparison with related works across periods.
+purpose_en: Brings Nof Yam Herzliya kindergarten 1960 Beit HaRishonim 37959 (לא ידוע, 1960) into the transregional sequence
+  as a documentary photograph reference point for the streets theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1960，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为跨地域序列添一件纪实照片：Nof Yam Herzliya kindergarten 1960 Beit HaRishonim 37959，לא ידוע，1960——可与跨年代条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Nof Yam Herzliya kindergarten 1960 Bei](https://photo20c.chenhua.net/photos/1960s/auto-0d8a5e5a-53bd7538.jpg)

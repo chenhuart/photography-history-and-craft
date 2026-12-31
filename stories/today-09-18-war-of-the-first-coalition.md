@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Les_coalises_evacuent_Toulon_en_decembre_1793_(cropped).jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Loutherbourg-La_Victoire_de_Lord_Howe_(cropped).jpg
 chapters:
 - title: 缘起
   text: 早在1791年，欧洲其他君主国便已紧张的关注着法兰西情势的发展，并考虑其是否应该介入。各国可以选择支持路易十六，或者利用法国混乱的局势获取利益。神圣罗马帝国皇帝利奥波德二世是法兰西皇后玛丽·安托瓦内特的哥哥，同时也是影响欧洲局势的关键人物，他起初只是冷静观察著法国大革命。而随着革命变得更加激进，即使利奥波德二世仍希望能够避免战争，他也变得愈发焦虑。
@@ -44,9 +46,10 @@ chapters:
     caption: 第一次反法同盟 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 83
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 第一次反法同盟战争是1792年至1797年欧洲及大西洋地区发生的大规模冲突，交战双方分别为法国（立宪王国和共和国），与奥地利大公国、普鲁士王国、大不列颠王国所率之反法同盟，自1792年4月20日法国对奥地利大公国宣战后爆发，最终法国战胜反法同盟，并吞莱茵河左岸与皮埃蒙特，控制荷兰与北意大利城邦。 大革命以来，法国身陷于内忧外患中，又因皮尔尼茨宣言与周边国家关系恶化，最终于1792年4月20日对奥地利大公国统治者弗朗茨二世宣战，大革命战争爆发。战争初期法军表现不佳，联军掌握战略优势，但在瓦尔密战役后局势转变，法军开始在各个战线出击，征服了比利时、莱茵兰、萨伏依等地区。1793年，法国对荷兰、英国、西班牙宣战，但此时局势再次不利于法国，联军夺回失土并入侵法国，迫使法国颁布全民动员法令。此举再度强化法军，到1795年年初不仅再次征服比利时，还占领荷兰与莱茵河左岸，同年普鲁士、荷兰、西班牙退出战争。1796年，三个法国军团向奥地利本土进攻，拿破仑·波拿巴的意大利军团成功击败敌军，向维也纳进军迫使奥地利休战，在1797年10月17日签订《坎波福尔米奥条约》。

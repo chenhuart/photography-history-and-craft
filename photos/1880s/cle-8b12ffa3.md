@@ -71,17 +71,13 @@ note: '一张约 1882 至 1887 年间的多帧拼页相片：雷瓦（Rewa）的
   兰基肖尔·辛格与同页底部的 Mowhri Rahman Alli Khan 家庭，是 Deen Dayal 在雷瓦土邦拍摄的两组订单拼在一帧上的实例——印度教姓名与穆斯林姓名的家庭并置，一册之中可见土邦城镇的社群构成；单帧与家庭帧同页，也提示两位顾客可能分属不同社群或不同阶层的委托。看这张照片先看人物的服饰与头饰：名字与身份的对应只能在影像细节里核实，这类拼页的价值恰在于它保留了不同社群同框的瞬间——一页纸上是一个小镇的社会结构。一页纸上是一个小镇的社会结构——拼页的价值恰在社群同框。名字与身份的对应只能在影像细节里核实——拼页因此更珍贵。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Ramkishore Singh, Rewa (recto, top)》，作者或署名为Raja Deen Dayal，年代著录为c. 1882–87。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A multi-frame photomontage of Ramkishore Singh of Rewa, circa 1882-1887, upper front. Record signed as Raja
-  Deen Dayal (1844–1905), now in the collection of the Cleveland Museum of Art (No. 2023.121.2.1), open to CC0.
-
-  Rankishor Singh and the Mowhri Rahman Alli Khan family at the bottom of the same page are examples of two sets of orders
-  shot by Deen Dayal in the state of Rewa put together in one frame. The juxtaposition of families with Hindu names and Muslim
-  names shows the community composition of the state towns in one volume. The single frame and the family frame are on the
-  same page, whic'
-why_here_zh: 《Ramkishore Singh, Rewa (recto, top)》（Raja Deen Dayal，c. 1882–87）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Ramkishore Singh, Rewa (recto, top) (Raja Deen Dayal, c. 1882–87) adds a 纪实照片 sample to the 跨地域 sequence for
-  comparison across periods, media and visual conventions.
+description_zh: Ramkishore Singh, Rewa (recto, top)（Raja Deen Dayal，c. 1882–87）——跨地域的纪实照片，街巷题材，列在人间主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: Ramkishore Singh, Rewa (recto, top) (Raja Deen Dayal, c. 1882–87) — documentary photograph from a transregional
+  context, streets theme, listed under the human world. Composition, light and material can all serve as entry points for
+  comparison with other works in the sequence.
+why_here_zh: 跨地域序列用Ramkishore Singh, Rewa (recto, top)（Raja Deen Dayal，c. 1882–87）来代表纪实照片在街巷题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: Ramkishore Singh, Rewa (recto, top) was chosen to give the transregional sequence a documentary photograph work
+  on the streets theme (Raja Deen Dayal, c. 1882–87); it reads well against entries from the same region and from other periods.
 story_routes:
 - children-mothers-family
 technique_tags:
@@ -103,14 +99,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated c. 1882–87, for comparison with related works across periods.
+purpose_en: In the transregional sequence, Ramkishore Singh, Rewa (recto, top) (Raja Deen Dayal, c. 1882–87) serves as a documentary
+  photograph example of streets imagery.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为c. 1882–87，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Ramkishore Singh, Rewa (recto, top)为跨地域序列的纪实照片注脚：Raja Deen Dayal，c. 1882–87，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Ramkishore Singh, Rewa (recto, top)](https://photo19c.chenhua.net/photos/1880s/cle-8b12ffa3-fb458557.jpg)

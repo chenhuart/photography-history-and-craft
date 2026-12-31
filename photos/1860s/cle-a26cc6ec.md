@@ -77,17 +77,14 @@ note: '一帧摄于 1863 至 1870 年间的山景照片：西姆拉，从 Jakko 
   看这张照片先找山脊的走向：哪一道是 Jakko、哪一道在更远处；再看西侧地平线——望西的画面里，远方往往连着平原的边界，那是山站看世界的方向。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Shimla. From Mount Jakko, Looking West》，作者或署名为Samuel Bourne，年代著录为1863–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph of a mountain scene taken between 1863 and 1870: Shimla, From Mount Jakko, Looking West. The
-  record is signed by Samuel Bourne (1834–1912, English). Currently in the collection of the Cleveland Museum of Art, accession
-  number 2024.5.1, open under CC0.
-
-  The source site does not include a separate description of the scene; from the title, we can tell that the scene is a mountainous
-  landscape looking west from Jakko Mountain on the east side of Shimla: the direction of the ridge and the valley in the
-  distance form a composition. Jakko Hill is a high point on the outskirts of Shimla. C'
-why_here_zh: 《Shimla. From Mount Jakko, Looking West》（Samuel Bourne，1863–70）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Shimla. From Mount Jakko, Looking West (Samuel Bourne, 1863–70) adds a 纪实照片 sample to the 南亚 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Shimla. From Mount Jakko, Looking West（Samuel Bourne，1863–70）以纪实照片完成，属于南亚的街巷题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: Shimla. From Mount Jakko, Looking West (Samuel Bourne, 1863–70) is a documentary photograph work from South
+  Asia on the streets theme, set with the human world works of the sequence. Begin with the overall layout, then move to local
+  detail and surface.
+why_here_zh: 给南亚序列添上Shimla. From Mount Jakko, Looking West（Samuel Bourne，1863–70），理由与纪实照片和街巷有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: In the South Asia sequence, Shimla. From Mount Jakko, Looking West (Samuel Bourne, 1863–70) serves as an example
+  of documentary photograph and streets imagery; set against works from the same region and elsewhere, it shows how photography
+  conventions carried on and changed over time.
 story_routes:
 - myth-epic-fable
 technique_tags:
@@ -109,14 +106,17 @@ related:
 - aic-darjeeling-india-1860
 - cma-bullock-cart-delhi-1863
 - cma-shimla-and-the-taj-mahal-1860
-purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated 1863–70, for comparison with related works across periods.
+purpose_en: 'A documentary photograph entry for the South Asia sequence: Shimla. From Mount Jakko, Looking West (Samuel Bourne,
+  1863–70), set beside works of the same region and period.'
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为1863–70，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 作为南亚的纪实照片例证，Shimla. From Mount Jakko, Looking West（1863–70）可与本序列人间主题下的作品并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Shimla. From Mount Jakko, Looking West](https://photo19c.chenhua.net/photos/1860s/cle-a26cc6ec-29345e53.jpg)

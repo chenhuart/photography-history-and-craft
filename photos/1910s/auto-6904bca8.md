@@ -75,16 +75,14 @@ title_note: 按源站描述补全题名
 note: 一张约 1910 至 1920 年间拍摄的纪实照片：后院的儿童，藏于昆士兰州立图书馆约翰·奥克斯利图书馆，编号 StateLibQld 1 188723，来源为维基共享资源，公有领域。源站著录记载：两名儿童与一名婴儿车里的婴儿在自家后院玩耍，玩具是一列玩具火车，身后站着一匹马。这类家庭照片属于二十世纪初家庭记录摄影的常见题材：后院、玩具、宠物与婴儿车构成了一幅家庭生活的日常图景。与商业摄影不同，这类照片多为非正式拍摄，画面自然、没有布置，记录的是一家人的周末午后。昆士兰州立图书馆的这批照片属于地方家庭收藏数字化的部分，多为银盐印相。看这张照片先找玩具火车与人物的位置关系，再看背景中的马与后院围栏——那是家庭影像的自然状态，也是那个年代郊区日常生活的温柔记录。
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《StateLibQld 1 188723 Children playing in their backyard, 1910-1920》，作者或署名为State Library
-  of Queensland，年代著录为1910。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photograph of children in a backyard, circa 1910-1920, held in the John Oxley Library, State
-  Library of Queensland, accession number StateLibQld 1 188723, from Wikimedia Commons, in the public domain. The source station
-  records record: Two children and a baby in a stroller were playing in their backyard. The toy was a toy train and a horse
-  stood behind them. This type of family photo is a common subject of family documentary photography in the early 20th century:
-  backyards, toys, pets and strollers form an everyday picture of family life. Different from commercial photography, th'
-why_here_zh: 《StateLibQld 1 188723 Children playing in their bac》（State Library of Queensland，1910）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: StateLibQld 1 188723 Children playing in their backyard, 1910-1920 (State Library of Queensland, 1910) adds a
-  纪实照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: StateLibQld 1 188723 Children playing in their backyard, 1910-1920（State Library of Queensland，1910）是一件跨地域纪实照片作品，题材为面孔。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: StateLibQld 1 188723 Children playing in their backyard, 1910-1920 (State Library of Queensland, 1910) is
+  a documentary photograph work from a transregional context on the faces theme, set with the human world works of the sequence.
+  Begin with the overall layout, then move to local detail and surface.
+why_here_zh: 给跨地域序列添上StateLibQld 1 188723 Children playing in their backyard, 1910-1920（State Library of Queensland，1910），理由与纪实照片和面孔有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: 'Adding StateLibQld 1 188723 Children playing in their backyard, 1910-1920 (State Library of Queensland, 1910)
+  to the transregional sequence has to do with documentary photograph and faces: it gives this thread one more comparable
+  work and gives transregional comparison a foothold.'
 story_routes:
 - workshop-workshop-collector
 technique_tags:
@@ -106,14 +104,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1910, for comparison with related works across periods.
+purpose_en: StateLibQld 1 188723 Children playing in their backyard, 1910-1920 (State Library of Queensland, 1910) is added
+  to the transregional sequence for its documentary photograph treatment of the faces theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1910，便于与同地区及跨时段条目对照阅读。
+purpose_zh: StateLibQld 1 188723 Children playing in their backyard, 1910-1920（State Library of Queensland，1910）收入跨地域序列，让纪实照片在这一段年代里有了可比对的一件。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![StateLibQld 1 188723 Children playing in their backyard, 1910-1920](https://photo20c.chenhua.net/photos/1910s/auto-6904bca8-ea083c66.jpg)

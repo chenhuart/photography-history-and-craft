@@ -83,17 +83,13 @@ note: '一帧 2014 年的影像：哈勃空间望远镜以宽视野相机 3 号�
   看这帧影像先找柱顶的「丝状物」：那些细丝是被恒星风吹散的气体——创生与毁灭，在同一张照片里。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《Pillars of creation 2014 HST WFC3-UVIS》，作者或署名为NASA，年代著录为2014。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An image from 2014: The Hubble Space Telescope revisited the "Pillars of Creation" with the Wide Field Camera
-  3 Ultraviolet-Visible Channel (WFC3-UVIS). The source station record stated that compared with the original shooting in
-  1995, the visible light image this time was sharper and the field of view was wider. It was synthesized from multiple frame
-  exposures. The column is about 5 light-years high, and the dark finger-like structures are intercolumn airflow. The record
-  is signed NASA, ESA With the Hubble Heritage Team (STScI/AURA), public domain.
-
-  The "Pillars of Creation" in 1995 is one of'
-why_here_zh: 《Pillars of creation 2014 HST WFC3-UVIS》（NASA，2014）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Pillars of creation 2014 HST WFC3-UVIS (NASA, 2014) adds a 航天影像 sample to the 太空 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: 太空的街巷题材作品Pillars of creation 2014 HST WFC3-UVIS（NASA，2014）以航天影像完成。读这张图时不妨留意主体的安排、背景的衬托，以及航天影像特有的质感与痕迹。
+description_en: NASA's Pillars of creation 2014 HST WFC3-UVIS (2014) renders the streets theme in spaceflight image, within
+  the human world line of space. Note how the view is framed, what is kept and what is left out, and the marks the material
+  leaves.
+why_here_zh: Pillars of creation 2014 HST WFC3-UVIS（NASA，2014）在太空序列中的位置由两点决定：航天影像的媒材身份，以及街巷题材上的可比性；与跨地区作品并置，可见摄影传统的流变。
+why_here_en: Pillars of creation 2014 HST WFC3-UVIS (NASA, 2014) is in the space sequence because it turns the streets theme
+  into a spaceflight image image; read with other entries, differences of period and medium come to the fore.
 story_routes:
 - pilgrimage-trade-court
 technique_tags:
@@ -115,14 +111,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 2014, for comparison with related works across periods.
+purpose_en: 'A spaceflight image entry for the space sequence: Pillars of creation 2014 HST WFC3-UVIS (NASA, 2014), set beside
+  works of the same region and period.'
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为2014，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进太空序列的航天影像：Pillars of creation 2014 HST WFC3-UVIS（NASA，2014），与同一脉络的其他条目互相参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Pillars of creation 2014 HST WFC3-UVIS](https://photo21c.chenhua.net/photos/2010s/auto-e51085cd-e41ddb45.jpg)

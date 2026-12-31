@@ -82,17 +82,13 @@ note: '一张 1969 年的航天影像：阿波罗 11 号登月舱「鹰」旁，
   看这张照片先找登月舱与人的比例：舱腿的高度、宇航员的位置——第一次登月的现场，就站在这张舱腿旁边——舱外服的白色与月壤的灰，是登月影像的标准色。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《Aldrin Apollo 11 original》，作者或署名为Neil Armstrong，年代著录为1969。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A space image from 1969: Next to the Apollo 11 lunar module "Eagle", astronaut Buzz Aldrin stood on the moon
-  - near the legs of the lunar module, the lunar soil was gray and white. Record signed Neil Armstrong: The mission commander
-  took this photo with a 70mm lunar surface camera, showing Aldrin, the lunar module co-pilot. Image is in the public domain
-  via Wikimedia Commons.
-
-  On July 20, 1969, Armstrong and Aldrin landed at Tranquility Base in the Eagle. Armstrong first set foot on the lunar surface,
-  and then Aldrin descended. The two spent about two and a half hours on the lunar surface, coll'
-why_here_zh: 《Aldrin Apollo 11 original》（Neil Armstrong，1969）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Aldrin Apollo 11 original (Neil Armstrong, 1969) adds a 航天影像 sample to the 太空 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: Neil Armstrong的Aldrin Apollo 11 original（1969）以航天影像呈现远方题材，属于太空的天地一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: Aldrin Apollo 11 original (Neil Armstrong, 1969) comes from space and is made in spaceflight image. It belongs
+  to the distance theme under the cosmos; read with other entries for differences in composition, light and material.
+why_here_zh: Aldrin Apollo 11 original（Neil Armstrong，1969）被收进太空序列，看重的是它的航天影像质地与远方题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: In the space sequence, Aldrin Apollo 11 original (Neil Armstrong, 1969) serves as an example of spaceflight image
+  and distance imagery; set against works from the same region and elsewhere, it shows how photography conventions carried
+  on and changed over time.
 story_routes:
 - war-disaster-witness
 technique_tags:
@@ -114,14 +110,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1969, for comparison with related works across periods.
+purpose_en: Adds Neil Armstrong's Aldrin Apollo 11 original (1969) to the space sequence as a further spaceflight image sample
+  to read alongside related works.
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1969，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 太空序列又多了一件航天影像：Aldrin Apollo 11 original（Neil Armstrong，1969），可与远方题材的其他作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Aldrin Apollo 11 original](https://photo20c.chenhua.net/photos/1960s/auto-6fb5ef3d-7ea66a1e.jpg)

@@ -83,17 +83,13 @@ note: '一张约 1900 年的纪实照片：马达加斯加东海岸的 tanala �
   看这张照片先看服饰与姿态的细节，再想「类型」这个词的份量——照片记录的是人，分类是时代给他们的标签。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于撒哈拉以南非洲图像序列的纪实照片文献《Madagascar-Types de femmes tanala》，作者或署名为Paul Couadou，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photograph circa 1900: Types de femmes tanala on the east coast of Madagascar, by Paul Couadou
-  (1863–1929), from a private collection, image is in the public domain via Wikimedia Commons. The French description of the
-  source site indicates that the shooting location was the east coast of Madagascar (Côté Est), and the theme was "tanala
-  female type".
-
-  The tanala are a group of residents in the central and eastern regions of Madagascar. This photo belongs to the "types de
-  gens" that were popular in the European colonial context at the turn of the century: using clothing, postures an'
-why_here_zh: 《Madagascar-Types de femmes tanala》（Paul Couadou，1900）为撒哈拉以南非洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Madagascar-Types de femmes tanala (Paul Couadou, 1900) adds a 纪实照片 sample to the 撒哈拉以南非洲 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Madagascar-Types de femmes tanala（Paul Couadou，1900）——撒哈拉以南非洲的纪实照片，面孔题材，列在人间主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: Madagascar-Types de femmes tanala (Paul Couadou, 1900) comes from sub-Saharan Africa and is made in documentary
+  photograph. It belongs to the faces theme under the human world; read with other entries for differences in composition,
+  light and material.
+why_here_zh: 把Madagascar-Types de femmes tanala（Paul Couadou，1900）放进撒哈拉以南非洲序列，既补纪实照片样本，也给面孔题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: 'Madagascar-Types de femmes tanala (Paul Couadou, 1900) joins the sub-Saharan Africa sequence because it pairs
+  documentary photograph with the faces theme: it can be read against entries from other periods and other regions alike.'
 story_routes:
 - war-disaster-witness
 technique_tags:
@@ -115,14 +111,17 @@ related:
 - curated-ssa-1846-augustus-washington-john-brown-g-954014
 - curated-ssa-1846-john-brown-by-augustus-washingto-63a088
 - curated-ssa-1846-john-brown-by-augustus-washingto-9a3e14
-purpose_en: Adds a 纪实照片 sample to the 撒哈拉以南非洲 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Adds Madagascar-Types de femmes tanala (Paul Couadou, 1900) to the sub-Saharan Africa sequence as a documentary
+  photograph sample for comparison across periods.
 collection_tier: core
-purpose_zh: 为撒哈拉以南非洲图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Madagascar-Types de femmes tanala（Paul Couadou，1900）补入撒哈拉以南非洲序列，用来观察纪实照片在同一地区不同年代的变化。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Madagascar-Types de femmes tanala](https://photo20c.chenhua.net/photos/1900s/auto-8d0a9bc0-1fa86b02.jpg)

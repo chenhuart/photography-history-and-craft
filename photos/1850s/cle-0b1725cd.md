@@ -74,18 +74,14 @@ note: '一张 1851 年的照片，源站题名「Portico of the Château d’Ane
   看这张照片先看门廊的柱式与雕饰：一件被移动过的建筑遗物，照片让它在新位置继续被观看——Marville 的工作正是给巴黎的「拆与建」留下底稿；门廊换了地方，照片让它以影像的形式留在原地。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Portico of the Château d'Anet, now at the École des Beaux-Arts, Paris》，作者或署名为Charles
-  Marville，年代著录为1851。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1851 photograph, originally titled “Portico of the Château d’Anet, now at the Ecole des Beaux-Arts, Paris”
-  – has now been moved to the portico of the Anet house at the Ecole des Beaux-Arts. Recorded signed as Charles Marville (French,
-  1813–1879), now in the collection of the Cleveland Museum of Art (no. 1989.393), open to CC0.
-
-  The Chateau de Anne was built in the 16th century for Diane Puget, a favorite of Henry II. Its portico was dismantled and
-  rebuilt in the 19th century, and it ended up in the collection of the Ecole des Beaux-Arts (School of Fine Arts) in Paris.
-  Marville was a Paris ci'
-why_here_zh: 《Portico of the Château d'Anet, now at the École de》（Charles Marville，1851）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Portico of the Château d'Anet, now at the École des Beaux-Arts, Paris (Charles Marville, 1851) adds a 纪实照片 sample
-  to the 欧洲 sequence for comparison across periods, media and visual conventions.
+description_zh: Portico of the Château d'Anet, now at the École des Beaux-Arts, Paris（Charles Marville，1851）以纪实照片完成，属于欧洲的街巷题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: Portico of the Château d'Anet, now at the École des Beaux-Arts, Paris (Charles Marville, 1851) — documentary
+  photograph from Europe, streets theme, listed under the human world. Composition, light and material can all serve as entry
+  points for comparison with other works in the sequence.
+why_here_zh: Portico of the Château d'Anet, now at the École des Beaux-Arts, Paris（Charles Marville，1851）在欧洲序列中的位置由两点决定：纪实照片的媒材身份，以及街巷题材上的可比性；与跨地区作品并置，可见摄影传统的流变。
+why_here_en: Portico of the Château d'Anet, now at the École des Beaux-Arts, Paris (Charles Marville, 1851) is in the Europe
+  sequence because it turns the streets theme into a documentary photograph image; read with other entries, differences of
+  period and medium come to the fore.
 story_routes:
 - death-afterlife-dream
 technique_tags:
@@ -107,14 +103,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1851, for comparison with related works across periods.
+purpose_en: Within the Europe sequence, Portico of the Château d'Anet, now at the École des Beaux-Arts, Paris (Charles Marville,
+  1851) provides a documentary photograph point of comparison on the streets theme.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1851，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Portico of the Château d'Anet, now at the École des Beaux-Arts, Paris（Charles Marville，1851）放进欧洲摄影的街巷线索，与同序列的纪实照片作品互相参看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Portico of the Château d'Anet, now at the École des Beaux-Arts, Paris](https://photo19c.chenhua.net/photos/1850s/cle-0b1725cd-a87c7444.jpg)

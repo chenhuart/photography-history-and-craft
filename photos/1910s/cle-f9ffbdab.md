@@ -74,17 +74,14 @@ note: '一张约 1917 年的肖像照片：女作家 Honoré Willsie Morrow。�
   来源为克利夫兰艺术博物馆开放数据，CC0 1.0。看这张照片先注意柔焦的用光与背景处理：Käsebier 的肖像是用摄影机画的——边缘的柔和与光影的层次，把她与硬调纪实摄影区分开来；注意人物姿态与视线的方向，那是肖像的心理刻画所在。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Portrait of Honoré Willsie Morrow》，作者或署名为Gertrude Käsebier，年代著录为c. 1917。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A portrait of author Honoré Willsie Morrow, circa 1917. The record is signed by Gertrude Käsebier (1852–1934,
-  a representative figure in American pictorial photography and a core member of the Photographic Secession). It is collected
-  by the Cleveland Museum of Art (No. 2022.115) and is open under CC0; the source website description does not provide a description
-  of the picture, so it is expanded here based on the title and craft category.
-
-  Käsebier was a core member of the American Photo-Secession, known for her soft-focus portraits. Most of her clients were
-  writers, actors and intellectuals. S'
-why_here_zh: 《Portrait of Honoré Willsie Morrow》（Gertrude Käsebier，c. 1917）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Portrait of Honoré Willsie Morrow (Gertrude Käsebier, c. 1917) adds a 纪实照片 sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Portrait of Honoré Willsie Morrow（Gertrude Käsebier，c. 1917）为跨地域的纪实照片作品，题材属面孔，与同序列的人间主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: Portrait of Honoré Willsie Morrow (Gertrude Käsebier, c. 1917) is a documentary photograph work from a transregional
+  context on the faces theme, set with the human world works of the sequence. Begin with the overall layout, then move to
+  local detail and surface.
+why_here_zh: 在跨地域的面孔题材条目之间，Portrait of Honoré Willsie Morrow（Gertrude Käsebier，c. 1917）以纪实照片的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: The transregional sequence keeps Portrait of Honoré Willsie Morrow (Gertrude Käsebier, c. 1917) for its documentary
+  photograph handling of the faces theme; set beside neighbouring periods in the same sequence, both change and continuity
+  come into view.
 story_routes:
 - body-fashion-gaze
 technique_tags:
@@ -106,14 +103,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated c. 1917, for comparison with related works across periods.
+purpose_en: Adds Gertrude Käsebier's Portrait of Honoré Willsie Morrow (c. 1917) to the transregional sequence as a further
+  documentary photograph sample to read alongside related works.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为c. 1917，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Gertrude Käsebier的Portrait of Honoré Willsie Morrow（c. 1917）为跨地域序列补上一件纪实照片，可与同代及后世的同类作品对看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Portrait of Honoré Willsie Morrow](https://photo20c.chenhua.net/photos/1910s/cle-f9ffbdab-eac4ff7a.jpg)

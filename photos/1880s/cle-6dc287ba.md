@@ -71,17 +71,14 @@ note: '一张 1887 年的纪实照片「Lord Dufferin and the Supreme Council of
   达夫林伯爵 1884 至 1888 年任印度副总督，这张合影记录的正是他任内与评议会成员的官方场合，与同年西姆拉随行影像构成同一政治脉络的档案。Deen Dayal 承接这类高层官方记录，说明其工作室已进入殖民权力的影像核心——能拍总督与评议会，本身就是一种资格认证。看这张照片先找位次：合影里的座位与站序是殖民地权力结构的直译——谁挨着副总督，谁就靠近决策中心；位次表比任何公文都更直观。位次表比任何公文都更直观——权力结构在合影里一目了然。能拍总督与评议会，本身就是摄影师工作室的资格认证。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Lord Dufferin and the Supreme Council of Government of India》，作者或署名为Raja Deen Dayal，年代著录为1887。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1887 documentary photo "Lord Dufferin and the Supreme Council of Government of India": Lord Dufferin with
-  the Supreme Council of Government of India. Recorded as Raja Deen Dayal (1844–1905), now in the collection of the Cleveland
-  Museum of Art (no. 2016.266.3), open to CC0.
-
-  Lord Davlin served as the Lieutenant Governor of India from 1884 to 1888. This group photo records the official occasions
-  between him and the members of the Panchayat during his tenure. It forms an archive of the same political context as the
-  accompanying images from Simla in the same year. Deen Dayal''s undertaking of su'
-why_here_zh: 《Lord Dufferin and the Supreme Council of Governmen》（Raja Deen Dayal，1887）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Lord Dufferin and the Supreme Council of Government of India (Raja Deen Dayal, 1887) adds a 纪实照片 sample to the
-  南亚 sequence for comparison across periods, media and visual conventions.
+description_zh: Lord Dufferin and the Supreme Council of Government of India（Raja Deen Dayal，1887）出自Raja Deen Dayal之手，南亚，纪实照片。它属于街巷题材，归在人间主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: Lord Dufferin and the Supreme Council of Government of India (Raja Deen Dayal, 1887) — documentary photograph
+  from South Asia, streets theme, listed under the human world. Composition, light and material can all serve as entry points
+  for comparison with other works in the sequence.
+why_here_zh: 给南亚序列添上Lord Dufferin and the Supreme Council of Government of India（Raja Deen Dayal，1887），理由与纪实照片和街巷有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: In the South Asia sequence, Lord Dufferin and the Supreme Council of Government of India (Raja Deen Dayal, 1887)
+  serves as an example of documentary photograph and streets imagery; set against works from the same region and elsewhere,
+  it shows how photography conventions carried on and changed over time.
 story_routes:
 - myth-epic-fable
 technique_tags:
@@ -103,14 +100,17 @@ related:
 - aic-darjeeling-india-1860
 - cma-bullock-cart-delhi-1863
 - cma-shimla-and-the-taj-mahal-1860
-purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated 1887, for comparison with related works across periods.
+purpose_en: In the South Asia sequence, Lord Dufferin and the Supreme Council of Government of India (Raja Deen Dayal, 1887)
+  serves as a documentary photograph example of streets imagery.
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为1887，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 南亚序列的纪实照片一栏里添上Lord Dufferin and the Supreme Council of Government of India（Raja Deen Dayal，1887），供同题材作品交错参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Lord Dufferin and the Supreme Council of Government of India](https://photo19c.chenhua.net/photos/1880s/cle-6dc287ba-d182afae.jpg)

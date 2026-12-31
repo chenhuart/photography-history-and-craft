@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:1900_Olympic_Ballooning_-_Pelouse_p_252_of_Report_on_Exposition_Universelle.png
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Balloonreflection.jpg
 chapters:
 - title: 缘起
   text: 1783年，法国造纸商孟格菲兄弟在欧洲运用相同原理而发明了热气球。他们受碎纸屑在火炉中不断升起的启发，用纸袋把热气聚集起来做实验，使纸袋能够随着气流不断上升。1783年6月4日，孟格菲兄弟在里昂安诺内广场做公开表演，一个圆周为110英尺的模拟气球升起，飘然飞行了1.5英里。同年9月19日，在凡尔赛宫前，孟格菲兄弟为国王、王后、宫庭大臣及13万巴黎市民进行了热气球的升空表演，并首次将生物放到热气球上，首批热气球的乘客是一只公鸡、一只鸭和一头绵羊，之所以选择这三种动物，是因为绵羊的生理状态与人类近似，鸭子能够飞行，而非高海拔生物的公鸡则做为对照组。同年11月21日下午，让-弗朗索瓦·皮拉特尔·德·罗齐耶使用孟格菲兄弟的气球在犬舍城堡进行了史上第一次载人空中航行，热气球飞行了25分钟，在飞越半个巴黎之后降落在意大利广场附近。这次飞行比莱特兄弟的飞机飞行早了整整120年。在充气气球方面，法国的罗伯特兄弟是最先乘充满氢气的气球飞上天空的。
@@ -40,9 +42,10 @@ chapters:
     caption: 热气球 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 83
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 热气球（英语：hot air balloon）是娱乐性航空器的一种，它配备有用来填充气体的袋状物，当充入气体的密度小于其周围的环境的气体密度，且由此压力差产生的静浮力大于气球本身与其搭载物的重量时热气球就可浮升。热气球作为一种娱乐性交通工具可用来运载观测仪器和游客，只装载设备的无载人气球经常用于对高空大气环境的科学研究，有时也用于测定射线。另外，用作娱乐性热气球的例子有海洋公园。 无法载人的热气球最早出现在中国三国时期，由诸葛亮发明，称为天灯或孔明灯，被用来传达军事信号。学者李约瑟指出，1241年蒙古人在李格尼兹战役中也使用过龙形天灯传递信号。

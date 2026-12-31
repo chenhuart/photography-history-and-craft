@@ -84,17 +84,14 @@ note: '一张 1893 年的照片：芝加哥世博会的海地馆（The Haytian B
   看这张照片先找建筑的形制与位置：它离白城主轴多远，就是离「文明叙事」多远；再看门前的参观者——他们的好奇与距离 是世博会观看政治的一部分；最后找招牌与旗帜，那是展馆身份的标识。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《The Haytian Building - Chicago World's》，作者或署名为Aussie~mobs，年代著录为1893。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1893 photo of The Haytian Building at the Chicago World''s Fair. The author of the record is unknown (the
-  source site is not recorded), it is open to the public domain through Wikimedia Commons; it is from a book published by
-  the Historical Publishing Company in January 1894 and written by J. W. Buel - a book containing 300 photos of the World''s
-  Fair; this picture was borrowed by a friend and then uploaded and shared on Flickr, now signed Aussie~mobs.
-
-  At the 1893 Columbian Exposition, the Haiti Pavilion was one of the national display buildings next to the "Midway Plaisance"
-  - Haiti, as the'
-why_here_zh: 《The Haytian Building - Chicago World's》（Aussie~mobs，1893）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The Haytian Building - Chicago World's (Aussie~mobs, 1893) adds a 纪实照片 sample to the 北美 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: The Haytian Building - Chicago World's（Aussie~mobs，1893）是北美的一件纪实照片作品，题材属街巷，归在人间主题之下。看的时候可留意它怎样安排画面主体、如何处理纪实照片的表面与层次；题名、作者与年代均依来源页著录。
+description_en: The Haytian Building - Chicago World's, made by Aussie~mobs in 1893, is from North America, in documentary
+  photograph, on the streets theme. It sits within the human world and the North America sequence, to be read beside works
+  of the same region and of other periods; details follow the source page.
+why_here_zh: 给北美序列添上The Haytian Building - Chicago World's（Aussie~mobs，1893），理由与纪实照片和街巷有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: The Haytian Building - Chicago World's (Aussie~mobs, 1893) is in the North America sequence because it turns
+  the streets theme into a documentary photograph image; read with other entries, differences of period and medium come to
+  the fore.
 story_routes:
 - fresco-mosaic-manuscript
 technique_tags:
@@ -116,14 +113,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1893, for comparison with related works across periods.
+purpose_en: 'A documentary photograph entry for the North America sequence: The Haytian Building - Chicago World''s (Aussie~mobs,
+  1893), set beside works of the same region and period.'
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1893，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为北美序列添一件纪实照片：The Haytian Building - Chicago World's，Aussie~mobs，1893——可与跨年代条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![The Haytian Building - Chicago World's](https://photo19c.chenhua.net/photos/1890s/auto-56cfd95b-d6e8acd0.jpg)

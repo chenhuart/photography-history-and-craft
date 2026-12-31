@@ -72,17 +72,16 @@ note: '一张 2015 年 8 月 13 日傍晚拍摄于挪威卑尔根的黑白街头
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 96075a4638e222b45b33e6a9176488aaa35149b9418f37270511fc2c3b5ce0dc
-description_zh: 本页是一件收录于欧洲图像序列的摄影文献《卑尔根的朋友》，作者或署名为Giuseppe Milo from Lisbon, Portugal，年代著录为2015-08-13 19:35。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A black-and-white street photo taken in Bergen, Norway, on the evening of August 13, 2015: Friends on the
-  Street, photographed by Giuseppe Milo from Lisbon, licensed under CC BY 2.0; the source site is titled "Black-and-white
-  Street Photography."
-
-  The original note points out the technique of this photo: after taking away the color, light and shade invite the friend
-  out of the background. Fog is a natural soft cover, and black and white give way to tones - Bergen''s friends are left with
-  only shapes and light in black and white. Black and white is not about removing colors, but about redistribut'
-why_here_zh: 《卑尔根的朋友》（Giuseppe Milo from Lisbon, P，2015-08-13 19:35）为欧洲序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Friends - Bergen, Norway - Black and white street photography (2127848 (Giuseppe Milo from Lisbon, Portugal,
-  2015-08-13 19:35) adds a 摄影 sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+description_zh: Friends - Bergen, Norway - Black and white street photography (21278482230).jpg由Giuseppe Milo from Lisbon,
+  Portugal作于2015-08-13 19:35，欧洲，摄影，街巷题材。它被放进技艺主题与欧洲序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: Friends - Bergen, Norway - Black and white street photography (21278482230).jpg (Giuseppe Milo from Lisbon,
+  Portugal, 2015-08-13 19:35) is a work from Europe in photography on the streets theme. Composition, light and the handling
+  of the material all reward a close look; catalogue details follow the source page.
+why_here_zh: 选入Friends - Bergen, Norway - Black and white street photography (21278482230).jpg，是为了给欧洲序列的街巷题材补一件摄影（Giuseppe
+  Milo from Lisbon, Portugal，2015-08-13 19:35）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: The Europe sequence keeps Friends - Bergen, Norway - Black and white street photography (21278482230).jpg (Giuseppe
+  Milo from Lisbon, Portugal, 2015-08-13 19:35) for its photography handling of the streets theme; set beside neighbouring
+  periods in the same sequence, both change and continuity come into view.
 story_routes:
 - cave-tomb-temple
 technique_tags:
@@ -104,7 +103,8 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 摄影 sample to the 欧洲 sequence, dated 2015-08-13 19:35, for comparison with related works across periods.
+purpose_en: Adds Giuseppe Milo from Lisbon, Portugal's Friends - Bergen, Norway - Black and white street photography (21278482230).jpg
+  (2015-08-13 19:35) to the Europe sequence as a further photography sample to read alongside related works.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -115,10 +115,12 @@ image_bytes: 449922
 image_original_sha256: 6cb37549fc7a5b665652a56b8531adf3ef2d835bde1e0b090e5911798cd1eb46
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件摄影样本，年代著录为2015-08-13 19:35，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 2015-08-13 19:35的欧洲摄影参照：Friends - Bergen, Norway - Black and white street photography (21278482230).jpg，可与相邻时段的作品并置阅读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

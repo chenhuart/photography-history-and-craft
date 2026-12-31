@@ -82,18 +82,13 @@ note: '一张 1930 年的美国纪实照片：大急流城机场（Grand Rapids 
   1930 年美国地方机场多由私人或市政运营，大急流城机场是密歇根西部的航空节点；机库外两辆汽车的细节提供了地面交通的语境，公共图书馆收藏使其成为地方档案。看这张照片先找机库与汽车的尺度关系——早期机场的日常；一张照片里的机库，是地方航空史的起点，汽车是它的地面伙伴。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Grand Rapids Airport hangar, 1930》，作者或署名为Murch S. Morris，年代著录为1930。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1930 U.S. documentary photo of a Grand Rapids Airport hangar showing two cars parked outside. Photography
-  by Murch S. Morris; image by Grand Rapids Public Library. Open domain via Wikimedia Commons.
-
-  The main body of the picture is a hangar: the hangar building, two cars and the airport environment constitute the scene;
-  the collection of the public library illustrates the local archival nature of this photo - local institutions systematically
-  record local facilities, and hangar photos are conventional records of airport history.
-
-  In 1930, most local airports in the United States were privately'
-why_here_zh: 《Grand Rapids Airport hangar, 1930》（Murch S. Morris，1930）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Grand Rapids Airport hangar, 1930 (Murch S. Morris, 1930) adds a 纪实照片 sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Grand Rapids Airport hangar, 1930（Murch S. Morris，1930）以纪实照片完成，属于跨地域的街巷题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: Grand Rapids Airport hangar, 1930 (Murch S. Morris, 1930) is a work from a transregional context in documentary
+  photograph on the streets theme. Composition, light and the handling of the material all reward a close look; catalogue
+  details follow the source page.
+why_here_zh: 在跨地域序列里，Grand Rapids Airport hangar, 1930（Murch S. Morris，1930）是纪实照片与街巷题材的一件样本；与同地区及跨地域的作品对读，可看出跨地域摄影在年代与媒介上的延续。
+why_here_en: 'Adding Grand Rapids Airport hangar, 1930 (Murch S. Morris, 1930) to the transregional sequence has to do with
+  documentary photograph and streets: it gives this thread one more comparable work and gives transregional comparison a foothold.'
 story_routes:
 - continuous-narrative
 technique_tags:
@@ -115,14 +110,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1930, for comparison with related works across periods.
+purpose_en: Grand Rapids Airport hangar, 1930 (Murch S. Morris, 1930) fills a documentary photograph place in the transregional
+  sequence, allowing comparison of composition and materials.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1930，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进跨地域序列的纪实照片：Grand Rapids Airport hangar, 1930（Murch S. Morris，1930），与同一脉络的其他条目互相参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Grand Rapids Airport hangar, 1930](https://photo20c.chenhua.net/photos/1930s/auto-ded32eeb-e79fa37c.jpg)

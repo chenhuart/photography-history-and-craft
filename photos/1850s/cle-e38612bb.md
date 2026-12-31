@@ -75,17 +75,13 @@ note: '一张 1857 年的照片：题名「北威尔士卢格维河上的矿工�
   看这张照片先找桥的跨度与水面的关系：芬顿的镜头把「工程」拍进「自然」——桥是人的尺度，峡谷是时间的尺度，一帧里两个尺度对话。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《The Miners' Bridge, on the Llugwy, North Wales》，作者或署名为Roger Fenton，年代著录为1857。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1857 photo: titled “The Miners’ Bridge, on the Llugwy, North Wales”, the subject of the picture is a bridge
-  on the Llugwy River in northern Wales. Attributed to Roger Fenton (1819–1869), British photographer, now in the collection
-  of the Cleveland Museum of Art, no. 1990.33, open to CC0.
-
-  Fenton''s name is best known for his images of the Crimean War (1855, recognized as the earliest war photography project),
-  but his subject matter before and after the war was extremely wide: landscapes, monuments and industrial sites in Wales,
-  Scotland and northern England were all captured in his lenses. Th'
-why_here_zh: 《The Miners' Bridge, on the Llugwy, North Wales》（Roger Fenton，1857）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The Miners' Bridge, on the Llugwy, North Wales (Roger Fenton, 1857) adds a 纪实照片 sample to the 欧洲 sequence for
-  comparison across periods, media and visual conventions.
+description_zh: 作为欧洲的一件纪实照片，The Miners' Bridge, on the Llugwy, North Wales（Roger Fenton，1857）把劳作题材放在人间主题里呈现。看画面时可先找到视线落点，再看纪实照片的材质怎样改变观看的节奏。
+description_en: Under the human world comes the documentary photograph work The Miners' Bridge, on the Llugwy, North Wales
+  (Roger Fenton, 1857) from Europe, on the labour theme. Watch how the eye is led, how light and dark are spread, and how
+  the surface of the material reads.
+why_here_zh: 在欧洲序列中，The Miners' Bridge, on the Llugwy, North Wales（Roger Fenton，1857）被当作纪实照片与劳作题材的样本使用；同地区与跨地域条目都可与它对照，摄影传统在不同年代的变化由此显形。
+why_here_en: The Miners' Bridge, on the Llugwy, North Wales was chosen to give the Europe sequence a documentary photograph
+  work on the labour theme (Roger Fenton, 1857); it reads well against entries from the same region and from other periods.
 story_routes:
 - sky-sea-mountain-sublime
 technique_tags:
@@ -107,14 +103,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1857, for comparison with related works across periods.
+purpose_en: The Miners' Bridge, on the Llugwy, North Wales (Roger Fenton, 1857) fills a documentary photograph place in the
+  Europe sequence, allowing comparison of composition and materials.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1857，便于与同地区及跨时段条目对照阅读。
+purpose_zh: The Miners' Bridge, on the Llugwy, North Wales（Roger Fenton，1857）在欧洲序列中占一个纪实照片的位置，便于比较同题材作品的构图与材料。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![The Miners' Bridge, on the Llugwy, North Wales](https://photo19c.chenhua.net/photos/1850s/cle-e38612bb-061af3bd.jpg)

@@ -76,18 +76,16 @@ note: '一张约 1910 年代的照片：一组儿童围成半圆，中央女孩�
   来源为克利夫兰艺术博物馆开放数据，CC0 1.0。看这张照片先注意天使装扮与圣婴道具：布翼、头冠与怀抱的娃娃，构成一套仪式性的图像语言——照片记录的不是一次游戏，而是一场被镜头保存的社区信仰实践。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Untitled (Semi-Circle of Children, Central Girl Dressed as an Angel Holding the 》，作者或署名为Andrés
-  and Francisco Hernández，年代著录为c. 1910s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo from about the 1910s of a group of children in a semicircle, with a girl in the center dressed as
-  an angel holding the Infant Jesus. Record signed by Andrés and Francisco Hernández (Costa Rican photography workshop, active
-  from about 1910 to 1930s), collected by the Cleveland Museum of Art (No. 2022.342), open under CC0; the source website description
-  does not provide a description of the scene, and it is expanded here based on the title and craft category.
-
-  Photography workshops in Latin America at the beginning of the 20th century often undertook ceremonial photography for churches
-  an'
-why_here_zh: 《Untitled (Semi-Circle of Children, Central Girl Dr》（Andrés and Francisco Hernánd，c. 1910s）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Untitled (Semi-Circle of Children, Central Girl Dressed as an Angel Ho (Andrés and Francisco Hernández, c. 1910s)
-  adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: Untitled (Semi-Circle of Children, Central Girl Dressed as an Angel Holding the Baby Jesus)（Andrés and Francisco
+  Hernández，c. 1910s）为跨地域的纪实照片作品，题材属面孔，与同序列的人间主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: Untitled (Semi-Circle of Children, Central Girl Dressed as an Angel Holding the Baby Jesus) (Andrés and Francisco
+  Hernández, c. 1910s) is a documentary photograph work from a transregional context on the faces theme, set with the human
+  world works of the sequence. Begin with the overall layout, then move to local detail and surface.
+why_here_zh: 在跨地域序列里，Untitled (Semi-Circle of Children, Central Girl Dressed as an Angel Holding the Baby Jesus)（Andrés and
+  Francisco Hernández，c. 1910s）是纪实照片与面孔题材的一件样本；与同地区及跨地域的作品对读，可看出跨地域摄影在年代与媒介上的延续。
+why_here_en: Placed in the transregional sequence, Untitled (Semi-Circle of Children, Central Girl Dressed as an Angel Holding
+  the Baby Jesus) (Andrés and Francisco Hernández, c. 1910s) adds a documentary photograph sample and a reference point for
+  the faces theme; read with works from the same region and beyond, the thread becomes fuller.
 story_routes:
 - africa-latinamerica-oceania
 technique_tags:
@@ -109,14 +107,18 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated c. 1910s, for comparison with related works across periods.
+purpose_en: In the transregional sequence, Untitled (Semi-Circle of Children, Central Girl Dressed as an Angel Holding the
+  Baby Jesus) (Andrés and Francisco Hernández, c. 1910s) serves as a documentary photograph example of faces imagery.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为c. 1910s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Untitled (Semi-Circle of Children, Central Girl Dressed as an Angel Holding the Baby Jesus)——跨地域序列中的纪实照片条目（c.
+  1910s），供与同地区及跨区域的面孔题材作品对读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Untitled (Semi-Circle of Children, Central Girl Dressed as an Angel Holding the Baby Jesus)](https://photo20c.chenhua.net/photos/1910s/cle-4bf60bb5-688b8756.jpg)

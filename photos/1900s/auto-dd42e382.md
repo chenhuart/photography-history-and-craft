@@ -88,17 +88,14 @@ note: '一张约 1900 年的纪实照片：华盛顿州盖恩斯堡（Gettysburg
   看这张照片先量原木与人的比例——树的尺度就是这场开发运动的尺度；再找铁路与蒸汽机车：伐木营地的血液是轨道。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Loading logs at Hall and Bishop Logging Co camp, Gettysburg, Washington, ca 1900》，作者或署名为Axtell，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo, circa 1900, of a log-loading scene at the Hall and Bishop Logging Company''s camp in
-  Gettysburg, Clallam County, Washington. Record signed Axtell, source Wikimedia Commons, public domain; the source site description
-  indicates the caption on the photo: "Loading logs, Hall and Bishop camp, Gettysburg, Clallam Co., Wn. No. 106 Axtell Photo",
-  and indicates the subject headings: logging, lumber industry, railroad, steam locomotive.
-
-  The temperate rainforests of northwestern Washington were being exploited on a large scale by the logging industry at the
-  turn of the century: loggin'
-why_here_zh: 《Loading logs at Hall and Bishop Logging Co camp, G》（Axtell，1900）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Loading logs at Hall and Bishop Logging Co camp, Gettysburg, Washingto (Axtell, 1900) adds a 纪实照片 sample to the
-  北美 sequence for comparison across periods, media and visual conventions.
+description_zh: Loading logs at Hall and Bishop Logging Co camp, Gettysburg, Washington, ca 1900 (INDOCC 249)（Axtell，1900）为北美的纪实照片作品，题材属劳作，与同序列的人间主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: 'Loading logs at Hall and Bishop Logging Co camp, Gettysburg, Washington, ca 1900 (INDOCC 249) (Axtell, 1900)
+  is executed in documentary photograph and belongs to the labour theme of North America. There is much to compare: the placing
+  of the subject, the handling of empty space and the texture of the material.'
+why_here_zh: 给北美序列添上Loading logs at Hall and Bishop Logging Co camp, Gettysburg, Washington, ca 1900 (INDOCC 249)（Axtell，1900），理由与纪实照片和劳作有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: Axtell's Loading logs at Hall and Bishop Logging Co camp, Gettysburg, Washington, ca 1900 (INDOCC 249) (1900)
+  appears in the North America sequence for the texture of its documentary photograph and its handling of the labour theme;
+  placed with works from other periods, lines of continuity and break become clearer.
 story_routes:
 - orientalism-countergaze
 technique_tags:
@@ -120,14 +117,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Loading logs at Hall and Bishop Logging Co camp, Gettysburg, Washington, ca 1900 (INDOCC 249) (Axtell, 1900) fills
+  a documentary photograph place in the North America sequence, allowing comparison of composition and materials.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Loading logs at Hall and Bishop Logging Co camp, Gettysburg, Washington, ca 1900 (INDOCC 249)（Axtell，1900）在北美序列中占一个纪实照片的位置，便于比较同题材作品的构图与材料。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Loading logs at Hall and Bishop Loggin](https://photo20c.chenhua.net/photos/1900s/auto-dd42e382-22d6aa9c.jpg)

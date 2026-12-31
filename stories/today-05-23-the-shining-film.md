@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:1920s_Dancers_Royal_Palace_Hotel_-_The_Shining.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:St_Mary_Lake.jpg
 chapters:
 - title: 缘起
   text: 《闪灵》最终于1980年5月23日在美国上映，1980年10月2日在英国上映，由华纳兄弟公司发行。本片上映时评价褒贬不一，原著作者斯蒂芬·金批评本片与小说不符，对此颇为不满。然而此片在随后的几十年间越来越受欢迎，成为了最伟大、最有影响力的恐怖电影之一。《闪灵》受到现在评论家的广泛赞扬，并成为了流行文化的主要产物。在2018年，本片因为“文化上、历史上或美学上具重要意义”被美国国会图书馆选为收录在美国国家影片登记表中。
@@ -43,9 +45,10 @@ chapters:
     caption: 闪灵 (电影) · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 83
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 《闪灵》（英语：The Shining，中国台湾地区译名《鬼店》）是一部发行于1980年的心理恐怖电影，由斯坦利·库布里克执导，他与黛安·约翰逊共同编剧。本片改编自斯蒂芬·金于1977年出版的同名小说，杰克·尼科尔森在片中饰演作家杰克·托伦斯，谢莉·杜瓦尔饰演妻子温蒂·托伦斯，丹尼·劳埃德饰演他们的儿子丹尼·托伦斯。本片有不少部分和原著不同，例如原著小说中闹鬼的房间房号为217，电影将其改成237号。 《闪灵》的制作几乎完全在埃尔斯特里影城进行，布景基于真实地点。库布里克经常和一个小团队工作，这让他可以对于电影进行多次拍摄，有时会令演员和工作人​​员筋疲力尽。新的斯坦尼康支架用于拍摄多个场景，为电影赋予了创新和令观众身临其境的观感。由于与原作的不一致、模棱两可、象征意义，人们对电影中的含义和行为进行了很多猜测。

@@ -79,17 +79,13 @@ note: '一帧约 1869 年的纪实影像：《第一条横贯大陆铁路》。�
   补充：画面为朱庇特号列车载要员前往金钉典礼；观看时先找列车的位置，再看山丘上的人群。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《First Transcontinental Rail》，作者或署名为作者不详（源站未著录），年代著录为1869。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary image circa 1869: "The First Transcontinental Railroad." Author unknown, released via Wikimedia
-  Commons, public domain. The source recording clearly states the content of the scene: The train in the picture is the Jupiter,
-  carrying Leland Stanford, one of the "Big Four" of the Central Pacific Railroad, and other railroad officials to the Golden
-  Spike Ceremony; there are Indians on the hill overlooking the train.
-
-  On May 10, 1869, the Union Pacific and Central Pacific companies met in Promontory, Utah, and the first transcontinental
-  railroad was completed - the "Jupiter" was the lo'
-why_here_zh: 《First Transcontinental Rail》（作者不详（源站未著录），1869）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: First Transcontinental Rail (作者不详（源站未著录）, 1869) adds a 纪实照片 sample to the 北美 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: 作为北美的一件纪实照片，First Transcontinental Rail（佚名，1869）把街巷题材放在人间主题里呈现。看画面时可先找到视线落点，再看纪实照片的材质怎样改变观看的节奏。
+description_en: First Transcontinental Rail, made by an unknown maker in 1869, is from North America, in documentary photograph,
+  on the streets theme. It sits within the human world and the North America sequence, to be read beside works of the same
+  region and of other periods; details follow the source page.
+why_here_zh: 给北美序列添上First Transcontinental Rail（佚名，1869），理由与纪实照片和街巷有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: First Transcontinental Rail (an unknown maker, 1869) is in the North America sequence because it turns the streets
+  theme into a documentary photograph image; read with other entries, differences of period and medium come to the fore.
 story_routes:
 - africa-latinamerica-oceania
 technique_tags:
@@ -111,14 +107,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1869, for comparison with related works across periods.
+purpose_en: First Transcontinental Rail (an unknown maker, 1869) is added to the North America sequence for its documentary
+  photograph treatment of the streets theme.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1869，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 北美序列又多了一件纪实照片：First Transcontinental Rail（佚名，1869），可与街巷题材的其他作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![First Transcontinental Rail](https://photo19c.chenhua.net/photos/1860s/auto-d1c6b22e-34e60b28.jpg)

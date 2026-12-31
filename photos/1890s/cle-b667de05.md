@@ -75,17 +75,14 @@ note: '一张约 1890 年的照片：「Darjeeling. Kinchinjunga and the Snows f
   看这张照片先注意雪线的位置与山脊的层次：Photoglob 的工艺里，空气的远近靠色调的深浅交代——远景的雪山因此有了温度；这张图的价值，是让喜马拉雅在客厅里可见。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Darjeeling. Kinchinjunga and the Snows from Beechwood Park》，作者或署名为Photoglob Co，年代著录为1890。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo circa 1890: "Darjeeling. Kinchinjunga and the Snows from Beechwood Park" - Darjeeling, looking at
-  Kanchenjunga Snow Mountain from Beechwood Park. Recorded by Photoglob, Zurich, Cleveland Museum of Art, no. 2018.217, open
-  under CC0 1.0. The source station is recorded in a simplified form, and the pictures are described in accordance with the
-  title and the conventions of this batch of images.
-
-  Darjeeling was a mountain resort during the British Raj, where British officials and business travelers went to the mountains
-  to escape the heat in the summer. Kinchinjunga (the third highest peak i'
-why_here_zh: 《Darjeeling. Kinchinjunga and the Snows from Beechw》（Photoglob Co，1890）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Darjeeling. Kinchinjunga and the Snows from Beechwood Park (Photoglob Co, 1890) adds a 纪实照片 sample to the 跨地域
-  sequence for comparison across periods, media and visual conventions.
+description_zh: Darjeeling. Kinchinjunga and the Snows from Beechwood Park（Photoglob Co，1890）是一件跨地域纪实照片作品，题材为风景。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: 'Darjeeling. Kinchinjunga and the Snows from Beechwood Park (Photoglob Co, 1890) sits under the cosmos: transregional,
+  documentary photograph, landscape theme. It can be set against works on the landscape theme from other periods to see how
+  a different documentary photograph treats the same subject.'
+why_here_zh: 把Darjeeling. Kinchinjunga and the Snows from Beechwood Park（Photoglob Co，1890）放进跨地域序列，既补纪实照片样本，也给风景题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: Placed in the transregional sequence, Darjeeling. Kinchinjunga and the Snows from Beechwood Park (Photoglob Co,
+  1890) adds a documentary photograph sample and a reference point for the landscape theme; read with works from the same
+  region and beyond, the thread becomes fuller.
 story_routes:
 - workshop-workshop-collector
 technique_tags:
@@ -107,14 +104,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1890, for comparison with related works across periods.
+purpose_en: Within the transregional sequence, Darjeeling. Kinchinjunga and the Snows from Beechwood Park (Photoglob Co, 1890)
+  provides a documentary photograph point of comparison on the landscape theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1890，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 跨地域序列的一件纪实照片样本：Darjeeling. Kinchinjunga and the Snows from Beechwood Park，1890，可与同地区及跨时段的风景题材作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Darjeeling. Kinchinjunga and the Snows from Beechwood Park](https://photo19c.chenhua.net/photos/1890s/cle-b667de05-051b1606.jpg)

@@ -70,17 +70,13 @@ note: '一张 2020 年 1 月 23 日拍摄的测光表照片：高森（Gossen）
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: b49888dd615b3e10ff71e5d3085c8067a9a55bf6d37da72b7fc27d6b4d36b95c
-description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《Gossen Sixtar 入射式测光表》，作者或署名为Raimond Spekking，年代著录为2020-01-23。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo of a light meter taken on January 23, 2020: Gossen Sixtar light meter, photographed by Raimond Spekking,
-  licensed under CC BY-SA 4.0; the source site number contains "Sixtar-7593".
-
-  The original note reads "all-purpose form": a classic model from the 1960s, with an incident light mask and a reflective
-  metering window on the watch body. Spot metering allows you to read a small area of ​​the screen: 1% or 5% of the spot metering
-  area, allowing you to accurately expose faces under backlight or protagonists on the stage; the design of the incident light
-  mask and reflective metering window c'
-why_here_zh: 《Gossen Sixtar 入射式测光表》（Raimond Spekking，2020-01-23）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Gossen Sixtar-7593.jpg (Raimond Spekking, 2020-01-23) adds a 彩色照片 sample to the 跨地域 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: Gossen Sixtar-7593.jpg（Raimond Spekking，2020-01-23）出自Raimond Spekking之手，跨地域，彩色照片。它属于技艺题材，归在技艺主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: A colour photograph work from a transregional context, Gossen Sixtar-7593.jpg (Raimond Spekking, 2020-01-23)
+  presents the 技艺 theme under craft. Find where the eye settles first, then see how the colour photograph surface changes
+  the pace of looking.
+why_here_zh: Gossen Sixtar-7593.jpg（Raimond Spekking，2020-01-23）被收进跨地域序列，看重的是它的彩色照片质地与技艺题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: 'Gossen Sixtar-7593.jpg (Raimond Spekking, 2020-01-23) joins the transregional sequence because it pairs colour
+  photograph with the 技艺 theme: it can be read against entries from other periods and other regions alike.'
 story_routes:
 - faces
 technique_tags:
@@ -102,7 +98,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2020-01-23, for comparison with related works across periods.
+purpose_en: Adds Gossen Sixtar-7593.jpg (Raimond Spekking, 2020-01-23) to the transregional sequence as a colour photograph
+  sample for comparison across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -113,10 +110,12 @@ image_bytes: 204181
 image_original_sha256: 8958ed4b22f8faed0b1556f0dfa0b55dbe0c47868b76ec9633f8447301aa2fdf
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2020-01-23，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为跨地域序列添一件彩色照片：Gossen Sixtar-7593.jpg，Raimond Spekking，2020-01-23——可与跨年代条目对照阅读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

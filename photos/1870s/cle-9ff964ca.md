@@ -75,17 +75,13 @@ note: '一张 1878–80 年间的蛋白印相照片：「Upper Bala Hissar, from
   看这张照片先读侧面：西面的城墙如何沿山势起伏、坡道开在哪里——侧视影像的看点是「防御的剖面」：墙的高度与坡的坡度共同决定攻守的难易；再看城下建筑，它们与城墙的距离是缓冲的刻度。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的蛋白印相文献《Upper Bala Hissar, from West》，作者或署名为John Burke，年代著录为1878–80。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An albumen print from 1878–80: "Upper Bala Hissar, from West" - looking west to Bala Hissar from the upper
-  city. Recorded signed as John Burke (Irish, 1845–1915), from Cleveland Museum of Art, Accession No. 2024.6.xx, open to CC0
-  1.0. The source station is recorded in a simplified form, and the pictures are described in accordance with the title and
-  the conventions of this batch of images.
-
-  Most of these photos are records of the march of the British Indian Army in the northwest frontier in 1878-80: Bala Hissar
-  (Upper City) is the ancient castle of Kabul, which dominates the city; this photo is'
-why_here_zh: 《Upper Bala Hissar, from West》（John Burke，1878–80）为跨地域序列提供一件蛋白印相样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Upper Bala Hissar, from West (John Burke, 1878–80) adds a 蛋白印相 sample to the 跨地域 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: Upper Bala Hissar, from West（John Burke，1878–80）为跨地域的蛋白印相作品，题材属街巷，与同序列的人间主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: Upper Bala Hissar, from West (John Burke, 1878–80) comes from a transregional context and is made in albumen
+  print. It belongs to the streets theme under the human world; read with other entries for differences in composition, light
+  and material.
+why_here_zh: 跨地域序列用Upper Bala Hissar, from West（John Burke，1878–80）来代表蛋白印相在街巷题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: 'Upper Bala Hissar, from West (John Burke, 1878–80) joins the transregional sequence because it pairs albumen
+  print with the streets theme: it can be read against entries from other periods and other regions alike.'
 story_routes:
 - cave-tomb-temple
 technique_tags:
@@ -107,14 +103,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 蛋白印相 sample to the 跨地域 sequence, dated 1878–80, for comparison with related works across periods.
+purpose_en: Adds Upper Bala Hissar, from West (John Burke, 1878–80) to the transregional sequence as an albumen print sample
+  for comparison across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件蛋白印相样本，年代著录为1878–80，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进跨地域序列的蛋白印相：Upper Bala Hissar, from West（John Burke，1878–80），与同一脉络的其他条目互相参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Upper Bala Hissar, from West](https://photo19c.chenhua.net/photos/1870s/cle-9ff964ca-67f48204.jpg)

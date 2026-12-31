@@ -87,17 +87,15 @@ note: '一张约 1900 年的纪实照片：中亚布哈拉（Bokhara）的布哈
   看这张照片先找节期的服饰与临时棚屋的痕迹，再想布哈拉这个名字——丝路上的犹太社区，把节日过在了绿洲城市里。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于中亚图像序列的纪实照片文献《Various types, etc. Bokhara (i.e., Bukharan) Jews on Feast of Tabernacles (Sukko》，作者或署名为Matson
-  Collection，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A circa 1900 documentary photograph of Bukhara Jews during Sukkot in Bukhara, Central Asia, from the G. Eric
-  and Edith Matson Photograph Collection, Library of Congress, No. matpc.05651, glass negative, open via Wikimedia Commons.
-
-  The Feast of Tabernacles is one of the most important festivals in the Jewish calendar. Believers build temporary huts (sukkah)
-  to live in for seven days to commemorate the wilderness dwelling during the Exodus. The Bukhara Jews are a branch of the
-  Persian-speaking Jewish community in Central Asia. They have lived in Bukhara and Samarkand for generations. This photo'
-why_here_zh: 《Various types, etc. Bokhara (i.e., Bukharan) Jews 》（Matson Collection，1900）为中亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Various types, etc. Bokhara (i.e., Bukharan) Jews on Feast of Tabernac (Matson Collection, 1900) adds a 纪实照片
-  sample to the 中亚 sequence for comparison across periods, media and visual conventions.
+description_zh: Various types, etc. Bokhara (i.e., Bukharan) Jews on Feast of Tabernacles (Sukkot). LOC matpc.05651（Matson
+  Collection，1900）收在人间主题之下，中亚，纪实照片，面孔题材。它可与同地区及跨年代的面孔题材作品对照，看同一种题材怎样被不同的纪实照片处理。
+description_en: 'Various types, etc. Bokhara (i.e., Bukharan) Jews on Feast of Tabernacles (Sukkot). LOC matpc.05651 (Matson
+  Collection, 1900) is executed in documentary photograph and belongs to the faces theme of Central Asia. There is much to
+  compare: the placing of the subject, the handling of empty space and the texture of the material.'
+why_here_zh: Various types, etc. Bokhara (i.e., Bukharan) Jews on Feast of Tabernacles (Sukkot). LOC matpc.05651（Matson Collection，1900）被收进中亚序列，看重的是它的纪实照片质地与面孔题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: In the Central Asia sequence, Various types, etc. Bokhara (i.e., Bukharan) Jews on Feast of Tabernacles (Sukkot).
+  LOC matpc.05651 (Matson Collection, 1900) serves as an example of documentary photograph and faces imagery; set against
+  works from the same region and elsewhere, it shows how photography conventions carried on and changed over time.
 story_routes:
 - rock-to-canvas
 technique_tags:
@@ -119,14 +117,18 @@ related:
 - curated-ca-1865-saddle-gear-of-central-asians-wd-a4c8b4
 - curated-ca-1865-types-of-nationalities-in-the-tu-1887df
 - curated-ca-1865-types-of-nationalities-in-the-tu-52c08b
-purpose_en: Adds a 纪实照片 sample to the 中亚 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Adds a documentary photograph work to the Central Asia sequence — Various types, etc. Bokhara (i.e., Bukharan)
+  Jews on Feast of Tabernacles (Sukkot). LOC matpc.05651 (Matson Collection, 1900) — for comparison with related entries.
 collection_tier: core
-purpose_zh: 为中亚图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 中亚序列的纪实照片一栏里添上Various types, etc. Bokhara (i.e., Bukharan) Jews on Feast of Tabernacles (Sukkot). LOC matpc.05651（Matson
+  Collection，1900），供同题材作品交错参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Various types, etc. Bokhara (i.e., Bukharan) Jews on Feast of Tabernacles (Sukkot). LOC matpc.05651](https://photo20c.chenhua.net/photos/1900s/auto-7ad5ba0e-e1d48403.jpg)

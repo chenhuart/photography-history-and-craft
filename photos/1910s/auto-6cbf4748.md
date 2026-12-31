@@ -79,17 +79,13 @@ note: '一张 1911 年的纪实照片：英王乔治五世与玛丽王后在德�
   来源为维基共享资源，公有领域，可自由使用与复制。看这张照片先找仪式的排场：华盖、礼服与队列的规整度——帝王典礼照片的价值就在这些精心安排的细节里，它拍的不是人，是权力的布景。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Delhi Durbar, 1911》，作者或署名为作者不详（源站未著录），年代著录为1911。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1911 documentary photo of the Imperial Ceremony of King George V and Queen Mary in Delhi (Delhi Durbar).
-  Credited to no author, sourced from Wikimedia Commons, public domain. The source directory notes that this is a scan of
-  a print purchased from a flea market seller and is dated December 12, 1911.
-
-  In December 1911, George V held a coronation ceremony in Delhi to declare his rule over India. Hundreds of princes came
-  from all over India to attend the ceremony. The ceremony was the most solemn display of the British Empire in its largest
-  colony. The photo records George V and Queen Mary durin'
-why_here_zh: 《Delhi Durbar, 1911》（作者不详（源站未著录），1911）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Delhi Durbar, 1911 (作者不详（源站未著录）, 1911) adds a 纪实照片 sample to the 南亚 sequence for comparison across periods, media
-  and visual conventions.
+description_zh: Delhi Durbar, 1911（佚名，1911）为南亚的纪实照片作品，题材属街巷，与同序列的人间主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: Delhi Durbar, 1911 (an unknown maker, 1911) comes from South Asia and is made in documentary photograph. It
+  belongs to the streets theme under the human world; read with other entries for differences in composition, light and material.
+why_here_zh: Delhi Durbar, 1911归入南亚序列，着眼点在纪实照片与街巷两个面向：1911的这件作品可与同序列跨时段条目对照，也让南亚摄影的脉络多一个坐标。把它放回这一脉络，能看出材料与观看方式上的差别。
+why_here_en: an unknown maker's Delhi Durbar, 1911 (1911) appears in the South Asia sequence for the texture of its documentary
+  photograph and its handling of the streets theme; placed with works from other periods, lines of continuity and break become
+  clearer.
 story_routes:
 - myth-epic-fable
 technique_tags:
@@ -111,14 +107,17 @@ related:
 - aic-darjeeling-india-1860
 - cma-bullock-cart-delhi-1863
 - cma-shimla-and-the-taj-mahal-1860
-purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated 1911, for comparison with related works across periods.
+purpose_en: In the South Asia sequence, Delhi Durbar, 1911 (an unknown maker, 1911) serves as a documentary photograph example
+  of streets imagery.
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为1911，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 南亚序列的纪实照片一栏里添上Delhi Durbar, 1911（佚名，1911），供同题材作品交错参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Delhi Durbar, 1911](https://photo20c.chenhua.net/photos/1910s/auto-6cbf4748-20ca8677.jpg)

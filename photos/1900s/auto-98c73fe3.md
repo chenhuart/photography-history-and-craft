@@ -84,16 +84,14 @@ note: '一张明信片：澳大利亚新南威尔士州 Maloga 的澳大利亚�
   公有领域意味着可自由引用，观看时应保留著录的警示。看这张照片先看服饰与棚屋的细节，再读图注的措辞变化——一张明信片上的语言，比图像更能说明时代。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于大洋洲图像序列的明信片文献《Aboriginal Australian women and children, Maloga, N.S.W》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A postcard: Australian Aboriginal women and children at Maloga, New South Wales, Australia, author unknown,
-  public domain via Wikimedia Commons. Description from the source station description: The picture shows a group of women
-  in a bush environment. Two people are standing next to a bark hut, and two others are sitting at the entrance of the hut.
-  Three of them are holding babies. All women are wearing European clothes, and the woman on the left is wrapped in animal
-  fur; the legend is "Lubras Camp, Maloga." The source site specifically states: "Lubra" is an offensive word used in Australia
-  in'
-why_here_zh: 《Aboriginal Australian women and children, Maloga, 》（作者不详（源站未著录），1900）为大洋洲序列提供一件明信片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Aboriginal Australian women and children, Maloga, N.S.W (作者不详（源站未著录）, 1900) adds a 明信片 sample to the 大洋洲 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Aboriginal Australian women and children, Maloga, N.S.W（佚名，1900）——大洋洲的明信片，面孔题材，列在人间主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: Aboriginal Australian women and children, Maloga, N.S.W (an unknown maker, 1900) is a postcard work from Oceania,
+  belonging to the faces theme under the human world. Look first at how the subject is arranged and how the surface of the
+  postcard is handled; title, maker and date follow the source record.
+why_here_zh: 佚名的Aboriginal Australian women and children, Maloga, N.S.W（1900）出现在大洋洲序列，凭的是明信片的质地与面孔的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。
+why_here_en: 'Two things secure Aboriginal Australian women and children, Maloga, N.S.W (an unknown maker, 1900) its place
+  in the Oceania sequence: its postcard medium and its comparability on the faces theme; set with works from elsewhere, photography
+  traditions can be seen in flux.'
 story_routes:
 - baroque-global
 technique_tags:
@@ -115,14 +113,17 @@ related:
 - curated-oce-1850-young-girl-with-portrait-of-geor-fd6bb5
 - curated-oce-1867-2405-clifton-suspension-bridge-a-05d8b6
 - curated-oce-1871-american-photographic-company-au-852c55
-purpose_en: Adds a 明信片 sample to the 大洋洲 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Aboriginal Australian women and children, Maloga, N.S.W (an unknown maker, 1900) joins the Oceania sequence as
+  a postcard point of reference on the faces theme.
 collection_tier: core
-purpose_zh: 为大洋洲图像序列补充一件明信片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Aboriginal Australian women and children, Maloga, N.S.W（佚名，1900）补入大洋洲序列，用来观察明信片在同一地区不同年代的变化。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Aboriginal Australian women and childr](https://photo20c.chenhua.net/photos/1900s/auto-98c73fe3-ed9af2eb.jpg)

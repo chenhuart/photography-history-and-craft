@@ -69,15 +69,16 @@ note: '一张 1857 年拍摄的埃及卢克索拉美西姆寝庙倒伏巨像照�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 80c1ea1763d026e12bc6dae7f56a31af5d852a0d1ba47f10a94c1ff92247d0f7
-description_zh: 本页是一件收录于西亚·北非图像序列的蛋白印相文献《卢克索 fallen statue（1857）》，作者或署名为Francis Frith (British, 1822–1898); Will，年代著录为1857。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1857 photograph of the prostrate Colossus at Rameseum in Luxor, Egypt: Attribution to British photographers
-  Francis Frith (1822–1898) and William Mackenzie, wet plate negative albumen print, Cleveland Museum of Art (No. 1992.236),
-  available via Wikimedia Commons, CC0. The Colossus is a slumping statue of Ramses II in front of the temple. In the mid-19th
-  century, it was a subject that photographers who visited Egypt were eager to record. Wet plate collodion was the mainstream
-  process from the 1850s to the 1900s: from casting, sensitization to exposure and development, the entire process had'
-why_here_zh: 《卢克索 fallen statue（1857）》（Francis Frith (British, 1822，1857）为西亚·北非序列提供一件蛋白印相样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Fallen Statue at the Ramesseum, Thebes (Francis Frith (British, 1822–1898);, 1857) adds a 蛋白印相 sample to the
-  西亚·北非 sequence for comparison across periods, media and visual conventions.
+description_zh: 西亚·北非的历史主题下收有远方题材的蛋白印相作品Fallen Statue at the Ramesseum, Thebes（Francis Frith (British, 1822–1898); William
+  Mackenzie，1857）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: Under history comes the albumen print work Fallen Statue at the Ramesseum, Thebes (Francis Frith (British,
+  1822–1898); William Mackenzie, 1857) from West Asia and North Africa, on the distance theme. Watch how the eye is led, how
+  light and dark are spread, and how the surface of the material reads.
+why_here_zh: 选入Fallen Statue at the Ramesseum, Thebes，是为了给西亚·北非序列的远方题材补一件蛋白印相（Francis Frith (British, 1822–1898); William
+  Mackenzie，1857）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: The West Asia and North Africa sequence keeps Fallen Statue at the Ramesseum, Thebes (Francis Frith (British,
+  1822–1898); William Mackenzie, 1857) for its albumen print handling of the distance theme; set beside neighbouring periods
+  in the same sequence, both change and continuity come into view.
 story_routes:
 - who-paints-anonymous-women
 technique_tags:
@@ -99,7 +100,8 @@ related:
 - aic-ibsamboul-colosse-medial-enfoui-du-speos-d-1849
 - aic-karnak-propylone-du-temple-de-khons-thebes-1849
 - aic-le-sphynx-vu-de-face-egypte-moyenne-plate-1849
-purpose_en: Adds a 蛋白印相 sample to the 西亚·北非 sequence, dated 1857, for comparison with related works across periods.
+purpose_en: Within the West Asia and North Africa sequence, Fallen Statue at the Ramesseum, Thebes (Francis Frith (British,
+  1822–1898); William Mackenzie, 1857) provides an albumen print point of comparison on the distance theme.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 19century
@@ -110,10 +112,12 @@ image_bytes: 160993
 image_original_sha256: a7fa52ab3178244503f3bccfb50514cfc7645246b44ede0c6ce88241270d2f38
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为西亚·北非图像序列补充一件蛋白印相样本，年代著录为1857，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 作为西亚·北非的蛋白印相例证，Fallen Statue at the Ramesseum, Thebes（1857）可与本序列历史主题下的作品并读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

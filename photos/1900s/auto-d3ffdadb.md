@@ -78,17 +78,14 @@ note: '一张约 1900 年的纪实照片：蒸汽机车「Burrawa」号。记录
   1900 年前后，澳大利亚铁路网仍在扩张，本地制造厂承担机车供应；这张照片经 Flickr 上的 Powerhouse Museum 相册流出，公有领域开放。看这张照片先数动轮：动轮数量与排布决定机车的速度与牵引力分配；再找烟囱与汽包——蒸汽机车的标志性轮廓都在画面上半部。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《F a steam locomotive, 'Burrawa'》，作者或署名为Clyde works in Granville, NSW，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo of the steam locomotive "Burrawa" circa 1900. The record is signed to Clyde Works, Granville,
-  NSW, Australia - that is, the Clyde Engineering factory. Source: Wikimedia Commons, public domain; the source website description
-  only indicates the name and age of the locomotive.
-
-  Clyde Works is a historic rolling stock manufacturer in New South Wales. The "Burrawa" recorded in this photo is the steam
-  locomotive produced by the factory. The turn of the century was the mature period of steam locomotives: the names of the
-  locomotives were often taken from local, tribal or auspicious'
-why_here_zh: 《F a steam locomotive, 'Burrawa'》（Clyde works in Granville, NS，1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: F a steam locomotive, 'Burrawa' (Clyde works in Granville, NSW, 1900) adds a 纪实照片 sample to the 跨地域 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: F a steam locomotive, 'Burrawa'（Clyde works in Granville, NSW，1900）为跨地域的纪实照片作品，题材属街巷，与同序列的人间主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: F a steam locomotive, 'Burrawa' (Clyde works in Granville, NSW, 1900) is a documentary photograph work from
+  a transregional context on the streets theme, set with the human world works of the sequence. Begin with the overall layout,
+  then move to local detail and surface.
+why_here_zh: F a steam locomotive, 'Burrawa'归入跨地域序列，着眼点在纪实照片与街巷两个面向：1900的这件作品可与同序列跨时段条目对照，也让跨地域摄影的脉络多一个坐标。
+why_here_en: 'F a steam locomotive, ''Burrawa'' (Clyde works in Granville, NSW, 1900) joins the transregional sequence because
+  it pairs documentary photograph with the streets theme: it can be read against entries from other periods and other regions
+  alike.'
 story_routes:
 - city-streets
 technique_tags:
@@ -110,14 +107,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: 'A documentary photograph entry for the transregional sequence: F a steam locomotive, ''Burrawa'' (Clyde works
+  in Granville, NSW, 1900), set beside works of the same region and period.'
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进跨地域序列的纪实照片：F a steam locomotive, 'Burrawa'（Clyde works in Granville, NSW，1900），与同一脉络的其他条目互相参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![F a steam locomotive, 'Burrawa'](https://photo20c.chenhua.net/photos/1900s/auto-d3ffdadb-6ab638a8.jpg)

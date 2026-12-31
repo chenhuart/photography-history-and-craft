@@ -64,17 +64,17 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Wegkreuz Buchelweg MOD - 2025-11-05 - 863b.jpg；CC BY-SA 4.0；数字复制件。
-description_zh: 在美洲的美洲历史摄影脉络里，《Wegkreuz Buchelweg MOD - 2025-11-05 - 863b》（Martinus KE，约1900年）是一件以街拍完成的日常题材作品。读图时可以把它当作一次视觉选择的记录：画面保留了哪些细节、舍弃了哪些信息，街拍的材质又如何改变观看节奏，都可以与来源页的档案说明互相印证。
-description_en: 'Wegkreuz Buchelweg MOD - 2025-11-05 - 863b by Martinus KE (c. 1900) is a Photograph work in the Historical
-  photography of The Americas tradition of the Americas. The image opens a everyday life theme: consider how the main subject
-  is framed, how space and colour are organised, and how the source record documents the object.'
-note: 在美洲的美洲历史摄影脉络里，《Wegkreuz Buchelweg MOD - 2025-11-05 - 863b》（Martinus KE，约1900年）是一件以街拍完成的日常题材作品。读图时可以把它当作一次视觉选择的记录：画面保留了哪些细节、舍弃了哪些信息，街拍的材质又如何改变观看节奏，都可以与来源页的档案说明互相印证。
-purpose_zh: 为美洲序列补充一件街拍样本，扩展该地区在1900年前后的图像脉络，并与相关作品形成对读。
-purpose_en: Adds a Photograph sample to the the Americas sequence, broadening the region's visual record around 1900 and supporting
-  comparison with related works.
-why_here_zh: 《Wegkreuz Buchelweg MOD - 2025-11-05 - 863b》（Martinus KE，约1900年）纳入美洲图像序列，作为街拍与日常题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察美洲历史摄影在不同年代与媒介条件下的延续与变化。
-why_here_en: In the the Americas sequence, Wegkreuz Buchelweg MOD - 2025-11-05 - 863b (Martinus KE, 1900) serves as a Photograph
-  example of everyday life imagery and a point of comparison with related works from the same region and across regions.
+description_zh: 《Wegkreuz Buchelweg MOD - 2025-11-05 - 863b》（Martinus KE，1900）——美洲的街拍，日常题材，列在人间主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: 'Wegkreuz Buchelweg MOD - 2025-11-05 - 863b (Martinus KE, 1900) is executed in street photograph and belongs
+  to the daily life theme of the Americas. There is much to compare: the placing of the subject, the handling of empty space
+  and the texture of the material.'
+note: 《Wegkreuz Buchelweg MOD - 2025-11-05 - 863b》（Martinus KE，1900）——美洲的街拍，日常题材，列在人间主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+purpose_zh: 美洲序列又多了一件街拍：《Wegkreuz Buchelweg MOD - 2025-11-05 - 863b》（Martinus KE，1900），可与日常题材的其他作品对照。
+purpose_en: Adds a street photograph work to the Americas sequence — Wegkreuz Buchelweg MOD - 2025-11-05 - 863b (Martinus
+  KE, 1900) — for comparison with related entries.
+why_here_zh: 《Wegkreuz Buchelweg MOD - 2025-11-05 - 863b》归入美洲序列，着眼点在街拍与日常两个面向：1900的这件作品可与同序列跨时段条目对照，也让美洲摄影的脉络多一个坐标。
+why_here_en: 'Wegkreuz Buchelweg MOD - 2025-11-05 - 863b (Martinus KE, 1900) joins the Americas sequence because it pairs
+  street photograph with the daily life theme: it can be read against entries from other periods and other regions alike.'
 story_routes:
 - landscape-empire-survey
 - social-documentary
@@ -153,26 +153,31 @@ commons_verification:
   description: 'Marktoberdorf, Waldrand am Buchelweg: Wegkreuz mit Gedenktafel für den Orkan Wiebke (1990, restauriert 2002)
     Bete und wandere Gott steht am Ende deines Weges Erinnerung an den Orkan "Wiebke", Februar 1990, eingeweiht Okt. 1990,
     gespendet vo'
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+year_audit_round: 45
+year_audit_class: mismatch
+year_audit_note: Commons DateTimeOriginal 为 2025-11-05（年 2025），与记录年份 1900 不一致，待核。
 ---
 
 ## 中文
 
 ![《Wegkreuz Buchelweg MOD - 2025-11-05 - 863b》](https://photo20c.chenhua.net/photos/1900s/curated-ame-1900-wegkreuz-buchelweg-mod-2025-11-0-c5aa6f-46613d1b.jpg)
 
-在美洲的美洲历史摄影脉络里，《Wegkreuz Buchelweg MOD - 2025-11-05 - 863b》（Martinus KE，约1900年）是一件以街拍完成的日常题材作品。读图时可以把它当作一次视觉选择的记录：画面保留了哪些细节、舍弃了哪些信息，街拍的材质又如何改变观看节奏，都可以与来源页的档案说明互相印证。
+《Wegkreuz Buchelweg MOD - 2025-11-05 - 863b》（Martinus KE，1900）——美洲的街拍，日常题材，列在人间主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
 
 美洲的图像历史跨越多种媒介、语言与政治共同体。街拍作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 美洲图像史横跨前哥伦布时期的玛雅、特奥蒂瓦坎、莫切壁画与手抄本，殖民时期新西班牙、秘鲁/库斯科、基多和巴西的宗教画与种姓图，19世纪民族风景与历史画，以及美国现代主义、墨西哥壁画运动、拉美、加勒比和加拿大的现当代绘画。阅读时需要关注殖民权力、奴隶制、移民与土地问题如何进入图像。
 
-本条目为尘画全球绘画史与摄影史扩充计划（2026-12-29）收录条目，目的是补入美洲的街拍样本，用于扩展该地区在1900年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+资料来源：维基共享资源文件页与许可元数据（2026-12-29 核对）。题名、作者、年代与材质均依该页著录，原作版权状态见来源页。本页不主张对公版或开放许可原作的新版权，亦不作为真伪、断代或归属的最终鉴定。
 
 ## English
 
 ![Wegkreuz Buchelweg MOD - 2025-11-05 - 863b](https://photo20c.chenhua.net/photos/1900s/curated-ame-1900-wegkreuz-buchelweg-mod-2025-11-0-c5aa6f-46613d1b.jpg)
 
-Wegkreuz Buchelweg MOD - 2025-11-05 - 863b by Martinus KE (c. 1900) is a Photograph work in the Historical photography of The Americas tradition of the Americas. The image opens a everyday life theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+Wegkreuz Buchelweg MOD - 2025-11-05 - 863b (Martinus KE, 1900) is executed in street photograph and belongs to the daily life theme of the Americas. There is much to compare: the placing of the subject, the handling of empty space and the texture of the material.
 
 The visual history of The Americas spans many media, languages and political communities. Photograph works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 
-The record was added in the 29 December 2026 global painting-history expansion and photography companion batch to broaden coverage of 美洲. It is compiled from the Wikimedia Commons file page and its license metadata (checked 29 December 2026); image rights follow the source page's marking (CC BY-SA 4.0). The record does not claim a new copyright in the underlying work and is not a final attribution or dating judgement. Look first at framing, pose, dress and setting, then verify photographer, date, process and collection on the source page, attending to the relation between photographer and sitter.
+Source: the Wikimedia Commons file page and its licence metadata (checked 29 December 2026); title, maker, date and medium follow that page, and the copyright status of the underlying work is as marked there. This page claims no new copyright in the public-domain or openly licensed work and is not a final attribution or dating judgement.

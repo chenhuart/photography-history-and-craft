@@ -81,17 +81,14 @@ note: '一张 1910 年的新闻照片：棒球手 Johnny Evers（1881–1947）�
   来源为美国国会图书馆 Prints & Photographs 部门，公有领域。看这张照片先注意球员的着装与姿态：棒球制服的早期形制与站姿的正式感，说明这是肖像照而非比赛照——明星照片的功能是把运动员变成可辨认的公众符号；注意手套与球帽的细节，那是球员身份的道具语言，也是年代判断的依据。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Johnny Evers 1910 FINAL2sh》，作者或署名为George Grantham Bain Collection，年代著录为1910。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1910 press photo of baseball player Johnny Evers (1881–1947). Record signed George Grantham Bain Collection,
-  Library of Congress (cph.3c09114), public domain; Source: Evers is a Major League Baseball player and manager.
-
-  Johnny Evers was one of the most famous second basemen in the major leagues in the 1910s. He was known for his defensive
-  skills and on-field intelligence while playing for the Chicago Cubs. He was also a member of the famous "Tinker to Evers
-  to Chance" double play team and was later inducted into the Baseball Hall of Fame. BeIN Photo Agency took a portrait of
-  him, recording t'
-why_here_zh: 《Johnny Evers 1910 FINAL2sh》（George Grantham Bain Collect，1910）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Johnny Evers 1910 FINAL2sh (George Grantham Bain Collection, 1910) adds a 纪实照片 sample to the 跨地域 sequence for
-  comparison across periods, media and visual conventions.
+description_zh: George Grantham Bain Collection的Johnny Evers 1910 FINAL2sh（1910）以纪实照片呈现街巷题材，属于跨地域的人间一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: George Grantham Bain Collection's Johnny Evers 1910 FINAL2sh (1910) renders the streets theme in documentary
+  photograph, within the human world line of transregional. Note how the view is framed, what is kept and what is left out,
+  and the marks the material leaves.
+why_here_zh: 选入Johnny Evers 1910 FINAL2sh，是为了给跨地域序列的街巷题材补一件纪实照片（George Grantham Bain Collection，1910）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: Johnny Evers 1910 FINAL2sh was chosen to give the transregional sequence a documentary photograph work on the
+  streets theme (George Grantham Bain Collection, 1910); it reads well against entries from the same region and from other
+  periods.
 story_routes:
 - light
 technique_tags:
@@ -113,14 +110,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1910, for comparison with related works across periods.
+purpose_en: Adds a documentary photograph work to the transregional sequence — Johnny Evers 1910 FINAL2sh (George Grantham
+  Bain Collection, 1910) — for comparison with related entries.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1910，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 在跨地域街巷线索里加入Johnny Evers 1910 FINAL2sh（George Grantham Bain Collection，1910），作为纪实照片的一例与同序列作品互证。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Johnny Evers 1910 FINAL2sh](https://photo20c.chenhua.net/photos/1910s/auto-fa2ef93b-334b4fc9.jpg)

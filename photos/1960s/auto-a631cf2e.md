@@ -80,17 +80,12 @@ note: '一张 1969 年 4 月 14 日的航天影像：阿波罗 11 号登月任�
   看这张影像先看三人的排布：制服、姓名牌与站位——一张出发前的乘组照，就是登月任务的人力构成表；三人分工在一句从左至右的著录里说得清清楚楚，肖像即任务结构，三人一帧就是任务的全部配置。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《Apollo 11 Crew》，作者或署名为NASA，年代著录为1969。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A space image from April 14, 1969: The Apollo 11 lunar landing mission crew - from left to right, commander
-  Neil A. Armstrong, command module pilot Michael Collins, and lunar module pilot Edwin E. Aldrin. Record attributed to NASA,
-  image from NASA Human Space Flight Gallery, open via Wikimedia Commons, public domain.
-
-  The three crew members of Apollo 11 had a clear division of labor: Armstrong and Aldrin landed on the moon, and Collins
-  alone orbited the moon in the command module. This crew portrait was taken before the mission and is the "departure photo"
-  in the history of manned spaceflight;'
-why_here_zh: 《Apollo 11 Crew》（NASA，1969）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Apollo 11 Crew (NASA, 1969) adds a 航天影像 sample to the 太空 sequence for comparison across periods, media and visual
-  conventions.
+description_zh: Apollo 11 Crew（NASA，1969）收在天地主题之下，太空，航天影像，远方题材。它可与同地区及跨年代的远方题材作品对照，看同一种题材怎样被不同的航天影像处理。
+description_en: Apollo 11 Crew (NASA, 1969) — spaceflight image from space, distance theme, listed under the cosmos. Composition,
+  light and material can all serve as entry points for comparison with other works in the sequence.
+why_here_zh: 太空序列用Apollo 11 Crew（NASA，1969）来代表航天影像在远方题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。同序列的相邻年代条目都可以拿来与它对照。
+why_here_en: Apollo 11 Crew (NASA, 1969) is in the space sequence because it turns the distance theme into a spaceflight image
+  image; read with other entries, differences of period and medium come to the fore.
 story_routes:
 - body
 technique_tags:
@@ -112,14 +107,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1969, for comparison with related works across periods.
+purpose_en: Apollo 11 Crew (NASA, 1969) joins the space sequence as a spaceflight image point of reference on the distance
+  theme.
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1969，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Apollo 11 Crew（NASA，1969）收入太空序列，让航天影像在这一段年代里有了可比对的一件。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Apollo 11 Crew](https://photo20c.chenhua.net/photos/1960s/auto-a631cf2e-3eed8f82.jpg)

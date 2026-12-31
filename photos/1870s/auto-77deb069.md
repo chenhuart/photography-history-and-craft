@@ -85,17 +85,14 @@ note: '一张 1875 年的影像：好望角桌湾（Table Bay）干船坞中维�
   看这张照片先找干船坞的结构：坞墙、闸门与舰体的关系；再读题记——16 门炮、4140 吨，数字是读一艘战舰的入口。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于撒哈拉以南非洲图像序列的纪实照片文献《HMS Boadicea, under repair in the graving dock, Table Bay, Cape of Good Hope, NG》，作者或署名为Rijksmuseum，年代著录为1875。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1875 image of the British battleship HMS Boadicea undergoing repairs in dry dock at Table Bay, Cape of
-  Good Hope. Record from the Rijksmuseum of the Netherlands (No. NG-2005-26), open under Wikimedia Commons, CC0 license.
-
-  The source record states: The handwritten inscription below the photo - "H.M.S. BOADICEA, 16-gun breech-loading iron-hulled
-  frigate, 4140 tons, under repair in dry dock at Table Bay, Cape of Good Hope." Boadicea is a frigate of the British Navy.
-  It was repaired at the Cape of Good Hope in the 1870s - Table Bay is an important supply point on the circumnavigation route,
-  and'
-why_here_zh: 《HMS Boadicea, under repair in the graving dock, Ta》（Rijksmuseum，1875）为撒哈拉以南非洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: HMS Boadicea, under repair in the graving dock, Table Bay, Cape of Goo (Rijksmuseum, 1875) adds a 纪实照片 sample
-  to the 撒哈拉以南非洲 sequence for comparison across periods, media and visual conventions.
+description_zh: HMS Boadicea, under repair in the graving dock, Table Bay, Cape of Good Hope, NG-2005-26（Rijksmuseum，1875）——撒哈拉以南非洲的纪实照片，街巷题材，列在人间主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: Under the human world comes the documentary photograph work HMS Boadicea, under repair in the graving dock,
+  Table Bay, Cape of Good Hope, NG-2005-26 (Rijksmuseum, 1875) from sub-Saharan Africa, on the streets theme. Watch how the
+  eye is led, how light and dark are spread, and how the surface of the material reads.
+why_here_zh: 选入HMS Boadicea, under repair in the graving dock, Table Bay, Cape of Good Hope, NG-2005-26，是为了给撒哈拉以南非洲序列的街巷题材补一件纪实照片（Rijksmuseum，1875）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: 'Two things secure HMS Boadicea, under repair in the graving dock, Table Bay, Cape of Good Hope, NG-2005-26 (Rijksmuseum,
+  1875) its place in the sub-Saharan Africa sequence: its documentary photograph medium and its comparability on the streets
+  theme; set with works from elsewhere, photography traditions can be seen in flux.'
 story_routes:
 - body-fashion-gaze
 technique_tags:
@@ -117,14 +114,17 @@ related:
 - curated-ssa-1846-augustus-washington-john-brown-g-954014
 - curated-ssa-1846-john-brown-by-augustus-washingto-63a088
 - curated-ssa-1846-john-brown-by-augustus-washingto-9a3e14
-purpose_en: Adds a 纪实照片 sample to the 撒哈拉以南非洲 sequence, dated 1875, for comparison with related works across periods.
+purpose_en: Adds Rijksmuseum's HMS Boadicea, under repair in the graving dock, Table Bay, Cape of Good Hope, NG-2005-26 (1875)
+  to the sub-Saharan Africa sequence as a further documentary photograph sample to read alongside related works.
 collection_tier: core
-purpose_zh: 为撒哈拉以南非洲图像序列补充一件纪实照片样本，年代著录为1875，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进撒哈拉以南非洲序列的纪实照片：HMS Boadicea, under repair in the graving dock, Table Bay, Cape of Good Hope, NG-2005-26（Rijksmuseum，1875），与同一脉络的其他条目互相参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![HMS Boadicea, under repair in the grav](https://photo19c.chenhua.net/photos/1870s/auto-77deb069-97e035d2.jpg)

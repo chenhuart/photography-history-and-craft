@@ -67,15 +67,13 @@ note: '一张 2007 年 6 月 3 日由 Nikonmadness 拍摄的佳能 EOS-1D Mark I
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 578d4d884eb159e8de656684c7e08cd054015a8b3d839bfee4f4d863dda46e13
-description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《EOS-1D Mark III 顶视图》，作者或署名为Nikonmadness，年代著录为2007-06-03。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A top view photo of a Canon EOS-1D Mark III taken by Nikonmadness on June 3, 2007: Record source Wikimedia
-  Commons, Public Domain. The screen presents a top view of a professional body: the layout of the shutter, aperture and exposure
-  compensation dials is clear at a glance, and the division of labor among the three elements of exposure can be read on the
-  body; the top cover of the professional body is an "operation map": the shutter speed dial, aperture dial, exposure compensation
-  and mode selection are all in place. The photographer can adjust the exposure without looking at the menu. The ha'
-why_here_zh: 《EOS-1D Mark III 顶视图》（Nikonmadness，2007-06-03）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Eos-1D Mark III Top View.jpg (Nikonmadness, 2007-06-03) adds a 彩色照片 sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Eos-1D Mark III Top View.jpg（Nikonmadness，2007-06-03）以彩色照片完成，属于跨地域的技艺题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: Eos-1D Mark III Top View.jpg (Nikonmadness, 2007-06-03) is a work from a transregional context in colour photograph
+  on the 技艺 theme. Composition, light and the handling of the material all reward a close look; catalogue details follow the
+  source page.
+why_here_zh: Nikonmadness的Eos-1D Mark III Top View.jpg（2007-06-03）出现在跨地域序列，凭的是彩色照片的质地与技艺的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。
+why_here_en: 'Eos-1D Mark III Top View.jpg (Nikonmadness, 2007-06-03) joins the transregional sequence because it pairs colour
+  photograph with the 技艺 theme: it can be read against entries from other periods and other regions alike.'
 story_routes:
 - landscape-empire-survey
 technique_tags:
@@ -97,7 +95,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2007-06-03, for comparison with related works across periods.
+purpose_en: Within the transregional sequence, Eos-1D Mark III Top View.jpg (Nikonmadness, 2007-06-03) provides a colour photograph
+  point of comparison on the 技艺 theme.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -108,10 +107,12 @@ image_bytes: 261102
 image_original_sha256: d0ac934aa52d38aa19024c988a459937df0aa64b2934164c251a749a9771e029
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2007-06-03，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进跨地域序列的彩色照片：Eos-1D Mark III Top View.jpg（Nikonmadness，2007-06-03），与同一脉络的其他条目互相参照。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

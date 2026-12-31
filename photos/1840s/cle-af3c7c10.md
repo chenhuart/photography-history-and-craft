@@ -74,17 +74,14 @@ note: '一张 1841–42 年的盐纸照片：源站题名「Winter Trees Reflect
   看这张照片先看水面：倒影把树翻过来重画一遍，纸基上银的颗粒让暗部发暖——盐纸照片的调子是棕褐的，那种「旧纸感」就是它的皮肤。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的盐纸文献《Winter Trees Reflected in a Pond》，作者或署名为William Henry Fox Talbot，年代著录为1841–42。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph of salt paper from 1841–42: Source title "Winter Trees Reflected in a Pond"—Winter Trees Reflected
-  in a Pond. Recorded as William Henry Fox Talbot (British, 1800–1877) – Inventor of the calotype, now in the collection of
-  the Cleveland Museum of Art (no. 2006.4), open to CC0.
-
-  Talbot''s Carlo method, which was patented in 1841, was based on iodide silver paper coated with tannin and gallic sensitization.
-  The salt-paper method was a cheaper route at the same time. Both belonged to the "paper negative" system, and the prints
-  could be reproduced. This was fundamentally different from th'
-why_here_zh: 《Winter Trees Reflected in a Pond》（William Henry Fox Talbot，1841–42）为跨地域序列提供一件盐纸样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Winter Trees Reflected in a Pond (William Henry Fox Talbot, 1841–42) adds a 盐纸 sample to the 跨地域 sequence for
-  comparison across periods, media and visual conventions.
+description_zh: 作为跨地域的一件盐纸，Winter Trees Reflected in a Pond（William Henry Fox Talbot，1841–42）把街巷题材放在人间主题里呈现。看画面时可先找到视线落点，再看盐纸的材质怎样改变观看的节奏。
+description_en: 'Winter Trees Reflected in a Pond (William Henry Fox Talbot, 1841–42) is executed in salted paper and belongs
+  to the streets theme of transregional. There is much to compare: the placing of the subject, the handling of empty space
+  and the texture of the material.'
+why_here_zh: Winter Trees Reflected in a Pond（William Henry Fox Talbot，1841–42）被收进跨地域序列，看重的是它的盐纸质地与街巷题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: In the transregional sequence, Winter Trees Reflected in a Pond (William Henry Fox Talbot, 1841–42) is used as
+  a salted paper sample of the streets theme; entries from the same region and from elsewhere can be set against it, making
+  shifts in photography tradition visible.
 story_routes:
 - continuous-narrative
 technique_tags:
@@ -106,14 +103,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 盐纸 sample to the 跨地域 sequence, dated 1841–42, for comparison with related works across periods.
+purpose_en: Winter Trees Reflected in a Pond (William Henry Fox Talbot, 1841–42) fills a salted paper place in the transregional
+  sequence, allowing comparison of composition and materials.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件盐纸样本，年代著录为1841–42，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 跨地域序列的盐纸一栏里添上Winter Trees Reflected in a Pond（William Henry Fox Talbot，1841–42），供同题材作品交错参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Winter Trees Reflected in a Pond](https://photo19c.chenhua.net/photos/1840s/cle-af3c7c10-20c15599.jpg)

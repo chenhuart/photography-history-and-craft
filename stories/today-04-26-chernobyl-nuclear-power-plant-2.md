@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:ChernobylMIR.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:IAEA_02790015_(5613115146).jpg
 chapters:
 - title: 缘起
   text: 核电站建设方案最初打算将电站建在距离基辅仅25公里处，但是科学界担忧核电站与乌克兰首府基辅过于接近，遂更改为现今位置。 切尔诺贝利核电站是原苏联时期修建的第三座核电站，是在乌克兰境内的第一座核电站，曾经被认为是“最安全、最可靠”的核电站。为了解决乌克兰、白俄罗斯等苏联西南部地区的用电负荷，同时树立苏联“和平利用核能”的形象，苏联政府决定在乌克兰地区修建一座当时苏联最大的核电站。该项目自1970年开始实施，1972年，核电站开始建设，拟定装备六个核反应堆。四座苏式石墨1000型反应堆（RBMK-1000）分别在1977年、1978年、1981年和1983年建成并投入发电，每座反应堆能产生1吉瓦（1GW，109瓦）的电能。当时，四个反应堆承担了乌克兰10%的电力供应，第五号反应堆在四号反应堆爆炸时已完成约
@@ -41,9 +43,10 @@ chapters:
     caption: 切尔诺贝利核电站 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 81
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 列宁切尔诺贝利核电站（俄语：Чернобыльская АЭС им. В. И. Ленина），简称切尔诺贝利核电站（乌克兰语：Чорнобильська атомна електростанція，罗马化：Chornobilska atomna elektrostantsiia，俄语：Чернобыльская АЭС，罗马化：Chernobylskaya AES），是乌克兰的一座已经停止使用的核电站；1986年4月26日四号机因切尔诺贝利核事故而损坏停用，从2015年4月开始，1至3号机组也陆续进入退役状态。 切尔诺贝利核电站位于乌克兰基辅州普里皮亚季镇附近，距离乌克兰和白俄罗斯边境16公里，距切尔诺贝利市西北18公里，距乌克兰首都基辅以北110公里。

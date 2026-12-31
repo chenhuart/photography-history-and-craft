@@ -75,17 +75,17 @@ note: '一张 2025 年 5 月 10 日中午拍摄于德国福伊希特小镇的照
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 3f318ed7c3528b3a04b91a9f9ddca4282224d69fb3701043f033cfdcd0ccbac9
-description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《小窗光肖像》，作者或署名为Tobias ToMar Maier，年代著录为2025-05-10 12:04:23。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo taken at noon on May 10, 2025, in the small town of Feucht, Germany: small window light portrait,
-  photographed by Tobias ToMar Maier, licensed under CC BY-SA 4.0; the title of the source site records the shooting location
-  - the window of the Streckenwärterhaus, and states that "the small window improves the contrast."
-
-  The reading of the original note is "the relationship between window openings and light quality": the smaller the window
-  opening, the harder the light and the higher the contrast - move the character further away and move the window wider, and
-  the light quality will chang'
-why_here_zh: 《小窗光肖像》（Tobias ToMar Maier，2025-05-10 12:04:23）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Window light portrait using a small window that raises the contrast -  (Tobias ToMar Maier, 2025-05-10 12:04:23)
-  adds a 彩色照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: Window light portrait using a small window that raises the contrast - taken in the Streckenwärterhaus in the
+  market town of Feucht.jpg（Tobias ToMar Maier，2025-05-10 12:04:23）收在技艺主题之下，跨地域，彩色照片，面孔题材。它可与同地区及跨年代的面孔题材作品对照，看同一种题材怎样被不同的彩色照片处理。
+description_en: Window light portrait using a small window that raises the contrast - taken in the Streckenwärterhaus in the
+  market town of Feucht.jpg (Tobias ToMar Maier, 2025-05-10 12:04:23) is a colour photograph work from a transregional context
+  on the faces theme, set with the craft works of the sequence. Begin with the overall layout, then move to local detail and
+  surface.
+why_here_zh: 在跨地域的面孔题材条目之间，Window light portrait using a small window that raises the contrast - taken in the Streckenwärterhaus
+  in the market town of Feucht.jpg（Tobias ToMar Maier，2025-05-10 12:04:23）以彩色照片的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: 'Adding Window light portrait using a small window that raises the contrast - taken in the Streckenwärterhaus
+  in the market town of Feucht.jpg (Tobias ToMar Maier, 2025-05-10 12:04:23) to the transregional sequence has to do with
+  colour photograph and faces: it gives this thread one more comparable work and gives transregional comparison a foothold.'
 story_routes:
 - orientalism-countergaze
 technique_tags:
@@ -107,7 +107,9 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2025-05-10 12:04:23, for comparison with related works across periods.
+purpose_en: Window light portrait using a small window that raises the contrast - taken in the Streckenwärterhaus in the market
+  town of Feucht.jpg (Tobias ToMar Maier, 2025-05-10 12:04:23) is added to the transregional sequence for its colour photograph
+  treatment of the faces theme.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -118,10 +120,13 @@ image_bytes: 221391
 image_original_sha256: a28b090d7e15a717cce5757918f31b20b871c742d338ffa2ad50d1a39a560e4a
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2025-05-10 12:04:23，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Window light portrait using a small window that raises the contrast - taken in the Streckenwärterhaus in the
+  market town of Feucht.jpg（2025-05-10 12:04:23）放在跨地域技艺主题下，作为彩色照片样本与同序列作品互参。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![小窗光肖像](https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Window_light_portrait_using_a_small_window_that_raises_the_contrast_-_taken_in_the_Streckenw%C3%A4rterhaus_in_the_market_town_of_Feucht.jpg/1920px-Window_light_portrait_using_a_small_window_that_raises_the_contrast_-_taken_in_the_Streckenw%C3%A4rterhaus_in_the_market_town_of_Feucht.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)

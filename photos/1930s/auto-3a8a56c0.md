@@ -84,17 +84,14 @@ note: '一张约 1934 年的上海明信片：从法租界望外滩。源站著�
   看这张明信片先找拱券与信号塔——租界边界的标志物；一张明信片里的视角，是半殖民地城市空间政治的图像化。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于中国图像序列的明信片文献《Shanghai Bund seen from the French Concession》，作者或署名为作者不详（源站未著录），年代著录为1934。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A postcard from Shanghai, circa 1934: looking at the Bund from the French Concession. Source Station Description:
-  The three arches and the French signal tower on the left side of the picture separate the French Concession (foreground)
-  and the Public Concession; the postcard was produced around the late 1920s, and the image was circulated through eBay, and
-  was recorded around 1934. Unattributed record, released via Wikimedia Commons, public domain.
-
-  The main body of the picture is the boundary river and the building complex: looking from the side of the French Concession
-  to the Bund of the Publi'
-why_here_zh: 《Shanghai Bund seen from the French Concession》（作者不详（源站未著录），1934）为中国序列提供一件明信片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Shanghai Bund seen from the French Concession (作者不详（源站未著录）, 1934) adds a 明信片 sample to the 中国 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: 作为中国的一件明信片，Shanghai Bund seen from the French Concession（佚名，1934）把街巷题材放在人间主题里呈现。看画面时可先找到视线落点，再看明信片的材质怎样改变观看的节奏。
+description_en: 'Shanghai Bund seen from the French Concession (an unknown maker, 1934) sits under the human world: China,
+  postcard, streets theme. It can be set against works on the streets theme from other periods to see how a different postcard
+  treats the same subject.'
+why_here_zh: 把Shanghai Bund seen from the French Concession（佚名，1934）放进中国序列，既补明信片样本，也给街巷题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: Placed in the China sequence, Shanghai Bund seen from the French Concession (an unknown maker, 1934) adds a postcard
+  sample and a reference point for the streets theme; read with works from the same region and beyond, the thread becomes
+  fuller.
 story_routes:
 - pilgrimage-trade-colonization
 technique_tags:
@@ -116,14 +113,17 @@ related:
 - curated-chn-1900-a-cantonese-boat-girl-john-thoms-649d5c
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
-purpose_en: Adds a 明信片 sample to the 中国 sequence, dated 1934, for comparison with related works across periods.
+purpose_en: Adds an unknown maker's Shanghai Bund seen from the French Concession (1934) to the China sequence as a further
+  postcard sample to read alongside related works.
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件明信片样本，年代著录为1934，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 中国序列的一件明信片样本：Shanghai Bund seen from the French Concession，1934，可与同地区及跨时段的街巷题材作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Shanghai Bund seen from the French Con](https://photo20c.chenhua.net/photos/1930s/auto-3a8a56c0-b048ee8b.jpg)

@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Baker_Street_Waterloo_Railway_platform_March_1906_(cropped).jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Centenary_sign_outside_Baker_Street_tube_station,_central_London.jpg
 chapters:
 - title: 缘起
   text: 截至2022年初，伦敦地铁线网总计11条线路，长402公里（其中160公里在地下），合共272座营运中车站，每日载客量平均高达323万人。然而，地铁并未涵盖大伦敦南部的大部分地区；泰晤士河以南只有33个地铁站。2023/24 年，铁路客运量达11.81亿人次。2003年起，伦敦地铁成为伦敦交通局一部分，该公司同时管理市内巴士（包括伦敦著名的红色双层公交车）及伦敦地上铁系统。
@@ -44,9 +46,10 @@ chapters:
     caption: 伦敦地铁 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 83
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 伦敦地铁或伦敦地下铁（英语：London Underground）是英国英格兰东南部的城市轨道交通系统，服务范围包括大伦敦、白金汉郡、埃塞克斯郡及赫特福德郡。伦敦地铁是世界上最古老的地下铁系统，起源于1863年1月10日通车的大都会铁路，第一条运行地下电力牵引列车的线路则是1890年开通的城市及南伦敦铁路（现为北线的一部分）。 该系统的第一条隧道采用明挖回填法建造，位于地下浅层位置。较后通车、位于更深层的隧道直径更小、大致呈圆柱状，因此伦敦地铁在英语中别称“The Tube”（管子），名称来源于车辆在像管道一样的圆形隧道行驶。虽然名为“地下铁”，伦敦地铁的地底运行路段只占45%，伦敦城中心以外的路段大部分为地面或高架路段。

@@ -76,18 +76,14 @@ note: '一张 1863 至 1870 年间拍摄的南亚纪实照片：从拉合尔（L
   看这张照片先找城市与河流的关系：拉合尔依拉维河而生，河与城墙构成城市的骨架；再看画面里的新旧建筑——英国改造留下的痕迹与旧城的肌理同框。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《View of the City of Lahore Taken from the Roof of the Palace in the Fort》，作者或署名为Samuel
-  Bourne，年代著录为1863–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photograph of South Asia taken between 1863 and 1870: a view of the city from the rooftops
-  of Lahore''s Fort Palace. Attributed to British photographer Samuel Bourne (1834–1912), now in the collection of the Cleveland
-  Museum of Art (No. 2024.5.26), open under CC0.
-
-  Bourne was a representative figure in Indian travel photography in the 1860s, and Lahore was an important city on his itinerary:
-  this ancient Punjabi city was undergoing transformation after the British annexation, and walls, forts and new cities coexisted.
-  Viewing from the rooftops of castles and palaces was a classic p'
-why_here_zh: 《View of the City of Lahore Taken from the Roof of 》（Samuel Bourne，1863–70）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: View of the City of Lahore Taken from the Roof of the Palace in the Fo (Samuel Bourne, 1863–70) adds a 纪实照片 sample
-  to the 南亚 sequence for comparison across periods, media and visual conventions.
+description_zh: View of the City of Lahore Taken from the Roof of the Palace in the Fort（Samuel Bourne，1863–70）——南亚的纪实照片，街巷题材，列在人间主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: View of the City of Lahore Taken from the Roof of the Palace in the Fort (Samuel Bourne, 1863–70) is a documentary
+  photograph work from South Asia, belonging to the streets theme under the human world. Look first at how the subject is
+  arranged and how the surface of the documentary photograph is handled; title, maker and date follow the source record.
+why_here_zh: 南亚序列收下View of the City of Lahore Taken from the Roof of the Palace in the Fort（Samuel Bourne，1863–70），看的是它以纪实照片处理街巷题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: The South Asia sequence keeps View of the City of Lahore Taken from the Roof of the Palace in the Fort (Samuel
+  Bourne, 1863–70) for its documentary photograph handling of the streets theme; set beside neighbouring periods in the same
+  sequence, both change and continuity come into view.
 story_routes:
 - feast-chess-market
 technique_tags:
@@ -109,14 +105,17 @@ related:
 - aic-darjeeling-india-1860
 - cma-bullock-cart-delhi-1863
 - cma-shimla-and-the-taj-mahal-1860
-purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated 1863–70, for comparison with related works across periods.
+purpose_en: View of the City of Lahore Taken from the Roof of the Palace in the Fort (Samuel Bourne, 1863–70) joins the South
+  Asia sequence as a documentary photograph point of reference on the streets theme.
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为1863–70，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 南亚序列的一件纪实照片样本：View of the City of Lahore Taken from the Roof of the Palace in the Fort，1863–70，可与同地区及跨时段的街巷题材作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![View of the City of Lahore Taken from the Roof of the Palace in the Fo](https://photo19c.chenhua.net/photos/1860s/cle-d8aa10cc-b65b0261.jpg)

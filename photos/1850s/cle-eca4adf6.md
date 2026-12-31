@@ -74,17 +74,14 @@ note: '一张约 1855 年的照片：题名「通往温泉镇之路，比利牛�
   看这张照片先找路的消失点：道路如何被引向山口与远景——山路的构图永远在「路」与「目的地」之间做文章，recto 与 verso 的对照更是难得的观看游戏。温泉镇在 19 世纪中叶是比利牛斯山麓的疗养地，山路影像因此兼有地理记录与社交风景的双重心境。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Road to Eaux-Chaudes, Pyrenees (recto)》，作者或署名为Farnham Maxwell Lyte，年代著录为c. 1855。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo from about 1855: titled "Road to Eaux-Chaudes, Pyrenees, recto" (Road to Eaux-Chaudes, Pyrenees,
-  recto), the main subject of the picture is the road from the Pyrenees to the town of Spa. Recorded as Farnham Maxwell Lyte
-  (1828–1906), British photographer, now in the collection of the Cleveland Museum of Art, no. 1995.180.a, open to CC0; the
-  recto (front) in the title suggests that this may be the front of a double-sided photograph or albumen card, the reverse,
-  or otherwise recorded.
-
-  Lyte was a British photographer who had been active in the south of France for a long time. He captured t'
-why_here_zh: 《Road to Eaux-Chaudes, Pyrenees (recto)》（Farnham Maxwell Lyte，c. 1855）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Road to Eaux-Chaudes, Pyrenees (recto) (Farnham Maxwell Lyte, c. 1855) adds a 纪实照片 sample to the 跨地域 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Road to Eaux-Chaudes, Pyrenees (recto)由Farnham Maxwell Lyte作于c. 1855，跨地域，纪实照片，街巷题材。它被放进人间主题与跨地域序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: Road to Eaux-Chaudes, Pyrenees (recto), made by Farnham Maxwell Lyte in c. 1855, is from a transregional context,
+  in documentary photograph, on the streets theme. It sits within the human world and the transregional sequence, to be read
+  beside works of the same region and of other periods; details follow the source page.
+why_here_zh: 选入Road to Eaux-Chaudes, Pyrenees (recto)，是为了给跨地域序列的街巷题材补一件纪实照片（Farnham Maxwell Lyte，c. 1855）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: 'Adding Road to Eaux-Chaudes, Pyrenees (recto) (Farnham Maxwell Lyte, c. 1855) to the transregional sequence
+  has to do with documentary photograph and streets: it gives this thread one more comparable work and gives transregional
+  comparison a foothold.'
 story_routes:
 - pilgrimage-trade-court
 technique_tags:
@@ -106,14 +103,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated c. 1855, for comparison with related works across periods.
+purpose_en: Road to Eaux-Chaudes, Pyrenees (recto) (Farnham Maxwell Lyte, c. 1855) fills a documentary photograph place in
+  the transregional sequence, allowing comparison of composition and materials.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为c. 1855，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Road to Eaux-Chaudes, Pyrenees (recto)为跨地域序列的纪实照片注脚：Farnham Maxwell Lyte，c. 1855，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Road to Eaux-Chaudes, Pyrenees (recto)](https://photo19c.chenhua.net/photos/1850s/cle-eca4adf6-88d757fa.jpg)

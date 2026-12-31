@@ -48,18 +48,14 @@ event_group_topic: 纽约三角内衣工厂火灾
 event_group_size: 6
 event_audit_review_status: ai_heuristic
 image_sha256: 01813b4eeb8ac93c47e54878c73cbefcea02872b3f340513838ff007c242dbb2
-description_zh: 本页是一件收录于世界图像序列的摄影文献《纽约三角内衣工厂火灾 · 影像 6》，作者或署名为Remember the Triangle Fire Coalition，年代著录为1934-03-25。它来自Commons，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Historical images related to the "New York Triangle Bra Factory Fire". Source: Wikimedia Commons. Second
-  theme: Another historical clue from the same day.
-
-  This is a related historical image on the theme of "New York''s Triangle Bra Factory Fire" on March 25, 1934. Judging from
-  the file name, it is the "Triangle33" image, from the "Remember the Triangle Fire Coalition" (Remember the Triangle Fire
-  Coalition); the record is signed Remember the Triangle Fire Coalition, sourced from Wikimedia Commons, CC0 license.
-
-  The image and theme are "Disaster and its remembrance": "Remembering the Triangle Fire'
-why_here_zh: 《纽约三角内衣工厂火灾 · 影像 6》（Remember the Triangle Fire C，1934-03-25）为世界序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 纽约三角内衣工厂火灾 · 影像 6 (Remember the Triangle Fire Coalitio, 1934-03-25) adds a 摄影 sample to the 世界 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: 纽约三角内衣工厂火灾 · 影像 6（Remember the Triangle Fire Coalition，1934-03-25）以摄影完成，属于世界的事件题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: 纽约三角内衣工厂火灾 · 影像 6 (Remember the Triangle Fire Coalition, 1934-03-25) — photography from around the world,
+  events theme, listed under history. Composition, light and material can all serve as entry points for comparison with other
+  works in the sequence.
+why_here_zh: 给世界序列添上纽约三角内衣工厂火灾 · 影像 6（Remember the Triangle Fire Coalition，1934-03-25），理由与摄影和事件有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: In the worldwide sequence, 纽约三角内衣工厂火灾 · 影像 6 (Remember the Triangle Fire Coalition, 1934-03-25) serves as an
+  example of photography and events imagery; set against works from the same region and elsewhere, it shows how photography
+  conventions carried on and changed over time.
 story_routes:
 - feast-chess-market
 technique_tags:
@@ -81,7 +77,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 摄影 sample to the 世界 sequence, dated 1934-03-25, for comparison with related works across periods.
+purpose_en: Within the worldwide sequence, 纽约三角内衣工厂火灾 · 影像 6 (Remember the Triangle Fire Coalition, 1934-03-25) provides a
+  photography point of comparison on the events theme.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 20century
@@ -92,10 +89,12 @@ image_bytes: 305252
 image_original_sha256: 9e799cae5e834450c197823e3e20077b418b037643f5943757a85ced72b55c65
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为世界图像序列补充一件摄影样本，年代著录为1934-03-25，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以纽约三角内衣工厂火灾 · 影像 6（Remember the Triangle Fire Coalition，1934-03-25）补入世界序列，用来观察摄影在同一地区不同年代的变化。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 与「纽约三角内衣工厂火灾」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。

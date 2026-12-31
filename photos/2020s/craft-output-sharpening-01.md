@@ -73,17 +73,16 @@ note: '一张 2021 年 4 月 4 日中午拍摄的微距照片：白鸽羽毛羽�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 185b84e5aa19b232bd52e242b0741694e4d27403542be923901aec90b4aedd71
-description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《白羽羽轴微距》，作者或署名为Franz van Duns，年代著录为2021-04-04 12:51:13。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A macro photo taken at noon on April 4, 2021: details of the feather rachis of a white pigeon - the barbs
-  are arranged parallel and the fracture is clear, photographed by Franz van Duns, licensed under CC BY-SA 4.0; the title
-  of the source site fully describes the 3x magnification and high-resolution output.
-
-  The original note reads "the touchstone of output sharpening": the sharpness of macro is the touchstone of output sharpening,
-  and halo has nowhere to hide here. The enlarged details are both under-sharpened and over-sharpened, and must be sharpened
-  according to size before output - screen'
-why_here_zh: 《白羽羽轴微距》（Franz van Duns，2021-04-04 12:51:13）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Detail of white dove feather - rhachis with gap between barbs - DSG210 (Franz van Duns, 2021-04-04 12:51:13)
-  adds a 彩色照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: Detail of white dove feather - rhachis with gap between barbs - DSG2101-1 - 2021-04-04 (magnification ratio
+  3x - HiRes).jpg（Franz van Duns，2021-04-04 12:51:13）收在技艺主题之下，跨地域，彩色照片，技艺题材。它可与同地区及跨年代的技艺题材作品对照，看同一种题材怎样被不同的彩色照片处理。
+description_en: 'Detail of white dove feather - rhachis with gap between barbs - DSG2101-1 - 2021-04-04 (magnification ratio
+  3x - HiRes).jpg (Franz van Duns, 2021-04-04 12:51:13) is executed in colour photograph and belongs to the 技艺 theme of transregional.
+  There is much to compare: the placing of the subject, the handling of empty space and the texture of the material.'
+why_here_zh: 选入Detail of white dove feather - rhachis with gap between barbs - DSG2101-1 - 2021-04-04 (magnification ratio
+  3x - HiRes).jpg，是为了给跨地域序列的技艺题材补一件彩色照片（Franz van Duns，2021-04-04 12:51:13）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: 'Two things secure Detail of white dove feather - rhachis with gap between barbs - DSG2101-1 - 2021-04-04 (magnification
+  ratio 3x - HiRes).jpg (Franz van Duns, 2021-04-04 12:51:13) its place in the transregional sequence: its colour photograph
+  medium and its comparability on the 技艺 theme; set with works from elsewhere, photography traditions can be seen in flux.'
 story_routes:
 - sky-sea-mountain-sublime
 technique_tags:
@@ -105,7 +104,9 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2021-04-04 12:51:13, for comparison with related works across periods.
+purpose_en: Brings Detail of white dove feather - rhachis with gap between barbs - DSG2101-1 - 2021-04-04 (magnification ratio
+  3x - HiRes).jpg (Franz van Duns, 2021-04-04 12:51:13) into the transregional sequence as a colour photograph reference point
+  for the 技艺 theme.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -116,10 +117,13 @@ image_bytes: 614283
 image_original_sha256: dc8fa6d95c6cc715a487a4288e2efa9efc651226ed4a0be65d5bc9e046f97bff
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2021-04-04 12:51:13，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Detail of white dove feather - rhachis with gap between barbs - DSG2101-1 - 2021-04-04 (magnification ratio 3x
+  - HiRes).jpg（Franz van Duns，2021-04-04 12:51:13）是跨地域序列新收的彩色照片样本，可与技艺主题下的其他作品互看。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![白羽羽轴微距](https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Detail_of_white_dove_feather_-_rhachis_with_gap_between_barbs_-_DSG2101-1_-_2021-04-04_%28magnification_ratio_3x_-_HiRes%29.jpg/1920px-Detail_of_white_dove_feather_-_rhachis_with_gap_between_barbs_-_DSG2101-1_-_2021-04-04_%28magnification_ratio_3x_-_HiRes%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)

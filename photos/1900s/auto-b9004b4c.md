@@ -82,17 +82,14 @@ note: '一张 1900 年的纪实照片：1900 年巴黎世界博览会的业余�
   年世博会期间，业余摄影相册是常见的纪念品形式：游客在场馆间拍摄数十张照片，装册后带回或寄出。这批相册记录了世博会的观众视角——他们看什么、怎么拍。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Album photographique amateur de l'Exposition Universelle de 1900 Maroc, Paris Mu》，作者或署名为Anonyme，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo from 1900: a frame from an amateur photography album of the 1900 Paris World''s Fair,
-  dedicated to Morocco. Record signed by Anonyme, collected by the Museum of Paris, France, No. 20230901200835, silver salt
-  print (gélatino-bromure d’argent) on paper, CC0 open.
-
-  The source station records explain the form: Album photographique, taken in 1900, at a location related to the World Expo.
-  Amateur photography at the World Expo is early evidence of the history of mass tourism: ordinary tourists used cameras to
-  record exhibits and buildings, and these images, together with the works o'
-why_here_zh: 《Album photographique amateur de l'Exposition Unive》（Anonyme，1900）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Album photographique amateur de l'Exposition Universelle de 1900 Maroc (Anonyme, 1900) adds a 纪实照片 sample to
-  the 欧洲 sequence for comparison across periods, media and visual conventions.
+description_zh: Album photographique amateur de l'Exposition Universelle de 1900 Maroc, Paris Musées 20230901200835由Anonyme作于1900，欧洲，纪实照片，街巷题材。它被放进人间主题与欧洲序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: The Europe work Album photographique amateur de l'Exposition Universelle de 1900 Maroc, Paris Musées 20230901200835
+  (Anonyme, 1900) is made in documentary photograph. Note the arrangement of the subject, the setting behind it, and the grain
+  and marks particular to the documentary photograph.
+why_here_zh: Album photographique amateur de l'Exposition Universelle de 1900 Maroc, Paris Musées 20230901200835（Anonyme，1900）被收进欧洲序列，看重的是它的纪实照片质地与街巷题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: Placed in the Europe sequence, Album photographique amateur de l'Exposition Universelle de 1900 Maroc, Paris
+  Musées 20230901200835 (Anonyme, 1900) adds a documentary photograph sample and a reference point for the streets theme;
+  read with works from the same region and beyond, the thread becomes fuller.
 story_routes:
 - children-mothers-family
 technique_tags:
@@ -114,14 +111,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Album photographique amateur de l'Exposition Universelle de 1900 Maroc, Paris Musées 20230901200835 (Anonyme,
+  1900) takes a documentary photograph spot in the Europe sequence, linking works of the same region across periods.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看欧洲纪实照片在这一时期的样子，可以把Album photographique amateur de l'Exposition Universelle de 1900 Maroc, Paris Musées 20230901200835（Anonyme，1900）与同序列作品对照着读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Album photographique amateur de l'Expo](https://photo20c.chenhua.net/photos/1900s/auto-b9004b4c-606b8b21.jpg)

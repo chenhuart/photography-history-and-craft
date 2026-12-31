@@ -70,17 +70,13 @@ note: '一张 2023 年 10 月 3 日拍摄的镜头照片：Argus Sandmar 100mm �
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 9c037a1e4e2361ad7021802a8b10784be50f26fc3b45250ac055b97578ea5265
-description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《Argus Sandmar 100mm 镜头》，作者或署名为책읽는달팽，年代著录为2023-10-03。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A lens photo taken on October 3, 2023: Argus Sandmar 100mm telephoto lens, recorded with signature 책읽는달팽,
-  licensed under CC BY-SA 4.0; the title of the source site is "Argus Sandmar 100mm telephoto lens".
-
-  The original note reads "witness of postwar German production": produced in Germany during the Allied occupation after World
-  War II. A telephoto lens compresses space and exaggerates the background: at the same distance, telephoto brings the distance
-  closer and flattens the front and rear scenery; the core of 135mm, 200mm portrait telephoto and sports telephoto is "isolation"
-  - to separate th'
-why_here_zh: 《Argus Sandmar 100mm 镜头》（책읽는달팽，2023-10-03）为欧洲序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Argus Sandmar 100mm Telephoto Lens.jpg (책읽는달팽, 2023-10-03) adds a 彩色照片 sample to the 欧洲 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Argus Sandmar 100mm Telephoto Lens.jpg（책읽는달팽，2023-10-03）收在技艺主题之下，欧洲，彩色照片，技艺题材。它可与同地区及跨年代的技艺题材作品对照，看同一种题材怎样被不同的彩色照片处理。
+description_en: A colour photograph work from Europe, Argus Sandmar 100mm Telephoto Lens.jpg (책읽는달팽, 2023-10-03) presents
+  the 技艺 theme under craft. Find where the eye settles first, then see how the colour photograph surface changes the pace
+  of looking.
+why_here_zh: 把Argus Sandmar 100mm Telephoto Lens.jpg（책읽는달팽，2023-10-03）放进欧洲序列，既补彩色照片样本，也给技艺题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: Placed in the Europe sequence, Argus Sandmar 100mm Telephoto Lens.jpg (책읽는달팽, 2023-10-03) adds a colour photograph
+  sample and a reference point for the 技艺 theme; read with works from the same region and beyond, the thread becomes fuller.
 story_routes:
 - nature
 technique_tags:
@@ -102,7 +98,8 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated 2023-10-03, for comparison with related works across periods.
+purpose_en: Adds 책읽는달팽's Argus Sandmar 100mm Telephoto Lens.jpg (2023-10-03) to the Europe sequence as a further colour photograph
+  sample to read alongside related works.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -113,10 +110,12 @@ image_bytes: 336470
 image_original_sha256: 38c09df5c8bb435896344a85417524328d34b36cfd371bea5d239fbcd59ae524
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件彩色照片样本，年代著录为2023-10-03，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看欧洲彩色照片在这一时期的样子，可以把Argus Sandmar 100mm Telephoto Lens.jpg（책읽는달팽，2023-10-03）与同序列作品对照着读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

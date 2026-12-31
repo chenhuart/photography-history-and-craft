@@ -84,17 +84,13 @@ note: '一张 1900 年的黑白纪实照片：《西雅图每日时报》（The 
   看这张照片先找招牌与橱窗：一家报纸的门面，就是它在城市商业街上的位置。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Seattle Daily Times office - 1900》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1900 black-and-white documentary photo of The Seattle Daily Times business department, author unknown,
-  from the 1900 commemorative book Seattle and the Orient. Recorded in the edition edited by Alfred D. Bowen, photo unattributed,
-  public domain.
-
-  The source notes: This photo appears in the volume’s lengthy section on The Daily Times—the newspaper itself that published
-  this commemorative volume; in 1900 the Times was located in the Boston Block on the southeast corner of Second Avenue and
-  Columbia Street in Seattle. The Times is the predecessor of the current "Seattle Times". The turn of the c'
-why_here_zh: 《Seattle Daily Times office - 1900》（作者不详（源站未著录），1900）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Seattle Daily Times office - 1900 (作者不详（源站未著录）, 1900) adds a 纪实照片 sample to the 北美 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: 佚名的Seattle Daily Times office - 1900（1900）以纪实照片呈现劳作题材，属于北美的人间一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: Seattle Daily Times office - 1900 (an unknown maker, 1900) comes from North America and is made in documentary
+  photograph. It belongs to the labour theme under the human world; read with other entries for differences in composition,
+  light and material.
+why_here_zh: Seattle Daily Times office - 1900（佚名，1900）之所以在北美序列里，是因为它把劳作题材做成了纪实照片的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: 'Seattle Daily Times office - 1900 (an unknown maker, 1900) joins the North America sequence because it pairs
+  documentary photograph with the labour theme: it can be read against entries from other periods and other regions alike.'
 story_routes:
 - gold-screen-decoration
 technique_tags:
@@ -116,14 +112,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Within the North America sequence, Seattle Daily Times office - 1900 (an unknown maker, 1900) provides a documentary
+  photograph point of comparison on the labour theme.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Seattle Daily Times office - 1900（佚名，1900）是北美序列新收的纪实照片样本，可与人间主题下的其他作品互看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Seattle Daily Times office - 1900](https://photo20c.chenhua.net/photos/1900s/auto-4ac6743b-8049df3d.jpg)

@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Campus_Martius,_Detroit,_MI.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Coleman_A._Young_Municipal_Center_2025.jpg
 chapters:
 - title: 缘起
   text: 1701年，凯迪拉克爵士安托万·德·拉·莫特以路易十四的海军大臣蓬查特兰伯爵（Louis Phélypeaux, comte de Pontchartrain）为名，在此建立了底特律河畔蓬查特兰堡，这是底特律城市的原型在十九世纪末和二十世纪初，它成为五大湖地区中心的重要工业中心。随着20世纪初汽车工业的扩张，该市的人口在1920年成为全国第四大城市，仅次于纽约、芝加哥和费城。随着底特律工业化的腾飞，底特律河成为世界上最繁忙的商业中心。海峡每年通过底特律向世界各地运送超过6500万吨的航运贸易；货运吞吐量是纽约的三倍多，伦敦的四倍左右。到1940年代，该市的人口仍然是全国第四大城市。
@@ -44,9 +46,10 @@ chapters:
     caption: 底特律 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 83
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 底特律（英语：Detroit，发音：/dɪˈtrɔɪt/）为美国密歇根州最大城市及韦恩县的县治，位于五大湖区连接圣克莱尔湖和伊利湖的底特律河（法语：Rivière du Détroit，意为“海峡河”，亦为市名起源）沿岸，属于五大湖区城市群，与加拿大安大略省边境城市温莎接壤。底特律大都市统计区人口约439万，联合统计区人口约542万，是五大湖区仅次于芝加哥大都市区的第二大、全美第14大都会区。邻近的加拿大温莎都会区人口则达42万人，是加拿大第16大都会区。底特律-温莎边境是北美洲第二繁忙的国际过境点，仅次于加州和墨西哥边境的圣迭戈-蒂华纳。 底特律都市区经济上同样是五大湖地区的第二大区域经济体，拥有17家财富世界500强企业。底特律是底特律河上的主要港口，是连接五大湖系统和圣劳伦斯航道的四大湖峡之一。底特律历史上以汽车制造及研发中心而闻名，美国传统三大汽车制造商—通用汽车、福特汽车和克莱斯勒（今斯泰兰蒂斯北美分部）的全球总部都设在底特律大都会区。 截至2007年，底特律大都会区的出口额在全美310个都会区中排名第一。底特律都会韦恩县机场是美国最重要的航空枢纽之一。

@@ -82,17 +82,14 @@ note: '一张 1937 年 5 月 6 日（拍摄于 5 月 7 日归档）的新闻照�
   看这张照片先找戴白帽的人员——灾难现场的角色分布；一张照片里的火与人群，是飞艇时代终点的完整叙事。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Flaming Hindenburg wreckage 1937》，作者或署名为International News Soundphoto，年代著录为1937。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A press photo from May 6, 1937 (taken and filed on May 7): the burning wreckage of the Hindenburg. Photography
-  from International News Soundphoto; Source website account: The wreckage of the airship is burning on the ground in Lakehurst,
-  New Jersey. People wearing white hats can be seen in the lower left corner of the picture, suspected to be sailors from
-  the Lakehurst Navy. Image is in the public domain via Wikimedia Commons.
-
-  The picture is dominated by burning wreckage: flames on the ground, wreckage components and people wearing white hats constitute
-  the scene; the descriptions of the white'
-why_here_zh: 《Flaming Hindenburg wreckage 1937》（International News Soundphot，1937）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Flaming Hindenburg wreckage 1937 (International News Soundphoto, 1937) adds a 纪实照片 sample to the 跨地域 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: 跨地域的灾变题材作品Flaming Hindenburg wreckage 1937（International News Soundphoto，1937）以纪实照片完成。读这张图时不妨留意主体的安排、背景的衬托，以及纪实照片特有的质感与痕迹。
+description_en: 'Flaming Hindenburg wreckage 1937 (International News Soundphoto, 1937) is executed in documentary photograph
+  and belongs to the disasters theme of transregional. There is much to compare: the placing of the subject, the handling
+  of empty space and the texture of the material.'
+why_here_zh: 跨地域序列收下Flaming Hindenburg wreckage 1937（International News Soundphoto，1937），看的是它以纪实照片处理灾变题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: Placed in the transregional sequence, Flaming Hindenburg wreckage 1937 (International News Soundphoto, 1937)
+  adds a documentary photograph sample and a reference point for the disasters theme; read with works from the same region
+  and beyond, the thread becomes fuller.
 story_routes:
 - pilgrimage-trade-court
 technique_tags:
@@ -114,14 +111,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1937, for comparison with related works across periods.
+purpose_en: In the transregional sequence, Flaming Hindenburg wreckage 1937 (International News Soundphoto, 1937) serves as
+  a documentary photograph example of disasters imagery.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1937，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Flaming Hindenburg wreckage 1937（International News Soundphoto，1937）放进跨地域摄影的灾变线索，与同序列的纪实照片作品互相参看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Flaming Hindenburg wreckage 1937](https://photo20c.chenhua.net/photos/1930s/auto-b3049cf6-f28bc071.jpg)

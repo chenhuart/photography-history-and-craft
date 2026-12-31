@@ -67,15 +67,12 @@ note: "一张 2008 年 5 月 26 日由 Daniel Schwen 拍摄的帝国大厦全景
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 8036a6ff5359ce64735e1c630c663c4b055ea0cf986455b0e61b11de4673f590
-description_zh: 本页是一件收录于北美图像序列的彩色照片文献《帝国大厦全景 HDR》，作者或署名为Daniel Schwen，年代著录为2008-05-26。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A panoramic HDR mosaic of the Empire State Building taken by Daniel Schwen on May 26, 2008: Recorded via
-  Wikimedia Commons, licensed under CC BY-SA 4.0. The picture shows a panoramic image of the Empire State Building - multi-frame
-  synthesis and panoramic splicing: the bracketed exposure sequence suppresses the highlights and shadows, and the panoramic
-  splicing expands the field of view. Simultaneous suppression of the sky and the ground is a common practice for urban themes
-  and sunrise and sunset. The light ratio and field of view that cannot be accommodated in a single frame are solved at th'
-why_here_zh: 《帝国大厦全景 HDR》（Daniel Schwen，2008-05-26）为北美序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Empire State Building pano.jpg (Daniel Schwen, 2008-05-26) adds a 彩色照片 sample to the 北美 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: 北美的技艺主题下收有街巷题材的彩色照片作品Empire State Building pano.jpg（Daniel Schwen，2008-05-26）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: The North America work Empire State Building pano.jpg (Daniel Schwen, 2008-05-26) is made in colour photograph.
+  Note the arrangement of the subject, the setting behind it, and the grain and marks particular to the colour photograph.
+why_here_zh: Empire State Building pano.jpg（Daniel Schwen，2008-05-26）在北美序列中的位置由两点决定：彩色照片的媒材身份，以及街巷题材上的可比性；与跨地区作品并置，可见摄影传统的流变。
+why_here_en: 'Empire State Building pano.jpg (Daniel Schwen, 2008-05-26) joins the North America sequence because it pairs
+  colour photograph with the streets theme: it can be read against entries from other periods and other regions alike.'
 story_routes:
 - city-streets
 technique_tags:
@@ -97,7 +94,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 北美 sequence, dated 2008-05-26, for comparison with related works across periods.
+purpose_en: 'A colour photograph entry for the North America sequence: Empire State Building pano.jpg (Daniel Schwen, 2008-05-26),
+  set beside works of the same region and period.'
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -108,10 +106,12 @@ image_bytes: 286788
 image_original_sha256: 7397d676db3307c724d2bef6d5247423e6640487743a923f516d343332ec588a
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件彩色照片样本，年代著录为2008-05-26，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Empire State Building pano.jpg（Daniel Schwen，2008-05-26）补入北美序列，用来观察彩色照片在同一地区不同年代的变化。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

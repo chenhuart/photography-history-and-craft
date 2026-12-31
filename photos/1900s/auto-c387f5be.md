@@ -74,17 +74,14 @@ note: '一张约 1900 年的纪实照片：Constitución 车站的乘客。记�
   源站著录很简短：Constitución 火车站，约 1900 年。与同批次另一张站台影像同属一组记录：车站、乘客、月台，构成布宜诺斯艾利斯铁路交通的日常档案。Constitución 车站自 19 世纪末启用以来就是阿根廷铁路网的重要节点。看这张照片先注意乘客与列车的关系，再找车站建筑的细节——同一车站的不同瞬间，拼合起来就是铁路时代的城市记忆。与同组的站台影像相对，这张照片的记录角度略有不同。成组的同类影像让研究者可以做对比阅读：同一车站、不同瞬间，拼合起来就是一部车站微历史。成组的车站影像让研究者可以做对比阅读：同一站台、不同瞬间，人群与列车的关系各有不同。这类组照的价值正在它的重复性——重复中藏着车站的日常节奏。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Estacion constitucion pasajeros c1900》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo circa 1900: Passengers at Constitución Station. The record is attributed to an unknown
-  author, released via Wikimedia Commons, and is in the public domain.
-
-  The source station description is brief: Constitución Railway Station, c. 1900. Together with another platform image from
-  the same batch, it belongs to the same group of records: station, passengers, and platform, forming the daily archive of
-  rail traffic in Buenos Aires. Constitución Station has been an important node in Argentina''s railway network since its
-  opening in the late 19th century. When looking at this photo,'
-why_here_zh: 《Estacion constitucion pasajeros c1900》（作者不详（源站未著录），1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Estacion constitucion pasajeros c1900 (作者不详（源站未著录）, 1900) adds a 纪实照片 sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Estacion constitucion pasajeros c1900（佚名，1900）为跨地域的纪实照片作品，题材属街巷，与同序列的人间主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: 'Estacion constitucion pasajeros c1900 (an unknown maker, 1900) is executed in documentary photograph and
+  belongs to the streets theme of transregional. There is much to compare: the placing of the subject, the handling of empty
+  space and the texture of the material.'
+why_here_zh: Estacion constitucion pasajeros c1900（佚名，1900）之所以在跨地域序列里，是因为它把街巷题材做成了纪实照片的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: 'Two things secure Estacion constitucion pasajeros c1900 (an unknown maker, 1900) its place in the transregional
+  sequence: its documentary photograph medium and its comparability on the streets theme; set with works from elsewhere, photography
+  traditions can be seen in flux.'
 story_routes:
 - faith
 technique_tags:
@@ -106,14 +103,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: In the transregional sequence, Estacion constitucion pasajeros c1900 (an unknown maker, 1900) serves as a documentary
+  photograph example of streets imagery.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 在跨地域街巷线索里加入Estacion constitucion pasajeros c1900（佚名，1900），作为纪实照片的一例与同序列作品互证。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Estacion constitucion pasajeros c1900](https://photo20c.chenhua.net/photos/1900s/auto-c387f5be-108ef740.jpg)

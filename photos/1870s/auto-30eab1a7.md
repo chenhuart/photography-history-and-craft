@@ -89,17 +89,17 @@ note: '一张 1870 年的东南亚纪实照片：从皇家船坞（Royal Dock Ya
   看这张照片先找河岸的层次：船、码头与建筑的排列；再看船坞位置——照片的视角即权力视角，从船坞望出去，看到的是贸易与军事的复合空间。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于东南亚图像序列的纪实照片文献《Menam-rivier in Bangkok met gebouwen en boten, gezien vanaf de Royal Dock Yard M》，作者或署名为Rijksmuseum，年代著录为1870。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo of Southeast Asia from 1870: View of Bangkok''s Menam River from the Royal Dock Yard,
-  showing buildings and ships along the coast. Record from the Rijksmuseum of the Netherlands (no. RP-F-F01197-X), part of
-  the album "50 Frames from Travels in Southeast Asia", stamped G.R. Lambert Singapore, open under CC0.
-
-  The source catalog states: The front of the photo is stamped by G.R. Lambert in Singapore and belongs to a 50-frame Southeast
-  Asia travel album; the picture shows a view of the Chao Phraya River, starting from the Royal Dockyard, with buildings and
-  ships on the river bank'
-why_here_zh: 《Menam-rivier in Bangkok met gebouwen en boten, gez》（Rijksmuseum，1870）为东南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Menam-rivier in Bangkok met gebouwen en boten, gezien vanaf de Royal D (Rijksmuseum, 1870) adds a 纪实照片 sample
-  to the 东南亚 sequence for comparison across periods, media and visual conventions.
+description_zh: 东南亚的天地主题下收有风景题材的纪实照片作品Menam-rivier in Bangkok met gebouwen en boten, gezien vanaf de Royal Dock Yard Menam
+  River from the Royal Dock Yard, B(..)ok（Rijksmuseum，1870）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: Under the cosmos comes the documentary photograph work Menam-rivier in Bangkok met gebouwen en boten, gezien
+  vanaf de Royal Dock Yard Menam River from the Royal Dock Yard, B(..)ok (Rijksmuseum, 1870) from Southeast Asia, on the landscape
+  theme. Watch how the eye is led, how light and dark are spread, and how the surface of the material reads.
+why_here_zh: Menam-rivier in Bangkok met gebouwen en boten, gezien vanaf de Royal Dock Yard Menam River from the Royal Dock
+  Yard, B(..)ok（Rijksmuseum，1870）被收进东南亚序列，看重的是它的纪实照片质地与风景题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: 'Two things secure Menam-rivier in Bangkok met gebouwen en boten, gezien vanaf de Royal Dock Yard Menam River
+  from the Royal Dock Yard, B(..)ok (Rijksmuseum, 1870) its place in the Southeast Asia sequence: its documentary photograph
+  medium and its comparability on the landscape theme; set with works from elsewhere, photography traditions can be seen in
+  flux.'
 story_routes:
 - africa-latinamerica-oceania
 technique_tags:
@@ -121,14 +121,19 @@ related:
 - curated-sea-1860-samurai-with-sword-e86821
 - curated-sea-1890-burmese-paddy-boat-photograph-by-980b33
 - curated-sea-1895-burmese-man-fbe393
-purpose_en: Adds a 纪实照片 sample to the 东南亚 sequence, dated 1870, for comparison with related works across periods.
+purpose_en: Adds Rijksmuseum's Menam-rivier in Bangkok met gebouwen en boten, gezien vanaf de Royal Dock Yard Menam River
+  from the Royal Dock Yard, B(..)ok (1870) to the Southeast Asia sequence as a further documentary photograph sample to read
+  alongside related works.
 collection_tier: core
-purpose_zh: 为东南亚图像序列补充一件纪实照片样本，年代著录为1870，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 在东南亚风景线索里加入Menam-rivier in Bangkok met gebouwen en boten, gezien vanaf de Royal Dock Yard Menam River from the
+  Royal Dock Yard, B(..)ok（Rijksmuseum，1870），作为纪实照片的一例与同序列作品互证。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Menam-rivier in Bangkok met gebouwen e](https://photo19c.chenhua.net/photos/1870s/auto-30eab1a7-8d9629af.jpg)

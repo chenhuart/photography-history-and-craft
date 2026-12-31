@@ -84,16 +84,14 @@ note: '一张约 1909 至 1920 年间的照片：「Botafogo Bay, Rio de Janeiro
   看这张照片先注意海湾的水岸与山丘的关系：里约的城市依山海而建，BOTAFogo 湾的画面里，水面、坡地与建筑各就各位——一座城市的地理，就是它的照片构图。 里约的城市依山海而建，BOTAFogo 湾的画面里，水面、坡地与建筑各就各位——一座城市的地理，就是它的照片构图；海湾因此成为里约的名片。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于中南美图像序列的纪实照片文献《Botafogo Bay ca1910s Rio de Janeiro photo from USA Library of Congress 20412u》，作者或署名为作者不详（源站未著录），年代著录为1909。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph circa 1909-1920: "Botafogo Bay, Rio de Janeiro" - BOTAFogo Bay, Rio de Janeiro. Record from
-  the collection of the National Photo Company, Library of Congress, No. 20412u, glass dry plate negative (5 × 7 inches or
-  smaller), open through Wikimedia Commons, public domain; record author unknown, chronology according to the collection.
-
-  BOTA Fogo Bay is an integral part of the bay of Rio de Janeiro. At the turn of the century, Rio was in the process of modernizing
-  the capital. The National Photo Company is a long-established photography agency in Washington. Its inventory covers landsca'
-why_here_zh: 《Botafogo Bay ca1910s Rio de Janeiro photo from USA》（作者不详（源站未著录），1909）为中南美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Botafogo Bay ca1910s Rio de Janeiro photo from USA Library of Congress (作者不详（源站未著录）, 1909) adds a 纪实照片 sample
-  to the 中南美 sequence for comparison across periods, media and visual conventions.
+description_zh: 佚名的Botafogo Bay ca1910s Rio de Janeiro photo from USA Library of Congress 20412u（1909）以纪实照片呈现街巷题材，属于中南美的人间一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: A documentary photograph work from Central and South America, Botafogo Bay ca1910s Rio de Janeiro photo from
+  USA Library of Congress 20412u (an unknown maker, 1909) presents the streets theme under the human world. Find where the
+  eye settles first, then see how the documentary photograph surface changes the pace of looking.
+why_here_zh: 在中南美序列里，Botafogo Bay ca1910s Rio de Janeiro photo from USA Library of Congress 20412u（佚名，1909）是纪实照片与街巷题材的一件样本；与同地区及跨地域的作品对读，可看出中南美摄影在年代与媒介上的延续。
+why_here_en: 'Botafogo Bay ca1910s Rio de Janeiro photo from USA Library of Congress 20412u (an unknown maker, 1909) joins
+  the Central and South America sequence because it pairs documentary photograph with the streets theme: it can be read against
+  entries from other periods and other regions alike.'
 story_routes:
 - continuous-narrative
 technique_tags:
@@ -115,14 +113,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 中南美 sequence, dated 1909, for comparison with related works across periods.
+purpose_en: Adds a documentary photograph work to the Central and South America sequence — Botafogo Bay ca1910s Rio de Janeiro
+  photo from USA Library of Congress 20412u (an unknown maker, 1909) — for comparison with related entries.
 collection_tier: core
-purpose_zh: 为中南美图像序列补充一件纪实照片样本，年代著录为1909，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Botafogo Bay ca1910s Rio de Janeiro photo from USA Library of Congress 20412u（佚名，1909）补入中南美序列，用来观察纪实照片在同一地区不同年代的变化。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Botafogo Bay ca1910s Rio de Janeiro ph](https://photo20c.chenhua.net/photos/1900s/auto-0c1f34de-dd8ebb01.jpg)

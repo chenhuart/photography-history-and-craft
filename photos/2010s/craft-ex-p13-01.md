@@ -72,18 +72,14 @@ note: '一张 2015 年 5 月 15 日拍摄的黄蜂复眼微距照片，Nunzio Sa
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 351a7f8d6ee84a5ccfc01a1d7f647918a210de460f92d3b460c25f10315ca951
-description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《黄蜂复眼》，作者或署名为Nunzio Santisi，年代著录为2015-05-15 11:43:53。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A macro photo of a wasp''s compound eye taken on May 15, 2015, by Nunzio Santisi, licensed under CC BY-SA
-  4.0.
-
-  The original note puts it well: The entire imaging system is hidden in the small cell, and the sharpness of the macro is
-  tested with compound eyes as the ultimate test. The compound eye is composed of thousands of independent small eyes, each
-  with its own lens and photosensitive structure. This mosaic array is how the wasp sees the world, which is sensitive to
-  motion and has limited resolution. The inversion ring plus zoom is an entry-level solution for high-power magnification:
-  using'
-why_here_zh: 《黄蜂复眼》（Nunzio Santisi，2015-05-15 11:43:53）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Wasp eye.jpg (Nunzio Santisi, 2015-05-15 11:43:53) adds a 彩色照片 sample to the 跨地域 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: Nunzio Santisi的Wasp eye.jpg（2015-05-15 11:43:53）以彩色照片呈现技艺题材，属于跨地域的技艺一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: Wasp eye.jpg, made by Nunzio Santisi in 2015-05-15 11:43:53, is from a transregional context, in colour photograph,
+  on the 技艺 theme. It sits within craft and the transregional sequence, to be read beside works of the same region and of
+  other periods; details follow the source page.
+why_here_zh: 给跨地域序列添上Wasp eye.jpg（Nunzio Santisi，2015-05-15 11:43:53），理由与彩色照片和技艺有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: In the transregional sequence, Wasp eye.jpg (Nunzio Santisi, 2015-05-15 11:43:53) is used as a colour photograph
+  sample of the 技艺 theme; entries from the same region and from elsewhere can be set against it, making shifts in photography
+  tradition visible.
 story_routes:
 - continuous-narrative
 technique_tags:
@@ -105,7 +101,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2015-05-15 11:43:53, for comparison with related works across periods.
+purpose_en: Wasp eye.jpg (Nunzio Santisi, 2015-05-15 11:43:53) is added to the transregional sequence for its colour photograph
+  treatment of the 技艺 theme.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -116,10 +113,12 @@ image_bytes: 230917
 image_original_sha256: 1a0848e244b287665e835ff2584ad193299fa689441b232370fd8119167fb2f1
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2015-05-15 11:43:53，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看跨地域彩色照片在这一时期的样子，可以把Wasp eye.jpg（Nunzio Santisi，2015-05-15 11:43:53）与同序列作品对照着读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

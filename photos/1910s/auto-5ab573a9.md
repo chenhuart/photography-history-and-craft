@@ -73,16 +73,14 @@ image_processing: long-edge-1600-q82
 note: 一张 1910 年 3 月 15 日拍摄的纪实照片：格伦毛纺厂在春汛期间的近景，画面右侧是巴拉尔德一家住宅，以其独特的屋顶轮廓线与烟囱著称。作者不详，来源为维基共享资源，公有领域，照片后由社区博客数字化。春汛是依靠水力驱动的毛纺厂面临的季节性威胁：春季融雪与降雨让河流水位上升，厂房与住宅都暴露在洪水中；这张照片记录的正是洪水中的工厂与住宅，属于当时地方新闻摄影的记录方式。这类照片多为银盐印相，画面朴素、没有布置。看这张照片先找水面与建筑底部的边界——洪水淹到哪一层；再看厂房与住宅的屋顶轮廓差异，那是工业建筑与居住建筑在同一场洪水中的不同姿态，也是水力时代小镇生活的季节性风险记录。
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Glen Woollen Mills during spring flood》，作者或署名为作者不详（源站未著录），年代著录为1910。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo taken on March 15, 1910: a close-up view of the Glen Woolen Mill during the spring floods,
-  with the Ballard family home on the right, noted for its distinctive roofline and chimney. Author unknown, source Wikimedia
-  Commons, public domain, photo digitized by community blog. Spring floods are a seasonal threat faced by woolen mills that
-  rely on water power: snowmelt and rainfall in spring cause river water levels to rise, exposing factories and residences
-  to floods; this photo records the factories and residences in the flood, and it belongs to the recording method of local
-  n'
-why_here_zh: 《Glen Woollen Mills during spring flood》（作者不详（源站未著录），1910）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Glen Woollen Mills during spring flood (作者不详（源站未著录）, 1910) adds a 纪实照片 sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Glen Woollen Mills during spring flood（佚名，1910）是跨地域的一件纪实照片作品，题材属灾变，归在世事主题之下。看的时候可留意它怎样安排画面主体、如何处理纪实照片的表面与层次；题名、作者与年代均依来源页著录。
+description_en: 'Glen Woollen Mills during spring flood (an unknown maker, 1910) sits under human affairs: transregional,
+  documentary photograph, disasters theme. It can be set against works on the disasters theme from other periods to see how
+  a different documentary photograph treats the same subject.'
+why_here_zh: 跨地域序列收下Glen Woollen Mills during spring flood（佚名，1910），看的是它以纪实照片处理灾变题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: an unknown maker's Glen Woollen Mills during spring flood (1910) appears in the transregional sequence for the
+  texture of its documentary photograph and its handling of the disasters theme; placed with works from other periods, lines
+  of continuity and break become clearer.
 story_routes:
 - gold-screen-decoration
 technique_tags:
@@ -104,14 +102,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1910, for comparison with related works across periods.
+purpose_en: Glen Woollen Mills during spring flood (an unknown maker, 1910) fills a documentary photograph place in the transregional
+  sequence, allowing comparison of composition and materials.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1910，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Glen Woollen Mills during spring flood（佚名，1910）是跨地域序列新收的纪实照片样本，可与世事主题下的其他作品互看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Glen Woollen Mills during spring flood](https://photo20c.chenhua.net/photos/1910s/auto-5ab573a9-2bc30bd7.jpg)

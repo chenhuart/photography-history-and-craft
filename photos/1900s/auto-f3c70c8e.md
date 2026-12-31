@@ -88,18 +88,16 @@ note: '一张约 1900 年的纪实照片：亚利桑那州奥拉比（Oraibi）�
   看这张照片先数孩子：约 14 名儿童的水坑游戏；再看背景建筑的层次——台阶、梯子与土坯墙，普埃布洛的垂直结构就在画面里。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Group of Hopi Indian children playing in a huge puddle of rainwater, Oraibi, Ari》，作者或署名为Pierce,
-  C.C. , 1861-1946，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo from around 1900 of a group of Hopi Indian children playing in a giant rainwater puddle
-  in Oraibi, Arizona. Record signed C.C. Pierce (1861–1946), source Wikimedia Commons, public domain, number CHS-3706; the
-  source site description fully records the scene: about 14 Hopi children playing in a rain cement puddle, with the Hopi pueblo
-  behind them - several steps, a ladder and a stick holder are visible.
-
-  Orabee is one of the oldest surviving Hopi Pueblos, located in Second Mesa, Arizona; a turn-of-the-century Hopi community
-  still maintained its traditional way of life while fa'
-why_here_zh: 《Group of Hopi Indian children playing in a huge pu》（Pierce, C.C. , 1861-1946，1900）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Group of Hopi Indian children playing in a huge puddle of rainwater, O (Pierce, C.C. , 1861-1946, 1900) adds
-  a 纪实照片 sample to the 北美 sequence for comparison across periods, media and visual conventions.
+description_zh: Group of Hopi Indian children playing in a huge puddle of rainwater, Oraibi, Arizona, ca.1900 (CHS-3706)（Pierce,
+  C.C. , 1861-1946，1900）是一件北美纪实照片作品，题材为面孔。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: Under the human world comes the documentary photograph work Group of Hopi Indian children playing in a huge
+  puddle of rainwater, Oraibi, Arizona, ca.1900 (CHS-3706) (Pierce, C.C. , 1861-1946, 1900) from North America, on the faces
+  theme. Watch how the eye is led, how light and dark are spread, and how the surface of the material reads.
+why_here_zh: 在北美序列里，Group of Hopi Indian children playing in a huge puddle of rainwater, Oraibi, Arizona, ca.1900 (CHS-3706)（Pierce,
+  C.C. , 1861-1946，1900）是纪实照片与面孔题材的一件样本；与同地区及跨地域的作品对读，可看出北美摄影在年代与媒介上的延续。
+why_here_en: 'Adding Group of Hopi Indian children playing in a huge puddle of rainwater, Oraibi, Arizona, ca.1900 (CHS-3706)
+  (Pierce, C.C. , 1861-1946, 1900) to the North America sequence has to do with documentary photograph and faces: it gives
+  this thread one more comparable work and gives transregional comparison a foothold.'
 story_routes:
 - faith-visualized
 technique_tags:
@@ -121,14 +119,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Group of Hopi Indian children playing in a huge puddle of rainwater, Oraibi, Arizona, ca.1900 (CHS-3706) (Pierce,
+  C.C. , 1861-1946, 1900) enters the North America sequence as a documentary photograph specimen for comparison across periods.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Group of Hopi Indian children playing in a huge puddle of rainwater, Oraibi, Arizona, ca.1900 (CHS-3706)（1900）放在北美人间主题下，作为纪实照片样本与同序列作品互参。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Group of Hopi Indian children playing in a huge puddle of rainwater, Oraibi, Arizona, ca.1900 (CHS-3706)](https://photo20c.chenhua.net/photos/1900s/auto-f3c70c8e-0c21a4bf.jpg)

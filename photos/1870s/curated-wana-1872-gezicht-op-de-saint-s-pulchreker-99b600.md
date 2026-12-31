@@ -70,19 +70,24 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Gezicht op de Saint Sépulchrekerk in Jeruzalem (PalestineSaint-Sépulchre - Jérusalem) Architecture
   antique Égypte, Grèce, Asie Mineure album de photographies (serietitel), BI-F-B-SCHOLEN-0098-45.jpg；CC0；数字复制件。
-description_zh: 《Gezicht op de Saint Sépulchrekerk in Jeruzalem (PalestineSaint-Sépulchre - Jérusalem) Arch》（Rijksmuseum，约1872年）以蛋白印相创作，属于西亚·北非的日常题材。它可作为理解西亚·北非历史摄影的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
-description_en: Dated around 1872 and attributed to Rijksmuseum, Gezicht op de Saint Sépulchrekerk in Jeruzalem (PalestineSaint-Sépulchre
-  - Jérusalem) Arch uses Albumen print to address everyday life imagery in the visual culture of West Asia and North Africa.
-  Read it as part of Historical photography of West Asia and North Africa, comparing its composition and surface with related
-  works from the same region and period.
-note: 《Gezicht op de Saint Sépulchrekerk in Jeruzalem (PalestineSaint-Sépulchre - Jérusalem) Arch》（Rijksmuseum，约1872年）以蛋白印相创作，属于西亚·北非的日常题材。它可作为理解西亚·北非历史摄影的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
-purpose_zh: 为西亚·北非序列补充一件蛋白印相样本，扩展该地区在1872年前后的图像脉络，并与相关作品形成对读。
-purpose_en: Adds a Albumen print sample to the West Asia and North Africa sequence, broadening the region's visual record
-  around 1872 and supporting comparison with related works.
-why_here_zh: 《Gezicht op de Saint Sépulchrekerk in Jeruzalem (PalestineSai》（Rijksmuseum，约1872年）纳入西亚·北非图像序列，作为蛋白印相与日常题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察西亚·北非历史摄影在不同年代与媒介条件下的延续与变化。
-why_here_en: In the West Asia and North Africa sequence, Gezicht op de Saint Sépulchrekerk in Jeruzalem (PalestineSaint-Sépulchre
-  - Jérus (Rijksmuseum, 1872) serves as a Albumen print example of everyday life imagery and a point of comparison with related
-  works from the same region and across regions.
+description_zh: 《Gezicht op de Saint Sépulchrekerk in Jeruzalem (PalestineSaint-Sépulchre - Jérusalem) Architecture antique
+  Égypte, Grèce, Asie Mineure album de photog》（Rijksmuseum，1872）是西亚·北非的一件蛋白印相作品，题材属日常，归在人间主题之下。看的时候可留意它怎样安排画面主体、如何处理蛋白印相的表面与层次；题名、作者与年代均依来源页著录。
+description_en: Gezicht op de Saint Sépulchrekerk in Jeruzalem (PalestineSaint-Sépulchre - Jérusalem) Architecture antique
+  Égypte, Grèce, Asie Mineure album de photog, made by Rijksmuseum in 1872, is from West Asia and North Africa, in albumen
+  print, on the daily life theme. It sits within the human world and the West Asia and North Africa sequence, to be read beside
+  works of the same region and of other periods; details follow the source page.
+note: 《Gezicht op de Saint Sépulchrekerk in Jeruzalem (PalestineSaint-Sépulchre - Jérusalem) Architecture antique Égypte,
+  Grèce, Asie Mineure album de photog》（Rijksmuseum，1872）是西亚·北非的一件蛋白印相作品，题材属日常，归在人间主题之下。看的时候可留意它怎样安排画面主体、如何处理蛋白印相的表面与层次；题名、作者与年代均依来源页著录。
+purpose_zh: 在西亚·北非日常线索里加入《Gezicht op de Saint Sépulchrekerk in Jeruzalem (PalestineSaint-Sépulchre - Jérusalem) Architecture
+  antique Égypte, Grèce, Asie Mineure album de photog》（Rijksmuseum，1872），作为蛋白印相的一例与同序列作品互证。
+purpose_en: Adds an albumen print work to the West Asia and North Africa sequence — Gezicht op de Saint Sépulchrekerk in Jeruzalem
+  (PalestineSaint-Sépulchre - Jérusalem) Architecture antique Égypte, Grèce, Asie Mineure album de photog (Rijksmuseum, 1872)
+  — for comparison with related entries.
+why_here_zh: 西亚·北非序列收下《Gezicht op de Saint Sépulchrekerk in Jeruzalem (PalestineSaint-Sépulchre - Jérusalem) Architecture
+  antique Égypte, Grèce, Asie Mineure album de photog》（Rijksmuseum，1872），看的是它以蛋白印相处理日常题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: 'Gezicht op de Saint Sépulchrekerk in Jeruzalem (PalestineSaint-Sépulchre - Jérusalem) Architecture antique Égypte,
+  Grèce, Asie Mineure album de photog (Rijksmuseum, 1872) joins the West Asia and North Africa sequence because it pairs albumen
+  print with the daily life theme: it can be read against entries from other periods and other regions alike.'
 story_routes:
 - landscape-empire-survey
 - social-documentary
@@ -166,26 +171,32 @@ commons_verification:
   description: 'Identificatie Titel(s): Gezicht op de Saint Sépulchrekerk in Jeruzalem (Palestine/Saint-Sépulchre - Jérusalem).
     Architecture antique : Égypte, Grèce, Asie Mineure : album de photographies (serietitel) Objecttype: foto Objectnummer:
     BI-F-B-S'
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+year_audit_round: 45
+year_audit_class: matched_with_time
+year_audit_note: Commons DateTimeOriginal 为带时分的拍摄/上传时间（circa 1872date QS:P,+1872-00-00T00:00:00Z/9,P1480,Q5727902），记录年份 1872
+  疑取自该日期；创作年代待核。
 ---
 
 ## 中文
 
 ![《Gezicht op de Saint Sépulchrekerk in Jeruzalem (PalestineSaint-Sépulchre - Jérusalem) Architecture antique Égypte, Grèce, Asie Mineure album de photog》](https://photo19c.chenhua.net/photos/1870s/curated-wana-1872-gezicht-op-de-saint-s-pulchreker-99b600-c8457977.jpg)
 
-《Gezicht op de Saint Sépulchrekerk in Jeruzalem (PalestineSaint-Sépulchre - Jérusalem) Arch》（Rijksmuseum，约1872年）以蛋白印相创作，属于西亚·北非的日常题材。它可作为理解西亚·北非历史摄影的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
+《Gezicht op de Saint Sépulchrekerk in Jeruzalem (PalestineSaint-Sépulchre - Jérusalem) Architecture antique Égypte, Grèce, Asie Mineure album de photog》（Rijksmuseum，1872）是西亚·北非的一件蛋白印相作品，题材属日常，归在人间主题之下。看的时候可留意它怎样安排画面主体、如何处理蛋白印相的表面与层次；题名、作者与年代均依来源页著录。
 
 西亚·北非的图像历史跨越多种媒介、语言与政治共同体。蛋白印相作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 西亚与北非绘画包括古埃及墓室壁画与木乃伊肖像、两河与叙利亚早期图像、拜占庭东方圣像、阿拉伯/波斯/奥斯曼/恺加细密画与手稿，以及近代以来的阿拉伯现代绘画。图像往往处在宗教、宫廷诗学、商贸网络与欧洲东方主义凝视的交汇处，需同时把握本地传统与外部的再再现。
 
-本条目为尘画全球绘画史与摄影史扩充计划（2026-12-29）收录条目，目的是补入西亚·北非的蛋白印相样本，用于扩展该地区在1872年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+条目信息据维基共享资源文件页与许可元数据核录（2026-12-29），作品的原作版权状态按其上的标注。本页不对公版或开放许可原作主张新的版权，亦不把图像当作真伪、断代或归属的最终结论。
 
 ## English
 
 ![Gezicht op de Saint Sépulchrekerk in Jeruzalem (PalestineSaint-Sépulchre - Jérusalem) Architecture antique Égypte, Grèce, Asie Mineure album de photog](https://photo19c.chenhua.net/photos/1870s/curated-wana-1872-gezicht-op-de-saint-s-pulchreker-99b600-c8457977.jpg)
 
-Dated around 1872 and attributed to Rijksmuseum, Gezicht op de Saint Sépulchrekerk in Jeruzalem (PalestineSaint-Sépulchre - Jérusalem) Arch uses Albumen print to address everyday life imagery in the visual culture of West Asia and North Africa. Read it as part of Historical photography of West Asia and North Africa, comparing its composition and surface with related works from the same region and period.
+Gezicht op de Saint Sépulchrekerk in Jeruzalem (PalestineSaint-Sépulchre - Jérusalem) Architecture antique Égypte, Grèce, Asie Mineure album de photog, made by Rijksmuseum in 1872, is from West Asia and North Africa, in albumen print, on the daily life theme. It sits within the human world and the West Asia and North Africa sequence, to be read beside works of the same region and of other periods; details follow the source page.
 
 The visual history of West Asia and North Africa spans many media, languages and political communities. Albumen print works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 
-The record was added in the 29 December 2026 global painting-history expansion and photography companion batch to broaden coverage of 西亚·北非. It is compiled from the Wikimedia Commons file page and its license metadata (checked 29 December 2026); image rights follow the source page's marking (CC0). The record does not claim a new copyright in the underlying work and is not a final attribution or dating judgement. Look first at framing, pose, dress and setting, then verify photographer, date, process and collection on the source page, attending to the relation between photographer and sitter.
+Based on the Wikimedia Commons file page and its licence metadata (checked 29 December 2026): the page's record governs title, maker, date and medium, and the underlying work's rights status follows its source page. No new copyright is claimed in the public-domain or openly licensed work, and this page is not a final attribution or dating judgement.

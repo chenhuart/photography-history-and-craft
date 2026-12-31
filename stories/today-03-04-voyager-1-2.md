@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:8423_20181_1saturn2016.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Family_portrait_(Voyager_1).png
 chapters:
 - title: 缘起
   text: 完成行星飞越后，旅行者1号转入延伸任务，主要研究太阳圈外缘、太阳风与星际介质之间的交界，以及进入星际空间后的粒子与磁场环境。旅行者1号在2012年进入星际空间后，仍持续记录来自太阳活动与星际环境的信号，并在2014年利用观测到的日冕巨量喷发影响，进一步证实探测器已位于太阳圈之外。
@@ -39,9 +41,10 @@ chapters:
     caption: 旅行者1号 · 影像 5
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 74
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 旅行者1号（英语：Voyager 1）是美国国家航空暨太空总署（NASA）研制的无人空间探测器，于1977年9月5日发射。旅行者1号最初用于研究外太阳系，后来任务延伸至太阳圈边界与星际物质，并于2012年8月25日穿越日球层顶，成为有史以来第一艘进入星际空间的航天器。 截至2026年3月，旅行者1号距地球约172.59 AU（25.8 × 109 km；16.0 × 109 mi）， 是距离地球最远的人造物体， 并预计将于2026年11月抵达距离地球一光日的位置。 旅行者1号与姊妹船旅行者2号同属旅行者项目的主要探测器，旨在对于太阳系的外行星进行探测任务，而旅行者1号最后拜访了木星、土星及土星最大卫星泰坦（土卫六）。任务规划时，NASA曾在飞越冥王星与接近泰坦之间作出取舍，最后泰坦因具有浓厚大气层而被列为优先目标。 旅行者1号观测了木星与土星的天气、磁场与环系，并获取其多颗卫星的第一手详细影像，但也因为飞越泰坦的决定使其受到了额外的引力影响，最终飞离黄道并终止了它的行星探索任务。

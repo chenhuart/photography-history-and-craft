@@ -70,17 +70,14 @@ note: '一张 2025 年 12 月 1 日上午拍摄的柔焦花卉照片：柔焦里
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 07df866c2247bf8d5275833a97e4b143b92ef59ddee73210a845bfd2e0015409
-description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《柔焦中的白花》，作者或署名为Derk29，年代著录为2025-12-01 10:36:04。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A soft-focus flower photo taken on the morning of December 1, 2025: white flower clusters in soft focus,
-  taken by Derk29, licensed under CC BY-SA 4.0; the title of the source site is "White Flowers in Soft Focus".
-
-  The original note reads "Blurring is a choice, not a failure": If the same lens is stopped down, these flowers will all
-  stand up straight. The large aperture and shallow depth of field make the subject sharp and everything outside the focal
-  plane dissolves; soft focus is a choice, not a failure - this white flower cluster with full soft focus is an extreme example
-  of "selective blur"'
-why_here_zh: 《柔焦中的白花》（Derk29，2025-12-01 10:36:04）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Tranquil White Blossoms in Soft Focus.jpg (Derk29, 2025-12-01 10:36:04) adds a 彩色照片 sample to the 跨地域 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: 跨地域的技艺主题下收有技艺题材的彩色照片作品Tranquil White Blossoms in Soft Focus.jpg（Derk29，2025-12-01 10:36:04）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: 'Tranquil White Blossoms in Soft Focus.jpg (Derk29, 2025-12-01 10:36:04) sits under craft: transregional,
+  colour photograph, 技艺 theme. It can be set against works on the 技艺 theme from other periods to see how a different colour
+  photograph treats the same subject.'
+why_here_zh: Tranquil White Blossoms in Soft Focus.jpg（Derk29，2025-12-01 10:36:04）在跨地域序列中的位置由两点决定：彩色照片的媒材身份，以及技艺题材上的可比性；与跨地区作品并置，可见摄影传统的流变。
+why_here_en: 'Two things secure Tranquil White Blossoms in Soft Focus.jpg (Derk29, 2025-12-01 10:36:04) its place in the transregional
+  sequence: its colour photograph medium and its comparability on the 技艺 theme; set with works from elsewhere, photography
+  traditions can be seen in flux.'
 story_routes:
 - pilgrimage-trade-colonization
 technique_tags:
@@ -102,7 +99,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2025-12-01 10:36:04, for comparison with related works across periods.
+purpose_en: Within the transregional sequence, Tranquil White Blossoms in Soft Focus.jpg (Derk29, 2025-12-01 10:36:04) provides
+  a colour photograph point of comparison on the 技艺 theme.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -113,10 +111,12 @@ image_bytes: 153932
 image_original_sha256: 65e39a4c72708ffea4dfb18b9ad6feb71880e29dc377e2997fb2c91ca4b90ad8
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2025-12-01 10:36:04，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Derk29的Tranquil White Blossoms in Soft Focus.jpg（2025-12-01 10:36:04）为跨地域序列补上一件彩色照片，可与同代及后世的同类作品对看。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Defense.gov_News_Photo_980913-N-3093M-012.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Defense.gov_News_Photo_980915-N-8492C-504.jpg
 chapters:
 - title: 缘起
   text: 当地时间晚上8时18分，瑞士航空111号班机（当时与达美航空联营）从纽约肯尼迪国际机场起飞前往瑞士的日内瓦国际机场。飞机飞至33,000呎高空时，正副机长都嗅到机上空调系统有怪异气味，再过4分钟，两位机员已可以看见有白烟冒出。但烟味及白烟只在驾驶舱出现，客舱并没有此现象，因此机员认为是驾驶舱空调出了问题。这时机长希望在就近机场作紧急着陆，于是联络上蒙克顿区调表示机上有紧急状况。可是蒙克顿区调则指示该客机飞往位于加拿大新斯科舍省省会哈利法克斯国际机场。
@@ -41,9 +43,10 @@ chapters:
     caption: 瑞士航空111号班机空难 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 80
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 瑞士航空111号班机空难是一宗于1998年9月2日凌晨发生在加拿大哈利法克斯机场附近海域的空难事件。失事班机是一架隶属于瑞士航空，编号HB-IWF的MD-11三引擎广体客机，飞机在冲入大西洋后粉碎性解体，全机229人无一生还。此事件对原本营运状况不好的瑞士航空无疑是雪上加霜，间接导致公司在2001年10月破产，并于2002年3月31日重组成为瑞士国际航空。 失事客机是一架1991年制造的MD-11，生产序列号48448，配备三台普惠PW4462引擎，失事前已累计飞行36,041小时。事发时，该机共设241个座位：12个头等客位（每排六座），49个商务客位（每排七座）和180个经济客位（每排九座）。

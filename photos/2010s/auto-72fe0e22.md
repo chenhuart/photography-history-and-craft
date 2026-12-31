@@ -79,17 +79,14 @@ note: '一帧 2012 年 8 月的火星影像：好奇号火星车以桅杆相机�
   看这帧影像先找影子的长度：火星的日照角度与地球不同——影子也是行星的参数；影子长短里，藏着一天的长度。影子长短里藏着一天的长度，重新定义时间从相机开始。相机拍下的不只是画面还有现在的定义，Sol 因此诞生。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《Photograph of Mars by NASA's Curiosity》，作者或署名为NASA，年代著录为2012。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An image of Mars in August 2012: The surface of Mars captured by the Curiosity rover''s Mast Camera (left).
-  The source station record is Mars Sol 3 (UTC 5:56:37 on August 9, 2012). The record is signed NASA/JPL-Caltech/Malvern Space
-  Science Systems, public domain.
-
-  On the third day after landing, the rover is already "accustomed" to a new world: turning on the rover at regular intervals
-  every day, taking photos around the rover, sending back data, and converting Earth time into Sol (Mars solar day). These
-  Sol 3 images are the first results of the conversion - from now on, "a day" is no longer 24'
-why_here_zh: 《Photograph of Mars by NASA's Curiosity》（NASA，2012）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Photograph of Mars by NASA's Curiosity (NASA, 2012) adds a 航天影像 sample to the 太空 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: Photograph of Mars by NASA's Curiosity由NASA作于2012，太空，航天影像，远方题材。它被放进天地主题与太空序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: Photograph of Mars by NASA's Curiosity (NASA, 2012) is a spaceflight image work from space, belonging to the
+  distance theme under the cosmos. Look first at how the subject is arranged and how the surface of the spaceflight image
+  is handled; title, maker and date follow the source record.
+why_here_zh: 太空序列用Photograph of Mars by NASA's Curiosity（NASA，2012）来代表航天影像在远方题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: In the space sequence, Photograph of Mars by NASA's Curiosity (NASA, 2012) serves as an example of spaceflight
+  image and distance imagery; set against works from the same region and elsewhere, it shows how photography conventions carried
+  on and changed over time.
 story_routes:
 - renaissance-world
 technique_tags:
@@ -111,14 +108,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 2012, for comparison with related works across periods.
+purpose_en: Within the space sequence, Photograph of Mars by NASA's Curiosity (NASA, 2012) provides a spaceflight image point
+  of comparison on the distance theme.
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为2012，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Photograph of Mars by NASA's Curiosity（NASA，2012）是太空序列新收的航天影像样本，可与天地主题下的其他作品互看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Photograph of Mars by NASA's Curiosity](https://photo21c.chenhua.net/photos/2010s/auto-72fe0e22-f715b314.jpg)

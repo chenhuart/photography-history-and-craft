@@ -67,16 +67,13 @@ note: '一张 1993 年秋季米兰的接触印相照片：记录由 Infrogmation
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 2e820e84458970e3c09526bb9299cbd857ebb2e765de4eb2367ce365b7077ae4
-description_zh: 本页是一件收录于欧洲图像序列的摄影文献《米兰秋天接触印相》，作者或署名为Infrogmation，年代著录为1993。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A contact print photograph of Milan in the autumn of 1993: a record uploaded by Infrogmation from Wikimedia
-  Commons and licensed under CC BY-SA 4.0. The picture presents a grid of black and white samples - a street scene in Milan
-  taken with cheap Eastern European film during a trip to Central Europe in 1993. The film grain is coarse and the contrast
-  is weird, but good photos can still be selected; from the black and white samples, only frames that can be enlarged can
-  be selected, and good photos can be made from bad film - the vision of selecting the film is more important than the quality
-  of'
-why_here_zh: 《米兰秋天接触印相》（Infrogmation，1993）为欧洲序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Contact Sheet Autumn 1993 - Milan.jpg (Infrogmation, 1993) adds a 摄影 sample to the 欧洲 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: 欧洲的技艺题材作品Contact Sheet Autumn 1993 - Milan.jpg（Infrogmation，1993）以摄影完成。读这张图时不妨留意主体的安排、背景的衬托，以及摄影特有的质感与痕迹。
+description_en: Contact Sheet Autumn 1993 - Milan.jpg (Infrogmation, 1993) is a photography work from Europe on the 技艺 theme,
+  set with the craft works of the sequence. Begin with the overall layout, then move to local detail and surface.
+why_here_zh: Contact Sheet Autumn 1993 - Milan.jpg（Infrogmation，1993）进入欧洲序列，补的是摄影与技艺题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: 'Two things secure Contact Sheet Autumn 1993 - Milan.jpg (Infrogmation, 1993) its place in the Europe sequence:
+  its photography medium and its comparability on the 技艺 theme; set with works from elsewhere, photography traditions can
+  be seen in flux.'
 story_routes:
 - rock-to-canvas
 technique_tags:
@@ -98,7 +95,8 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 摄影 sample to the 欧洲 sequence, dated 1993, for comparison with related works across periods.
+purpose_en: Adds a photography work to the Europe sequence — Contact Sheet Autumn 1993 - Milan.jpg (Infrogmation, 1993) —
+  for comparison with related entries.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 20century
@@ -109,10 +107,12 @@ image_bytes: 445753
 image_original_sha256: 34f4ad2583f153889b1d730a74eb5362d376978f5b1ca9dbfbe522d7ad7ff7e2
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件摄影样本，年代著录为1993，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Contact Sheet Autumn 1993 - Milan.jpg（Infrogmation，1993）补入欧洲序列，用来观察摄影在同一地区不同年代的变化。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

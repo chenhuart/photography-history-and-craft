@@ -75,17 +75,14 @@ note: '一张 1852 年前的照片：题名「那不勒斯的国王宫殿」（T
   看这张照片先找宫殿立面与港口天际线的比例：王室建筑的尺度感如何被镜头确认——照片替游客完成了「到过」的仪式。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《The King's Palace, Naples》，作者或署名为Reverend George Wilson Bridges，年代著录为before 1852。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo taken before 1852: titled “The King’s Palace, Naples”, the main subject of the picture is the royal
-  building in Naples. Record signed Reverend George Wilson Bridges (1788–1863), Anglican priest, now in the collection of
-  the Cleveland Museum of Art, number 1997.13, open to CC0.
-
-  Priest photographers played an important role in early travel photography: Bree had an Anglican background in Guernsey and
-  traveled the Mediterranean throughout his life, recording his experiences through travel records and photography. In the
-  1850s, Naples belonged to the Kingdom of the Two Sicilies, and souther'
-why_here_zh: 《The King's Palace, Naples》（Reverend George Wilson Bridg，before 1852）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The King's Palace, Naples (Reverend George Wilson Bridges, before 1852) adds a 纪实照片 sample to the 欧洲 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: The King's Palace, Naples（Reverend George Wilson Bridges，before 1852）是一件欧洲纪实照片作品，题材为街巷。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: The King's Palace, Naples (Reverend George Wilson Bridges, before 1852) is a documentary photograph work from
+  Europe on the streets theme, set with the human world works of the sequence. Begin with the overall layout, then move to
+  local detail and surface.
+why_here_zh: The King's Palace, Naples（Reverend George Wilson Bridges，before 1852）被收进欧洲序列，看重的是它的纪实照片质地与街巷题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: In the Europe sequence, The King's Palace, Naples (Reverend George Wilson Bridges, before 1852) serves as an
+  example of documentary photograph and streets imagery; set against works from the same region and elsewhere, it shows how
+  photography conventions carried on and changed over time.
 story_routes:
 - fresco-mosaic-manuscript
 technique_tags:
@@ -107,14 +104,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated before 1852, for comparison with related works across periods.
+purpose_en: Within the Europe sequence, The King's Palace, Naples (Reverend George Wilson Bridges, before 1852) provides a
+  documentary photograph point of comparison on the streets theme.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为before 1852，便于与同地区及跨时段条目对照阅读。
+purpose_zh: The King's Palace, Naples（Reverend George Wilson Bridges，before 1852）收入欧洲序列，让纪实照片在这一段年代里有了可比对的一件。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![The King's Palace, Naples](https://photo19c.chenhua.net/photos/1850s/cle-a7476d1d-2f22749d.jpg)

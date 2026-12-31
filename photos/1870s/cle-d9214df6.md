@@ -79,17 +79,13 @@ note: '一张 1878 至 1880 年的蛋白印相照片，题名《Kuta Kushta》�
   看这张照片先找堡垒的轮廓与村舍的分布，再看地形——边境堡垒往往扼守要道，照片把「地利」看得见的呈现出来。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的蛋白印相文献《Kuta Kushta》，作者或署名为John Burke，年代著录为1878–80。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1878-1880 albumen print titled Kuta Kushta, recorded as John Burke; sourced from the Cleveland Museum
-  of Art (Acquisition No. 2024.6.s), open to CC0 1.0.
-
-  The source site does not provide a description of the scene. The confirmable information comes from the title and the background
-  of the photographer: Burke is an Irish photographer based in India. These photos belong to the northwest border records
-  he took with the British army during the Second Anglo-Afghan War (1878–1880); the title "Kuta" "Kushta" is the transliteration
-  of the place name - Kuta and Kushta respectively refer to fortress'
-why_here_zh: 《Kuta Kushta》（John Burke，1878–80）为跨地域序列提供一件蛋白印相样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Kuta Kushta (John Burke, 1878–80) adds a 蛋白印相 sample to the 跨地域 sequence for comparison across periods, media
-  and visual conventions.
+description_zh: 跨地域的街巷题材作品Kuta Kushta（John Burke，1878–80）以蛋白印相完成。读这张图时不妨留意主体的安排、背景的衬托，以及蛋白印相特有的质感与痕迹。
+description_en: Kuta Kushta (John Burke, 1878–80) is an albumen print work from a transregional context, belonging to the
+  streets theme under the human world. Look first at how the subject is arranged and how the surface of the albumen print
+  is handled; title, maker and date follow the source record.
+why_here_zh: Kuta Kushta（John Burke，1878–80）之所以在跨地域序列里，是因为它把街巷题材做成了蛋白印相的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: 'Kuta Kushta (John Burke, 1878–80) joins the transregional sequence because it pairs albumen print with the streets
+  theme: it can be read against entries from other periods and other regions alike.'
 story_routes:
 - city-streets
 technique_tags:
@@ -111,14 +107,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 蛋白印相 sample to the 跨地域 sequence, dated 1878–80, for comparison with related works across periods.
+purpose_en: Within the transregional sequence, Kuta Kushta (John Burke, 1878–80) provides an albumen print point of comparison
+  on the streets theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件蛋白印相样本，年代著录为1878–80，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 1878–80的跨地域蛋白印相参照：Kuta Kushta，可与相邻时段的作品并置阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Kuta Kushta](https://photo19c.chenhua.net/photos/1870s/cle-d9214df6-10814fc5.jpg)

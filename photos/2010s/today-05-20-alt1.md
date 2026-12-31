@@ -47,19 +47,12 @@ event_group_topic: 2013年穆尔龙卷风
 event_group_size: 12
 event_audit_review_status: ai_heuristic
 image_sha256: 38264a6174d588ca05d753220f36d4dc7fd371fba83c6f804f8c992cf4b7aa37
-description_zh: 本页是一件收录于世界图像序列的摄影文献《2013年穆尔龙卷风 · 影像 1》，作者或署名为SrA Mark Hybers，年代著录为2013-05-20。它来自Commons，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Historical images related to the 2013 Moore Tornado. Source: Wikimedia Commons. Second theme: Another historical
-  clue from the same day.
-
-  This is a related historical image of the May 20, 2013 "Moore Tornado" theme, but the image itself is one day later than
-  the theme anchor: from the file name, it is inferred that it was taken on May 21, 2013, of Moore Medical Center, a part
-  of Norman Regional Health System, which was destroyed by the storm. Record signed by Air Force Senior Sergeant SrA Mark
-  Hybers, source Wikimedia Commons, public domain.
-
-  Topic Anchor Story: An EF5 tornado hit Moore on May 2'
-why_here_zh: 《2013年穆尔龙卷风 · 影像 1》（SrA Mark Hybers，2013-05-20）为世界序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 2013年穆尔龙卷风 · 影像 1 (SrA Mark Hybers, 2013-05-20) adds a 摄影 sample to the 世界 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: 世界的历史主题下收有事件题材的摄影作品2013年穆尔龙卷风 · 影像 1（SrA Mark Hybers，2013-05-20）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: '2013年穆尔龙卷风 · 影像 1 (SrA Mark Hybers, 2013-05-20) sits under history: worldwide, photography, events theme.
+  It can be set against works on the events theme from other periods to see how a different photography treats the same subject.'
+why_here_zh: 世界序列收下2013年穆尔龙卷风 · 影像 1（SrA Mark Hybers，2013-05-20），看的是它以摄影处理事件题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: 'Two things secure 2013年穆尔龙卷风 · 影像 1 (SrA Mark Hybers, 2013-05-20) its place in the worldwide sequence: its photography
+  medium and its comparability on the events theme; set with works from elsewhere, photography traditions can be seen in flux.'
 story_routes:
 - feast-chess-market
 technique_tags:
@@ -81,7 +74,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 摄影 sample to the 世界 sequence, dated 2013-05-20, for comparison with related works across periods.
+purpose_en: In the worldwide sequence, 2013年穆尔龙卷风 · 影像 1 (SrA Mark Hybers, 2013-05-20) serves as a photography example of
+  events imagery.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -92,10 +86,12 @@ image_bytes: 303618
 image_original_sha256: ef861fdd72d895ef922d556eb9505fe860db964162559a79310c81c5b0da7fd4
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为世界图像序列补充一件摄影样本，年代著录为2013-05-20，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以2013年穆尔龙卷风 · 影像 1为世界序列的摄影注脚：SrA Mark Hybers，2013-05-20，可与同地区及跨地域条目并读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 与「2013年穆尔龙卷风」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。

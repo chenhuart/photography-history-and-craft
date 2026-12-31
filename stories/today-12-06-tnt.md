@@ -15,11 +15,13 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:11th_Marine_Regiment_Desert_Fire_Exercise_130423-M-VH365-119.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:TNT_detonation_on_Kaho%27olawe_Island_during_Operation_Sailor_Hat,_shot_Bravo,_1965.jpg
 chapters:
 - title: 缘起
   text: TNT爆炸反应式：2C7H5N3O6 → 12CO + 5H2 + 3N2 + 2C 每克TNT炸药可产生4200焦耳的能量（4.2MJ/kg）。虽然三硝基甲苯的能量密度比脂肪（38MJ/kg）和糖（17MJ/kg）小，但它的分子中有三个硝基作为氧化剂，不需要大气中的氧气，所以引爆时会产生大量气体，产生爆炸。现今有关爆炸和能量释放的研究，也常常用“公斤TNT”或“吨TNT”作为单位，以比较爆炸、地震、行星撞击等大型反应时所释出的能量。
     TNT由德国化学家朱利叶斯·威布兰德于1863年首次制备，最初被用作黄色染料。TNT作为炸药的潜在作用在30年内都未被发现，主要是因为它比其他替代品更不敏感，所以难以引爆。其爆炸特性由另一位德国化学家Carl Häussermann于1891年首次发现。TNT在液体状态下可以被安全地注入弹壳中，而且由于非常不敏感，其不受英国《1875年爆炸物法案》（Explosives
-    Act 1875）的约束，且在制造和储存时不被视为爆炸物。
+    Act 1875）的约束，且在制造和储存时不被视为爆炸物。三硝基甲苯（TNT）是一种黄色结晶性炸药，1863年由朱利叶斯·威尔布兰德首次合成。1902年德军将其用作炮弹装药。TNT的能量密度约4.2兆焦每千克，因分子内含氧而可独立爆轰，长期被当作衡量爆炸当量的标准。
   items:
   - id: today-12-06-img1
     caption: 三硝基甲苯 · 影像 1
@@ -42,9 +44,10 @@ chapters:
     caption: 三硝基甲苯 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 77
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 三硝基甲苯（英语：trinitrotoluene，缩写：TNT）常见炸药之一，自发明至今广泛应用在军事和工业领域上。它的IUPAC命名是2,4,6-三硝基甲苯（2,4,6-trinitrotoluene），由甲苯经硝化制成，熔点为354 K（80.9°C）。呈棕色晶体状（纯品为几乎无色的晶体）。易与苦味酸混淆，具有少量毒性，被误称为“黄色炸药”。和硝酸铵混合可成为阿马托炸药。 与硝化甘油不同，精炼的三硝基甲苯十分稳定,即使被枪击，也不易爆炸。它需要雷管引爆。TNT不会与金属起化学作用或者吸收水分。因此它可以存放多年。但它会与碱强烈反应，生成不稳定的化合物。

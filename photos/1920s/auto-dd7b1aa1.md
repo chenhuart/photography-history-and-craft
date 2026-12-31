@@ -83,17 +83,14 @@ note: '一张 1923–1927 年间的挪威影像：《来自 Kongsvinger》（Fra
   看这张影像先看画面里的建筑与服饰——用画面元素自己断代，比相信标签更可靠；这正是档案影像阅读的基本功：标签会错，画面不会，建筑形制与衣着样式都会替照片说话。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《1910 Fra Kongsvinger - no-nb digifoto 20150803 00232 bldsa PK28445》，作者或署名为Ole Skarbø，年代著录为1923。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A Norwegian image from 1923–1927: Fra Kongsvinger, associated with Ole Skarbø. The image comes from the National
-  Library of Norway''s picture collection (no. bldsa PK28445). The source title also contains the words "1910". There are
-  tensions in the chronological description. It is open to the public domain through Wikimedia Commons.
-
-  The picture is Kongsvinger’s townscape: buildings and streets form the main body; the inconsistency between the title and
-  the year of recording (1910 and 1923–1927) reminds us that the year of old photos is often inferred from later archiving,
-  and dating is a daily'
-why_here_zh: 《1910 Fra Kongsvinger - no-nb digifoto 20150803 002》（Ole Skarbø，1923）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 1910 Fra Kongsvinger - no-nb digifoto 20150803 00232 bldsa PK28445 (Ole Skarbø, 1923) adds a 纪实照片 sample to the
-  跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: 作为跨地域的一件纪实照片，1910 Fra Kongsvinger - no-nb digifoto 20150803 00232 bldsa PK28445（Ole Skarbø，1923）把街巷题材放在人间主题里呈现。看画面时可先找到视线落点，再看纪实照片的材质怎样改变观看的节奏。
+description_en: 1910 Fra Kongsvinger - no-nb digifoto 20150803 00232 bldsa PK28445 (Ole Skarbø, 1923) is a documentary photograph
+  work from a transregional context on the streets theme, set with the human world works of the sequence. Begin with the overall
+  layout, then move to local detail and surface.
+why_here_zh: 1910 Fra Kongsvinger - no-nb digifoto 20150803 00232 bldsa PK28445（Ole Skarbø，1923）被收进跨地域序列，看重的是它的纪实照片质地与街巷题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: The transregional sequence keeps 1910 Fra Kongsvinger - no-nb digifoto 20150803 00232 bldsa PK28445 (Ole Skarbø,
+  1923) for its documentary photograph handling of the streets theme; set beside neighbouring periods in the same sequence,
+  both change and continuity come into view.
 story_routes:
 - pilgrimage-trade-colonization
 technique_tags:
@@ -115,14 +112,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1923, for comparison with related works across periods.
+purpose_en: Brings 1910 Fra Kongsvinger - no-nb digifoto 20150803 00232 bldsa PK28445 (Ole Skarbø, 1923) into the transregional
+  sequence as a documentary photograph reference point for the streets theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1923，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以1910 Fra Kongsvinger - no-nb digifoto 20150803 00232 bldsa PK28445（Ole Skarbø，1923）补入跨地域序列，用来观察纪实照片在同一地区不同年代的变化。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![1910 Fra Kongsvinger - no-nb digifoto 20150803 00232 bldsa PK28445](https://photo20c.chenhua.net/photos/1920s/auto-dd7b1aa1-eb8db551.jpg)

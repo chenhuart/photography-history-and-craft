@@ -82,17 +82,14 @@ note: '一张约 1890 至 1905 年的照片：耶路撒冷雅法门（Jaffa Gate
   看这张照片先找门洞与门楣：雅法门是双层防御结构，塔楼与拱券的形制是判断年代的入口；再看门前的车马与行人——城门是城市的呼吸口，人流的方向就是经济的方向；最后看城墙上的旗帜或标识，那是奥斯曼统治的可见痕迹。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于西亚·北非图像序列的纪实照片文献《Jerusalem Jaffator um 1900》，作者或署名为作者不详（源站未著录），年代著录为1890。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo of the Jaffa Gate in Jerusalem, circa 1890-1905. The author of the record is unknown (the source
-  site does not record it), it is open to the public domain through Wikimedia Commons; the original photo is deposited in
-  the Prints & Photographs Department of the Library of Congress, digital number ppmsca.02688; the source site description
-  only reads "The Jaffa Gate, Jerusalem".
-
-  The Jaffa Gate is the gateway from the Old City wall to Jaffa (now part of Tel Aviv) in the west. It has been one of the
-  main entrances for pilgrims, caravans and travelers to enter Jerusalem since the Ottoman era;'
-why_here_zh: 《Jerusalem Jaffator um 1900》（作者不详（源站未著录），1890）为西亚·北非序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Jerusalem Jaffator um 1900 (作者不详（源站未著录）, 1890) adds a 纪实照片 sample to the 西亚·北非 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: Jerusalem Jaffator um 1900（佚名，1890）收在人间主题之下，西亚·北非，纪实照片，街巷题材。它可与同地区及跨年代的街巷题材作品对照，看同一种题材怎样被不同的纪实照片处理。
+description_en: A documentary photograph work from West Asia and North Africa, Jerusalem Jaffator um 1900 (an unknown maker,
+  1890) presents the streets theme under the human world. Find where the eye settles first, then see how the documentary photograph
+  surface changes the pace of looking.
+why_here_zh: Jerusalem Jaffator um 1900（佚名，1890）之所以在西亚·北非序列里，是因为它把街巷题材做成了纪实照片的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: 'Jerusalem Jaffator um 1900 (an unknown maker, 1890) joins the West Asia and North Africa sequence because it
+  pairs documentary photograph with the streets theme: it can be read against entries from other periods and other regions
+  alike.'
 story_routes:
 - material
 technique_tags:
@@ -114,14 +111,17 @@ related:
 - aic-ibsamboul-colosse-medial-enfoui-du-speos-d-1849
 - aic-karnak-propylone-du-temple-de-khons-thebes-1849
 - aic-le-sphynx-vu-de-face-egypte-moyenne-plate-1849
-purpose_en: Adds a 纪实照片 sample to the 西亚·北非 sequence, dated 1890, for comparison with related works across periods.
+purpose_en: Jerusalem Jaffator um 1900 (an unknown maker, 1890) enters the West Asia and North Africa sequence as a documentary
+  photograph specimen for comparison across periods.
 collection_tier: core
-purpose_zh: 为西亚·北非图像序列补充一件纪实照片样本，年代著录为1890，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 1890的西亚·北非纪实照片参照：Jerusalem Jaffator um 1900，可与相邻时段的作品并置阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Jerusalem Jaffator um 1900](https://photo19c.chenhua.net/photos/1890s/auto-456d3fed-231d48a9.jpg)

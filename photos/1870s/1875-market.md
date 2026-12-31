@@ -77,17 +77,12 @@ note: '一张 1875 年的影像：危地马拉城墙外的集市日。记录出�
   看这张照片先找摊位的分布：沿墙的线性排列还是围合的广场格局；再看人——挑东西的、站着说话的，集市照片的价值就藏在这些不动声色的姿态里。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于中南美图像序列的纸品实物文献《城墙外的集市日》，作者或署名为作者不详（源站未著录），年代著录为1875。它来自史密森尼 美国艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An image from 1875: Market day outside the walls of Guatemala. Record from the Smithsonian American Art Museum,
-  author unknown, open under CC0.
-
-  The source station description only gives the title, and the details of the picture need to be verified. In Central America
-  in the 1870s, the market was still the most important public place in local society: stalls were placed along the walls,
-  and goods, bargaining, and chatting constituted the daily rhythm. Such photos were not common in the 1870s. Most local images
-  captured scenic spots and events, and ordinary markets were left behind, indicating t'
-why_here_zh: 《城墙外的集市日》（作者不详（源站未著录），1875）为中南美序列提供一件纸品实物样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 城墙外的集市日 (作者不详（源站未著录）, 1875) adds a 纸品实物 sample to the 中南美 sequence for comparison across periods, media and visual
-  conventions.
+description_zh: 城墙外的集市日（佚名，1875）是中南美的一件纸品实物作品，题材属街巷，归在人间主题之下。看的时候可留意它怎样安排画面主体、如何处理纸品实物的表面与层次；题名、作者与年代均依来源页著录。
+description_en: 城墙外的集市日 (an unknown maker, 1875) — paper object from Central and South America, streets theme, listed under
+  the human world. Composition, light and material can all serve as entry points for comparison with other works in the sequence.
+why_here_zh: 把城墙外的集市日（佚名，1875）放进中南美序列，既补纸品实物样本，也给街巷题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。与跨地域的条目并置时，年代与媒介造成的差异更清楚。
+why_here_en: 'Adding 城墙外的集市日 (an unknown maker, 1875) to the Central and South America sequence has to do with paper object
+  and streets: it gives this thread one more comparable work and gives transregional comparison a foothold.'
 story_routes:
 - myth-epic-fable
 technique_tags:
@@ -109,14 +104,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纸品实物 sample to the 中南美 sequence, dated 1875, for comparison with related works across periods.
+purpose_en: 城墙外的集市日 (an unknown maker, 1875) takes a paper object spot in the Central and South America sequence, linking
+  works of the same region across periods.
 collection_tier: core
-purpose_zh: 为中南美图像序列补充一件纸品实物样本，年代著录为1875，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 佚名的城墙外的集市日（1875）为中南美序列补上一件纸品实物，可与同代及后世的同类作品对看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![城墙外的集市日](https://photo19c.chenhua.net/photos/1870s/1875-market-ccd9e2c6.jpg)

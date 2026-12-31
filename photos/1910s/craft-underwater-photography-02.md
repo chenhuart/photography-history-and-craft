@@ -8,7 +8,7 @@ title: FMIB 42273 Water glass designedto be used for observation or photography 
   at t…
 title_zh: Reighard 水下观察水罐
 year: 1910
-date_label: 1910 date QS:P571,+1910-00-00T00:00:00Z/9
+date_label: '1910'
 era: 20世纪
 kind: 历史影像
 theme: 历史
@@ -73,16 +73,16 @@ note: '一张 1910 年由雅各布·埃尔斯沃思·赖哈德设计的 water gl
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 73eeebb65fe3031cd12d7f99447296d5c15b8411842d17d3ad7d69c6c862933e
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Reighard 水下观察水罐》，作者或署名为Jacob Ellsworth Reighard，年代著录为1910 date QS:P571,+1910-00-00T00:00:00Z/。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph of a 1910 water glass underwater observation device designed by Jacob Ellsworth Reinhardt: The
-  device is a water glass lens housing used for underwater observation or photography, the lid is shown on the left in the
-  figure, Source Wikimedia Commons, Public Domain. The picture shows this glass cylinder device - Reihard designed it as a
-  handheld underwater "window": the camera lens extends into the glass cylinder in the water, and the glass plane separates
-  the water and the lens. After the light is refracted by the plane, the image distortion is small, which is much clearer
-  than tak'
-why_here_zh: 《Reighard 水下观察水罐》（Jacob Ellsworth Reighard，1910 date QS:P571,+1910-00-00T00:00:00Z/9）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: FMIB 42273 Water glass designedto be used for observation or photograp (Jacob Ellsworth Reighard, 1910 date QS:P571,+1910-00-00T00:00:00Z/9)
-  adds a 纪实照片 sample to the 北美 sequence for comparison across periods, media and visual conventions.
+description_zh: FMIB 42273 Water glass designedto be used for observation or photography of objects under water The cover
+  is shown at t…（Jacob Ellsworth Reighard，1910）是北美的一件纪实照片作品，题材属历史，归在历史主题之下。看的时候可留意它怎样安排画面主体、如何处理纪实照片的表面与层次；题名、作者与年代均依来源页著录。
+description_en: A documentary photograph work from North America, FMIB 42273 Water glass designedto be used for observation
+  or photography of objects under water The cover is shown at t… (Jacob Ellsworth Reighard, 1910) presents the history theme
+  under history. Find where the eye settles first, then see how the documentary photograph surface changes the pace of looking.
+why_here_zh: FMIB 42273 Water glass designedto be used for observation or photography of objects under water The cover is
+  shown at t…（Jacob Ellsworth Reighard，1910）之所以在北美序列里，是因为它把历史题材做成了纪实照片的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: Placed in the North America sequence, FMIB 42273 Water glass designedto be used for observation or photography
+  of objects under water The cover is shown at t… (Jacob Ellsworth Reighard, 1910) adds a documentary photograph sample and
+  a reference point for the history theme; read with works from the same region and beyond, the thread becomes fuller.
 story_routes:
 - mountains-landscape
 technique_tags:
@@ -104,8 +104,9 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1910 date QS:P571,+1910-00-00T00:00:00Z/9, for comparison with related
-  works across periods.
+purpose_en: Brings FMIB 42273 Water glass designedto be used for observation or photography of objects under water The cover
+  is shown at t… (Jacob Ellsworth Reighard, 1910) into the North America sequence as a documentary photograph reference point
+  for the history theme.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 20century
@@ -116,10 +117,14 @@ image_bytes: 51632
 image_original_sha256: 5c1eb79bb395c0833a72b3949dead55dcd9a96a048574f6b8497d57987960677
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1910 date QS:P571,+1910-00-00T00:00:00Z/9，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 1910的北美纪实照片参照：FMIB 42273 Water glass designedto be used for observation or photography of objects under water
+  The cover is shown at t…，可与相邻时段的作品并置阅读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+date_label_en: '1910'
 ---
 
 ![Reighard 水下观察水罐](https://upload.wikimedia.org/wikipedia/commons/4/41/FMIB_42273_Water_glass_designedto_be_used_for_observation_or_photography_of_objects_under_water_The_cover_is_shown_at_the_left.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)

@@ -74,17 +74,14 @@ note: '一张约 1865 年的北美纪实照片：从马里波萨步道（Maripos
   看这张照片先找山谷的轮廓：峭壁、瀑布与云的关系；再看步道方向上的人或痕迹——「观看」本身，就是这类照片的主题。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Yosemite Valley from Mariposa Trail》，作者或署名为Charles Leander Weed，年代著录为c. 1865。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photograph of North America, circa 1865: View of Yosemite Valley from the Mariposa Trail. Attributed
-  to American photographer Charles Leander Weed (1824–1903), now in the collection of the Cleveland Museum of Art (No. 2002.43),
-  available under CC0.
-
-  Weed was one of the first photographers to enter Yosemite: in the 1860s, he entered California with the wave of western
-  exploration and reporting, and took photos of Yosemite''s waterfalls, granite cliffs, and giant trees. These images corroborated
-  with the paintings of painter Moran, and jointly promoted Yosemite to the status of a "na'
-why_here_zh: 《Yosemite Valley from Mariposa Trail》（Charles Leander Weed，c. 1865）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Yosemite Valley from Mariposa Trail (Charles Leander Weed, c. 1865) adds a 纪实照片 sample to the 北美 sequence for
-  comparison across periods, media and visual conventions.
+description_zh: Yosemite Valley from Mariposa Trail（Charles Leander Weed，c. 1865）是一件北美纪实照片作品，题材为风景。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: Yosemite Valley from Mariposa Trail (Charles Leander Weed, c. 1865) is a documentary photograph work from
+  North America on the landscape theme, set with the cosmos works of the sequence. Begin with the overall layout, then move
+  to local detail and surface.
+why_here_zh: 在北美序列里，Yosemite Valley from Mariposa Trail（Charles Leander Weed，c. 1865）是纪实照片与风景题材的一件样本；与同地区及跨地域的作品对读，可看出北美摄影在年代与媒介上的延续。
+why_here_en: Yosemite Valley from Mariposa Trail was chosen to give the North America sequence a documentary photograph work
+  on the landscape theme (Charles Leander Weed, c. 1865); it reads well against entries from the same region and from other
+  periods.
 story_routes:
 - faith
 technique_tags:
@@ -106,14 +103,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated c. 1865, for comparison with related works across periods.
+purpose_en: Adds a documentary photograph work to the North America sequence — Yosemite Valley from Mariposa Trail (Charles
+  Leander Weed, c. 1865) — for comparison with related entries.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为c. 1865，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 作为北美的纪实照片例证，Yosemite Valley from Mariposa Trail（c. 1865）可与本序列天地主题下的作品并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Yosemite Valley from Mariposa Trail](https://photo19c.chenhua.net/photos/1860s/cle-f6b7c787-7aff5074.jpg)

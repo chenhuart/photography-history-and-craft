@@ -74,17 +74,14 @@ note: '一张 1886 年的照片：题名「收起鳗网」（Taking Up the Eel N
   看这张照片先看水面：爱默生最擅长把逆光下的水拍成半透明的银灰；再看人物的姿态与网的弧线——劳动的身体语言在这类影像里从未被摆拍过。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Taking Up the Eel Net》，作者或署名为Peter Henry Emerson，年代著录为1886。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo from 1886: titled "Taking Up the Eel Net", recorded by the British photographer Peter Henry Emerson
-  (1856–1936), now in the collection of the Cleveland Museum of Art, No. 2019.98, open under CC0; the source site is not attached,
-  and the content of the picture is based on the title.
-
-  Emerson was the standard-bearer of the "naturalistic photography" movement in the 1880s: he advocated that photography should
-  capture the atmosphere of light, air, and water like painting, and opposed the "painterism" of staged shots. In 1889, he
-  published "Naturalism in Photography" to establish the argumen'
-why_here_zh: 《Taking Up the Eel Net》（Peter Henry Emerson，1886）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Taking Up the Eel Net (Peter Henry Emerson, 1886) adds a 纪实照片 sample to the 跨地域 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: Taking Up the Eel Net（Peter Henry Emerson，1886）为跨地域的纪实照片作品，题材属街巷，与同序列的人间主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: A documentary photograph work from a transregional context, Taking Up the Eel Net (Peter Henry Emerson, 1886)
+  presents the streets theme under the human world. Find where the eye settles first, then see how the documentary photograph
+  surface changes the pace of looking.
+why_here_zh: Taking Up the Eel Net（Peter Henry Emerson，1886）在跨地域序列中的位置由两点决定：纪实照片的媒材身份，以及街巷题材上的可比性；与跨地区作品并置，可见摄影传统的流变。
+why_here_en: 'Two things secure Taking Up the Eel Net (Peter Henry Emerson, 1886) its place in the transregional sequence:
+  its documentary photograph medium and its comparability on the streets theme; set with works from elsewhere, photography
+  traditions can be seen in flux.'
 story_routes:
 - who-paints-anonymous-women
 technique_tags:
@@ -106,14 +103,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1886, for comparison with related works across periods.
+purpose_en: Taking Up the Eel Net (Peter Henry Emerson, 1886) is added to the transregional sequence for its documentary photograph
+  treatment of the streets theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1886，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Taking Up the Eel Net（Peter Henry Emerson，1886）在跨地域序列中占一个纪实照片的位置，便于比较同题材作品的构图与材料。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Taking Up the Eel Net](https://photo19c.chenhua.net/photos/1880s/cle-eae9c8e2-ddccbe2d.jpg)

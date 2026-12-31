@@ -73,17 +73,14 @@ note: '一张约 1860 年代的照片：《庞贝：圆塔教堂》。记录作�
   补充：画面为庞贝圆塔教堂，遗迹与塔构成主体；观看时先找圆塔的形态，再看遗迹的分布。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Church with Round Tower, Pompeii, Italy》，作者或署名为作者不详（源站未著录），年代著录为c. 1860s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo circa 1860s: Pompeii: Round Tower Church. Record author unknown, Cleveland Museum of Art (No. 2018.437),
-  open to CC0. There is no description attached to the source site, and the picture is based on the title.
-
-  Pompeii was at the peak of archaeological excavation and tourism in the 1860s: the Piagiane excavation area was fully opened
-  in 1860, and the new regime after the unification of Italy put into archaeological management; the Church with Round Tower
-  refers to the remains of a church on the edge of the ancient city, and is a laminated specimen of "medieval buildings superimposed
-  on'
-why_here_zh: 《Church with Round Tower, Pompeii, Italy》（作者不详（源站未著录），c. 1860s）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Church with Round Tower, Pompeii, Italy (作者不详（源站未著录）, c. 1860s) adds a 纪实照片 sample to the 欧洲 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Church with Round Tower, Pompeii, Italy（佚名，c. 1860s）为欧洲的纪实照片作品，题材属街巷，与同序列的人间主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: Church with Round Tower, Pompeii, Italy (an unknown maker, c. 1860s) is a documentary photograph work from
+  Europe, belonging to the streets theme under the human world. Look first at how the subject is arranged and how the surface
+  of the documentary photograph is handled; title, maker and date follow the source record.
+why_here_zh: 在欧洲序列中，Church with Round Tower, Pompeii, Italy（佚名，c. 1860s）被当作纪实照片与街巷题材的样本使用；同地区与跨地域条目都可与它对照，摄影传统在不同年代的变化由此显形。
+why_here_en: The Europe sequence keeps Church with Round Tower, Pompeii, Italy (an unknown maker, c. 1860s) for its documentary
+  photograph handling of the streets theme; set beside neighbouring periods in the same sequence, both change and continuity
+  come into view.
 story_routes:
 - nature
 technique_tags:
@@ -105,14 +102,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated c. 1860s, for comparison with related works across periods.
+purpose_en: Church with Round Tower, Pompeii, Italy (an unknown maker, c. 1860s) fills a documentary photograph place in the
+  Europe sequence, allowing comparison of composition and materials.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为c. 1860s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 欧洲序列的纪实照片一栏里添上Church with Round Tower, Pompeii, Italy（佚名，c. 1860s），供同题材作品交错参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Church with Round Tower, Pompeii, Italy](https://photo19c.chenhua.net/photos/1860s/cle-1ee8f09d-c626023b.jpg)

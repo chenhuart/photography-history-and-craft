@@ -82,17 +82,14 @@ note: '一张约 1900 年的黑白纪实照片：美国海军马雷岛造船厂�
   看这张照片先找中央的独立号：一艘退役风帆战列舰在海军船厂里停了几十年——它的存在本身就是海军史的一个层位。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Mare Island Naval Shipyard around 1900》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A black and white documentary photo, circa 1900: Panoramic view of the U.S. Navy''s Mare Island Naval Shipyard,
-  Vallejo, Solano County, California, unknown author, from the Historic American Building Survey/Historic Engineering Record
-  (HAER) archives, public domain. The source site record states: Visible in the center of the screen is the forward sailing
-  battleship USS Independence, which was used as a receiving ship at Mare Island from 1857 to 1914.
-
-  Mare Island Shipyard is the oldest naval shipyard on the West Coast, established in 1854; the turn of the century coincided
-  with the end of the tr'
-why_here_zh: 《Mare Island Naval Shipyard around 1900》（作者不详（源站未著录），1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Mare Island Naval Shipyard around 1900 (作者不详（源站未著录）, 1900) adds a 纪实照片 sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Mare Island Naval Shipyard around 1900（佚名，1900）为跨地域的纪实照片作品，题材属风景，与同序列的天地主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: Mare Island Naval Shipyard around 1900, made by an unknown maker in 1900, is from a transregional context,
+  in documentary photograph, on the landscape theme. It sits within the cosmos and the transregional sequence, to be read
+  beside works of the same region and of other periods; details follow the source page.
+why_here_zh: Mare Island Naval Shipyard around 1900（佚名，1900）在跨地域序列中的位置由两点决定：纪实照片的媒材身份，以及风景题材上的可比性；与跨地区作品并置，可见摄影传统的流变。
+why_here_en: 'Two things secure Mare Island Naval Shipyard around 1900 (an unknown maker, 1900) its place in the transregional
+  sequence: its documentary photograph medium and its comparability on the landscape theme; set with works from elsewhere,
+  photography traditions can be seen in flux.'
 story_routes:
 - sky-sea-mountain-sublime
 technique_tags:
@@ -114,14 +111,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Brings Mare Island Naval Shipyard around 1900 (an unknown maker, 1900) into the transregional sequence as a documentary
+  photograph reference point for the landscape theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Mare Island Naval Shipyard around 1900为跨地域序列的纪实照片注脚：佚名，1900，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Mare Island Naval Shipyard around 1900](https://photo20c.chenhua.net/photos/1900s/auto-6b2b46a0-436571e8.jpg)

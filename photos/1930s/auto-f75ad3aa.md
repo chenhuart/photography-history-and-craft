@@ -86,17 +86,14 @@ note: '一张 1930 年的选美纪实照片：Universal 小姐 1930 获胜者。
   看这张照片先找戴冠者与名单排位——选美赛事的等级秩序；一张照片里的舞台，是二十世纪大众文化的出生证明，世界地图背景是它的全球化宣言。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Miss Universe 1930 Winners》，作者或署名为Joseph M. Maurer，年代著录为1930。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo from the 1930 pageant: Miss Universal 1930 Winner. Photography by Joseph M. Maurer; Source
-  website description: The photo shows the crowned Miss Universal in the center standing on the steps, in the same frame with
-  the nine contestants (Miss Pittsburgh, Miss New York, Miss Detroit, Miss Russia, Miss Roumania, Miss New Jersey, Miss Kentucky,
-  Miss Brooklyn and Miss Pennsylvania); in the background is the silhouette of a large world map and clouds. Image taken in
-  1930 at the International Pageant of Pulchritude. Open domain via Wikimedia Commons.
-
-  The main theme of the picture'
-why_here_zh: 《Miss Universe 1930 Winners》（Joseph M. Maurer，1930）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Miss Universe 1930 Winners (Joseph M. Maurer, 1930) adds a 纪实照片 sample to the 跨地域 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: Joseph M. Maurer的Miss Universe 1930 Winners（1930）以纪实照片呈现街巷题材，属于跨地域的人间一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: 'Miss Universe 1930 Winners (Joseph M. Maurer, 1930) sits under the human world: transregional, documentary
+  photograph, streets theme. It can be set against works on the streets theme from other periods to see how a different documentary
+  photograph treats the same subject.'
+why_here_zh: Miss Universe 1930 Winners（Joseph M. Maurer，1930）被收进跨地域序列，看重的是它的纪实照片质地与街巷题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: The transregional sequence keeps Miss Universe 1930 Winners (Joseph M. Maurer, 1930) for its documentary photograph
+  handling of the streets theme; set beside neighbouring periods in the same sequence, both change and continuity come into
+  view.
 story_routes:
 - baroque-global
 technique_tags:
@@ -118,14 +115,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1930, for comparison with related works across periods.
+purpose_en: Brings Miss Universe 1930 Winners (Joseph M. Maurer, 1930) into the transregional sequence as a documentary photograph
+  reference point for the streets theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1930，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Miss Universe 1930 Winners（Joseph M. Maurer，1930）收入跨地域序列，让纪实照片在这一段年代里有了可比对的一件。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Miss Universe 1930 Winners](https://photo20c.chenhua.net/photos/1930s/auto-f75ad3aa-41ea40b2.jpg)

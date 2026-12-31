@@ -76,17 +76,14 @@ note: '一张约 1900 年的纪实照片：卢西奥·V·曼西拉将军（Lucio
   19 世纪末知识精英生活史的一角。曼西拉（1831–1913）是阿根廷最重要的 19 世纪作家之一，这张照片摄于他晚年。国家档案馆的这类人物影像多来自家族捐赠或机构档案，是研究阿根廷知识精英生活史的常用材料。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于中南美图像序列的纪实照片文献《Archivo General de la Nación Argentina》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo of General Lucio V. Mansilla at his home, circa 1900. Record from the collection of the
-  National Archives of Argentina (AGN), author unknown, open via Wikimedia Commons, public domain.
-
-  Mancilla was an Argentine writer, military officer and diplomat. This photo records his home scene in his later years. In
-  the 1900s, portraits and domestic images were common ways of documenting middle-class and above-average families: mansions,
-  courtyards, and furniture were both personal records and expressions of social status. When looking at this photo, first
-  pay attention to the interio'
-why_here_zh: 《Archivo General de la Nación Argentina》（作者不详（源站未著录），1900）为中南美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Archivo General de la Nación Argentina (作者不详（源站未著录）, 1900) adds a 纪实照片 sample to the 中南美 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Archivo General de la Nación Argentina由佚名作于1900，中南美，纪实照片，面孔题材。它被放进人间主题与中南美序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: Archivo General de la Nación Argentina (an unknown maker, 1900) comes from Central and South America and is
+  made in documentary photograph. It belongs to the faces theme under the human world; read with other entries for differences
+  in composition, light and material.
+why_here_zh: 在中南美序列中，Archivo General de la Nación Argentina（佚名，1900）被当作纪实照片与面孔题材的样本使用；同地区与跨地域条目都可与它对照，摄影传统在不同年代的变化由此显形。
+why_here_en: 'Adding Archivo General de la Nación Argentina (an unknown maker, 1900) to the Central and South America sequence
+  has to do with documentary photograph and faces: it gives this thread one more comparable work and gives transregional comparison
+  a foothold.'
 story_routes:
 - body-fashion-gaze
 technique_tags:
@@ -108,14 +105,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 中南美 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Adds an unknown maker's Archivo General de la Nación Argentina (1900) to the Central and South America sequence
+  as a further documentary photograph sample to read alongside related works.
 collection_tier: core
-purpose_zh: 为中南美图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进中南美序列的纪实照片：Archivo General de la Nación Argentina（佚名，1900），与同一脉络的其他条目互相参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Archivo General de la Nación Argentina](https://photo20c.chenhua.net/photos/1900s/auto-a827a5c0-b83f17b3.jpg)

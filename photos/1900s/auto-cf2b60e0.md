@@ -88,17 +88,14 @@ note: '一张 1900 年的全景照片：桑给巴尔港口全景，四张连幅�
   看这张照片先数画面里的船桅——桅杆的密度就是港口的繁忙程度；再看拼缝：四张照片如何对齐成一幅连续的海港。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于撒哈拉以南非洲图像序列的纪实照片文献《Panorama van de haven van Zanzibar Panorama of Zanzibar Zanzibar》，作者或署名为Rijksmuseum，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A panoramic photo from 1900: a panoramic view of Zanzibar harbor, four consecutive sheets of paper stitched
-  together to form a complete harbor view. The record is signed by the Rijksmuseum, sourced from Wikimedia Commons, open to
-  CC0; there is a stamp on the back of the photo "Coutinho Bros. Photographers Zanzibar", indicating that this set of port
-  views came from the local photo studio of the same name.
-
-  Panoramic photography was the standard way of presenting ports at the turn of the century: piers, masts, shops and ships
-  were connected into a long horizontal scroll, and the viewer seemed to'
-why_here_zh: 《Panorama van de haven van Zanzibar Panorama of Zan》（Rijksmuseum，1900）为撒哈拉以南非洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Panorama van de haven van Zanzibar Panorama of Zanzibar Zanzibar (Rijksmuseum, 1900) adds a 纪实照片 sample to the
-  撒哈拉以南非洲 sequence for comparison across periods, media and visual conventions.
+description_zh: Panorama van de haven van Zanzibar Panorama of Zanzibar Zanzibar（Rijksmuseum，1900）以纪实照片完成，属于撒哈拉以南非洲的街巷题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: The sub-Saharan Africa work Panorama van de haven van Zanzibar Panorama of Zanzibar Zanzibar (Rijksmuseum,
+  1900) is made in documentary photograph. Note the arrangement of the subject, the setting behind it, and the grain and marks
+  particular to the documentary photograph.
+why_here_zh: 撒哈拉以南非洲序列用Panorama van de haven van Zanzibar Panorama of Zanzibar Zanzibar（Rijksmuseum，1900）来代表纪实照片在街巷题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: Rijksmuseum's Panorama van de haven van Zanzibar Panorama of Zanzibar Zanzibar (1900) appears in the sub-Saharan
+  Africa sequence for the texture of its documentary photograph and its handling of the streets theme; placed with works from
+  other periods, lines of continuity and break become clearer.
 story_routes:
 - children-mothers-family
 technique_tags:
@@ -120,14 +117,17 @@ related:
 - curated-ssa-1846-augustus-washington-john-brown-g-954014
 - curated-ssa-1846-john-brown-by-augustus-washingto-63a088
 - curated-ssa-1846-john-brown-by-augustus-washingto-9a3e14
-purpose_en: Adds a 纪实照片 sample to the 撒哈拉以南非洲 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Within the sub-Saharan Africa sequence, Panorama van de haven van Zanzibar Panorama of Zanzibar Zanzibar (Rijksmuseum,
+  1900) provides a documentary photograph point of comparison on the streets theme.
 collection_tier: core
-purpose_zh: 为撒哈拉以南非洲图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进撒哈拉以南非洲序列的纪实照片：Panorama van de haven van Zanzibar Panorama of Zanzibar Zanzibar（Rijksmuseum，1900），与同一脉络的其他条目互相参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Panorama van de haven van Zanzibar Pan](https://photo20c.chenhua.net/photos/1900s/auto-cf2b60e0-a27e8fd7.jpg)

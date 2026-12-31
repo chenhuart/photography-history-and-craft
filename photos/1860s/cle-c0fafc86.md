@@ -79,18 +79,14 @@ note: '一帧摄于 1866 年的印度建筑照片：《法特普尔西克里—�
   看这张照片先找屏风的镂空纹样：几何与花卉的交织如何在光下显形；再看大理石的表面——特写照片的价值，在于让石材的纹理与雕工的深度可见。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Futtypore Sikri—Two of the Marbled Screens in the Tomb of Sheik Selim》，作者或署名为Samuel
-  Bourne，年代著录为1866。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph of Indian architecture taken in 1866: Futtypore Sikri—Two of the Marbled Screens in the Tomb
-  of Sheik Selim. The record is signed by Samuel Bourne (1834–1912, English). Currently in the collection of the Cleveland
-  Museum of Art, accession number 2024.79, available under CC0.
-
-  The source site does not attach a separate description of the scene; from the title, we know that the scene is two marble
-  screens inside the mausoleum: the pattern and light transmission of the hollow stone screen (jali) constitute the exquisite
-  craftsmanship of Indian architecture. The Mausoleum of Sheikh Sel'
-why_here_zh: 《Futtypore Sikri—Two of the Marbled Screens in the 》（Samuel Bourne，1866）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Futtypore Sikri—Two of the Marbled Screens in the Tomb of Sheik Selim (Samuel Bourne, 1866) adds a 纪实照片 sample
-  to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: Futtypore Sikri—Two of the Marbled Screens in the Tomb of Sheik Selim（Samuel Bourne，1866）收在人间主题之下，跨地域，纪实照片，街巷题材。它可与同地区及跨年代的街巷题材作品对照，看同一种题材怎样被不同的纪实照片处理。
+description_en: Futtypore Sikri—Two of the Marbled Screens in the Tomb of Sheik Selim (Samuel Bourne, 1866) comes from a transregional
+  context and is made in documentary photograph. It belongs to the streets theme under the human world; read with other entries
+  for differences in composition, light and material.
+why_here_zh: Futtypore Sikri—Two of the Marbled Screens in the Tomb of Sheik Selim归入跨地域序列，着眼点在纪实照片与街巷两个面向：1866的这件作品可与同序列跨时段条目对照，也让跨地域摄影的脉络多一个坐标。
+why_here_en: In the transregional sequence, Futtypore Sikri—Two of the Marbled Screens in the Tomb of Sheik Selim (Samuel
+  Bourne, 1866) serves as an example of documentary photograph and streets imagery; set against works from the same region
+  and elsewhere, it shows how photography conventions carried on and changed over time.
 story_routes:
 - death-afterlife-dream
 technique_tags:
@@ -112,14 +108,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1866, for comparison with related works across periods.
+purpose_en: Adds Samuel Bourne's Futtypore Sikri—Two of the Marbled Screens in the Tomb of Sheik Selim (1866) to the transregional
+  sequence as a further documentary photograph sample to read alongside related works.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1866，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 跨地域序列的一件纪实照片样本：Futtypore Sikri—Two of the Marbled Screens in the Tomb of Sheik Selim，1866，可与同地区及跨时段的街巷题材作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Futtypore Sikri—Two of the Marbled Screens in the Tomb of Sheik Selim](https://photo19c.chenhua.net/photos/1860s/cle-c0fafc86-26bbdd09.jpg)

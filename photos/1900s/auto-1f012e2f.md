@@ -83,18 +83,14 @@ note: '一张约 1900 年的纪实照片：两张并列的政治人物肖像—�
   看这张照片先认三张脸的位置与表情差异——政治人物的形象管理已经是一门手艺；再想报纸作为媒介：摄影＋铅印，让政治从演讲坛走向大众版面。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Two photographs of William Jennings Bryan, Charles A. Towne and Adlai Stevenson 》，作者或署名为Louis
-  Ray Bostwick，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photograph circa 1900: two side-by-side portraits of political figures—William Jennings Bryan,
-  Charles A. Towne, and Adlai Stevenson I. Attributed to Louis Ray Bostwick, published in the Omaha Illustrated Bee, archived
-  at newspapers.com, in the public domain via Wikimedia Commons.
-
-  The source station account gives the exact time anchor: July 15, 1900. All three were active in the American political scene
-  in 1900 - Bryan and Stevenson were partners on the People''s Party-Democratic ticket in the 1896 presidential election,
-  and re-allied on the silver issue in 1900; Towne joined as a'
-why_here_zh: 《Two photographs of William Jennings Bryan, Charles》（Louis Ray Bostwick，1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Two photographs of William Jennings Bryan, Charles A. Towne and Adlai  (Louis Ray Bostwick, 1900) adds a 纪实照片
-  sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: 跨地域的街巷题材作品Two photographs of William Jennings Bryan, Charles A. Towne and Adlai Stevenson I（Louis Ray Bostwick，1900）以纪实照片完成。读这张图时不妨留意主体的安排、背景的衬托，以及纪实照片特有的质感与痕迹。
+description_en: Two photographs of William Jennings Bryan, Charles A. Towne and Adlai Stevenson I (Louis Ray Bostwick, 1900)
+  is a documentary photograph work from a transregional context on the streets theme, set with the human world works of the
+  sequence. Begin with the overall layout, then move to local detail and surface.
+why_here_zh: Louis Ray Bostwick的Two photographs of William Jennings Bryan, Charles A. Towne and Adlai Stevenson I（1900）出现在跨地域序列，凭的是纪实照片的质地与街巷的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。
+why_here_en: Two photographs of William Jennings Bryan, Charles A. Towne and Adlai Stevenson I (Louis Ray Bostwick, 1900)
+  is in the transregional sequence because it turns the streets theme into a documentary photograph image; read with other
+  entries, differences of period and medium come to the fore.
 story_routes:
 - children-mothers-family
 technique_tags:
@@ -116,14 +112,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Two photographs of William Jennings Bryan, Charles A. Towne and Adlai Stevenson I (Louis Ray Bostwick, 1900) enters
+  the transregional sequence as a documentary photograph specimen for comparison across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Two photographs of William Jennings Bryan, Charles A. Towne and Adlai Stevenson I（Louis Ray Bostwick，1900）补入跨地域序列，用来观察纪实照片在同一地区不同年代的变化。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Two photographs of William Jennings Br](https://photo20c.chenhua.net/photos/1900s/auto-1f012e2f-f656a671.jpg)

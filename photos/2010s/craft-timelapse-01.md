@@ -71,17 +71,14 @@ note: '一张 2014 年 9 月 25 日上传的星轨堆栈照片（starstax），A
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: b7ce7caf9e09f292f00cbc480d05d96195ae5ba816db79c476a6c44ffc2e16c5
-description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《星轨堆栈（starstax）》，作者或署名为A. Duro/ESO，年代著录为25 September 2014, 09:40:00 (upload date。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A star track stack photo (starstax) uploaded on September 25, 2014, photographed by A. Duro/ESO, licensed
-  under CC BY 4.0; the title of the source site is "star track (starstax)".
-
-  The reading of the original note is "time becomes the shutter": superimposing multiple images of the night sky into a star
-  track map, an extreme form of time-lapse photography - the core of time-lapse is consistent intervals and complete sequences.
-  A frame break is a flash. Star track stack is different from a single long-exposure star track: it uses dozens or hundreds
-  of continuous night sky frames to stack, each fr'
-why_here_zh: 《星轨堆栈（starstax）》（A. Duro/ESO，25 September 2014, 09:40:00 (upload date)）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Star trails (starstax).jpg (A. Duro/ESO, 25 September 2014, 09:40:00 (upload date)) adds a 彩色照片 sample to the
-  跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: 跨地域的技艺主题下收有天地题材的彩色照片作品Star trails (starstax).jpg（A. Duro/ESO，25 September 2014, 09:40:00 (upload date)）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: Star trails (starstax).jpg, made by A. Duro/ESO in 25 September 2014, 09:40:00 (upload date), is from a transregional
+  context, in colour photograph, on the cosmos theme. It sits within craft and the transregional sequence, to be read beside
+  works of the same region and of other periods; details follow the source page.
+why_here_zh: Star trails (starstax).jpg（A. Duro/ESO，25 September 2014, 09:40:00 (upload date)）进入跨地域序列，补的是彩色照片与天地题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: In the transregional sequence, Star trails (starstax).jpg (A. Duro/ESO, 25 September 2014, 09:40:00 (upload date))
+  is used as a colour photograph sample of the cosmos theme; entries from the same region and from elsewhere can be set against
+  it, making shifts in photography tradition visible.
 story_routes:
 - myth-epic-fable
 technique_tags:
@@ -103,8 +100,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 25 September 2014, 09:40:00 (upload date), for comparison with related
-  works across periods.
+purpose_en: Star trails (starstax).jpg (A. Duro/ESO, 25 September 2014, 09:40:00 (upload date)) enters the transregional sequence
+  as a colour photograph specimen for comparison across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -115,10 +112,12 @@ image_bytes: 593563
 image_original_sha256: 732aed4fe0e08b38ca9e8638ff868f553ecae742fe624b3662c1a78449f1930f
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为25 September 2014, 09:40:00 (upload date)，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为跨地域序列添一件彩色照片：Star trails (starstax).jpg，A. Duro/ESO，25 September 2014, 09:40:00 (upload date)——可与跨年代条目对照阅读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

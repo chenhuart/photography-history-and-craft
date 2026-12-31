@@ -77,18 +77,15 @@ note: '一帧摄于 1865 至 1869 年间的巴黎街景照片：让德博维街�
   看这张照片先找立面的细节：窗的排列、阳台与店招——那是改造前巴黎的日常尺度；再看画面尽头的大道方向，工程正在那边等待。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Rue Jean-de-Beauvais. Vue prise de la rue des Écoles vers la boulevard》，作者或署名为Charles
-  Marville，年代著录为1865–69。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph of a street scene in Paris taken between 1865 and 1869: rue Jean-de-Beauvais, looking from the
-  rue des Écoles to the boulevard. The record is signed by Charles Marville (1813–1879, French) - one of the most important
-  documentary photographers during the Haussmann transformation of Paris. Currently in the collection of the Cleveland Museum
-  of Art, accession number 2010.320, available under CC0.
-
-  The source website does not include a separate description of the scene; from the title, we can infer that the scene is
-  a street being renovated: the facades along the street, the sidewalk a'
-why_here_zh: 《Rue Jean-de-Beauvais. Vue prise de la rue des Écol》（Charles Marville，1865–69）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Rue Jean-de-Beauvais. Vue prise de la rue des Écoles vers la boulevard (Charles Marville, 1865–69) adds a 纪实照片
-  sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: Rue Jean-de-Beauvais. Vue prise de la rue des Écoles vers la boulevard（Charles Marville，1865–69）出自Charles
+  Marville之手，跨地域，纪实照片。它属于街巷题材，归在人间主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: A documentary photograph work from a transregional context, Rue Jean-de-Beauvais. Vue prise de la rue des
+  Écoles vers la boulevard (Charles Marville, 1865–69) presents the streets theme under the human world. Find where the eye
+  settles first, then see how the documentary photograph surface changes the pace of looking.
+why_here_zh: 跨地域序列收下Rue Jean-de-Beauvais. Vue prise de la rue des Écoles vers la boulevard（Charles Marville，1865–69），看的是它以纪实照片处理街巷题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: The transregional sequence keeps Rue Jean-de-Beauvais. Vue prise de la rue des Écoles vers la boulevard (Charles
+  Marville, 1865–69) for its documentary photograph handling of the streets theme; set beside neighbouring periods in the
+  same sequence, both change and continuity come into view.
 story_routes:
 - light
 technique_tags:
@@ -110,14 +107,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1865–69, for comparison with related works across periods.
+purpose_en: Within the transregional sequence, Rue Jean-de-Beauvais. Vue prise de la rue des Écoles vers la boulevard (Charles
+  Marville, 1865–69) provides a documentary photograph point of comparison on the streets theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1865–69，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 跨地域序列的纪实照片一栏里添上Rue Jean-de-Beauvais. Vue prise de la rue des Écoles vers la boulevard（Charles Marville，1865–69），供同题材作品交错参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Rue Jean-de-Beauvais. Vue prise de la rue des Écoles vers la boulevard](https://photo19c.chenhua.net/photos/1860s/cle-5caee03b-61bd8d41.jpg)

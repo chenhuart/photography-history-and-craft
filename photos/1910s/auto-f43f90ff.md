@@ -83,17 +83,14 @@ note: '一张 1912 年的新闻照片：纽约圣文森特医院中的泰坦尼�
   来源为维基共享资源，公有领域。看这张照片先注意病床与人物伤情的对应：绷带、轮椅与护士的位置，说明照片的记录目的是呈现后果——灾难照片的价值不止于爆炸，也在于愈合的艰难；注意船员的身份标识，他们是在职的幸存者。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Titanic survivors at St. Vincent's Hospital New York 1912》，作者或署名为American Press Association，年代著录为1912。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1912 press photo: Titanic survivors in St. Vincent''s Hospital, New York. Record signed by American Press
-  Association, open via Wikimedia Commons, public domain; source site description: On the hospital bed are Titanic crew members
-  Thomas Whitely (leg broken and burned) and John Thompson (stoker), two men are crew members in the background, and there
-  is a nurse next to them.
-
-  After the sinking of the Titanic, some survivors were sent to New York hospitals for treatment; the American Newspaper Association,
-  as a news photo supplier, recorded the recovery scenes of the injured in the hospital. Th'
-why_here_zh: 《Titanic survivors at St. Vincent's Hospital New Yo》（American Press Association，1912）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Titanic survivors at St. Vincent's Hospital New York 1912 (American Press Association, 1912) adds a 纪实照片 sample
-  to the 北美 sequence for comparison across periods, media and visual conventions.
+description_zh: Titanic survivors at St. Vincent's Hospital New York 1912（American Press Association，1912）——北美的纪实照片，灾变题材，列在世事主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: American Press Association's Titanic survivors at St. Vincent's Hospital New York 1912 (1912) renders the
+  disasters theme in documentary photograph, within the human affairs line of North America. Note how the view is framed,
+  what is kept and what is left out, and the marks the material leaves.
+why_here_zh: 在北美序列里，Titanic survivors at St. Vincent's Hospital New York 1912（American Press Association，1912）是纪实照片与灾变题材的一件样本；与同地区及跨地域的作品对读，可看出北美摄影在年代与媒介上的延续。
+why_here_en: Titanic survivors at St. Vincent's Hospital New York 1912 (American Press Association, 1912) is in the North
+  America sequence because it turns the disasters theme into a documentary photograph image; read with other entries, differences
+  of period and medium come to the fore.
 story_routes:
 - body-fashion-gaze
 technique_tags:
@@ -115,14 +112,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1912, for comparison with related works across periods.
+purpose_en: Titanic survivors at St. Vincent's Hospital New York 1912 (American Press Association, 1912) takes a documentary
+  photograph spot in the North America sequence, linking works of the same region across periods.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1912，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 在北美灾变线索里加入Titanic survivors at St. Vincent's Hospital New York 1912（American Press Association，1912），作为纪实照片的一例与同序列作品互证。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Titanic survivors at St. Vincent's Hos](https://photo20c.chenhua.net/photos/1910s/auto-f43f90ff-2964898c.jpg)

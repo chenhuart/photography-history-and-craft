@@ -77,17 +77,12 @@ note: '一帧 2022 年 8 月的影像：阿尔忒弥斯 I 任务的飞行准备�
   补充：画面为飞行准备评审现场，人员与设备构成场景；观看时先找评审席的位置，再看设备屏幕。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的航天影像文献《阿尔忒弥斯 I 飞行准备评审》，作者或署名为NASA，年代著录为2022-08-22。它来自NASA，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An image from August 2022: the flight preparation review site of the Artemis I mission. The record is signed
-  NASA, the source is also NASA, a U.S. government work, public domain.
-
-  Flight readiness review is a fixed part of aerospace missions: weeks to months before the mission, the team goes through
-  the process, nuclear status, and risk elimination one by one. The photos of the meeting record the "not yet flying" moment.
-  Artemis I was the first manned lunar mission to return to the moon, so the review site had a dual meaning: it was both a
-  regular meeting and the first "internal images" of the'
-why_here_zh: 《阿尔忒弥斯 I 飞行准备评审》（NASA，2022-08-22）为北美序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 阿尔忒弥斯 I 飞行准备评审 (NASA, 2022-08-22) adds a 航天影像 sample to the 北美 sequence for comparison across periods, media
-  and visual conventions.
+description_zh: 阿尔忒弥斯 I 飞行准备评审（NASA，2022-08-22）以航天影像完成，属于北美的远方题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: The North America work 阿尔忒弥斯 I 飞行准备评审 (NASA, 2022-08-22) is made in spaceflight image. Note the arrangement
+  of the subject, the setting behind it, and the grain and marks particular to the spaceflight image.
+why_here_zh: 在北美的远方题材条目之间，阿尔忒弥斯 I 飞行准备评审（NASA，2022-08-22）以航天影像的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。同序列的相邻年代条目都可以拿来与它对照。
+why_here_en: 阿尔忒弥斯 I 飞行准备评审 was chosen to give the North America sequence a spaceflight image work on the distance theme (NASA,
+  2022-08-22); it reads well against entries from the same region and from other periods.
 story_routes:
 - fresco-mosaic-manuscript
 technique_tags:
@@ -109,14 +104,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 北美 sequence, dated 2022-08-22, for comparison with related works across periods.
+purpose_en: 阿尔忒弥斯 I 飞行准备评审 (NASA, 2022-08-22) joins the North America sequence as a spaceflight image point of reference on
+  the distance theme.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件航天影像样本，年代著录为2022-08-22，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 阿尔忒弥斯 I 飞行准备评审（NASA，2022-08-22）在北美序列中占一个航天影像的位置，便于比较同题材作品的构图与材料。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![阿尔忒弥斯 I 飞行准备评审](https://photo21c.chenhua.net/photos/2020s/2022-artemis-a8586db0.jpg)

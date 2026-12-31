@@ -85,17 +85,14 @@ note: '一张 1961 年 7 月 21 日的航天档案影像：水星-红石 4 号�
   看这张影像先看直升机与座舱：座舱入水的深度、直升机被拉低的位置——一次失败的回收，就拍在沉没前的最后几秒；座舱进水后越来越重，直升机几乎贴到水面，最终只能放弃回收——档案里也收着失败的帧，回收失败同样是任务史。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的纪实照片文献《Attempted Recovery - Mercury Spacecraft - End - Mercury-Redstone (MR)-4 Mission 》，作者或署名为NASA，年代著录为1961。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An aerospace archive image from July 21, 1961: The recovery of the Mercury-Redstone 4 (MR-4) mission at the
-  end of the mission - the Marine Corps helicopter was pulled almost to the water by the weight of the water-filled cockpit,
-  and finally had to abandon the recovery; the recovery ship can be seen in the rear of the screen. Image number S61-02820,
-  recorded attribution NASA Johnson Space Center, available via Wikimedia Commons, in the public domain.
-
-  The MR-4 number and the date of July 21 indicate that this frame records the recovery operation of the Mercury-Redstone
-  4 mission - the cockpit'
-why_here_zh: 《Attempted Recovery - Mercury Spacecraft - End - Me》（NASA，1961）为太空序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Attempted Recovery - Mercury Spacecraft - End - Mercury-Redstone (MR)- (NASA, 1961) adds a 纪实照片 sample to the
-  太空 sequence for comparison across periods, media and visual conventions.
+description_zh: NASA的Attempted Recovery - Mercury Spacecraft - End - Mercury-Redstone (MR)-4 Mission (S61-02820)（1961）以纪实照片呈现远方题材，属于太空的天地一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: NASA's Attempted Recovery - Mercury Spacecraft - End - Mercury-Redstone (MR)-4 Mission (S61-02820) (1961)
+  renders the distance theme in documentary photograph, within the cosmos line of space. Note how the view is framed, what
+  is kept and what is left out, and the marks the material leaves.
+why_here_zh: NASA的Attempted Recovery - Mercury Spacecraft - End - Mercury-Redstone (MR)-4 Mission (S61-02820)（1961）出现在太空序列，凭的是纪实照片的质地与远方的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。
+why_here_en: Attempted Recovery - Mercury Spacecraft - End - Mercury-Redstone (MR)-4 Mission (S61-02820) (NASA, 1961) is in
+  the space sequence because it turns the distance theme into a documentary photograph image; read with other entries, differences
+  of period and medium come to the fore.
 story_routes:
 - war-disaster-witness
 technique_tags:
@@ -117,14 +114,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 太空 sequence, dated 1961, for comparison with related works across periods.
+purpose_en: In the space sequence, Attempted Recovery - Mercury Spacecraft - End - Mercury-Redstone (MR)-4 Mission (S61-02820)
+  (NASA, 1961) serves as a documentary photograph example of distance imagery.
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件纪实照片样本，年代著录为1961，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进太空序列的纪实照片：Attempted Recovery - Mercury Spacecraft - End - Mercury-Redstone (MR)-4 Mission (S61-02820)（NASA，1961），与同一脉络的其他条目互相参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Attempted Recovery - Mercury Spacecraf](https://photo20c.chenhua.net/photos/1960s/auto-727fe2eb-7eeb7274.jpg)

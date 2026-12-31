@@ -86,17 +86,14 @@ note: '一张约 1900 年代摄于加拿大安大略省的照片：罗克塞特�
   看这张照片先看墙上的漆字广告与桥的钢结构，再想 1929 年那场洪水的分水岭：桥前桥后，小镇交通史被一刀两断。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Photograph of the Oat Meal Mill in Wroxeter, Ontario, Canada, ca.1900's》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo of an oatmeal mill in Wroxeter, Ontario, Canada, circa 1900s, with an old steel or iron bridge on
-  the right. Source records record a detail that later became legendary: "Toasted Wheat Flakes" was painted on the side of
-  the building, and the old bridge was washed away in the 1929 flood. Author unknown (original site undocumented), image available
-  via Wikimedia Commons, public domain.
-
-  The mill was the core facility of a North American agricultural town at the end of the 19th century: grains from the surrounding
-  countryside were processed here, and the mill building often doubled as a lan'
-why_here_zh: 《Photograph of the Oat Meal Mill in Wroxeter, Ontar》（作者不详（源站未著录），1900）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Photograph of the Oat Meal Mill in Wroxeter, Ontario, Canada, ca.1900' (作者不详（源站未著录）, 1900) adds a 纪实照片 sample
-  to the 北美 sequence for comparison across periods, media and visual conventions.
+description_zh: 北美的劳作题材作品Photograph of the Oat Meal Mill in Wroxeter, Ontario, Canada, ca.1900's（佚名，1900）以纪实照片完成。读这张图时不妨留意主体的安排、背景的衬托，以及纪实照片特有的质感与痕迹。
+description_en: Photograph of the Oat Meal Mill in Wroxeter, Ontario, Canada, ca.1900's (an unknown maker, 1900) is a documentary
+  photograph work from North America, belonging to the labour theme under the human world. Look first at how the subject is
+  arranged and how the surface of the documentary photograph is handled; title, maker and date follow the source record.
+why_here_zh: 佚名的Photograph of the Oat Meal Mill in Wroxeter, Ontario, Canada, ca.1900's（1900）出现在北美序列，凭的是纪实照片的质地与劳作的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。
+why_here_en: In the North America sequence, Photograph of the Oat Meal Mill in Wroxeter, Ontario, Canada, ca.1900's (an unknown
+  maker, 1900) is used as a documentary photograph sample of the labour theme; entries from the same region and from elsewhere
+  can be set against it, making shifts in photography tradition visible.
 story_routes:
 - material
 technique_tags:
@@ -118,14 +115,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Brings Photograph of the Oat Meal Mill in Wroxeter, Ontario, Canada, ca.1900's (an unknown maker, 1900) into the
+  North America sequence as a documentary photograph reference point for the labour theme.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Photograph of the Oat Meal Mill in Wroxeter, Ontario, Canada, ca.1900's（1900）放在北美人间主题下，作为纪实照片样本与同序列作品互参。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Photograph of the Oat Meal Mill in Wro](https://photo20c.chenhua.net/photos/1900s/auto-6e89a1eb-a1d411e3.jpg)

@@ -83,16 +83,14 @@ note: '一张 1948 年 11 月的柏林空运纪实照片：一架民航注册的
   看这张照片先看机型与注册号：图多尔的机身线条、G-AGRY 的民航标识——一架民航客机的滑行姿态，就是柏林空运的日常一帧。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Avro Tudor - Airflight at Wunstorf - The Berlin Airlift 1948 - 1949 HU98411》，作者或署名为作者不详（源站未著录），年代著录为1948。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo of Berlin airlift in November 1948: a civil aviation registered Avro Tudor II transport
-  aircraft G-AGRY, owned by Airflight (owned by Air Commodore Donald Bennett, commander of 8th Group RAF during World War
-  II), taxiing at Weinsdorf Airport. The author of the record is unknown (the source site does not record it). The image belongs
-  to the collection of the Imperial War Museum (no. HU 98411), and is open to the public domain through Wikimedia Commons.
-
-  During the Berlin Airlift, Britain requisitioned its civilian fleet to participate in supplies: Airflight, a company formed'
-why_here_zh: 《Avro Tudor - Airflight at Wunstorf - The Berlin Ai》（作者不详（源站未著录），1948）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Avro Tudor - Airflight at Wunstorf - The Berlin Airlift 1948 - 1949 HU (作者不详（源站未著录）, 1948) adds a 纪实照片 sample
-  to the 欧洲 sequence for comparison across periods, media and visual conventions.
+description_zh: Avro Tudor - Airflight at Wunstorf - The Berlin Airlift 1948 - 1949 HU98411由佚名作于1948，欧洲，纪实照片，战火题材。它被放进世事主题与欧洲序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: Under human affairs comes the documentary photograph work Avro Tudor - Airflight at Wunstorf - The Berlin
+  Airlift 1948 - 1949 HU98411 (an unknown maker, 1948) from Europe, on the war theme. Watch how the eye is led, how light
+  and dark are spread, and how the surface of the material reads.
+why_here_zh: Avro Tudor - Airflight at Wunstorf - The Berlin Airlift 1948 - 1949 HU98411归入欧洲序列，着眼点在纪实照片与战火两个面向：1948的这件作品可与同序列跨时段条目对照，也让欧洲摄影的脉络多一个坐标。
+why_here_en: 'Adding Avro Tudor - Airflight at Wunstorf - The Berlin Airlift 1948 - 1949 HU98411 (an unknown maker, 1948)
+  to the Europe sequence has to do with documentary photograph and war: it gives this thread one more comparable work and
+  gives transregional comparison a foothold.'
 story_routes:
 - pilgrimage-trade-court
 technique_tags:
@@ -114,14 +112,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1948, for comparison with related works across periods.
+purpose_en: Adds Avro Tudor - Airflight at Wunstorf - The Berlin Airlift 1948 - 1949 HU98411 (an unknown maker, 1948) to the
+  Europe sequence as a documentary photograph sample for comparison across periods.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1948，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Avro Tudor - Airflight at Wunstorf - The Berlin Airlift 1948 - 1949 HU98411（佚名，1948）在欧洲序列中占一个纪实照片的位置，便于比较同题材作品的构图与材料。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Avro Tudor - Airflight at Wunstorf - T](https://photo20c.chenhua.net/photos/1940s/auto-f82465bb-3ffe0b45.jpg)

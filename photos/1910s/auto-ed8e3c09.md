@@ -79,17 +79,14 @@ note: '一张约 1918 至 1920 年间的新闻照片：一处游乐场（Playgro
   来源为美国国会图书馆 National Photo Company 收藏，公有领域。看这张照片先注意游乐设施与人群的关系：器械的简单与场地的开阔说明这是早期公共游乐空间——照片的价值不在猎奇，而在记录城市如何为儿童与市民分配空间；注意场地的边界与周边建筑，那是城市空间的切片，也是公共政策落地的现场。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Playground LCCN2016819579》，作者或署名为National Photo Company Collection，年代著录为1918。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A press photo of a playground, circa 1918-1920. Record attribution National Photo Company Collection, Library
-  of Congress, glass negative 4×5 inches, public domain.
-
-  National Photo Company has long recorded people, activities and urban facilities in and around Washington, D.C.; this playground
-  photo belongs to its urban life theme sequence - at the turn of the century, public playgrounds emerged in various countries
-  as a product of urban reforms and social policies. The photos record the use of this new type of public space: cities began
-  to allocate space specifically for children and citizens,'
-why_here_zh: 《Playground LCCN2016819579》（National Photo Company Colle，1918）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Playground LCCN2016819579 (National Photo Company Collection, 1918) adds a 纪实照片 sample to the 跨地域 sequence for
-  comparison across periods, media and visual conventions.
+description_zh: Playground LCCN2016819579（National Photo Company Collection，1918）是跨地域的一件纪实照片作品，题材属街巷，归在人间主题之下。看的时候可留意它怎样安排画面主体、如何处理纪实照片的表面与层次；题名、作者与年代均依来源页著录。
+description_en: Under the human world comes the documentary photograph work Playground LCCN2016819579 (National Photo Company
+  Collection, 1918) from a transregional context, on the streets theme. Watch how the eye is led, how light and dark are spread,
+  and how the surface of the material reads.
+why_here_zh: 跨地域序列用Playground LCCN2016819579（National Photo Company Collection，1918）来代表纪实照片在街巷题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: 'Adding Playground LCCN2016819579 (National Photo Company Collection, 1918) to the transregional sequence has
+  to do with documentary photograph and streets: it gives this thread one more comparable work and gives transregional comparison
+  a foothold.'
 story_routes:
 - cave-tomb-temple
 technique_tags:
@@ -111,14 +108,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1918, for comparison with related works across periods.
+purpose_en: 'A documentary photograph entry for the transregional sequence: Playground LCCN2016819579 (National Photo Company
+  Collection, 1918), set beside works of the same region and period.'
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1918，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 跨地域序列又多了一件纪实照片：Playground LCCN2016819579（National Photo Company Collection，1918），可与街巷题材的其他作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Playground LCCN2016819579](https://photo20c.chenhua.net/photos/1910s/auto-ed8e3c09-e9afeb10.jpg)

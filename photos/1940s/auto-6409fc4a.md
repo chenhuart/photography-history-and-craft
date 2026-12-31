@@ -84,17 +84,15 @@ note: '一张 1940 年的布里斯班纪实照片：昆士兰州女王街（Quee
   看这张照片先看欢呼的位置：窗口里的人、篷顶上的人、街上的人——一条街的欢迎，就是一场全民动员的侧写。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于大洋洲图像序列的纪实照片文献《StateLibQld 1 203576 Shop girls applauding RAAF recruits marching along Queen St》，作者或署名为作者不详（源站未著录），年代著录为1940。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo from Brisbane in 1940: On Queen Street in Queensland, female shop assistants cheered
-  to the Royal Australian Air Force (RAAF) recruits who were marching past; spectators leaned out of the building windows
-  and threw down streamers, and spectators sat on the awnings of the shops along the street, with the sign "Drysdale & Ridgway
-  Pty. Ltd." printed on the awnings. Records held by the State Library of Queensland (attribution to Queensland Newspapers
-  Pty Ltd), open via Wikimedia Commons, public domain.
-
-  In 1940, when World War II was raging, parades and welcoming ceremonies were'
-why_here_zh: 《StateLibQld 1 203576 Shop girls applauding RAAF re》（作者不详（源站未著录），1940）为大洋洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: StateLibQld 1 203576 Shop girls applauding RAAF recruits marching alon (作者不详（源站未著录）, 1940) adds a 纪实照片 sample
-  to the 大洋洲 sequence for comparison across periods, media and visual conventions.
+description_zh: 作为大洋洲的一件纪实照片，StateLibQld 1 203576 Shop girls applauding RAAF recruits marching along Queen Street, Brisbane,
+  1940（佚名，1940）把面孔题材放在人间主题里呈现。看画面时可先找到视线落点，再看纪实照片的材质怎样改变观看的节奏。
+description_en: StateLibQld 1 203576 Shop girls applauding RAAF recruits marching along Queen Street, Brisbane, 1940, made
+  by an unknown maker in 1940, is from Oceania, in documentary photograph, on the faces theme. It sits within the human world
+  and the Oceania sequence, to be read beside works of the same region and of other periods; details follow the source page.
+why_here_zh: StateLibQld 1 203576 Shop girls applauding RAAF recruits marching along Queen Street, Brisbane, 1940（佚名，1940）在大洋洲序列中的位置由两点决定：纪实照片的媒材身份，以及面孔题材上的可比性；与跨地区作品并置，可见摄影传统的流变。
+why_here_en: StateLibQld 1 203576 Shop girls applauding RAAF recruits marching along Queen Street, Brisbane, 1940 (an unknown
+  maker, 1940) is in the Oceania sequence because it turns the faces theme into a documentary photograph image; read with
+  other entries, differences of period and medium come to the fore.
 story_routes:
 - material
 technique_tags:
@@ -116,14 +114,17 @@ related:
 - curated-oce-1850-young-girl-with-portrait-of-geor-fd6bb5
 - curated-oce-1867-2405-clifton-suspension-bridge-a-05d8b6
 - curated-oce-1871-american-photographic-company-au-852c55
-purpose_en: Adds a 纪实照片 sample to the 大洋洲 sequence, dated 1940, for comparison with related works across periods.
+purpose_en: StateLibQld 1 203576 Shop girls applauding RAAF recruits marching along Queen Street, Brisbane, 1940 (an unknown
+  maker, 1940) joins the Oceania sequence as a documentary photograph point of reference on the faces theme.
 collection_tier: core
-purpose_zh: 为大洋洲图像序列补充一件纪实照片样本，年代著录为1940，便于与同地区及跨时段条目对照阅读。
+purpose_zh: StateLibQld 1 203576 Shop girls applauding RAAF recruits marching along Queen Street, Brisbane, 1940——大洋洲序列中的纪实照片条目（1940），供与同地区及跨区域的面孔题材作品对读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![StateLibQld 1 203576 Shop girls applau](https://photo20c.chenhua.net/photos/1940s/auto-6409fc4a-0f29244f.jpg)

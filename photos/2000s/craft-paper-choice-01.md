@@ -68,17 +68,16 @@ note: '一张 2006 年 3 月 23 日由 Marcela（推定）拍摄的 ORWO 相纸�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 488fd8f12e34f07096e569790d6f9af5d0b2393fbdf8b31ff0bc2411597c2a6b
-description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《ORWO 相纸包装》，作者或署名为No machine-readable author provided. Mar，年代著录为23 March 2006 (original
-  upload date)。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo of ORWO photo paper packaging taken by Marcela (presumed) on March 23, 2006: Record from English
-  Wikipedia, source Wikimedia Commons, licensed CC BY-SA 3.0. The picture shows the packaging of ORWO photo paper - the photo
-  paper product line of the old East German factory: ORWO is the official film and photo paper brand of the German Democratic
-  Republic (East Germany). Photos and film films were part of East Germany''s export industry during the Cold War. The brand,
-  name and weight on the packaging are first-hand information for "paper selection" in the darkroom. The identity of paper
-  beg'
-why_here_zh: 《ORWO 相纸包装》（No machine-readable author p，23 March 2006 (original upload date)）为欧洲序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Fotopapier-orwo.jpg (No machine-readable author provided, 23 March 2006 (original upload date)) adds a 彩色照片 sample
-  to the 欧洲 sequence for comparison across periods, media and visual conventions.
+description_zh: 欧洲的技艺题材作品Fotopapier-orwo.jpg（No machine-readable author provided. Marcela assumed (based on copyright claims).，23
+  March 2006 (original upload date)）以彩色照片完成。读这张图时不妨留意主体的安排、背景的衬托，以及彩色照片特有的质感与痕迹。
+description_en: No machine-readable author provided. Marcela assumed (based on copyright claims).'s Fotopapier-orwo.jpg (23
+  March 2006 (original upload date)) renders the 技艺 theme in colour photograph, within the craft line of Europe. Note how
+  the view is framed, what is kept and what is left out, and the marks the material leaves.
+why_here_zh: 在欧洲的技艺题材条目之间，Fotopapier-orwo.jpg（No machine-readable author provided. Marcela assumed (based on copyright claims).，23
+  March 2006 (original upload date)）以彩色照片的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: The Europe sequence keeps Fotopapier-orwo.jpg (No machine-readable author provided. Marcela assumed (based on
+  copyright claims)., 23 March 2006 (original upload date)) for its colour photograph handling of the 技艺 theme; set beside
+  neighbouring periods in the same sequence, both change and continuity come into view.
 story_routes:
 - fresco-mosaic-manuscript
 technique_tags:
@@ -100,8 +99,9 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated 23 March 2006 (original upload date), for comparison with related
-  works across periods.
+purpose_en: Fotopapier-orwo.jpg (No machine-readable author provided. Marcela assumed (based on copyright claims)., 23 March
+  2006 (original upload date)) fills a colour photograph place in the Europe sequence, allowing comparison of composition
+  and materials.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -112,10 +112,12 @@ image_bytes: 326849
 image_original_sha256: 28d6ccca13bf3e1a201b4adf6b87dfb1702f625a9ea891007160d5b8712f6ca0
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件彩色照片样本，年代著录为23 March 2006 (original upload date)，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 23 March 2006 (original upload date)的欧洲彩色照片参照：Fotopapier-orwo.jpg，可与相邻时段的作品并置阅读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

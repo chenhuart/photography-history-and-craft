@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:2025_Yunnan_Province_rooftop_infinity_pool_collapse.png
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Central_Myanmar_M7.7_finite_fault_surface_projection.png
 chapters:
 - title: 缘起
   text: 缅甸夹在印度、欧亚、巽他、缅甸板块四大构造板块之间，因活跃的地质作用而相互挤压。沿着科科群岛西海岸、若开海岸直至孟加拉，存在一条高度斜向的聚合板块边缘，即巽他巨型逆冲带。这条大型断层标志着印度板块与缅甸板块的边界。该巨型逆冲带从孟加拉的海底延伸而出，平行于钦丘陵东侧向北延伸，最终止于喜马拉雅山脉东缘。
@@ -45,9 +47,10 @@ chapters:
     caption: 2025年缅甸地震 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 83
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 2025年缅甸地震发生于3月28日缅甸时间12时50分/泰国时间13时20分，震中位于缅甸实皆省，美国地质调查局测定其矩震级为MW 7.7级、泰国官方测得里氏震级为ML 8.2级。此次地震对缅甸造成重大损害；在距离震源地1,000千米以上的邻国泰国，首都曼谷亦因土质松软使低频地震波放大，而有建设中的高层建筑受共振影响倒塌，以及其他明显的破坏灾情。此外，中国云南省包括瑞丽市在内的多地亦震感明显，并造成人员受伤，数百栋房屋亦遭破坏。越南胡志明市有300多套公寓受到影响。 截至2026年8月1日，地震已造成5,456人罹难、11,404人受伤，538人失踪。缅、泰两国当局都为此次地震宣布进入紧急状态，预计死亡人数还会上升。 与此同时，缅甸持续内战亦加剧救灾和资讯揭露的困难。这是自2023年土耳其-叙利亚地震以来全球最致命的地震。

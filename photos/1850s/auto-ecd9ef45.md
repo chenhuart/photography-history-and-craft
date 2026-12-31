@@ -85,17 +85,14 @@ note: '一张约 1850–1900 年间的蛋白印相照片，源站荷兰文题名
   看这张照片先看基座的体量与金箔的质感：一张照片拍的是「底座」，但大金塔的完整形象在它之上——这张局部照提醒我们，19 世纪的镜头更爱拍「可进入的部分」，而不是全貌。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于东南亚图像序列的纪实照片文献《Basis van Shwedagon stoepa in Yangon Rangoon-Shway-Dagon Pagoda-Part of Base》，作者或署名为Rijksmuseum，年代著录为1850。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An albumen print from around 1850–1900, with the Dutch title "Basis van Shwedagon stoepa in Yangon" - part
-  of the base of the Shwedagon Pagoda in Yangon. The author is unknown, the shooting location is not recorded, the collection
-  of the Rijksmuseum of the Netherlands (No. RP-F-F02367), open through Wikimedia Commons, CC0 1.0; the carrier is an albumen
-  print, mounted on paper and cardboard.
-
-  The Shwedagon Pagoda is the most important Buddhist holy site in Myanmar. Legend has it that the history of the pagoda can
-  be traced back to more than 2,000 years ago. After the British colonial forces ente'
-why_here_zh: 《Basis van Shwedagon stoepa in Yangon Rangoon-Shway》（Rijksmuseum，1850）为东南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Basis van Shwedagon stoepa in Yangon Rangoon-Shway-Dagon Pagoda-Part o (Rijksmuseum, 1850) adds a 纪实照片 sample
-  to the 东南亚 sequence for comparison across periods, media and visual conventions.
+description_zh: Basis van Shwedagon stoepa in Yangon Rangoon-Shway-Dagon Pagoda-Part of Base（Rijksmuseum，1850）收在人间主题之下，东南亚，纪实照片，街巷题材。它可与同地区及跨年代的街巷题材作品对照，看同一种题材怎样被不同的纪实照片处理。
+description_en: 'Basis van Shwedagon stoepa in Yangon Rangoon-Shway-Dagon Pagoda-Part of Base (Rijksmuseum, 1850) is executed
+  in documentary photograph and belongs to the streets theme of Southeast Asia. There is much to compare: the placing of the
+  subject, the handling of empty space and the texture of the material.'
+why_here_zh: 在东南亚序列里，Basis van Shwedagon stoepa in Yangon Rangoon-Shway-Dagon Pagoda-Part of Base（Rijksmuseum，1850）是纪实照片与街巷题材的一件样本；与同地区及跨地域的作品对读，可看出东南亚摄影在年代与媒介上的延续。
+why_here_en: In the Southeast Asia sequence, Basis van Shwedagon stoepa in Yangon Rangoon-Shway-Dagon Pagoda-Part of Base
+  (Rijksmuseum, 1850) serves as an example of documentary photograph and streets imagery; set against works from the same
+  region and elsewhere, it shows how photography conventions carried on and changed over time.
 story_routes:
 - faces
 technique_tags:
@@ -117,14 +114,17 @@ related:
 - curated-sea-1860-samurai-with-sword-e86821
 - curated-sea-1890-burmese-paddy-boat-photograph-by-980b33
 - curated-sea-1895-burmese-man-fbe393
-purpose_en: Adds a 纪实照片 sample to the 东南亚 sequence, dated 1850, for comparison with related works across periods.
+purpose_en: 'A documentary photograph entry for the Southeast Asia sequence: Basis van Shwedagon stoepa in Yangon Rangoon-Shway-Dagon
+  Pagoda-Part of Base (Rijksmuseum, 1850), set beside works of the same region and period.'
 collection_tier: core
-purpose_zh: 为东南亚图像序列补充一件纪实照片样本，年代著录为1850，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 在东南亚街巷线索里加入Basis van Shwedagon stoepa in Yangon Rangoon-Shway-Dagon Pagoda-Part of Base（Rijksmuseum，1850），作为纪实照片的一例与同序列作品互证。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Basis van Shwedagon stoepa in Yangon R](https://photo19c.chenhua.net/photos/1850s/auto-ecd9ef45-3bc43dd6.jpg)

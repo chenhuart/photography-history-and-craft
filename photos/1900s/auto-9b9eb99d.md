@@ -84,17 +84,14 @@ note: '一张约 1900 年的纪实照片：从布鲁克林方向望去的威廉�
   看这张照片先找大桥的塔架与索股结构，再想「新桥」这个词——一座桥的落成，改变的是两岸人每天的通勤路线。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Williamsburg Bridge from Brooklyn》，作者或署名为Detroit Publishing Company Photograph Co，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photograph circa 1900: Williamsburg Bridge seen from Brooklyn, from the Detroit Publishing
-  Company Photograph Collection, Library of Congress, accession number det.4a09796, in the public domain via Wikimedia Commons.
-  The source station description explains: This is the New East River bridge on the East River.
-
-  The Williamsburg Bridge opened in 1903 as a suspension bridge connecting Lower Manhattan to the Williamsburg neighborhood
-  of Brooklyn. When it opened, it was one of the largest suspension bridges in the world. The photo was taken around 1900,
-  either during the construction o'
-why_here_zh: 《Williamsburg Bridge from Brooklyn》（Detroit Publishing Company P，1900）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Williamsburg Bridge from Brooklyn (Detroit Publishing Company Photogra, 1900) adds a 纪实照片 sample to the 北美 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: 作为北美的一件纪实照片，Williamsburg Bridge from Brooklyn（Detroit Publishing Company Photograph Collection，1900）把街巷题材放在人间主题里呈现。看画面时可先找到视线落点，再看纪实照片的材质怎样改变观看的节奏。
+description_en: The North America work Williamsburg Bridge from Brooklyn (Detroit Publishing Company Photograph Collection,
+  1900) is made in documentary photograph. Note the arrangement of the subject, the setting behind it, and the grain and marks
+  particular to the documentary photograph.
+why_here_zh: Detroit Publishing Company Photograph Collection的Williamsburg Bridge from Brooklyn（1900）出现在北美序列，凭的是纪实照片的质地与街巷的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。
+why_here_en: The North America sequence keeps Williamsburg Bridge from Brooklyn (Detroit Publishing Company Photograph Collection,
+  1900) for its documentary photograph handling of the streets theme; set beside neighbouring periods in the same sequence,
+  both change and continuity come into view.
 story_routes:
 - sky-sea-mountain-sublime
 technique_tags:
@@ -116,14 +113,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Williamsburg Bridge from Brooklyn (Detroit Publishing Company Photograph Collection, 1900) fills a documentary
+  photograph place in the North America sequence, allowing comparison of composition and materials.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Detroit Publishing Company Photograph Collection的Williamsburg Bridge from Brooklyn（1900）为北美序列补上一件纪实照片，可与同代及后世的同类作品对看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Williamsburg Bridge from Brooklyn](https://photo20c.chenhua.net/photos/1900s/auto-9b9eb99d-8832a082.png)

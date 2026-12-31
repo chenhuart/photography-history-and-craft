@@ -80,17 +80,14 @@ note: '一张 1915 年 2 月的新闻照片：落在丹麦 Fanø 岛上的齐柏
   来源为法国国家图书馆藏 Rol 影像档案（编号 Rol, 44114），公有领域。看这张照片先看炸弹的形制与周围围观的人群：一枚枚巨型航弹摊开在地，说明这不是一次战术行动，而是空战新武器第一次落到中立国土地上的实物证据。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Les bombes du zeppelin L-Z brûlé sur l》，作者或署名为Agence Rol，年代著录为1915。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A press photo from February 1915: Zeppelin bombs falling on the Danish island of Fanø. Record signed by Agence
-  Rol (France Press Photo Agency), collected by the French National Library, open through Wikimedia Commons, public domain;
-  the source site records it as part of the German armament images of World War I (1914–1918).
-
-  In the early days of the war, German Zeppelin airships began to launch air raids on the east coast of England; in February
-  1915, an airship numbered L-Z was hit by anti-aircraft fire on the northwest coast of England and crashed on the coast of
-  Fanø Island, Denmark. The bom'
-why_here_zh: 《Les bombes du zeppelin L-Z brûlé sur l》（Agence Rol，1915）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Les bombes du zeppelin L-Z brûlé sur l (Agence Rol, 1915) adds a 纪实照片 sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Agence Rol的Les bombes du zeppelin L-Z brûlé sur l（1915）以纪实照片呈现街巷题材，属于跨地域的人间一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: Les bombes du zeppelin L-Z brûlé sur l, made by Agence Rol in 1915, is from a transregional context, in documentary
+  photograph, on the streets theme. It sits within the human world and the transregional sequence, to be read beside works
+  of the same region and of other periods; details follow the source page.
+why_here_zh: 在跨地域序列中，Les bombes du zeppelin L-Z brûlé sur l（Agence Rol，1915）被当作纪实照片与街巷题材的样本使用；同地区与跨地域条目都可与它对照，摄影传统在不同年代的变化由此显形。
+why_here_en: Les bombes du zeppelin L-Z brûlé sur l (Agence Rol, 1915) is in the transregional sequence because it turns the
+  streets theme into a documentary photograph image; read with other entries, differences of period and medium come to the
+  fore.
 story_routes:
 - nature
 technique_tags:
@@ -112,14 +109,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1915, for comparison with related works across periods.
+purpose_en: Adds Agence Rol's Les bombes du zeppelin L-Z brûlé sur l (1915) to the transregional sequence as a further documentary
+  photograph sample to read alongside related works.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1915，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Les bombes du zeppelin L-Z brûlé sur l（Agence Rol，1915）放进跨地域摄影的街巷线索，与同序列的纪实照片作品互相参看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Les bombes du zeppelin L-Z brûlé sur l](https://photo20c.chenhua.net/photos/1910s/auto-6efbda06-ca6768da.jpg)

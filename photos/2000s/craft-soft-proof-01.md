@@ -68,15 +68,14 @@ note: '一张约 1880 年的 Alley 啤酒广告彩色打样照片：记录由 Bo
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: c19b2c4b3515a2711ebba9631a449fbe472baf26a12f3f3247138517651d43d1
-description_zh: 本页是一件收录于北美图像序列的摄影文献《啤酒广告彩色打样》，作者或署名为Boston Public Library (BPL)，年代著录为2007-09-27 12:05:18。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A color proof photograph of an Alley beer advertisement, circa 1880: Record uploaded by Boston Public Library
-  (BPL), sourced from Wikimedia Commons, licensed under CC BY-SA 2.0. The screen shows the color proofing of Alley beer advertisement
-  - color confirmation before printing: the logic of proofing has existed since the era of lithography, and the screen is
-  just a new carrier; the proofer uses proofs to check the color, alignment and details before formal mass production. Errors
-  are exposed on the proofs, and the cost is only one piece of paper. This "tuition" is always cheaper than rework a'
-why_here_zh: 《啤酒广告彩色打样》（Boston Public Library (BPL)，2007-09-27 12:05:18）为北美序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Color proof of Alley beer advertisement.jpg (Boston Public Library (BPL), 2007-09-27 12:05:18) adds a 摄影 sample
-  to the 北美 sequence for comparison across periods, media and visual conventions.
+description_zh: Boston Public Library (BPL)的Color proof of Alley beer advertisement.jpg（2007-09-27 12:05:18）以摄影呈现历史题材，属于北美的历史一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: 'Color proof of Alley beer advertisement.jpg (Boston Public Library (BPL), 2007-09-27 12:05:18) is executed
+  in photography and belongs to the history theme of North America. There is much to compare: the placing of the subject,
+  the handling of empty space and the texture of the material.'
+why_here_zh: Color proof of Alley beer advertisement.jpg归入北美序列，着眼点在摄影与历史两个面向：2007-09-27 12:05:18的这件作品可与同序列跨时段条目对照，也让北美摄影的脉络多一个坐标。
+why_here_en: The North America sequence keeps Color proof of Alley beer advertisement.jpg (Boston Public Library (BPL), 2007-09-27
+  12:05:18) for its photography handling of the history theme; set beside neighbouring periods in the same sequence, both
+  change and continuity come into view.
 story_routes:
 - sky-sea-mountain-sublime
 technique_tags:
@@ -98,7 +97,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 摄影 sample to the 北美 sequence, dated 2007-09-27 12:05:18, for comparison with related works across periods.
+purpose_en: Adds a photography work to the North America sequence — Color proof of Alley beer advertisement.jpg (Boston Public
+  Library (BPL), 2007-09-27 12:05:18) — for comparison with related entries.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -109,10 +109,12 @@ image_bytes: 176399
 image_original_sha256: f3ec4f295a94e7851fe5f2474e01d7de3fb12111212f1566314637440fd0863d
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件摄影样本，年代著录为2007-09-27 12:05:18，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Color proof of Alley beer advertisement.jpg（2007-09-27 12:05:18）放在北美历史主题下，作为摄影样本与同序列作品互参。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

@@ -81,17 +81,14 @@ note: '一张约 1900 年的纪实照片：印度加尔各答（Calcutta）的�
   看这张照片先找马与车厢的连接处——那是整张图的技术核心；再数轨道两侧的行人：城市交通的诞生总是先改变街道，再改变城市。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Horse tram calcutta》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photograph circa 1900 of a horse-drawn tram in Calcutta, India. The author of the record is
-  unknown, and the source is Wikimedia Commons, public domain; the source website description only notes the subject of the
-  scene and a link to a web page reviewing the history of Kolkata''s trams.
-
-  Horse-drawn trams were the form of urban public transportation before electrification: carriages were pulled along tracks
-  by horse power and ran along fixed routes. They were the start of transportation in major cities in the mid-to-late 19th
-  century. Kolkata, as an important port and administrativ'
-why_here_zh: 《Horse tram calcutta》（作者不详（源站未著录），1900）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Horse tram calcutta (作者不详（源站未著录）, 1900) adds a 纪实照片 sample to the 南亚 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: Horse tram calcutta（佚名，1900）为南亚的纪实照片作品，题材属街巷，与同序列的人间主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: A documentary photograph work from South Asia, Horse tram calcutta (an unknown maker, 1900) presents the streets
+  theme under the human world. Find where the eye settles first, then see how the documentary photograph surface changes the
+  pace of looking.
+why_here_zh: Horse tram calcutta（佚名，1900）被收进南亚序列，看重的是它的纪实照片质地与街巷题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: In the South Asia sequence, Horse tram calcutta (an unknown maker, 1900) is used as a documentary photograph
+  sample of the streets theme; entries from the same region and from elsewhere can be set against it, making shifts in photography
+  tradition visible.
 story_routes:
 - pilgrimage-trade-court
 technique_tags:
@@ -113,14 +110,17 @@ related:
 - aic-darjeeling-india-1860
 - cma-bullock-cart-delhi-1863
 - cma-shimla-and-the-taj-mahal-1860
-purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Adds an unknown maker's Horse tram calcutta (1900) to the South Asia sequence as a further documentary photograph
+  sample to read alongside related works.
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 南亚序列的一件纪实照片样本：Horse tram calcutta，1900，可与同地区及跨时段的街巷题材作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Horse tram calcutta](https://photo20c.chenhua.net/photos/1900s/auto-d327d0da-287c001f.jpg)

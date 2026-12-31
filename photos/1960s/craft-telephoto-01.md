@@ -69,16 +69,15 @@ note: '一张 1966 年 10 月 20 日登记的 Telephoto Cycle 长焦自行车相
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: dc220dbc98144ecb6b9bc20fbce01f2c46f1aab87d1bb5eca36927e7b384e006
-description_zh: 本页是一件收录于大洋洲图像序列的彩色照片文献《1966 年自行车长焦相机》，作者或署名为Rochester Optical & Camera Co，年代著录为20 Oct 1966; (1902); 1966。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph of a Telephoto Cycle telephoto bicycle camera registered on 20 October 1966: Australian Museum
-  (No. AM 1966.222-6), attributed to Rochester Optical & Camera Co, from Wikimedia Commons, licensed under CC BY 4.0. The
-  picture shows a telephoto camera mounted on a bicycle. The telephoto lens is fixed on the front fork or handlebar of the
-  bicycle, and the rider takes pictures while riding. It is used for shooting sports and wildlife. The original form of this
-  "action camera" appeared in 1966, nearly half a century earlier than GoPro: mechanical fixation and manual focus, which
-  is the p'
-why_here_zh: 《1966 年自行车长焦相机》（Rochester Optical & Camera C，20 Oct 1966; (1902); 1966）为大洋洲序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Camera, plate (AM 1966.222-6).jpg (Rochester Optical & Camera Co, 20 Oct 1966; (1902); 1966) adds a 彩色照片 sample
-  to the 大洋洲 sequence for comparison across periods, media and visual conventions.
+description_zh: Camera, plate (AM 1966.222-6).jpg（Rochester Optical & Camera Co，20 Oct 1966; (1902); 1966）为大洋洲的彩色照片作品，题材属历史，与同序列的历史主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: Under history comes the colour photograph work Camera, plate (AM 1966.222-6).jpg (Rochester Optical & Camera
+  Co, 20 Oct 1966; (1902); 1966) from Oceania, on the history theme. Watch how the eye is led, how light and dark are spread,
+  and how the surface of the material reads.
+why_here_zh: 选入Camera, plate (AM 1966.222-6).jpg，是为了给大洋洲序列的历史题材补一件彩色照片（Rochester Optical & Camera Co，20 Oct 1966; (1902);
+  1966）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: Rochester Optical & Camera Co's Camera, plate (AM 1966.222-6).jpg (20 Oct 1966; (1902); 1966) appears in the
+  Oceania sequence for the texture of its colour photograph and its handling of the history theme; placed with works from
+  other periods, lines of continuity and break become clearer.
 story_routes:
 - pilgrimage-trade-colonization
 technique_tags:
@@ -100,8 +99,8 @@ related:
 - curated-oce-1850-young-girl-with-portrait-of-geor-fd6bb5
 - curated-oce-1867-2405-clifton-suspension-bridge-a-05d8b6
 - curated-oce-1871-american-photographic-company-au-852c55
-purpose_en: Adds a 彩色照片 sample to the 大洋洲 sequence, dated 20 Oct 1966; (1902); 1966, for comparison with related works across
-  periods.
+purpose_en: Camera, plate (AM 1966.222-6).jpg (Rochester Optical & Camera Co, 20 Oct 1966; (1902); 1966) joins the Oceania
+  sequence as a colour photograph point of reference on the history theme.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 20century
@@ -112,10 +111,12 @@ image_bytes: 171175
 image_original_sha256: 8e9ea924117d25c248d471b383776f64740c4498cb667faa939e372308b49a25
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为大洋洲图像序列补充一件彩色照片样本，年代著录为20 Oct 1966; (1902); 1966，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为大洋洲序列添一件彩色照片：Camera, plate (AM 1966.222-6).jpg，Rochester Optical & Camera Co，20 Oct 1966; (1902); 1966——可与跨年代条目对照阅读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

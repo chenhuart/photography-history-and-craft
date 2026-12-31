@@ -64,18 +64,18 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Tunisian girl by Lehnert & Landrock, ca. 1908.jpg；Public domain；数字复制件。
-description_zh: 《Tunisian girl by Lehnert & Landrock, ca. 1908》（Lehnert &amp; Landrock，约1904年）以蛋白印相创作，属于撒哈拉以南非洲的日常题材。它可作为理解撒哈拉以南非洲历史摄影的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
-description_en: Dated around 1904 and attributed to Lehnert &amp; Landrock, Tunisian girl by Lehnert & Landrock, ca. 1908
-  uses Albumen print to address everyday life imagery in the visual culture of Sub-Saharan Africa. Read it as part of Historical
-  photography of Sub-Saharan Africa, comparing its composition and surface with related works from the same region and period.
-note: 《Tunisian girl by Lehnert & Landrock, ca. 1908》（Lehnert &amp; Landrock，约1904年）以蛋白印相创作，属于撒哈拉以南非洲的日常题材。它可作为理解撒哈拉以南非洲历史摄影的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
-purpose_zh: 为撒哈拉以南非洲序列补充一件蛋白印相样本，扩展该地区在1904年前后的图像脉络，并与相关作品形成对读。
-purpose_en: Adds a Albumen print sample to the Sub-Saharan Africa sequence, broadening the region's visual record around 1904
-  and supporting comparison with related works.
-why_here_zh: 《Tunisian girl by Lehnert & Landrock, ca. 1908》（Lehnert &amp; Landrock，约1904年）纳入撒哈拉以南非洲图像序列，作为蛋白印相与日常题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察撒哈拉以南非洲历史摄影在不同年代与媒介条件下的延续与变化。
-why_here_en: In the Sub-Saharan Africa sequence, Tunisian girl by Lehnert & Landrock, ca. 1908 (Lehnert &amp; Landrock, 1904)
-  serves as a Albumen print example of everyday life imagery and a point of comparison with related works from the same region
-  and across regions.
+description_zh: 《Tunisian girl by Lehnert & Landrock, ca. 1908》（Lehnert &amp; Landrock，1904）以蛋白印相完成，属于撒哈拉以南非洲的日常题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: Tunisian girl by Lehnert & Landrock, ca. 1908 (Lehnert &amp; Landrock, 1904) is a work from sub-Saharan Africa
+  in albumen print on the daily life theme. Composition, light and the handling of the material all reward a close look; catalogue
+  details follow the source page.
+note: 《Tunisian girl by Lehnert & Landrock, ca. 1908》（Lehnert &amp; Landrock，1904）以蛋白印相完成，属于撒哈拉以南非洲的日常题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+purpose_zh: 把《Tunisian girl by Lehnert & Landrock, ca. 1908》（1904）放在撒哈拉以南非洲人间主题下，作为蛋白印相样本与同序列作品互参。
+purpose_en: Adds Lehnert &amp; Landrock's Tunisian girl by Lehnert & Landrock, ca. 1908 (1904) to the sub-Saharan Africa sequence
+  as a further albumen print sample to read alongside related works.
+why_here_zh: 《Tunisian girl by Lehnert & Landrock, ca. 1908》（Lehnert &amp; Landrock，1904）之所以在撒哈拉以南非洲序列里，是因为它把日常题材做成了蛋白印相的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: The sub-Saharan Africa sequence keeps Tunisian girl by Lehnert & Landrock, ca. 1908 (Lehnert &amp; Landrock,
+  1904) for its albumen print handling of the daily life theme; set beside neighbouring periods in the same sequence, both
+  change and continuity come into view.
 story_routes:
 - landscape-empire-survey
 - social-documentary
@@ -151,26 +151,32 @@ commons_verification:
   license: Public domain
   object_name: Tunisian girl by Lehnert & Landrock, ca. 1908
   description: Tunisian girl, head-and-shoulders portrait, facing front.
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+year_audit_round: 45
+year_audit_class: matched_with_time
+year_audit_note: Commons DateTimeOriginal 为带时分的拍摄/上传时间（between 1904 and 1913date QS:P,+1950-00-00T00:00:00Z/7,P1319,+1904-00-00T00:00:0），记录年份
+  1904 疑取自该日期；创作年代待核。
 ---
 
 ## 中文
 
 ![《Tunisian girl by Lehnert & Landrock, ca. 1908》](https://photo20c.chenhua.net/photos/1900s/curated-ssa-1904-tunisian-girl-by-lehnert-landroc-c73f80-90177391.jpg)
 
-《Tunisian girl by Lehnert & Landrock, ca. 1908》（Lehnert &amp; Landrock，约1904年）以蛋白印相创作，属于撒哈拉以南非洲的日常题材。它可作为理解撒哈拉以南非洲历史摄影的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
+《Tunisian girl by Lehnert & Landrock, ca. 1908》（Lehnert &amp; Landrock，1904）以蛋白印相完成，属于撒哈拉以南非洲的日常题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
 
 撒哈拉以南非洲的图像历史跨越多种媒介、语言与政治共同体。蛋白印相作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 撒哈拉以南非洲跨越高原、草原、森林与海港，图像传统包括岩画、埃塞俄比亚基督教手抄本与木板圣像、南非殖民风景以及大量近现代摄影。观看时既要避免把非洲当作单一整体，也要追问外来收藏、殖民记录与本地创作者之间的权力关系。
 
-本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入撒哈拉以南非洲的蛋白印相样本，用于扩展该地区在1904年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先看取景、人物姿态、服饰与环境细节，再核对来源页所记摄影者、年代、工艺与收藏信息，并注意摄影者与被摄者之间的观看关系。
+本条目的资料来自维基共享资源文件页及其许可元数据（2026-12-29 核对），图像与著录信息以该页为准，原作版权状态依来源页标注。本页不主张对公版或开放许可原作的新版权，也不把图像作为真伪、断代或归属的最终鉴定。
 
 ## English
 
 ![Tunisian girl by Lehnert & Landrock, ca. 1908](https://photo20c.chenhua.net/photos/1900s/curated-ssa-1904-tunisian-girl-by-lehnert-landroc-c73f80-90177391.jpg)
 
-Dated around 1904 and attributed to Lehnert &amp; Landrock, Tunisian girl by Lehnert & Landrock, ca. 1908 uses Albumen print to address everyday life imagery in the visual culture of Sub-Saharan Africa. Read it as part of Historical photography of Sub-Saharan Africa, comparing its composition and surface with related works from the same region and period.
+Tunisian girl by Lehnert & Landrock, ca. 1908 (Lehnert &amp; Landrock, 1904) is a work from sub-Saharan Africa in albumen print on the daily life theme. Composition, light and the handling of the material all reward a close look; catalogue details follow the source page.
 
 The visual history of Sub-Saharan Africa spans many media, languages and political communities. Albumen print works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 
-The record was added in the 29 December 2026 curated regional-top-up batch to address the relative absence of 撒哈拉以南非洲 in recent museum selections. It is compiled from the Wikimedia Commons file page and its license metadata (checked 29 December 2026); image rights follow the source page's public-domain/CC0 marking. The record does not claim a new copyright in the underlying public-domain work and is not a final attribution or dating judgement. Look first at framing, pose, dress and setting, then verify photographer, date, process and collection on the source page, attending to the relation between photographer and sitter.
+Compiled from the Wikimedia Commons file page and its licence metadata (checked 29 December 2026). Catalogue details follow that page; the underlying work's rights status is as marked at the source. This page claims no new copyright in the public-domain or openly licensed work and offers no final attribution or dating judgement.

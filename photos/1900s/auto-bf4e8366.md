@@ -80,17 +80,14 @@ note: '一张约 1900 年的纪实照片：斐济本地人与欧洲 trader 交�
   总理的南太访问是新西兰外交史的重要事件，官方出版物里的照片是访问的视觉档案。交易场景的影像在殖民语境里常被用来论证「接触」的成果，读这类照片需要保留一层批判。交易场景的影像在殖民语境里常被用来论证接触的成果，但照片里的物品与姿态同样可以读作本地经济的韧性。读这类照片需要保留一层批判：谁的视角，为了什么而记录。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于大洋洲图像序列的纪实照片文献《Fijian native trading with white traders》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo circa 1900 of a scene of Fijian natives trading with European traders. Illustration from
-  an official publication of Richard John Seddon''s 1900 visit to Tonga, Fiji, etc. (Published by John Mackay Government Printing
-  House, p. 177), public domain via Wikimedia Commons.
-
-  The source site record explains the source: This picture comes from the official record publication of New Zealand Prime
-  Minister Seddon''s visit to the South Pacific. Images in government publications had a clear narrative purpose: to document
-  colonial trade and "civilizational contact." When looking at this p'
-why_here_zh: 《Fijian native trading with white traders》（作者不详（源站未著录），1900）为大洋洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Fijian native trading with white traders (作者不详（源站未著录）, 1900) adds a 纪实照片 sample to the 大洋洲 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Fijian native trading with white traders由佚名作于1900，大洋洲，纪实照片，街巷题材。它被放进人间主题与大洋洲序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: Fijian native trading with white traders, made by an unknown maker in 1900, is from Oceania, in documentary
+  photograph, on the streets theme. It sits within the human world and the Oceania sequence, to be read beside works of the
+  same region and of other periods; details follow the source page.
+why_here_zh: 把Fijian native trading with white traders（佚名，1900）放进大洋洲序列，既补纪实照片样本，也给街巷题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: Placed in the Oceania sequence, Fijian native trading with white traders (an unknown maker, 1900) adds a documentary
+  photograph sample and a reference point for the streets theme; read with works from the same region and beyond, the thread
+  becomes fuller.
 story_routes:
 - renaissance-world
 technique_tags:
@@ -112,14 +109,17 @@ related:
 - curated-oce-1850-young-girl-with-portrait-of-geor-fd6bb5
 - curated-oce-1867-2405-clifton-suspension-bridge-a-05d8b6
 - curated-oce-1871-american-photographic-company-au-852c55
-purpose_en: Adds a 纪实照片 sample to the 大洋洲 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: 'A documentary photograph entry for the Oceania sequence: Fijian native trading with white traders (an unknown
+  maker, 1900), set beside works of the same region and period.'
 collection_tier: core
-purpose_zh: 为大洋洲图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看大洋洲纪实照片在这一时期的样子，可以把Fijian native trading with white traders（佚名，1900）与同序列作品对照着读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Fijian native trading with white trade](https://photo20c.chenhua.net/photos/1900s/auto-bf4e8366-6d54a132.jpg)

@@ -87,18 +87,15 @@ note: '一张约 1900 年的纪实照片：帕尤特族（Paiute）印第安人�
   看这张照片先数人数：二十余人的丧仪规模；再看十字架：两种信仰传统在这张照片里同框的痕迹。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Paiute indian funeral, showing a dog in the foreground, ca.1900 (CHS-918)》，作者或署名为Pierce,
-  C.C. , 1861-1946，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo from about 1900 of a Paiute Indian funeral, with a dog in the foreground. Record signed
-  C.C. Pierce (1861–1946), source Wikimedia Commons, public domain, number CHS-918; the source site record completely records
-  the scene: about two dozen people - mostly women and children, mostly men and boys standing - gathered around a newly dug
-  grave; the two graves are marked with crosses, and a wooden fence surrounds the grave area.
-
-  The Paiute people were found in the Great Basin region of the United States (the area of ​​present-day Nevada and Utah);
-  the funeral scene recorded in thi'
-why_here_zh: 《Paiute indian funeral, showing a dog in the foregr》（Pierce, C.C. , 1861-1946，1900）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Paiute indian funeral, showing a dog in the foreground, ca.1900 (CHS-9 (Pierce, C.C. , 1861-1946, 1900) adds
-  a 纪实照片 sample to the 南亚 sequence for comparison across periods, media and visual conventions.
+description_zh: Paiute indian funeral, showing a dog in the foreground, ca.1900 (CHS-918)（Pierce, C.C. , 1861-1946，1900）出自Pierce,
+  C.C. , 1861-1946之手，南亚，纪实照片。它属于街巷题材，归在人间主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: Paiute indian funeral, showing a dog in the foreground, ca.1900 (CHS-918) (Pierce, C.C. , 1861-1946, 1900)
+  is a work from South Asia in documentary photograph on the streets theme. Composition, light and the handling of the material
+  all reward a close look; catalogue details follow the source page.
+why_here_zh: 在南亚序列里，Paiute indian funeral, showing a dog in the foreground, ca.1900 (CHS-918)（Pierce, C.C. , 1861-1946，1900）是纪实照片与街巷题材的一件样本；与同地区及跨地域的作品对读，可看出南亚摄影在年代与媒介上的延续。
+why_here_en: In the South Asia sequence, Paiute indian funeral, showing a dog in the foreground, ca.1900 (CHS-918) (Pierce,
+  C.C. , 1861-1946, 1900) serves as an example of documentary photograph and streets imagery; set against works from the same
+  region and elsewhere, it shows how photography conventions carried on and changed over time.
 story_routes:
 - children-mothers-family
 technique_tags:
@@ -120,14 +117,17 @@ related:
 - aic-darjeeling-india-1860
 - cma-bullock-cart-delhi-1863
 - cma-shimla-and-the-taj-mahal-1860
-purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Paiute indian funeral, showing a dog in the foreground, ca.1900 (CHS-918) (Pierce, C.C. , 1861-1946, 1900) enters
+  the South Asia sequence as a documentary photograph specimen for comparison across periods.
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 作为南亚的纪实照片例证，Paiute indian funeral, showing a dog in the foreground, ca.1900 (CHS-918)（1900）可与本序列人间主题下的作品并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Paiute indian funeral, showing a dog i](https://photo20c.chenhua.net/photos/1900s/auto-eeb24209-0c1f9c27.jpg)

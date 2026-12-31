@@ -88,17 +88,16 @@ note: '一帧 1981 年的航天影像：「哥伦比亚号」完成任务首次�
   补充：画面中航天飞机位于干湖床中央，四周荒滩开阔，机身热釉瓦色深；帧出自 NASA Armstrong 档案编号 ECN-14697。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《The Space Shuttle Columbia on Rogers Dry lakebed at Edwards AFB after landing to》，作者或署名为NASA，年代著录为1981。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A space image from 1981: "Columbia" landed on the Rogers Dry Lake bed at Edwards Air Force Base after completing
-  its first orbital flight, numbered ECN-14697, the source station record date is April 14, 1981, the record is signed NASA
-  Armstrong Flight Research Center, public domain. Source station records state: Technicians then towed the space shuttle
-  back to the Dryden Flight Research Center for post-flight processing and preparation for the next mission.
-
-  The landing of STS-1 was not on a runway but on a dry lake bed: Early tests of the space shuttle were based on landing on
-  a desert lake be'
-why_here_zh: 《The Space Shuttle Columbia on Rogers Dry lakebed a》（NASA，1981）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The Space Shuttle Columbia on Rogers Dry lakebed at Edwards AFB after  (NASA, 1981) adds a 航天影像 sample to the
-  太空 sequence for comparison across periods, media and visual conventions.
+description_zh: The Space Shuttle Columbia on Rogers Dry lakebed at Edwards AFB after landing to complete its first orbital
+  mission on April 14, 1981 (ECN-14697)（NASA，1981）出自NASA之手，太空，航天影像。它属于战火题材，归在世事主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: The Space Shuttle Columbia on Rogers Dry lakebed at Edwards AFB after landing to complete its first orbital
+  mission on April 14, 1981 (ECN-14697) (NASA, 1981) is a work from space in spaceflight image on the war theme. Composition,
+  light and the handling of the material all reward a close look; catalogue details follow the source page.
+why_here_zh: 在太空的战火题材条目之间，The Space Shuttle Columbia on Rogers Dry lakebed at Edwards AFB after landing to complete its first
+  orbital mission on April 14, 1981 (ECN-14697)（NASA，1981）以航天影像的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: The Space Shuttle Columbia on Rogers Dry lakebed at Edwards AFB after landing to complete its first orbital mission
+  on April 14, 1981 (ECN-14697) was chosen to give the space sequence a spaceflight image work on the war theme (NASA, 1981);
+  it reads well against entries from the same region and from other periods.
 story_routes:
 - faces
 technique_tags:
@@ -120,14 +119,19 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1981, for comparison with related works across periods.
+purpose_en: The Space Shuttle Columbia on Rogers Dry lakebed at Edwards AFB after landing to complete its first orbital mission
+  on April 14, 1981 (ECN-14697) (NASA, 1981) fills a spaceflight image place in the space sequence, allowing comparison of
+  composition and materials.
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1981，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 太空序列的航天影像一栏里添上The Space Shuttle Columbia on Rogers Dry lakebed at Edwards AFB after landing to complete its first
+  orbital mission on April 14, 1981 (ECN-14697)（NASA，1981），供同题材作品交错参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![The Space Shuttle Columbia on Rogers D](https://photo20c.chenhua.net/photos/1980s/auto-1aa9ce00-7c77168b.jpg)

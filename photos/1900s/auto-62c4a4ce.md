@@ -81,17 +81,14 @@ note: '一张约 1900 至 1927 年的明信片：澳大利亚新南威尔士州�
   看这张明信片先找砖窑与砖堆的布局：一座砖厂的空间，就是它的产量与运输路线的平面图。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的明信片文献《SLNSW 796562 Brickworks Lithgow》，作者或署名为Broadhurst, William Henry, 1855-1927，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A postcard from circa 1900 to 1927: Brickworks, Lithgow, New South Wales, Australia, no. SLNSW 796562, signed
-  Broadhurst, William Henry (1855–1927, Broadhurst Postcard Publishing Co., Sydney), now in the State Library of New South
-  Wales, public domain. The source site description gives three search links for item, album and collection of the library.
-
-  Lithgow is an industrial town in the central west of New South Wales. It emerged in the late 19th century due to coal and
-  clay resources: railways, brickyards and ceramics factories were its industrial background. Brick kilns supplied bricks
-  to th'
-why_here_zh: 《SLNSW 796562 Brickworks Lithgow》（Broadhurst, William Henry, 1，1900）为跨地域序列提供一件明信片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: SLNSW 796562 Brickworks Lithgow (Broadhurst, William Henry, 1855-192, 1900) adds a 明信片 sample to the 跨地域 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Broadhurst, William Henry, 1855-1927的SLNSW 796562 Brickworks Lithgow（1900）以明信片呈现街巷题材，属于跨地域的人间一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: SLNSW 796562 Brickworks Lithgow (Broadhurst, William Henry, 1855-1927, 1900) is a postcard work from a transregional
+  context, belonging to the streets theme under the human world. Look first at how the subject is arranged and how the surface
+  of the postcard is handled; title, maker and date follow the source record.
+why_here_zh: SLNSW 796562 Brickworks Lithgow（Broadhurst, William Henry, 1855-1927，1900）在跨地域序列中的位置由两点决定：明信片的媒材身份，以及街巷题材上的可比性；与跨地区作品并置，可见摄影传统的流变。
+why_here_en: The transregional sequence keeps SLNSW 796562 Brickworks Lithgow (Broadhurst, William Henry, 1855-1927, 1900)
+  for its postcard handling of the streets theme; set beside neighbouring periods in the same sequence, both change and continuity
+  come into view.
 story_routes:
 - baroque-global
 technique_tags:
@@ -113,14 +110,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 明信片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Adds Broadhurst, William Henry, 1855-1927's SLNSW 796562 Brickworks Lithgow (1900) to the transregional sequence
+  as a further postcard sample to read alongside related works.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件明信片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以SLNSW 796562 Brickworks Lithgow（Broadhurst, William Henry, 1855-1927，1900）补入跨地域序列，用来观察明信片在同一地区不同年代的变化。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![SLNSW 796562 Brickworks Lithgow](https://photo20c.chenhua.net/photos/1900s/auto-62c4a4ce-206c5864.jpg)

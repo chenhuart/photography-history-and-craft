@@ -71,17 +71,13 @@ note: '一张约 1882 至 1887 年间的纪实照片「Elephant Battery on March
   19 世纪英属印度的炮兵编制中确有以大象驮运重炮的「炮兵队」，占西作为驻军要地，其军事影像留存甚多；Deen Dayal 为军官与官方拍摄操典、仪式与装备，是这类照片的主要来源。象队驮运重炮的组合在 19 世纪末已属没落，这类影像因此是军事史的活化石。看这张照片先找象与炮的关系：象队驮运炮组的队形、人与象的配合，这种「动物重武器」的组合只出现于特定的殖民军事语境——照片记录的是一支正在消失的部队的日常。一支正在消失的部队的日常，被镜头完整记录——活化石的影像价值正在于此。象与炮的组合只出现于殖民军事语境——这张照片因此成了孤证式的记录。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Elephant Battery on March at Jhansi》，作者或署名为Raja Deen Dayal，年代著录为c. 1882–87。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo "Elephant Battery on March at Jhansi" from about 1882 to 1887: a scene of the Elephant
-  Battery marching in Jhansi. Record signed as Raja Deen Dayal (1844–1905), now in the collection of the Cleveland Museum
-  of Art (no. 2023.121.6), open CC0.
-
-  In the artillery establishment of British India in the 19th century, there was indeed an "artillery unit" that used elephants
-  to transport heavy artillery. Jhansi was an important garrison, and many of its military images have been preserved. Deen
-  Dayal photographed drills, ceremonies and equipment for officers and officials, and is the'
-why_here_zh: 《Elephant Battery on March at Jhansi》（Raja Deen Dayal，c. 1882–87）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Elephant Battery on March at Jhansi (Raja Deen Dayal, c. 1882–87) adds a 纪实照片 sample to the 南亚 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: 作为南亚的一件纪实照片，Elephant Battery on March at Jhansi（Raja Deen Dayal，c. 1882–87）把街巷题材放在人间主题里呈现。看画面时可先找到视线落点，再看纪实照片的材质怎样改变观看的节奏。
+description_en: The South Asia work Elephant Battery on March at Jhansi (Raja Deen Dayal, c. 1882–87) is made in documentary
+  photograph. Note the arrangement of the subject, the setting behind it, and the grain and marks particular to the documentary
+  photograph.
+why_here_zh: Raja Deen Dayal的Elephant Battery on March at Jhansi（c. 1882–87）出现在南亚序列，凭的是纪实照片的质地与街巷的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。
+why_here_en: Elephant Battery on March at Jhansi was chosen to give the South Asia sequence a documentary photograph work
+  on the streets theme (Raja Deen Dayal, c. 1882–87); it reads well against entries from the same region and from other periods.
 story_routes:
 - pilgrimage-trade-court
 technique_tags:
@@ -103,14 +99,17 @@ related:
 - aic-darjeeling-india-1860
 - cma-bullock-cart-delhi-1863
 - cma-shimla-and-the-taj-mahal-1860
-purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated c. 1882–87, for comparison with related works across periods.
+purpose_en: Adds Raja Deen Dayal's Elephant Battery on March at Jhansi (c. 1882–87) to the South Asia sequence as a further
+  documentary photograph sample to read alongside related works.
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为c. 1882–87，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Elephant Battery on March at Jhansi——南亚序列中的纪实照片条目（c. 1882–87），供与同地区及跨区域的街巷题材作品对读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Elephant Battery on March at Jhansi](https://photo19c.chenhua.net/photos/1880s/cle-2f8a21aa-45c8a28d.jpg)

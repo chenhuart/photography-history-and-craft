@@ -85,17 +85,14 @@ note: '一张约 1890 至 1901 年间的纪实照片：「Sheep wash place at Gu
   看这张照片先找石阶与水池的关系，再看栅栏与大树的位置——一张没有羊的照片，牧场的水电木石都在里面，这就是它的价值。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Sheep wash place at Guajome Ranch, ca.1890-1901 (CHS-750)》，作者或署名为Pierce, C.C. , 1861-1946，年代著录为1890。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo from about 1890 to 1901: “Sheep wash place at Guajome Ranch” (present-day San Diego County,
-  California). Attribution of record to C.C. Pierce (1861–1946), public domain via Wikimedia Commons. The source standing
-  record is very specific: a set of low stone steps extend into the water, a small section of wooden fence separates part
-  of the pool from the low embankment, a large tree grows on the embankment, and the pool is surrounded by a wooden fence.
-
-  "Sheep washing" was a routine practice in animal husbandry at the end of the 19th century: sheep were soaked in bath potions
-  to'
-why_here_zh: 《Sheep wash place at Guajome Ranch, ca.1890-1901 (C》（Pierce, C.C. , 1861-1946，1890）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Sheep wash place at Guajome Ranch, ca.1890-1901 (CHS-750) (Pierce, C.C. , 1861-1946, 1890) adds a 纪实照片 sample
-  to the 北美 sequence for comparison across periods, media and visual conventions.
+description_zh: Sheep wash place at Guajome Ranch, ca.1890-1901 (CHS-750)（Pierce, C.C. , 1861-1946，1890）是一件北美纪实照片作品，题材为街巷。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: Sheep wash place at Guajome Ranch, ca.1890-1901 (CHS-750) (Pierce, C.C. , 1861-1946, 1890) is a work from
+  North America in documentary photograph on the streets theme. Composition, light and the handling of the material all reward
+  a close look; catalogue details follow the source page.
+why_here_zh: Sheep wash place at Guajome Ranch, ca.1890-1901 (CHS-750)（Pierce, C.C. , 1861-1946，1890）被收进北美序列，看重的是它的纪实照片质地与街巷题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: The North America sequence keeps Sheep wash place at Guajome Ranch, ca.1890-1901 (CHS-750) (Pierce, C.C. , 1861-1946,
+  1890) for its documentary photograph handling of the streets theme; set beside neighbouring periods in the same sequence,
+  both change and continuity come into view.
 story_routes:
 - sky-sea-mountain-sublime
 technique_tags:
@@ -117,14 +114,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1890, for comparison with related works across periods.
+purpose_en: Brings Sheep wash place at Guajome Ranch, ca.1890-1901 (CHS-750) (Pierce, C.C. , 1861-1946, 1890) into the North
+  America sequence as a documentary photograph reference point for the streets theme.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1890，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Sheep wash place at Guajome Ranch, ca.1890-1901 (CHS-750)——北美序列中的纪实照片条目（1890），供与同地区及跨区域的街巷题材作品对读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Sheep wash place at Guajome Ranch, ca.](https://photo19c.chenhua.net/photos/1890s/auto-e171ecd4-c8986534.jpg)

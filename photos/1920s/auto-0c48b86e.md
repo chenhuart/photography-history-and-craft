@@ -79,17 +79,14 @@ note: '一张 1920 年的纪实照片：悉尼环形码头（Circular Quay）与
   来源为悉尼市档案收藏，公有领域。看这张照片先注意渡轮与码头的密度：船、岸、电车轨道的层次，说明 1920 年悉尼的交通节奏——照片里的码头不是风景，而是一座城市每天要经过无数次的地方；注意船只的类型与班次痕迹，那是港湾生活的节拍器。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Circular Quay and ferries 1920》，作者或署名为作者不详（源站未著录），年代著录为1920。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1920 documentary photo of Circular Quay and ferries in Sydney. Record without credit, from City of Sydney
-  Archives (No. A-00006734), public domain via Wikimedia Commons; source: Circular Quay is the heart of Sydney''s tram and
-  ferry traffic.
-
-  Circular Quay in 1920 was the busiest water and land hub in Sydney Harbour: with ferries plying both sides of the harbour,
-  and trams running along the coast, it was the core scene of citizens'' daily commute. This photo comes from the municipal
-  archives and records the state of the city''s transportation infrastructure - the intersection of the harbor econo'
-why_here_zh: 《Circular Quay and ferries 1920》（作者不详（源站未著录），1920）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Circular Quay and ferries 1920 (作者不详（源站未著录）, 1920) adds a 纪实照片 sample to the 跨地域 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: Circular Quay and ferries 1920（佚名，1920）出自佚名之手，跨地域，纪实照片。它属于街巷题材，归在人间主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: Circular Quay and ferries 1920 (an unknown maker, 1920) is a documentary photograph work from a transregional
+  context on the streets theme, set with the human world works of the sequence. Begin with the overall layout, then move to
+  local detail and surface.
+why_here_zh: 选入Circular Quay and ferries 1920，是为了给跨地域序列的街巷题材补一件纪实照片（佚名，1920）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: In the transregional sequence, Circular Quay and ferries 1920 (an unknown maker, 1920) is used as a documentary
+  photograph sample of the streets theme; entries from the same region and from elsewhere can be set against it, making shifts
+  in photography tradition visible.
 story_routes:
 - material
 technique_tags:
@@ -111,14 +108,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1920, for comparison with related works across periods.
+purpose_en: Circular Quay and ferries 1920 (an unknown maker, 1920) enters the transregional sequence as a documentary photograph
+  specimen for comparison across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1920，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 跨地域序列的纪实照片一栏里添上Circular Quay and ferries 1920（佚名，1920），供同题材作品交错参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Circular Quay and ferries 1920](https://photo20c.chenhua.net/photos/1920s/auto-0c48b86e-d9c94ceb.jpg)

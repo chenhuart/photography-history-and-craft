@@ -81,17 +81,13 @@ note: '一张 1944 年 6 月 6 日的诺曼底官方档案照片：D 日凌晨�
   看这张照片先找涉水的人：士兵弯腰没水、登陆艇在浪中的位置——「死亡之口」的题眼，就写在他们的姿态里。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的官方档案文献《「走进死亡之口」》，作者或署名为Chief，年代著录为1944-06-06。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An official file photo of Normandy, June 6, 1944: In the early hours of D-Day, soldiers from Company A, 16th
-  Regiment, 16th Regiment, 1st Army Division, were dropped off from the USS Samuel Chase operated by the U.S. Coast Guard
-  and launched an LCVP (landing craft for personnel and vehicles) onto the Fox Green section of Omaha Beach as the soldiers
-  waded toward the beachhead. File number 23-0455M, official title is "Into the Jaws of Death." The record is signed "Chief"
-  (Chief Photographer of the Coast Guard). The image is open to the public domain through Wikimedia Commons.
-
-  Omaha Beach was the'
-why_here_zh: 《「走进死亡之口」》（Chief，1944-06-06）为欧洲序列提供一件官方档案样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 「走进死亡之口」 (Chief, 1944-06-06) adds a 官方档案 sample to the 欧洲 sequence for comparison across periods, media and visual
-  conventions.
+description_zh: 「走进死亡之口」（Chief，1944-06-06）是欧洲的一件官方档案作品，题材属战火，归在世事主题之下。看的时候可留意它怎样安排画面主体、如何处理官方档案的表面与层次；题名、作者与年代均依来源页著录。
+description_en: 「走进死亡之口」 (Chief, 1944-06-06) is an official record work from Europe, belonging to the war theme under human
+  affairs. Look first at how the subject is arranged and how the surface of the official record is handled; title, maker and
+  date follow the source record.
+why_here_zh: 「走进死亡之口」（Chief，1944-06-06）在欧洲序列中的位置由两点决定：官方档案的媒材身份，以及战火题材上的可比性；与跨地区作品并置，可见摄影传统的流变。
+why_here_en: 'Two things secure 「走进死亡之口」 (Chief, 1944-06-06) its place in the Europe sequence: its official record medium
+  and its comparability on the war theme; set with works from elsewhere, photography traditions can be seen in flux.'
 story_routes:
 - city-architecture
 technique_tags:
@@ -113,14 +109,16 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 官方档案 sample to the 欧洲 sequence, dated 1944-06-06, for comparison with related works across periods.
+purpose_en: 「走进死亡之口」 (Chief, 1944-06-06) joins the Europe sequence as an official record point of reference on the war theme.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件官方档案样本，年代著录为1944-06-06，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 欧洲序列的一件官方档案样本：「走进死亡之口」，1944-06-06，可与同地区及跨时段的战火题材作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![「走进死亡之口」](https://photo20c.chenhua.net/photos/1940s/commons-1944-dday-0b0265f5.jpg)

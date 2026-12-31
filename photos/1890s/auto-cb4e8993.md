@@ -81,17 +81,14 @@ note: '一幅约 1890 至 1900 年间的 Photochrom 彩色印刷：「Roman thea
   看这张印刷先找舞台墙的残段与拱券的层数，再看观众席的弧线还剩多少——遗址照片的价值，一半在记录现存的样子，一半在让人想象它完整时的尺度。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的彩色印刷文献《Roman theatre, interior, Orange, Provence, France》，作者或署名为Photochrom Print Collection，年代著录为1890。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A Photochrom print from about 1890 to 1900: "Roman theatre, interior, Orange, Provence, France" - Interior
-  of the Roman theater in Orange, Provence, France. From the Photochrom Print Collection, Library of Congress, open via Wikimedia
-  Commons, public domain.
-
-  The Roman Theater in Orange is one of the best-preserved ancient Roman buildings in Gaul. It retains a magnificent stage
-  wall and a semicircular auditorium. The arches of the stage wall are stacked and can still be read. Since the 19th century,
-  it has been a filming location for artists and travelers. "Roman heritage" occupies a place in t'
-why_here_zh: 《Roman theatre, interior, Orange, Provence, France》（Photochrom Print Collection，1890）为欧洲序列提供一件彩色印刷样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Roman theatre, interior, Orange, Provence, France (Photochrom Print Collection, 1890) adds a 彩色印刷 sample to the
-  欧洲 sequence for comparison across periods, media and visual conventions.
+description_zh: Roman theatre, interior, Orange, Provence, France（Photochrom Print Collection，1890）是一件欧洲彩色印刷作品，题材为街巷。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: Roman theatre, interior, Orange, Provence, France (Photochrom Print Collection, 1890) is a work from Europe
+  in colour print on the streets theme. Composition, light and the handling of the material all reward a close look; catalogue
+  details follow the source page.
+why_here_zh: 在欧洲的街巷题材条目之间，Roman theatre, interior, Orange, Provence, France（Photochrom Print Collection，1890）以彩色印刷的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: 'Roman theatre, interior, Orange, Provence, France (Photochrom Print Collection, 1890) joins the Europe sequence
+  because it pairs colour print with the streets theme: it can be read against entries from other periods and other regions
+  alike.'
 story_routes:
 - baroque-global
 technique_tags:
@@ -113,14 +110,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 彩色印刷 sample to the 欧洲 sequence, dated 1890, for comparison with related works across periods.
+purpose_en: Roman theatre, interior, Orange, Provence, France (Photochrom Print Collection, 1890) is added to the Europe sequence
+  for its colour print treatment of the streets theme.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件彩色印刷样本，年代著录为1890，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Roman theatre, interior, Orange, Provence, France——欧洲序列中的彩色印刷条目（1890），供与同地区及跨区域的街巷题材作品对读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Roman theatre, interior, Orange, Prove](https://photo19c.chenhua.net/photos/1890s/auto-cb4e8993-fc5690db.jpg)

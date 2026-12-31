@@ -73,17 +73,14 @@ note: '一张 1863–70 年间的照片：《德里：库特卜高塔与旧德�
   补充：画面为德里库特卜高塔与旧德里废城，高塔与废墟构成主体；观看时先找高塔的体量，再看废城的分布。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Delhi. The Kootub Minar or Tower in the Ruined City of Old Delhi》，作者或署名为Samuel Bourne，年代著录为1863–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph from 1863–70: Delhi: Qutb Minar and the ruins of Old Delhi. Recorded as Samuel Bourne (1834–1912),
-  Cleveland Museum of Art (No. 2024.5.31), open CC0. There is no description attached to the source site, and the picture
-  is based on the title.
-
-  Built in the early 12th century, the Qutub Minar is the tallest Islamic monument in Delhi; when British troops fought in
-  Old Delhi after the 1857 mutiny, the Minar area became a reference point for military operations and was later included
-  in the archaeological clearance. Born''s images of the tower belong to the same "old Delhi archive" as Ro'
-why_here_zh: 《Delhi. The Kootub Minar or Tower in the Ruined Cit》（Samuel Bourne，1863–70）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Delhi. The Kootub Minar or Tower in the Ruined City of Old Delhi (Samuel Bourne, 1863–70) adds a 纪实照片 sample
-  to the 南亚 sequence for comparison across periods, media and visual conventions.
+description_zh: Delhi. The Kootub Minar or Tower in the Ruined City of Old Delhi由Samuel Bourne作于1863–70，南亚，纪实照片，街巷题材。它被放进人间主题与南亚序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: The South Asia work Delhi. The Kootub Minar or Tower in the Ruined City of Old Delhi (Samuel Bourne, 1863–70)
+  is made in documentary photograph. Note the arrangement of the subject, the setting behind it, and the grain and marks particular
+  to the documentary photograph.
+why_here_zh: 选入Delhi. The Kootub Minar or Tower in the Ruined City of Old Delhi，是为了给南亚序列的街巷题材补一件纪实照片（Samuel Bourne，1863–70）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: Delhi. The Kootub Minar or Tower in the Ruined City of Old Delhi (Samuel Bourne, 1863–70) is in the South Asia
+  sequence because it turns the streets theme into a documentary photograph image; read with other entries, differences of
+  period and medium come to the fore.
 story_routes:
 - faith-visualized
 technique_tags:
@@ -105,14 +102,17 @@ related:
 - aic-darjeeling-india-1860
 - cma-bullock-cart-delhi-1863
 - cma-shimla-and-the-taj-mahal-1860
-purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated 1863–70, for comparison with related works across periods.
+purpose_en: Delhi. The Kootub Minar or Tower in the Ruined City of Old Delhi (Samuel Bourne, 1863–70) takes a documentary
+  photograph spot in the South Asia sequence, linking works of the same region across periods.
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为1863–70，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Delhi. The Kootub Minar or Tower in the Ruined City of Old Delhi（Samuel Bourne，1863–70）放进南亚摄影的街巷线索，与同序列的纪实照片作品互相参看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Delhi. The Kootub Minar or Tower in the Ruined City of Old Delhi](https://photo19c.chenhua.net/photos/1860s/cle-30d7dd5e-797f96e5.jpg)

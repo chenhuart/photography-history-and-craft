@@ -68,16 +68,13 @@ note: '一张 2010 年 10 月 29 日由 Evan-Amos 拍摄的外接 USB 机械硬�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 4a1a8b44734d6d03b17fd654a971fdce77c79bbb6c17fcd2e20e2b7eaa852faa
-description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《外接机械硬盘》，作者或署名为Evan-Amos，年代著录为2010-10-29。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo of an external USB mechanical hard drive taken by Evan-Amos on October 29, 2010: Record from English
-  Wikipedia, source Wikimedia Commons, public domain. The screen shows an external USB mechanical hard drive - a local copy
-  according to the 3-2-1 backup principle: large capacity and low price, but it must be resistant to drops and moisture, so
-  it cannot be used as permanent insurance. The cheap and large size of a mechanical hard drive makes it the main choice for
-  local copies, but it is afraid of falling, moisture, and being without power for a long time - the aging and vibration of
-  th'
-why_here_zh: 《外接机械硬盘》（Evan-Amos，2010-10-29）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: USB-Hard-Drive.jpg (Evan-Amos, 2010-10-29) adds a 彩色照片 sample to the 跨地域 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: USB-Hard-Drive.jpg（Evan-Amos，2010-10-29）出自Evan-Amos之手，跨地域，彩色照片。它属于技艺题材，归在技艺主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: USB-Hard-Drive.jpg (Evan-Amos, 2010-10-29) is a work from a transregional context in colour photograph on
+  the 技艺 theme. Composition, light and the handling of the material all reward a close look; catalogue details follow the
+  source page.
+why_here_zh: USB-Hard-Drive.jpg（Evan-Amos，2010-10-29）在跨地域序列中的位置由两点决定：彩色照片的媒材身份，以及技艺题材上的可比性；与跨地区作品并置，可见摄影传统的流变。
+why_here_en: USB-Hard-Drive.jpg was chosen to give the transregional sequence a colour photograph work on the 技艺 theme (Evan-Amos,
+  2010-10-29); it reads well against entries from the same region and from other periods.
 story_routes:
 - rock-to-canvas
 technique_tags:
@@ -99,7 +96,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2010-10-29, for comparison with related works across periods.
+purpose_en: 'A colour photograph entry for the transregional sequence: USB-Hard-Drive.jpg (Evan-Amos, 2010-10-29), set beside
+  works of the same region and period.'
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -110,10 +108,12 @@ image_bytes: 120445
 image_original_sha256: 5964d0a6c1f67e036865cf9e28165b44f09c39757c43614bab6a8ed28cf1f51f
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2010-10-29，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为跨地域序列添一件彩色照片：USB-Hard-Drive.jpg，Evan-Amos，2010-10-29——可与跨年代条目对照阅读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

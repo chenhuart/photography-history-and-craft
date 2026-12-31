@@ -7,7 +7,7 @@ review_status: clean
 title: -Group of 9 Stereograph Views of Carriages, Stagecoaches, and Wagons- MET DP75416.jpg
 title_zh: 1860 年代立体照片组卡
 year: 1860
-date_label: 1860s date QS:P571,+1860-00-00T00:00:00Z/8 –80s
+date_label: 1860s–1880s
 era: 19世纪
 kind: 历史影像
 theme: 历史
@@ -68,16 +68,14 @@ note: '一组 1860 年代的立体照片视图卡照片：共九张，题材为�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 8e282bc6ea0c74e5ed4580098b5c0f7d2e639bc3cd995cb04ec18d0a11762be1
-description_zh: 本页是一件收录于北美图像序列的立体照片文献《1860 年代立体照片组卡》，作者或署名为Unknown author Unknown author，年代著录为1860s date QS:P571,+1860-00-00T00:00:00Z。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A set of 1860s stereographic view card photographs: nine in total, depicting horse-drawn carriages, stagecoaches,
-  and freight carriages, from the Metropolitan Museum of Art (No. DP75416), attributed to unknown author, from Wikimedia Commons,
-  CC0. Stereoscopic photos are a pair of photos taken from two slightly different angles on the left and right, and are pasted
-  on the same cardboard. When viewed through a stereoscope, the two images are merged into a single image with depth in the
-  brain - this was the most popular home entertainment from 1850 to 1900, equivalent to the "3D movie" of that er'
-why_here_zh: 《1860 年代立体照片组卡》（Unknown author Unknown autho，1860s date QS:P571,+1860-00-00T00:00:00Z/8 –80s）为北美序列提供一件立体照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: -Group of 9 Stereograph Views of Carriages, Stagecoaches, and Wagons-  (Unknown author Unknown author, 1860s
-  date QS:P571,+1860-00-00T00:00:00Z/8 –80s) adds a 立体照片 sample to the 北美 sequence for comparison across periods, media and
-  visual conventions.
+description_zh: 佚名的-Group of 9 Stereograph Views of Carriages, Stagecoaches, and Wagons- MET DP75416.jpg（1860）以立体照片呈现历史题材，属于北美的历史一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: The North America work -Group of 9 Stereograph Views of Carriages, Stagecoaches, and Wagons- MET DP75416.jpg
+  (an unknown maker, 1860) is made in stereograph. Note the arrangement of the subject, the setting behind it, and the grain
+  and marks particular to the stereograph.
+why_here_zh: 北美序列收下-Group of 9 Stereograph Views of Carriages, Stagecoaches, and Wagons- MET DP75416.jpg（佚名，1860），看的是它以立体照片处理历史题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: an unknown maker's -Group of 9 Stereograph Views of Carriages, Stagecoaches, and Wagons- MET DP75416.jpg (1860)
+  appears in the North America sequence for the texture of its stereograph and its handling of the history theme; placed with
+  works from other periods, lines of continuity and break become clearer.
 story_routes:
 - light
 technique_tags:
@@ -99,8 +97,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 立体照片 sample to the 北美 sequence, dated 1860s date QS:P571,+1860-00-00T00:00:00Z/8 –80s, for comparison with
-  related works across periods.
+purpose_en: -Group of 9 Stereograph Views of Carriages, Stagecoaches, and Wagons- MET DP75416.jpg (an unknown maker, 1860)
+  enters the North America sequence as a stereograph specimen for comparison across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 19century
@@ -111,10 +109,13 @@ image_bytes: 331641
 image_original_sha256: 3b3638b3eb6add6797e2242c0d56bc80d1f8cee4324a04c9f231a37bb9de65da
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件立体照片样本，年代著录为1860s date QS:P571,+1860-00-00T00:00:00Z/8 –80s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把-Group of 9 Stereograph Views of Carriages, Stagecoaches, and Wagons- MET DP75416.jpg（1860）放在北美历史主题下，作为立体照片样本与同序列作品互参。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+date_label_en: 1860s–1880s
 ---
 
 ![1860 年代立体照片组卡](https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/-Group_of_9_Stereograph_Views_of_Carriages%2C_Stagecoaches%2C_and_Wagons-_MET_DP75416.jpg/1920px--Group_of_9_Stereograph_Views_of_Carriages%2C_Stagecoaches%2C_and_Wagons-_MET_DP75416.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)

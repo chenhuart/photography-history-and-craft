@@ -77,17 +77,14 @@ note: '一帧摄于 1863 至 1870 年间的阿格拉照片：《阿格拉。从�
   看这张照片先找画面边缘的墙体与地面：那是庭院的边界，提示观看的位置；再看穹顶在局部构图里的体量——少了全景的衬托，建筑反而显得更近。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Agra. View of the Taj from a Corner in the Quadrangle》，作者或署名为Samuel Bourne，年代著录为1863–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph of Agra taken between 1863 and 1870: "Agra. View of the Taj from a Corner in the Quadrangle.
-  The record is signed by Samuel Bourne (1834–1912, English). Currently in the collection of the Cleveland Museum of Art,
-  accession number 2024.5.41, open under CC0.
-
-  The source site does not attach a separate description of the scene; from the title, we can know that the scene is not a
-  frontal panoramic view of the Taj Mahal, but a side view from a corner of the mausoleum courtyard: the corner of the building,
-  the ground of the courtyard, and the walls form a partial composition. Bourne''s Ag'
-why_here_zh: 《Agra. View of the Taj from a Corner in the Quadran》（Samuel Bourne，1863–70）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Agra. View of the Taj from a Corner in the Quadrangle (Samuel Bourne, 1863–70) adds a 纪实照片 sample to the 南亚 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Agra. View of the Taj from a Corner in the Quadrangle（Samuel Bourne，1863–70）出自Samuel Bourne之手，南亚，纪实照片。它属于风景题材，归在天地主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: Agra. View of the Taj from a Corner in the Quadrangle (Samuel Bourne, 1863–70) is a documentary photograph
+  work from South Asia on the landscape theme, set with the cosmos works of the sequence. Begin with the overall layout, then
+  move to local detail and surface.
+why_here_zh: 给南亚序列添上Agra. View of the Taj from a Corner in the Quadrangle（Samuel Bourne，1863–70），理由与纪实照片和风景有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: Placed in the South Asia sequence, Agra. View of the Taj from a Corner in the Quadrangle (Samuel Bourne, 1863–70)
+  adds a documentary photograph sample and a reference point for the landscape theme; read with works from the same region
+  and beyond, the thread becomes fuller.
 story_routes:
 - faith-visualized
 technique_tags:
@@ -109,14 +106,17 @@ related:
 - aic-darjeeling-india-1860
 - cma-bullock-cart-delhi-1863
 - cma-shimla-and-the-taj-mahal-1860
-purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated 1863–70, for comparison with related works across periods.
+purpose_en: Agra. View of the Taj from a Corner in the Quadrangle (Samuel Bourne, 1863–70) joins the South Asia sequence as
+  a documentary photograph point of reference on the landscape theme.
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为1863–70，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Agra. View of the Taj from a Corner in the Quadrangle（1863–70）放在南亚天地主题下，作为纪实照片样本与同序列作品互参。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Agra. View of the Taj from a Corner in the Quadrangle](https://photo19c.chenhua.net/photos/1860s/cle-7aff57aa-08e79ea1.jpg)

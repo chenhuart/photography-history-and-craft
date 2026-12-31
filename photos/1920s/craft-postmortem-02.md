@@ -7,7 +7,7 @@ review_status: clean
 title: Notes et plans pour Relâche (manuscrit autographe) - btv1b108791600 (10 of 13).jpg
 title_zh: 萨蒂的手稿笔记
 year: 1924
-date_label: 1924 date QS:P571,+1924-00-00T00:00:00Z/9
+date_label: '1924'
 era: 20世纪
 kind: 历史影像
 theme: 历史
@@ -66,16 +66,15 @@ note: '一张 1924 年埃里克·萨蒂为戏剧《Relâche》写的手稿笔记
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: a1fbed11daa51cf944d35e44e9dcfa732ccd57d70c8bfcf6b819b6c1ebd94e2c
-description_zh: 本页是一件收录于欧洲图像序列的摄影文献《萨蒂的手稿笔记》，作者或署名为Satie, Erik (1866-1925). Compositeur，年代著录为1924 date QS:P571,+1924-00-00T00:00:00Z/。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph of Erik Satie''s 1924 manuscript notes and plans for the play Relâche: signed Erik Satie (1866–1925),
-  in the Digital Collections of the Bibliotheque Nationale de France (btv1b108791600 Page 10 of 13), from Wikimedia Commons,
-  public domain. The screen shows a manuscript page: the juxtaposition of handwriting, annotations and plans - "Relâche" is
-  a Dada drama written by Satie and Jean Cocteau. The manuscript contains rehearsal arrangements, stage plans and modification
-  instructions; the composer''s rehearsal notes show that the recording method of review has existed since ancient time'
-why_here_zh: 《萨蒂的手稿笔记》（Satie, Erik (1866-1925). Com，1924 date QS:P571,+1924-00-00T00:00:00Z/9）为欧洲序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Notes et plans pour Relâche (manuscrit autographe) - btv1b108791600 (1 (Satie, Erik (1866-1925). Compositeu,
-  1924 date QS:P571,+1924-00-00T00:00:00Z/9) adds a 摄影 sample to the 欧洲 sequence for comparison across periods, media and
-  visual conventions.
+description_zh: Notes et plans pour Relâche (manuscrit autographe) - btv1b108791600 (10 of 13).jpg（Satie, Erik (1866-1925).
+  Compositeur，1924）以摄影完成，属于欧洲的历史题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: 'Notes et plans pour Relâche (manuscrit autographe) - btv1b108791600 (10 of 13).jpg (Satie, Erik (1866-1925).
+  Compositeur, 1924) sits under history: Europe, photography, history theme. It can be set against works on the history theme
+  from other periods to see how a different photography treats the same subject.'
+why_here_zh: Notes et plans pour Relâche (manuscrit autographe) - btv1b108791600 (10 of 13).jpg（Satie, Erik (1866-1925). Compositeur，1924）被收进欧洲序列，看重的是它的摄影质地与历史题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: The Europe sequence keeps Notes et plans pour Relâche (manuscrit autographe) - btv1b108791600 (10 of 13).jpg
+  (Satie, Erik (1866-1925). Compositeur, 1924) for its photography handling of the history theme; set beside neighbouring
+  periods in the same sequence, both change and continuity come into view.
 story_routes:
 - mountains-landscape
 technique_tags:
@@ -97,8 +96,8 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 摄影 sample to the 欧洲 sequence, dated 1924 date QS:P571,+1924-00-00T00:00:00Z/9, for comparison with related
-  works across periods.
+purpose_en: Notes et plans pour Relâche (manuscrit autographe) - btv1b108791600 (10 of 13).jpg (Satie, Erik (1866-1925). Compositeur,
+  1924) enters the Europe sequence as a photography specimen for comparison across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 20century
@@ -109,10 +108,14 @@ image_bytes: 312110
 image_original_sha256: 7d9f8200e65f53816d417deb8497ef41c9b516b069e200a0b83e9cd1b7c28521
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件摄影样本，年代著录为1924 date QS:P571,+1924-00-00T00:00:00Z/9，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看欧洲摄影在这一时期的样子，可以把Notes et plans pour Relâche (manuscrit autographe) - btv1b108791600 (10 of 13).jpg（Satie, Erik
+  (1866-1925). Compositeur，1924）与同序列作品对照着读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+date_label_en: '1924'
 ---
 
 

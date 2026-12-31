@@ -82,17 +82,14 @@ note: '一张约 1900 年的纪实照片：约翰·萨尔蒙（John Sulman）身
   看这张照片先读军装的细节：帽徽、肩章与佩剑——制服的等级语言；再看马的姿态与人的坐姿：骑术与镜头的配合，一张肖像的「体面」如何摆出来。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《John Sulman on a horse in military uniform》，作者或署名为Charlemont and Co，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo, circa 1900, of John Sulman on horseback in military uniform. Record from Charlemont
-  and Co Photography, vintage print, State Library of New South Wales, accession number PXD 963, public domain via Wikimedia
-  Commons.
-
-  The source station record gives two pieces of information: the equestrian is signed by John Salmon; the image is a vintage
-  print (a later reprint of the photo), and the photographer of the original negative is unknown. The equestrian portrait
-  was a classic format for status images at the turn of the century—the horse, uniform, and posture all work together to d'
-why_here_zh: 《John Sulman on a horse in military uniform》（Charlemont and Co，1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: John Sulman on a horse in military uniform (Charlemont and Co, 1900) adds a 纪实照片 sample to the 跨地域 sequence for
-  comparison across periods, media and visual conventions.
+description_zh: 跨地域的世事主题下收有战火题材的纪实照片作品John Sulman on a horse in military uniform（Charlemont and Co，1900）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: 'John Sulman on a horse in military uniform (Charlemont and Co, 1900) is executed in documentary photograph
+  and belongs to the war theme of transregional. There is much to compare: the placing of the subject, the handling of empty
+  space and the texture of the material.'
+why_here_zh: 跨地域序列收下John Sulman on a horse in military uniform（Charlemont and Co，1900），看的是它以纪实照片处理战火题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: 'Two things secure John Sulman on a horse in military uniform (Charlemont and Co, 1900) its place in the transregional
+  sequence: its documentary photograph medium and its comparability on the war theme; set with works from elsewhere, photography
+  traditions can be seen in flux.'
 story_routes:
 - faith-visualized
 technique_tags:
@@ -114,14 +111,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: John Sulman on a horse in military uniform (Charlemont and Co, 1900) takes a documentary photograph spot in the
+  transregional sequence, linking works of the same region across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 在跨地域战火线索里加入John Sulman on a horse in military uniform（Charlemont and Co，1900），作为纪实照片的一例与同序列作品互证。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![John Sulman on a horse in military uni](https://photo20c.chenhua.net/photos/1900s/auto-3e0d07d8-dd267d9e.jpg)

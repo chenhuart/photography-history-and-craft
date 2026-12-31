@@ -80,17 +80,13 @@ note: '一张 1908 年的黑白纪实照片：西弗吉尼亚州加里（Gary, W
   看这张照片先找矿车、绞盘与孩子的站位：童工不是背景，他们是这台机器的零件——这就是海因要说的全部。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Child coal miners (1908) crop》，作者或署名为Lewis Wickes Hine，年代著录为1908。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1908 black-and-white documentary photograph of teenage miners in the Gary, W. Va. coal mines, attributed
-  to Lewis Wickes Hine (1874–1940), from the National Child Labor Commission (NCLC) Archives, Library of Congress, public
-  domain. The source records clearly identify themselves: These children are the "drivers and mules" of the mine - the child
-  laborers who pull the mine carts and operate the winches.
-
-  Hine is a name at the intersection of the history of documentary photography and the reform history of the Progressive Era:
-  He was a sociologist by training and took a large number of images o'
-why_here_zh: 《Child coal miners (1908) crop》（Lewis Wickes Hine，1908）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Child coal miners (1908) crop (Lewis Wickes Hine, 1908) adds a 纪实照片 sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Child coal miners (1908) crop（Lewis Wickes Hine，1908）收在人间主题之下，跨地域，纪实照片，面孔题材。它可与同地区及跨年代的面孔题材作品对照，看同一种题材怎样被不同的纪实照片处理。
+description_en: Under the human world comes the documentary photograph work Child coal miners (1908) crop (Lewis Wickes Hine,
+  1908) from a transregional context, on the faces theme. Watch how the eye is led, how light and dark are spread, and how
+  the surface of the material reads.
+why_here_zh: 在跨地域的面孔题材条目之间，Child coal miners (1908) crop（Lewis Wickes Hine，1908）以纪实照片的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: 'Child coal miners (1908) crop (Lewis Wickes Hine, 1908) joins the transregional sequence because it pairs documentary
+  photograph with the faces theme: it can be read against entries from other periods and other regions alike.'
 story_routes:
 - death-afterlife-dream
 technique_tags:
@@ -112,14 +108,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1908, for comparison with related works across periods.
+purpose_en: Adds Lewis Wickes Hine's Child coal miners (1908) crop (1908) to the transregional sequence as a further documentary
+  photograph sample to read alongside related works.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1908，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Child coal miners (1908) crop（1908）放在跨地域人间主题下，作为纪实照片样本与同序列作品互参。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Child coal miners (1908) crop](https://photo20c.chenhua.net/photos/1900s/auto-4b0d11ae-9fa7dfd3.jpg)

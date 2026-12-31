@@ -86,17 +86,13 @@ note: '一张约 1900 至 1905 年的明信片：英国肯特郡伊斯特里（E
   看这张明信片先读著录给出的姓名：Jesse Betts 与妻子——照片里的人物有名有姓；再看店铺建筑与道路的关系：乡村商业总是沿着主干路展开。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的明信片文献《Butcher's shop at Eastry, Kent, England》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A postcard circa 1900-1905: A butcher''s shop at the southern end of the village of Eastry, Kent, England,
-  on Lower Road, close to the small village of Buttsole to the north. Record author unknown, source Wikimedia Commons, public
-  domain; source site description identifies the people in the photo as butcher shop owner Jesse Betts and his wife Minnie
-  Harriet (née Goldsack), the shop is now used by an alternative medicine practitioner.
-
-  This postcard is a typical record of English rural commerce: a butcher''s shop, a couple, a country road. In English villages
-  at the turn of the century, butcher sh'
-why_here_zh: 《Butcher's shop at Eastry, Kent, England》（作者不详（源站未著录），1900）为欧洲序列提供一件明信片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Butcher's shop at Eastry, Kent, England (作者不详（源站未著录）, 1900) adds a 明信片 sample to the 欧洲 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: 欧洲的街巷题材作品Butcher's shop at Eastry, Kent, England（佚名，1900）以明信片完成。读这张图时不妨留意主体的安排、背景的衬托，以及明信片特有的质感与痕迹。
+description_en: A postcard work from Europe, Butcher's shop at Eastry, Kent, England (an unknown maker, 1900) presents the
+  streets theme under the human world. Find where the eye settles first, then see how the postcard surface changes the pace
+  of looking.
+why_here_zh: Butcher's shop at Eastry, Kent, England（佚名，1900）被收进欧洲序列，看重的是它的明信片质地与街巷题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: Butcher's shop at Eastry, Kent, England was chosen to give the Europe sequence a postcard work on the streets
+  theme (an unknown maker, 1900); it reads well against entries from the same region and from other periods.
 story_routes:
 - nature
 technique_tags:
@@ -118,14 +114,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 明信片 sample to the 欧洲 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Butcher's shop at Eastry, Kent, England (an unknown maker, 1900) takes a postcard spot in the Europe sequence,
+  linking works of the same region across periods.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件明信片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 佚名的Butcher's shop at Eastry, Kent, England（1900）为欧洲序列补上一件明信片，可与同代及后世的同类作品对看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Butcher's shop at Eastry, Kent, Englan](https://photo20c.chenhua.net/photos/1900s/auto-d97ec2db-83469576.jpg)

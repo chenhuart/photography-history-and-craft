@@ -82,18 +82,16 @@ note: '一张 1948 年的纪实照片：美国农民访问马歇尔计划国家�
   看这张照片先看交流场景：美国农民与欧洲同行在田间或农场会面——一场经济计划，也需要面对面的示范——机器可以运，经验要人带，面对面的示范胜过千言。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的航天影像文献《U. S. Farmers in Europe) - (American Farmers Visit Marshall Plan Countries - DPL》，作者或署名为U.S.
-  Department of State，年代著录为1948。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo from 1948: American farmers visiting Marshall Plan countries, scenes of agricultural
-  exchanges between the United States and Europe. Record attributed to the U.S. Department of State, image transferred from
-  the U.S. National Archives (digitized through the Digital Public Library DPLA Collaboration), public domain via Wikimedia
-  Commons.
-
-  The Marshall Plan not only exported materials, but also exported experience: the United States organized European farmers
-  to visit the United States and American farmers to go to Europe for exchanges, linking U.S. agricultural mechanization m'
-why_here_zh: 《U. S. Farmers in Europe) - (American Farmers Visit》（U.S. Department of State，1948）为北美序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: U. S. Farmers in Europe) - (American Farmers Visit Marshall Plan Count (U.S. Department of State, 1948) adds
-  a 航天影像 sample to the 北美 sequence for comparison across periods, media and visual conventions.
+description_zh: 作为北美的一件航天影像，U. S. Farmers in Europe) - (American Farmers Visit Marshall Plan Countries - DPLA - f0fa78457e1dd580df0a08be0addd5cd（U.S.
+  Department of State，1948）把远方题材放在天地主题里呈现。看画面时可先找到视线落点，再看航天影像的材质怎样改变观看的节奏。
+description_en: Under the cosmos comes the spaceflight image work U. S. Farmers in Europe) - (American Farmers Visit Marshall
+  Plan Countries - DPLA - f0fa78457e1dd580df0a08be0addd5cd (U.S. Department of State, 1948) from North America, on the distance
+  theme. Watch how the eye is led, how light and dark are spread, and how the surface of the material reads.
+why_here_zh: 在北美的远方题材条目之间，U. S. Farmers in Europe) - (American Farmers Visit Marshall Plan Countries - DPLA - f0fa78457e1dd580df0a08be0addd5cd（U.S.
+  Department of State，1948）以航天影像的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: U. S. Farmers in Europe) - (American Farmers Visit Marshall Plan Countries - DPLA - f0fa78457e1dd580df0a08be0addd5cd
+  (U.S. Department of State, 1948) is in the North America sequence because it turns the distance theme into a spaceflight
+  image image; read with other entries, differences of period and medium come to the fore.
 story_routes:
 - nature
 technique_tags:
@@ -115,14 +113,19 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 北美 sequence, dated 1948, for comparison with related works across periods.
+purpose_en: U. S. Farmers in Europe) - (American Farmers Visit Marshall Plan Countries - DPLA - f0fa78457e1dd580df0a08be0addd5cd
+  (U.S. Department of State, 1948) fills a spaceflight image place in the North America sequence, allowing comparison of composition
+  and materials.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件航天影像样本，年代著录为1948，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以U. S. Farmers in Europe) - (American Farmers Visit Marshall Plan Countries - DPLA - f0fa78457e1dd580df0a08be0addd5cd（U.S.
+  Department of State，1948）补入北美序列，用来观察航天影像在同一地区不同年代的变化。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![U. S. Farmers in Europe) - (American F](https://photo20c.chenhua.net/photos/1940s/auto-91c1dd15-a574e39f.jpg)

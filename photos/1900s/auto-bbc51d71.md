@@ -80,17 +80,14 @@ note: '一张 1900 年的纪实照片：演员 Harriet Bosse 在斯特林堡戏�
   Strindberg 晚期的表现主义先声之作，首演时并未引起轰动。这张舞台照因此有了双重价值：它记录了一位女演员的起点，也记录了一部后来被重估的戏剧的首演现场。舞台照的形制在 1900 年前后趋于成熟：正面或四分之三侧面的姿态、戏服细节与剧场布景的暗示，都服务于让观众辨认角色。这张照片的价值正在于它记录了首演现场的一个确定瞬间。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于西亚·北非图像序列的纪实照片文献《Harriet Bosse Strindberg To Damascus 1900》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1900 documentary photo of actor Harriet Bosse on stage in Strindberg''s play To Damascus. The author of
-  the record is unknown. The image is scanned from Michael Meyer''s biography of Strindberg, written and published in 1900.
-  It is open to the public domain through Wikimedia Commons.
-
-  The original recording explains the scene: Bosse plays the role of "Lady" in the play, taken at the premiere of the Royal
-  Theater in Stockholm in 1900. Harriet Bosse and Strindberg later married, and this photo documents the beginning of her
-  artistic career. Stage photography is the basic material of theater histo'
-why_here_zh: 《Harriet Bosse Strindberg To Damascus 1900》（作者不详（源站未著录），1900）为西亚·北非序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Harriet Bosse Strindberg To Damascus 1900 (作者不详（源站未著录）, 1900) adds a 纪实照片 sample to the 西亚·北非 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Harriet Bosse Strindberg To Damascus 1900（佚名，1900）是一件西亚·北非纪实照片作品，题材为街巷。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: an unknown maker's Harriet Bosse Strindberg To Damascus 1900 (1900) renders the streets theme in documentary
+  photograph, within the human world line of West Asia and North Africa. Note how the view is framed, what is kept and what
+  is left out, and the marks the material leaves.
+why_here_zh: 把Harriet Bosse Strindberg To Damascus 1900（佚名，1900）放进西亚·北非序列，既补纪实照片样本，也给街巷题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: 'Two things secure Harriet Bosse Strindberg To Damascus 1900 (an unknown maker, 1900) its place in the West Asia
+  and North Africa sequence: its documentary photograph medium and its comparability on the streets theme; set with works
+  from elsewhere, photography traditions can be seen in flux.'
 story_routes:
 - fresco-mosaic-manuscript
 technique_tags:
@@ -112,14 +109,17 @@ related:
 - aic-ibsamboul-colosse-medial-enfoui-du-speos-d-1849
 - aic-karnak-propylone-du-temple-de-khons-thebes-1849
 - aic-le-sphynx-vu-de-face-egypte-moyenne-plate-1849
-purpose_en: Adds a 纪实照片 sample to the 西亚·北非 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Harriet Bosse Strindberg To Damascus 1900 (an unknown maker, 1900) joins the West Asia and North Africa sequence
+  as a documentary photograph point of reference on the streets theme.
 collection_tier: core
-purpose_zh: 为西亚·北非图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看西亚·北非纪实照片在这一时期的样子，可以把Harriet Bosse Strindberg To Damascus 1900（佚名，1900）与同序列作品对照着读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Harriet Bosse Strindberg To Damascus 1](https://photo20c.chenhua.net/photos/1900s/auto-bbc51d71-d7033d62.jpg)

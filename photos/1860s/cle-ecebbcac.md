@@ -74,17 +74,14 @@ note: '一张 1864 年的南亚纪实照片：克什米尔纳维舍拉（Naveshe
   看这张照片先看屋顶的层数与材质：克什米尔寺庙的木屋檐是读其形制的钥匙；再看周边地形——寺庙往往依山而建，环境即格局。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Temple at Naveshera, Kashmir, India》，作者或署名为Samuel Bourne，年代著录为1864。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photograph of South Asia from 1864: the temple of Naveshera in Kashmir. Attributed to British
-  photographer Samuel Bourne (1834–1912), now in the collection of the Cleveland Museum of Art (No. 1994.186), available under
-  CC0.
-
-  Bourne was a representative of Indian travel photography in the 1860s: his photography in Kashmir mostly focused on temples
-  and towns. These images were later included in travel atlases and were an important window for European readers to understand
-  Kashmir; photos of Kashmir''s temples were a scarce category at that time. The temples in Navishela belong to the'
-why_here_zh: 《Temple at Naveshera, Kashmir, India》（Samuel Bourne，1864）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Temple at Naveshera, Kashmir, India (Samuel Bourne, 1864) adds a 纪实照片 sample to the 南亚 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: 作为南亚的一件纪实照片，Temple at Naveshera, Kashmir, India（Samuel Bourne，1864）把街巷题材放在人间主题里呈现。看画面时可先找到视线落点，再看纪实照片的材质怎样改变观看的节奏。
+description_en: 'Temple at Naveshera, Kashmir, India (Samuel Bourne, 1864) sits under the human world: South Asia, documentary
+  photograph, streets theme. It can be set against works on the streets theme from other periods to see how a different documentary
+  photograph treats the same subject.'
+why_here_zh: 给南亚序列添上Temple at Naveshera, Kashmir, India（Samuel Bourne，1864），理由与纪实照片和街巷有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: 'Two things secure Temple at Naveshera, Kashmir, India (Samuel Bourne, 1864) its place in the South Asia sequence:
+  its documentary photograph medium and its comparability on the streets theme; set with works from elsewhere, photography
+  traditions can be seen in flux.'
 story_routes:
 - faith-visualized
 technique_tags:
@@ -106,14 +103,17 @@ related:
 - aic-darjeeling-india-1860
 - cma-bullock-cart-delhi-1863
 - cma-shimla-and-the-taj-mahal-1860
-purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated 1864, for comparison with related works across periods.
+purpose_en: Adds a documentary photograph work to the South Asia sequence — Temple at Naveshera, Kashmir, India (Samuel Bourne,
+  1864) — for comparison with related entries.
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为1864，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 作为南亚的纪实照片例证，Temple at Naveshera, Kashmir, India（1864）可与本序列人间主题下的作品并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Temple at Naveshera, Kashmir, India](https://photo19c.chenhua.net/photos/1860s/cle-ecebbcac-ada046b9.jpg)

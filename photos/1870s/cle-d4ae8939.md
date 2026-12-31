@@ -76,17 +76,12 @@ note: '一张 1873 年的摄影影像，题名《Yuen Fu Rapids》（元府滩�
   看这张照片先看水流的形态与两岸地势，再看构图有没有人物或舟船——汤姆逊的风景照常以人为尺度，滩险与人的关系是看点。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Yuen Fu Rapids》，作者或署名为John Thomson，年代著录为1873。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1873 photographic image titled "Yuen Fu Rapids" by Scottish photographer John Thomson (1837–1921); sourced
-  from the Cleveland Museum of Art (Collection No. 2026.62), open to CC0 1.0.
-
-  The source website does not provide a description of the scene, but the confirmable information comes from the title and
-  author''s background: Thomson first visited China between 1868 and 1872, and then revisited it many times. He traveled all
-  over the coastal and riverine areas, leaving a large number of records in the "China Tenth Anniversary Photography" and
-  other albums; "Yuanfu" is the transliteration of th'
-why_here_zh: 《Yuen Fu Rapids》（John Thomson，1873）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Yuen Fu Rapids (John Thomson, 1873) adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods, media
-  and visual conventions.
+description_zh: Yuen Fu Rapids（John Thomson，1873）为跨地域的纪实照片作品，题材属街巷，与同序列的人间主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: Yuen Fu Rapids (John Thomson, 1873) is a documentary photograph work from a transregional context on the streets
+  theme, set with the human world works of the sequence. Begin with the overall layout, then move to local detail and surface.
+why_here_zh: 在跨地域的街巷题材条目之间，Yuen Fu Rapids（John Thomson，1873）以纪实照片的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: 'Yuen Fu Rapids (John Thomson, 1873) joins the transregional sequence because it pairs documentary photograph
+  with the streets theme: it can be read against entries from other periods and other regions alike.'
 story_routes:
 - rock-to-canvas
 technique_tags:
@@ -108,14 +103,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1873, for comparison with related works across periods.
+purpose_en: Within the transregional sequence, Yuen Fu Rapids (John Thomson, 1873) provides a documentary photograph point
+  of comparison on the streets theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1873，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Yuen Fu Rapids为跨地域序列的纪实照片注脚：John Thomson，1873，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Yuen Fu Rapids](https://photo19c.chenhua.net/photos/1870s/cle-d4ae8939-18cc46d7.jpg)

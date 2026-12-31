@@ -46,19 +46,12 @@ event_group_topic: 英法海底隧道
 event_group_size: 6
 event_audit_review_status: ai_heuristic
 image_sha256: 94528d7a033042b3f68ec9ce394d8f757116727adcde3ec4278b7546eb49a788
-description_zh: 本页是一件收录于世界图像序列的摄影文献《英法海底隧道 · 影像 2》，作者或署名为74009，年代著录为1994-05-06。它来自Commons，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Historical images related to the Channel Tunnel. Source: Wikimedia Commons. Second theme: Another historical
-  clue from the same day.
-
-  This is a related historical image of the theme of "Channel Tunnel" on May 6, 1994. The image itself is later than the theme:
-  from the file name, it is inferred that it photographed the train at Sandling station - record attribution 74009, source
-  Wikimedia Commons, licensed CC BY-SA 2.0.
-
-  The theme tells about the opening of the Channel Tunnel in 1994; judging from the file name, this frame should record the
-  scene of connecting trains at Mulberry Station after the'
-why_here_zh: 《英法海底隧道 · 影像 2》（74009，1994-05-06）为世界序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 英法海底隧道 · 影像 2 (74009, 1994-05-06) adds a 摄影 sample to the 世界 sequence for comparison across periods, media and
-  visual conventions.
+description_zh: 英法海底隧道 · 影像 2（74009，1994-05-06）为世界的摄影作品，题材属事件，与同序列的历史主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: 英法海底隧道 · 影像 2 (74009, 1994-05-06) comes from around the world and is made in photography. It belongs to the
+  events theme under history; read with other entries for differences in composition, light and material.
+why_here_zh: 在世界序列里，英法海底隧道 · 影像 2（74009，1994-05-06）是摄影与事件题材的一件样本；与同地区及跨地域的作品对读，可看出世界摄影在年代与媒介上的延续。
+why_here_en: In the worldwide sequence, 英法海底隧道 · 影像 2 (74009, 1994-05-06) serves as an example of photography and events imagery;
+  set against works from the same region and elsewhere, it shows how photography conventions carried on and changed over time.
 story_routes:
 - garden-still-life-seasons
 technique_tags:
@@ -80,7 +73,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 摄影 sample to the 世界 sequence, dated 1994-05-06, for comparison with related works across periods.
+purpose_en: 英法海底隧道 · 影像 2 (74009, 1994-05-06) takes a photography spot in the worldwide sequence, linking works of the same
+  region across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 20century
@@ -91,10 +85,12 @@ image_bytes: 433118
 image_original_sha256: ed802ad7fe7f75f3f9637b5a21f3831b31d0d51f5ea4dc45d4eb25327c756d7a
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为世界图像序列补充一件摄影样本，年代著录为1994-05-06，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 世界序列又多了一件摄影：英法海底隧道 · 影像 2（74009，1994-05-06），可与事件题材的其他作品对照。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 与「英法海底隧道」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。

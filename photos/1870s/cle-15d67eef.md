@@ -74,17 +74,14 @@ note: '一张 1877 年的纪实照片：「Covent Garden Labourers」—— Cove
   看这张照片先读人群与货：劳工的姿态、搬运的工具与市场的摊位如何构成画面——Thomson 的街景从不摆拍主角，主角是劳动本身；再看背景的晨光或雾气，那决定了画面的情绪。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Covent Garden Labourers》，作者或署名为John Thomson，年代著录为1877。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photograph from 1877: "Covent Garden Laborers" - Laborers at Covent Garden. Record signed as
-  John Thomson (Scotland, 1837–1921), Source Cleveland Museum of Art, Collection No. 2019.53, Open CC0 1.0. The source station
-  is recorded in a simplified form, and the pictures are described in accordance with the title and the conventions of this
-  batch of photos.
-
-  Covent Garden is London''s flower, fruit and vegetable market. Workers unloading and moving goods gather here before dawn.
-  It is an iconic scene of lower-class labor in London during the Victorian era. Thomson took a series of ima'
-why_here_zh: 《Covent Garden Labourers》（John Thomson，1877）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Covent Garden Labourers (John Thomson, 1877) adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: 跨地域的劳作题材作品Covent Garden Labourers（John Thomson，1877）以纪实照片完成。读这张图时不妨留意主体的安排、背景的衬托，以及纪实照片特有的质感与痕迹。
+description_en: Covent Garden Labourers (John Thomson, 1877) — documentary photograph from a transregional context, labour
+  theme, listed under the human world. Composition, light and material can all serve as entry points for comparison with other
+  works in the sequence.
+why_here_zh: 在跨地域序列里，Covent Garden Labourers（John Thomson，1877）是纪实照片与劳作题材的一件样本；与同地区及跨地域的作品对读，可看出跨地域摄影在年代与媒介上的延续。
+why_here_en: In the transregional sequence, Covent Garden Labourers (John Thomson, 1877) serves as an example of documentary
+  photograph and labour imagery; set against works from the same region and elsewhere, it shows how photography conventions
+  carried on and changed over time.
 story_routes:
 - body-fashion-gaze
 technique_tags:
@@ -106,14 +103,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1877, for comparison with related works across periods.
+purpose_en: Covent Garden Labourers (John Thomson, 1877) fills a documentary photograph place in the transregional sequence,
+  allowing comparison of composition and materials.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1877，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Covent Garden Labourers（John Thomson，1877）补入跨地域序列，用来观察纪实照片在同一地区不同年代的变化。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Covent Garden Labourers](https://photo19c.chenhua.net/photos/1870s/cle-15d67eef-7796993a.jpg)

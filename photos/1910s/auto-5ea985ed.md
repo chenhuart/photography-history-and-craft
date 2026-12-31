@@ -83,16 +83,17 @@ note: 一张约 1918 年拍摄的纪实照片：巴黎一家伤兵医院的庭�
   年美国远征军已在法国参战，伤兵医院是军事医疗的后方；美国黑人军团在当时的美军中仍面临种族隔离，这支乐队的演奏既是慰问演出，也是黑人士兵在战争中角色的可见记录。标题「真正的爵士乐」借用了当时爵士乐的流行语，把这场演出接入更宽的公共文化。这类照片多为银盐印相，属于随军摄影的常见形态。看这张照片先找乐队成员的乐器配置与队列方式，再看背景中的医院庭院与伤病员的位置——那是慰问演出的现场，也是战争后方的人性场景。
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Genuine jazz for the yankee wounded In the courtyard of a Paris hospital for the》，作者或署名为U.S.
-  Army Signal Corps，年代著录为1918。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo taken around 1918: In the courtyard of a hospital for wounded soldiers in Paris, an African-American
-  military band, led by Lieutenant Europa, performed for wounded American soldiers. The author is a U.S. Army Signal Corps
-  photographer. Source: Library of Congress, LCCN2016651602, public domain via Wikimedia Commons. In 1918, the American Expeditionary
-  Force had entered the war in France, and the wounded hospital was the backbone of military medical care. The African American
-  Legion still faced segregation in the U.S. military at that time. The band''s performance was both a'
-why_here_zh: 《Genuine jazz for the yankee wounded In the courtya》（U.S. Army Signal Corps，1918）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Genuine jazz for the yankee wounded In the courtyard of a Paris hospit (U.S. Army Signal Corps, 1918) adds a
-  纪实照片 sample to the 北美 sequence for comparison across periods, media and visual conventions.
+description_zh: Genuine jazz for the yankee wounded In the courtyard of a Paris hospital for the American wounded, an American
+  negro military band, led by L（U.S. Army Signal Corps，1918）为北美的纪实照片作品，题材属战火，与同序列的世事主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: Under human affairs comes the documentary photograph work Genuine jazz for the yankee wounded In the courtyard
+  of a Paris hospital for the American wounded, an American negro military band, led by L (U.S. Army Signal Corps, 1918) from
+  North America, on the war theme. Watch how the eye is led, how light and dark are spread, and how the surface of the material
+  reads.
+why_here_zh: 把Genuine jazz for the yankee wounded In the courtyard of a Paris hospital for the American wounded, an American
+  negro military band, led by L（U.S. Army Signal Corps，1918）放进北美序列，既补纪实照片样本，也给战火题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: Genuine jazz for the yankee wounded In the courtyard of a Paris hospital for the American wounded, an American
+  negro military band, led by L (U.S. Army Signal Corps, 1918) is in the North America sequence because it turns the war theme
+  into a documentary photograph image; read with other entries, differences of period and medium come to the fore.
 story_routes:
 - faith-visualized
 technique_tags:
@@ -114,14 +115,19 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1918, for comparison with related works across periods.
+purpose_en: Adds Genuine jazz for the yankee wounded In the courtyard of a Paris hospital for the American wounded, an American
+  negro military band, led by L (U.S. Army Signal Corps, 1918) to the North America sequence as a documentary photograph sample
+  for comparison across periods.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1918，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看北美纪实照片在这一时期的样子，可以把Genuine jazz for the yankee wounded In the courtyard of a Paris hospital for the American wounded,
+  an American negro military band, led by L（U.S. Army Signal Corps，1918）与同序列作品对照着读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Genuine jazz for the yankee wounded In the courtyard of a Paris hospital for the American wounded, an American negro military band, led by L](https://photo20c.chenhua.net/photos/1910s/auto-5ea985ed-60bd051a.jpg)

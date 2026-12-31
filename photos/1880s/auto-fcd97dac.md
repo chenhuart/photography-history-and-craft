@@ -95,18 +95,17 @@ note: '一张 1888 年 2 月 10 日拍摄的铂版印相（tirage au platine）�
   看这张照片先找塔基的钢架与施工设施，再看铂版印相特有的银灰色调——早期施工影像的质感，就藏在这种工艺里。早期施工影像的质感，就藏在铂版印相的银灰色调里。这张照片是铁塔影像中最早的记录之一，具有档案价值。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Vue de la tour Eiffel en construction le 10 février 1888 en vue de l'Exposition 》，作者或署名为Blancard,
-  Hippolyte，年代著录为1888-02-10。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A tirage au platine photograph of the Eiffel Tower construction site in the 7th arrondissement of Paris,
-  February 10, 1888, documented by Hippolyte Blancard (1843–1924); Source: Wikimedia Commons, CC0.
-
-  The source station record explains the carrier and inscription: The photo has a handwritten inscription "La Seine 6628 /
-  721. Tour Eiffel en construction le 10 février 1888", and the process is platinum printing (platine) - platinum printing
-  is sensitive to chloroplatinate, with cold gray tones and extremely wide layers. It is 19 High-end craftsmanship in archival
-  and artistic photography from t'
-why_here_zh: 《Vue de la tour Eiffel en construction le 10 févrie》（Blancard, Hippolyte，1888-02-10）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Vue de la tour Eiffel en construction le 10 février 1888 en vue de l'E (Blancard, Hippolyte, 1888-02-10) adds
-  a 纪实照片 sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+description_zh: Vue de la tour Eiffel en construction le 10 février 1888 en vue de l'Exposition universelle de 1889, 7ème
+  arrondissement, PH73441由Blancard, Hippolyte作于1888-02-10，欧洲，纪实照片，街巷题材。它被放进人间主题与欧洲序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: Vue de la tour Eiffel en construction le 10 février 1888 en vue de l'Exposition universelle de 1889, 7ème
+  arrondissement, PH73441 (Blancard, Hippolyte, 1888-02-10) — documentary photograph from Europe, streets theme, listed under
+  the human world. Composition, light and material can all serve as entry points for comparison with other works in the sequence.
+why_here_zh: Blancard, Hippolyte的Vue de la tour Eiffel en construction le 10 février 1888 en vue de l'Exposition universelle
+  de 1889, 7ème arrondissement, PH73441（1888-02-10）出现在欧洲序列，凭的是纪实照片的质地与街巷的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。
+why_here_en: In the Europe sequence, Vue de la tour Eiffel en construction le 10 février 1888 en vue de l'Exposition universelle
+  de 1889, 7ème arrondissement, PH73441 (Blancard, Hippolyte, 1888-02-10) serves as an example of documentary photograph and
+  streets imagery; set against works from the same region and elsewhere, it shows how photography conventions carried on and
+  changed over time.
 story_routes:
 - war-disaster-witness
 technique_tags:
@@ -128,14 +127,19 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1888-02-10, for comparison with related works across periods.
+purpose_en: Vue de la tour Eiffel en construction le 10 février 1888 en vue de l'Exposition universelle de 1889, 7ème arrondissement,
+  PH73441 (Blancard, Hippolyte, 1888-02-10) takes a documentary photograph spot in the Europe sequence, linking works of the
+  same region across periods.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1888-02-10，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Vue de la tour Eiffel en construction le 10 février 1888 en vue de l'Exposition universelle de 1889, 7ème arrondissement,
+  PH73441为欧洲序列的纪实照片注脚：Blancard, Hippolyte，1888-02-10，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Vue de la tour Eiffel en construction le 10 février 1888 en vue de l'Exposition universelle de 1889, 7ème arrondissement, PH73441](https://photo19c.chenhua.net/photos/1880s/auto-fcd97dac-cf322dd9.jpg)

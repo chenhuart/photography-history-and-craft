@@ -83,18 +83,16 @@ note: '一张约 1900 年的照片：「Sarah Bernhardt as the Duke of Reichstad
   看这张照片先注意军装的细节与握鞭的姿态：全身立像是舞台照的规约姿势——角色与演员在照片里重合；这张照片的价值，是把一个舞台瞬间变成了可流传的图像。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Photograph, Sarah Bernhardt as the Duke of Reichstadt (later King of Rome), ca. 》，作者或署名为Aimé
-  Dupont，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo circa 1900: "Sarah Bernhardt as the Duke of Reichstadt" - Sarah Bernhardt as the Duke of Reichstadt.
-  The record is signed by Aimé Dupont and is in the public domain via Wikimedia Commons; the source record states that it
-  is a full-length vertical portrait: the actress is turned to the left, wearing a military uniform and holding a whip behind
-  her back.
-
-  Bernhardt was the most famous actress in France at the end of the 19th century. Her Sarah Bernhardt-style stage image and
-  portrait photography complement each other; this photo shows one of her stage appearances - the Duke of Lechstadt ('
-why_here_zh: 《Photograph, Sarah Bernhardt as the Duke of Reichst》（Aimé Dupont，1900）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Photograph, Sarah Bernhardt as the Duke of Reichstadt (later King of R (Aimé Dupont, 1900) adds a 纪实照片 sample
-  to the 欧洲 sequence for comparison across periods, media and visual conventions.
+description_zh: 作为欧洲的一件纪实照片，Photograph, Sarah Bernhardt as the Duke of Reichstadt (later King of Rome), ca. 1900 (CH 18397285)
+  (cropped)（Aimé Dupont，1900）把面孔题材放在人间主题里呈现。看画面时可先找到视线落点，再看纪实照片的材质怎样改变观看的节奏。
+description_en: 'Photograph, Sarah Bernhardt as the Duke of Reichstadt (later King of Rome), ca. 1900 (CH 18397285) (cropped)
+  (Aimé Dupont, 1900) is executed in documentary photograph and belongs to the faces theme of Europe. There is much to compare:
+  the placing of the subject, the handling of empty space and the texture of the material.'
+why_here_zh: Photograph, Sarah Bernhardt as the Duke of Reichstadt (later King of Rome), ca. 1900 (CH 18397285) (cropped)（Aimé
+  Dupont，1900）之所以在欧洲序列里，是因为它把面孔题材做成了纪实照片的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: 'Photograph, Sarah Bernhardt as the Duke of Reichstadt (later King of Rome), ca. 1900 (CH 18397285) (cropped)
+  (Aimé Dupont, 1900) joins the Europe sequence because it pairs documentary photograph with the faces theme: it can be read
+  against entries from other periods and other regions alike.'
 story_routes:
 - city-streets
 technique_tags:
@@ -116,14 +114,18 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Photograph, Sarah Bernhardt as the Duke of Reichstadt (later King of Rome), ca. 1900 (CH 18397285) (cropped) (Aimé
+  Dupont, 1900) fills a documentary photograph place in the Europe sequence, allowing comparison of composition and materials.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Photograph, Sarah Bernhardt as the Duke of Reichstadt (later King of Rome), ca. 1900 (CH 18397285) (cropped)（Aimé
+  Dupont，1900）补入欧洲序列，用来观察纪实照片在同一地区不同年代的变化。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Photograph, Sarah Bernhardt as the Duk](https://photo20c.chenhua.net/photos/1900s/auto-0f5644ba-5283dd04.jpg)

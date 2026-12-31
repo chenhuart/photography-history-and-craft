@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Edgar_Allan_Poe_by_Samuel_S_Osgood,_1845.png
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Raven_Manet_D2.jpg
 chapters:
 - title: 缘起
   text: 爱伦·坡后将心力投入散文，并在接着数年间谋职于文学杂志与期刊，以他独特的风格成为小有名气的文学评论家。爱伦·坡因工作需求常来往巴尔的摩、费城、纽约等城市，而于1835年，26岁的他与13岁的表妹弗吉尼亚·克莱姆在巴尔的摩完婚。1845年1月，爱伦·坡发表了诗作《乌鸦》，一夕成名。两年后，他的妻子死于结核病。爱伦·坡开始筹画以个人名义创办一份刊物《宾州报》（后改名为《铁笔报》），但到死前都没有完成此业。1849年10月7日，爱伦·坡逝于巴尔的摩。
@@ -43,9 +45,10 @@ chapters:
     caption: 艾德加·爱伦·坡 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 83
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 埃德加·爱伦·坡（英语：Edgar Allan Poe；1809年1月19日—1849年10月7日），美国作家、诗人、编辑与文学评论家，以悬疑小说与惊悚小说最负盛名。爱伦·坡是黑暗浪漫主义文学的代表人物，也是侦探小说与科幻小说的先驱者。萧伯纳说过：美国出了两个伟大的作家──爱伦·坡和马克·吐温。 爱伦·坡是爱尔兰裔美国人，生于马萨诸塞州波士顿，本名埃德加·坡，幼时父亲离家出走，三岁时母亲逝世。坡由弗吉尼亚州里奇蒙的约翰与法兰西丝·爱伦夫妇扶养长大，先后在杜伯夫人、伯兰斯比神父开办的学校就读，并回到里奇蒙的学校学习击剑、骑马、游泳、拉丁文和法文等等。在弗吉尼亚大学短暂就读、从事军职后，爱伦·坡自费出版了首部作品《帖木尔》（1827年）诗集，就此展开了他的创作生涯。

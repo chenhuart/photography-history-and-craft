@@ -75,17 +75,14 @@ note: '一张 1878–80 年间的蛋白印相照片：「Group of Afredees」—
   看这张照片先读服饰与装备：头巾、衣料与佩兵如何点出族群身份——群像影像的看点是「物证优先」：没有题名的脸不可考，但穿戴的形制可以被读；再看队列的姿态：是摆定的合影还是途中的停留。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的蛋白印相文献《Group of Afredees》，作者或署名为John Burke，年代著录为1878–80。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An albumen print from 1878–80: “Group of Afredees”. Recorded signed as John Burke (Irish, 1845–1915), Source
-  Cleveland Museum of Art, Accession No. 2024.6.aa, Open CC0 1.0. The source station is recorded in a simplified form, and
-  the pictures are described in accordance with the title and the conventions of this batch of images.
-
-  Most of these photos are records of the march of the British Indian Army in the northwest frontier between 1878 and 1880:
-  the Afridis are a mountainous ethnic group in the Khyber area. This type of group portrait frame belongs to the collection
-  of marching images - the'
-why_here_zh: 《Group of Afredees》（John Burke，1878–80）为跨地域序列提供一件蛋白印相样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Group of Afredees (John Burke, 1878–80) adds a 蛋白印相 sample to the 跨地域 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: 跨地域的人间主题下收有面孔题材的蛋白印相作品Group of Afredees（John Burke，1878–80）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: Group of Afredees (John Burke, 1878–80) is a work from a transregional context in albumen print on the faces
+  theme. Composition, light and the handling of the material all reward a close look; catalogue details follow the source
+  page.
+why_here_zh: 跨地域序列用Group of Afredees（John Burke，1878–80）来代表蛋白印相在面孔题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: In the transregional sequence, Group of Afredees (John Burke, 1878–80) serves as an example of albumen print
+  and faces imagery; set against works from the same region and elsewhere, it shows how photography conventions carried on
+  and changed over time.
 story_routes:
 - pilgrimage-trade-colonization
 technique_tags:
@@ -107,14 +104,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 蛋白印相 sample to the 跨地域 sequence, dated 1878–80, for comparison with related works across periods.
+purpose_en: 'An albumen print entry for the transregional sequence: Group of Afredees (John Burke, 1878–80), set beside works
+  of the same region and period.'
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件蛋白印相样本，年代著录为1878–80，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Group of Afredees（1878–80）放在跨地域人间主题下，作为蛋白印相样本与同序列作品互参。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Group of Afredees](https://photo19c.chenhua.net/photos/1870s/cle-a7b37ef6-2719d0a8.jpg)

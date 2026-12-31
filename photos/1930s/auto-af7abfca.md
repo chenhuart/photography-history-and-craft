@@ -84,17 +84,14 @@ note: '一张约 1930 年代的朝鲜街景照片：京城（Keijo）本町一�
   本町是京城（今首尔）的商业区，殖民时期的街景照片因此带有双重性——城市的现代化与殖民权力并存；观看时需意识到命名与视角的殖民语境，「Keijo」是当时的日治命名。看这张照片先看招牌文字与建筑风格——殖民街景的语言层次；一张照片里的街道，是城市史中需要谨慎阅读的段落。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于东亚图像序列的纪实照片文献《First Street of Honmachi Keijo Korea 1930s》，作者或署名为作者不详（源站未著录），年代著录为1930。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph of a Korean street scene circa 1930s: Honmachi Ichidori Street in Keijo. According to the source
-  site: Korea was under Japanese colonial rule (1910–1945), and Seoul was called Keijo; the image is from the research archive
-  (researchmap.jp). Unattributed record, released via Wikimedia Commons, public domain.
-
-  The main part of the picture is streets and buildings: Honmachi’s storefronts, signboards and streets constitute the scene;
-  Honmachi is the commercial district of the capital (today’s Seoul), so street scene photos from the colonial period have
-  a duality - the modernization of t'
-why_here_zh: 《First Street of Honmachi Keijo Korea 1930s》（作者不详（源站未著录），1930）为东亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: First Street of Honmachi Keijo Korea 1930s (作者不详（源站未著录）, 1930) adds a 纪实照片 sample to the 东亚 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: 佚名的First Street of Honmachi Keijo Korea 1930s（1930）以纪实照片呈现街巷题材，属于东亚的人间一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: The East Asia work First Street of Honmachi Keijo Korea 1930s (an unknown maker, 1930) is made in documentary
+  photograph. Note the arrangement of the subject, the setting behind it, and the grain and marks particular to the documentary
+  photograph.
+why_here_zh: First Street of Honmachi Keijo Korea 1930s（佚名，1930）进入东亚序列，补的是纪实照片与街巷题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: 'Adding First Street of Honmachi Keijo Korea 1930s (an unknown maker, 1930) to the East Asia sequence has to
+  do with documentary photograph and streets: it gives this thread one more comparable work and gives transregional comparison
+  a foothold.'
 story_routes:
 - body
 technique_tags:
@@ -116,14 +113,17 @@ related:
 - aic-articles-of-china-1843
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
-purpose_en: Adds a 纪实照片 sample to the 东亚 sequence, dated 1930, for comparison with related works across periods.
+purpose_en: Adds First Street of Honmachi Keijo Korea 1930s (an unknown maker, 1930) to the East Asia sequence as a documentary
+  photograph sample for comparison across periods.
 collection_tier: core
-purpose_zh: 为东亚图像序列补充一件纪实照片样本，年代著录为1930，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 作为东亚的纪实照片例证，First Street of Honmachi Keijo Korea 1930s（1930）可与本序列人间主题下的作品并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![First Street of Honmachi Keijo Korea 1](https://photo20c.chenhua.net/photos/1930s/auto-af7abfca-ba15d59b.png)

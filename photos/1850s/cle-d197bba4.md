@@ -74,18 +74,15 @@ note: '一张 1858 年的照片：题名「大寺（Brihadeshvara）维马纳墙
   看这张照片先找墙面分层的水平线：雕刻如何层层递进、墙角如何收束——测绘式构图里，建筑的秩序就是摄影师的秩序。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《West and South Sides of the Vimana Walls, Great Temple (Brihadeshvara)》，作者或署名为Captain
-  Linnaeus Tripe，年代著录为1858。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1858 photo titled "West and South Sides of the Vimana Walls, Great Temple, Brihadeshvara" shows the two
-  wings of the main tower wall of the Brihadeshvara Temple in Thanjavur. Record signed Captain Linnaeus Tripe (1822–1902),
-  now in the collection of the Cleveland Museum of Art, no. 2020.210, open to CC0.
-
-  This temple is the Brihadeshwara Temple (Jagadisha Temple) of the Chola Dynasty. The main tower is about 60 meters high.
-  It is one of the largest masonry temples in South India. It was built by King Rajaraja I in the early 11th century. Tripe
-  was doing architectural records for the British'
-why_here_zh: 《West and South Sides of the Vimana Walls, Great Te》（Captain Linnaeus Tripe，1858）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: West and South Sides of the Vimana Walls, Great Temple (Brihadeshvara) (Captain Linnaeus Tripe, 1858) adds a
-  纪实照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: 跨地域的人间主题下收有街巷题材的纪实照片作品West and South Sides of the Vimana Walls, Great Temple (Brihadeshvara)（Captain Linnaeus
+  Tripe，1858）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: A documentary photograph work from a transregional context, West and South Sides of the Vimana Walls, Great
+  Temple (Brihadeshvara) (Captain Linnaeus Tripe, 1858) presents the streets theme under the human world. Find where the eye
+  settles first, then see how the documentary photograph surface changes the pace of looking.
+why_here_zh: 跨地域序列用West and South Sides of the Vimana Walls, Great Temple (Brihadeshvara)（Captain Linnaeus Tripe，1858）来代表纪实照片在街巷题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: In the transregional sequence, West and South Sides of the Vimana Walls, Great Temple (Brihadeshvara) (Captain
+  Linnaeus Tripe, 1858) serves as an example of documentary photograph and streets imagery; set against works from the same
+  region and elsewhere, it shows how photography conventions carried on and changed over time.
 story_routes:
 - faith
 technique_tags:
@@ -107,14 +104,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1858, for comparison with related works across periods.
+purpose_en: West and South Sides of the Vimana Walls, Great Temple (Brihadeshvara) (Captain Linnaeus Tripe, 1858) enters the
+  transregional sequence as a documentary photograph specimen for comparison across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1858，便于与同地区及跨时段条目对照阅读。
+purpose_zh: West and South Sides of the Vimana Walls, Great Temple (Brihadeshvara)（Captain Linnaeus Tripe，1858）在跨地域序列中占一个纪实照片的位置，便于比较同题材作品的构图与材料。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![West and South Sides of the Vimana Walls, Great Temple (Brihadeshvara)](https://photo19c.chenhua.net/photos/1850s/cle-d197bba4-99179830.jpg)

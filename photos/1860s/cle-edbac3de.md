@@ -75,18 +75,14 @@ note: '一张 1865 至 1868 年间拍摄、1869 至 1870 年间刊行的摄影�
   看这张照片先找陵墓与庭院的关系：门廊的进深、穹顶的高度，是读莫卧儿陵墓的基本入口；再看碑刻与几何纹样——伊斯兰陵墓的装饰以书法与几何为主，这是它的身份标识。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Mausoleum of the Emperor Hoomayoon, Delhi》，作者或署名为Louis-Théophile Marie Rousselet，年代著录为1865–68,
-  published 1869–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph taken between 1865 and 1868 and published between 1869 and 1870: the tomb of Emperor Hoomayoon,
-  Delhi. Attributed to French photographer Louis-Théophile Marie Rousselet (1845–1929), now in the collection of the Cleveland
-  Museum of Art (No. 2022.58.15), open under CC0.
-
-  The source station description only gives the title, and the details of the picture need to be verified. Humayun was the
-  second emperor of the Mughal Empire. His mausoleum is located in Delhi. It is a key stop in the transition from domed tombs
-  to the Taj Mahal in the history of Indian mausoleum architecture. The red'
-why_here_zh: 《Mausoleum of the Emperor Hoomayoon, Delhi》（Louis-Théophile Marie Rousse，1865–68, published 1869–70）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Mausoleum of the Emperor Hoomayoon, Delhi (Louis-Théophile Marie Rousselet, 1865–68, published 1869–70) adds
-  a 纪实照片 sample to the 南亚 sequence for comparison across periods, media and visual conventions.
+description_zh: Louis-Théophile Marie Rousselet的Mausoleum of the Emperor Hoomayoon, Delhi（1865–68, published 1869–70）以纪实照片呈现街巷题材，属于南亚的人间一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: Mausoleum of the Emperor Hoomayoon, Delhi (Louis-Théophile Marie Rousselet, 1865–68, published 1869–70) comes
+  from South Asia and is made in documentary photograph. It belongs to the streets theme under the human world; read with
+  other entries for differences in composition, light and material.
+why_here_zh: 在南亚的街巷题材条目之间，Mausoleum of the Emperor Hoomayoon, Delhi（Louis-Théophile Marie Rousselet，1865–68, published 1869–70）以纪实照片的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: 'Mausoleum of the Emperor Hoomayoon, Delhi (Louis-Théophile Marie Rousselet, 1865–68, published 1869–70) joins
+  the South Asia sequence because it pairs documentary photograph with the streets theme: it can be read against entries from
+  other periods and other regions alike.'
 story_routes:
 - continuous-narrative
 technique_tags:
@@ -108,15 +104,17 @@ related:
 - aic-darjeeling-india-1860
 - cma-bullock-cart-delhi-1863
 - cma-shimla-and-the-taj-mahal-1860
-purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated 1865–68, published 1869–70, for comparison with related works across
-  periods.
+purpose_en: Mausoleum of the Emperor Hoomayoon, Delhi (Louis-Théophile Marie Rousselet, 1865–68, published 1869–70) joins
+  the South Asia sequence as a documentary photograph point of reference on the streets theme.
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为1865–68, published 1869–70，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 南亚序列的一件纪实照片样本：Mausoleum of the Emperor Hoomayoon, Delhi，1865–68, published 1869–70，可与同地区及跨时段的街巷题材作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Mausoleum of the Emperor Hoomayoon, Delhi](https://photo19c.chenhua.net/photos/1860s/cle-edbac3de-30f68db6.jpg)

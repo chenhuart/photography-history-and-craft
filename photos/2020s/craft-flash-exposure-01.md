@@ -70,18 +70,16 @@ note: '一张 2023 年 9 月 26 日拍摄的照片：德国陆军预备役摄影
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 229d4b37f1b2d07e5daa873c0c3fa5bc72d9c4396dac8b8d9a98fb319c9daecf
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《外场闪光摄影训练》，作者或署名为U.S. Army Reserve photo by Spc. William ，年代著录为Taken on 26 September
-  2023。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo taken on September 26, 2023: German Army Reserve Photographers practice field flash, photographed
-  by SpC. William Kuang, public domain; the source title is "Germany 343rd MPAD Team Practice Flash Photography".
-
-  The original note reads "flash exposure relies on measurement rather than estimation": the relative positions of the lamp
-  head, trigger and subject determine the success or failure of flash exposure, and the shutter only controls ambient light.
-  Flash exposure depends not on estimation but on measurement: the incident flash meter reads the amount of flash received
-  by the subject,'
-why_here_zh: 《外场闪光摄影训练》（U.S. Army Reserve photo by S，Taken on 26 September 2023）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Germany Squad 343rd MPAD practices Flash Photography (8053054).jpg (U.S. Army Reserve photo by Spc. Wil, Taken
-  on 26 September 2023) adds a 纪实照片 sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+description_zh: U.S. Army Reserve photo by Spc. William Kuang的Germany Squad 343rd MPAD practices Flash Photography (8053054).jpg（Taken
+  on 26 September 2023）以纪实照片呈现技艺题材，属于欧洲的技艺一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: Germany Squad 343rd MPAD practices Flash Photography (8053054).jpg (U.S. Army Reserve photo by Spc. William
+  Kuang, Taken on 26 September 2023) — documentary photograph from Europe, 技艺 theme, listed under craft. Composition, light
+  and material can all serve as entry points for comparison with other works in the sequence.
+why_here_zh: 给欧洲序列添上Germany Squad 343rd MPAD practices Flash Photography (8053054).jpg（U.S. Army Reserve photo by Spc. William
+  Kuang，Taken on 26 September 2023），理由与纪实照片和技艺有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: Placed in the Europe sequence, Germany Squad 343rd MPAD practices Flash Photography (8053054).jpg (U.S. Army
+  Reserve photo by Spc. William Kuang, Taken on 26 September 2023) adds a documentary photograph sample and a reference point
+  for the 技艺 theme; read with works from the same region and beyond, the thread becomes fuller.
 story_routes:
 - city-streets
 technique_tags:
@@ -103,8 +101,8 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated Taken on 26 September 2023, for comparison with related works across
-  periods.
+purpose_en: Germany Squad 343rd MPAD practices Flash Photography (8053054).jpg (U.S. Army Reserve photo by Spc. William Kuang,
+  Taken on 26 September 2023) joins the Europe sequence as a documentary photograph point of reference on the 技艺 theme.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -115,10 +113,13 @@ image_bytes: 247197
 image_original_sha256: c06807bbeee3a67a808ccaa8ca1bf97e731de9066995014ca11cf4b9c155b50e
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为Taken on 26 September 2023，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为欧洲序列添一件纪实照片：Germany Squad 343rd MPAD practices Flash Photography (8053054).jpg，U.S. Army Reserve photo by Spc.
+  William Kuang，Taken on 26 September 2023——可与跨年代条目对照阅读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

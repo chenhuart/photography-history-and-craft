@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:CS_Lewis_photo_on_dust_jacket.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:ChristChurchOxfordEngraving1742.jpg
 chapters:
 - title: 缘起
   text: 虽然牛津大学没有明确的成立日期，但按照现有的记录，其以某种形式教学始于1096​​年，并随着亨利二世禁止英国学生就读巴黎大学，牛津大学从1167年开始迅速发展、成型。某些学府的始创日期可能与其相近，如：始创于1150年的巴黎大学在1160-1250年间正式获官方确立其作为大学的地位，但中间因法国大革命而停办逾一个世纪（1793年－1896年），学校的现状及模式亦与昔日大有不同，故非为持续办学之高校。1209年，牛津师生与镇民的冲突使一些牛津学者另辟蹊径，他们迁离至东北方的剑桥镇并成立后来的剑桥大学。这两所古老的大学在办学模式、管理架构等各方面都非常相似，两校同时展开相当悠久的竞争岁月，故常被合称为“牛剑”。
@@ -43,9 +45,10 @@ chapters:
     caption: 牛津大学 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 83
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 牛津大学（英语：University of Oxford；非正式：Oxford University，或：Oxford；勋衔简称：Oxon）位于英格兰东南区域牛津郡牛津市。是一所世界闻名的顶尖公立研究型书院联邦制大学。为英国“金三角名校”、“G5超级精英大学”、罗素大学集团及全球大学校长论坛的主要成员之一。它是英语世界历史最悠久的大学，也是世上现存第二古老持续办学的高等教育机构。 牛津大学培养众多社会名人，校友当中包括31位英国首相、及多国领袖与政治要员，而截至2020年10月，牛津大学的校友、教授及研究人员中，共有72位诺贝尔奖得主、3位菲尔兹奖得主、6位图灵奖得主。牛津大学在数学、物理、医学、法学、商学、文学等多个领域拥有崇高的学术地位及广泛的影响力，被公认为是当今世界最顶尖的高等教育机构之一。它同时拥有全球最具规模的大学出版社，及全英最大型的大学图书馆系统。

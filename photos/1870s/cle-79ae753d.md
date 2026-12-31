@@ -74,17 +74,13 @@ note: '一张 1878–80 年间的蛋白印相照片：「Landi Kotal Pass」—�
   看这张照片先找隘口的几何：两山夹峙处道路如何收窄——山口影像的看点是「瓶颈」：宽度在这里决定通行；再看村落与哨所的分布，它们依路的走向排开，说明地图就是由这类画面积累的。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的蛋白印相文献《Landi Kotal Pass》，作者或署名为John Burke，年代著录为1878–80。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An albumen print from 1878–80: “Landi Kotal Pass”. Record signed as John Burke (Irish, 1845–1915), Source
-  Cleveland Museum of Art, Collection No. 2024.6.v, Open CC0 1.0. The source station is recorded in a simplified form, and
-  the pictures are described in accordance with the title and the conventions of this batch of images.
-
-  Most of these photos are records of the march of the British Indian Army in the northwest frontier between 1878 and 1880:
-  Randykart is an important place and settlement on the south side of the Khyber Pass, the gateway to the pass from the plains
-  - the same pass appears r'
-why_here_zh: 《Landi Kotal Pass》（John Burke，1878–80）为跨地域序列提供一件蛋白印相样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Landi Kotal Pass (John Burke, 1878–80) adds a 蛋白印相 sample to the 跨地域 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: 跨地域的街巷题材作品Landi Kotal Pass（John Burke，1878–80）以蛋白印相完成。读这张图时不妨留意主体的安排、背景的衬托，以及蛋白印相特有的质感与痕迹。
+description_en: Landi Kotal Pass (John Burke, 1878–80) is an albumen print work from a transregional context on the streets
+  theme, set with the human world works of the sequence. Begin with the overall layout, then move to local detail and surface.
+why_here_zh: 给跨地域序列添上Landi Kotal Pass（John Burke，1878–80），理由与蛋白印相和街巷有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: 'Two things secure Landi Kotal Pass (John Burke, 1878–80) its place in the transregional sequence: its albumen
+  print medium and its comparability on the streets theme; set with works from elsewhere, photography traditions can be seen
+  in flux.'
 story_routes:
 - faith-visualized
 technique_tags:
@@ -106,14 +102,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 蛋白印相 sample to the 跨地域 sequence, dated 1878–80, for comparison with related works across periods.
+purpose_en: Adds Landi Kotal Pass (John Burke, 1878–80) to the transregional sequence as an albumen print sample for comparison
+  across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件蛋白印相样本，年代著录为1878–80，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为跨地域序列添一件蛋白印相：Landi Kotal Pass，John Burke，1878–80——可与跨年代条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Landi Kotal Pass](https://photo19c.chenhua.net/photos/1870s/cle-79ae753d-a5102ebd.jpg)

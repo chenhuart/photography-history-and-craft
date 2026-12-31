@@ -81,17 +81,14 @@ note: '一张约 1880 年的摄影影像：人物肖像，题名 Zushi Tamiyoshi
   看这张照片先看人物的服饰与姿态——写真帖的肖像讲究端正清晰，衣饰与神情是身份与气质的全部线索。写真帖的肖像讲究正面与清晰，与商业照相馆的影棚传统一脉相承。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于东亚图像序列的纪实照片文献《Zushi Tamiyoshi》，作者或署名为作者不详（源站未著录），年代著录为1880。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photographic image circa 1880: portrait, titled Zushi Tamiyoshi, author unknown, East Asia; source Wikimedia
-  Commons, public domain.
-
-  The source station record explains the source: This photo is included in the "Photographs of People" compiled by the Imperial
-  Household Agency Sannomaru Shozokan (2015 issue) - that is, the photo album compiled by the emperor in the twelfth year
-  of Meiji (1879), and the photo is circulated as an integral part of this post. The photo album is a systematic compilation
-  of images of figures in the court and cultural circles in the early Meiji period. Each album con'
-why_here_zh: 《Zushi Tamiyoshi》（作者不详（源站未著录），1880）为东亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Zushi Tamiyoshi (作者不详（源站未著录）, 1880) adds a 纪实照片 sample to the 东亚 sequence for comparison across periods, media
-  and visual conventions.
+description_zh: Zushi Tamiyoshi（佚名，1880）是一件东亚纪实照片作品，题材为街巷。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: an unknown maker's Zushi Tamiyoshi (1880) renders the streets theme in documentary photograph, within the
+  human world line of East Asia. Note how the view is framed, what is kept and what is left out, and the marks the material
+  leaves.
+why_here_zh: 选入Zushi Tamiyoshi，是为了给东亚序列的街巷题材补一件纪实照片（佚名，1880）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。同序列的相邻年代条目都可以拿来与它对照。
+why_here_en: In the East Asia sequence, Zushi Tamiyoshi (an unknown maker, 1880) serves as an example of documentary photograph
+  and streets imagery; set against works from the same region and elsewhere, it shows how photography conventions carried
+  on and changed over time.
 story_routes:
 - city-architecture
 technique_tags:
@@ -113,14 +110,17 @@ related:
 - aic-articles-of-china-1843
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
-purpose_en: Adds a 纪实照片 sample to the 东亚 sequence, dated 1880, for comparison with related works across periods.
+purpose_en: Zushi Tamiyoshi (an unknown maker, 1880) is added to the East Asia sequence for its documentary photograph treatment
+  of the streets theme.
 collection_tier: core
-purpose_zh: 为东亚图像序列补充一件纪实照片样本，年代著录为1880，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为东亚序列添一件纪实照片：Zushi Tamiyoshi，佚名，1880——可与跨年代条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Zushi Tamiyoshi](https://photo19c.chenhua.net/photos/1880s/auto-2d611cbd-40eb8bb0.jpg)

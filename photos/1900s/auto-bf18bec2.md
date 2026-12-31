@@ -75,17 +75,13 @@ note: '一张约 1900 年的明信片：奥地利克恩顿州（Carinthia）Vill
   源站著录交代了地点与方向：Paternion 约 1900 年的景观，朝南拍摄。明信片在世纪之交是标准化的旅游媒介：小镇风景印在卡纸上，从阿尔卑斯山区寄往各地。看这张卡先注意村落的布局与周围山势，再想明信片的流通——一张卡纸把阿尔卑斯小镇的日常寄给远方的亲友。克恩顿州的村落明信片多由本地印刷所制作，朝南的视角让阿尔卑斯山景成为背景板。明信片是小镇与外界通信的媒介，一张卡纸上的村庄，是它寄给远方的名片。克恩顿州在世纪之交以农业与林业为主，村落明信片因此记录了阿尔卑斯山麓的日常景观：木屋、干草与教堂尖顶。朝南的视角让远山成为背景，这是阿尔卑斯明信片的标准构图。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的明信片文献《Paternion Ort 1900》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Postcard circa 1900: View southward of the small town of Paternion, Villach-Land County, Carinthia, Austria.
-  The record is attributed to an unknown author, released via Wikimedia Commons, and is in the public domain.
-
-  The original station record explains the location and direction: View of Paternion circa 1900, photographed facing south.
-  Postcards were a standardized travel medium at the turn of the century: small town scenes printed on cardboard and mailed
-  from the Alps. When looking at this card, first pay attention to the layout of the village and the surrounding mountains,
-  and then think ab'
-why_here_zh: 《Paternion Ort 1900》（作者不详（源站未著录），1900）为跨地域序列提供一件明信片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Paternion Ort 1900 (作者不详（源站未著录）, 1900) adds a 明信片 sample to the 跨地域 sequence for comparison across periods, media
-  and visual conventions.
+description_zh: 佚名的Paternion Ort 1900（1900）以明信片呈现街巷题材，属于跨地域的人间一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: an unknown maker's Paternion Ort 1900 (1900) renders the streets theme in postcard, within the human world
+  line of transregional. Note how the view is framed, what is kept and what is left out, and the marks the material leaves.
+why_here_zh: Paternion Ort 1900（佚名，1900）在跨地域序列中的位置由两点决定：明信片的媒材身份，以及街巷题材上的可比性；与跨地区作品并置，可见摄影传统的流变。
+why_here_en: In the transregional sequence, Paternion Ort 1900 (an unknown maker, 1900) serves as an example of postcard and
+  streets imagery; set against works from the same region and elsewhere, it shows how photography conventions carried on and
+  changed over time.
 story_routes:
 - landscape-empire-survey
 technique_tags:
@@ -107,14 +103,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 明信片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Adds Paternion Ort 1900 (an unknown maker, 1900) to the transregional sequence as a postcard sample for comparison
+  across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件明信片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 跨地域序列的明信片一栏里添上Paternion Ort 1900（佚名，1900），供同题材作品交错参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Paternion Ort 1900](https://photo20c.chenhua.net/photos/1900s/auto-bf18bec2-f2e29a53.jpg)

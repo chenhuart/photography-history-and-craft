@@ -74,18 +74,15 @@ note: '一张 1865 至 1868 年间拍摄、1869 至 1870 年间刊行的摄影�
   看这张照片先找河坛的层级：石阶、水面、塔的位置关系；再看人——沐浴者、船、牲畜，宗教城市的日常往往就在这些细节里。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《The Ghat of the Nepalese Pagoda, Bénarès》，作者或署名为Louis-Théophile Marie Rousselet，年代著录为1865–68,
-  published 1869–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph taken between 1865 and 1868 and published between 1869 and 1870: the Ghat in Bénarès (Varanasi).
-  Attributed to French photographer Louis-Théophile Marie Rousselet (1845–1929), now in the collection of the Cleveland Museum
-  of Art (No. 2022.58.35), open under CC0.
-
-  The source station description only gives the title, and the details of the picture need to be verified. Benares is the
-  oldest religious city on the Ganges River. The ghat is the stone steps leading to the water, and it is also the place where
-  bathing, rituals and daily life meet. The "Nepal Pagoda" in the title indicates'
-why_here_zh: 《The Ghat of the Nepalese Pagoda, Bénarès》（Louis-Théophile Marie Rousse，1865–68, published 1869–70）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The Ghat of the Nepalese Pagoda, Bénarès (Louis-Théophile Marie Rousselet, 1865–68, published 1869–70) adds a
-  纪实照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: 跨地域的人间主题下收有街巷题材的纪实照片作品The Ghat of the Nepalese Pagoda, Bénarès（Louis-Théophile Marie Rousselet，1865–68, published
+  1869–70）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: Under the human world comes the documentary photograph work The Ghat of the Nepalese Pagoda, Bénarès (Louis-Théophile
+  Marie Rousselet, 1865–68, published 1869–70) from a transregional context, on the streets theme. Watch how the eye is led,
+  how light and dark are spread, and how the surface of the material reads.
+why_here_zh: 跨地域序列收下The Ghat of the Nepalese Pagoda, Bénarès（Louis-Théophile Marie Rousselet，1865–68, published 1869–70），看的是它以纪实照片处理街巷题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: The transregional sequence keeps The Ghat of the Nepalese Pagoda, Bénarès (Louis-Théophile Marie Rousselet, 1865–68,
+  published 1869–70) for its documentary photograph handling of the streets theme; set beside neighbouring periods in the
+  same sequence, both change and continuity come into view.
 story_routes:
 - landscape-empire-survey
 technique_tags:
@@ -107,15 +104,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1865–68, published 1869–70, for comparison with related works across
-  periods.
+purpose_en: The Ghat of the Nepalese Pagoda, Bénarès (Louis-Théophile Marie Rousselet, 1865–68, published 1869–70) joins the
+  transregional sequence as a documentary photograph point of reference on the streets theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1865–68, published 1869–70，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以The Ghat of the Nepalese Pagoda, Bénarès（Louis-Théophile Marie Rousselet，1865–68, published 1869–70）补入跨地域序列，用来观察纪实照片在同一地区不同年代的变化。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![The Ghat of the Nepalese Pagoda, Bénarès](https://photo19c.chenhua.net/photos/1860s/cle-cbc488eb-cb8c8f56.jpg)

@@ -83,17 +83,13 @@ note: '一帧 2009 年的航天影像：在第 21 期长期考察乘组从国际
   看这帧影像先找飞船与空间站的距离差：一帧照片里同时缩小两个物体——告别是被拍下来的。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《Atlantis seen over the Mediterranean Sea, near the Algerian coast》，作者或署名为NASA，年代著录为2009。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A space image from 2009: In the image taken from the International Space Station by the 21st long-term expedition
-  crew, the space shuttle "Atlantis" appears over the Mediterranean Sea near the coast of Algeria (Skikeda city). The source
-  station records indicate that the separation of the two vehicles occurred at 3:53 a.m. Central Time. The record is signed
-  NASA and is in the public domain.
-
-  Taking photos of each other at the moment of separation is an old tradition in spaceflight: the spacecraft leaves the space
-  station, and the crew on the space station takes photos back; the crew on the space'
-why_here_zh: 《Atlantis seen over the Mediterranean Sea, near the》（NASA，2009）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Atlantis seen over the Mediterranean Sea, near the Algerian coast (NASA, 2009) adds a 航天影像 sample to the 太空 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Atlantis seen over the Mediterranean Sea, near the Algerian coast（NASA，2009）是太空的一件航天影像作品，题材属风景，归在天地主题之下。看的时候可留意它怎样安排画面主体、如何处理航天影像的表面与层次；题名、作者与年代均依来源页著录。
+description_en: The space work Atlantis seen over the Mediterranean Sea, near the Algerian coast (NASA, 2009) is made in spaceflight
+  image. Note the arrangement of the subject, the setting behind it, and the grain and marks particular to the spaceflight
+  image.
+why_here_zh: Atlantis seen over the Mediterranean Sea, near the Algerian coast归入太空序列，着眼点在航天影像与风景两个面向：2009的这件作品可与同序列跨时段条目对照，也让太空摄影的脉络多一个坐标。
+why_here_en: Atlantis seen over the Mediterranean Sea, near the Algerian coast was chosen to give the space sequence a spaceflight
+  image work on the landscape theme (NASA, 2009); it reads well against entries from the same region and from other periods.
 story_routes:
 - who-paints-anonymous-women
 technique_tags:
@@ -115,14 +111,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 2009, for comparison with related works across periods.
+purpose_en: Atlantis seen over the Mediterranean Sea, near the Algerian coast (NASA, 2009) fills a spaceflight image place
+  in the space sequence, allowing comparison of composition and materials.
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为2009，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 太空序列的一件航天影像样本：Atlantis seen over the Mediterranean Sea, near the Algerian coast，2009，可与同地区及跨时段的风景题材作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Atlantis seen over the Mediterranean S](https://photo21c.chenhua.net/photos/2000s/auto-be0ac143-508c925d.jpg)

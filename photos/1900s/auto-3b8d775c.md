@@ -83,17 +83,14 @@ note: '一张约 1900 至 1925 年间的纪实照片：芝加哥 H. H. 科爾萨
   看这张照片先读店面与招牌：面包房的门面如何展示产品；再想背面的那句话：一张照片能做的最后的事，就是替消失的建筑留一个坐标。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《H.H. Kohlsaat Bakery Company, Chicago, early 20th century (NBY 914)》，作者或署名为Sloan, Percy
-  H. , 1867，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo of the H.H. Kohlsaat Bakery Company in Chicago, circa 1900-1925. Record from the photographic
-  archives of Sloan, Percy H. (1867-), Newberry Library, Chicago, accession number NBY 914, public domain via Wikimedia Commons.
-
-  The source left a clue on the back of the photo: "Kohlsaat Bakery, Wabash ave. was in 1700 block S. Wabash Ave. E. side;
-  gone." The bakery was on the east side of the 1700 block of South Wabash Avenue and is no longer there. In other words,
-  the photo is a visual archive of a vanished Chicago business. Chicago at the turn of the century was a center of indus'
-why_here_zh: 《H.H. Kohlsaat Bakery Company, Chicago, early 20th 》（Sloan, Percy H. , 1867，1900）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: H.H. Kohlsaat Bakery Company, Chicago, early 20th century (NBY 914) (Sloan, Percy H. , 1867, 1900) adds a 纪实照片
-  sample to the 北美 sequence for comparison across periods, media and visual conventions.
+description_zh: H.H. Kohlsaat Bakery Company, Chicago, early 20th century (NBY 914)（Sloan, Percy H. , 1867，1900）——北美的纪实照片，街巷题材，列在人间主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: H.H. Kohlsaat Bakery Company, Chicago, early 20th century (NBY 914) (Sloan, Percy H. , 1867, 1900) is a documentary
+  photograph work from North America, belonging to the streets theme under the human world. Look first at how the subject
+  is arranged and how the surface of the documentary photograph is handled; title, maker and date follow the source record.
+why_here_zh: H.H. Kohlsaat Bakery Company, Chicago, early 20th century (NBY 914)归入北美序列，着眼点在纪实照片与街巷两个面向：1900的这件作品可与同序列跨时段条目对照，也让北美摄影的脉络多一个坐标。
+why_here_en: In the North America sequence, H.H. Kohlsaat Bakery Company, Chicago, early 20th century (NBY 914) (Sloan, Percy
+  H. , 1867, 1900) is used as a documentary photograph sample of the streets theme; entries from the same region and from
+  elsewhere can be set against it, making shifts in photography tradition visible.
 story_routes:
 - workshop-workshop-collector
 technique_tags:
@@ -115,14 +112,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Adds H.H. Kohlsaat Bakery Company, Chicago, early 20th century (NBY 914) (Sloan, Percy H. , 1867, 1900) to the
+  North America sequence as a documentary photograph sample for comparison across periods.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为北美序列添一件纪实照片：H.H. Kohlsaat Bakery Company, Chicago, early 20th century (NBY 914)，Sloan, Percy H. , 1867，1900——可与跨年代条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![H.H. Kohlsaat Bakery Company, Chicago, early 20th century (NBY 914)](https://photo20c.chenhua.net/photos/1900s/auto-3b8d775c-25846720.jpg)

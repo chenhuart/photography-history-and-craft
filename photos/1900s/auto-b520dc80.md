@@ -81,17 +81,14 @@ note: '一张 1906 年的纪实照片：旧金山大地震后的 Market 街 979 
   的收藏经家族整理入特藏，照片因此得以系统保存。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《979 Market Street after San Francisco Earthquake 1906》，作者或署名为Edith Irvine，年代著录为1906。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1906 documentary photo of 979 Market Street after the San Francisco Earthquake. Record attributed to Edith
-  Irvine, from the Edith Irvine Collection (L. Tom Perry Special Collections, Brigham Young University), public domain via
-  Wikimedia Commons.
-
-  The source station record showed the scene: the front of a store called "Ale Bros. Inc." was severely damaged and almost
-  hollowed out. The foreground was full of gravel and bricks, and there was a brick wall with exposed steel bars. Irvine''s
-  photographs are an important part of the aftermath of the San Francisco earthquake of April 18, 1906, and the'
-why_here_zh: 《979 Market Street after San Francisco Earthquake 1》（Edith Irvine，1906）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 979 Market Street after San Francisco Earthquake 1906 (Edith Irvine, 1906) adds a 纪实照片 sample to the 北美 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: 979 Market Street after San Francisco Earthquake 1906（Edith Irvine，1906）是北美的一件纪实照片作品，题材属灾变，归在世事主题之下。看的时候可留意它怎样安排画面主体、如何处理纪实照片的表面与层次；题名、作者与年代均依来源页著录。
+description_en: Under human affairs comes the documentary photograph work 979 Market Street after San Francisco Earthquake
+  1906 (Edith Irvine, 1906) from North America, on the disasters theme. Watch how the eye is led, how light and dark are spread,
+  and how the surface of the material reads.
+why_here_zh: 在北美序列里，979 Market Street after San Francisco Earthquake 1906（Edith Irvine，1906）是纪实照片与灾变题材的一件样本；与同地区及跨地域的作品对读，可看出北美摄影在年代与媒介上的延续。
+why_here_en: In the North America sequence, 979 Market Street after San Francisco Earthquake 1906 (Edith Irvine, 1906) is
+  used as a documentary photograph sample of the disasters theme; entries from the same region and from elsewhere can be set
+  against it, making shifts in photography tradition visible.
 story_routes:
 - light
 technique_tags:
@@ -113,14 +110,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1906, for comparison with related works across periods.
+purpose_en: Adds 979 Market Street after San Francisco Earthquake 1906 (Edith Irvine, 1906) to the North America sequence
+  as a documentary photograph sample for comparison across periods.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1906，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 979 Market Street after San Francisco Earthquake 1906——北美序列中的纪实照片条目（1906），供与同地区及跨区域的灾变题材作品对读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![979 Market Street after San Francisco Earthquake 1906](https://photo20c.chenhua.net/photos/1900s/auto-b520dc80-dd2d237e.jpg)

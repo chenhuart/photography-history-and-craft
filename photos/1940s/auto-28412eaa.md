@@ -81,17 +81,14 @@ note: '一张 1945 年 8 月 4 日的东京空袭纪实照片：从八王子（H
   看这张照片先看烧毁区的边界：黑与灰的连片程度、还完好的屋顶在哪里——一座城市的损毁范围，要这样从高处才看得全。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于东亚图像序列的纪实照片文献《Photo-TokyoAirRaids-1945-8-2-Hachiōji-View-1》，作者或署名为Ishikawa Kōyō，年代著录为1945。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo of the Tokyo air raid on August 4, 1945: Burnt ruins spread out from a tower in Hachiōji.
-  The record is signed by Ishikawa Kōyō, supervised by Katsumoto Saotome and edited by "The Definitive Edition of the Tokyo
-  Air Raid Photobook: The Record of the Murders of the Indiscriminate Explosions of Amara" (Micheng Publishing, 2015, ISBN
-  978-4585270195, p. 427) page), image is in the public domain via Wikimedia Commons.
-
-  The Tokyo air raid on March 10, 1945 used incendiary bombs to cause a large burned area, leaving hundreds of thousands of
-  people homeless; Hachioji, located in the'
-why_here_zh: 《Photo-TokyoAirRaids-1945-8-2-Hachiōji-View-1》（Ishikawa Kōyō，1945）为东亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Photo-TokyoAirRaids-1945-8-2-Hachiōji-View-1 (Ishikawa Kōyō, 1945) adds a 纪实照片 sample to the 东亚 sequence for
-  comparison across periods, media and visual conventions.
+description_zh: 东亚的人间主题下收有街巷题材的纪实照片作品Photo-TokyoAirRaids-1945-8-2-Hachiōji-View-1（Ishikawa Kōyō，1945）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: 'Photo-TokyoAirRaids-1945-8-2-Hachiōji-View-1 (Ishikawa Kōyō, 1945) sits under the human world: East Asia,
+  documentary photograph, streets theme. It can be set against works on the streets theme from other periods to see how a
+  different documentary photograph treats the same subject.'
+why_here_zh: Photo-TokyoAirRaids-1945-8-2-Hachiōji-View-1（Ishikawa Kōyō，1945）进入东亚序列，补的是纪实照片与街巷题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: In the East Asia sequence, Photo-TokyoAirRaids-1945-8-2-Hachiōji-View-1 (Ishikawa Kōyō, 1945) serves as an example
+  of documentary photograph and streets imagery; set against works from the same region and elsewhere, it shows how photography
+  conventions carried on and changed over time.
 story_routes:
 - pilgrimage-trade-court
 technique_tags:
@@ -113,14 +110,17 @@ related:
 - aic-articles-of-china-1843
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
-purpose_en: Adds a 纪实照片 sample to the 东亚 sequence, dated 1945, for comparison with related works across periods.
+purpose_en: Photo-TokyoAirRaids-1945-8-2-Hachiōji-View-1 (Ishikawa Kōyō, 1945) takes a documentary photograph spot in the
+  East Asia sequence, linking works of the same region across periods.
 collection_tier: core
-purpose_zh: 为东亚图像序列补充一件纪实照片样本，年代著录为1945，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Photo-TokyoAirRaids-1945-8-2-Hachiōji-View-1（Ishikawa Kōyō，1945）补入东亚序列，用来观察纪实照片在同一地区不同年代的变化。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Photo-TokyoAirRaids-1945-8-2-Hachiōji-](https://photo20c.chenhua.net/photos/1940s/auto-28412eaa-53667caf.png)

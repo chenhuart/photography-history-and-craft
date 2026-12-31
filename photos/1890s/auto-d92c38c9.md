@@ -81,17 +81,14 @@ note: '一幅约 1890 年的 Photochrom 彩色印刷：「Resting Bedouins and t
   看这张印刷先注意金字塔与人物的大小关系：画面靠这个比例交代古迹的尺度；再看颜色——沙漠的暖色与人物衣料的色阶，是套印工艺最经不起细看的地方。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于西亚·北非图像序列的彩色印刷文献《Resting Bedouins and the Grand Pyramid》，作者或署名为Library of Congress，年代著录为1890。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A circa 1890 Photochrom print: "Resting Bedouins and the Grand Pyramid, Cairo, Egypt" - Bedouin resting and
-  the Grand Pyramid in Cairo. From the Color Print Collection of the Library of Congress, record signed Library of Congress,
-  open via Wikimedia Commons, public domain; the source record states that the original is a photochrom, color print.
-
-  The Photochrom process, which uses plate-engraving and color-by-color overprinting on black-and-white negatives, was the
-  mainstream for color landscape reproduction at the end of the 19th century; the combination of the Great Pyramid and the
-  Bedouins wa'
-why_here_zh: 《Resting Bedouins and the Grand Pyramid》（Library of Congress，1890）为西亚·北非序列提供一件彩色印刷样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Resting Bedouins and the Grand Pyramid (Library of Congress, 1890) adds a 彩色印刷 sample to the 西亚·北非 sequence for
-  comparison across periods, media and visual conventions.
+description_zh: 西亚·北非的人间主题下收有街巷题材的彩色印刷作品Resting Bedouins and the Grand Pyramid（Library of Congress，1890）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: Resting Bedouins and the Grand Pyramid (Library of Congress, 1890) comes from West Asia and North Africa and
+  is made in colour print. It belongs to the streets theme under the human world; read with other entries for differences
+  in composition, light and material.
+why_here_zh: 选入Resting Bedouins and the Grand Pyramid，是为了给西亚·北非序列的街巷题材补一件彩色印刷（Library of Congress，1890）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: Library of Congress's Resting Bedouins and the Grand Pyramid (1890) appears in the West Asia and North Africa
+  sequence for the texture of its colour print and its handling of the streets theme; placed with works from other periods,
+  lines of continuity and break become clearer.
 story_routes:
 - mountains-landscape
 technique_tags:
@@ -113,14 +110,17 @@ related:
 - aic-ibsamboul-colosse-medial-enfoui-du-speos-d-1849
 - aic-karnak-propylone-du-temple-de-khons-thebes-1849
 - aic-le-sphynx-vu-de-face-egypte-moyenne-plate-1849
-purpose_en: Adds a 彩色印刷 sample to the 西亚·北非 sequence, dated 1890, for comparison with related works across periods.
+purpose_en: 'A colour print entry for the West Asia and North Africa sequence: Resting Bedouins and the Grand Pyramid (Library
+  of Congress, 1890), set beside works of the same region and period.'
 collection_tier: core
-purpose_zh: 为西亚·北非图像序列补充一件彩色印刷样本，年代著录为1890，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 西亚·北非序列的彩色印刷一栏里添上Resting Bedouins and the Grand Pyramid（Library of Congress，1890），供同题材作品交错参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Resting Bedouins and the Grand Pyramid](https://photo19c.chenhua.net/photos/1890s/auto-d92c38c9-edc0df57.jpg)

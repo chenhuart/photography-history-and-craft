@@ -86,17 +86,15 @@ note: '一张 1900 至 1910 年间的纪实照片：德国巴格达铁路（Germ
   看这张照片先找帐篷与人的组合：游牧社群的居住形态；再想铁路语境——帐篷与「现代工程」的同框，是两种时间的相遇。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于西亚·北非图像序列的纪实照片文献《German Baghdad Railway, 190 . Tents of the Arabs LOC matpc.04679》，作者或署名为Matson Collection，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo from 1900 to 1910 of Arab tents along the German Baghdad Railway. Recorded attribution
-  Matson Collection (Photography Collection by G. Eric and Edith Matson), source Wikimedia Commons, public domain, held by
-  the Library of Congress (no. matpc.04679).
-
-  The Baghdad Railway was a strategic project of the German Empire at the turn of the century: it extended from Anatolia through
-  Syria to the Persian Gulf, with plans to connect Berlin and Baghdad; the railway survey and construction teams moved along
-  the route and came into contact with local tribal communities. Matson''s collect'
-why_here_zh: 《German Baghdad Railway, 190 . Tents of the Arabs L》（Matson Collection，1900）为西亚·北非序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: German Baghdad Railway, 190 . Tents of the Arabs LOC matpc.04679 (Matson Collection, 1900) adds a 纪实照片 sample
-  to the 西亚·北非 sequence for comparison across periods, media and visual conventions.
+description_zh: German Baghdad Railway, 190 . Tents of the Arabs LOC matpc.04679（Matson Collection，1900）以纪实照片完成，属于西亚·北非的街巷题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: German Baghdad Railway, 190 . Tents of the Arabs LOC matpc.04679, made by Matson Collection in 1900, is from
+  West Asia and North Africa, in documentary photograph, on the streets theme. It sits within the human world and the West
+  Asia and North Africa sequence, to be read beside works of the same region and of other periods; details follow the source
+  page.
+why_here_zh: 给西亚·北非序列添上German Baghdad Railway, 190 . Tents of the Arabs LOC matpc.04679（Matson Collection，1900），理由与纪实照片和街巷有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: In the West Asia and North Africa sequence, German Baghdad Railway, 190 . Tents of the Arabs LOC matpc.04679
+  (Matson Collection, 1900) serves as an example of documentary photograph and streets imagery; set against works from the
+  same region and elsewhere, it shows how photography conventions carried on and changed over time.
 story_routes:
 - feast-chess-market
 technique_tags:
@@ -118,14 +116,17 @@ related:
 - aic-ibsamboul-colosse-medial-enfoui-du-speos-d-1849
 - aic-karnak-propylone-du-temple-de-khons-thebes-1849
 - aic-le-sphynx-vu-de-face-egypte-moyenne-plate-1849
-purpose_en: Adds a 纪实照片 sample to the 西亚·北非 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Adds a documentary photograph work to the West Asia and North Africa sequence — German Baghdad Railway, 190 .
+  Tents of the Arabs LOC matpc.04679 (Matson Collection, 1900) — for comparison with related entries.
 collection_tier: core
-purpose_zh: 为西亚·北非图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 西亚·北非序列的纪实照片一栏里添上German Baghdad Railway, 190 . Tents of the Arabs LOC matpc.04679（Matson Collection，1900），供同题材作品交错参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![German Baghdad Railway, 190 . Tents of the Arabs LOC matpc.04679](https://photo20c.chenhua.net/photos/1900s/auto-fb0c143b-69cd34ec.jpg)

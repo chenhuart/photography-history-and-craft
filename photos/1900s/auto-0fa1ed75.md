@@ -78,17 +78,14 @@ note: '一张约 1900 年前拍摄的照片：「Pilgrimage to Palestine Chapter
   看这张照片先注意画面里的港口或街景元素：船、码头、街道与人物——一套朝圣相册的第 19 幅，记录的是一段漫长旅程的中间站；照片的价值在于把路线可视化。 船、码头、街道与人物——一套朝圣相册的第 19 幅，记录的是一段漫长旅程的中间站；照片的价值在于把路线可视化，让读者「走在」路上。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于西亚·北非图像序列的纪实照片文献《Pilgrimage to Palestine Chapter 4 (19)》，作者或署名为И. П. Ювачёв，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo taken about 1900 years ago: "Pilgrimage to Palestine Chapter 4 (19)" - Pilgrimage to Palestine Chapter
-  4 (19), with the caption Smyrna (present-day Izmir). Record attribution И. П. Ювачёв (Yuvachev), public domain via Wikimedia
-  Commons.
-
-  "Pilgrimage to Palestine" was an important travel theme in the Orthodox Christian world at the end of the nineteenth century:
-  Russian pilgrims traveled to the Holy Land via Constantinople and ports in Asia Minor, and the towns, churches, and landscapes
-  along the way were documented by painters and photographers. Such images belong to a pilgrimage docume'
-why_here_zh: 《Pilgrimage to Palestine Chapter 4 (19)》（И. П. Ювачёв，1900）为西亚·北非序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Pilgrimage to Palestine Chapter 4 (19) (И. П. Ювачёв, 1900) adds a 纪实照片 sample to the 西亚·北非 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Pilgrimage to Palestine Chapter 4 (19)由И. П. Ювачёв作于1900，西亚·北非，纪实照片，街巷题材。它被放进人间主题与西亚·北非序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: И. П. Ювачёв's Pilgrimage to Palestine Chapter 4 (19) (1900) renders the streets theme in documentary photograph,
+  within the human world line of West Asia and North Africa. Note how the view is framed, what is kept and what is left out,
+  and the marks the material leaves.
+why_here_zh: 西亚·北非序列用Pilgrimage to Palestine Chapter 4 (19)（И. П. Ювачёв，1900）来代表纪实照片在街巷题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: Placed in the West Asia and North Africa sequence, Pilgrimage to Palestine Chapter 4 (19) (И. П. Ювачёв, 1900)
+  adds a documentary photograph sample and a reference point for the streets theme; read with works from the same region and
+  beyond, the thread becomes fuller.
 story_routes:
 - continuous-narrative
 technique_tags:
@@ -110,14 +107,17 @@ related:
 - aic-ibsamboul-colosse-medial-enfoui-du-speos-d-1849
 - aic-karnak-propylone-du-temple-de-khons-thebes-1849
 - aic-le-sphynx-vu-de-face-egypte-moyenne-plate-1849
-purpose_en: Adds a 纪实照片 sample to the 西亚·北非 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Brings Pilgrimage to Palestine Chapter 4 (19) (И. П. Ювачёв, 1900) into the West Asia and North Africa sequence
+  as a documentary photograph reference point for the streets theme.
 collection_tier: core
-purpose_zh: 为西亚·北非图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 西亚·北非序列又多了一件纪实照片：Pilgrimage to Palestine Chapter 4 (19)（И. П. Ювачёв，1900），可与街巷题材的其他作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Pilgrimage to Palestine Chapter 4 (19)](https://photo20c.chenhua.net/photos/1900s/auto-0fa1ed75-3df3bf58.jpg)

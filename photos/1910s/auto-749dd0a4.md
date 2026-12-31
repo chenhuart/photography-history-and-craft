@@ -78,17 +78,13 @@ note: '一张约 1914 年的纪实照片：1911 年德里帝王典礼所用的�
   来源为 Internet Archive 数字扫描，公有领域，可自由使用。看这张照片先读装饰语言：宝座上的纹章、兽类与东方图案的混搭，正是英帝国把本土符号收编进自我叙事的方式——一件家具，就是一份帝国声明；留意它的体量与朝向，都服从于『被看见』这个唯一功能。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《The Delhi Darbar Thrones of 1911》，作者或署名为作者不详（源站未著录），年代著录为1914。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photograph circa 1914: the throne used for the Delhi Imperial Ceremony in 1911. Record without
-  author, sourced from the History of the Emperor''s Journey to India published by John Murray Publishing House in 1914 (in
-  the Internet Archive), open to the public domain via Wikimedia Commons.
-
-  At a ceremony in Delhi in December 1911, George V proclaimed his rule over India on a specially designed open-air throne
-  and announced the move of the capital at the same time; after the ceremony, these thrones specially made for the occasion
-  were preserved as ceremonial relics and became a materi'
-why_here_zh: 《The Delhi Darbar Thrones of 1911》（作者不详（源站未著录），1914）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The Delhi Darbar Thrones of 1911 (作者不详（源站未著录）, 1914) adds a 纪实照片 sample to the 南亚 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: The Delhi Darbar Thrones of 1911（佚名，1914）——南亚的纪实照片，街巷题材，列在人间主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: The South Asia work The Delhi Darbar Thrones of 1911 (an unknown maker, 1914) is made in documentary photograph.
+  Note the arrangement of the subject, the setting behind it, and the grain and marks particular to the documentary photograph.
+why_here_zh: 南亚序列收下The Delhi Darbar Thrones of 1911（佚名，1914），看的是它以纪实照片处理街巷题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: The Delhi Darbar Thrones of 1911 (an unknown maker, 1914) is in the South Asia sequence because it turns the
+  streets theme into a documentary photograph image; read with other entries, differences of period and medium come to the
+  fore.
 story_routes:
 - children-mothers-family
 technique_tags:
@@ -110,14 +106,17 @@ related:
 - aic-darjeeling-india-1860
 - cma-bullock-cart-delhi-1863
 - cma-shimla-and-the-taj-mahal-1860
-purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated 1914, for comparison with related works across periods.
+purpose_en: Within the South Asia sequence, The Delhi Darbar Thrones of 1911 (an unknown maker, 1914) provides a documentary
+  photograph point of comparison on the streets theme.
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为1914，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 南亚序列又多了一件纪实照片：The Delhi Darbar Thrones of 1911（佚名，1914），可与街巷题材的其他作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![The Delhi Darbar Thrones of 1911](https://photo20c.chenhua.net/photos/1910s/auto-749dd0a4-ca1be545.jpg)

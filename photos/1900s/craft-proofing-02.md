@@ -7,7 +7,7 @@ review_status: clean
 title: Odilon Redon - Portrait of Bonnard (Artist's Proof) - Google Art Project.jpg
 title_zh: 博纳尔肖像艺术版
 year: 1902
-date_label: 1902 date QS:P571,+1902-00-00T00:00:00Z/9
+date_label: '1902'
 era: 20世纪
 kind: 历史影像
 theme: 历史
@@ -66,16 +66,14 @@ note: '画面呈现博纳尔的肖像素描或版画肖像，标注为艺术家�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: ff69436f5100df25e00cddea7d6621fd162866213cd694ebcb57282cd8197f83
-description_zh: 本页是一件收录于欧洲图像序列的摄影文献《博纳尔肖像艺术版》，作者或署名为Odilon Redon，年代著录为1902 date QS:P571,+1902-00-00T00:00:00Z/。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'The picture shows Bonnard''s portrait sketch or print portrait, marked as an artist''s proof (artist proof)
-  - Redon is a French Symbolist painter, and Bonnard is a contemporary painter and friend of his. In the printmaking workshop,
-  the artist''s proof is used to check the quality of the version: trial printing and proofs are verification steps before
-  official printing. It is common practice in the workshop to retain a small number of proofs in addition to the official
-  version for the artist to compare and sign. Proofing is verification before official output: the printed proof checks the
-  color a'
-why_here_zh: 《博纳尔肖像艺术版》（Odilon Redon，1902 date QS:P571,+1902-00-00T00:00:00Z/9）为欧洲序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Odilon Redon - Portrait of Bonnard (Artist's Proof) - Google Art Proje (Odilon Redon, 1902 date QS:P571,+1902-00-00T00:00:00Z/9)
-  adds a 摄影 sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+description_zh: Odilon Redon的Odilon Redon - Portrait of Bonnard (Artist's Proof) - Google Art Project.jpg（1902）以摄影呈现历史题材，属于欧洲的历史一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: Odilon Redon - Portrait of Bonnard (Artist's Proof) - Google Art Project.jpg (Odilon Redon, 1902) — photography
+  from Europe, history theme, listed under history. Composition, light and material can all serve as entry points for comparison
+  with other works in the sequence.
+why_here_zh: Odilon Redon的Odilon Redon - Portrait of Bonnard (Artist's Proof) - Google Art Project.jpg（1902）出现在欧洲序列，凭的是摄影的质地与历史的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。
+why_here_en: Odilon Redon - Portrait of Bonnard (Artist's Proof) - Google Art Project.jpg was chosen to give the Europe sequence
+  a photography work on the history theme (Odilon Redon, 1902); it reads well against entries from the same region and from
+  other periods.
 story_routes:
 - rock-to-canvas
 technique_tags:
@@ -97,8 +95,8 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 摄影 sample to the 欧洲 sequence, dated 1902 date QS:P571,+1902-00-00T00:00:00Z/9, for comparison with related
-  works across periods.
+purpose_en: Adds Odilon Redon - Portrait of Bonnard (Artist's Proof) - Google Art Project.jpg (Odilon Redon, 1902) to the
+  Europe sequence as a photography sample for comparison across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 20century
@@ -109,10 +107,13 @@ image_bytes: 515729
 image_original_sha256: 04ec6d331c80763b566d66a04345290990b4f06b7f7334a5770e1d15d3537d0a
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件摄影样本，年代著录为1902 date QS:P571,+1902-00-00T00:00:00Z/9，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Odilon Redon - Portrait of Bonnard (Artist's Proof) - Google Art Project.jpg（Odilon Redon，1902）收入欧洲序列，让摄影在这一段年代里有了可比对的一件。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+date_label_en: '1902'
 ---
 
 

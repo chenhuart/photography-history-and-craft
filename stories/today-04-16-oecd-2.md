@@ -15,10 +15,12 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Angel_Gurria_-_World_Economic_Forum_Annual_Meeting_2012_(cropped).jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Chateau_de_la_muette,_grand_Salon.JPG
 chapters:
 - title: 缘起
   text: 经合组织的宗旨为：帮助各成员国家的政府实现可持续性经济增长和就业，成员国生活水准上升，同时保持金融稳定，从而为世界经济发展作出贡献。其组建公约中提出：经合组织应致力于为其成员国及其它国家在经济发展过程中的稳固经济扩展提供帮助，并在多边性和非歧视性的基础上为世界贸易增长作出贡献。
-    对于三十八个市场经济国家来说，经合组织是个独一无二的论坛。他们在一起工作然后发表关于全球化趋势下经济，社会和政府所面临的挑战和机遇。 经合组织提供了一个框架，在此框架内成员国可以交流经济发展经验，为共同的问题寻找答案，协调在国内外政策中合作实践。在这个论坛里，各国政府可以达成没有约束性的建议（软法律）或是有约束性的条约，这些文件对国际经济和贸易环境的改善具有强大的推动力。
+    对于三十八个市场经济国家来说，经合组织是个独一无二的论坛。他们在一起工作然后发表关于全球化趋势下经济，社会和政府所面临的挑战和机遇。 经合组织提供了一个框架，在此框架内成员国可以交流经济发展经验，为共同的问题寻找答案，协调在国内外政策中合作实践。在这个论坛里，各国政府可以达成没有约束性的建议（软法律）或是有约束性的条约，这些文件对国际经济和贸易环境的改善具有强大的推动力。经合组织的前身是1948年成立的欧洲经济合作组织，1961年改组为经济合作与发展组织，总部设在巴黎，成员包括38个市场经济国家。
   items:
   - id: today-04-16-img1
     caption: 经济合作与发展组织 · 影像 1
@@ -41,9 +43,10 @@ chapters:
     caption: 经济合作与发展组织 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 78
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 经济合作与发展组织（英语：Organisation for Economic Co-operation and Development，法语：Organization de coopération et de développement économiques），简称经合组织（英语：OECD，法语：OCDE），是全球38个市场经济国家组成的政府间国际组织，总部设在法国巴黎犬舍城堡。 经济合作与发展组织的前身是1947年由美国和加拿大发起，成立于1948年的欧洲经济合作组织（Organisation for European Economic Co-operation，缩写为OEEC），该组织成立的目的是帮助执行致力于第二次世界大战以后欧洲重建的马歇尔计划。后来其成员国逐渐扩展到非欧洲国家。1961年，欧洲经济合作组织改名为经济合作与发展组织。

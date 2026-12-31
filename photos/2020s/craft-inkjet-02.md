@@ -72,16 +72,14 @@ note: '一张 2023 年 2 月 24 日上午拍摄的照片：佳能 imagePROGRAF T
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: fcfb447c117598cba6a708e72da5c8c664c42f1d79bf2fa6aa7ec7fac302d52b
-description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《TX-5310 大幅面打印机》，作者或署名为Dinkun Chen，年代著录为2023-02-24 10:28:12。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo taken on the morning of February 24, 2023: Canon imagePROGRAF TX-5310 large-format printer, photographed
-  by Dinkun Chen, licensed under CC BY-SA 4.0; the title of the source site is "Canon imagePROGRAF TX-5310 large-format printer".
-
-  The original note reads "output main force": the main force in the production of drawings and posters. Multi-color ink sets
-  and roll paper output are its working methods. Large-format inkjet printers are the mainstay of giclée printing: pigment
-  inks have long light resistance, and the format determines the output size; color management before printing (ICC'
-why_here_zh: 《TX-5310 大幅面打印机》（Dinkun Chen，2023-02-24 10:28:12）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Canon imagePROGRAF TX-5310 LARGE FORMAT PRINTER.jpg (Dinkun Chen, 2023-02-24 10:28:12) adds a 彩色照片 sample to
-  the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: 作为跨地域的一件彩色照片，Canon imagePROGRAF TX-5310 LARGE FORMAT PRINTER.jpg（Dinkun Chen，2023-02-24 10:28:12）把技艺题材放在技艺主题里呈现。看画面时可先找到视线落点，再看彩色照片的材质怎样改变观看的节奏。
+description_en: Canon imagePROGRAF TX-5310 LARGE FORMAT PRINTER.jpg (Dinkun Chen, 2023-02-24 10:28:12) is a work from a transregional
+  context in colour photograph on the 技艺 theme. Composition, light and the handling of the material all reward a close look;
+  catalogue details follow the source page.
+why_here_zh: Canon imagePROGRAF TX-5310 LARGE FORMAT PRINTER.jpg（Dinkun Chen，2023-02-24 10:28:12）进入跨地域序列，补的是彩色照片与技艺题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: 'Adding Canon imagePROGRAF TX-5310 LARGE FORMAT PRINTER.jpg (Dinkun Chen, 2023-02-24 10:28:12) to the transregional
+  sequence has to do with colour photograph and 技艺: it gives this thread one more comparable work and gives transregional
+  comparison a foothold.'
 story_routes:
 - war-disaster-witness
 technique_tags:
@@ -103,7 +101,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2023-02-24 10:28:12, for comparison with related works across periods.
+purpose_en: Adds a colour photograph work to the transregional sequence — Canon imagePROGRAF TX-5310 LARGE FORMAT PRINTER.jpg
+  (Dinkun Chen, 2023-02-24 10:28:12) — for comparison with related entries.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -114,10 +113,12 @@ image_bytes: 282600
 image_original_sha256: fa37efde16ddb9ab81e8e19fb35a6c8a93214c75f2a70850a9d635a922bbe69c
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2023-02-24 10:28:12，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Canon imagePROGRAF TX-5310 LARGE FORMAT PRINTER.jpg（2023-02-24 10:28:12）放在跨地域技艺主题下，作为彩色照片样本与同序列作品互参。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

@@ -69,17 +69,13 @@ note: '一张 2020 年 12 月 27 日拍摄的旁轴相机照片：徕卡 M6 Clas
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 6551569d9ba978e4d9cb2c86660e2ce4dc275df9a361cafe06db68cf960e16c1
-description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《徕卡 M6 旁轴》，作者或署名为Drican26，年代著录为2020-12-27 16:36:30。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A rangefinder camera photo taken on December 27, 2020: Leica M6 Classic Black Edition, photographed by Drican26,
-  licensed under CC BY-SA 4.0; the title of the source site is "Leica M6 Classic Black".
-
-  The original note reads "rangefinder viewfinder logic": rangefinder viewfinder does not have a mirror, and the field of
-  view logic of yellow field focusing is completely different from that of a DSLR or mirrorless camera. The differences in
-  form between SLR, mirrorless, rangefinder, and medium format precede the parameters: the mirror box determines the viewing
-  method, the flange distance determin'
-why_here_zh: 《徕卡 M6 旁轴》（Drican26，2020-12-27 16:36:30）为欧洲序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Leica M6 "Classic" black.jpg (Drican26, 2020-12-27 16:36:30) adds a 彩色照片 sample to the 欧洲 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Drican26的Leica M6 "Classic" black.jpg（2020-12-27 16:36:30）以彩色照片呈现技艺题材，属于欧洲的技艺一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: Leica M6 "Classic" black.jpg (Drican26, 2020-12-27 16:36:30) is a colour photograph work from Europe, belonging
+  to the 技艺 theme under craft. Look first at how the subject is arranged and how the surface of the colour photograph is handled;
+  title, maker and date follow the source record.
+why_here_zh: 选入Leica M6 "Classic" black.jpg，是为了给欧洲序列的技艺题材补一件彩色照片（Drican26，2020-12-27 16:36:30）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: The Europe sequence keeps Leica M6 "Classic" black.jpg (Drican26, 2020-12-27 16:36:30) for its colour photograph
+  handling of the 技艺 theme; set beside neighbouring periods in the same sequence, both change and continuity come into view.
 story_routes:
 - city-architecture
 technique_tags:
@@ -101,7 +97,8 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated 2020-12-27 16:36:30, for comparison with related works across periods.
+purpose_en: 'A colour photograph entry for the Europe sequence: Leica M6 "Classic" black.jpg (Drican26, 2020-12-27 16:36:30),
+  set beside works of the same region and period.'
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -112,10 +109,12 @@ image_bytes: 134119
 image_original_sha256: 67e7a2df748a549b02cd44a22b612aca52616d02a3d3ad62fec8468513c522d4
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件彩色照片样本，年代著录为2020-12-27 16:36:30，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Leica M6 "Classic" black.jpg（Drican26，2020-12-27 16:36:30）补入欧洲序列，用来观察彩色照片在同一地区不同年代的变化。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

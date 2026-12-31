@@ -79,17 +79,12 @@ note: '一张 1961 年 2 月 24 日的纪实照片：水星-阿特拉斯 2 号�
   看这张照片先看发射瞬间：火箭离台的烟焰、发射台的构型——一次不载人的测试，为载人的水星计划铺路；MA-2 是无水星舱无人的系统验证，测试档案为载人飞行铺路，MA-2 的编号属于计划序列，测试飞行也有自己的档案，编号 6100319 就是证明，测试档案是计划的第一层，水星计划以测试飞行起家。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的纪实照片文献《Mercury Project (6100319)》，作者或署名为NASA，年代著录为1961。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo from February 24, 1961: The launch of Mercury Atlas MA-2, an unmanned suborbital test
-  flight of the Mercury capsule. Attribution to NASA, image cataloged by Marshall Space Flight Center (No. 6100319), public
-  domain via Wikimedia Commons.
-
-  The Mercury Project first used unmanned flights to verify the system: MA-2 was launched on February 24, 1961, to verify
-  the combination of the Atlas rocket and the Mercury capsule; the manned flights of Freedom 7 in May and Friendship 7 in
-  July of the same year were based on such tests. This launch photo belongs to the test archives from th'
-why_here_zh: 《Mercury Project (6100319)》（NASA，1961）为太空序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Mercury Project (6100319) (NASA, 1961) adds a 纪实照片 sample to the 太空 sequence for comparison across periods, media
-  and visual conventions.
+description_zh: Mercury Project (6100319)由NASA作于1961，太空，纪实照片，街巷题材。它被放进人间主题与太空序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: NASA's Mercury Project (6100319) (1961) renders the streets theme in documentary photograph, within the human
+  world line of space. Note how the view is framed, what is kept and what is left out, and the marks the material leaves.
+why_here_zh: Mercury Project (6100319)归入太空序列，着眼点在纪实照片与街巷两个面向：1961的这件作品可与同序列跨时段条目对照，也让太空摄影的脉络多一个坐标。
+why_here_en: Mercury Project (6100319) was chosen to give the space sequence a documentary photograph work on the streets
+  theme (NASA, 1961); it reads well against entries from the same region and from other periods.
 story_routes:
 - garden-still-life-seasons
 technique_tags:
@@ -111,14 +106,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 太空 sequence, dated 1961, for comparison with related works across periods.
+purpose_en: Mercury Project (6100319) (NASA, 1961) fills a documentary photograph place in the space sequence, allowing comparison
+  of composition and materials.
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件纪实照片样本，年代著录为1961，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 太空序列的一件纪实照片样本：Mercury Project (6100319)，1961，可与同地区及跨时段的街巷题材作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Mercury Project (6100319)](https://photo20c.chenhua.net/photos/1960s/auto-d2a85d06-b9c46186.jpg)

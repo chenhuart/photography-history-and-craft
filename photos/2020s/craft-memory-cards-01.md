@@ -71,17 +71,14 @@ note: '一张 2021 年 11 月 16 日下午拍摄的存储卡照片：SanDisk 8MB
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 0147421c598b71547f79d1578c10bb7184b9c752408a17de92aeffb3dae03e12
-description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《尼康用 SanDisk 8MB CF 卡》，作者或署名为Threecharlie，年代著录为2021-11-16 14:21:33。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo of a memory card taken on the afternoon of November 16, 2021: SanDisk 8MB CompactFlash Card (for
-  Nikon), photographed by Threecharlie, licensed under CC BY-SA 4.0; the title of the source site is "SanDisk 8MB CF Card
-  for Nikon".
-
-  The original note reads "The history of capacity is the history of pixels": from 8MB to 2TB, the capacity history of memory
-  cards is a footnote to the history of pixels; this 8MB CF card is a memory card from the Nikon era - today''s cameras have
-  long been replaced by CFexpress and SD, but the anxiety of "how many cards to take out" has never changed. The memory'
-why_here_zh: 《尼康用 SanDisk 8MB CF 卡》（Threecharlie，2021-11-16 14:21:33）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: SanDisk CompactFlash card 8MB for Nikon.jpg (Threecharlie, 2021-11-16 14:21:33) adds a 彩色照片 sample to the 跨地域
-  sequence for comparison across periods, media and visual conventions.
+description_zh: SanDisk CompactFlash card 8MB for Nikon.jpg（Threecharlie，2021-11-16 14:21:33）以彩色照片完成，属于跨地域的技艺题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: 'SanDisk CompactFlash card 8MB for Nikon.jpg (Threecharlie, 2021-11-16 14:21:33) is executed in colour photograph
+  and belongs to the 技艺 theme of transregional. There is much to compare: the placing of the subject, the handling of empty
+  space and the texture of the material.'
+why_here_zh: 在跨地域序列中，SanDisk CompactFlash card 8MB for Nikon.jpg（Threecharlie，2021-11-16 14:21:33）被当作彩色照片与技艺题材的样本使用；同地区与跨地域条目都可与它对照，摄影传统在不同年代的变化由此显形。
+why_here_en: 'Two things secure SanDisk CompactFlash card 8MB for Nikon.jpg (Threecharlie, 2021-11-16 14:21:33) its place
+  in the transregional sequence: its colour photograph medium and its comparability on the 技艺 theme; set with works from elsewhere,
+  photography traditions can be seen in flux.'
 story_routes:
 - gold-screen-decoration
 technique_tags:
@@ -103,7 +100,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2021-11-16 14:21:33, for comparison with related works across periods.
+purpose_en: SanDisk CompactFlash card 8MB for Nikon.jpg (Threecharlie, 2021-11-16 14:21:33) enters the transregional sequence
+  as a colour photograph specimen for comparison across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -114,10 +112,12 @@ image_bytes: 244376
 image_original_sha256: b2bea495fa2fffc548b8101f9f3be560f5ea5351f91720812f7aa54b99a2d8f6
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2021-11-16 14:21:33，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 作为跨地域的彩色照片例证，SanDisk CompactFlash card 8MB for Nikon.jpg（2021-11-16 14:21:33）可与本序列技艺主题下的作品并读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

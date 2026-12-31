@@ -74,18 +74,17 @@ note: '一张 1865–68 年拍摄、1869–70 年出版的照片：《德里的�
   补充：画面为德里达瓦清真寺尖塔与庭院，尖塔与庭院构成主体；观看时先找尖塔的形态，再看庭院的排布。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《The Lât of Dhava and the Courtyard of Pirthi Raj, Delhi》，作者或署名为Louis-Théophile Marie
-  Rousselet，年代著录为1865–68, published 1869–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph taken in 1865–68 and published in 1869–70: Minaret of Dawa Mosque (Lât) and Prithviraj Courtyard,
-  Delhi. Recorded as Louis-Théophile Marie Rousselet, Cleveland Museum of Art (No. 2022.58.17), open CC0. There is no description
-  attached to the source site, and the picture is based on the title.
-
-  "Lât" refers to individual stone pillars in Delhi''s monuments (commemorative stone pillars such as the Ashoka Pillar).
-  The "Pirthi Raj" courtyard is related to the stone carving tradition of the Delhi Sultanate-Mughal period. After 1857, the
-  ruins of Old Delhi were recorded one by one. The st'
-why_here_zh: 《The Lât of Dhava and the Courtyard of Pirthi Raj, 》（Louis-Théophile Marie Rousse，1865–68, published 1869–70）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The Lât of Dhava and the Courtyard of Pirthi Raj, Delhi (Louis-Théophile Marie Rousselet, 1865–68, published
-  1869–70) adds a 纪实照片 sample to the 南亚 sequence for comparison across periods, media and visual conventions.
+description_zh: The Lât of Dhava and the Courtyard of Pirthi Raj, Delhi（Louis-Théophile Marie Rousselet，1865–68, published
+  1869–70）收在人间主题之下，南亚，纪实照片，街巷题材。它可与同地区及跨年代的街巷题材作品对照，看同一种题材怎样被不同的纪实照片处理。
+description_en: The Lât of Dhava and the Courtyard of Pirthi Raj, Delhi (Louis-Théophile Marie Rousselet, 1865–68, published
+  1869–70) is a documentary photograph work from South Asia, belonging to the streets theme under the human world. Look first
+  at how the subject is arranged and how the surface of the documentary photograph is handled; title, maker and date follow
+  the source record.
+why_here_zh: 选入The Lât of Dhava and the Courtyard of Pirthi Raj, Delhi，是为了给南亚序列的街巷题材补一件纪实照片（Louis-Théophile Marie Rousselet，1865–68,
+  published 1869–70）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: In the South Asia sequence, The Lât of Dhava and the Courtyard of Pirthi Raj, Delhi (Louis-Théophile Marie Rousselet,
+  1865–68, published 1869–70) serves as an example of documentary photograph and streets imagery; set against works from the
+  same region and elsewhere, it shows how photography conventions carried on and changed over time.
 story_routes:
 - rock-to-canvas
 technique_tags:
@@ -107,15 +106,18 @@ related:
 - aic-darjeeling-india-1860
 - cma-bullock-cart-delhi-1863
 - cma-shimla-and-the-taj-mahal-1860
-purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated 1865–68, published 1869–70, for comparison with related works across
-  periods.
+purpose_en: The Lât of Dhava and the Courtyard of Pirthi Raj, Delhi (Louis-Théophile Marie Rousselet, 1865–68, published 1869–70)
+  enters the South Asia sequence as a documentary photograph specimen for comparison across periods.
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为1865–68, published 1869–70，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 南亚序列的纪实照片一栏里添上The Lât of Dhava and the Courtyard of Pirthi Raj, Delhi（Louis-Théophile Marie Rousselet，1865–68,
+  published 1869–70），供同题材作品交错参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![The Lât of Dhava and the Courtyard of Pirthi Raj, Delhi](https://photo19c.chenhua.net/photos/1860s/cle-4bb851e5-78277f9a.jpg)

@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Korean_People%27s_Army_Soldiers_prepare_to_repatriate_remains_during_a_repatriation_ceremony_at_the_Panmunjom_Joint_Security_Area_on_981106-F-AF179-013.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Mig17-north_korea.jpg
 chapters:
 - title: 缘起
   text: 朝鲜被认为是当今世界中最具军事色彩背景的国家，其拥有全世界人数排名第四的军队（不分男女25人中1人是军人），约110万名武装人员的庞大规模，其中约有20％的17到54岁的男性是属于正规军的行列。此外，后备军事动员能力也十分惊人，学者估计如果战事发生后，将会再有800万人投入战场的行列，战争潜力巨大。在整个朝鲜国土上，众多的军事设施连成了一密集的网络。在国内，朝鲜拥有许多大型武器的生产线，以及密集的防空系统。而朝鲜在军事排名上也占了许多名次，如在全球拥有数量排名第三的化学武器，储存有大约2,500吨至5,000吨，种类涉及芥子气、光气、沙林等多种致命毒气或毒剂。这些武器可装载于火炮、导弹、飞机或军舰上。具有世界上人数最多的特种作战部队（估计有180,000人左右）。
@@ -43,9 +45,10 @@ chapters:
     caption: 朝鲜人民军 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 83
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 朝鲜人民军（朝鲜语：조선인민군／朝鲜人民军）是朝鲜民主主义人民共和国的国家武装部队，采用典型的政令、军令一体化的指挥体制。军事指挥方面由朝鲜劳动党中央军事委员会负责，中央军委委员长担任武装力量最高司令官统帅全军，现任最高司令官是金正恩元帅。整个朝鲜人民军下辖有五大军种，分别包括：陆军、海军、空军、战略军、特种作战军。这些部队由中央军事委员会领导的国防省（相当于国防部）管辖，其下再有常设领导机关总参谋部和总政治局。朝鲜人民军在2024年全球军力排名第36名。 1978年，朝鲜劳动党总书记兼人民军最高司令官金日成指示将“朝鲜人民军创建日”由原本的2月8日改为4月25日，将朝鲜人民军改定调为是自1932年组织的抗日部队所发展而来。2018年1月22日朝鲜劳动党中央委员会政治局发布决定，将2月8日定为朝鲜人民军建军节。报道称，1948年2月8日是宣布朝鲜人民军诞生的日子。朝鲜劳动党中央政治局为发扬光大朝鲜人民军创建者、建设者金日成的革命业绩，作出上述决定。朝鲜劳动党中央政治局还决定，将金日成创建第一支革命武装力量的1932年4月25日定为朝鲜人民革命军成立日。

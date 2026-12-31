@@ -74,17 +74,14 @@ note: '一张 1878–80 年间的蛋白印相照片：「Bhuddist Temple at Ali 
   看这张照片先读遗迹的残存状态：墙体、台基与雕饰还剩多少——十九世纪的「遗迹摄影」常带着凭吊距离；再看遗迹与山口地形的关系，佛教道路的痕迹就藏在这个位置里。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的蛋白印相文献《Bhuddist Temple at Ali Musjid》，作者或署名为John Burke，年代著录为1878–80。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An albumen print from 1878–80: “Bhuddist Temple at Ali Musjid”—the remains of the Buddhist temple at Ali
-  Musjid. Recorded signed as John Burke (Irish, 1845–1915), from Cleveland Museum of Art, Collection No. 2024.6.o, open CC0
-  1.0. The source station is recorded in a simplified form, and the pictures are described in accordance with the title and
-  the conventions of this batch of images.
-
-  Most of these photos are records of the march of the British Indian Army in the northwest frontier between 1878 and 1880:
-  the "Buddhist temple" in the title refers to the Buddhist relics left in the mountains o'
-why_here_zh: 《Bhuddist Temple at Ali Musjid》（John Burke，1878–80）为跨地域序列提供一件蛋白印相样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Bhuddist Temple at Ali Musjid (John Burke, 1878–80) adds a 蛋白印相 sample to the 跨地域 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: Bhuddist Temple at Ali Musjid（John Burke，1878–80）出自John Burke之手，跨地域，蛋白印相。它属于街巷题材，归在人间主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: Bhuddist Temple at Ali Musjid (John Burke, 1878–80) — albumen print from a transregional context, streets
+  theme, listed under the human world. Composition, light and material can all serve as entry points for comparison with other
+  works in the sequence.
+why_here_zh: Bhuddist Temple at Ali Musjid（John Burke，1878–80）进入跨地域序列，补的是蛋白印相与街巷题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: In the transregional sequence, Bhuddist Temple at Ali Musjid (John Burke, 1878–80) is used as an albumen print
+  sample of the streets theme; entries from the same region and from elsewhere can be set against it, making shifts in photography
+  tradition visible.
 story_routes:
 - workshop-workshop-collector
 technique_tags:
@@ -106,14 +103,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 蛋白印相 sample to the 跨地域 sequence, dated 1878–80, for comparison with related works across periods.
+purpose_en: Adds Bhuddist Temple at Ali Musjid (John Burke, 1878–80) to the transregional sequence as an albumen print sample
+  for comparison across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件蛋白印相样本，年代著录为1878–80，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看跨地域蛋白印相在这一时期的样子，可以把Bhuddist Temple at Ali Musjid（John Burke，1878–80）与同序列作品对照着读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Bhuddist Temple at Ali Musjid](https://photo19c.chenhua.net/photos/1870s/cle-39b9b5da-007e288b.jpg)

@@ -80,17 +80,12 @@ note: '一帧 1969 年 7 月的航天影像：阿波罗 11 号登月期间，登
   补充：画面中镀金面罩反射出举相机的人影，月面灰土与登月舱支腿可见；帧出自维基共享资源档案影像。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《面罩里映着拍照的人》，作者或署名为Neil A. Armstrong，年代著录为1969-07-20。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A space image from July 1969: During the Apollo 11 moon landing, lunar module pilot Buzz Aldrin walked on
-  the lunar surface, close to the legs of the Eagle lunar module. Credited to Neil Armstrong - photo taken by him, source
-  Wikimedia Commons, public domain.
-
-  The source standing record states that this is an image of the lunar surface next to the legs of the lunar module: the gold-plated
-  mask is an integral part of the astronaut''s helmet. It blocks strong light and debris, and is like a convex mirror - Armstrong
-  holding the camera is reflected in the mask, and the person being photographed is'
-why_here_zh: 《面罩里映着拍照的人》（Neil A. Armstrong，1969-07-20）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 面罩里映着拍照的人 (Neil A. Armstrong, 1969-07-20) adds a 航天影像 sample to the 太空 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: 面罩里映着拍照的人（Neil A. Armstrong，1969-07-20）为太空的航天影像作品，题材属远方，与同序列的天地主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: 面罩里映着拍照的人 (Neil A. Armstrong, 1969-07-20) — spaceflight image from space, distance theme, listed under the
+  cosmos. Composition, light and material can all serve as entry points for comparison with other works in the sequence.
+why_here_zh: 面罩里映着拍照的人（Neil A. Armstrong，1969-07-20）之所以在太空序列里，是因为它把远方题材做成了航天影像的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: Neil A. Armstrong's 面罩里映着拍照的人 (1969-07-20) appears in the space sequence for the texture of its spaceflight image
+  and its handling of the distance theme; placed with works from other periods, lines of continuity and break become clearer.
 story_routes:
 - children-mothers-family
 technique_tags:
@@ -112,14 +107,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1969-07-20, for comparison with related works across periods.
+purpose_en: 面罩里映着拍照的人 (Neil A. Armstrong, 1969-07-20) takes a spaceflight image spot in the space sequence, linking works
+  of the same region across periods.
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1969-07-20，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 太空序列的航天影像一栏里添上面罩里映着拍照的人（Neil A. Armstrong，1969-07-20），供同题材作品交错参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![面罩里映着拍照的人](https://photo20c.chenhua.net/photos/1960s/commons-1969-aldrin-ba21857c.jpg)

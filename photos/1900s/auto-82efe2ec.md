@@ -87,17 +87,14 @@ note: '一张 1901 年的纪实照片：从墓地望去的圣巴巴拉传教站�
   看这张照片先找钟楼与墙瓦的层次，再看那棵香蕉树——传教站的钟楼下，长出了另一种加州。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Mission Santa Barbara bell tower viewed from the cemetery, 1901 (CHS-1890)》，作者或署名为Blunt，年代著录为1901。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1901 documentary photo of the Mission Santa Barbara bell tower as seen from the cemetery, CHS-1890, by
-  Blunt, image available via Wikimedia Commons, public domain. The source station description describes: The bell tower is
-  viewed from the direction of the cemetery, and the bell itself is not visible; there is a banana tree and other trees and
-  shrubs on the left side of the center of the picture, and the church wall and roof tiles are visible on the right side.
-
-  The Santa Barbara Mission Station is one of the twenty-one mission stations in California. It was built in 1786 and is known
-  as the'
-why_here_zh: 《Mission Santa Barbara bell tower viewed from the c》（Blunt，1901）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Mission Santa Barbara bell tower viewed from the cemetery, 1901 (CHS-1 (Blunt, 1901) adds a 纪实照片 sample to the
-  北美 sequence for comparison across periods, media and visual conventions.
+description_zh: Mission Santa Barbara bell tower viewed from the cemetery, 1901 (CHS-1890)（Blunt，1901）是一件北美纪实照片作品，题材为街巷。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: 'Mission Santa Barbara bell tower viewed from the cemetery, 1901 (CHS-1890) (Blunt, 1901) is executed in documentary
+  photograph and belongs to the streets theme of North America. There is much to compare: the placing of the subject, the
+  handling of empty space and the texture of the material.'
+why_here_zh: 给北美序列添上Mission Santa Barbara bell tower viewed from the cemetery, 1901 (CHS-1890)（Blunt，1901），理由与纪实照片和街巷有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: 'Two things secure Mission Santa Barbara bell tower viewed from the cemetery, 1901 (CHS-1890) (Blunt, 1901) its
+  place in the North America sequence: its documentary photograph medium and its comparability on the streets theme; set with
+  works from elsewhere, photography traditions can be seen in flux.'
 story_routes:
 - material
 technique_tags:
@@ -119,14 +116,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1901, for comparison with related works across periods.
+purpose_en: Mission Santa Barbara bell tower viewed from the cemetery, 1901 (CHS-1890) (Blunt, 1901) joins the North America
+  sequence as a documentary photograph point of reference on the streets theme.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1901，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Mission Santa Barbara bell tower viewed from the cemetery, 1901 (CHS-1890)——北美序列中的纪实照片条目（1901），供与同地区及跨区域的街巷题材作品对读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Mission Santa Barbara bell tower viewe](https://photo20c.chenhua.net/photos/1900s/auto-82efe2ec-86b4656c.jpg)

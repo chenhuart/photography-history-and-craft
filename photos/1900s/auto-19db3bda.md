@@ -86,16 +86,16 @@ note: '一张约 1900 年的纪实照片：阿根廷门多萨（Mendoza）热尔
   看这张照片先找葡萄藤的行距与地形——山麓果园如何排列；再看采收者的姿态与器具：十九世纪末的葡萄采收仍以人力为主，画面里的每一串果实都是劳动的堆积。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于中南美图像序列的纪实照片文献《Viña del señor Germán Colm, Mendoza, Argentina, escena de cosecha (Germán Colm's》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo from around 1900: an escena de cosecha (harvest scene) in Germán Colm’s vineyard in Mendoza,
-  Argentina. Documented by the undocumented photographer, released via Wikimedia Commons, and in the public domain.
-
-  The source account connects the photo to a documentary archive: it is included in the photographic material in le rapport
-  de Bialet-Masse, a collection of images from the biallet-masse project; the report spans approximately 1900 to 1960. Mendoza
-  is located at the foothills of the Andes and is the core area of ​​Argentina''s wine industry. The turn of the century coincide'
-why_here_zh: 《Viña del señor Germán Colm, Mendoza, Argentina, es》（作者不详（源站未著录），1900）为中南美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Viña del señor Germán Colm, Mendoza, Argentina, escena de cosecha (Ger (作者不详（源站未著录）, 1900) adds a 纪实照片 sample
-  to the 中南美 sequence for comparison across periods, media and visual conventions.
+description_zh: Viña del señor Germán Colm, Mendoza, Argentina, escena de cosecha (Germán Colm's vineyard, Mendoza, Argentina,
+  harvest scene)（佚名，1900）是中南美的一件纪实照片作品，题材属劳作，归在人间主题之下。看的时候可留意它怎样安排画面主体、如何处理纪实照片的表面与层次；题名、作者与年代均依来源页著录。
+description_en: Viña del señor Germán Colm, Mendoza, Argentina, escena de cosecha (Germán Colm's vineyard, Mendoza, Argentina,
+  harvest scene) (an unknown maker, 1900) comes from Central and South America and is made in documentary photograph. It belongs
+  to the labour theme under the human world; read with other entries for differences in composition, light and material.
+why_here_zh: Viña del señor Germán Colm, Mendoza, Argentina, escena de cosecha (Germán Colm's vineyard, Mendoza, Argentina,
+  harvest scene)（佚名，1900）进入中南美序列，补的是纪实照片与劳作题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: 'Viña del señor Germán Colm, Mendoza, Argentina, escena de cosecha (Germán Colm''s vineyard, Mendoza, Argentina,
+  harvest scene) (an unknown maker, 1900) joins the Central and South America sequence because it pairs documentary photograph
+  with the labour theme: it can be read against entries from other periods and other regions alike.'
 story_routes:
 - orientalism-countergaze
 technique_tags:
@@ -117,14 +117,19 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 中南美 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Within the Central and South America sequence, Viña del señor Germán Colm, Mendoza, Argentina, escena de cosecha
+  (Germán Colm's vineyard, Mendoza, Argentina, harvest scene) (an unknown maker, 1900) provides a documentary photograph point
+  of comparison on the labour theme.
 collection_tier: core
-purpose_zh: 为中南美图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 中南美序列的纪实照片一栏里添上Viña del señor Germán Colm, Mendoza, Argentina, escena de cosecha (Germán Colm's vineyard, Mendoza,
+  Argentina, harvest scene)（佚名，1900），供同题材作品交错参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Viña del señor Germán Colm, Mendoza, A](https://photo20c.chenhua.net/photos/1900s/auto-19db3bda-16e6564c.jpg)

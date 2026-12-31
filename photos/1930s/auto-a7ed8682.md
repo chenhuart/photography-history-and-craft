@@ -91,18 +91,18 @@ note: '一张 1937 年的纪实照片：加州 Tracy 附近的密苏里州五口
   看这张照片先找家庭与卡车的关系——逃荒者的全部家当；一张照片里的家庭，是迁徙史的单元，图注的力量在于它把无名者写成了人。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Broke, baby sick, and car trouble! - Dorothea Langes photo of a Missouri family 》，作者或署名为Dorothea
-  Lange / Adam Cuerden，年代著录为1937。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1937 documentary photo of a Missouri family of five near Tracy, California. Photography by Dorothea Lange;
-  Source site description: This family from Missouri was just seven months away from drought, on California Highway 99; Library
-  of Congress description: "Broke, baby sick, and car trouble!" (Broke, baby sick, and car trouble!); A road sign visible
-  on the front of the truck confirms the accuracy of the Library of Congress version. Image is in the public domain via Wikimedia
-  Commons.
-
-  The main body of the picture is a family and a truck: a family of five, the vehicle and the highway environm'
-why_here_zh: 《Broke, baby sick, and car trouble! - Dorothea Lang》（Dorothea Lange / Adam Cuerde，1937）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Broke, baby sick, and car trouble! - Dorothea Langes photo of a Missou (Dorothea Lange / Adam Cuerden, 1937)
-  adds a 纪实照片 sample to the 北美 sequence for comparison across periods, media and visual conventions.
+description_zh: Broke, baby sick, and car trouble! - Dorothea Langes photo of a Missouri family of five in the vicinity of
+  Tracy, California（Dorothea Lange / Adam Cuerden，1937）以纪实照片完成，属于北美的面孔题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: Broke, baby sick, and car trouble! - Dorothea Langes photo of a Missouri family of five in the vicinity of
+  Tracy, California (Dorothea Lange / Adam Cuerden, 1937) is a work from North America in documentary photograph on the faces
+  theme. Composition, light and the handling of the material all reward a close look; catalogue details follow the source
+  page.
+why_here_zh: 北美序列收下Broke, baby sick, and car trouble! - Dorothea Langes photo of a Missouri family of five in the vicinity
+  of Tracy, California（Dorothea Lange / Adam Cuerden，1937），看的是它以纪实照片处理面孔题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: 'Two things secure Broke, baby sick, and car trouble! - Dorothea Langes photo of a Missouri family of five in
+  the vicinity of Tracy, California (Dorothea Lange / Adam Cuerden, 1937) its place in the North America sequence: its documentary
+  photograph medium and its comparability on the faces theme; set with works from elsewhere, photography traditions can be
+  seen in flux.'
 story_routes:
 - rock-to-canvas
 technique_tags:
@@ -124,14 +124,19 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1937, for comparison with related works across periods.
+purpose_en: Adds Dorothea Lange / Adam Cuerden's Broke, baby sick, and car trouble! - Dorothea Langes photo of a Missouri
+  family of five in the vicinity of Tracy, California (1937) to the North America sequence as a further documentary photograph
+  sample to read alongside related works.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1937，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Broke, baby sick, and car trouble! - Dorothea Langes photo of a Missouri family of five in the vicinity of Tracy,
+  California为北美序列的纪实照片注脚：Dorothea Lange / Adam Cuerden，1937，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Broke, baby sick, and car trouble! - D](https://photo20c.chenhua.net/photos/1930s/auto-a7ed8682-d608c3d5.jpg)

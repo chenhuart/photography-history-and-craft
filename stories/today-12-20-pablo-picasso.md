@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:2004-09-07_1800x2400_chicago_picasso.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:1981_picasso_nonumber_pogasheno_ng.jpg
 chapters:
 - title: 缘起
   text: 毕加索很小的时候就展现了对绘画的热情与能力。根据他母亲的说法，毕加索第一个学会说的话是“皮兹、皮兹”，是西班牙语“铅笔（lápiz）”的简短发音。七岁时，毕加索的父亲开始正式地训练他学习人物素描和油画。毕加索父亲是思想传统的教授，他深信模仿大师的作品、素描石膏像与人体模特儿是每个画家必要的训练。于是，毕加索一心一意的专注于艺术上，因此忽略了课业。
@@ -43,9 +45,10 @@ chapters:
     caption: 巴勃罗·毕卡索 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 83
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 巴勃罗·鲁伊斯·毕加索（西班牙语：Pablo Ruiz Picasso；1881年10月25日—1973年4月8日），西班牙画家、雕塑家、版画家、舞台设计师、作家和法国共产党党员，和乔治·布拉克同为立体主义的创始者，是20世纪现代艺术的主要代表人物之一，遗作逾两万件。毕加索、马塞尔·杜象和亨利·马蒂斯是三位在二十世纪初期开始造型艺术革命性发展的艺术家，在绘画、雕塑、版画及陶瓷上都有显著的进展。在西班牙与萨尔瓦多·达利和胡安·米罗被称为西班牙后三大艺术家。 1881年10月25日，毕加索生于西班牙王国安达鲁西亚自治区的马拉加市圣母赎虏广场（Plaza de la Merced，又名梅尔塞德广场）15号，是何塞·路伊思·布拉斯可（José Ruiz y Blasco）和玛莉亚·毕加索·罗培兹（María Picasso y López）的第一个孩子。毕加索受洗后，被授以教名巴勃罗·迭戈·何塞·弗朗西斯科·德保拉·胡安·内波穆塞诺·马里亚·德洛斯雷梅迪奥斯·西普里亚诺·德拉桑蒂西马·特立尼达·鲁伊斯-毕加索（西班牙语：Pablo Diego José Francisco de Paula Juan Nepomuceno María de los Remedios Cipriano de la Santísima Trinidad Ruíz y Picasso），一连串的教名代表对多位圣徒与亲戚的敬意，另外按照西班牙人的命名习惯加上分别父母亲的姓氏“路伊兹和毕加索（Ruiz y Pica…

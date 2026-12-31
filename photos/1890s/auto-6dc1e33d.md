@@ -86,17 +86,14 @@ note: '一幅约 1890 至 1900 年的 Photochrom（石印彩色）印刷品：�
   看这幅印刷品先找水岸线与船只：蒸汽船与帆船同框是 1890 年代港口的时间胶囊；再看背景的天际线——宣礼塔与圆顶是君士坦丁堡的轮廓标志；最后看套印色彩：Photochrom 的蓝水与赭墙对比，是它的招牌配色。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于西亚·北非图像序列的彩色印刷文献《Tophane Place Istanbul》，作者或署名为Library of Congress，年代著录为1890。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photochrom print of Tophane / Place de Tophane, Constantinople (now Istanbul), circa 1890-1900. Record
-  from the Library of Congress, accession number LCCN and reproduction number LC-DIG-ppmsca-03045, public domain via Wikimedia
-  Commons; accredited as "No known restrictions on publication", medium photomechanical print: photochrom, color.
-
-  Tophane is located on the southern shore of the Golden Horn at the entrance to the Bosporus. It has been an ordnance factory
-  (Tophane means arsenal) and port area since the Ottoman era. The square is near the water, and steamships and sailboats
-  dock here, al'
-why_here_zh: 《Tophane Place Istanbul》（Library of Congress，1890）为西亚·北非序列提供一件彩色印刷样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Tophane Place Istanbul (Library of Congress, 1890) adds a 彩色印刷 sample to the 西亚·北非 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: Tophane Place Istanbul（Library of Congress，1890）是西亚·北非的一件彩色印刷作品，题材属街巷，归在人间主题之下。看的时候可留意它怎样安排画面主体、如何处理彩色印刷的表面与层次；题名、作者与年代均依来源页著录。
+description_en: 'Tophane Place Istanbul (Library of Congress, 1890) sits under the human world: West Asia and North Africa,
+  colour print, streets theme. It can be set against works on the streets theme from other periods to see how a different
+  colour print treats the same subject.'
+why_here_zh: Tophane Place Istanbul（Library of Congress，1890）之所以在西亚·北非序列里，是因为它把街巷题材做成了彩色印刷的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: 'Two things secure Tophane Place Istanbul (Library of Congress, 1890) its place in the West Asia and North Africa
+  sequence: its colour print medium and its comparability on the streets theme; set with works from elsewhere, photography
+  traditions can be seen in flux.'
 story_routes:
 - feast-chess-market
 technique_tags:
@@ -118,14 +115,17 @@ related:
 - aic-ibsamboul-colosse-medial-enfoui-du-speos-d-1849
 - aic-karnak-propylone-du-temple-de-khons-thebes-1849
 - aic-le-sphynx-vu-de-face-egypte-moyenne-plate-1849
-purpose_en: Adds a 彩色印刷 sample to the 西亚·北非 sequence, dated 1890, for comparison with related works across periods.
+purpose_en: Adds a colour print work to the West Asia and North Africa sequence — Tophane Place Istanbul (Library of Congress,
+  1890) — for comparison with related entries.
 collection_tier: core
-purpose_zh: 为西亚·北非图像序列补充一件彩色印刷样本，年代著录为1890，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 在西亚·北非街巷线索里加入Tophane Place Istanbul（Library of Congress，1890），作为彩色印刷的一例与同序列作品互证。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Tophane Place Istanbul](https://photo19c.chenhua.net/photos/1890s/auto-6dc1e33d-c930b095.jpg)

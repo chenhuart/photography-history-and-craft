@@ -84,17 +84,14 @@ note: '一张 1945 年的柏林纪实照片：德国国会大厦废墟内部，�
   看这张照片先看涂鸦与人物：柱上的字迹、英军士兵仰望的姿态——一个帝国的废墟里，两种语言的留言并存。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Graffiti inside the ruins of the German Reichstag building》，作者或署名为作者不详（源站未著录），年代著录为1945。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo of Berlin in 1945: Inside the ruins of the Reichstag, graffiti left by Soviet soldiers
-  covers the columns; a British soldier stands in the ruins, looking up at the writing on the columns. Sources record that
-  in Berlin on July 3, 1945 (some say it was taken on June 4), the interior of the Reichstag building was covered with Soviet
-  graffiti. Record signed by Sergeant Hewitt, 5th Army Film and Photography Unit, British Army. Image is from the collection
-  of the Imperial War Museum (No. BU 8582) and is in the public domain via Wikimedia Commons.
-
-  The Reichstag was captured by the'
-why_here_zh: 《Graffiti inside the ruins of the German Reichstag 》（作者不详（源站未著录），1945）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Graffiti inside the ruins of the German Reichstag building (作者不详（源站未著录）, 1945) adds a 纪实照片 sample to the 欧洲 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Graffiti inside the ruins of the German Reichstag building（佚名，1945）——欧洲的纪实照片，战火题材，列在世事主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: Graffiti inside the ruins of the German Reichstag building (an unknown maker, 1945) is a documentary photograph
+  work from Europe on the war theme, set with the human affairs works of the sequence. Begin with the overall layout, then
+  move to local detail and surface.
+why_here_zh: 佚名的Graffiti inside the ruins of the German Reichstag building（1945）出现在欧洲序列，凭的是纪实照片的质地与战火的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。
+why_here_en: Graffiti inside the ruins of the German Reichstag building was chosen to give the Europe sequence a documentary
+  photograph work on the war theme (an unknown maker, 1945); it reads well against entries from the same region and from other
+  periods.
 story_routes:
 - body-fashion-gaze
 technique_tags:
@@ -116,14 +113,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1945, for comparison with related works across periods.
+purpose_en: Brings Graffiti inside the ruins of the German Reichstag building (an unknown maker, 1945) into the Europe sequence
+  as a documentary photograph reference point for the war theme.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1945，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进欧洲序列的纪实照片：Graffiti inside the ruins of the German Reichstag building（佚名，1945），与同一脉络的其他条目互相参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Graffiti inside the ruins of the Germa](https://photo20c.chenhua.net/photos/1940s/auto-ccac2df7-3a30b70d.jpg)

@@ -75,17 +75,13 @@ note: '一张 1878–80 年间的蛋白印相照片：「Lalpura from the Ferry�
   看这张照片先找渡口的痕迹：船、绳索或浅滩如何点出「ferry」的位置——这类影像的看点是视角：站在河这头的距离感；再看村落在对岸的高度，那交代了它依山的格局。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的蛋白印相文献《Lalpura from the Ferry》，作者或署名为John Burke，年代著录为1878–80。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An albumen print from 1878–80: "Lalpura from the Ferry" - view of Lalpura from the Ferry. Record signed as
-  John Burke (Irish, 1845–1915), Source Cleveland Museum of Art, Collection No. 2024.6.bb, Open CC0 1.0. The source station
-  is recorded in a simplified form, and the pictures are described in accordance with the title and the conventions of this
-  batch of images.
-
-  Most of these photos are records of the march of the British Indian Army in the northwest frontier between 1878 and 1880:
-  Lalpura is a village and fortress in the Khyber area, and the ferry (ferry) indicates that the shooting point'
-why_here_zh: 《Lalpura from the Ferry》（John Burke，1878–80）为跨地域序列提供一件蛋白印相样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Lalpura from the Ferry (John Burke, 1878–80) adds a 蛋白印相 sample to the 跨地域 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: Lalpura from the Ferry（John Burke，1878–80）出自John Burke之手，跨地域，蛋白印相。它属于街巷题材，归在人间主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: Lalpura from the Ferry (John Burke, 1878–80) is an albumen print work from a transregional context, belonging
+  to the streets theme under the human world. Look first at how the subject is arranged and how the surface of the albumen
+  print is handled; title, maker and date follow the source record.
+why_here_zh: Lalpura from the Ferry（John Burke，1878–80）之所以在跨地域序列里，是因为它把街巷题材做成了蛋白印相的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: The transregional sequence keeps Lalpura from the Ferry (John Burke, 1878–80) for its albumen print handling
+  of the streets theme; set beside neighbouring periods in the same sequence, both change and continuity come into view.
 story_routes:
 - city-streets
 technique_tags:
@@ -107,14 +103,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 蛋白印相 sample to the 跨地域 sequence, dated 1878–80, for comparison with related works across periods.
+purpose_en: Lalpura from the Ferry (John Burke, 1878–80) fills an albumen print place in the transregional sequence, allowing
+  comparison of composition and materials.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件蛋白印相样本，年代著录为1878–80，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 跨地域序列又多了一件蛋白印相：Lalpura from the Ferry（John Burke，1878–80），可与街巷题材的其他作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Lalpura from the Ferry](https://photo19c.chenhua.net/photos/1870s/cle-72f08fc2-4703e9c9.jpg)

@@ -86,17 +86,14 @@ note: '一张约 1920 年的荷兰航空史纪实照片：一次降落伞实验�
   看这张照片先找被回收的玩偶与地面车辆——一次「成功」的实验，在镜头里只是一次寻常的收尾，而这恰是技术史的本色：成功被记录，失败被遗忘，留下的都是照片。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Geschiedenis Luchtvaart Nederland, proef met een pop aan een parachute, SFA00200》，作者或署名为作者不详（源站未著录），年代著录为1920。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photograph of Dutch aviation history circa 1920: an on-site record of a parachute experiment.
-  The Dutch Spaarnestad Image File (No. SFA002001022) records: The experimental subject was a dummy named "Mr. Sablesac".
-  After the dummy landed successfully, it was picked up by ground personnel and then transported back by a KLM ground vehicle.
-  Record of unattributed author, circa 1920, available via Wikimedia Commons, in the public domain.
-
-  The content of the screen can be completely restored from the description: an operator-style dummy "Mr." served as the test
-  subject. After landing, h'
-why_here_zh: 《Geschiedenis Luchtvaart Nederland, proef met een p》（作者不详（源站未著录），1920）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Geschiedenis Luchtvaart Nederland, proef met een pop aan een parachute (作者不详（源站未著录）, 1920) adds a 纪实照片 sample
-  to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: Geschiedenis Luchtvaart Nederland, proef met een pop aan een parachute, SFA002001022（佚名，1920）收在人间主题之下，跨地域，纪实照片，街巷题材。它可与同地区及跨年代的街巷题材作品对照，看同一种题材怎样被不同的纪实照片处理。
+description_en: A documentary photograph work from a transregional context, Geschiedenis Luchtvaart Nederland, proef met een
+  pop aan een parachute, SFA002001022 (an unknown maker, 1920) presents the streets theme under the human world. Find where
+  the eye settles first, then see how the documentary photograph surface changes the pace of looking.
+why_here_zh: 选入Geschiedenis Luchtvaart Nederland, proef met een pop aan een parachute, SFA002001022，是为了给跨地域序列的街巷题材补一件纪实照片（佚名，1920）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: Geschiedenis Luchtvaart Nederland, proef met een pop aan een parachute, SFA002001022 (an unknown maker, 1920)
+  is in the transregional sequence because it turns the streets theme into a documentary photograph image; read with other
+  entries, differences of period and medium come to the fore.
 story_routes:
 - landscape-empire-survey
 technique_tags:
@@ -118,14 +115,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1920, for comparison with related works across periods.
+purpose_en: Brings Geschiedenis Luchtvaart Nederland, proef met een pop aan een parachute, SFA002001022 (an unknown maker,
+  1920) into the transregional sequence as a documentary photograph reference point for the streets theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1920，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Geschiedenis Luchtvaart Nederland, proef met een pop aan een parachute, SFA002001022为跨地域序列的纪实照片注脚：佚名，1920，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Geschiedenis Luchtvaart Nederland, pro](https://photo20c.chenhua.net/photos/1920s/auto-7eb8ec63-cc2ebd9a.jpg)

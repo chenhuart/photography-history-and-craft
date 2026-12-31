@@ -80,17 +80,13 @@ note: '一帧 1969 年 7 月的航天影像：奥尔德林在月面留下的靴�
   补充：画面中靴印边缘清晰，月壤颗粒感可见，无风化痕迹；帧出自维基共享资源档案影像。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《一个脚印》，作者或署名为NASA，年代著录为1969-07-21。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A space image from July 1969: Aldrin’s boot prints on the moon. The source record shows that it was taken
-  during the first hour or so of the lunar landing on July 20, 1969. The boot print itself is related to the investigation
-  of lunar soil mechanics - step on it to see if the lunar soil can bear it, and then take a photo. Attribution of record
-  NASA, source Wikimedia Commons, public domain.
-
-  There is no wind or running water on the moon, and the footprints will not be smoothed out: without an atmosphere, there
-  will be no engraving by the weather. The boot prints will probably stay there for a l'
-why_here_zh: 《一个脚印》（NASA，1969-07-21）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: 一个脚印 (NASA, 1969-07-21) adds a 航天影像 sample to the 太空 sequence for comparison across periods, media and visual
-  conventions.
+description_zh: 一个脚印（NASA，1969-07-21）以航天影像完成，属于太空的痕迹题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: 一个脚印, made by NASA in 1969-07-21, is from space, in spaceflight image, on the traces theme. It sits within
+  craft and the space sequence, to be read beside works of the same region and of other periods; details follow the source
+  page.
+why_here_zh: 一个脚印（NASA，1969-07-21）之所以在太空序列里，是因为它把痕迹题材做成了航天影像的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。同序列的相邻年代条目都可以拿来与它对照。
+why_here_en: In the space sequence, 一个脚印 (NASA, 1969-07-21) is used as a spaceflight image sample of the traces theme; entries
+  from the same region and from elsewhere can be set against it, making shifts in photography tradition visible.
 story_routes:
 - landscape-empire-survey
 technique_tags:
@@ -112,14 +108,16 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1969-07-21, for comparison with related works across periods.
+purpose_en: 一个脚印 (NASA, 1969-07-21) enters the space sequence as a spaceflight image specimen for comparison across periods.
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1969-07-21，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为太空序列添一件航天影像：一个脚印，NASA，1969-07-21——可与跨年代条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![一个脚印](https://photo20c.chenhua.net/photos/1960s/commons-1969-bootprint-d0bcc059.jpg)

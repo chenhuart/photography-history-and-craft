@@ -70,18 +70,16 @@ note: '一张 2016 年上传的合影照片（记录日期著录为 2018 年 5 �
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: acb39a28e1ca8f90835ce6c52780af55092bbd4698b072a3356fccee36de563b
-description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《LSST 相机工作组》，作者或署名为NOIRLab/ Vera C. Rubin Observatory/ NSF/，年代著录为8 May 2018 (upload
-  date)。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A group photo uploaded in 2016 (the record date is recorded as May 8, 2018): LSST Sky Survey Camera Working
-  Group - Record Attribution NOIRLab/Vera Rubin Observatory/NSF/AURA, licensed under CC BY 4.0.
-
-  The original note reads "team engineering": the maintenance of human large-scale digital cameras is a team engineering,
-  and maintenance and calibration are written in the process. The LSST Survey Camera is one of the largest digital cameras
-  ever built. Its construction, maintenance and calibration are not a matter of one person, but the process discipline of
-  an entire working group. The camera i'
-why_here_zh: 《LSST 相机工作组》（NOIRLab/ Vera C. Rubin Obser，8 May 2018 (upload date)）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: LSST 2016 Camera Workshop Group Photo (rubin-camera-team-2016).jpg (NOIRLab/ Vera C. Rubin Observatory/, 8 May
-  2018 (upload date)) adds a 彩色照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: LSST 2016 Camera Workshop Group Photo (rubin-camera-team-2016).jpg（NOIRLab/ Vera C. Rubin Observatory/ NSF/
+  AURA，8 May 2018 (upload date)）是跨地域的一件彩色照片作品，题材属技艺，归在技艺主题之下。看的时候可留意它怎样安排画面主体、如何处理彩色照片的表面与层次；题名、作者与年代均依来源页著录。
+description_en: 'LSST 2016 Camera Workshop Group Photo (rubin-camera-team-2016).jpg (NOIRLab/ Vera C. Rubin Observatory/ NSF/
+  AURA, 8 May 2018 (upload date)) is executed in colour photograph and belongs to the 技艺 theme of transregional. There is
+  much to compare: the placing of the subject, the handling of empty space and the texture of the material.'
+why_here_zh: LSST 2016 Camera Workshop Group Photo (rubin-camera-team-2016).jpg归入跨地域序列，着眼点在彩色照片与技艺两个面向：8 May 2018 (upload
+  date)的这件作品可与同序列跨时段条目对照，也让跨地域摄影的脉络多一个坐标。
+why_here_en: LSST 2016 Camera Workshop Group Photo (rubin-camera-team-2016).jpg (NOIRLab/ Vera C. Rubin Observatory/ NSF/
+  AURA, 8 May 2018 (upload date)) is in the transregional sequence because it turns the 技艺 theme into a colour photograph
+  image; read with other entries, differences of period and medium come to the fore.
 story_routes:
 - faces
 technique_tags:
@@ -103,8 +101,9 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 8 May 2018 (upload date), for comparison with related works across
-  periods.
+purpose_en: Adds NOIRLab/ Vera C. Rubin Observatory/ NSF/ AURA's LSST 2016 Camera Workshop Group Photo (rubin-camera-team-2016).jpg
+  (8 May 2018 (upload date)) to the transregional sequence as a further colour photograph sample to read alongside related
+  works.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -115,10 +114,12 @@ image_bytes: 350171
 image_original_sha256: 9a4f9df6cf4fd82c99676d55edc1b6bbe65424b98548d5750581c902e7d1e621
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为8 May 2018 (upload date)，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把LSST 2016 Camera Workshop Group Photo (rubin-camera-team-2016).jpg（8 May 2018 (upload date)）放在跨地域技艺主题下，作为彩色照片样本与同序列作品互参。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

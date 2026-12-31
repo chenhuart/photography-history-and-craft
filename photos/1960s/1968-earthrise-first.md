@@ -79,17 +79,12 @@ note: '一张 1968 年 12 月 24 日的航天影像：阿波罗 8 号绕到月�
   看这帧图先找地球的位置：月球地平线之上、弧形的晨昏线，地球的蓝色与月面的灰白同框——一张照片改变了人类看自己的方式。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《第一次看见地出》，作者或署名为William Anders，年代著录为1968。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A space image from December 24, 1968: When Apollo 8 circled the far side of the moon and back again, the
-  Earth rose from the lunar horizon - the first time humans photographed "a rising celestial body where they live." File number
-  AS08-13-2329, attributed to William Anders, image in the public domain via Wikimedia Commons.
-
-  Apollo 8 was the first manned mission around the moon: three astronauts entered lunar orbit and emerged from the back of
-  the moon to capture the moment the Earth rose. Humans have photographed the Earth countless times before, but never from
-  this angle—home is no longer the '
-why_here_zh: 《第一次看见地出》（William Anders，1968）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 第一次看见地出 (William Anders, 1968) adds a 航天影像 sample to the 太空 sequence for comparison across periods, media and
-  visual conventions.
+description_zh: 第一次看见地出（William Anders，1968）为太空的航天影像作品，题材属远方，与同序列的天地主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: Under the cosmos comes the spaceflight image work 第一次看见地出 (William Anders, 1968) from space, on the distance
+  theme. Watch how the eye is led, how light and dark are spread, and how the surface of the material reads.
+why_here_zh: 第一次看见地出（William Anders，1968）被收进太空序列，看重的是它的航天影像质地与远方题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: 'Two things secure 第一次看见地出 (William Anders, 1968) its place in the space sequence: its spaceflight image medium
+  and its comparability on the distance theme; set with works from elsewhere, photography traditions can be seen in flux.'
 story_routes:
 - who-paints-anonymous-women
 technique_tags:
@@ -111,14 +106,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1968, for comparison with related works across periods.
+purpose_en: Brings 第一次看见地出 (William Anders, 1968) into the space sequence as a spaceflight image reference point for the distance
+  theme.
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1968，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 第一次看见地出（William Anders，1968）收入太空序列，让航天影像在这一段年代里有了可比对的一件。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![第一次看见地出](https://photo20c.chenhua.net/photos/1960s/1968-earthrise-first-93eb5406.jpg)

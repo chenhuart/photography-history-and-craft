@@ -55,19 +55,12 @@ event_group_topic: 亞當航空574號班機空難
 event_group_size: 6
 event_audit_review_status: ai_heuristic
 image_sha256: bb8d7dd6b4bf7a6c601d33c97ca0b50e030bb838e30f43d3c37aa1b7545eea48
-description_zh: 本页是一件收录于世界图像序列的摄影文献《亞當航空574號班機空難 · 影像 3》，作者或署名为Indon，年代著录为2007-01-01。它来自Commons，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Historical images related to the Adam Air Flight 574 crash. Source: Wikimedia Commons. Second theme: Another
-  historical clue from the same day.
-
-  This is an image directly related to the theme of "Adam Air Flight 574" on January 1, 2007: Judging from the file name,
-  it is a chart or diagram titled "Adam Air Flight 574" - recording the route and related data of the accident. Recorded as
-  Indon, sourced from Wikimedia Commons, licensed under CC BY-SA 3.0.
-
-  Adam Air Flight 574 is an Indonesian scheduled passenger flight between Jakarta, Surabaya and Manado, Sulawesi. At noon
-  on January 1, 2007, a Boei'
-why_here_zh: 《亞當航空574號班機空難 · 影像 3》（Indon，2007-01-01）为世界序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 亞當航空574號班機空難 · 影像 3 (Indon, 2007-01-01) adds a 摄影 sample to the 世界 sequence for comparison across periods, media
-  and visual conventions.
+description_zh: Indon的亞當航空574號班機空難 · 影像 3（2007-01-01）以摄影呈现事件题材，属于世界的历史一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: Under history comes the photography work 亞當航空574號班機空難 · 影像 3 (Indon, 2007-01-01) from around the world, on
+  the events theme. Watch how the eye is led, how light and dark are spread, and how the surface of the material reads.
+why_here_zh: 亞當航空574號班機空難 · 影像 3（Indon，2007-01-01）被收进世界序列，看重的是它的摄影质地与事件题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: In the worldwide sequence, 亞當航空574號班機空難 · 影像 3 (Indon, 2007-01-01) is used as a photography sample of the events
+  theme; entries from the same region and from elsewhere can be set against it, making shifts in photography tradition visible.
 story_routes:
 - material
 technique_tags:
@@ -89,7 +82,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 摄影 sample to the 世界 sequence, dated 2007-01-01, for comparison with related works across periods.
+purpose_en: Adds a photography work to the worldwide sequence — 亞當航空574號班機空難 · 影像 3 (Indon, 2007-01-01) — for comparison with
+  related entries.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -100,10 +94,12 @@ image_bytes: 106516
 image_original_sha256: 78eacbb22bb97b32c580db50e2994c6cee6a28987e4e617384e0594f5a39eef3
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为世界图像序列补充一件摄影样本，年代著录为2007-01-01，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看世界摄影在这一时期的样子，可以把亞當航空574號班機空難 · 影像 3（Indon，2007-01-01）与同序列作品对照着读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 与「亞當航空574號班機空難」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。

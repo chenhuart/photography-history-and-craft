@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Abbey_Road_Zebra.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Mini_strisce_pedonali.jpg
 chapters:
 - title: 缘起
   text: 英国自1930年代起已根据《1934年道路交通法令》第18条引入附设卑利沙灯的人行横道。卑利沙灯得名自1934年至1937年出任交通大臣的卑利沙勋爵，是位于黑白间条高柱上的黄色球状灯号，至今在英国仍须设置于斑马线与平行过路处（parallel
@@ -45,9 +47,10 @@ chapters:
     caption: 斑马线 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 83
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 斑马线（英语：zebra crossing）是一种髹有黑白间条纹的人行横道，部分地方会在两旁髹有之字形白线，并附设卑利沙灯。斑马线由道路研究实验室交通运输部首任负责人、物理学家兼交通工程师乔治·查尔斯沃思（George Charlesworth）设计，首道斑马线位于英国斯劳高街（High Street），而斑马线现见于英国、澳大利亚、新西兰、香港等地。斑马线一般给予行人优先通行权，而侵犯行人在斑马线上的优先通行权的驾驶者在不同地方均会被处罚。 斑马线的“斑马”之名出自何处有所争议。一般认为“斑马”之名源自英国国会议员、后来于1976年4月5日就任首相的詹姆斯·詹姆斯·卡拉汉于1948年到访当时正在研究全新的安全人行横道的道路研究实验室（Road Research Laboratory）之事，在运输研究实验室向詹姆斯·卡拉汉展示黑白间条纹的设计后，詹姆斯·卡拉汉据称曾评论该设计形似斑马，然而詹姆斯·卡拉汉本人并未主张自己为“斑马”之名的作者。

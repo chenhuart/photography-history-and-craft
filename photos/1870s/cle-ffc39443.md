@@ -80,17 +80,13 @@ note: '一张约 1870 年代的摄影影像，题名《Portrait of a Naval Offic
   看这张照片先看军服的剪裁、肩章与佩剑的位置，再看背景与坐姿——华人影楼镜头下的西方军官，服饰细节就是跨文化身份的注脚。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Portrait of a Naval Officer》，作者或署名为Lai Fong，年代著录为1870s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photographic image from around the 1870s, titled "Portrait of a Naval Officer", recorded and signed by
-  Lai Fong (Lai Fong, owner of Afang Photography Studio, circa 1839–1890), a Chinese photographer active in Guangzhou and
-  Hong Kong; source is the Cleveland Museum of Art (collection number 2026.75), open to CC0 1.0.
-
-  The source website does not provide a description of the scene, but the confirmable information comes from the title and
-  author: Lai Fang was one of the most famous Chinese photographers in South China in the 19th century. He ran photo studios
-  in Guangzhou and Hong Kong, and his'
-why_here_zh: 《Portrait of a Naval Officer》（Lai Fong，1870s）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Portrait of a Naval Officer (Lai Fong, 1870s) adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: Portrait of a Naval Officer（Lai Fong，1870s）出自Lai Fong之手，跨地域，纪实照片。它属于面孔题材，归在人间主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: Portrait of a Naval Officer (Lai Fong, 1870s) is a documentary photograph work from a transregional context
+  on the faces theme, set with the human world works of the sequence. Begin with the overall layout, then move to local detail
+  and surface.
+why_here_zh: 把Portrait of a Naval Officer（Lai Fong，1870s）放进跨地域序列，既补纪实照片样本，也给面孔题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: Portrait of a Naval Officer was chosen to give the transregional sequence a documentary photograph work on the
+  faces theme (Lai Fong, 1870s); it reads well against entries from the same region and from other periods.
 story_routes:
 - myth-epic-fable
 technique_tags:
@@ -112,14 +108,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1870s, for comparison with related works across periods.
+purpose_en: Brings Portrait of a Naval Officer (Lai Fong, 1870s) into the transregional sequence as a documentary photograph
+  reference point for the faces theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1870s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Lai Fong的Portrait of a Naval Officer（1870s）为跨地域序列补上一件纪实照片，可与同代及后世的同类作品对看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Portrait of a Naval Officer](https://photo19c.chenhua.net/photos/1870s/cle-ffc39443-3b5ba95b.jpg)

@@ -70,17 +70,14 @@ note: '一张 2024 年 6 月 16 日凌晨 2 时 24 分拍摄的夜雾照片，�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: a0355dd3fdad6d92dd87af764dfc121aa4c40e841f49af4335f3defffa771fc3
-description_zh: 本页是一件收录于欧洲图像序列的摄影文献《夜雾》，作者或署名为Tero Karppinen from Finland，年代著录为Taken on 16 June 2024, 02:24。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo of night fog taken at 2:24 a.m. on June 16, 2024, taken by Tero Karppinen from Finland, licensed
-  under CC BY 2.0; the title of the source site is "Night Fog".
-
-  The reading of the original note is "Quiet Exam Questions of the Eyes of Black and White": Fog is a natural soft cover,
-  and black and white press the layers into gray scales - a tonal practice in the night fog. Fog turns the distant view into
-  gray and darkens the close-up view. What black and white photography compares is the gradation of gray scale: after the
-  color exits, the tones solo; there is almost no light pollution in the'
-why_here_zh: 《夜雾》（Tero Karppinen from Finland，Taken on 16 June 2024, 02:24）为欧洲序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: (Night Fog) - Flickr - Tero Karppinen.jpg (Tero Karppinen from Finland, Taken on 16 June 2024, 02:24) adds a
-  摄影 sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+description_zh: (Night Fog) - Flickr - Tero Karppinen.jpg（Tero Karppinen from Finland，Taken on 16 June 2024, 02:24）为欧洲的摄影作品，题材属天地，与同序列的技艺主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: '(Night Fog) - Flickr - Tero Karppinen.jpg (Tero Karppinen from Finland, Taken on 16 June 2024, 02:24) is
+  executed in photography and belongs to the cosmos theme of Europe. There is much to compare: the placing of the subject,
+  the handling of empty space and the texture of the material.'
+why_here_zh: 在欧洲序列中，(Night Fog) - Flickr - Tero Karppinen.jpg（Tero Karppinen from Finland，Taken on 16 June 2024, 02:24）被当作摄影与天地题材的样本使用；同地区与跨地域条目都可与它对照，摄影传统在不同年代的变化由此显形。
+why_here_en: Placed in the Europe sequence, (Night Fog) - Flickr - Tero Karppinen.jpg (Tero Karppinen from Finland, Taken
+  on 16 June 2024, 02:24) adds a photography sample and a reference point for the cosmos theme; read with works from the same
+  region and beyond, the thread becomes fuller.
 story_routes:
 - rock-to-canvas
 technique_tags:
@@ -102,8 +99,8 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 摄影 sample to the 欧洲 sequence, dated Taken on 16 June 2024, 02:24, for comparison with related works across
-  periods.
+purpose_en: Within the Europe sequence, (Night Fog) - Flickr - Tero Karppinen.jpg (Tero Karppinen from Finland, Taken on 16
+  June 2024, 02:24) provides a photography point of comparison on the cosmos theme.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -114,10 +111,13 @@ image_bytes: 280111
 image_original_sha256: e6c5207caa4affcc85caa8615df595d240390097be75965530b3f7cafe7b4a92
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件摄影样本，年代著录为Taken on 16 June 2024, 02:24，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看欧洲摄影在这一时期的样子，可以把(Night Fog) - Flickr - Tero Karppinen.jpg（Tero Karppinen from Finland，Taken on 16 June 2024,
+  02:24）与同序列作品对照着读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

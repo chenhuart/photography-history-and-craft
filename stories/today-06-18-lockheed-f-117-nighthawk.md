@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:A_U.S._Air_Force_F-117_Nighthawk_lands_during_Northern_Edge_23-1_at_Joint_Base_Elmendorf-Richardson,_Alaska,_May_10,_2023.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:F-117A_Nighthawks.jpg
 chapters:
 - title: 缘起
   text: F-117在1991年波斯湾战争时发挥了极大的作用。在大约1,300次任务，6,905个飞行小时之中，F-117成功摧毁了1,600个高价值目标，超过全部战略目标的40%。虽然F-117在历次空中攻击任务中表现出其极为重要的价值，但由于军费削减之原因，美国国防部于2006年决定在数年内将所有的F-117退出现役。2008年4月，F-117正式退出作战序列，并于2008年8月进行了它的最后一次飞行。
@@ -39,9 +41,10 @@ chapters:
     caption: F-117夜鹰攻击机 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 77
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 F-117“夜鹰”（英语：F-117 Nighthawk）是美国空军的一种隐身攻击机，也是世界上第一款完全以隐形技术设计的飞机。F-117由洛克希德公司设计生产，它的原型技术直接来源于拥蓝（Have Blue）计划。 F-117在1989年美国入侵巴拿马时第一次投入实战。在这次战役中，两架F-117对巴拿马军方的Río Hato基地发动突袭。然而，由于通信失误，与计划临时被更动之原因，本次作战并不十分成功。

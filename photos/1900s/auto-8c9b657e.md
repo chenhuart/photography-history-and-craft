@@ -87,18 +87,14 @@ note: '一张 1903 年 12 月 17 日的纪实照片：美国北卡罗来纳州�
   看这张照片先找飞行者与地面奔跑者的相对位置，再想那 12 秒：人类离开地面的第一步，被一个救生站站长按在了快门里。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《The Wright Brothers; first powered flight HU98267》，作者或署名为Daniels John T, Kill Devil
-  Hills Life Sa，年代著录为1903。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo taken on December 17, 1903: Over the Kill Devil Hills in Kitty Hawk, North Carolina,
-  USA, the Wright Brothers'' Wright Flyer was making mankind''s first powered, controllable, sustained flight - Orville Wright
-  served as the pilot, and Wilbur Wright followed on the ground. Photograph from the collection of Daniels John T. and Kill
-  Devil Hills Life Saving Station, no. HU98267, now in the Imperial War Museums, public domain via Wikimedia Commons.
-
-  The flight, which lasted about 12 seconds and covered a distance of about 36 meters, was the starting point of aviation
-  history. The p'
-why_here_zh: 《The Wright Brothers; first powered flight HU98267》（Daniels John T, Kill Devil H，1903）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The Wright Brothers; first powered flight HU98267 (Daniels John T, Kill Devil Hills Li, 1903) adds a 纪实照片 sample
-  to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: The Wright Brothers; first powered flight HU98267（Daniels John T, Kill Devil Hills Life Saving Station，1903）——跨地域的纪实照片，街巷题材，列在人间主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: The Wright Brothers; first powered flight HU98267 (Daniels John T, Kill Devil Hills Life Saving Station, 1903)
+  is a work from a transregional context in documentary photograph on the streets theme. Composition, light and the handling
+  of the material all reward a close look; catalogue details follow the source page.
+why_here_zh: 跨地域序列用The Wright Brothers; first powered flight HU98267（Daniels John T, Kill Devil Hills Life Saving Station，1903）来代表纪实照片在街巷题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: The Wright Brothers; first powered flight HU98267 was chosen to give the transregional sequence a documentary
+  photograph work on the streets theme (Daniels John T, Kill Devil Hills Life Saving Station, 1903); it reads well against
+  entries from the same region and from other periods.
 story_routes:
 - sky-sea-mountain-sublime
 technique_tags:
@@ -120,14 +116,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1903, for comparison with related works across periods.
+purpose_en: The Wright Brothers; first powered flight HU98267 (Daniels John T, Kill Devil Hills Life Saving Station, 1903)
+  enters the transregional sequence as a documentary photograph specimen for comparison across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1903，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 跨地域序列的一件纪实照片样本：The Wright Brothers; first powered flight HU98267，1903，可与同地区及跨时段的街巷题材作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![The Wright Brothers; first powered fli](https://photo20c.chenhua.net/photos/1900s/auto-8c9b657e-6811f97b.jpg)

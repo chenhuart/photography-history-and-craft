@@ -85,16 +85,14 @@ note: '一张约 1900 至 1919 年的纪实照片：「Four men and a woman eati
   看这张照片先注意甲板上的饭桌与船的结构：船身、船篷与人的位置——一船人的饭，就在这么一块甲板上；照片记录的是行旅最普通的一餐。 船身、船篷与人的位置——一船人的饭，就在这么一块甲板上；照片记录的是行旅最普通的一餐，也是水路社会的一个日常切片。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于中国图像序列的纪实照片文献《Four men and a woman eating on the deck of a boat, Changde, Hunan, China, ca.190》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo from about 1900 to 1919: "Four men and a woman eating on the deck of a boat, Changde,
-  Hunan, China" - Changde, Hunan, China, four men and a woman eating on the boat. Record from the IMP-YDS archive (no. RG008-358-0008-0039),
-  public domain via Wikimedia Commons. The source log states: "Meal time on board a rather large junk (Chinese sailing ship).
-  Note that the owner''s wife - who had prepared the meal in the ''kitchen'' below deck - was not eating with the men! "
-
-  At the turn of the century, Hunan''s water transportation was dominated by sailing boats and ferries, and dining on'
-why_here_zh: 《Four men and a woman eating on the deck of a boat,》（作者不详（源站未著录），1900）为中国序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Four men and a woman eating on the deck of a boat, Changde, Hunan, Chi (作者不详（源站未著录）, 1900) adds a 纪实照片 sample
-  to the 中国 sequence for comparison across periods, media and visual conventions.
+description_zh: Four men and a woman eating on the deck of a boat, Changde, Hunan, China, ca.1900-1919（佚名，1900）——中国的纪实照片，面孔题材，列在人间主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: Under the human world comes the documentary photograph work Four men and a woman eating on the deck of a boat,
+  Changde, Hunan, China, ca.1900-1919 (an unknown maker, 1900) from China, on the faces theme. Watch how the eye is led, how
+  light and dark are spread, and how the surface of the material reads.
+why_here_zh: 选入Four men and a woman eating on the deck of a boat, Changde, Hunan, China, ca.1900-1919，是为了给中国序列的面孔题材补一件纪实照片（佚名，1900）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: Four men and a woman eating on the deck of a boat, Changde, Hunan, China, ca.1900-1919 (an unknown maker, 1900)
+  is in the China sequence because it turns the faces theme into a documentary photograph image; read with other entries,
+  differences of period and medium come to the fore.
 story_routes:
 - body-fashion-gaze
 technique_tags:
@@ -116,14 +114,17 @@ related:
 - curated-chn-1900-a-cantonese-boat-girl-john-thoms-649d5c
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
-purpose_en: Adds a 纪实照片 sample to the 中国 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Adds a documentary photograph work to the China sequence — Four men and a woman eating on the deck of a boat,
+  Changde, Hunan, China, ca.1900-1919 (an unknown maker, 1900) — for comparison with related entries.
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 中国序列又多了一件纪实照片：Four men and a woman eating on the deck of a boat, Changde, Hunan, China, ca.1900-1919（佚名，1900），可与面孔题材的其他作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Four men and a woman eating on the dec](https://photo20c.chenhua.net/photos/1900s/auto-07caef34-605a20ab.jpg)

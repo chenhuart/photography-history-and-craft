@@ -67,16 +67,14 @@ note: '一张 2019 年 11 月 13 日由 Nancy Wong 拍摄的剧社演出接触�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 80ad297a9cb447386f469154ff02b988876a35bb7f848f694f816d44238838ee
-description_zh: 本页是一件收录于北美图像序列的摄影文献《剧社演出接触印相》，作者或署名为Nancy Wong，年代著录为2019-11-13 01:21:31。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A contact print photo of a theater performance taken by Nancy Wong on November 13, 2019: Record source Wikimedia
-  Commons, licensed under CC BY-SA 4.0. The picture shows a contact print of a performance performed by the San Francisco
-  Asian Theater Company in the 1970s: Box 12A is the protagonist - the arrangement and rhythm are preformed on the print web,
-  and numbering is the language of sequence; in the contact print of performance photography, each frame corresponds to a
-  stage moment, and the editor selects and numbers the frames in narrative order. The print page is the "storyboard" of the
-  p'
-why_here_zh: 《剧社演出接触印相》（Nancy Wong，2019-11-13 01:21:31）为北美序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Contact sheet Honeybucket play.jpg (Nancy Wong, 2019-11-13 01:21:31) adds a 摄影 sample to the 北美 sequence for
-  comparison across periods, media and visual conventions.
+description_zh: Contact sheet Honeybucket play.jpg（Nancy Wong，2019-11-13 01:21:31）收在技艺主题之下，北美，摄影，技艺题材。它可与同地区及跨年代的技艺题材作品对照，看同一种题材怎样被不同的摄影处理。
+description_en: Contact sheet Honeybucket play.jpg, made by Nancy Wong in 2019-11-13 01:21:31, is from North America, in photography,
+  on the 技艺 theme. It sits within craft and the North America sequence, to be read beside works of the same region and of
+  other periods; details follow the source page.
+why_here_zh: 北美序列用Contact sheet Honeybucket play.jpg（Nancy Wong，2019-11-13 01:21:31）来代表摄影在技艺题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: Nancy Wong's Contact sheet Honeybucket play.jpg (2019-11-13 01:21:31) appears in the North America sequence for
+  the texture of its photography and its handling of the 技艺 theme; placed with works from other periods, lines of continuity
+  and break become clearer.
 story_routes:
 - death-afterlife-dream
 technique_tags:
@@ -98,7 +96,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 摄影 sample to the 北美 sequence, dated 2019-11-13 01:21:31, for comparison with related works across periods.
+purpose_en: Adds a photography work to the North America sequence — Contact sheet Honeybucket play.jpg (Nancy Wong, 2019-11-13
+  01:21:31) — for comparison with related entries.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -109,10 +108,12 @@ image_bytes: 433838
 image_original_sha256: 816f21c8aaf23816b10b3194b30ec19b3b6ec59dc381d52e65c58cd7432467ae
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件摄影样本，年代著录为2019-11-13 01:21:31，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Contact sheet Honeybucket play.jpg（Nancy Wong，2019-11-13 01:21:31）收入北美序列，让摄影在这一段年代里有了可比对的一件。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

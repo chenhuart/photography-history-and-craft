@@ -65,9 +65,8 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Prokudin-Gorskii-15.jpg；Public domain；数字复制件。
 description_zh: 普罗库金-戈尔斯基《撒马尔罕的瓜贩》：一名身穿传统中亚长袍与头巾的摊贩站在瓜摊后，圆滚的甜瓜堆成小山，背景是撒马尔罕集市；三色底片把衣料、瓜皮与土墙的黄绿层次保留下来。
-description_en: Prokudin-Gorskii's Melon Vendor in Samarkand shows a vendor in Central Asian dress behind a mound
-  of melons at a bazaar stall, the three-colour process preserving the yellows, greens and earth tones of cloth,
-  fruit and wall.
+description_en: Prokudin-Gorskii's Melon Vendor in Samarkand shows a vendor in Central Asian dress behind a mound of melons
+  at a bazaar stall, the three-colour process preserving the yellows, greens and earth tones of cloth, fruit and wall.
 note: '普罗库金-戈尔斯基《撒马尔罕的瓜贩》：一名身穿传统中亚长袍与头巾的摊贩站在瓜摊后，圆滚的甜瓜堆成小山，背景是撒马尔罕集市；三色底片把衣料、瓜皮与土墙的黄绿层次保留下来。
 
 
@@ -79,11 +78,11 @@ note: '普罗库金-戈尔斯基《撒马尔罕的瓜贩》：一名身穿传统
 
   本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入中亚市集日常的早期彩色摄影样本，补足中亚影像偏重古迹与建筑的缺口。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先看取景、人物姿态、服饰与环境细节，再核对来源页所记摄影者、年代、工艺与收藏信息，并注意摄影者与被摄者之间的观看关系。'
 purpose_zh: 补入中亚市集日常的早期彩色摄影样本，补足中亚影像偏重古迹与建筑的缺口。
-purpose_en: Adds an early colour image of everyday Central Asian market life, balancing the region's emphasis on
-  monuments and architecture.
+purpose_en: Adds an early colour image of everyday Central Asian market life, balancing the region's emphasis on monuments
+  and architecture.
 why_here_zh: 站内中亚照片以撒马尔罕古迹、街道与地理调查为主，缺少市集劳动者的近景；这件瓜贩像把普通商贩、甜瓜与长袍色彩放到画面中心，能补“日常/劳作/贸易”线索，也展示早期彩色摄影如何进入边疆市集。
-why_here_en: Central Asian photographs were mostly monuments, streets and surveys; this vendor close-up puts everyday
-  labour, fruit and dress at the centre, adding daily life and trade threads to early colour photography.
+why_here_en: Central Asian photographs were mostly monuments, streets and surveys; this vendor close-up puts everyday labour,
+  fruit and dress at the centre, adding daily life and trade threads to early colour photography.
 story_routes:
 - social-documentary
 - orientalism-countergaze
@@ -129,15 +128,14 @@ license_snapshot:
   credit: This image  is available from the United States  Library of Congress 's  Prints and Photographs division   under
     the digital ID  ppmsc.03949 .  This tag does not indicate the copyright status of the attached work.  A normal  copyright
     tag  is still required.   See  Commons:Licensing .
-  description: Prokudin-Gorskii's Melon Vendor in Samarkand shows a vendor in Central Asian dress behind a mound
-    of melons at a bazaar stall, the three-colour process preserving the yellows, greens and earth tones of cloth,
-    fruit and wall.
+  description: Prokudin-Gorskii's Melon Vendor in Samarkand shows a vendor in Central Asian dress behind a mound of melons
+    at a bazaar stall, the three-colour process preserving the yellows, greens and earth tones of cloth, fruit and wall.
   date_original: 1905–1915
   source_ref: File:Prokudin-Gorskii-15.jpg
   file_or_record: File:Prokudin-Gorskii-15.jpg
 evidence:
-  claim: 'Melon Vendor in Samarkand (1905–1915), Sergei Prokudin-Gorskii; Library of Congress, Washington, D.C.
-    (Prokudin-Gorskii Collection); source: Wikimedia Commons file page and license metadata.'
+  claim: 'Melon Vendor in Samarkand (1905–1915), Sergei Prokudin-Gorskii; Library of Congress, Washington, D.C. (Prokudin-Gorskii
+    Collection); source: Wikimedia Commons file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
   catalog_id: File:Prokudin-Gorskii-15.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Prokudin-Gorskii-15.jpg
@@ -153,6 +151,10 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+year_audit_round: 45
+year_audit_class: mismatch
+year_audit_note: Commons DateTimeOriginal 为 between 1905 and 1915date QS:P,+1950-00-00T00:00:00Z/7,P1319,+1905-00-00T00:00:0（年
+  1905），与记录年份 1910 不一致，待核。
 ---
 
 ## 中文

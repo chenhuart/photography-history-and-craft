@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Verbridge1.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:2011-10-23-queen-mary-2-mast-under-verrazano-narrows-bridge.jpg
 chapters:
 - title: 缘起
   text: 纽约市政府握有韦拉札诺海峡大桥拥有权，桥本身是由大都会运输署下属的三区桥梁暨隧道管理局（Triborough Bridge and Tunnel Authority，但实际上营运时是以MTA Bridges and Tunnels（大都会运输署桥梁暨隧道管理局）的名义对外）所维护及管理。278号州际公路经由此桥自史泰登岛跨入布鲁克林连接至高恩努斯高速公路（Gowanus
@@ -44,9 +46,10 @@ chapters:
     caption: 韦拉札诺海峡大桥 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 81
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 韦拉札诺海峡大桥（英语：Verrazzano-Narrows Bridge）是一条位于美国纽约州纽约市的桥梁，以双层结构的悬索桥横跨纳罗斯水道来连接纽约市的史泰登岛与布鲁克林。此桥是以意大利探险家乔凡尼·达·韦拉札诺来命名的，韦拉札诺是有纪录以来第一个进入纽约港以及哈德逊河的欧洲探险家。其最长跨距为1,290米（4,232英尺），在1964年完工之初为全世界最长的悬索桥。直到1981年，现今其跨距排名全世界第十，但是仍然还是美国境内最大的悬索桥。其高耸的塔架可以在纽约大都会区大多数地方看到。这条桥的完工为纽约市地区的区域高速公路系统提供了最后的一个连接的环节，并对于新泽西州直通长岛与肯尼迪机场、减缓曼哈顿公路的拥挤车流，有相当大的贡献。 此外，每年举办的纽约市马拉松竞赛即以此处为起点，另外大部分要进入纽约港的货船或是游艇都必须经过此桥下方的航道。

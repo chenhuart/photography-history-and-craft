@@ -64,17 +64,17 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Samurai with sword.jpg；Public domain；数字复制件。
-description_zh: 在东南亚的东南亚历史摄影脉络里，《Samurai with sword》（Felice Beato，约1860年）是一件以蛋白印相完成的日常题材作品。读图时可以把它当作一次视觉选择的记录：画面保留了哪些细节、舍弃了哪些信息，蛋白印相的材质又如何改变观看节奏，都可以与来源页的档案说明互相印证。
-description_en: Samurai with sword (Felice Beato, c. 1860) is a Albumen print work from Southeast Asia, placed within Historical
-  photography of Southeast Asia and centred on the theme of everyday life. Look first at the organisation of the picture and
-  the handling of materials, then return to the source page for title, medium and collection details.
-note: 在东南亚的东南亚历史摄影脉络里，《Samurai with sword》（Felice Beato，约1860年）是一件以蛋白印相完成的日常题材作品。读图时可以把它当作一次视觉选择的记录：画面保留了哪些细节、舍弃了哪些信息，蛋白印相的材质又如何改变观看节奏，都可以与来源页的档案说明互相印证。
-purpose_zh: 为东南亚序列补充一件蛋白印相样本，扩展该地区在1860年前后的图像脉络，并与相关作品形成对读。
-purpose_en: Adds a Albumen print sample to the Southeast Asia sequence, broadening the region's visual record around 1860
-  and supporting comparison with related works.
-why_here_zh: 《Samurai with sword》（Felice Beato，约1860年）纳入东南亚图像序列，作为蛋白印相与日常题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察东南亚历史摄影在不同年代与媒介条件下的延续与变化。
-why_here_en: In the Southeast Asia sequence, Samurai with sword (Felice Beato, 1860) serves as a Albumen print example of
-  everyday life imagery and a point of comparison with related works from the same region and across regions.
+description_zh: 《Samurai with sword》（Felice Beato，1860）为东南亚的蛋白印相作品，题材属日常，与同序列的人间主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: Samurai with sword (Felice Beato, 1860) — albumen print from Southeast Asia, daily life theme, listed under
+  the human world. Composition, light and material can all serve as entry points for comparison with other works in the sequence.
+note: 《Samurai with sword》（Felice Beato，1860）为东南亚的蛋白印相作品，题材属日常，与同序列的人间主题作品并置。可先看整体布局，再看局部细节与材料质感。
+purpose_zh: 《Samurai with sword》（Felice Beato，1860）收入东南亚序列，让蛋白印相在这一段年代里有了可比对的一件。
+purpose_en: Samurai with sword (Felice Beato, 1860) is added to the Southeast Asia sequence for its albumen print treatment
+  of the daily life theme.
+why_here_zh: 《Samurai with sword》（Felice Beato，1860）进入东南亚序列，补的是蛋白印相与日常题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: In the Southeast Asia sequence, Samurai with sword (Felice Beato, 1860) is used as an albumen print sample of
+  the daily life theme; entries from the same region and from elsewhere can be set against it, making shifts in photography
+  tradition visible.
 story_routes:
 - landscape-empire-survey
 - social-documentary
@@ -148,26 +148,32 @@ commons_verification:
   license: Public domain
   object_name: Samurai with sword
   description: Armoured samurai with sword and dagger
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+year_audit_round: 45
+year_audit_class: matched_with_time
+year_audit_note: Commons DateTimeOriginal 为带时分的拍摄/上传时间（circa 1860date QS:P,+1860-00-00T00:00:00Z/9,P1480,Q5727902），记录年份 1860
+  疑取自该日期；创作年代待核。
 ---
 
 ## 中文
 
 ![《Samurai with sword》](https://photo19c.chenhua.net/photos/1860s/curated-sea-1860-samurai-with-sword-e86821-b6f56575.jpg)
 
-在东南亚的东南亚历史摄影脉络里，《Samurai with sword》（Felice Beato，约1860年）是一件以蛋白印相完成的日常题材作品。读图时可以把它当作一次视觉选择的记录：画面保留了哪些细节、舍弃了哪些信息，蛋白印相的材质又如何改变观看节奏，都可以与来源页的档案说明互相印证。
+《Samurai with sword》（Felice Beato，1860）为东南亚的蛋白印相作品，题材属日常，与同序列的人间主题作品并置。可先看整体布局，再看局部细节与材料质感。
 
 东南亚的图像历史跨越多种媒介、语言与政治共同体。蛋白印相作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 东南亚绘画传统横跨大陆与群岛：蒲甘、阿瑜陀耶、吴哥与爪哇的寺观壁画，越南绢画与漆画，马来与印尼宫廷图像，菲律宾宗教画和19世纪学院派，以及20世纪民族独立后的现代绘画。岛屿海洋贸易、印度化、伊斯兰化、西班牙与荷兰殖民体系及本地宫廷赞助共同塑造了多样风格。
 
-本条目为尘画全球绘画史与摄影史扩充计划（2026-12-29）收录条目，目的是补入东南亚的蛋白印相样本，用于扩展该地区在1860年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+资料来源：维基共享资源文件页与许可元数据（2026-12-29 核对）。题名、作者、年代与材质均依该页著录，原作版权状态见来源页。本页不主张对公版或开放许可原作的新版权，亦不作为真伪、断代或归属的最终鉴定。
 
 ## English
 
 ![Samurai with sword](https://photo19c.chenhua.net/photos/1860s/curated-sea-1860-samurai-with-sword-e86821-b6f56575.jpg)
 
-Samurai with sword (Felice Beato, c. 1860) is a Albumen print work from Southeast Asia, placed within Historical photography of Southeast Asia and centred on the theme of everyday life. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+Samurai with sword (Felice Beato, 1860) — albumen print from Southeast Asia, daily life theme, listed under the human world. Composition, light and material can all serve as entry points for comparison with other works in the sequence.
 
 The visual history of Southeast Asia spans many media, languages and political communities. Albumen print works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 
-The record was added in the 29 December 2026 global painting-history expansion and photography companion batch to broaden coverage of 东南亚. It is compiled from the Wikimedia Commons file page and its license metadata (checked 29 December 2026); image rights follow the source page's marking (Public domain). The record does not claim a new copyright in the underlying work and is not a final attribution or dating judgement. Look first at framing, pose, dress and setting, then verify photographer, date, process and collection on the source page, attending to the relation between photographer and sitter.
+Compiled from the Wikimedia Commons file page and its licence metadata (checked 29 December 2026). Catalogue details follow that page; the underlying work's rights status is as marked at the source. This page claims no new copyright in the public-domain or openly licensed work and offers no final attribution or dating judgement.

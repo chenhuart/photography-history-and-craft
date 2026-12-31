@@ -69,15 +69,16 @@ note: '一张 1870 年拍摄的犹他州达格特县布朗斯霍洛绿河立体�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 830bb38728f72f34cdfa759d3a3c900593b8b74879966c55757bb45711f3d79a
-description_zh: 本页是一件收录于北美图像序列的立体照片文献《绿河立体照片视图》，作者或署名为U.S. Geological Survey，年代著录为Taken in 1870。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1870 stereogram of the Browns Hollow Green River in Daggett County, Utah: Attribution to the U.S. Geological
-  Survey. Source: Wikimedia Commons, public domain. The pictures show the direction of river valleys, rock walls and rivers
-  - this type of photos comes from the tradition of survey photography in the American West: geological survey teams and survey
-  photography teams use photos to document remote areas. The three-dimensional version allows these files to obtain depth
-  information, allowing viewers to "walk into" the canyon; for readers in the east, the West in the three-dimensional phot'
-why_here_zh: 《绿河立体照片视图》（U.S. Geological Survey，Taken in 1870）为北美序列提供一件立体照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Green River, in Browns Hole Daggett County, Utah 1870 (Stereoscopic vi (U.S. Geological Survey, Taken in 1870)
-  adds a 立体照片 sample to the 北美 sequence for comparison across periods, media and visual conventions.
+description_zh: 北美的风景题材作品Green River, in Browns Hole Daggett County, Utah 1870 (Stereoscopic view) (30464449182).jpg（U.S.
+  Geological Survey，Taken in 1870）以立体照片完成。读这张图时不妨留意主体的安排、背景的衬托，以及立体照片特有的质感与痕迹。
+description_en: Under history comes the stereograph work Green River, in Browns Hole Daggett County, Utah 1870 (Stereoscopic
+  view) (30464449182).jpg (U.S. Geological Survey, Taken in 1870) from North America, on the landscape theme. Watch how the
+  eye is led, how light and dark are spread, and how the surface of the material reads.
+why_here_zh: Green River, in Browns Hole Daggett County, Utah 1870 (Stereoscopic view) (30464449182).jpg（U.S. Geological Survey，Taken
+  in 1870）之所以在北美序列里，是因为它把风景题材做成了立体照片的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: In the North America sequence, Green River, in Browns Hole Daggett County, Utah 1870 (Stereoscopic view) (30464449182).jpg
+  (U.S. Geological Survey, Taken in 1870) serves as an example of stereograph and landscape imagery; set against works from
+  the same region and elsewhere, it shows how photography conventions carried on and changed over time.
 story_routes:
 - pilgrimage-trade-court
 technique_tags:
@@ -99,7 +100,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 立体照片 sample to the 北美 sequence, dated Taken in 1870, for comparison with related works across periods.
+purpose_en: Adds U.S. Geological Survey's Green River, in Browns Hole Daggett County, Utah 1870 (Stereoscopic view) (30464449182).jpg
+  (Taken in 1870) to the North America sequence as a further stereograph sample to read alongside related works.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 19century
@@ -110,10 +112,13 @@ image_bytes: 390451
 image_original_sha256: a7b18406de2f25f81474e57cc9263daafdf636184dbe529e17915081fcbb8d07
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件立体照片样本，年代著录为Taken in 1870，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Green River, in Browns Hole Daggett County, Utah 1870 (Stereoscopic view) (30464449182).jpg（U.S. Geological Survey，Taken
+  in 1870）是北美序列新收的立体照片样本，可与历史主题下的其他作品互看。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

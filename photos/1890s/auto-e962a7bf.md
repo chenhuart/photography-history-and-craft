@@ -85,17 +85,14 @@ note: '一张 1893 年的纪实照片：「A room in the New England Cabin – C
   看这张照片先注意房间的透视与陈设的布局：一间「农舍」被原样搬进博览会，家具与壁炉的位置就是策展的语言——地区叙事，是用一间屋子讲的。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《A room in the New England Cabin - Chicago World's Fair 1893》，作者或署名为Aussie~mobs，年代著录为1893。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1893 documentary photo: “A room in the New England Cabin – Chicago World’s Fair”—A room in the “New England
-  Cabin” at the Chicago World’s Fair. From the Exhibition Catalog of the World''s Fair by J. W. Buel, published by the Historical
-  Publishing Company, January 1894, in the public domain via Wikimedia Commons. At the 1893 Columbian Exposition, states and
-  nations used architecture to narrate their identities.
-
-  The "New England Cottage" is an exhibition house built in the style of a traditional New England house: a farmhouse-like
-  interior space that displays the architectural traditions and l'
-why_here_zh: 《A room in the New England Cabin - Chicago World's 》（Aussie~mobs，1893）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: A room in the New England Cabin - Chicago World's Fair 1893 (Aussie~mobs, 1893) adds a 纪实照片 sample to the 北美
-  sequence for comparison across periods, media and visual conventions.
+description_zh: A room in the New England Cabin - Chicago World's Fair 1893由Aussie~mobs作于1893，北美，纪实照片，街巷题材。它被放进人间主题与北美序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: A documentary photograph work from North America, A room in the New England Cabin - Chicago World's Fair 1893
+  (Aussie~mobs, 1893) presents the streets theme under the human world. Find where the eye settles first, then see how the
+  documentary photograph surface changes the pace of looking.
+why_here_zh: A room in the New England Cabin - Chicago World's Fair 1893（Aussie~mobs，1893）之所以在北美序列里，是因为它把街巷题材做成了纪实照片的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: 'Adding A room in the New England Cabin - Chicago World''s Fair 1893 (Aussie~mobs, 1893) to the North America
+  sequence has to do with documentary photograph and streets: it gives this thread one more comparable work and gives transregional
+  comparison a foothold.'
 story_routes:
 - body
 technique_tags:
@@ -117,14 +114,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1893, for comparison with related works across periods.
+purpose_en: A room in the New England Cabin - Chicago World's Fair 1893 (Aussie~mobs, 1893) enters the North America sequence
+  as a documentary photograph specimen for comparison across periods.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1893，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 在北美街巷线索里加入A room in the New England Cabin - Chicago World's Fair 1893（Aussie~mobs，1893），作为纪实照片的一例与同序列作品互证。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![A room in the New England Cabin - Chic](https://photo19c.chenhua.net/photos/1890s/auto-e962a7bf-5556e53a.jpg)

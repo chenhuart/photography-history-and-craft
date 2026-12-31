@@ -87,17 +87,16 @@ note: '一张约 1890 至 1930 年间的玻璃干版幻灯正片：「De gelaars
   看这张正片先注意玻璃的质感与边缘的片框痕迹：手指捏得住的那一小块玻璃，装着一整个童话——在屏幕时代之前，故事的「画面」是这样的物质。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Diapositief glaspositief toverlantaarnplaat – reeks 010.975 – De gelaarsde kat (》，作者或署名为作者不详（源站未著录），年代著录为1890。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A glass dry slide slide print from about 1890 to 1930: "De gelaarsde kat" series No. 3. The source record
-  states that the size is 8.5 cm high and 10 cm wide. The original type is a slide slide (diapositief). It is a digital asset
-  collected by the MAS Museum in the Netherlands. The author is unknown. It is open to the public through Wikimedia Commons,
-  CC0.
-
-  "De gelaarsde kat" is the title of "Puss in Boots" - a widely circulated fairy tale. Slide films were the core carrier of
-  family and community entertainment before the popularization of electric lighting: photographers or slide makers photogr'
-why_here_zh: 《Diapositief glaspositief toverlantaarnplaat – reek》（作者不详（源站未著录），1890）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Diapositief glaspositief toverlantaarnplaat – reeks 010.975 – De gelaa (作者不详（源站未著录）, 1890) adds a 纪实照片 sample
-  to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: Diapositief glaspositief toverlantaarnplaat – reeks 010.975 – De gelaarsde kat (4e verz.) – nr. 3, asset aNrhPJgQKhVmLXmTJ8EDx6Wu（佚名，1890）以纪实照片完成，属于跨地域的街巷题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: The transregional work Diapositief glaspositief toverlantaarnplaat – reeks 010.975 – De gelaarsde kat (4e
+  verz.) – nr. 3, asset aNrhPJgQKhVmLXmTJ8EDx6Wu (an unknown maker, 1890) is made in documentary photograph. Note the arrangement
+  of the subject, the setting behind it, and the grain and marks particular to the documentary photograph.
+why_here_zh: 跨地域序列用Diapositief glaspositief toverlantaarnplaat – reeks 010.975 – De gelaarsde kat (4e verz.) – nr. 3, asset
+  aNrhPJgQKhVmLXmTJ8EDx6Wu（佚名，1890）来代表纪实照片在街巷题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: 'Two things secure Diapositief glaspositief toverlantaarnplaat – reeks 010.975 – De gelaarsde kat (4e verz.)
+  – nr. 3, asset aNrhPJgQKhVmLXmTJ8EDx6Wu (an unknown maker, 1890) its place in the transregional sequence: its documentary
+  photograph medium and its comparability on the streets theme; set with works from elsewhere, photography traditions can
+  be seen in flux.'
 story_routes:
 - war-disaster-witness
 technique_tags:
@@ -119,14 +118,18 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1890, for comparison with related works across periods.
+purpose_en: Adds a documentary photograph work to the transregional sequence — Diapositief glaspositief toverlantaarnplaat
+  – reeks 010.975 – De gelaarsde kat (4e verz.) – nr. 3, asset aNrhPJgQKhVmLXmTJ8EDx6Wu (an unknown maker, 1890) — for comparison
+  with related entries.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1890，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Diapositief glaspositief toverlantaarnplaat – reeks 010.975 – De gelaarsde kat (4e verz.) – nr. 3, asset aNrhPJgQKhVmLXmTJ8EDx6Wu为跨地域序列的纪实照片注脚：佚名，1890，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Diapositief glaspositief toverlantaarn](https://photo19c.chenhua.net/photos/1890s/auto-cc3f282a-a338b7bc.jpg)

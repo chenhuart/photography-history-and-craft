@@ -80,17 +80,14 @@ note: '一张 1895 年 6 月 19 日的工程纪实照片：图上题注为「Loc
   看这张照片先找闸室的墙基与正在砌筑的墙面，再看工地上的工具与材料堆场——十九世纪的基建照片，读的就是这种按部就班的秩序。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于中国图像序列的纪实照片文献《Photograph with caption "Lock 5, Forming of N. Wall, June 19, (18)95." - NARA - 》，作者或署名为作者不详（源站未著录），年代著录为1895。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo of the project on June 19, 1895: The caption on the picture is "Lock 5, Forming of N.
-  Wall" - the No. 5 ship lock and the north wall are being constructed. Record from the National Archives and Archives of
-  the United States (NARA), accession number 282352, unknown author, open via Wikimedia Commons, public domain.
-
-  The end of the 19th century was an era of intensive canal and waterway projects: the ship lock was a water level ladder
-  on the waterway. The ship''s side was filled with water and released water to rise and fall step by step. The walls of the
-  lock chamber had to wi'
-why_here_zh: 《Photograph with caption "Lock 5, Forming of N. Wal》（作者不详（源站未著录），1895）为中国序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Photograph with caption "Lock 5, Forming of N. Wall, June 19, (18)95." (作者不详（源站未著录）, 1895) adds a 纪实照片 sample
-  to the 中国 sequence for comparison across periods, media and visual conventions.
+description_zh: 作为中国的一件纪实照片，Photograph with caption "Lock 5, Forming of N. Wall, June 19, (18)95." - NARA - 282352（佚名，1895）把街巷题材放在人间主题里呈现。看画面时可先找到视线落点，再看纪实照片的材质怎样改变观看的节奏。
+description_en: Under the human world comes the documentary photograph work Photograph with caption "Lock 5, Forming of N.
+  Wall, June 19, (18)95." - NARA - 282352 (an unknown maker, 1895) from China, on the streets theme. Watch how the eye is
+  led, how light and dark are spread, and how the surface of the material reads.
+why_here_zh: 中国序列收下Photograph with caption "Lock 5, Forming of N. Wall, June 19, (18)95." - NARA - 282352（佚名，1895），看的是它以纪实照片处理街巷题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: 'Adding Photograph with caption "Lock 5, Forming of N. Wall, June 19, (18)95." - NARA - 282352 (an unknown maker,
+  1895) to the China sequence has to do with documentary photograph and streets: it gives this thread one more comparable
+  work and gives transregional comparison a foothold.'
 story_routes:
 - gold-screen-decoration
 technique_tags:
@@ -112,14 +109,17 @@ related:
 - curated-chn-1900-a-cantonese-boat-girl-john-thoms-649d5c
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
-purpose_en: Adds a 纪实照片 sample to the 中国 sequence, dated 1895, for comparison with related works across periods.
+purpose_en: Within the China sequence, Photograph with caption "Lock 5, Forming of N. Wall, June 19, (18)95." - NARA - 282352
+  (an unknown maker, 1895) provides a documentary photograph point of comparison on the streets theme.
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件纪实照片样本，年代著录为1895，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Photograph with caption "Lock 5, Forming of N. Wall, June 19, (18)95." - NARA - 282352（佚名，1895）是中国序列新收的纪实照片样本，可与人间主题下的其他作品互看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Photograph with caption "Lock 5, Formi](https://photo19c.chenhua.net/photos/1890s/auto-d2184cab-e1f0575f.jpg)

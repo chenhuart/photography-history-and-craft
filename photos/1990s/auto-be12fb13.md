@@ -79,17 +79,14 @@ note: '一帧 1998 年 12 月的航天影像：以厚重云层为背景，俄罗
   补充：画面中云海铺底，曙光号与统一号一前一后，轨道器在前景；帧编号 GPN-2000-001043，出自 NASA 档案影像。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《Rendezvous with Zarya - GPN-2000-001043》，作者或署名为NASA，年代著录为1998-12。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A space image from December 1998: With thick clouds as the background, the Russian-made FGB (Zayar) is approaching
-  the space shuttle Endeavor and the American Node 1 "Unity" in the foreground, STS-88 mission, number GPN-2000-001043, record
-  signature NASA, public domain. The source standing record states: The crew in the Endeavor cabin is preparing the robotic
-  arm to capture the Dawn, waiting for a carefully choreographed rendezvous "dance".
-
-  The clouds were used as a backdrop: the rendezvous occurred in a daytime orbit, and the sea of ​​clouds became the spacecraft''s
-  only reference. This image'
-why_here_zh: 《Rendezvous with Zarya - GPN-2000-001043》（NASA，1998-12）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Rendezvous with Zarya - GPN-2000-001043 (NASA, 1998-12) adds a 航天影像 sample to the 太空 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Rendezvous with Zarya - GPN-2000-001043（NASA，1998-12）以航天影像完成，属于太空的远方题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: 'Rendezvous with Zarya - GPN-2000-001043 (NASA, 1998-12) sits under the cosmos: space, spaceflight image,
+  distance theme. It can be set against works on the distance theme from other periods to see how a different spaceflight
+  image treats the same subject.'
+why_here_zh: Rendezvous with Zarya - GPN-2000-001043（NASA，1998-12）之所以在太空序列里，是因为它把远方题材做成了航天影像的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: NASA's Rendezvous with Zarya - GPN-2000-001043 (1998-12) appears in the space sequence for the texture of its
+  spaceflight image and its handling of the distance theme; placed with works from other periods, lines of continuity and
+  break become clearer.
 story_routes:
 - war-disaster-witness
 technique_tags:
@@ -111,14 +108,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1998-12, for comparison with related works across periods.
+purpose_en: Brings Rendezvous with Zarya - GPN-2000-001043 (NASA, 1998-12) into the space sequence as a spaceflight image
+  reference point for the distance theme.
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1998-12，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Rendezvous with Zarya - GPN-2000-001043（1998-12）放在太空天地主题下，作为航天影像样本与同序列作品互参。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Rendezvous with Zarya - GPN-2000-001043](https://photo20c.chenhua.net/photos/1990s/auto-be12fb13-54e355f6.jpg)

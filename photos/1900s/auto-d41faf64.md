@@ -83,17 +83,13 @@ note: '一张 1900 年 5 月的纪实照片：波罗的海沿岸船厂的下水�
   看这张照片先找船名与下水架：战列舰的体量要靠船厂的吊车来衬托；再看人群的位置——下水仪式的观众席就是工业时代的看台。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Baltic shipyard launch》，作者或署名为Karl Bulla，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo from May 1900: the launching ceremony of the battleship "Pobeda" (Victory) at a shipyard
-  on the Baltic Sea coast. Record signed by Karl Bulla, source Wikimedia Commons, public domain; the source site notes that
-  the image is from the Russian magazine "Niva", Issue 21, page 424a, May 20, 1900, scanned and digitized from the paper version
-  in 2007.
-
-  Karl Bulla was a German photographer who was active in Russia at the turn of the century. He was famous for photographing
-  Russian social and industrial scenes. This shipyard launching photo is one of his masterpieces. The launching o'
-why_here_zh: 《Baltic shipyard launch》（Karl Bulla，1900）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Baltic shipyard launch (Karl Bulla, 1900) adds a 纪实照片 sample to the 欧洲 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: Baltic shipyard launch（Karl Bulla，1900）为欧洲的纪实照片作品，题材属街巷，与同序列的人间主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: Baltic shipyard launch (Karl Bulla, 1900) is a documentary photograph work from Europe, belonging to the streets
+  theme under the human world. Look first at how the subject is arranged and how the surface of the documentary photograph
+  is handled; title, maker and date follow the source record.
+why_here_zh: 欧洲序列用Baltic shipyard launch（Karl Bulla，1900）来代表纪实照片在街巷题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: 'Baltic shipyard launch (Karl Bulla, 1900) joins the Europe sequence because it pairs documentary photograph
+  with the streets theme: it can be read against entries from other periods and other regions alike.'
 story_routes:
 - baroque-global
 technique_tags:
@@ -115,14 +111,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Baltic shipyard launch (Karl Bulla, 1900) enters the Europe sequence as a documentary photograph specimen for
+  comparison across periods.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为欧洲序列添一件纪实照片：Baltic shipyard launch，Karl Bulla，1900——可与跨年代条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Baltic shipyard launch](https://photo20c.chenhua.net/photos/1900s/auto-d41faf64-e2ac2db6.jpg)

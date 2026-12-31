@@ -78,17 +78,14 @@ note: '一张 1918 年 3 月 14 日的新闻照片：护士伊迪丝·卡维尔�
   来源为奥克兰图书馆数位收藏，公有领域。看这张照片先注意雕像的基座铭文与人物的站姿：纪念性雕塑的语法在这里一目了然——基座的高度、人物的衣褶与视线方向，都在说『这是一位值得被记住的人』；照片作为新闻影像，记录的是雕像落成或瞻仰的场合。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《PStatue of Nurse Edith Cavell, 1918》，作者或署名为Auckland Weekly News，年代著录为1918。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A press photo from March 14, 1918: Memorial statue of nurse Edith Cavell. Record from Auckland''s Weekly
-  News, held in the Auckland Library Digital Collection (No. 234083), open to the public domain via Wikimedia Commons.
-
-  Cavell was a Belgian nurse who was executed by the Germans (October 1915) for assisting Allied soldiers to escape during
-  World War I. Her murder became an important event in the Allied propaganda; commemorative statues were erected in many places
-  around 1918. This photo from New Zealand records the scene of the statue - a nurse''s name was cast in bronze, becoming
-  a public symb'
-why_here_zh: 《PStatue of Nurse Edith Cavell, 1918》（Auckland Weekly News，1918）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: PStatue of Nurse Edith Cavell, 1918 (Auckland Weekly News, 1918) adds a 纪实照片 sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: PStatue of Nurse Edith Cavell, 1918（Auckland Weekly News，1918）是跨地域的一件纪实照片作品，题材属街巷，归在人间主题之下。看的时候可留意它怎样安排画面主体、如何处理纪实照片的表面与层次；题名、作者与年代均依来源页著录。
+description_en: PStatue of Nurse Edith Cavell, 1918 (Auckland Weekly News, 1918) is a documentary photograph work from a transregional
+  context, belonging to the streets theme under the human world. Look first at how the subject is arranged and how the surface
+  of the documentary photograph is handled; title, maker and date follow the source record.
+why_here_zh: PStatue of Nurse Edith Cavell, 1918归入跨地域序列，着眼点在纪实照片与街巷两个面向：1918的这件作品可与同序列跨时段条目对照，也让跨地域摄影的脉络多一个坐标。
+why_here_en: 'PStatue of Nurse Edith Cavell, 1918 (Auckland Weekly News, 1918) joins the transregional sequence because it
+  pairs documentary photograph with the streets theme: it can be read against entries from other periods and other regions
+  alike.'
 story_routes:
 - mountains-landscape
 technique_tags:
@@ -110,14 +107,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1918, for comparison with related works across periods.
+purpose_en: Brings PStatue of Nurse Edith Cavell, 1918 (Auckland Weekly News, 1918) into the transregional sequence as a documentary
+  photograph reference point for the streets theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1918，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把PStatue of Nurse Edith Cavell, 1918（1918）放在跨地域人间主题下，作为纪实照片样本与同序列作品互参。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![PStatue of Nurse Edith Cavell, 1918](https://photo20c.chenhua.net/photos/1910s/auto-cb2c852c-1784589e.jpg)

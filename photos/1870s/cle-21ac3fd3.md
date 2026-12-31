@@ -74,17 +74,13 @@ note: '一张 1876 年的纪实照片：「囚犯的栖身之所」（英文原�
   看这张照片先看空间：人物的栖身处如何被交代——床铺、杂物与墙面的关系；再看光线从哪里来——纪实影像的诚实，往往就在这一束光里。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《A Convict's Home》，作者或署名为John Thomson，年代著录为1876。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo from 1876: "The Prisoner''s Place" (the original English title contains a possessive
-  apostrophe and is omitted from the record) - the prisoner''s shelter. Recorded signed as John Thomson (Scotland, 1837–1921),
-  from Cleveland Museum of Art, Collection No. 1974.48, open CC0 1.0. The source station is recorded in a simplified form,
-  and the pictures are described in accordance with the title and the conventions of this batch of photos.
-
-  Thomson was a pioneering Scottish photographer who traveled throughout East Asia in the 1870s and also photographed the
-  lower classes of the stree'
-why_here_zh: 《A Convict's Home》（John Thomson，1876）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: A Convict's Home (John Thomson, 1876) adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods, media
-  and visual conventions.
+description_zh: A Convict's Home（John Thomson，1876）是一件跨地域纪实照片作品，题材为街巷。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: A Convict's Home (John Thomson, 1876) — documentary photograph from a transregional context, streets theme,
+  listed under the human world. Composition, light and material can all serve as entry points for comparison with other works
+  in the sequence.
+why_here_zh: 跨地域序列收下A Convict's Home（John Thomson，1876），看的是它以纪实照片处理街巷题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: 'A Convict''s Home (John Thomson, 1876) joins the transregional sequence because it pairs documentary photograph
+  with the streets theme: it can be read against entries from other periods and other regions alike.'
 story_routes:
 - death-afterlife-dream
 technique_tags:
@@ -106,14 +102,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1876, for comparison with related works across periods.
+purpose_en: A Convict's Home (John Thomson, 1876) fills a documentary photograph place in the transregional sequence, allowing
+  comparison of composition and materials.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1876，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 跨地域序列又多了一件纪实照片：A Convict's Home（John Thomson，1876），可与街巷题材的其他作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![A Convict's Home](https://photo19c.chenhua.net/photos/1870s/cle-21ac3fd3-1f9a369c.jpg)

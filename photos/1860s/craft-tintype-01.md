@@ -7,7 +7,7 @@ review_status: clean
 title: Sgt. Samuel Smith, African American soldier in Union uniform with wife and two daughters.jpg
 title_zh: 联邦军士兵塞缪尔·史密斯锡版照
 year: 1863
-date_label: between 1863 and 1865 date QS:P571,+1863-00-00T00:00:00Z/8,P
+date_label: 1863–1865
 era: 19世纪
 kind: 历史影像
 theme: 历史
@@ -70,15 +70,14 @@ note: '一张 1863 至 1865 年间拍摄的联邦军非裔美国士兵塞缪尔�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 44eb8cf95c3d2cde68dcbf080d3d243d460260ce8bbbf56aa94d7acac91acc20
-description_zh: 本页是一件收录于北美图像序列的锡版文献《联邦军士兵塞缪尔·史密斯锡版照》，作者或署名为unattributed，年代著录为between 1863 and 1865 date QS:P571,+1863。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A tintype portrait of Samuel Smith, an African-American soldier in the Union Army, with his wife and daughter,
-  taken between 1863 and 1865: Unattributed record, Wikimedia Commons, Public Domain. In the picture, Smith is wearing a Union
-  Army uniform, with his wife and two daughters in the frame. During the Civil War, tintype photos were the main form of taking
-  photos of soldiers and their families: they were cheap, durable, and easy to carry. The tinplate process involves applying
-  wet collodion to a thin iron sheet and exposing and developing it on the spot to obtain a positive image that can b'
-why_here_zh: 《联邦军士兵塞缪尔·史密斯锡版照》（unattributed，between 1863 and 1865 date QS:P571,+1863-00-00T00:00:00Z/8,P）为北美序列提供一件锡版样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Sgt. Samuel Smith, African American soldier in Union uniform with wife (unattributed, between 1863 and 1865 date
-  QS:P571,+1863-00-00T00:00:00Z/8,P) adds a 锡版 sample to the 北美 sequence for comparison across periods, media and visual conventions.
+description_zh: 北美的面孔题材作品Sgt. Samuel Smith, African American soldier in Union uniform with wife and two daughters.jpg（unattributed，1863）以锡版完成。读这张图时不妨留意主体的安排、背景的衬托，以及锡版特有的质感与痕迹。
+description_en: Sgt. Samuel Smith, African American soldier in Union uniform with wife and two daughters.jpg (unattributed,
+  1863) — tintype from North America, faces theme, listed under history. Composition, light and material can all serve as
+  entry points for comparison with other works in the sequence.
+why_here_zh: Sgt. Samuel Smith, African American soldier in Union uniform with wife and two daughters.jpg（unattributed，1863）在北美序列中的位置由两点决定：锡版的媒材身份，以及面孔题材上的可比性；与跨地区作品并置，可见摄影传统的流变。
+why_here_en: Placed in the North America sequence, Sgt. Samuel Smith, African American soldier in Union uniform with wife
+  and two daughters.jpg (unattributed, 1863) adds a tintype sample and a reference point for the faces theme; read with works
+  from the same region and beyond, the thread becomes fuller.
 story_routes:
 - continuous-narrative
 technique_tags:
@@ -100,8 +99,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 锡版 sample to the 北美 sequence, dated between 1863 and 1865 date QS:P571,+1863-00-00T00:00:00Z/8,P, for comparison
-  with related works across periods.
+purpose_en: Sgt. Samuel Smith, African American soldier in Union uniform with wife and two daughters.jpg (unattributed, 1863)
+  is added to the North America sequence for its tintype treatment of the faces theme.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 19century
@@ -112,10 +111,13 @@ image_bytes: 631765
 image_original_sha256: 70cfed3ab70e250b7282ebd1c630ce907a190b3ec5986bcb6464de1ea8a24820
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件锡版样本，年代著录为between 1863 and 1865 date QS:P571,+1863-00-00T00:00:00Z/8,P，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Sgt. Samuel Smith, African American soldier in Union uniform with wife and two daughters.jpg（1863）放在北美历史主题下，作为锡版样本与同序列作品互参。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+date_label_en: 1863–1865
 ---
 
 

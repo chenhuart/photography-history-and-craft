@@ -80,17 +80,14 @@ note: '一张 1900 年的纪实照片：摩洛哥吉拉莱（Jilala）苏非教�
   看这张照片先读乐器与姿态：鼓的形制、吹奏者的口型、身体的节奏；再想教团的空间：仪式在何处发生——清真寺、扎维亚（zawiya）还是旷野。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于西亚·北非图像序列的纪实照片文献《Musicians Jilala music in Morocco, 1900》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo from 1900: musicians in the Sufi order of Jilala, Morocco. Documented by an unrecorded
-  photographer, the source site indicates that it is a French colonial image, open through Wikimedia Commons, and is in the
-  public domain.
-
-  The source station record explains a dual context: first, Jilala is a Sufi order in Morocco and North Africa. It participates
-  in religious rituals with music and dance, and drums, flutes, and chants form the core of its rituals; second, this photo
-  comes from French colonial images—Morocco around 1900 was in the period of penetration of French influence.'
-why_here_zh: 《Musicians Jilala music in Morocco, 1900》（作者不详（源站未著录），1900）为西亚·北非序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Musicians Jilala music in Morocco, 1900 (作者不详（源站未著录）, 1900) adds a 纪实照片 sample to the 西亚·北非 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: 西亚·北非的街巷题材作品Musicians Jilala music in Morocco, 1900（佚名，1900）以纪实照片完成。读这张图时不妨留意主体的安排、背景的衬托，以及纪实照片特有的质感与痕迹。
+description_en: an unknown maker's Musicians Jilala music in Morocco, 1900 (1900) renders the streets theme in documentary
+  photograph, within the human world line of West Asia and North Africa. Note how the view is framed, what is kept and what
+  is left out, and the marks the material leaves.
+why_here_zh: 给西亚·北非序列添上Musicians Jilala music in Morocco, 1900（佚名，1900），理由与纪实照片和街巷有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: Placed in the West Asia and North Africa sequence, Musicians Jilala music in Morocco, 1900 (an unknown maker,
+  1900) adds a documentary photograph sample and a reference point for the streets theme; read with works from the same region
+  and beyond, the thread becomes fuller.
 story_routes:
 - renaissance-world
 technique_tags:
@@ -112,14 +109,17 @@ related:
 - aic-ibsamboul-colosse-medial-enfoui-du-speos-d-1849
 - aic-karnak-propylone-du-temple-de-khons-thebes-1849
 - aic-le-sphynx-vu-de-face-egypte-moyenne-plate-1849
-purpose_en: Adds a 纪实照片 sample to the 西亚·北非 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Musicians Jilala music in Morocco, 1900 (an unknown maker, 1900) enters the West Asia and North Africa sequence
+  as a documentary photograph specimen for comparison across periods.
 collection_tier: core
-purpose_zh: 为西亚·北非图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看西亚·北非纪实照片在这一时期的样子，可以把Musicians Jilala music in Morocco, 1900（佚名，1900）与同序列作品对照着读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Musicians Jilala music in Morocco, 1900](https://photo20c.chenhua.net/photos/1900s/auto-452feda3-1f8858af.png)

@@ -82,17 +82,14 @@ note: '一张约 1900 至 1915 年间的幻灯照片（black and white lantern s
   Beyond Missionary Union 是英国的传教士组织，其在刚果的站点的影像多经幻灯 lecture 网络流通。教堂内部的空间排布——长椅朝向小祭坛——是传教建筑的标准形制。幻灯照片的流通依靠 lecture 网络：传教士与旅行家在各地放映幻灯片，配解说词讲述远方的故事。这间教堂的内部因此曾经出现在无数间暗室里——影像的传播史比建筑本身更漫长。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于撒哈拉以南非洲图像序列的纪实照片文献《Baringa chapel interior, Congo, ca. 1900-1915》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A black and white lantern slide, circa 1900-1915: church interior at Baringa, Congo. Record attributed to
-  unknown author, public domain via Wikimedia Commons, number IMP-CSCNWW33-OS10-76.
-
-  The source site records explain the content: Regions Beyond Missionary Union Inside the church in Baringa (now the Democratic
-  Republic of the Congo) - wooden benches face a small wooden altar. Lantern slides were a viewing medium of the late 19th
-  and early 20th centuries: images on dry glass plates projected through a slide projector and used for evangelism, education,
-  and entertainment. The images of church'
-why_here_zh: 《Baringa chapel interior, Congo, ca. 1900-1915》（作者不详（源站未著录），1900）为撒哈拉以南非洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Baringa chapel interior, Congo, ca. 1900-1915 (作者不详（源站未著录）, 1900) adds a 纪实照片 sample to the 撒哈拉以南非洲 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: 撒哈拉以南非洲的街巷题材作品Baringa chapel interior, Congo, ca. 1900-1915（佚名，1900）以纪实照片完成。读这张图时不妨留意主体的安排、背景的衬托，以及纪实照片特有的质感与痕迹。
+description_en: The sub-Saharan Africa work Baringa chapel interior, Congo, ca. 1900-1915 (an unknown maker, 1900) is made
+  in documentary photograph. Note the arrangement of the subject, the setting behind it, and the grain and marks particular
+  to the documentary photograph.
+why_here_zh: Baringa chapel interior, Congo, ca. 1900-1915归入撒哈拉以南非洲序列，着眼点在纪实照片与街巷两个面向：1900的这件作品可与同序列跨时段条目对照，也让撒哈拉以南非洲摄影的脉络多一个坐标。
+why_here_en: an unknown maker's Baringa chapel interior, Congo, ca. 1900-1915 (1900) appears in the sub-Saharan Africa sequence
+  for the texture of its documentary photograph and its handling of the streets theme; placed with works from other periods,
+  lines of continuity and break become clearer.
 story_routes:
 - mountains-landscape
 technique_tags:
@@ -114,14 +111,17 @@ related:
 - curated-ssa-1846-augustus-washington-john-brown-g-954014
 - curated-ssa-1846-john-brown-by-augustus-washingto-63a088
 - curated-ssa-1846-john-brown-by-augustus-washingto-9a3e14
-purpose_en: Adds a 纪实照片 sample to the 撒哈拉以南非洲 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Within the sub-Saharan Africa sequence, Baringa chapel interior, Congo, ca. 1900-1915 (an unknown maker, 1900)
+  provides a documentary photograph point of comparison on the streets theme.
 collection_tier: core
-purpose_zh: 为撒哈拉以南非洲图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进撒哈拉以南非洲序列的纪实照片：Baringa chapel interior, Congo, ca. 1900-1915（佚名，1900），与同一脉络的其他条目互相参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Baringa chapel interior, Congo, ca. 19](https://photo20c.chenhua.net/photos/1900s/auto-b71b3c50-41a90f1e.jpg)

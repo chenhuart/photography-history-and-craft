@@ -75,17 +75,14 @@ note: '一张约 1855 至 1862 年的照片：题名「卡利洞穴：第 1 帧�
   看这张照片先找岩壁的凿痕与入口的高差：洞穴建筑的内部空间在照片里几乎不可见，入口就是全部叙事——「接近」的过程被镜头保存为一次仪式。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: '本页是一件收录于跨地域图像序列的纪实照片文献《Caves of Karlie: No. 1, The Approach》，作者或署名为William Johnson，年代著录为1855–62。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。'
-description_en: 'A photograph from about 1855 to 1862: titled "Caves of Karlie: No. 1, The Approach", the main subject of
-  the picture is the entrance view of the Buddhist caves of Karli, India. Record signed William Johnson (English photographer,
-  active in India 1852–1868), now in the collection of the Cleveland Museum of Art, no. 2024.77, open to CC0.
-
-  The Karla Caves, also known as the Karla Caves, are the remains of early Buddhist monasteries and pagodas in Maharashtra
-  and are famous for their chaitya hall. In the mid-19th century, the "historic archeology" trend emerged in India under British
-  rule: caves, t'
-why_here_zh: '《Caves of Karlie: No. 1, The Approach》（William Johnson，1855–62）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。'
-why_here_en: 'Caves of Karlie: No. 1, The Approach (William Johnson, 1855–62) adds a 纪实照片 sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.'
+description_zh: 'Caves of Karlie: No. 1, The Approach（William Johnson，1855–62）以纪实照片完成，属于跨地域的街巷题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。'
+description_en: 'William Johnson''s Caves of Karlie: No. 1, The Approach (1855–62) renders the streets theme in documentary
+  photograph, within the human world line of transregional. Note how the view is framed, what is kept and what is left out,
+  and the marks the material leaves.'
+why_here_zh: 'William Johnson的Caves of Karlie: No. 1, The Approach（1855–62）出现在跨地域序列，凭的是纪实照片的质地与街巷的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。'
+why_here_en: 'In the transregional sequence, Caves of Karlie: No. 1, The Approach (William Johnson, 1855–62) serves as an
+  example of documentary photograph and streets imagery; set against works from the same region and elsewhere, it shows how
+  photography conventions carried on and changed over time.'
 story_routes:
 - workshop-workshop-collector
 technique_tags:
@@ -107,14 +104,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1855–62, for comparison with related works across periods.
+purpose_en: 'Brings Caves of Karlie: No. 1, The Approach (William Johnson, 1855–62) into the transregional sequence as a documentary
+  photograph reference point for the streets theme.'
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1855–62，便于与同地区及跨时段条目对照阅读。
+purpose_zh: '作为跨地域的纪实照片例证，Caves of Karlie: No. 1, The Approach（1855–62）可与本序列人间主题下的作品并读。'
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Caves of Karlie: No. 1, The Approach](https://photo19c.chenhua.net/photos/1850s/cle-ecbf28b9-9b5a6d50.jpg)

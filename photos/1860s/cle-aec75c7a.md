@@ -77,18 +77,14 @@ note: '一帧摄于 1865 至 1868 年间、并于 1869 至 1870 年出版的印�
   看这张照片先找楼层的收分与开窗的节奏：上层如何比下层收窄；再看石作的接缝与装饰带——细部特写照片的价值，就在于让石材的岁月显形。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Upper Stories of Akber's Tomb, Secundra》，作者或署名为Louis-Théophile Marie Rousselet，年代著录为1865–68,
-  published 1869–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph of Indian architecture taken between 1865 and 1868 and published in 1869 and 1870: Upper Stories
-  of Akbar''s Tomb, Secundra. The record is signed Louis-Théophile Marie Rousselet (1845–1929, French). Currently in the collection
-  of the Cleveland Museum of Art, accession number 2022.58.10, open under CC0.
-
-  The source site does not include a separate description of the picture; from the title, we can know that the picture is
-  the upper part of Akbar''s mausoleum: the dome, arch windows and towers form the vertical sections of the building. Akbar''s
-  Tomb in Fatpur Sikri is famous for its mu'
-why_here_zh: 《Upper Stories of Akber's Tomb, Secundra》（Louis-Théophile Marie Rousse，1865–68, published 1869–70）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Upper Stories of Akber's Tomb, Secundra (Louis-Théophile Marie Rousselet, 1865–68, published 1869–70) adds a
-  纪实照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: Upper Stories of Akber's Tomb, Secundra（Louis-Théophile Marie Rousselet，1865–68, published 1869–70）是一件跨地域纪实照片作品，题材为街巷。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: Under the human world comes the documentary photograph work Upper Stories of Akber's Tomb, Secundra (Louis-Théophile
+  Marie Rousselet, 1865–68, published 1869–70) from a transregional context, on the streets theme. Watch how the eye is led,
+  how light and dark are spread, and how the surface of the material reads.
+why_here_zh: Louis-Théophile Marie Rousselet的Upper Stories of Akber's Tomb, Secundra（1865–68, published 1869–70）出现在跨地域序列，凭的是纪实照片的质地与街巷的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。
+why_here_en: In the transregional sequence, Upper Stories of Akber's Tomb, Secundra (Louis-Théophile Marie Rousselet, 1865–68,
+  published 1869–70) serves as an example of documentary photograph and streets imagery; set against works from the same region
+  and elsewhere, it shows how photography conventions carried on and changed over time.
 story_routes:
 - pilgrimage-trade-colonization
 technique_tags:
@@ -110,15 +106,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1865–68, published 1869–70, for comparison with related works across
-  periods.
+purpose_en: Upper Stories of Akber's Tomb, Secundra (Louis-Théophile Marie Rousselet, 1865–68, published 1869–70) is added
+  to the transregional sequence for its documentary photograph treatment of the streets theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1865–68, published 1869–70，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 1865–68, published 1869–70的跨地域纪实照片参照：Upper Stories of Akber's Tomb, Secundra，可与相邻时段的作品并置阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Upper Stories of Akber's Tomb, Secundra](https://photo19c.chenhua.net/photos/1860s/cle-aec75c7a-00ba0b8f.jpg)

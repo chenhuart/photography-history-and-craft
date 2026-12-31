@@ -68,16 +68,14 @@ note: '一张 2008 年 11 月 16 日由 Charles Lanteigne 拍摄的世光（Seko
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: ce2ec0f03fa89b177d130cff12108a4378f1c1e6b062e51cb93f299296b8d1d3
-description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《世光 L-358 Flash Master》，作者或署名为Charles Lanteigne，年代著录为2008-11-16 16:48:21。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo of a Sekonic L-358 Flash Master flash meter taken by Charles Lanteigne on November 16, 2008: Record
-  source Wikimedia Commons, licensed under CC BY-SA 3.0. The screen shows the L-358 light meter - the instantaneous reading
-  of the flash. The flash exposure does not rely on estimation but measurement. The flash meter reads the accumulated light
-  amount of the flash. It converts the distance and aperture with the GN value, turning "flash by feeling" into "flash by
-  meter". The light meter is an external eye for exposure: the incident type reads the light directed towards the subject,
-  and the'
-why_here_zh: 《世光 L-358 Flash Master》（Charles Lanteigne，2008-11-16 16:48:21）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Sekonic L-358 Flash Master.jpg (Charles Lanteigne, 2008-11-16 16:48:21) adds a 彩色照片 sample to the 跨地域 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: 跨地域的技艺题材作品Sekonic L-358 Flash Master.jpg（Charles Lanteigne，2008-11-16 16:48:21）以彩色照片完成。读这张图时不妨留意主体的安排、背景的衬托，以及彩色照片特有的质感与痕迹。
+description_en: 'Sekonic L-358 Flash Master.jpg (Charles Lanteigne, 2008-11-16 16:48:21) is executed in colour photograph
+  and belongs to the 技艺 theme of transregional. There is much to compare: the placing of the subject, the handling of empty
+  space and the texture of the material.'
+why_here_zh: 在跨地域序列里，Sekonic L-358 Flash Master.jpg（Charles Lanteigne，2008-11-16 16:48:21）是彩色照片与技艺题材的一件样本；与同地区及跨地域的作品对读，可看出跨地域摄影在年代与媒介上的延续。
+why_here_en: In the transregional sequence, Sekonic L-358 Flash Master.jpg (Charles Lanteigne, 2008-11-16 16:48:21) serves
+  as an example of colour photograph and 技艺 imagery; set against works from the same region and elsewhere, it shows how photography
+  conventions carried on and changed over time.
 story_routes:
 - fresco-mosaic-manuscript
 technique_tags:
@@ -99,7 +97,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2008-11-16 16:48:21, for comparison with related works across periods.
+purpose_en: In the transregional sequence, Sekonic L-358 Flash Master.jpg (Charles Lanteigne, 2008-11-16 16:48:21) serves
+  as a colour photograph example of 技艺 imagery.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -110,10 +109,12 @@ image_bytes: 146864
 image_original_sha256: 284eb14196ef5f2198cdf2df0aef8d210abfb25e335189a9f5040828ad67544c
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2008-11-16 16:48:21，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Sekonic L-358 Flash Master.jpg（Charles Lanteigne，2008-11-16 16:48:21）收入跨地域序列，让彩色照片在这一段年代里有了可比对的一件。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

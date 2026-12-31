@@ -82,17 +82,14 @@ note: '一张 1943 年的英国战时纪实照片：皇家兵工厂的食堂里�
   看这张照片先找声音的来源：音乐从哪里来、围站的人望向哪里——一顿午饭里的秩序，就是战时生产线的另一面。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Welfare Facilities at a Royal Ordnance》，作者或署名为Ministry of Information Photo Division，年代著录为1943。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1943 British wartime documentary photo: In the canteen of the Royal Arsenal, female war workers lunched
-  around the table, smoked, and listened to music; the seats were full, and some people could only stand around the room.
-  Record from the Ministry of Information Photo Division. Image is in the Imperial War Museum Collection (no. D 15544) and
-  is in the public domain via Wikimedia Commons.
-
-  During the war, Britain regarded "welfare facilities" as a part of military production: the arsenal was not only responsible
-  for food, but also for entertainment. Music and rest in the canteen were official'
-why_here_zh: 《Welfare Facilities at a Royal Ordnance》（Ministry of Information Phot，1943）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Welfare Facilities at a Royal Ordnance (Ministry of Information Photo Divis, 1943) adds a 纪实照片 sample to the
-  欧洲 sequence for comparison across periods, media and visual conventions.
+description_zh: Welfare Facilities at a Royal Ordnance（Ministry of Information Photo Division，1943）——欧洲的纪实照片，劳作题材，列在人间主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: Welfare Facilities at a Royal Ordnance (Ministry of Information Photo Division, 1943) is a documentary photograph
+  work from Europe, belonging to the labour theme under the human world. Look first at how the subject is arranged and how
+  the surface of the documentary photograph is handled; title, maker and date follow the source record.
+why_here_zh: Welfare Facilities at a Royal Ordnance（Ministry of Information Photo Division，1943）之所以在欧洲序列里，是因为它把劳作题材做成了纪实照片的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: In the Europe sequence, Welfare Facilities at a Royal Ordnance (Ministry of Information Photo Division, 1943)
+  serves as an example of documentary photograph and labour imagery; set against works from the same region and elsewhere,
+  it shows how photography conventions carried on and changed over time.
 story_routes:
 - landscape-empire-survey
 technique_tags:
@@ -114,14 +111,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1943, for comparison with related works across periods.
+purpose_en: Welfare Facilities at a Royal Ordnance (Ministry of Information Photo Division, 1943) is added to the Europe sequence
+  for its documentary photograph treatment of the labour theme.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1943，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 在欧洲劳作线索里加入Welfare Facilities at a Royal Ordnance（Ministry of Information Photo Division，1943），作为纪实照片的一例与同序列作品互证。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Welfare Facilities at a Royal Ordnance](https://photo20c.chenhua.net/photos/1940s/auto-139cc7fb-4bcce31c.jpg)

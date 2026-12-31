@@ -80,17 +80,14 @@ note: '一张约 1900 年的黑白纪实照片：港口边停靠的船只，记�
   看这张照片先找影调的层次：画意摄影不追求清晰度，追求的是空气感——船与桅杆在雾气里的明度递进，就是它的语言。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《-Ships Dockside in a Harbor- MET DP114》，作者或署名为Rudolf Eickemeyer, Jr，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A black-and-white documentary photograph of ships docked in a harbor, circa 1900, signed by Rudolf Eickemeyer,
-  Jr (1863–1933), now in the Metropolitan Museum of Art (no. DP114600), open under CC0. The source catalog indicates a donation
-  from the Metropolitan Museum of Art in accordance with its open access policy.
-
-  Eike Meyer was an important figure in the Photo-Secession circle in the United States. He was a contemporary of Alfred Stieglitz.
-  American Pictorialism at the turn of the century advocated photography as an art. Its composition, tone and theme management
-  were on par with painting. Ph'
-why_here_zh: 《-Ships Dockside in a Harbor- MET DP114》（Rudolf Eickemeyer, Jr，1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: -Ships Dockside in a Harbor- MET DP114 (Rudolf Eickemeyer, Jr, 1900) adds a 纪实照片 sample to the 跨地域 sequence for
-  comparison across periods, media and visual conventions.
+description_zh: 跨地域的人间主题下收有街巷题材的纪实照片作品-Ships Dockside in a Harbor- MET DP114（Rudolf Eickemeyer, Jr，1900）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: -Ships Dockside in a Harbor- MET DP114 (Rudolf Eickemeyer, Jr, 1900) is a work from a transregional context
+  in documentary photograph on the streets theme. Composition, light and the handling of the material all reward a close look;
+  catalogue details follow the source page.
+why_here_zh: -Ships Dockside in a Harbor- MET DP114（Rudolf Eickemeyer, Jr，1900）之所以在跨地域序列里，是因为它把街巷题材做成了纪实照片的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: '-Ships Dockside in a Harbor- MET DP114 (Rudolf Eickemeyer, Jr, 1900) joins the transregional sequence because
+  it pairs documentary photograph with the streets theme: it can be read against entries from other periods and other regions
+  alike.'
 story_routes:
 - mountains-landscape
 technique_tags:
@@ -112,14 +109,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: In the transregional sequence, -Ships Dockside in a Harbor- MET DP114 (Rudolf Eickemeyer, Jr, 1900) serves as
+  a documentary photograph example of streets imagery.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 1900的跨地域纪实照片参照：-Ships Dockside in a Harbor- MET DP114，可与相邻时段的作品并置阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![-Ships Dockside in a Harbor- MET DP114](https://photo20c.chenhua.net/photos/1900s/auto-514faacd-cc1c4ee7.jpg)

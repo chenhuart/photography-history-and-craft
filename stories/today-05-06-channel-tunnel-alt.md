@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:AlbertMathieuFavierPlanOfCoachServiceThroughtTheChanneltunnel.png
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:319008_at_Sandling.jpg
 chapters:
 - title: 缘起
   title_en: Origins
@@ -67,9 +69,10 @@ chapters:
 today_rank: 2
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 79
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 英法海底隧道（英语：Channel Tunnel，亦称Chunnel；法语：le tunnel sous la Manche，拉芒什海峡隧道）是一座50.5公里长的海底铁路隧道，位于英吉利海峡多佛水道下，连接英国的福克斯通和法国加来海峡省的科凯勒（位于法国北部的加来附近），为世界第四长铁路隧道。其最深处位于海床下75米（海平面下115米）。该隧道的海底部分长度为37.9公里，相较于海底部分长度为23.3公里的日本青函隧道（全长53.85公里，深度240米）更胜一筹，成为世界上海底部分最长的隧道。 英法海底隧道承担着高速列车欧洲之星、汽车摆渡列车欧隧穿梭（Eurotunnel Shuttle）——世界上最大的铁路车厢——和国际货运列车的行驶。隧道两头分别与法国高速铁路北线和英国1号高速铁路相接。

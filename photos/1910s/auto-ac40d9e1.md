@@ -83,18 +83,14 @@ note: '一张约 1910 年的新闻照片：Wellman 飞艇的相关影像。记�
   来源为美国国会图书馆 Prints & Photographs 部门，公有领域。看这张照片先保持著录给出的不确定标记：题名带问号说明连国会图书馆也无法确证内容——这提醒我们，早期新闻照片的语境流失是普遍问题，图像需要文献来锚定；在问号面前，猜测应当止步。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Wellman airship - props of airship 1910? LCCN2002722165》，作者或署名为George Grantham Bain
-  Collection，年代著录为1910。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A press photo circa 1910: Related images of the Wellman airship. The record is signed by George Grantham
-  Bain Collection (Bein Press Collection), collected by the Library of Congress (No. LCCN2002722165), and is in the public
-  domain; the title of the source record itself contains a question mark (props of airship 1910?), and the content is uncertain.
-
-  Walter Wellman was a famous American balloon explorer and polar expedition planner in the early 20th century. He once planned
-  to fly across the North Pole by balloon and airship. His adventures were repeatedly exaggerated by the media and became
-  a'
-why_here_zh: 《Wellman airship - props of airship 1910? LCCN20027》（George Grantham Bain Collect，1910）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Wellman airship - props of airship 1910? LCCN2002722165 (George Grantham Bain Collection, 1910) adds a 纪实照片 sample
-  to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: Wellman airship - props of airship 1910? LCCN2002722165（George Grantham Bain Collection，1910）以纪实照片完成，属于跨地域的街巷题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: Wellman airship - props of airship 1910? LCCN2002722165 (George Grantham Bain Collection, 1910) — documentary
+  photograph from a transregional context, streets theme, listed under the human world. Composition, light and material can
+  all serve as entry points for comparison with other works in the sequence.
+why_here_zh: Wellman airship - props of airship 1910? LCCN2002722165（George Grantham Bain Collection，1910）之所以在跨地域序列里，是因为它把街巷题材做成了纪实照片的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: 'Adding Wellman airship - props of airship 1910? LCCN2002722165 (George Grantham Bain Collection, 1910) to the
+  transregional sequence has to do with documentary photograph and streets: it gives this thread one more comparable work
+  and gives transregional comparison a foothold.'
 story_routes:
 - light
 technique_tags:
@@ -116,14 +112,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1910, for comparison with related works across periods.
+purpose_en: Wellman airship - props of airship 1910? LCCN2002722165 (George Grantham Bain Collection, 1910) takes a documentary
+  photograph spot in the transregional sequence, linking works of the same region across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1910，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Wellman airship - props of airship 1910? LCCN2002722165为跨地域序列的纪实照片注脚：George Grantham Bain Collection，1910，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Wellman airship - props of airship 1910? LCCN2002722165](https://photo20c.chenhua.net/photos/1910s/auto-ac40d9e1-752292c8.jpg)

@@ -74,17 +74,13 @@ note: '一张 1878–80 年间的蛋白印相照片：「罗伯茨将军与幕�
   看这张照片先找中心：罗伯茨的位置与周围幕僚的环形关系——军事群像的看点是秩序的构图；再看军衔标识与配饰，那是判断人物的唯一依据，不要替他们编名字。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的蛋白印相文献《General Roberts and Staff》，作者或署名为John Burke，年代著录为1878–80。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An albumen print from 1878–80: "General Roberts and Staff." Recorded signed as John Burke (Irish, 1845–1915),
-  from Cleveland Museum of Art, Collection No. 2024.6.c, open CC0 1.0. The source station is recorded in a simplified form,
-  and the pictures are described in accordance with the title and the conventions of this batch of images.
-
-  Most of these photos are records of the march of the British Indian Army in the northwest frontier between 1878 and 1880:
-  General Roberts was the commander of the British army during the Second Anglo-Afghan War. The group photo of "general and
-  staff" is a standar'
-why_here_zh: 《General Roberts and Staff》（John Burke，1878–80）为跨地域序列提供一件蛋白印相样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: General Roberts and Staff (John Burke, 1878–80) adds a 蛋白印相 sample to the 跨地域 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: John Burke的General Roberts and Staff（1878–80）以蛋白印相呈现街巷题材，属于跨地域的人间一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: General Roberts and Staff (John Burke, 1878–80) is a work from a transregional context in albumen print on
+  the streets theme. Composition, light and the handling of the material all reward a close look; catalogue details follow
+  the source page.
+why_here_zh: General Roberts and Staff（John Burke，1878–80）进入跨地域序列，补的是蛋白印相与街巷题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: General Roberts and Staff was chosen to give the transregional sequence an albumen print work on the streets
+  theme (John Burke, 1878–80); it reads well against entries from the same region and from other periods.
 story_routes:
 - renaissance-world
 technique_tags:
@@ -106,14 +102,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 蛋白印相 sample to the 跨地域 sequence, dated 1878–80, for comparison with related works across periods.
+purpose_en: Within the transregional sequence, General Roberts and Staff (John Burke, 1878–80) provides an albumen print point
+  of comparison on the streets theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件蛋白印相样本，年代著录为1878–80，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进跨地域序列的蛋白印相：General Roberts and Staff（John Burke，1878–80），与同一脉络的其他条目互相参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![General Roberts and Staff](https://photo19c.chenhua.net/photos/1870s/cle-52b9df46-358ae700.jpg)

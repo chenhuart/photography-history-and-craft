@@ -71,17 +71,13 @@ note: '一张约 1880 年代的照片「Ceylonese Woman」：锡兰（Ceylon，�
   1876 年英国完全控制锡兰后，科伦坡的摄影工作室面向当地居民与欧侨两类顾客营业；「锡兰人」题材的单人像多服务于西方观众对热带殖民地的想象——被摄者的服饰、姿态常被安排为「典型」，同一工作室另有一帧「Sinhalese Man」属同系列。这类按族群分类的人物影像，是殖民时代影像生产的常规做法，也是民族志图像化的起点。看这张照片先看服饰与背景：工作室布景与真实环境的选择，决定了这张影像在多大程度上是「被安排的民族志」——观看方式本身就是权力。观看方式本身就是权力——被安排的典型，是殖民影像的基本语法。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Ceylonese Woman》，作者或署名为Scowen & Co，年代著录为c. 1880s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph from around the 1880s called "Ceylonese Woman": an image of a woman in Ceylon (now Sri Lanka).
-  Recorded signed Scowen & Co. (British-owned studio, active in Ceylon, 1876–1895), now in the collection of the Cleveland
-  Museum of Art (no. 2018.220), open to CC0.
-
-  After the British took complete control of Ceylon in 1876, photography studios in Colombo opened their doors to both local
-  residents and Europeans. The single portraits of "Ceylonese" mostly served Western audiences'' imagination of the tropical
-  colony - the clothes and postures of the subjects were often arranged as "typical".'
-why_here_zh: 《Ceylonese Woman》（Scowen & Co，c. 1880s）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Ceylonese Woman (Scowen & Co, c. 1880s) adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: 作为跨地域的一件纪实照片，Ceylonese Woman（Scowen & Co，c. 1880s）把面孔题材放在人间主题里呈现。看画面时可先找到视线落点，再看纪实照片的材质怎样改变观看的节奏。
+description_en: Under the human world comes the documentary photograph work Ceylonese Woman (Scowen & Co, c. 1880s) from a
+  transregional context, on the faces theme. Watch how the eye is led, how light and dark are spread, and how the surface
+  of the material reads.
+why_here_zh: Ceylonese Woman（Scowen & Co，c. 1880s）进入跨地域序列，补的是纪实照片与面孔题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: 'Adding Ceylonese Woman (Scowen & Co, c. 1880s) to the transregional sequence has to do with documentary photograph
+  and faces: it gives this thread one more comparable work and gives transregional comparison a foothold.'
 story_routes:
 - garden-still-life-seasons
 technique_tags:
@@ -103,14 +99,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated c. 1880s, for comparison with related works across periods.
+purpose_en: Brings Ceylonese Woman (Scowen & Co, c. 1880s) into the transregional sequence as a documentary photograph reference
+  point for the faces theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为c. 1880s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看跨地域纪实照片在这一时期的样子，可以把Ceylonese Woman（Scowen & Co，c. 1880s）与同序列作品对照着读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Ceylonese Woman](https://photo19c.chenhua.net/photos/1880s/cle-6055fcce-47dc71e2.jpg)

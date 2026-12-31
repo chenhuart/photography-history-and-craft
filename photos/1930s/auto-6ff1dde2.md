@@ -80,18 +80,12 @@ note: '一张 1930 年的中国纪实照片：上海外滩全景。影像出自�
   看这张照片先找建筑群的轮廓与江面船只——外滩全景是上海开港史的图像总结；一张照片里的天际线，是半殖民地都市的复杂面孔。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于中国图像序列的纪实照片文献《1930 Shanghai》，作者或署名为US Signal Corps，年代著录为1930。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo of China in 1930: Panoramic view of Shanghai''s Bund. The image comes from the US Army
-  Signal Corps system and was recorded in Shanghai. Open domain via Wikimedia Commons.
-
-  The main body of the picture is a panoramic view of the Bund: buildings along the river, ships and possible defense facilities
-  constitute the scene; the recording system of the U.S. Army Signal Corps gives this photo the nature of a military observation
-  - the Bund was an area where international cities and military presences coexisted in the 1930s.
-
-  In 1930, Shanghai was the largest city in the Far East. Ba'
-why_here_zh: 《1930 Shanghai》（US Signal Corps，1930）为中国序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 1930 Shanghai (US Signal Corps, 1930) adds a 纪实照片 sample to the 中国 sequence for comparison across periods, media
-  and visual conventions.
+description_zh: 1930 Shanghai由US Signal Corps作于1930，中国，纪实照片，街巷题材。它被放进人间主题与中国序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: '1930 Shanghai (US Signal Corps, 1930) is executed in documentary photograph and belongs to the streets theme
+  of China. There is much to compare: the placing of the subject, the handling of empty space and the texture of the material.'
+why_here_zh: 在中国序列里，1930 Shanghai（US Signal Corps，1930）是纪实照片与街巷题材的一件样本；与同地区及跨地域的作品对读，可看出中国摄影在年代与媒介上的延续。
+why_here_en: US Signal Corps's 1930 Shanghai (1930) appears in the China sequence for the texture of its documentary photograph
+  and its handling of the streets theme; placed with works from other periods, lines of continuity and break become clearer.
 story_routes:
 - city-architecture
 technique_tags:
@@ -113,14 +107,17 @@ related:
 - curated-chn-1900-a-cantonese-boat-girl-john-thoms-649d5c
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
-purpose_en: Adds a 纪实照片 sample to the 中国 sequence, dated 1930, for comparison with related works across periods.
+purpose_en: 1930 Shanghai (US Signal Corps, 1930) fills a documentary photograph place in the China sequence, allowing comparison
+  of composition and materials.
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件纪实照片样本，年代著录为1930，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把1930 Shanghai（US Signal Corps，1930）放进中国摄影的街巷线索，与同序列的纪实照片作品互相参看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![1930 Shanghai](https://photo20c.chenhua.net/photos/1930s/auto-6ff1dde2-cd7a3412.jpg)

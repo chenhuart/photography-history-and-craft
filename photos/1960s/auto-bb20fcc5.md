@@ -80,17 +80,14 @@ note: '一张 1965 年的明信片：宾夕法尼亚州阿伦敦（Allentown）�
   看这张明信片先看店面：招牌、入口与停车场的布局——一家 1965 年的购物中心百货店，就是美国郊区商业史的图卡；汽车时代把商店从街市搬到了停车场旁，购物中心即郊区生活的中心，1965 年的明信片记录了这个转变，汽车与商店互相塑造，停车场的规模决定商店的规模，郊区商业的几何学如此。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的明信片文献《1965 - W T Grant - Parkway Shopping Center - Allentown PA》，作者或署名为作者不详（源站未著录），年代著录为1965。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1965 postcard of the W T Grant department store at Parkway Mall in Allentown, Pennsylvania. The author
-  of the record is unknown (the source site does not record it), the postcard printer is unknown (unknown postcard printer),
-  the image is open to the public domain through Wikimedia Commons.
-
-  In the United States in the 1960s, shopping centers and chain department stores were symbols of suburban commerce: W. T.
-  Grant was a chain of five-cent and department stores in the southern United States, and its presence in the mall represented
-  the consumption pattern of post-war American suburbs; postca'
-why_here_zh: 《1965 - W T Grant - Parkway Shopping Center - Allen》（作者不详（源站未著录），1965）为跨地域序列提供一件明信片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 1965 - W T Grant - Parkway Shopping Center - Allentown PA (作者不详（源站未著录）, 1965) adds a 明信片 sample to the 跨地域 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: 1965 - W T Grant - Parkway Shopping Center - Allentown PA（佚名，1965）出自佚名之手，跨地域，明信片。它属于街巷题材，归在人间主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: 1965 - W T Grant - Parkway Shopping Center - Allentown PA (an unknown maker, 1965) is a work from a transregional
+  context in postcard on the streets theme. Composition, light and the handling of the material all reward a close look; catalogue
+  details follow the source page.
+why_here_zh: 把1965 - W T Grant - Parkway Shopping Center - Allentown PA（佚名，1965）放进跨地域序列，既补明信片样本，也给街巷题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: The transregional sequence keeps 1965 - W T Grant - Parkway Shopping Center - Allentown PA (an unknown maker,
+  1965) for its postcard handling of the streets theme; set beside neighbouring periods in the same sequence, both change
+  and continuity come into view.
 story_routes:
 - pilgrimage-trade-colonization
 technique_tags:
@@ -112,14 +109,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 明信片 sample to the 跨地域 sequence, dated 1965, for comparison with related works across periods.
+purpose_en: Adds 1965 - W T Grant - Parkway Shopping Center - Allentown PA (an unknown maker, 1965) to the transregional sequence
+  as a postcard sample for comparison across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件明信片样本，年代著录为1965，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 1965的跨地域明信片参照：1965 - W T Grant - Parkway Shopping Center - Allentown PA，可与相邻时段的作品并置阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![1965 - W T Grant - Parkway Shopping Ce](https://photo20c.chenhua.net/photos/1960s/auto-bb20fcc5-7d314131.jpg)

@@ -82,17 +82,14 @@ note: '一张 1906 年的幻灯照片（幻灯片，4 × 5 英寸或更小）：
   在地震期间携带相机上街拍摄，其玻璃底片与幻灯片后来经图书馆整理入藏。幻灯片的形制说明这些影像曾用于 lecture 与教学，是灾难影像公共化的重要一环。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《San Francisco earthquake and fire of 1906 - Genthe - LOC》，作者或署名为Arnold Genthe，年代著录为1906。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1906 slide photo (slide, 4 × 5 inches or smaller): San Francisco Earthquake and Fire by Arnold Genthe.
-  Record from Library of Congress Genthe Collection, LCCN2006682131 Related Series, Public Domain; photo April 1906, slides
-  produced between 1906 and 1942.
-
-  The source station records explain the form and origin: 1 slide: lantern, a slide glass dry plate, from the collection of
-  Arnold Genthe (1869–1942). Genthe was one of the most famous documenters of the San Francisco earthquake, and his photos
-  were taken during the fire and later released as slides. Slide images were the news media of the t'
-why_here_zh: 《San Francisco earthquake and fire of 1906 - Genthe》（Arnold Genthe，1906）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: San Francisco earthquake and fire of 1906 - Genthe - LOC (Arnold Genthe, 1906) adds a 纪实照片 sample to the 北美 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: San Francisco earthquake and fire of 1906 - Genthe - LOC（Arnold Genthe，1906）——北美的纪实照片，灾变题材，列在世事主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: Under human affairs comes the documentary photograph work San Francisco earthquake and fire of 1906 - Genthe
+  - LOC (Arnold Genthe, 1906) from North America, on the disasters theme. Watch how the eye is led, how light and dark are
+  spread, and how the surface of the material reads.
+why_here_zh: San Francisco earthquake and fire of 1906 - Genthe - LOC（Arnold Genthe，1906）在北美序列中的位置由两点决定：纪实照片的媒材身份，以及灾变题材上的可比性；与跨地区作品并置，可见摄影传统的流变。
+why_here_en: 'San Francisco earthquake and fire of 1906 - Genthe - LOC (Arnold Genthe, 1906) joins the North America sequence
+  because it pairs documentary photograph with the disasters theme: it can be read against entries from other periods and
+  other regions alike.'
 story_routes:
 - continuous-narrative
 technique_tags:
@@ -114,14 +111,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1906, for comparison with related works across periods.
+purpose_en: In the North America sequence, San Francisco earthquake and fire of 1906 - Genthe - LOC (Arnold Genthe, 1906)
+  serves as a documentary photograph example of disasters imagery.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1906，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 北美序列的纪实照片一栏里添上San Francisco earthquake and fire of 1906 - Genthe - LOC（Arnold Genthe，1906），供同题材作品交错参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![San Francisco earthquake and fire of 1](https://photo20c.chenhua.net/photos/1900s/auto-c2d5c180-0eeb2f79.png)

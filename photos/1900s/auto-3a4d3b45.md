@@ -83,18 +83,14 @@ note: '一张 1908 年的明胶银盐照片：亚利桑那州大峡谷（Grand C
   看这张照片先找绳索与身体的位置——悬挂的高度、相机的朝向；再想这张脸背后的职业伦理：1908 年的探险摄影，是用身体给风景作保。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Arizona. Grand Canyon, photographer suspended on climber's rope》，作者或署名为Kolb Bros., copyright
-  claimant，年代著录为1908。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1908 gelatin silver photograph of the photographer hanging from a climbing rope in the Grand Canyon, Arizona.
-  Record from Kolb Bros. copyright notice archive, Library of Congress, LCCN2012648368, photo 19 × 11 cm, public domain via
-  Wikimedia Commons.
-
-  This is an image that uses the body as evidence: the photographer hung the camera and his life outside the canyon cliff,
-  and fixed himself with ropes to complete the framing. The American Southwest at the turn of the century was the pioneering
-  period of adventure photography - the legacy of the Powell Expedition and the beginning of canyon touri'
-why_here_zh: 《Arizona. Grand Canyon, photographer suspended on c》（Kolb Bros., copyright claima，1908）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Arizona. Grand Canyon, photographer suspended on climber's rope (Kolb Bros., copyright claimant, 1908) adds a
-  纪实照片 sample to the 北美 sequence for comparison across periods, media and visual conventions.
+description_zh: 作为北美的一件纪实照片，Arizona. Grand Canyon, photographer suspended on climber's rope（Kolb Bros., copyright claimant，1908）把街巷题材放在人间主题里呈现。看画面时可先找到视线落点，再看纪实照片的材质怎样改变观看的节奏。
+description_en: Arizona. Grand Canyon, photographer suspended on climber's rope (Kolb Bros., copyright claimant, 1908) is
+  a documentary photograph work from North America on the streets theme, set with the human world works of the sequence. Begin
+  with the overall layout, then move to local detail and surface.
+why_here_zh: 在北美序列里，Arizona. Grand Canyon, photographer suspended on climber's rope（Kolb Bros., copyright claimant，1908）是纪实照片与街巷题材的一件样本；与同地区及跨地域的作品对读，可看出北美摄影在年代与媒介上的延续。
+why_here_en: Arizona. Grand Canyon, photographer suspended on climber's rope (Kolb Bros., copyright claimant, 1908) is in
+  the North America sequence because it turns the streets theme into a documentary photograph image; read with other entries,
+  differences of period and medium come to the fore.
 story_routes:
 - africa-latinamerica-oceania
 technique_tags:
@@ -116,14 +112,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1908, for comparison with related works across periods.
+purpose_en: Arizona. Grand Canyon, photographer suspended on climber's rope (Kolb Bros., copyright claimant, 1908) takes a
+  documentary photograph spot in the North America sequence, linking works of the same region across periods.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1908，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 北美序列的纪实照片一栏里添上Arizona. Grand Canyon, photographer suspended on climber's rope（Kolb Bros., copyright claimant，1908），供同题材作品交错参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Arizona. Grand Canyon, photographer su](https://photo20c.chenhua.net/photos/1900s/auto-3a4d3b45-e846901f.jpg)

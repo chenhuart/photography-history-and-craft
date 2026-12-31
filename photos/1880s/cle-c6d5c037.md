@@ -72,17 +72,14 @@ note: '一张 1886 年的照片「Cantley: Wherries Waiting for the Turn of the 
   Emerson 拍出了时间的形状；画面里最响的不是声音，而是耐心——Emerson 把等待拍成了主题，静止从此有了形状。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: '本页是一件收录于跨地域图像序列的纪实照片文献《Cantley: Wherries Waiting for the Turn of the Tide》，作者或署名为Peter Henry Emerson，年代著录为1886。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。'
-description_en: 'An 1886 photograph, "Cantley: Wherries Waiting for the Turn of the Tide": Cantley''s wherries waiting for
-  the tide to turn. Recorded as Peter Henry Emerson (1856–1936); now in the collection of the Cleveland Museum of Art (No.
-  1986.190), open to CC0.
-
-  Cantley is located in the fens of Norwich, England, where canals intersect with pastures, and barges are used to transport
-  local agricultural products. In the 1880s, Emerson continued to photograph the daily lives of farmers and boatmen in this
-  area - rowing, hauling grass, and waiting. He took the unmanned event of "waiting for the tide" as the th'
-why_here_zh: '《Cantley: Wherries Waiting for the Turn of the Tide》（Peter Henry Emerson，1886）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。'
-why_here_en: 'Cantley: Wherries Waiting for the Turn of the Tide (Peter Henry Emerson, 1886) adds a 纪实照片 sample to the 跨地域
-  sequence for comparison across periods, media and visual conventions.'
+description_zh: 'Peter Henry Emerson的Cantley: Wherries Waiting for the Turn of the Tide（1886）以纪实照片呈现街巷题材，属于跨地域的人间一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。'
+description_en: 'Cantley: Wherries Waiting for the Turn of the Tide (Peter Henry Emerson, 1886) is executed in documentary
+  photograph and belongs to the streets theme of transregional. There is much to compare: the placing of the subject, the
+  handling of empty space and the texture of the material.'
+why_here_zh: '把Cantley: Wherries Waiting for the Turn of the Tide（Peter Henry Emerson，1886）放进跨地域序列，既补纪实照片样本，也给街巷题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。'
+why_here_en: 'Cantley: Wherries Waiting for the Turn of the Tide was chosen to give the transregional sequence a documentary
+  photograph work on the streets theme (Peter Henry Emerson, 1886); it reads well against entries from the same region and
+  from other periods.'
 story_routes:
 - gold-screen-decoration
 technique_tags:
@@ -104,14 +101,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1886, for comparison with related works across periods.
+purpose_en: 'Cantley: Wherries Waiting for the Turn of the Tide (Peter Henry Emerson, 1886) takes a documentary photograph
+  spot in the transregional sequence, linking works of the same region across periods.'
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1886，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 'Peter Henry Emerson的Cantley: Wherries Waiting for the Turn of the Tide（1886）为跨地域序列补上一件纪实照片，可与同代及后世的同类作品对看。'
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Cantley: Wherries Waiting for the Turn of the Tide](https://photo19c.chenhua.net/photos/1880s/cle-c6d5c037-a5cc168b.jpg)

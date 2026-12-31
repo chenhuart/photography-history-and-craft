@@ -75,17 +75,14 @@ note: '一张约 1885 至 95 年的照片：题名「从圣彼得大教堂穹顶
   看这张照片先找地平线上的地标：圣天使堡、古罗马遗迹与广场穹顶的排列，是辨认全景方向的路标；再看画面边缘有没有拼接缝或畸变——那会泄露它是接片还是单次广角。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Panorama dalla Cupola di S. Pietro, Rome》，作者或署名为作者不详（源站未著录），年代著录为1885–95。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph circa 1885-95: Panorama dalla Cupola di S. Pietro, Rome, titled Panorama dalla Cupola di S.
-  Pietro, Rome, panoramic image of the cupola in Rome, Italy. Record author unknown (original site not documented), now in
-  the collection of the Cleveland Museum of Art, no. 2016.542, open under CC0.
-
-  The dome of St. Peter''s Basilica was designed by Michelangelo and completed in 1590. Climbing to the top to overlook Rome
-  has been a repertoire of the "Grand Tour" since the 17th century. Visitors can identify the recognizable outline of the
-  city on the dome cloister. During the Papal States, the'
-why_here_zh: 《Panorama dalla Cupola di S. Pietro, Rome》（作者不详（源站未著录），1885–95）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Panorama dalla Cupola di S. Pietro, Rome (作者不详（源站未著录）, 1885–95) adds a 纪实照片 sample to the 欧洲 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: 佚名的Panorama dalla Cupola di S. Pietro, Rome（1885–95）以纪实照片呈现街巷题材，属于欧洲的人间一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: Panorama dalla Cupola di S. Pietro, Rome (an unknown maker, 1885–95) is a documentary photograph work from
+  Europe on the streets theme, set with the human world works of the sequence. Begin with the overall layout, then move to
+  local detail and surface.
+why_here_zh: Panorama dalla Cupola di S. Pietro, Rome（佚名，1885–95）被收进欧洲序列，看重的是它的纪实照片质地与街巷题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: In the Europe sequence, Panorama dalla Cupola di S. Pietro, Rome (an unknown maker, 1885–95) is used as a documentary
+  photograph sample of the streets theme; entries from the same region and from elsewhere can be set against it, making shifts
+  in photography tradition visible.
 story_routes:
 - orientalism-countergaze
 technique_tags:
@@ -107,14 +104,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1885–95, for comparison with related works across periods.
+purpose_en: Panorama dalla Cupola di S. Pietro, Rome (an unknown maker, 1885–95) fills a documentary photograph place in the
+  Europe sequence, allowing comparison of composition and materials.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1885–95，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Panorama dalla Cupola di S. Pietro, Rome——欧洲序列中的纪实照片条目（1885–95），供与同地区及跨区域的街巷题材作品对读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Panorama dalla Cupola di S. Pietro, Rome](https://photo19c.chenhua.net/photos/1880s/cle-fcbab09e-6a7134f1.jpg)

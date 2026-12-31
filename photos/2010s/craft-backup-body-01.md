@@ -66,16 +66,13 @@ note: '一张 2013 年 5 月 27 日由 decltype 拍摄的佳能 EOS-1D X 机身�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: b10ddfe632b7571e48907c245d75ed7568545e5a301a4acbe2665e9617b62336
-description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《Canon EOS-1D X 机身》，作者或署名为decltype，年代著录为2013-05-27 17:00:05。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A Canon EOS-1D X body photo taken on May 27, 2013 by decltype: Record source Wikimedia Commons, licensed
-  under CC BY-SA 3.0. The screen shows the EOS-1D The backup machine is not to buy a more expensive one, but to buy the same
-  one: the same bayonet, the same button layout, the same menu logic, so you don’t need to learn it again when it breaks down.
-  The reason why sports and news machines always have two machines is because it keeps the "replacement cost" to a minimum
-  - operating muscle memory is more important than parameters. Replacing a machine is not a change of equipment, but a change
-  of'
-why_here_zh: 《Canon EOS-1D X 机身》（decltype，2013-05-27 17:00:05）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Canon EOS-1D X body.JPG (decltype, 2013-05-27 17:00:05) adds a 彩色照片 sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: 跨地域的技艺主题下收有技艺题材的彩色照片作品Canon EOS-1D X body.JPG（decltype，2013-05-27 17:00:05）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: 'Canon EOS-1D X body.JPG (decltype, 2013-05-27 17:00:05) is executed in colour photograph and belongs to the
+  技艺 theme of transregional. There is much to compare: the placing of the subject, the handling of empty space and the texture
+  of the material.'
+why_here_zh: 跨地域序列用Canon EOS-1D X body.JPG（decltype，2013-05-27 17:00:05）来代表彩色照片在技艺题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: 'Canon EOS-1D X body.JPG (decltype, 2013-05-27 17:00:05) joins the transregional sequence because it pairs colour
+  photograph with the 技艺 theme: it can be read against entries from other periods and other regions alike.'
 story_routes:
 - city-architecture
 technique_tags:
@@ -97,7 +94,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2013-05-27 17:00:05, for comparison with related works across periods.
+purpose_en: Adds decltype's Canon EOS-1D X body.JPG (2013-05-27 17:00:05) to the transregional sequence as a further colour
+  photograph sample to read alongside related works.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -108,10 +106,12 @@ image_bytes: 304846
 image_original_sha256: a08e8344c7f4940e9d9d76ff67e816f8a84745a99be901bb722d0a91e9862911
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2013-05-27 17:00:05，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Canon EOS-1D X body.JPG（decltype，2013-05-27 17:00:05）放进跨地域摄影的技艺线索，与同序列的彩色照片作品互相参看。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

@@ -69,15 +69,15 @@ note: '一张 1895 年由美国摄影家威廉·亨利·杰克逊在阿穆尔河
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: f6ac786e53c30038feb552f5df1f6006613c6d4dbfb9d7fa5a7b0d641d4d8390
-description_zh: 本页是一件收录于东亚图像序列的纪实照片文献《阿穆尔河野外拍摄现场》，作者或署名为William Henry Jackson，年代著录为1895。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph of a field operation on the banks of the Amur River (Heilongjiang) taken by the American photographer
-  William Henry Jackson in 1895: Record titled "Photographing the Gordian Shaman on the Amur River north of Khabarovsk", source
-  Wikimedia Commons, public domain. The picture shows the setting-up site of a tripod and camera - there were no portable
-  cameras in field photography at the end of the 19th century: the glass wet plate was required to be exposed within ten minutes
-  after casting. The photographer had to set up a temporary darkroom in the wild with a dark tent, liquid medicine'
-why_here_zh: 《阿穆尔河野外拍摄现场》（William Henry Jackson，1895）为东亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Photographing Goldi shaman on the Amur River, north of Khabarovsk LCCN (William Henry Jackson, 1895) adds a 纪实照片
-  sample to the 东亚 sequence for comparison across periods, media and visual conventions.
+description_zh: 作为东亚的一件纪实照片，Photographing Goldi shaman on the Amur River, north of Khabarovsk LCCN2004708128.jpg（William Henry
+  Jackson，1895）把劳作题材放在历史主题里呈现。看画面时可先找到视线落点，再看纪实照片的材质怎样改变观看的节奏。
+description_en: Photographing Goldi shaman on the Amur River, north of Khabarovsk LCCN2004708128.jpg (William Henry Jackson,
+  1895) — documentary photograph from East Asia, labour theme, listed under history. Composition, light and material can all
+  serve as entry points for comparison with other works in the sequence.
+why_here_zh: 把Photographing Goldi shaman on the Amur River, north of Khabarovsk LCCN2004708128.jpg（William Henry Jackson，1895）放进东亚序列，既补纪实照片样本，也给劳作题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: The East Asia sequence keeps Photographing Goldi shaman on the Amur River, north of Khabarovsk LCCN2004708128.jpg
+  (William Henry Jackson, 1895) for its documentary photograph handling of the labour theme; set beside neighbouring periods
+  in the same sequence, both change and continuity come into view.
 story_routes:
 - landscape-empire-survey
 technique_tags:
@@ -99,7 +99,8 @@ related:
 - aic-articles-of-china-1843
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
-purpose_en: Adds a 纪实照片 sample to the 东亚 sequence, dated 1895, for comparison with related works across periods.
+purpose_en: Photographing Goldi shaman on the Amur River, north of Khabarovsk LCCN2004708128.jpg (William Henry Jackson, 1895)
+  fills a documentary photograph place in the East Asia sequence, allowing comparison of composition and materials.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 19century
@@ -110,10 +111,12 @@ image_bytes: 210562
 image_original_sha256: b370c5c7eb904f6382571a8f0533d4fc9cf3c23ad7f19ce9f95e13ce92f9eb1a
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为东亚图像序列补充一件纪实照片样本，年代著录为1895，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Photographing Goldi shaman on the Amur River, north of Khabarovsk LCCN2004708128.jpg（William Henry Jackson，1895）是东亚序列新收的纪实照片样本，可与历史主题下的其他作品互看。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![阿穆尔河野外拍摄现场](https://upload.wikimedia.org/wikipedia/commons/1/17/Photographing_Goldi_shaman_on_the_Amur_River%2C_north_of_Khabarovsk_LCCN2004708128.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)

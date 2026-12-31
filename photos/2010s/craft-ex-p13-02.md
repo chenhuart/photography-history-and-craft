@@ -71,17 +71,14 @@ note: '一张 2013 年 12 月 8 日拍摄的蛾翅鳞片微距照片，Maximilia
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 31c9434b25eececcaf662d75af2c3e19c31c6739ad8629a9b98e697077a80f2e
-description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《蛾鳞微距》，作者或署名为Maximilian Schönherr，年代著录为2013-12-08。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A macro photo of moth wing scales taken on December 8, 2013, by Maximilian Schönherr, licensed under CC BY-SA
-  3.0; the title of the source site is "Moth Scales - Macro Photography".
-
-  The metaphor of the original note is very accurate: a scale is a row of fine tiles. The surface of moth wings is covered
-  with rows of tiny scales, layered on top of each other like roof tiles - only the color is visible to the naked eye, but
-  the structure is visible only at a close distance: each scale is a parallel arrangement of filaments. The value of this
-  type of photos lies in magnifying the order that is igno'
-why_here_zh: 《蛾鳞微距》（Maximilian Schönherr，2013-12-08）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Scales of a moth - Macro photography.jpg (Maximilian Schönherr, 2013-12-08) adds a 彩色照片 sample to the 跨地域 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Scales of a moth - Macro photography.jpg（Maximilian Schönherr，2013-12-08）是一件跨地域彩色照片作品，题材为技艺。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: A colour photograph work from a transregional context, Scales of a moth - Macro photography.jpg (Maximilian
+  Schönherr, 2013-12-08) presents the 技艺 theme under craft. Find where the eye settles first, then see how the colour photograph
+  surface changes the pace of looking.
+why_here_zh: Scales of a moth - Macro photography.jpg（Maximilian Schönherr，2013-12-08）之所以在跨地域序列里，是因为它把技艺题材做成了彩色照片的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: 'Adding Scales of a moth - Macro photography.jpg (Maximilian Schönherr, 2013-12-08) to the transregional sequence
+  has to do with colour photograph and 技艺: it gives this thread one more comparable work and gives transregional comparison
+  a foothold.'
 story_routes:
 - material
 technique_tags:
@@ -103,7 +100,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2013-12-08, for comparison with related works across periods.
+purpose_en: Scales of a moth - Macro photography.jpg (Maximilian Schönherr, 2013-12-08) is added to the transregional sequence
+  for its colour photograph treatment of the 技艺 theme.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -114,10 +112,12 @@ image_bytes: 124657
 image_original_sha256: e2caa5d3c8449bdbf90e0c3fed80ab1bd33c721618acf92530e12b425986f5b0
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2013-12-08，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Scales of a moth - Macro photography.jpg——跨地域序列中的彩色照片条目（2013-12-08），供与同地区及跨区域的技艺题材作品对读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

@@ -69,17 +69,14 @@ note: '一张 2020 年 1 月 23 日中午拍摄的布光设置照片：同一三
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 3a1ab0188251c52e0952ad44ef966d33b928c51913a6a4d530fc2cc5e0c6ecd0
-description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《三点布光设置（正面视角）》，作者或署名为SweetCanadianMullet，年代著录为2020-01-23 12:43:06。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo of the lighting setup taken at noon on January 23, 2020: a front view of the same three-point lighting
-  setup, photographed by SweetCanadianMullet, licensed under CC BY-SA 4.0; the title of the source site is "Three-point lighting
-  front".
-
-  The reading of the original note is "the triangular relationship between the subject, the light position and the camera":
-  we can see the triangular relationship between the subject, the light position and the camera. Three-point lighting: main
-  light to set the tone, fill light to fill in the dark, and contour light to separate the background. The light'
-why_here_zh: 《三点布光设置（正面视角）》（SweetCanadianMullet，2020-01-23 12:43:06）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Three point lighting front.jpg (SweetCanadianMullet, 2020-01-23 12:43:06) adds a 彩色照片 sample to the 跨地域 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Three point lighting front.jpg（SweetCanadianMullet，2020-01-23 12:43:06）是一件跨地域彩色照片作品，题材为技艺。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: Three point lighting front.jpg (SweetCanadianMullet, 2020-01-23 12:43:06) comes from a transregional context
+  and is made in colour photograph. It belongs to the 技艺 theme under craft; read with other entries for differences in composition,
+  light and material.
+why_here_zh: Three point lighting front.jpg（SweetCanadianMullet，2020-01-23 12:43:06）之所以在跨地域序列里，是因为它把技艺题材做成了彩色照片的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: Three point lighting front.jpg (SweetCanadianMullet, 2020-01-23 12:43:06) is in the transregional sequence because
+  it turns the 技艺 theme into a colour photograph image; read with other entries, differences of period and medium come to
+  the fore.
 story_routes:
 - fresco-mosaic-manuscript
 technique_tags:
@@ -101,7 +98,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2020-01-23 12:43:06, for comparison with related works across periods.
+purpose_en: Three point lighting front.jpg (SweetCanadianMullet, 2020-01-23 12:43:06) takes a colour photograph spot in the
+  transregional sequence, linking works of the same region across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -112,10 +110,12 @@ image_bytes: 419838
 image_original_sha256: f5947b058dcab121c89a81f2b6d0717a0b84ffc0f8d74d7ba44fac66cdbd7eea
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2020-01-23 12:43:06，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Three point lighting front.jpg为跨地域序列的彩色照片注脚：SweetCanadianMullet，2020-01-23 12:43:06，可与同地区及跨地域条目并读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

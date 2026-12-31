@@ -75,17 +75,14 @@ note: '一张 1865–66 年的照片：《约塞米蒂：新娘面纱瀑布》�
   补充：画面为约塞米蒂新娘面纱瀑布，瀑布与岩壁构成主体；观看时先找瀑布的走向，再看岩壁的形态。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Bridal Veil, Yosemite》，作者或署名为Carleton E. Watkins，年代著录为1865–66。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1865–66 photograph: Yosemite: Bridal Veil Falls. Attribution to American photographer Carleton E. Watkins
-  (1829–1916), Cleveland Museum of Art (No. 1992.12), open CC0. There is no description attached to the source site, and the
-  picture is based on the title.
-
-  Watkins was a pioneer in Yosemite photography: in 1861, he entered the valley with a large wet-plate glass negative and
-  photographed repeatedly for more than ten years. His work contributed to the transfer of Yosemite Valley to federal protection
-  in 1864. Bridal Veil Fall is a thin waterfall on the side of El Capitan, and it is a class'
-why_here_zh: 《Bridal Veil, Yosemite》（Carleton E. Watkins，1865–66）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Bridal Veil, Yosemite (Carleton E. Watkins, 1865–66) adds a 纪实照片 sample to the 北美 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: Bridal Veil, Yosemite（Carleton E. Watkins，1865–66）收在人间主题之下，北美，纪实照片，街巷题材。它可与同地区及跨年代的街巷题材作品对照，看同一种题材怎样被不同的纪实照片处理。
+description_en: Bridal Veil, Yosemite, made by Carleton E. Watkins in 1865–66, is from North America, in documentary photograph,
+  on the streets theme. It sits within the human world and the North America sequence, to be read beside works of the same
+  region and of other periods; details follow the source page.
+why_here_zh: 给北美序列添上Bridal Veil, Yosemite（Carleton E. Watkins，1865–66），理由与纪实照片和街巷有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: In the North America sequence, Bridal Veil, Yosemite (Carleton E. Watkins, 1865–66) is used as a documentary
+  photograph sample of the streets theme; entries from the same region and from elsewhere can be set against it, making shifts
+  in photography tradition visible.
 story_routes:
 - faith-visualized
 technique_tags:
@@ -107,14 +104,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1865–66, for comparison with related works across periods.
+purpose_en: Adds Carleton E. Watkins's Bridal Veil, Yosemite (1865–66) to the North America sequence as a further documentary
+  photograph sample to read alongside related works.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1865–66，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 1865–66的北美纪实照片参照：Bridal Veil, Yosemite，可与相邻时段的作品并置阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Bridal Veil, Yosemite](https://photo19c.chenhua.net/photos/1860s/cle-38ffb70e-0c2d6e79.jpg)

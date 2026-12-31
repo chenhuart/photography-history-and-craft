@@ -82,17 +82,13 @@ note: '一张 1969 年 7 月 21 日的航天影像：月球轨道上的地球、
   看这张影像先找三个天体：地球的弧面、月球的边缘、登月舱的位置——一张照片装下地月与一间飞船，还有火星的一点红；著录点名的这颗红色小点，让这张照片成为行星同框的罕见记录。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《Earth, Moon and Lunar Module, AS11-44-6643》，作者或署名为NASA，年代著录为1969。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An aerospace image taken on July 21, 1969: the Earth, the Moon and the Lunar Module in lunar orbit - a three-in-one
-  shot taken by Apollo 11 after returning from the moon and before rendezvousing with the Command/Service Module; the description
-  also states that Mars can be seen next to the Earth on the right side of the picture as a small red dot. Image number AS11-44-6643,
-  recorded attribution NASA, available via Wikimedia Commons, public domain.
-
-  After the lunar module and the command module separated in lunar orbit, the lunar module flew as a spacecraft to rendezvous
-  with the command module;'
-why_here_zh: 《Earth, Moon and Lunar Module, AS11-44-6643》（NASA，1969）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Earth, Moon and Lunar Module, AS11-44-6643 (NASA, 1969) adds a 航天影像 sample to the 太空 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Earth, Moon and Lunar Module, AS11-44-6643（NASA，1969）为太空的航天影像作品，题材属远方，与同序列的天地主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: Earth, Moon and Lunar Module, AS11-44-6643 (NASA, 1969) is a spaceflight image work from space on the distance
+  theme, set with the cosmos works of the sequence. Begin with the overall layout, then move to local detail and surface.
+why_here_zh: 在太空的远方题材条目之间，Earth, Moon and Lunar Module, AS11-44-6643（NASA，1969）以航天影像的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: In the space sequence, Earth, Moon and Lunar Module, AS11-44-6643 (NASA, 1969) is used as a spaceflight image
+  sample of the distance theme; entries from the same region and from elsewhere can be set against it, making shifts in photography
+  tradition visible.
 story_routes:
 - city-architecture
 technique_tags:
@@ -114,14 +110,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1969, for comparison with related works across periods.
+purpose_en: Earth, Moon and Lunar Module, AS11-44-6643 (NASA, 1969) joins the space sequence as a spaceflight image point
+  of reference on the distance theme.
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1969，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Earth, Moon and Lunar Module, AS11-44-6643（1969）放在太空天地主题下，作为航天影像样本与同序列作品互参。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Earth, Moon and Lunar Module, AS11-44-](https://photo20c.chenhua.net/photos/1960s/auto-a2c8bb38-681bf38d.jpg)

@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Robert_Falcon_Scott_by_Daniel_Albert_Wehrschmidt_1905.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:ATLNZ_11714.jpeg
 chapters:
 - title: 缘起
   text: 在斯科特被任命为发现探险队的队长之前，他曾在英国皇家海军中担任海军军官。1899年，他偶然遇到了皇家地理学会的主席克莱门茨·马卡姆爵士，由此得知了计划中的南极探险，他很快自愿领导了这次探险。迈出这一步后，他的名字就与南极密不可分，在他生命的最后12年里，他一直致力于这一领域的工作。
@@ -44,9 +46,10 @@ chapters:
     caption: 罗伯特·法尔肯·史考特 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 83
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 罗伯特·法尔肯·斯科特，CVO（英语：Robert Falcon Scott，1868年6月6日—1912年3月29日）是一位英国海军军官和极地探险家，他曾带领两支探险队前往南极地区，它们分别是1901-1904年的发现号探险队和1910-1913年罹难的新地探险队。在第一次探险中，他创下了南纬82度的新记录，并发现了南极高原，而南极点就位于南极高原。在第二次探险中，斯科特带领一个五人小组于1912年1月17日到达南极点，这距离阿蒙森南极探险队到达还不到五个星期。 尽管斯科特给出了书面指示，但原计划与基地营地的辅助犬队的会面还是失败了。斯科特和他的同伴在距离营地162英里（261公里）和距离下一个仓库约12.5英里（20公里）的哈特角半岛死亡。当斯科特和他的团队的尸体被发现时，人们发现他们找到了历史上第一块在南极发现的化石。这些化石被确定来自舌羊齿属的植物，证明了南极洲曾经是一片森林，并与其他大陆相连。

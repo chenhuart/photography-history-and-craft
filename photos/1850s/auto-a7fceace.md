@@ -88,17 +88,14 @@ note: '一张约 1850–1900 年间的蛋白印相照片，源站荷兰文题名
   看这张照片先看屏风透雕的光影：石头的镂空让光成为图案的一部分，这张照片因此不只是拍物体，也是拍「光穿过物体」——这与摄影本身的机制恰好同构。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Bewerkte marmeren kamerscherm in de Taj Mahal Agra-Marble screen round tombs in 》，作者或署名为Rijksmuseum，年代著录为1850。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An albumen print from about 1850–1900, with the Dutch title "Bewerkte marmeren kamerscherm in de Taj Mahal"
-  - the decorated stone screen (the fence and screen surrounding the mausoleum) inside the Taj Mahal. The author is unknown,
-  the shooting location is not recorded, the collection of the Rijksmuseum of the Netherlands (No. RP-F-F02438), open through
-  Wikimedia Commons, CC0; the carrier is an albumen print, mounted on paper and cardboard.
-
-  In the mid-to-late 19th century, the marble hollow screen (jali) inside the Taj Mahal was one of the most interesting details
-  for tourists: the permeable pa'
-why_here_zh: 《Bewerkte marmeren kamerscherm in de Taj Mahal Agra》（Rijksmuseum，1850）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Bewerkte marmeren kamerscherm in de Taj Mahal Agra-Marble screen round (Rijksmuseum, 1850) adds a 纪实照片 sample
-  to the 南亚 sequence for comparison across periods, media and visual conventions.
+description_zh: Bewerkte marmeren kamerscherm in de Taj Mahal Agra-Marble screen round tombs in Taj-Mahal（Rijksmuseum，1850）出自Rijksmuseum之手，南亚，纪实照片。它属于街巷题材，归在人间主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: 'Bewerkte marmeren kamerscherm in de Taj Mahal Agra-Marble screen round tombs in Taj-Mahal (Rijksmuseum, 1850)
+  sits under the human world: South Asia, documentary photograph, streets theme. It can be set against works on the streets
+  theme from other periods to see how a different documentary photograph treats the same subject.'
+why_here_zh: 在南亚的街巷题材条目之间，Bewerkte marmeren kamerscherm in de Taj Mahal Agra-Marble screen round tombs in Taj-Mahal（Rijksmuseum，1850）以纪实照片的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: 'Two things secure Bewerkte marmeren kamerscherm in de Taj Mahal Agra-Marble screen round tombs in Taj-Mahal
+  (Rijksmuseum, 1850) its place in the South Asia sequence: its documentary photograph medium and its comparability on the
+  streets theme; set with works from elsewhere, photography traditions can be seen in flux.'
 story_routes:
 - faith-visualized
 technique_tags:
@@ -120,14 +117,17 @@ related:
 - aic-darjeeling-india-1860
 - cma-bullock-cart-delhi-1863
 - cma-shimla-and-the-taj-mahal-1860
-purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated 1850, for comparison with related works across periods.
+purpose_en: Bewerkte marmeren kamerscherm in de Taj Mahal Agra-Marble screen round tombs in Taj-Mahal (Rijksmuseum, 1850)
+  joins the South Asia sequence as a documentary photograph point of reference on the streets theme.
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为1850，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Bewerkte marmeren kamerscherm in de Taj Mahal Agra-Marble screen round tombs in Taj-Mahal（1850）放在南亚人间主题下，作为纪实照片样本与同序列作品互参。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Bewerkte marmeren kamerscherm in de Ta](https://photo19c.chenhua.net/photos/1850s/auto-a7fceace-b6e47548.jpg)

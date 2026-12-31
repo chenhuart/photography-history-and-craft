@@ -79,18 +79,14 @@ note: '一帧摄于 1863 至 1870 年间的喜马拉雅风景照片：曼加谷�
   看这张照片先分三层：谷底、山脊、雪线——远景里哪一层最亮；再找峰顶的轮廓：早期的空气透视让远山发白，那是山的高度在照片里的样子。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《The Upper Himmalayahs. View of Valley from Fallaldasa with Srikanta Peaks in the》，作者或署名为Samuel
-  Bourne，年代著录为1863–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph of the Himalayan landscape taken between 1863 and 1870: a distant view of the Manga Valley,
-  with Srikanta Peak visible in the distance. The record is signed by Samuel Bourne (1834–1912, British) - a British photographer
-  who traveled in India and the Himalayas in the 1860s. His photo albums were the first images of snow-capped mountains that
-  the Western world knew about. Currently in the collection of the Cleveland Museum of Art, accession number 2024.5.23, open
-  under CC0.
-
-  The source site does not include a separate description of the scene; from the title, we can tell that the sce'
-why_here_zh: 《The Upper Himmalayahs. View of Valley from Fallald》（Samuel Bourne，1863–70）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The Upper Himmalayahs. View of Valley from Fallaldasa with Srikanta Pe (Samuel Bourne, 1863–70) adds a 纪实照片 sample
-  to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: The Upper Himmalayahs. View of Valley from Fallaldasa with Srikanta Peaks in the Distance（Samuel Bourne，1863–70）以纪实照片完成，属于跨地域的风景题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: Samuel Bourne's The Upper Himmalayahs. View of Valley from Fallaldasa with Srikanta Peaks in the Distance
+  (1863–70) renders the landscape theme in documentary photograph, within the cosmos line of transregional. Note how the view
+  is framed, what is kept and what is left out, and the marks the material leaves.
+why_here_zh: The Upper Himmalayahs. View of Valley from Fallaldasa with Srikanta Peaks in the Distance归入跨地域序列，着眼点在纪实照片与风景两个面向：1863–70的这件作品可与同序列跨时段条目对照，也让跨地域摄影的脉络多一个坐标。
+why_here_en: In the transregional sequence, The Upper Himmalayahs. View of Valley from Fallaldasa with Srikanta Peaks in the
+  Distance (Samuel Bourne, 1863–70) is used as a documentary photograph sample of the landscape theme; entries from the same
+  region and from elsewhere can be set against it, making shifts in photography tradition visible.
 story_routes:
 - faces
 technique_tags:
@@ -112,14 +108,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1863–70, for comparison with related works across periods.
+purpose_en: Adds The Upper Himmalayahs. View of Valley from Fallaldasa with Srikanta Peaks in the Distance (Samuel Bourne,
+  1863–70) to the transregional sequence as a documentary photograph sample for comparison across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1863–70，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 作为跨地域的纪实照片例证，The Upper Himmalayahs. View of Valley from Fallaldasa with Srikanta Peaks in the Distance（1863–70）可与本序列天地主题下的作品并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![The Upper Himmalayahs. View of Valley from Fallaldasa with Srikanta Pe](https://photo19c.chenhua.net/photos/1860s/cle-677bec28-ce4347b1.jpg)

@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:30_Years_of_Toy_Story_Panel_at_D23_2024.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:El_Capitan_Theatre,_Hollywood,_California_(2997200450).jpg
 chapters:
 - title: 缘起
   text: 影片评价均为正面，动画技术上的革新和剧本的机智和复杂性都受到称赞，而现在影片被许多影评人广泛认为是有史以来最出色的动画电影之一。电影获得三项奥斯卡奖提名：最佳原创剧本、最佳配乐和《你是我的朋友》(You've Got A Friend
@@ -43,9 +45,10 @@ chapters:
     caption: 玩具总动员 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 80
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 《玩具总动员》（英语：Toy Story）是一部于1995年上映的美国计算机动画冒险伙伴喜剧片，由皮克斯动画工作室制作，华特迪士尼影业发行。该片是约翰·拉塞特的导演首作，也是皮克斯制作的一部计算机动画长片和第一部剧场影片。影片的主角是一队在人类面前假装没有生命的拟人化玩具，侧重于提线牛仔玩偶胡迪警长（汤姆·汉克斯配音）和宇航员活动人偶巴斯光年（蒂姆·艾伦配音）之间的关系。影片由约翰·拉塞特、安德鲁·斯坦顿、乔尔·科恩、亚历克·索科洛夫和乔斯·韦登编剧，兰迪·纽曼配乐。史蒂夫·乔布斯和艾德文·卡特姆担纲执行制片人。影片于1995年11月22日在剧院上映。 为宣传他们的计算机而制作动画短片的皮克斯在以小玩具讲故事的短片《小锡兵》大获成功后，接触迪士尼，打算制造一部计算机动画长片。拉塞特、斯坦顿和皮特·多克特将先前写好的剧本大纲交给迪士尼，推动一部更前卫的电影。故事卷轴被毁灭后，制作被中断，剧本被重写，皮克斯所希望的“玩具深深希望孩子们能和它们一同玩耍，这种欲望驱动着它们的希望、恐惧和行动”的主题和基调得到更好地反映。工作室之后组建了一支员工相对较少的团队，利用稍微紧缩的财务制作影片。

@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:HMS_Beagle_by_Conrad_Martens.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:TheBeagleLaidAshore.png
 chapters:
 - title: 缘起
   text: 切罗基级10门双桅双桅帆船由亨利·皮克爵士于1807年设计，最终建造了100多艘。小猎犬号和杖鱼号的施工图于1817年2月16日发布给胡列治船坞，并在1817年7月16日用彩色墨水进行了修改，修改后增加了舷墙的高度（船的侧面延伸到上甲板之上），从船首的6英寸（15厘米）到船尾的4英寸（10厘米）不等。小猎犬号的龙骨于1818年6月铺设，建造成本为7,803英镑，该船于1820年5月11日下水。
@@ -42,9 +44,10 @@ chapters:
     caption: 小猎犬号 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 83
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 HMS小猎犬号（HMS Beagle，或译贝格尔号，Beagle就是知名的米格鲁猎兔犬）是一艘属于英国皇家海军的双桅横帆船。于1820年5月11日下水启航。第二次出航时，查尔斯·达尔文登上此舰担任随船博物学家。 英国皇家海军小猎犬号的第二次航行以搭载最近毕业的博物学家查尔斯·达尔文环游世界而闻名。在调查工作进行期间，达尔文在岸上旅行并研究了地质学、自然历史和民族学。他因出版日记而声名鹊起，最著名的是《小猎犬号航海记》，他的发现在他关于进化和自然选择的科学理论的形成中发挥了关键作用。

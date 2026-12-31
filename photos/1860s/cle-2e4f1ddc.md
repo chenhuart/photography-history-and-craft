@@ -76,18 +76,14 @@ note: '一张 1863–70 年间的照片：《希里湖：喜马拉雅山地疗�
   补充：画面为希里湖泰姬湖与集会厅，湖泊与建筑构成主体；观看时先找湖泊的走向，再看集会厅的位置。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Hyree Lake. Hill Station in the Himmalayahs. View of the Taj Lake with Assembly 》，作者或署名为Samuel
-  Bourne，年代著录为1863–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph from 1863–70: Lake Shiri: Himalayan Retreat, View of the Taj Lake and Assembly Hall. Recorded
-  as Samuel Bourne (1834–1912), Cleveland Museum of Art (No. 2024.5.14), open CC0. There is no description attached to the
-  source site, and the picture is based on the title.
-
-  Hyree Lake is one of the British resorts in the Himalayas. "Taj Lake" is the name of its water surface; "Assembly Rooms"
-  are social buildings in mountain towns - dances, meetings and summer social gatherings are held here. Bowen''s mountain
-  scene photos record the "second home" of British colonial society in India: lake'
-why_here_zh: 《Hyree Lake. Hill Station in the Himmalayahs. View 》（Samuel Bourne，1863–70）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Hyree Lake. Hill Station in the Himmalayahs. View of the Taj Lake with (Samuel Bourne, 1863–70) adds a 纪实照片 sample
-  to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: Hyree Lake. Hill Station in the Himmalayahs. View of the Taj Lake with Assembly Rooms, Lhutse（Samuel Bourne，1863–70）是跨地域的一件纪实照片作品，题材属风景，归在天地主题之下。看的时候可留意它怎样安排画面主体、如何处理纪实照片的表面与层次；题名、作者与年代均依来源页著录。
+description_en: 'Hyree Lake. Hill Station in the Himmalayahs. View of the Taj Lake with Assembly Rooms, Lhutse (Samuel Bourne,
+  1863–70) sits under the cosmos: transregional, documentary photograph, landscape theme. It can be set against works on the
+  landscape theme from other periods to see how a different documentary photograph treats the same subject.'
+why_here_zh: Hyree Lake. Hill Station in the Himmalayahs. View of the Taj Lake with Assembly Rooms, Lhutse（Samuel Bourne，1863–70）被收进跨地域序列，看重的是它的纪实照片质地与风景题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: Placed in the transregional sequence, Hyree Lake. Hill Station in the Himmalayahs. View of the Taj Lake with
+  Assembly Rooms, Lhutse (Samuel Bourne, 1863–70) adds a documentary photograph sample and a reference point for the landscape
+  theme; read with works from the same region and beyond, the thread becomes fuller.
 story_routes:
 - body
 technique_tags:
@@ -109,14 +105,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1863–70, for comparison with related works across periods.
+purpose_en: Hyree Lake. Hill Station in the Himmalayahs. View of the Taj Lake with Assembly Rooms, Lhutse (Samuel Bourne,
+  1863–70) is added to the transregional sequence for its documentary photograph treatment of the landscape theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1863–70，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Samuel Bourne的Hyree Lake. Hill Station in the Himmalayahs. View of the Taj Lake with Assembly Rooms, Lhutse（1863–70）为跨地域序列补上一件纪实照片，可与同代及后世的同类作品对看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Hyree Lake. Hill Station in the Himmalayahs. View of the Taj Lake with Assembly Rooms, Lhutse](https://photo19c.chenhua.net/photos/1860s/cle-2e4f1ddc-5492b0ce.jpg)

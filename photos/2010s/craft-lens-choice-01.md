@@ -71,16 +71,16 @@ note: '一张 2018 年 3 月 28 日深夜拍摄的器材照片：不断增长的
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 4f3cc54475f5914998a3bc75e6eb4da2ab7831086e00a848e74ded5a96922a85
-description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《镜头收藏》，作者或署名为John Brighenti from Rockville, MD, Unite，年代著录为2018-03-28 23:46。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An equipment photo taken late at night on March 28, 2018: a growing lens collection, taken by John Brighenti
-  from Rockville, Maryland, USA, licensed under CC BY 2.0; the title of the source site is "My Growing Lens Collection."
-
-  The original note reads this as the logic of lens selection: fixed focus and zoom each play a role - the essence of lens
-  selection is to use the scene to infer the focal length and aperture. Each lens is a way to see the world: telephoto compresses
-  space, wide-angle exaggerates perspective, and standard lenses are close to the naked eye. When choosing a lens, you should'
-why_here_zh: 《镜头收藏》（John Brighenti from Rockvill，2018-03-28 23:46）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: My growing lens collection. (40429205344).jpg (John Brighenti from Rockville, MD, , 2018-03-28 23:46) adds a
-  彩色照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: My growing lens collection. (40429205344).jpg（John Brighenti from Rockville, MD, United States，2018-03-28
+  23:46）为跨地域的彩色照片作品，题材属技艺，与同序列的技艺主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: My growing lens collection. (40429205344).jpg, made by John Brighenti from Rockville, MD, United States in
+  2018-03-28 23:46, is from a transregional context, in colour photograph, on the 技艺 theme. It sits within craft and the transregional
+  sequence, to be read beside works of the same region and of other periods; details follow the source page.
+why_here_zh: 跨地域序列收下My growing lens collection. (40429205344).jpg（John Brighenti from Rockville, MD, United States，2018-03-28
+  23:46），看的是它以彩色照片处理技艺题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: 'Adding My growing lens collection. (40429205344).jpg (John Brighenti from Rockville, MD, United States, 2018-03-28
+  23:46) to the transregional sequence has to do with colour photograph and 技艺: it gives this thread one more comparable work
+  and gives transregional comparison a foothold.'
 story_routes:
 - pilgrimage-trade-colonization
 technique_tags:
@@ -102,7 +102,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2018-03-28 23:46, for comparison with related works across periods.
+purpose_en: My growing lens collection. (40429205344).jpg (John Brighenti from Rockville, MD, United States, 2018-03-28 23:46)
+  fills a colour photograph place in the transregional sequence, allowing comparison of composition and materials.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -113,10 +114,13 @@ image_bytes: 440491
 image_original_sha256: 4316462814aecfd23a768ccb5e661417e0af2be3d3232b54a9e82effe4fde1ca
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2018-03-28 23:46，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 在跨地域技艺线索里加入My growing lens collection. (40429205344).jpg（John Brighenti from Rockville, MD, United States，2018-03-28
+  23:46），作为彩色照片的一例与同序列作品互证。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

@@ -79,17 +79,14 @@ note: '一张约 19 世纪末的摄影影像，馆藏题名为《Untitled (Venet
   看这张照片先找船身的弧线、船夫与桨，再留意水面与建筑的倒影——贡多拉题材的味道，多半在水光与拱门的组合里。19 世纪末的威尼斯影像多由本地照相馆与旅行摄影者制作，供访客带走这座城市的记忆。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Untitled (Venetian Gondola)》，作者或署名为作者不详（源站未著录），年代著录为late 1800s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photographic image from around the end of the 19th century, titled "Untitled (Venetian Gondola)" (Untitled,
-  Venetian Gondola), author unknown, now in the collection of the Cleveland Museum of Art (Acquisition No. 1986.171), open
-  to CC0 1.0.
-
-  The source website does not provide a description of the scene, and the confirmable information focuses on the title and
-  age: Gondola is a traditional flat-bottomed rowing boat in Venice. In the mid-to-late 19th century, canals, boats and water
-  city street scenes were one of the most common subjects after cameras entered Venice, and they were also a large'
-why_here_zh: 《Untitled (Venetian Gondola)》（作者不详（源站未著录），late 1800s）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Untitled (Venetian Gondola) (作者不详（源站未著录）, late 1800s) adds a 纪实照片 sample to the 跨地域 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: Untitled (Venetian Gondola)（佚名，late 1800s）收在人间主题之下，跨地域，纪实照片，街巷题材。它可与同地区及跨年代的街巷题材作品对照，看同一种题材怎样被不同的纪实照片处理。
+description_en: Untitled (Venetian Gondola), made by an unknown maker in late 1800s, is from a transregional context, in documentary
+  photograph, on the streets theme. It sits within the human world and the transregional sequence, to be read beside works
+  of the same region and of other periods; details follow the source page.
+why_here_zh: Untitled (Venetian Gondola)（佚名，late 1800s）被收进跨地域序列，看重的是它的纪实照片质地与街巷题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: The transregional sequence keeps Untitled (Venetian Gondola) (an unknown maker, late 1800s) for its documentary
+  photograph handling of the streets theme; set beside neighbouring periods in the same sequence, both change and continuity
+  come into view.
 story_routes:
 - body
 technique_tags:
@@ -111,14 +108,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated late 1800s, for comparison with related works across periods.
+purpose_en: Adds Untitled (Venetian Gondola) (an unknown maker, late 1800s) to the transregional sequence as a documentary
+  photograph sample for comparison across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为late 1800s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 在跨地域街巷线索里加入Untitled (Venetian Gondola)（佚名，late 1800s），作为纪实照片的一例与同序列作品互证。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Untitled (Venetian Gondola)](https://photo19c.chenhua.net/photos/1870s/cle-b65d5a09-e3e6e6b9.jpg)

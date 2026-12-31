@@ -81,17 +81,13 @@ note: '一张 1878 至 1880 年的蛋白印相照片，题名《The 44th Hill, L
   看这张照片先找远近山脊的层次与道路痕迹，再对照题名的方位——随军照片的编号系统，本身就是一份可视化的行军地图。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的蛋白印相文献《The 44th Hill, Looking Towards Jugdalluck》，作者或署名为John Burke，年代著录为1878–80。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1878-1880 albumen print titled The 44th Hill, Looking Towards Jugdalluck, recorded as John Burke; sourced
-  from the Cleveland Museum of Art (Collection No. 2024.6.qq), open to CC0 1.0.
-
-  The source site does not provide a description of the scene. The confirmable information comes from the title and the background
-  of the photographer: Burke is an Irish photographer based in India, and these photos belong to the northwest border records
-  he took with the British army during the Second Anglo-Afghan War; "The 44th" in the title indicates the number or orientation
-  - British army marching records of'
-why_here_zh: 《The 44th Hill, Looking Towards Jugdalluck》（John Burke，1878–80）为跨地域序列提供一件蛋白印相样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The 44th Hill, Looking Towards Jugdalluck (John Burke, 1878–80) adds a 蛋白印相 sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: John Burke的The 44th Hill, Looking Towards Jugdalluck（1878–80）以蛋白印相呈现战火题材，属于跨地域的世事一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: The 44th Hill, Looking Towards Jugdalluck (John Burke, 1878–80) is a work from a transregional context in
+  albumen print on the war theme. Composition, light and the handling of the material all reward a close look; catalogue details
+  follow the source page.
+why_here_zh: 在跨地域序列里，The 44th Hill, Looking Towards Jugdalluck（John Burke，1878–80）是蛋白印相与战火题材的一件样本；与同地区及跨地域的作品对读，可看出跨地域摄影在年代与媒介上的延续。
+why_here_en: 'The 44th Hill, Looking Towards Jugdalluck (John Burke, 1878–80) joins the transregional sequence because it
+  pairs albumen print with the war theme: it can be read against entries from other periods and other regions alike.'
 story_routes:
 - children-mothers-family
 technique_tags:
@@ -113,14 +109,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 蛋白印相 sample to the 跨地域 sequence, dated 1878–80, for comparison with related works across periods.
+purpose_en: In the transregional sequence, The 44th Hill, Looking Towards Jugdalluck (John Burke, 1878–80) serves as an albumen
+  print example of war imagery.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件蛋白印相样本，年代著录为1878–80，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为跨地域序列添一件蛋白印相：The 44th Hill, Looking Towards Jugdalluck，John Burke，1878–80——可与跨年代条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![The 44th Hill, Looking Towards Jugdalluck](https://photo19c.chenhua.net/photos/1870s/cle-e8cfdb71-4a1de3e6.jpg)

@@ -68,15 +68,17 @@ note: '一张 2016 年 5 月 30 日由 Joe Haupt from USA 拍摄的 1950 年代�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: bf86199181589a9459445bc67b5fa89e19ad0b7914394d49632ab29f793b9ec6
-description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《米诺克斯测光表》，作者或署名为Joe Haupt from USA，年代著录为2016-05-30 21:31。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo of a 1950s West German Minox handheld light meter taken by Joe Haupt from USA on May 30, 2016: Record
-  source Wikimedia Commons, licensed CC BY 2.0. The picture shows the Minox handheld light meter produced in West Germany
-  in the 1950s: an independent metering tool, with no automation between the pointer and the scale - in the era of zoned exposure,
-  the light meter was the judge; Minox was famous for its miniature camera, and this light meter was a precision instrument
-  of that era: pointer reading, dial conversion, and no shortcuts for automatic exposure. The readings were all calculate'
-why_here_zh: 《米诺克斯测光表》（Joe Haupt from USA，2016-05-30 21:31）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Vintage Minox Light Exposure Meter, Made In Germany, Circa 1950s (2727 (Joe Haupt from USA, 2016-05-30 21:31)
-  adds a 彩色照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: 作为跨地域的一件彩色照片，Vintage Minox Light Exposure Meter, Made In Germany, Circa 1950s (27279850682).jpg（Joe Haupt
+  from USA，2016-05-30 21:31）把技艺题材放在技艺主题里呈现。看画面时可先找到视线落点，再看彩色照片的材质怎样改变观看的节奏。
+description_en: Vintage Minox Light Exposure Meter, Made In Germany, Circa 1950s (27279850682).jpg (Joe Haupt from USA, 2016-05-30
+  21:31) is a colour photograph work from a transregional context, belonging to the 技艺 theme under craft. Look first at how
+  the subject is arranged and how the surface of the colour photograph is handled; title, maker and date follow the source
+  record.
+why_here_zh: Vintage Minox Light Exposure Meter, Made In Germany, Circa 1950s (27279850682).jpg（Joe Haupt from USA，2016-05-30
+  21:31）进入跨地域序列，补的是彩色照片与技艺题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: Vintage Minox Light Exposure Meter, Made In Germany, Circa 1950s (27279850682).jpg (Joe Haupt from USA, 2016-05-30
+  21:31) is in the transregional sequence because it turns the 技艺 theme into a colour photograph image; read with other entries,
+  differences of period and medium come to the fore.
 story_routes:
 - africa-latinamerica-oceania
 technique_tags:
@@ -98,7 +100,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2016-05-30 21:31, for comparison with related works across periods.
+purpose_en: In the transregional sequence, Vintage Minox Light Exposure Meter, Made In Germany, Circa 1950s (27279850682).jpg
+  (Joe Haupt from USA, 2016-05-30 21:31) serves as a colour photograph example of 技艺 imagery.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -109,10 +112,13 @@ image_bytes: 332172
 image_original_sha256: d05a8f71a2fe40604d498e0f654c377be23e1ba16424c2bf876ae1d1a3c1a011
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2016-05-30 21:31，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 在跨地域技艺线索里加入Vintage Minox Light Exposure Meter, Made In Germany, Circa 1950s (27279850682).jpg（Joe Haupt from USA，2016-05-30
+  21:31），作为彩色照片的一例与同序列作品互证。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

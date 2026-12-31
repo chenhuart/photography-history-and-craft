@@ -80,17 +80,14 @@ note: '一张约 1870 年的摄影影像，题名《Cliff Faces in the Wuyi Moun
   看这张照片先找崖壁的层理与植被的分布，再看水与山的关系——武夷山题材的看点，是丹霞绝壁与溪谷的对照。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Cliff Faces in the Wuyi Mountains》，作者或署名为Tung Hing，年代著录为c. 1870。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photographic image circa 1870, titled "Cliff Faces in the Wuyi Mountains", recorded and signed by Tung
-  Hing (a Chinese photographer active in the 1860s and 1870s); sourced from the Cleveland Museum of Art (collection number
-  2026.64), open to CC0 1.0.
-
-  The source site does not provide a description of the scene. The confirmable information comes from the title and author:
-  Wuyi Mountain is located at the junction of Fujian and Jiangxi. It is famous for its Danxia cliffs and Jiuqu River. It is
-  a famous mountain in southern China. In the mid-to-late 19th century, after Xiamen opened as a port, lo'
-why_here_zh: 《Cliff Faces in the Wuyi Mountains》（Tung Hing，c. 1870）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Cliff Faces in the Wuyi Mountains (Tung Hing, c. 1870) adds a 纪实照片 sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Cliff Faces in the Wuyi Mountains（Tung Hing，c. 1870）是一件跨地域纪实照片作品，题材为风景。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: Cliff Faces in the Wuyi Mountains (Tung Hing, c. 1870) is a documentary photograph work from a transregional
+  context, belonging to the landscape theme under the cosmos. Look first at how the subject is arranged and how the surface
+  of the documentary photograph is handled; title, maker and date follow the source record.
+why_here_zh: 选入Cliff Faces in the Wuyi Mountains，是为了给跨地域序列的风景题材补一件纪实照片（Tung Hing，c. 1870）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: Cliff Faces in the Wuyi Mountains (Tung Hing, c. 1870) is in the transregional sequence because it turns the
+  landscape theme into a documentary photograph image; read with other entries, differences of period and medium come to the
+  fore.
 story_routes:
 - renaissance-world
 technique_tags:
@@ -112,14 +109,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated c. 1870, for comparison with related works across periods.
+purpose_en: Within the transregional sequence, Cliff Faces in the Wuyi Mountains (Tung Hing, c. 1870) provides a documentary
+  photograph point of comparison on the landscape theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为c. 1870，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为跨地域序列添一件纪实照片：Cliff Faces in the Wuyi Mountains，Tung Hing，c. 1870——可与跨年代条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Cliff Faces in the Wuyi Mountains](https://photo19c.chenhua.net/photos/1870s/cle-ecdbc376-674fec0a.jpg)

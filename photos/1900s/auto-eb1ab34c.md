@@ -87,17 +87,15 @@ note: '一张约 1900 年的纪实照片：墨西哥城近郊瓜达卢佩圣母�
   看这张照片先数人群：朝圣者的规模与分布；再看钟塔与穹顶的组合——双塔夹穹顶的立面构图，是墨西哥巴洛克教堂的典型。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于中南美图像序列的纪实照片文献《Church of Our Lady of Guadalupe, near Mexico City, Mexico, ca.1900 (CHS-686)》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo circa 1900: the Church of Our Lady of Guadalupe, a suburb of Mexico City. The author
-  of the record is unknown, sourced from Wikimedia Commons, public domain, number CHS-686; the source record completely records
-  the scene: there is a tall bell tower at each of the two front corners of the church, the left tower doubles as a bell tower,
-  and the central dome is also clearly visible; there is a crowd of people in the square in front of the church.
-
-  The Basilica of Our Lady of Guadalupe is one of Mexico''s most important pilgrimage sites: since the 16th century, legends
-  of the Vir'
-why_here_zh: 《Church of Our Lady of Guadalupe, near Mexico City,》（作者不详（源站未著录），1900）为中南美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Church of Our Lady of Guadalupe, near Mexico City, Mexico, ca.1900 (CH (作者不详（源站未著录）, 1900) adds a 纪实照片 sample
-  to the 中南美 sequence for comparison across periods, media and visual conventions.
+description_zh: Church of Our Lady of Guadalupe, near Mexico City, Mexico, ca.1900 (CHS-686)（佚名，1900）是中南美的一件纪实照片作品，题材属面孔，归在人间主题之下。看的时候可留意它怎样安排画面主体、如何处理纪实照片的表面与层次；题名、作者与年代均依来源页著录。
+description_en: Church of Our Lady of Guadalupe, near Mexico City, Mexico, ca.1900 (CHS-686) (an unknown maker, 1900) is a
+  documentary photograph work from Central and South America, belonging to the faces theme under the human world. Look first
+  at how the subject is arranged and how the surface of the documentary photograph is handled; title, maker and date follow
+  the source record.
+why_here_zh: Church of Our Lady of Guadalupe, near Mexico City, Mexico, ca.1900 (CHS-686)（佚名，1900）之所以在中南美序列里，是因为它把面孔题材做成了纪实照片的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: In the Central and South America sequence, Church of Our Lady of Guadalupe, near Mexico City, Mexico, ca.1900
+  (CHS-686) (an unknown maker, 1900) serves as an example of documentary photograph and faces imagery; set against works from
+  the same region and elsewhere, it shows how photography conventions carried on and changed over time.
 story_routes:
 - baroque-global
 technique_tags:
@@ -119,14 +117,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 中南美 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: In the Central and South America sequence, Church of Our Lady of Guadalupe, near Mexico City, Mexico, ca.1900
+  (CHS-686) (an unknown maker, 1900) serves as a documentary photograph example of faces imagery.
 collection_tier: core
-purpose_zh: 为中南美图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Church of Our Lady of Guadalupe, near Mexico City, Mexico, ca.1900 (CHS-686)（佚名，1900）在中南美序列中占一个纪实照片的位置，便于比较同题材作品的构图与材料。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Church of Our Lady of Guadalupe, near Mexico City, Mexico, ca.1900 (CHS-686)](https://photo20c.chenhua.net/photos/1900s/auto-eb1ab34c-22f3ee83.jpg)

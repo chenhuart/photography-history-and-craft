@@ -73,17 +73,14 @@ note: '一张约 1861 至 1865 年间拍摄的北美纪实照片：一名内战�
   看这张照片先找背景的笔触：绘制的营地与真实的人物并置，这种「假背景、真面孔」正是读这类照片的入口；再看士兵的装备与姿态——军装是身份，姿态是心情。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Civil War soldier with painted bivouac background》，作者或署名为作者不详（源站未著录），年代著录为c. 1861–65。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photograph of North America taken circa 1861-1865: a Civil War soldier stands in front of a
-  painted camp backdrop. Author unknown (original site undocumented), now in the collection of the Cleveland Museum of Art
-  (no. 2021.79), open under CC0.
-
-  The title highlights the key to this type of photo: painting the background. In the United States in the 1860s, photographers
-  often used canvas backgrounds—tents, trees, or camp scenes—to take portraits of soldiers in camp circles and in military
-  studios; the background was the setting and the people were real. The Civil War brought photogr'
-why_here_zh: 《Civil War soldier with painted bivouac background》（作者不详（源站未著录），c. 1861–65）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Civil War soldier with painted bivouac background (作者不详（源站未著录）, c. 1861–65) adds a 纪实照片 sample to the 跨地域 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Civil War soldier with painted bivouac background（佚名，c. 1861–65）收在世事主题之下，跨地域，纪实照片，战火题材。它可与同地区及跨年代的战火题材作品对照，看同一种题材怎样被不同的纪实照片处理。
+description_en: Civil War soldier with painted bivouac background (an unknown maker, c. 1861–65) comes from a transregional
+  context and is made in documentary photograph. It belongs to the war theme under human affairs; read with other entries
+  for differences in composition, light and material.
+why_here_zh: Civil War soldier with painted bivouac background（佚名，c. 1861–65）在跨地域序列中的位置由两点决定：纪实照片的媒材身份，以及战火题材上的可比性；与跨地区作品并置，可见摄影传统的流变。
+why_here_en: Civil War soldier with painted bivouac background (an unknown maker, c. 1861–65) is in the transregional sequence
+  because it turns the war theme into a documentary photograph image; read with other entries, differences of period and medium
+  come to the fore.
 story_routes:
 - feast-chess-market
 technique_tags:
@@ -105,14 +102,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated c. 1861–65, for comparison with related works across periods.
+purpose_en: Civil War soldier with painted bivouac background (an unknown maker, c. 1861–65) fills a documentary photograph
+  place in the transregional sequence, allowing comparison of composition and materials.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为c. 1861–65，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 佚名的Civil War soldier with painted bivouac background（c. 1861–65）为跨地域序列补上一件纪实照片，可与同代及后世的同类作品对看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Civil War soldier with painted bivouac background](https://photo19c.chenhua.net/photos/1860s/cle-ee829b86-bb5c7cfc.jpg)

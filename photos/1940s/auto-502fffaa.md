@@ -81,17 +81,13 @@ note: '一张 1940 年 9 月 9 日的伦敦纪实照片：不列颠空战初期�
   看这张照片先找倾覆的角度：公交车靠上住宅墙的姿态、周围屋舍的损毁——一辆空车的位置，就是一枚炸弹落点的坐标，日常之物最说明轰炸深度——日常之物被毁，最能说明轰炸的深度。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《London Blitz 9 September 1940》，作者或署名为H. F. Davis，年代著录为1940。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo of London on September 9, 1940: During the early days of the Battle of Britain, an overturned
-  empty bus leaned against the wall of a row of terraced houses in Harrington Square, Mornington Crescent, London. Attribution
-  of record to H. F. Davis, image available via Wikimedia Commons, public domain.
-
-  Starting from September 1940, the Luftwaffe launched a continuous bombing campaign against London, known in history as "the
-  Blitz", with residential areas becoming the main targets; the source records indicate that the bus was empty when it was
-  bombed, but eleven people were kille'
-why_here_zh: 《London Blitz 9 September 1940》（H. F. Davis，1940）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: London Blitz 9 September 1940 (H. F. Davis, 1940) adds a 纪实照片 sample to the 欧洲 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: 欧洲的街巷题材作品London Blitz 9 September 1940（H. F. Davis，1940）以纪实照片完成。读这张图时不妨留意主体的安排、背景的衬托，以及纪实照片特有的质感与痕迹。
+description_en: London Blitz 9 September 1940, made by H. F. Davis in 1940, is from Europe, in documentary photograph, on
+  the streets theme. It sits within the human world and the Europe sequence, to be read beside works of the same region and
+  of other periods; details follow the source page.
+why_here_zh: 欧洲序列收下London Blitz 9 September 1940（H. F. Davis，1940），看的是它以纪实照片处理街巷题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: 'London Blitz 9 September 1940 (H. F. Davis, 1940) joins the Europe sequence because it pairs documentary photograph
+  with the streets theme: it can be read against entries from other periods and other regions alike.'
 story_routes:
 - continuous-narrative
 technique_tags:
@@ -113,14 +109,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1940, for comparison with related works across periods.
+purpose_en: Adds H. F. Davis's London Blitz 9 September 1940 (1940) to the Europe sequence as a further documentary photograph
+  sample to read alongside related works.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1940，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以London Blitz 9 September 1940（H. F. Davis，1940）补入欧洲序列，用来观察纪实照片在同一地区不同年代的变化。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![London Blitz 9 September 1940](https://photo20c.chenhua.net/photos/1940s/auto-502fffaa-6246a84f.jpg)

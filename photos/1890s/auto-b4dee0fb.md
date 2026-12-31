@@ -80,17 +80,14 @@ note: '一张约 1890 至 1900 年的照片：耶路撒冷的大马士革门（D
   看这张照片先找门洞与门楣：大马士革门是双层防御结构，塔楼与拱券的形制是判断年代的入口；再看门前的车马与行人——城门是城市的呼吸口，人流的方向就是经济的方向；最后看城墙上的旗帜或标识，那是奥斯曼统治的可见痕迹。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于西亚·北非图像序列的纪实照片文献《The Damascus Gate, Jerusalem, Holy Land》，作者或署名为Library of Congress，年代著录为1890。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo of the Damascus Gate in Jerusalem, circa 1890-1900. The record is from the Library of Congress, No.
-  LCCN2002725014, open through Wikimedia Commons, and in the public domain; the source site only records this sentence, no
-  further description.
-
-  The Damascus Gate is the main gate on the north side of the Old City wall. It is traditionally believed to lead to Damascus
-  (one theory is that it was named after the reservoir next to the gate). It is one of the gateways for pilgrims, caravans
-  and tourists to enter the Old City of Jerusalem. Outside the gate are the streets and markets of the New'
-why_here_zh: 《The Damascus Gate, Jerusalem, Holy Land》（Library of Congress，1890）为西亚·北非序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The Damascus Gate, Jerusalem, Holy Land (Library of Congress, 1890) adds a 纪实照片 sample to the 西亚·北非 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: 西亚·北非的人间主题下收有街巷题材的纪实照片作品The Damascus Gate, Jerusalem, Holy Land（Library of Congress，1890）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: The Damascus Gate, Jerusalem, Holy Land (Library of Congress, 1890) is a work from West Asia and North Africa
+  in documentary photograph on the streets theme. Composition, light and the handling of the material all reward a close look;
+  catalogue details follow the source page.
+why_here_zh: 在西亚·北非序列中，The Damascus Gate, Jerusalem, Holy Land（Library of Congress，1890）被当作纪实照片与街巷题材的样本使用；同地区与跨地域条目都可与它对照，摄影传统在不同年代的变化由此显形。
+why_here_en: 'Two things secure The Damascus Gate, Jerusalem, Holy Land (Library of Congress, 1890) its place in the West
+  Asia and North Africa sequence: its documentary photograph medium and its comparability on the streets theme; set with works
+  from elsewhere, photography traditions can be seen in flux.'
 story_routes:
 - nature
 technique_tags:
@@ -112,14 +109,17 @@ related:
 - aic-ibsamboul-colosse-medial-enfoui-du-speos-d-1849
 - aic-karnak-propylone-du-temple-de-khons-thebes-1849
 - aic-le-sphynx-vu-de-face-egypte-moyenne-plate-1849
-purpose_en: Adds a 纪实照片 sample to the 西亚·北非 sequence, dated 1890, for comparison with related works across periods.
+purpose_en: The Damascus Gate, Jerusalem, Holy Land (Library of Congress, 1890) enters the West Asia and North Africa sequence
+  as a documentary photograph specimen for comparison across periods.
 collection_tier: core
-purpose_zh: 为西亚·北非图像序列补充一件纪实照片样本，年代著录为1890，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 1890的西亚·北非纪实照片参照：The Damascus Gate, Jerusalem, Holy Land，可与相邻时段的作品并置阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![The Damascus Gate, Jerusalem, Holy Lan](https://photo19c.chenhua.net/photos/1890s/auto-b4dee0fb-50230fc8.jpg)

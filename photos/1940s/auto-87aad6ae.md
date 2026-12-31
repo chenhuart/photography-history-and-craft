@@ -82,18 +82,16 @@ note: '一张 1948 年的纪实照片：巴黎一位马歇尔计划秘书的日�
   看这张照片先找办公与生活的细节：桌面、文件、窗外的巴黎——一场经济计划，最终落在秘书的案头。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的航天影像文献《Life of a Marshall plan Secretary in Paris - DPLA - 0de4f3a0dd93d603dec0af9a4517》，作者或署名为U.S.
-  Department of State，年代著录为1948。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo from 1948: the daily life of a Marshall Plan secretary in Paris. Record attributed to
-  the U.S. Department of State, image transferred from the U.S. National Archives (digitized through the Digital Public Library
-  DPLA Collaboration), public domain via Wikimedia Commons.
-
-  Paris in 1948 was one of the operational centers of the Marshall Plan in Western Europe: the U.S. State Department and related
-  agencies set up offices in Paris to coordinate the distribution of aid to France. The "secretary" was a civilian employee
-  in this aid machine. This batch of photos belongs to the publ'
-why_here_zh: 《Life of a Marshall plan Secretary in Paris - DPLA 》（U.S. Department of State，1948）为欧洲序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Life of a Marshall plan Secretary in Paris - DPLA - 0de4f3a0dd93d603de (U.S. Department of State, 1948) adds
-  a 航天影像 sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+description_zh: 作为欧洲的一件航天影像，Life of a Marshall plan Secretary in Paris - DPLA - 0de4f3a0dd93d603dec0af9a45176a5d（U.S. Department
+  of State，1948）把远方题材放在天地主题里呈现。看画面时可先找到视线落点，再看航天影像的材质怎样改变观看的节奏。
+description_en: U.S. Department of State's Life of a Marshall plan Secretary in Paris - DPLA - 0de4f3a0dd93d603dec0af9a45176a5d
+  (1948) renders the distance theme in spaceflight image, within the cosmos line of Europe. Note how the view is framed, what
+  is kept and what is left out, and the marks the material leaves.
+why_here_zh: 选入Life of a Marshall plan Secretary in Paris - DPLA - 0de4f3a0dd93d603dec0af9a45176a5d，是为了给欧洲序列的远方题材补一件航天影像（U.S.
+  Department of State，1948）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: The Europe sequence keeps Life of a Marshall plan Secretary in Paris - DPLA - 0de4f3a0dd93d603dec0af9a45176a5d
+  (U.S. Department of State, 1948) for its spaceflight image handling of the distance theme; set beside neighbouring periods
+  in the same sequence, both change and continuity come into view.
 story_routes:
 - city-streets
 technique_tags:
@@ -115,14 +113,18 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 航天影像 sample to the 欧洲 sequence, dated 1948, for comparison with related works across periods.
+purpose_en: Life of a Marshall plan Secretary in Paris - DPLA - 0de4f3a0dd93d603dec0af9a45176a5d (U.S. Department of State,
+  1948) is added to the Europe sequence for its spaceflight image treatment of the distance theme.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件航天影像样本，年代著录为1948，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进欧洲序列的航天影像：Life of a Marshall plan Secretary in Paris - DPLA - 0de4f3a0dd93d603dec0af9a45176a5d（U.S. Department
+  of State，1948），与同一脉络的其他条目互相参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Life of a Marshall plan Secretary in P](https://photo20c.chenhua.net/photos/1940s/auto-87aad6ae-d0748000.jpg)

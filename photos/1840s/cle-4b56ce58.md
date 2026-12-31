@@ -75,17 +75,13 @@ note: '一张 1843–47 年的照片：源站题名「James Nasmyth (1808–1890
   看这张照片先找人物的手势与背景：1840 年代的人物像多为半身、素背景，像一张被光雕刻的「名片」——纳斯密斯的身份不在头衔里，而在镜头前那个安稳的坐姿里。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《James Nasmyth (1808-1890)》，作者或署名为David Octavius Hill，年代著录为1843–1847。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo from 1843–47: Source title "James Nasmyth (1808–1890)" - a portrait of the British engineer and inventor
-  James Nasmyth. Recorded as David Octavius ​​Hill (British, 1802–1870), now in the collection of the Cleveland Museum of
-  Art (no. 1987.19), open to CC0.
-
-  Hill was originally a history painter from Edinburgh. In 1843, he collaborated with Carlton Baggett and used Daguerre-Hill
-  collodion negatives (predecessors of wet plates) to take group portraits of more than 400 contracted pastors of the "Protestant
-  Church of Scotland". This is regarded as the beginning of portrait photography. Nasm'
-why_here_zh: 《James Nasmyth (1808-1890)》（David Octavius Hill，1843–1847）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: James Nasmyth (1808-1890) (David Octavius Hill, 1843–1847) adds a 纪实照片 sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: James Nasmyth (1808-1890)（David Octavius Hill，1843–1847）为跨地域的纪实照片作品，题材属街巷，与同序列的人间主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: 'James Nasmyth (1808-1890) (David Octavius Hill, 1843–1847) is executed in documentary photograph and belongs
+  to the streets theme of transregional. There is much to compare: the placing of the subject, the handling of empty space
+  and the texture of the material.'
+why_here_zh: 在跨地域序列中，James Nasmyth (1808-1890)（David Octavius Hill，1843–1847）被当作纪实照片与街巷题材的样本使用；同地区与跨地域条目都可与它对照，摄影传统在不同年代的变化由此显形。
+why_here_en: 'James Nasmyth (1808-1890) (David Octavius Hill, 1843–1847) joins the transregional sequence because it pairs
+  documentary photograph with the streets theme: it can be read against entries from other periods and other regions alike.'
 story_routes:
 - myth-epic-fable
 technique_tags:
@@ -107,14 +103,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1843–1847, for comparison with related works across periods.
+purpose_en: In the transregional sequence, James Nasmyth (1808-1890) (David Octavius Hill, 1843–1847) serves as a documentary
+  photograph example of streets imagery.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1843–1847，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 1843–1847的跨地域纪实照片参照：James Nasmyth (1808-1890)，可与相邻时段的作品并置阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![James Nasmyth (1808-1890)](https://photo19c.chenhua.net/photos/1840s/cle-4b56ce58-eb85f894.jpg)

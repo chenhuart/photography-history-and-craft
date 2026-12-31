@@ -85,17 +85,14 @@ note: '一张 1927 年 4 月的新闻照片：巴黎大清真寺内的市集（s
   看这张照片先看摊位与商品的陈设：所谓「souk」是清真寺建筑里的再造空间，奇观的流水线连布景都分工明确；市集的「真实感」，正是布景工程的产物。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Mosquée de Paris, souk, café maure - btv1b531772984》，作者或署名为Agence Rol. Agence photographique，年代著录为1927。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A press photo from April 1927: a souk and Moorish café scene at the Grand Mosque in Paris. The image was
-  taken by the French Rol news agency (Agence Rol). It belongs to the press photo archive of the French National Library (No.
-  Rol 118085, part of the Pho20Rol collection). It is open to the public domain through Wikimedia Commons.
-
-  The main part of the picture is market stalls and commodities: the display method of souk, commodities and customers together
-  constitute the scene; this set of three Rol News Agency photos (café, stove, market) together complete an image survey of
-  the commercial spa'
-why_here_zh: 《Mosquée de Paris, souk, café maure - btv1b53177298》（Agence Rol. Agence photograp，1927）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Mosquée de Paris, souk, café maure - btv1b531772984 (Agence Rol. Agence photographique, 1927) adds a 纪实照片 sample
-  to the 欧洲 sequence for comparison across periods, media and visual conventions.
+description_zh: Mosquée de Paris, souk, café maure - btv1b531772984（Agence Rol. Agence photographique，1927）收在人间主题之下，欧洲，纪实照片，街巷题材。它可与同地区及跨年代的街巷题材作品对照，看同一种题材怎样被不同的纪实照片处理。
+description_en: 'Mosquée de Paris, souk, café maure - btv1b531772984 (Agence Rol. Agence photographique, 1927) is executed
+  in documentary photograph and belongs to the streets theme of Europe. There is much to compare: the placing of the subject,
+  the handling of empty space and the texture of the material.'
+why_here_zh: 欧洲序列收下Mosquée de Paris, souk, café maure - btv1b531772984（Agence Rol. Agence photographique，1927），看的是它以纪实照片处理街巷题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: The Europe sequence keeps Mosquée de Paris, souk, café maure - btv1b531772984 (Agence Rol. Agence photographique,
+  1927) for its documentary photograph handling of the streets theme; set beside neighbouring periods in the same sequence,
+  both change and continuity come into view.
 story_routes:
 - light
 technique_tags:
@@ -117,14 +114,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1927, for comparison with related works across periods.
+purpose_en: In the Europe sequence, Mosquée de Paris, souk, café maure - btv1b531772984 (Agence Rol. Agence photographique,
+  1927) serves as a documentary photograph example of streets imagery.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1927，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进欧洲序列的纪实照片：Mosquée de Paris, souk, café maure - btv1b531772984（Agence Rol. Agence photographique，1927），与同一脉络的其他条目互相参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Mosquée de Paris, souk, café maure - b](https://photo20c.chenhua.net/photos/1920s/auto-f83ef508-331da777.jpg)

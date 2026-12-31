@@ -81,17 +81,14 @@ note: '一张约 1940 年的艺人宣传照：美国演员鲁夫·戴维斯（Ru
   看这张照片先看布光与姿态：摄影室棚拍的典型打光、面对镜头的表情——一张 1940 年的明星照，就是一件为电台喇叭时代定制的视觉商品。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Rufe Davis Radio Rube press photo c.1940》，作者或署名为N/A studio，年代著录为1940。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A publicity photo of an artist, circa 1940: radio portrait of American actor Rufe Davis. The source website
-  records indicate that this is a press photo used for publicity and is believed to have entered the public domain; the record
-  is signed "N/A studio" (undocumented studio), and the image is open to the public domain through Wikimedia Commons.
-
-  Around 1940, it was the golden age of American radio: radio promoted popular singers, bands, and comedians, and stars and
-  radio networks mutually achieved each other. Publicity photos therefore became the industry standard—studio lighting, posing,
-  and'
-why_here_zh: 《Rufe Davis Radio Rube press photo c.1940》（N/A studio，1940）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Rufe Davis Radio Rube press photo c.1940 (N/A studio, 1940) adds a 纪实照片 sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Rufe Davis Radio Rube press photo c.1940（N/A studio，1940）为跨地域的纪实照片作品，题材属街巷，与同序列的人间主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: A documentary photograph work from a transregional context, Rufe Davis Radio Rube press photo c.1940 (N/A
+  studio, 1940) presents the streets theme under the human world. Find where the eye settles first, then see how the documentary
+  photograph surface changes the pace of looking.
+why_here_zh: Rufe Davis Radio Rube press photo c.1940（N/A studio，1940）之所以在跨地域序列里，是因为它把街巷题材做成了纪实照片的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: In the transregional sequence, Rufe Davis Radio Rube press photo c.1940 (N/A studio, 1940) is used as a documentary
+  photograph sample of the streets theme; entries from the same region and from elsewhere can be set against it, making shifts
+  in photography tradition visible.
 story_routes:
 - workshop-workshop-collector
 technique_tags:
@@ -113,14 +110,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1940, for comparison with related works across periods.
+purpose_en: Rufe Davis Radio Rube press photo c.1940 (N/A studio, 1940) takes a documentary photograph spot in the transregional
+  sequence, linking works of the same region across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1940，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Rufe Davis Radio Rube press photo c.1940（N/A studio，1940）是跨地域序列新收的纪实照片样本，可与人间主题下的其他作品互看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Rufe Davis Radio Rube press photo c.19](https://photo20c.chenhua.net/photos/1940s/auto-16a8c6bf-517e09d9.jpg)

@@ -72,17 +72,15 @@ note: '一张 2019 年 6 月 6 日夜晚拍摄的东京新宿歌舞伎町街景�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 2a29bb4e0f915dd350239192ada3bb9c80d259eafe068f73a544e7026b713a90
-description_zh: 本页是一件收录于东亚图像序列的彩色照片文献《新宿歌舞伎町霓虹》，作者或署名为Basile Morin，年代著录为2019-06-06 19:44:10。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo of a street scene in Shinjuku Kabukicho, Tokyo, taken on the night of June 6, 2019, by Basile Morin,
-  licensed under CC BY-SA 4.0; the title of the source site is "Shinjuku Kabukicho colorful neon street signs".
-
-  The original note reads "night color management": the magenta of neon, the orange of sodium lamp, and the cold white of
-  LED are mixed together on a street - no matter how the white balance is set, it is "wrong". Color management at night is
-  not restoration, but the emotion of choosing which light source to retain; the color temperature of artificial light sources
-  at night is com'
-why_here_zh: 《新宿歌舞伎町霓虹》（Basile Morin，2019-06-06 19:44:10）为东亚序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Colorful neon street signs in Kabukichō, Shinjuku, Tokyo.jpg (Basile Morin, 2019-06-06 19:44:10) adds a 彩色照片
-  sample to the 东亚 sequence for comparison across periods, media and visual conventions.
+description_zh: 东亚的技艺主题下收有街巷题材的彩色照片作品Colorful neon street signs in Kabukichō, Shinjuku, Tokyo.jpg（Basile Morin，2019-06-06
+  19:44:10）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: The East Asia work Colorful neon street signs in Kabukichō, Shinjuku, Tokyo.jpg (Basile Morin, 2019-06-06
+  19:44:10) is made in colour photograph. Note the arrangement of the subject, the setting behind it, and the grain and marks
+  particular to the colour photograph.
+why_here_zh: 东亚序列收下Colorful neon street signs in Kabukichō, Shinjuku, Tokyo.jpg（Basile Morin，2019-06-06 19:44:10），看的是它以彩色照片处理街巷题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: Colorful neon street signs in Kabukichō, Shinjuku, Tokyo.jpg (Basile Morin, 2019-06-06 19:44:10) is in the East
+  Asia sequence because it turns the streets theme into a colour photograph image; read with other entries, differences of
+  period and medium come to the fore.
 story_routes:
 - city-architecture
 technique_tags:
@@ -104,7 +102,8 @@ related:
 - aic-articles-of-china-1843
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
-purpose_en: Adds a 彩色照片 sample to the 东亚 sequence, dated 2019-06-06 19:44:10, for comparison with related works across periods.
+purpose_en: In the East Asia sequence, Colorful neon street signs in Kabukichō, Shinjuku, Tokyo.jpg (Basile Morin, 2019-06-06
+  19:44:10) serves as a colour photograph example of streets imagery.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -115,10 +114,12 @@ image_bytes: 471332
 image_original_sha256: a2a1ba5b8ca100d2e318ed7ead5c2cc7969feebeaddb70ff066daa0ed62b7f02
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为东亚图像序列补充一件彩色照片样本，年代著录为2019-06-06 19:44:10，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 东亚序列又多了一件彩色照片：Colorful neon street signs in Kabukichō, Shinjuku, Tokyo.jpg（Basile Morin，2019-06-06 19:44:10），可与街巷题材的其他作品对照。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

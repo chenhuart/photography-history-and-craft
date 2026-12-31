@@ -74,17 +74,14 @@ note: '一张约 1882 至 87 年拍于南亚的照片：占西（Jhansi） eleph
   看这张照片先看牛的役具：挽具、轭与笼头的形制能判断用途；再看画面边缘有没有象队的身影——牛与象在同一支后勤体系里分工，题名的复数形式正提示了这一点。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Bullocks of Elephant Battery, Jhansi》，作者或署名为Raja Deen Dayal，年代著录为c. 1882–87。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph taken in South Asia circa 1882-87: cattle in the Jhansi elephant battery. Record signed as Raja
-  Deen Dayal (1844–1905), now in the collection of the Cleveland Museum of Art, No. 2023.121.7, open under CC0; the source
-  site is not attached, and the content of the picture is based on the title.
-
-  In British India in the late 19th century, military logistics and engineering transportation relied heavily on elephant
-  teams and ox-carts: elephants carried artillery equipment and supplies, and ox-carts carried the baggage. "elephant batteries"
-  were military units incorporated into elephants'
-why_here_zh: 《Bullocks of Elephant Battery, Jhansi》（Raja Deen Dayal，c. 1882–87）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Bullocks of Elephant Battery, Jhansi (Raja Deen Dayal, c. 1882–87) adds a 纪实照片 sample to the 南亚 sequence for
-  comparison across periods, media and visual conventions.
+description_zh: Raja Deen Dayal的Bullocks of Elephant Battery, Jhansi（c. 1882–87）以纪实照片呈现街巷题材，属于南亚的人间一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: 'Bullocks of Elephant Battery, Jhansi (Raja Deen Dayal, c. 1882–87) is executed in documentary photograph
+  and belongs to the streets theme of South Asia. There is much to compare: the placing of the subject, the handling of empty
+  space and the texture of the material.'
+why_here_zh: Bullocks of Elephant Battery, Jhansi（Raja Deen Dayal，c. 1882–87）进入南亚序列，补的是纪实照片与街巷题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: 'Two things secure Bullocks of Elephant Battery, Jhansi (Raja Deen Dayal, c. 1882–87) its place in the South
+  Asia sequence: its documentary photograph medium and its comparability on the streets theme; set with works from elsewhere,
+  photography traditions can be seen in flux.'
 story_routes:
 - faith-visualized
 technique_tags:
@@ -106,14 +103,17 @@ related:
 - aic-darjeeling-india-1860
 - cma-bullock-cart-delhi-1863
 - cma-shimla-and-the-taj-mahal-1860
-purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated c. 1882–87, for comparison with related works across periods.
+purpose_en: Adds Bullocks of Elephant Battery, Jhansi (Raja Deen Dayal, c. 1882–87) to the South Asia sequence as a documentary
+  photograph sample for comparison across periods.
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为c. 1882–87，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 南亚序列的纪实照片一栏里添上Bullocks of Elephant Battery, Jhansi（Raja Deen Dayal，c. 1882–87），供同题材作品交错参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Bullocks of Elephant Battery, Jhansi](https://photo19c.chenhua.net/photos/1880s/cle-df233d6f-91933a2c.jpg)

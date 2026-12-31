@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Erawan_Shrine_of_Xixin_Chan_Temple,_picture3.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Phra_Phrom_Statues_of_Chuk_Lam_Sim_Monastery_Fu_Yung_Shan_Tsuen_Wan_Hong_Kong.JPG
 chapters:
 - title: 缘起
   text: 佛教认为，摩诃梵天王是娑婆世界的统主，名为尸弃（梵语：Śikhin，义为顶髻），有时也号称世主（梵语：Prajāpati，义为世间之主，本为因陀罗的称号，源自形象更古老的神灵 普拉加帕特 的称号 生主 ）。 佛教认为，大梵天王名为方广（见于《大梵天王问佛决疑经》），祂身长为一又半由旬，寿命一又半劫，祂居住在大梵天，祂所住的宫殿，被称为梵王宫。大梵王常被佛教等同于大梵，其地位被认为高于帝释天的地位。
@@ -44,9 +46,10 @@ chapters:
     caption: 梵天 (佛教) · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 83
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 大梵摩（梵语：Mahābrahmā），也被称为大梵摩天（梵语：Mahā-brahmā(-deva)，义为伟大的梵天；音译为摩诃梵）、梵天主、净天、梵童子（梵语：Brahmā-sanaṃkumāra）、娑婆世界主（梵语：Brahmā sahāṃpati；音译为梵摩三钵），在华语圈又称为四面神或四面佛或梵天。“梵”字实际为音译，另有音译名帕剖楼么、婆罗贺摩、没罗含摩、梵摩，常在佛教典籍中以侍立或请法的形象出现，留有若干陀罗尼咒。相传梵天神居住在真如界。 佛教神话中的梵天的形象的原型是古婆罗门教神话中的婆罗诃摩的形象，与毗湿奴、湿婆齐名，是印度教所崇信的三大主神之一。相传婆罗诃摩负责造创万物，而且祂被认为是充满智慧的神灵，也被视为一切法的造创者，古时的婆罗门教相信梵文字母是由梵天神所发明的，故又称造书天。

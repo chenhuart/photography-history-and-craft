@@ -82,17 +82,14 @@ note: '一张约 1900 年的纪实照片：第比利斯（Tiflis，今格鲁吉�
   看这张照片先看烤炉的形制与饼的贴法——lavash 要贴在炉壁上烤熟；再看铺面的简朴与人流：一家集市烤饼铺，就是城市食物链的最底层，也是最稳定的一环。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于西亚·北非图像序列的纪实照片文献《Bazar of Tiflis - A 'lavash' bakery (de Baye)》，作者或署名为Joseph de Baye，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo from about 1900: a lavash (a kind of bread baked against the wall) bakery in the market
-  of Tiflis (now Tbilisi, Georgia). Record by Joseph Berthelot, Baron de Baye (1853–1931), French officer and explorer; image
-  published in his book Tiflis: Souvenirs d’une mission, Revue de Géographie, 1900 8-10 Month number, stored in the Russian
-  State Library, made available via Wikimedia Commons, in the public domain.
-
-  de Baye''s Tbilisi was the hub of Tsarist Russia''s Caucasus governorate, and his images carry the dual perspectives of
-  mission and geographical investigation: markets, stre'
-why_here_zh: 《Bazar of Tiflis - A 'lavash' bakery (de Baye)》（Joseph de Baye，1900）为西亚·北非序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Bazar of Tiflis - A 'lavash' bakery (de Baye) (Joseph de Baye, 1900) adds a 纪实照片 sample to the 西亚·北非 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Bazar of Tiflis - A 'lavash' bakery (de Baye)（Joseph de Baye，1900）是西亚·北非的一件纪实照片作品，题材属街巷，归在人间主题之下。看的时候可留意它怎样安排画面主体、如何处理纪实照片的表面与层次；题名、作者与年代均依来源页著录。
+description_en: Bazar of Tiflis - A 'lavash' bakery (de Baye) (Joseph de Baye, 1900) is a documentary photograph work from
+  West Asia and North Africa on the streets theme, set with the human world works of the sequence. Begin with the overall
+  layout, then move to local detail and surface.
+why_here_zh: 西亚·北非序列用Bazar of Tiflis - A 'lavash' bakery (de Baye)（Joseph de Baye，1900）来代表纪实照片在街巷题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: Bazar of Tiflis - A 'lavash' bakery (de Baye) was chosen to give the West Asia and North Africa sequence a documentary
+  photograph work on the streets theme (Joseph de Baye, 1900); it reads well against entries from the same region and from
+  other periods.
 story_routes:
 - sky-sea-mountain-sublime
 technique_tags:
@@ -114,14 +111,17 @@ related:
 - aic-ibsamboul-colosse-medial-enfoui-du-speos-d-1849
 - aic-karnak-propylone-du-temple-de-khons-thebes-1849
 - aic-le-sphynx-vu-de-face-egypte-moyenne-plate-1849
-purpose_en: Adds a 纪实照片 sample to the 西亚·北非 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Bazar of Tiflis - A 'lavash' bakery (de Baye) (Joseph de Baye, 1900) takes a documentary photograph spot in the
+  West Asia and North Africa sequence, linking works of the same region across periods.
 collection_tier: core
-purpose_zh: 为西亚·北非图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Bazar of Tiflis - A 'lavash' bakery (de Baye)（Joseph de Baye，1900）放进西亚·北非摄影的街巷线索，与同序列的纪实照片作品互相参看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Bazar of Tiflis - A 'lavash' bakery (de Baye)](https://photo20c.chenhua.net/photos/1900s/auto-20a84c8b-ad2f73f9.jpg)

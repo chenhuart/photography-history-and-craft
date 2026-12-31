@@ -81,17 +81,14 @@ note: '一张约 1915 年的银盐照片：齐柏林伯爵（Ferdinand Graf von 
   来源为德国照片文献库（Deutschefotothek）/SLUB 藏，公有领域。看这张照片先注意他手中的家庭照：一张公开展览的肖像里夹着一张私密影像，这种公私的并置是世纪之交名人肖像的常用修辞——人物被同时塑造成公众符号与家庭成员。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Ferdinand Graf von Zeppelin um 1915》，作者或署名为Theodor Hilsdorf , Munich，年代著录为1915。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A silver print, circa 1915, of a seated bust of Ferdinand Graf von Zeppelin (1838–1917), holding a family
-  photograph. Attributed to Munich photographer Theodor Hilsdorf, in the collection of the Saxony and Prussian State Library
-  (SLUB), Germany, 21.3 × 17.2 cm, brown-tone semi-matt silver print on cardboard, public domain.
-
-  Zeppelin was the inventor of the rigid airship and the founder of the Zeppelin Airship Company. During World War I, his
-  name was associated with German strategic air raids and became a symbol of the times. This portrait, taken around the time
-  of World War I, was produced by'
-why_here_zh: 《Ferdinand Graf von Zeppelin um 1915》（Theodor Hilsdorf , Munich，1915）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Ferdinand Graf von Zeppelin um 1915 (Theodor Hilsdorf , Munich, 1915) adds a 纪实照片 sample to the 跨地域 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Ferdinand Graf von Zeppelin um 1915（Theodor Hilsdorf , Munich，1915）出自Theodor Hilsdorf , Munich之手，跨地域，纪实照片。它属于街巷题材，归在人间主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: Ferdinand Graf von Zeppelin um 1915 (Theodor Hilsdorf , Munich, 1915) is a documentary photograph work from
+  a transregional context, belonging to the streets theme under the human world. Look first at how the subject is arranged
+  and how the surface of the documentary photograph is handled; title, maker and date follow the source record.
+why_here_zh: 在跨地域的街巷题材条目之间，Ferdinand Graf von Zeppelin um 1915（Theodor Hilsdorf , Munich，1915）以纪实照片的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: The transregional sequence keeps Ferdinand Graf von Zeppelin um 1915 (Theodor Hilsdorf , Munich, 1915) for its
+  documentary photograph handling of the streets theme; set beside neighbouring periods in the same sequence, both change
+  and continuity come into view.
 story_routes:
 - war-disaster-witness
 technique_tags:
@@ -113,14 +110,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1915, for comparison with related works across periods.
+purpose_en: 'A documentary photograph entry for the transregional sequence: Ferdinand Graf von Zeppelin um 1915 (Theodor Hilsdorf
+  , Munich, 1915), set beside works of the same region and period.'
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1915，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 跨地域序列的纪实照片一栏里添上Ferdinand Graf von Zeppelin um 1915（Theodor Hilsdorf , Munich，1915），供同题材作品交错参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Ferdinand Graf von Zeppelin um 1915](https://photo20c.chenhua.net/photos/1910s/auto-af14f6a6-247732da.jpg)

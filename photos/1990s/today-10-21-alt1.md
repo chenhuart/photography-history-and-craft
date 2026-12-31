@@ -48,19 +48,12 @@ event_group_topic: 所羅門·古根漢美術館
 event_group_size: 6
 event_audit_review_status: ai_heuristic
 image_sha256: e430a0874a5e27182e0cdab4db2a5c86340300829047eed746fff480398b178e
-description_zh: 本页是一件收录于世界图像序列的摄影文献《所羅門·古根漢美術館 · 影像 1》，作者或署名为Edgar Degas，年代著录为1994-10-21。它来自Commons，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Historical images related to the Solomon R. Guggenheim Museum. Source: Wikimedia Commons. Second theme: Another
-  historical clue from the same day.
-
-  This is a historical image related to the theme of "Solomon Guggenheim Museum" on October 21, 1994. The image itself is
-  not of the museum building or its interior: judging from the file name, it is of Edgar Degas'' 1903 work "Dancers in Green
-  and Yellow" - a set of images of paintings featuring dancers. Attribution of record to Edgar Degas, source Wikimedia Commons,
-  public domain.
-
-  Degas was the painter most devoted to dancers in the Impressionist cir'
-why_here_zh: 《所羅門·古根漢美術館 · 影像 1》（Edgar Degas，1994-10-21）为世界序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 所羅門·古根漢美術館 · 影像 1 (Edgar Degas, 1994-10-21) adds a 摄影 sample to the 世界 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: Edgar Degas的所羅門·古根漢美術館 · 影像 1（1994-10-21）以摄影呈现事件题材，属于世界的历史一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: A photography work from around the world, 所羅門·古根漢美術館 · 影像 1 (Edgar Degas, 1994-10-21) presents the events
+  theme under history. Find where the eye settles first, then see how the photography surface changes the pace of looking.
+why_here_zh: 所羅門·古根漢美術館 · 影像 1（Edgar Degas，1994-10-21）进入世界序列，补的是摄影与事件题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: 所羅門·古根漢美術館 · 影像 1 was chosen to give the worldwide sequence a photography work on the events theme (Edgar Degas,
+  1994-10-21); it reads well against entries from the same region and from other periods.
 story_routes:
 - rock-to-canvas
 technique_tags:
@@ -82,7 +75,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 摄影 sample to the 世界 sequence, dated 1994-10-21, for comparison with related works across periods.
+purpose_en: Brings 所羅門·古根漢美術館 · 影像 1 (Edgar Degas, 1994-10-21) into the worldwide sequence as a photography reference point
+  for the events theme.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 20century
@@ -93,10 +87,12 @@ image_bytes: 373236
 image_original_sha256: 8af811e221c73a44f50c0185cf72347a13ccbce05f4bf69b70f961b2ff5dcb56
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为世界图像序列补充一件摄影样本，年代著录为1994-10-21，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把所羅門·古根漢美術館 · 影像 1（1994-10-21）放在世界历史主题下，作为摄影样本与同序列作品互参。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 与「所羅門·古根漢美術館」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。

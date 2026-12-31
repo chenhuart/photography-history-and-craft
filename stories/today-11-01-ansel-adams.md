@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Ansel_Adams_-_National_Archives_79-AA-M17.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Ansel_Adams_-_National_Archives_79-AA-N04.jpg
 chapters:
 - title: 缘起
   text: 亚当斯出生于加利福尼亚州旧金山的一个上层家庭，父亲查尔斯·希区柯克·亚当斯（Charles Hitchcock Adams），母亲奥利弗·布雷·亚当斯（Olive Bray Adams）。亚当斯是家中独子，其名源于舅舅安塞尔·伊斯顿（Ansel
@@ -42,9 +44,10 @@ chapters:
     caption: 安塞尔·亚当斯 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 80
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 安塞尔·伊士顿·亚当斯（英语：Ansel Easton Adams，1902年2月20日—1984年4月22日，又译作安瑟·亚当斯）是美国摄影师和环保主义者，生于旧金山。 他以拍摄黑白风景作品见长，其中最著名的是优胜美地国家公园系列。他也以摄影题材写作，如技术革新三部曲（《照相机》、《底片》和《冲印》）。他参与缔建的摄影社群f/64中，即可见爱德华·威斯顿、威拉德·范·戴克、伊莫金·坎宁安等大师的身影。他提出“区域系统”的技术概念，认为摄影师应借光线的变化，控制底片和相纸上的密度观感。亚当斯也倡导“可视化”的概念（他亦常称之为“前可视化”，但这个词并未为后世所接受），指照片给予人的观感，取决于光线的测量值，即在景物摄入镜头那一刻已经决定。

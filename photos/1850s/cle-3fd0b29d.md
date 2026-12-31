@@ -76,18 +76,15 @@ note: '一张 1851–52 年的照片，源站题名「General View of Monuments 
   看这张照片先找凿山神庙的立面与摄影帐篷的对比：神庙凿于山，相机架于沙——1851 年的阿布辛贝，人类的两种「刻痕」同时出现，这张照片是摄影术进入尼罗河上游的见证；帐篷入镜，等于给「观看」本身拍了一张照片。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《General View of Monuments Carved into Bedrock with Photographer's Dahabieh. Abu 》，作者或署名为Félix
-  Teynard，年代著录为1851–1852。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph from 1851–52, titled “General View of Monuments Carved into Bedrock with Photographers’ Dahabieh.
-  Abu Simbel”—panoramic view of Abu Simbel’s carved mountain statues and photography tent Dahabieh. Recorded as Félix Teynard
-  (French, 1817–1892), now in the collection of the Cleveland Museum of Art (no. 2010.268), open to CC0.
-
-  Abu Simbel is a cave temple carved into the mountain by Ramses II. It was still on the fringe of European vision in the
-  1850s; Teynard documented it during his 1851–52 Egypt-Nubia photography, and the photographic tent (Dahabieh) also appeared
-  in the photos - th'
-why_here_zh: 《General View of Monuments Carved into Bedrock with》（Félix Teynard，1851–1852）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: General View of Monuments Carved into Bedrock with Photographer's Daha (Félix Teynard, 1851–1852) adds a 纪实照片
-  sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: General View of Monuments Carved into Bedrock with Photographer's Dahabieh. Abu Simbel（Félix Teynard，1851–1852）以纪实照片完成，属于跨地域的街巷题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: Under the human world comes the documentary photograph work General View of Monuments Carved into Bedrock
+  with Photographer's Dahabieh. Abu Simbel (Félix Teynard, 1851–1852) from a transregional context, on the streets theme.
+  Watch how the eye is led, how light and dark are spread, and how the surface of the material reads.
+why_here_zh: 选入General View of Monuments Carved into Bedrock with Photographer's Dahabieh. Abu Simbel，是为了给跨地域序列的街巷题材补一件纪实照片（Félix
+  Teynard，1851–1852）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: 'Adding General View of Monuments Carved into Bedrock with Photographer''s Dahabieh. Abu Simbel (Félix Teynard,
+  1851–1852) to the transregional sequence has to do with documentary photograph and streets: it gives this thread one more
+  comparable work and gives transregional comparison a foothold.'
 story_routes:
 - death-afterlife-dream
 technique_tags:
@@ -109,14 +106,18 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1851–1852, for comparison with related works across periods.
+purpose_en: Brings General View of Monuments Carved into Bedrock with Photographer's Dahabieh. Abu Simbel (Félix Teynard,
+  1851–1852) into the transregional sequence as a documentary photograph reference point for the streets theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1851–1852，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看跨地域纪实照片在这一时期的样子，可以把General View of Monuments Carved into Bedrock with Photographer's Dahabieh. Abu Simbel（Félix
+  Teynard，1851–1852）与同序列作品对照着读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![General View of Monuments Carved into Bedrock with Photographer's Daha](https://photo19c.chenhua.net/photos/1850s/cle-3fd0b29d-9ca40222.jpg)

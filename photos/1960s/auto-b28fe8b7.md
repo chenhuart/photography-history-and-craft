@@ -83,17 +83,14 @@ note: '一张 1961 年的航天影像：美国海军陆战队直升机回收队�
   看这张影像先看吊索与座舱：谢泼德被吊起的位置、海面的状态——十五分钟的太空飞行，收尾于这一吊；回收队是海军陆战队直升机机组，吊收是溅落后的标准程序，十五分半的飞行就此收尾。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《Shepard Hoisted from Mercury Capsule -》，作者或署名为作者不详（源站未著录），年代著录为1961。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A space image from 1961: A U.S. Marine Corps helicopter recovery team hoisted astronaut Alan Shepard from
-  the Mercury spacecraft - On May 5, 1961, Shepard became the first American in space. The Liberty 7 Mercury spacecraft performed
-  a suborbital flight of 15 minutes and 22 seconds; after splashing down in the Atlantic Ocean, the spacecraft was lifted
-  back by a helicopter. Image number GPN-2000-001025, author unknown (source not documented), open via Wikimedia Commons,
-  public domain.
-
-  Shepard''s Redstone 3 mission was America''s first manned spaceflight: a fifteen-minute, twenty-two-second suborb'
-why_here_zh: 《Shepard Hoisted from Mercury Capsule -》（作者不详（源站未著录），1961）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Shepard Hoisted from Mercury Capsule - (作者不详（源站未著录）, 1961) adds a 航天影像 sample to the 太空 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: 太空的人间主题下收有街巷题材的航天影像作品Shepard Hoisted from Mercury Capsule -（佚名，1961）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: Shepard Hoisted from Mercury Capsule - (an unknown maker, 1961) is a spaceflight image work from space on
+  the streets theme, set with the human world works of the sequence. Begin with the overall layout, then move to local detail
+  and surface.
+why_here_zh: Shepard Hoisted from Mercury Capsule -（佚名，1961）被收进太空序列，看重的是它的航天影像质地与街巷题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: In the space sequence, Shepard Hoisted from Mercury Capsule - (an unknown maker, 1961) serves as an example of
+  spaceflight image and streets imagery; set against works from the same region and elsewhere, it shows how photography conventions
+  carried on and changed over time.
 story_routes:
 - cave-tomb-temple
 technique_tags:
@@ -115,14 +112,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1961, for comparison with related works across periods.
+purpose_en: Shepard Hoisted from Mercury Capsule - (an unknown maker, 1961) takes a spaceflight image spot in the space sequence,
+  linking works of the same region across periods.
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1961，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 太空序列的一件航天影像样本：Shepard Hoisted from Mercury Capsule -，1961，可与同地区及跨时段的街巷题材作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Shepard Hoisted from Mercury Capsule -](https://photo20c.chenhua.net/photos/1960s/auto-b28fe8b7-5ff6bfb8.jpg)

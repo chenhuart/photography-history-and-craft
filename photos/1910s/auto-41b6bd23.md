@@ -75,15 +75,14 @@ note: 一张约 1913 年拍摄的纪实照片：巴拿马运河加通船闸，�
   年运河接近完工，船闸是当时工程成就的象征。地峡历史学会是巴拿马地方性的历史收藏机构，他们的影像收藏记录了运河建设的关键阶段，后由国会图书馆数字化。船闸所在的加通湖靠大坝蓄水而成，湖面比海平面高出约二十六米，三级船闸逐级抬升再逐级下降，船只翻越地峡全靠这套水梯。这类照片多为银盐印相，属于工程档案摄影的常见形态。看这张照片先找船闸的巨型混凝土结构与闸门的布局，再看水面与闸室的高度关系——那是船闸运作的原理可视化，也是这项世纪工程的尺度感。
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于中南美图像序列的纪实照片文献《Panama Canal Gatun Locks 1913》，作者或署名为Isthmian Historical Society，年代著录为1913。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo of the Gatun Locks of the Panama Canal, circa 1913, from the Isthmian Historical Society
-  Collection. Source: Library of Congress, accession number pan.6a24002, public domain via Wikimedia Commons. The Gatun Locks
-  are the largest lock group in the Panama Canal project. They allow ships to cross the isthmus through three levels of water
-  level rise and fall, which is a concentrated expression of the technical difficulty of the entire canal. In 1913, the canal
-  was nearing completion, and the locks were a symbol of the engineering achievements at that time. The Isthmian Historic'
-why_here_zh: 《Panama Canal Gatun Locks 1913》（Isthmian Historical Society，1913）为中南美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Panama Canal Gatun Locks 1913 (Isthmian Historical Society, 1913) adds a 纪实照片 sample to the 中南美 sequence for
-  comparison across periods, media and visual conventions.
+description_zh: Panama Canal Gatun Locks 1913（Isthmian Historical Society，1913）是一件中南美纪实照片作品，题材为劳作。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: Panama Canal Gatun Locks 1913 (Isthmian Historical Society, 1913) is a documentary photograph work from Central
+  and South America, belonging to the labour theme under the human world. Look first at how the subject is arranged and how
+  the surface of the documentary photograph is handled; title, maker and date follow the source record.
+why_here_zh: Panama Canal Gatun Locks 1913归入中南美序列，着眼点在纪实照片与劳作两个面向：1913的这件作品可与同序列跨时段条目对照，也让中南美摄影的脉络多一个坐标。
+why_here_en: The Central and South America sequence keeps Panama Canal Gatun Locks 1913 (Isthmian Historical Society, 1913)
+  for its documentary photograph handling of the labour theme; set beside neighbouring periods in the same sequence, both
+  change and continuity come into view.
 story_routes:
 - renaissance-world
 technique_tags:
@@ -105,14 +104,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 中南美 sequence, dated 1913, for comparison with related works across periods.
+purpose_en: Adds Panama Canal Gatun Locks 1913 (Isthmian Historical Society, 1913) to the Central and South America sequence
+  as a documentary photograph sample for comparison across periods.
 collection_tier: core
-purpose_zh: 为中南美图像序列补充一件纪实照片样本，年代著录为1913，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 中南美序列又多了一件纪实照片：Panama Canal Gatun Locks 1913（Isthmian Historical Society，1913），可与劳作题材的其他作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Panama Canal Gatun Locks 1913](https://photo20c.chenhua.net/photos/1910s/auto-41b6bd23-8cfae98c.jpg)

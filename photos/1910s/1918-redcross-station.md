@@ -79,15 +79,14 @@ note: 一张 1918 年拍摄的官方档案照片：华盛顿特区红十字会�
   年流感大流行期间，红十字会救护站不仅是救治场所，也是培训与演练的中心——救护动作、器材摆放、人员编组都要反复练习，以便在疫情暴发时迅速投入。国家照片公司是当时华盛顿主要的商业摄影机构，他们的玻璃底片后来成为国会图书馆摄影收藏的重要部分。看这张照片先注意队列的整齐与器材的摆放——那不是混乱的现场，而是有组织的演示；再看背景中的站点设施，那是救护车站在城市防疫体系中的位置。
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的官方档案文献《红十字救护站的一次演示》，作者或署名为National Photo Company Collection，年代著录为1918。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An official archival photograph taken in 1918 of a first aid demonstration at the Red Cross Ambulance Station
-  in Washington, D.C., glass dry plate negative, 4×5 inches or smaller. Author: National Photo Company, Source: Library of
-  Congress, LCCN2016844533, Public Domain via Wikimedia Commons. During the 1918 influenza pandemic, the Red Cross first aid
-  station was not only a place for treatment, but also a center for training and drills—rescuing actions, equipment placement,
-  and personnel formation were all practiced repeatedly so that they could be deployed quickly when an epidemic broke out.'
-why_here_zh: 《红十字救护站的一次演示》（National Photo Company Colle，1918）为北美序列提供一件官方档案样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 红十字救护站的一次演示 (National Photo Company Collection, 1918) adds a 官方档案 sample to the 北美 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: 红十字救护站的一次演示（National Photo Company Collection，1918）以官方档案完成，属于北美的灾变题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: National Photo Company Collection's 红十字救护站的一次演示 (1918) renders the disasters theme in official record, within
+  the human affairs line of North America. Note how the view is framed, what is kept and what is left out, and the marks the
+  material leaves.
+why_here_zh: 北美序列用红十字救护站的一次演示（National Photo Company Collection，1918）来代表官方档案在灾变题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: In the North America sequence, 红十字救护站的一次演示 (National Photo Company Collection, 1918) serves as an example of
+  official record and disasters imagery; set against works from the same region and elsewhere, it shows how photography conventions
+  carried on and changed over time.
 story_routes:
 - faces
 technique_tags:
@@ -109,14 +108,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 官方档案 sample to the 北美 sequence, dated 1918, for comparison with related works across periods.
+purpose_en: 红十字救护站的一次演示 (National Photo Company Collection, 1918) fills an official record place in the North America sequence,
+  allowing comparison of composition and materials.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件官方档案样本，年代著录为1918，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 红十字救护站的一次演示（National Photo Company Collection，1918）在北美序列中占一个官方档案的位置，便于比较同题材作品的构图与材料。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![红十字救护站的一次演示](https://photo20c.chenhua.net/photos/1910s/1918-redcross-station-3fc4d08d.jpg)

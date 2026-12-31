@@ -81,18 +81,14 @@ note: '一张约 1900 至 1920 年间的纪实照片：耶路撒冷的西瓜市�
   Colony 的照片后来被大量用于出版物与明信片，圣地影像的商业流通史与这批照片几乎同步。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于西亚·北非图像序列的纪实照片文献《Watermelon market. Jerusalem. approximately 1900 to 1920. matpc.05613》，作者或署名为American
-  Colony，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo of the watermelon market in Jerusalem, circa 1900-1920. Record from the American Colony
-  (Jerusalem) Photography Department, Library of Congress, matpc.05613, public domain.
-
-  The original website records classified it into the category of "costumes, people, etc." and titled it "Watermelon Market."
-  The Photographic Department of the American Colony, a religious society established in Jerusalem at the end of the 19th
-  century, has taken extensive photographs of Jerusalem street scenes since the 1890s and has one of the most important collections
-  of images of the Holy Land. The m'
-why_here_zh: 《Watermelon market. Jerusalem. approximately 1900 t》（American Colony，1900）为西亚·北非序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Watermelon market. Jerusalem. approximately 1900 to 1920. matpc.05613 (American Colony, 1900) adds a 纪实照片 sample
-  to the 西亚·北非 sequence for comparison across periods, media and visual conventions.
+description_zh: American Colony的Watermelon market. Jerusalem. approximately 1900 to 1920. matpc.05613（1900）以纪实照片呈现街巷题材，属于西亚·北非的人间一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: Watermelon market. Jerusalem. approximately 1900 to 1920. matpc.05613 (American Colony, 1900) is a work from
+  West Asia and North Africa in documentary photograph on the streets theme. Composition, light and the handling of the material
+  all reward a close look; catalogue details follow the source page.
+why_here_zh: Watermelon market. Jerusalem. approximately 1900 to 1920. matpc.05613（American Colony，1900）被收进西亚·北非序列，看重的是它的纪实照片质地与街巷题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: Watermelon market. Jerusalem. approximately 1900 to 1920. matpc.05613 was chosen to give the West Asia and North
+  Africa sequence a documentary photograph work on the streets theme (American Colony, 1900); it reads well against entries
+  from the same region and from other periods.
 story_routes:
 - faith
 technique_tags:
@@ -114,14 +110,17 @@ related:
 - aic-ibsamboul-colosse-medial-enfoui-du-speos-d-1849
 - aic-karnak-propylone-du-temple-de-khons-thebes-1849
 - aic-le-sphynx-vu-de-face-egypte-moyenne-plate-1849
-purpose_en: Adds a 纪实照片 sample to the 西亚·北非 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Adds American Colony's Watermelon market. Jerusalem. approximately 1900 to 1920. matpc.05613 (1900) to the West
+  Asia and North Africa sequence as a further documentary photograph sample to read alongside related works.
 collection_tier: core
-purpose_zh: 为西亚·北非图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: American Colony的Watermelon market. Jerusalem. approximately 1900 to 1920. matpc.05613（1900）为西亚·北非序列补上一件纪实照片，可与同代及后世的同类作品对看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Watermelon market. Jerusalem. approxim](https://photo20c.chenhua.net/photos/1900s/auto-afd8f04d-f6a7f2fc.jpg)

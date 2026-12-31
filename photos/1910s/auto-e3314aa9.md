@@ -83,17 +83,14 @@ note: '一张 1917 年 5 月 28 日的玻璃底片照片：摄影师 Sven Gustaf
   来源为维基共享资源，公有领域。看这张照片先注意 9×12 厘米小幅面的构图：小底片意味着近距拍摄与浅景深，人物的面部成为画面中心——这种『小底片的大脸』是那个年代私人照片的典型亲密感；注意未婚妻的姿态与表情，那是被拍摄者的自然状态。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《056 glass plate photograph by Sven Gustaf Hellström》，作者或署名为Sven Gustaf Hellström，年代著录为1917。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A glass negative of May 28, 1917: Photographer Sven Gustaf Hellström with his fiancée Märta Bergvall in the
-  gardens of Villa Viking in Malmö. Record from Hellström''s collection of glass negatives, 9 × 12 cm, open via Wikimedia
-  Commons, public domain; source notes: The two were friends of Doris Pettersson and her fiancé Gustaf Lindahl, and were invited
-  to a garden party during Pentecost.
-
-  This batch of negatives is owned and preserved by Hellström himself, and records scenes of him and his fiancée attending
-  a friend''s party. In the era of glass dry plates, the photographer himself was also a con'
-why_here_zh: 《056 glass plate photograph by Sven Gustaf Hellströ》（Sven Gustaf Hellström，1917）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 056 glass plate photograph by Sven Gustaf Hellström (Sven Gustaf Hellström, 1917) adds a 纪实照片 sample to the 跨地域
-  sequence for comparison across periods, media and visual conventions.
+description_zh: 跨地域的痕迹题材作品056 glass plate photograph by Sven Gustaf Hellström（Sven Gustaf Hellström，1917）以纪实照片完成。读这张图时不妨留意主体的安排、背景的衬托，以及纪实照片特有的质感与痕迹。
+description_en: Under craft comes the documentary photograph work 056 glass plate photograph by Sven Gustaf Hellström (Sven
+  Gustaf Hellström, 1917) from a transregional context, on the traces theme. Watch how the eye is led, how light and dark
+  are spread, and how the surface of the material reads.
+why_here_zh: 跨地域序列用056 glass plate photograph by Sven Gustaf Hellström（Sven Gustaf Hellström，1917）来代表纪实照片在痕迹题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: '056 glass plate photograph by Sven Gustaf Hellström (Sven Gustaf Hellström, 1917) joins the transregional sequence
+  because it pairs documentary photograph with the traces theme: it can be read against entries from other periods and other
+  regions alike.'
 story_routes:
 - city-architecture
 technique_tags:
@@ -115,14 +112,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1917, for comparison with related works across periods.
+purpose_en: 056 glass plate photograph by Sven Gustaf Hellström (Sven Gustaf Hellström, 1917) enters the transregional sequence
+  as a documentary photograph specimen for comparison across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1917，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把056 glass plate photograph by Sven Gustaf Hellström（Sven Gustaf Hellström，1917）放进跨地域摄影的痕迹线索，与同序列的纪实照片作品互相参看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![056 glass plate photograph by Sven Gus](https://photo20c.chenhua.net/photos/1910s/auto-e3314aa9-cf1b8cdc.jpg)

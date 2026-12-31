@@ -83,17 +83,13 @@ note: '一张约 1920 至 30 年代的照片：阿姆利则金庙的 Lachhibar�
   来源为维基共享资源，公有领域。看这张照片先注意绕行的人群与树的并置：宗教实践发生在日常空间里，照片没有把金庙隔离成『景点』，而是拍下了它与社区生活的连续关系——这是它区别于宣传照的地方；注意系头巾的姿态，那是日常宗教生活的细节。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Photograph of the Lachiber Tree Golden》，作者或署名为作者不详（源站未著录），年代著录为1920。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo circa 1920s-30s: Lachhibar (Lachhi Ber) tree at the Golden Temple in Amritsar. The record has no
-  author. According to the source, the record is taken by a British traveler. It is open to the public domain through Wikimedia
-  Commons. The scene shows Sikh believers walking around a parikarma and bungas next to it. One of the Sikhs is tying his
-  turban without the help of a mirror.
-
-  The Golden Temple (Harmandir Sahib) is the holiest site in Sikhism, located in Amritsar, India; walk around the temple (parikarma)
-  by devotees is a daily religious practice, and a bunga is a Sikh school or commun'
-why_here_zh: 《Photograph of the Lachiber Tree Golden》（作者不详（源站未著录），1920）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Photograph of the Lachiber Tree Golden (作者不详（源站未著录）, 1920) adds a 纪实照片 sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: 佚名的Photograph of the Lachiber Tree Golden（1920）以纪实照片呈现街巷题材，属于跨地域的人间一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: Photograph of the Lachiber Tree Golden (an unknown maker, 1920) is a documentary photograph work from a transregional
+  context, belonging to the streets theme under the human world. Look first at how the subject is arranged and how the surface
+  of the documentary photograph is handled; title, maker and date follow the source record.
+why_here_zh: 跨地域序列收下Photograph of the Lachiber Tree Golden（佚名，1920），看的是它以纪实照片处理街巷题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: Photograph of the Lachiber Tree Golden was chosen to give the transregional sequence a documentary photograph
+  work on the streets theme (an unknown maker, 1920); it reads well against entries from the same region and from other periods.
 story_routes:
 - landscape-empire-survey
 technique_tags:
@@ -115,14 +111,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1920, for comparison with related works across periods.
+purpose_en: Photograph of the Lachiber Tree Golden (an unknown maker, 1920) is added to the transregional sequence for its
+  documentary photograph treatment of the streets theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1920，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Photograph of the Lachiber Tree Golden（1920）放在跨地域人间主题下，作为纪实照片样本与同序列作品互参。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Photograph of the Lachiber Tree Golden](https://photo20c.chenhua.net/photos/1920s/auto-0eb053e8-2caf7e51.jpg)

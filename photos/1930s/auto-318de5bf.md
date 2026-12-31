@@ -83,17 +83,14 @@ note: '一张约 1930 年的布达佩斯纪实照片：游泳池、比赛、小�
   看这张照片先找泳池与比赛的位置关系——公共体育的空间组织；一张照片里的泳池，是城市夏季生活的基础设施。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Swimming pool, competition, boat, bathing suit, men Fortepan 14314》，作者或署名为作者不详（源站未著录），年代著录为1930。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photograph of Budapest circa 1930: swimming pool, games, boats, swimsuits and men, summer theme.
-  The image comes from the Hungarian Fortepong Open Image Library (No. 14314). The source site describes the elements with
-  tags and records the unnamed author. It is open to the public domain through Wikimedia Commons.
-
-  The label is the picture: the swimming pool and the competitors are the main subjects, and the boats, swimsuits and men
-  constitute the elements of the scene; this photo, like other summer photos in the same library (such as 18212), belongs
-  to the leisure archives and reco'
-why_here_zh: 《Swimming pool, competition, boat, bathing suit, me》（作者不详（源站未著录），1930）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Swimming pool, competition, boat, bathing suit, men Fortepan 14314 (作者不详（源站未著录）, 1930) adds a 纪实照片 sample to
-  the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: Swimming pool, competition, boat, bathing suit, men Fortepan 14314（佚名，1930）出自佚名之手，跨地域，纪实照片。它属于面孔题材，归在人间主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: Swimming pool, competition, boat, bathing suit, men Fortepan 14314, made by an unknown maker in 1930, is from
+  a transregional context, in documentary photograph, on the faces theme. It sits within the human world and the transregional
+  sequence, to be read beside works of the same region and of other periods; details follow the source page.
+why_here_zh: Swimming pool, competition, boat, bathing suit, men Fortepan 14314（佚名，1930）之所以在跨地域序列里，是因为它把面孔题材做成了纪实照片的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: Swimming pool, competition, boat, bathing suit, men Fortepan 14314 (an unknown maker, 1930) is in the transregional
+  sequence because it turns the faces theme into a documentary photograph image; read with other entries, differences of period
+  and medium come to the fore.
 story_routes:
 - city-architecture
 technique_tags:
@@ -115,14 +112,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1930, for comparison with related works across periods.
+purpose_en: Adds a documentary photograph work to the transregional sequence — Swimming pool, competition, boat, bathing suit,
+  men Fortepan 14314 (an unknown maker, 1930) — for comparison with related entries.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1930，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Swimming pool, competition, boat, bathing suit, men Fortepan 14314（佚名，1930）在跨地域序列中占一个纪实照片的位置，便于比较同题材作品的构图与材料。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Swimming pool, competition, boat, bath](https://photo20c.chenhua.net/photos/1930s/auto-318de5bf-57e4f12d.jpg)

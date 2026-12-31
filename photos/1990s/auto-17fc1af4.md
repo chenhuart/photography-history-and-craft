@@ -83,17 +83,13 @@ note: '一帧 1997 年的航天影像：火星探路者号着陆后传回的马�
   补充：画面为拼接马赛克，地平线处天空呈淡橙色，地面散布碎石；帧出自 JPL 档案影像。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《Pathfinder on Mars (apod)》，作者或署名为NASA，年代著录为1997。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1997 spaceflight image: a mosaic of images returned after the Mars Pathfinder landing. The source station
-  record states: On July 4, 1997, the probe relied on parachutes, airbags, and thrust rockets to bounce on the surface of
-  Mars at least 15 times like a "big wave" before stopping (10:07 a.m. PDT); after the airbag landing was completed, the Pathfinder
-  transmitted back this color puzzle. The record is signed JPL/NASA, public domain.
-
-  Airbag landing was a new solution at the time: the surface of Mars was rugged, and the airbag turned a "hard landing" into
-  a "soft bounce", eliminating the need'
-why_here_zh: 《Pathfinder on Mars (apod)》（NASA，1997）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Pathfinder on Mars (apod) (NASA, 1997) adds a 航天影像 sample to the 太空 sequence for comparison across periods, media
-  and visual conventions.
+description_zh: Pathfinder on Mars (apod)（NASA，1997）是太空的一件航天影像作品，题材属远方，归在天地主题之下。看的时候可留意它怎样安排画面主体、如何处理航天影像的表面与层次；题名、作者与年代均依来源页著录。
+description_en: Pathfinder on Mars (apod) (NASA, 1997) is a spaceflight image work from space, belonging to the distance theme
+  under the cosmos. Look first at how the subject is arranged and how the surface of the spaceflight image is handled; title,
+  maker and date follow the source record.
+why_here_zh: Pathfinder on Mars (apod)（NASA，1997）进入太空序列，补的是航天影像与远方题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: In the space sequence, Pathfinder on Mars (apod) (NASA, 1997) is used as a spaceflight image sample of the distance
+  theme; entries from the same region and from elsewhere can be set against it, making shifts in photography tradition visible.
 story_routes:
 - renaissance-world
 technique_tags:
@@ -115,14 +111,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1997, for comparison with related works across periods.
+purpose_en: 'A spaceflight image entry for the space sequence: Pathfinder on Mars (apod) (NASA, 1997), set beside works of
+  the same region and period.'
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1997，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Pathfinder on Mars (apod)（NASA，1997）在太空序列中占一个航天影像的位置，便于比较同题材作品的构图与材料。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Pathfinder on Mars (apod)](https://photo20c.chenhua.net/photos/1990s/auto-17fc1af4-21ce2ee6.jpg)

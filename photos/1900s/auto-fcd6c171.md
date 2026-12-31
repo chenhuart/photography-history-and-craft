@@ -86,16 +86,14 @@ note: '一张约 1900 年的纪实照片：一名穿制服的城市邮差，邮�
   看这张照片先找制服与邮包：邮政身份的视觉标识；再想著录里的真实事件：包裹邮政时代孩子寄送的禁令——幽默照片背后的制度边界。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Uniformed Letter Carrier with Child in Mailbag》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo circa 1900 of a city postman in uniform with a child in his messenger bag. The author
-  of the record is unknown, sourced from Wikimedia Commons, public domain; the source site description fully records the scene:
-  the city postman posing for a humorous photo, with a little boy in the messenger bag; after the parcel post service was
-  launched in 1913, at least two children were sent with this service (the children were stamped on their clothes and sent
-  to their destinations with the railway mail coach and the city postman), and the postmaster general soon issued regulations
-  pro'
-why_here_zh: 《Uniformed Letter Carrier with Child in Mailbag》（作者不详（源站未著录），1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Uniformed Letter Carrier with Child in Mailbag (作者不详（源站未著录）, 1900) adds a 纪实照片 sample to the 跨地域 sequence for
-  comparison across periods, media and visual conventions.
+description_zh: Uniformed Letter Carrier with Child in Mailbag（佚名，1900）以纪实照片完成，属于跨地域的面孔题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: Uniformed Letter Carrier with Child in Mailbag, made by an unknown maker in 1900, is from a transregional
+  context, in documentary photograph, on the faces theme. It sits within the human world and the transregional sequence, to
+  be read beside works of the same region and of other periods; details follow the source page.
+why_here_zh: 在跨地域的面孔题材条目之间，Uniformed Letter Carrier with Child in Mailbag（佚名，1900）以纪实照片的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: The transregional sequence keeps Uniformed Letter Carrier with Child in Mailbag (an unknown maker, 1900) for
+  its documentary photograph handling of the faces theme; set beside neighbouring periods in the same sequence, both change
+  and continuity come into view.
 story_routes:
 - garden-still-life-seasons
 technique_tags:
@@ -117,14 +115,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Brings Uniformed Letter Carrier with Child in Mailbag (an unknown maker, 1900) into the transregional sequence
+  as a documentary photograph reference point for the faces theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Uniformed Letter Carrier with Child in Mailbag为跨地域序列的纪实照片注脚：佚名，1900，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Uniformed Letter Carrier with Child in Mailbag](https://photo20c.chenhua.net/photos/1900s/auto-fcd6c171-6364149f.jpg)

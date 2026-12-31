@@ -76,15 +76,14 @@ note: 一张 1917 年 5 月 28 日拍摄的照片：玻璃干版底片，尺寸 
   1917 年 8 月 1 日玛尔塔·贝里瓦尔的一封信，埃莉生于 1898 年、卒于 1965 年。这类家庭照片多为玻璃干版拍摄，尺寸较小，多为家庭记录的非正式影像——与商业摄影不同，它记录的是家人与朋友在花园中的日常，背景往往是自家居所的植物与家具。这张照片因一封信而得知画面中的人物，是家庭影像通过书信与实物互证的常见路径。看这张照片先找花园中的植物与背景中的居所轮廓，再注意人物的姿态与间距——那是家庭合影的自然状态，也是二十世纪初北欧中产家庭休闲生活的记录。
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《058 glass plate photograph by Sven Gustaf Hellström》，作者或署名为Sven Gustaf Hellström，年代著录为1917。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph taken on May 28, 1917: glass dry plate, 9 × 12 cm, by the Swedish photographer Sven Gustav Hellström.
-  The scene records Ellie Lohmann in the summer garden of the Paterson family in the "Viking Villa" at 141 Linnaeus Street
-  in the Neuberlevi district of Malmö, Sweden; the identity of the character in the scene comes from a letter from Martha
-  Belivar on August 1, 1917. Ellie was born in 1898 and died in 1965. Most of these family photos are taken from glass dry
-  plates and are small in size. They are mostly informal images of family records. Unlike commercial photography, they record'
-why_here_zh: 《058 glass plate photograph by Sven Gustaf Hellströ》（Sven Gustaf Hellström，1917）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 058 glass plate photograph by Sven Gustaf Hellström (Sven Gustaf Hellström, 1917) adds a 纪实照片 sample to the 跨地域
-  sequence for comparison across periods, media and visual conventions.
+description_zh: 058 glass plate photograph by Sven Gustaf Hellström由Sven Gustaf Hellström作于1917，跨地域，纪实照片，痕迹题材。它被放进技艺主题与跨地域序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: 058 glass plate photograph by Sven Gustaf Hellström (Sven Gustaf Hellström, 1917) is a documentary photograph
+  work from a transregional context on the traces theme, set with the craft works of the sequence. Begin with the overall
+  layout, then move to local detail and surface.
+why_here_zh: 选入058 glass plate photograph by Sven Gustaf Hellström，是为了给跨地域序列的痕迹题材补一件纪实照片（Sven Gustaf Hellström，1917）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: 058 glass plate photograph by Sven Gustaf Hellström (Sven Gustaf Hellström, 1917) is in the transregional sequence
+  because it turns the traces theme into a documentary photograph image; read with other entries, differences of period and
+  medium come to the fore.
 story_routes:
 - africa-latinamerica-oceania
 technique_tags:
@@ -106,14 +105,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1917, for comparison with related works across periods.
+purpose_en: 058 glass plate photograph by Sven Gustaf Hellström (Sven Gustaf Hellström, 1917) takes a documentary photograph
+  spot in the transregional sequence, linking works of the same region across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1917，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 058 glass plate photograph by Sven Gustaf Hellström（Sven Gustaf Hellström，1917）是跨地域序列新收的纪实照片样本，可与技艺主题下的其他作品互看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![058 glass plate photograph by Sven Gus](https://photo20c.chenhua.net/photos/1910s/auto-2edf6c70-ba0c9908.jpg)

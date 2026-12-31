@@ -74,17 +74,14 @@ note: '一张 1858 年的照片：题名「萨卡拉金字塔，自东北方向�
   看这张照片先找沙丘与塔尖的斜线：构图里有多少「地理」，多少「浪漫」——Frith 的作品两边都要，这正是维多利亚埃及学的表情。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于西亚·北非图像序列的纪实照片文献《The Pyramids of Saqqara, from the Northeast》，作者或署名为Francis Frith，年代著录为1858。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo from 1858: titled "The Pyramids of Saqqara, from the Northeast" (The Pyramids of Saqqara, from the
-  Northeast), the subject of the picture is the pyramid complex in Saqqara, Egypt. Record signed Francis Frith (1822–1898),
-  British photographer, famous for his Nile Photography and later Image Publishing Company, now in the collection of the Cleveland
-  Museum of Art, number 1996.19, open to CC0.
-
-  Saqqara is the site of the Step Pyramid (Pyramid of Djoser), a pyramid cemetery complex from the Old Kingdom, about thirty
-  kilometers north of Cairo. By the 1850s, traveling on the Nile had become a'
-why_here_zh: 《The Pyramids of Saqqara, from the Northeast》（Francis Frith，1858）为西亚·北非序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The Pyramids of Saqqara, from the Northeast (Francis Frith, 1858) adds a 纪实照片 sample to the 西亚·北非 sequence for
-  comparison across periods, media and visual conventions.
+description_zh: 西亚·北非的人间主题下收有街巷题材的纪实照片作品The Pyramids of Saqqara, from the Northeast（Francis Frith，1858）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: 'The Pyramids of Saqqara, from the Northeast (Francis Frith, 1858) sits under the human world: West Asia and
+  North Africa, documentary photograph, streets theme. It can be set against works on the streets theme from other periods
+  to see how a different documentary photograph treats the same subject.'
+why_here_zh: The Pyramids of Saqqara, from the Northeast（Francis Frith，1858）进入西亚·北非序列，补的是纪实照片与街巷题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: In the West Asia and North Africa sequence, The Pyramids of Saqqara, from the Northeast (Francis Frith, 1858)
+  serves as an example of documentary photograph and streets imagery; set against works from the same region and elsewhere,
+  it shows how photography conventions carried on and changed over time.
 story_routes:
 - workshop-workshop-collector
 technique_tags:
@@ -106,14 +103,17 @@ related:
 - aic-ibsamboul-colosse-medial-enfoui-du-speos-d-1849
 - aic-karnak-propylone-du-temple-de-khons-thebes-1849
 - aic-le-sphynx-vu-de-face-egypte-moyenne-plate-1849
-purpose_en: Adds a 纪实照片 sample to the 西亚·北非 sequence, dated 1858, for comparison with related works across periods.
+purpose_en: 'A documentary photograph entry for the West Asia and North Africa sequence: The Pyramids of Saqqara, from the
+  Northeast (Francis Frith, 1858), set beside works of the same region and period.'
 collection_tier: core
-purpose_zh: 为西亚·北非图像序列补充一件纪实照片样本，年代著录为1858，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 1858的西亚·北非纪实照片参照：The Pyramids of Saqqara, from the Northeast，可与相邻时段的作品并置阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![The Pyramids of Saqqara, from the Northeast](https://photo19c.chenhua.net/photos/1850s/cle-bc8144b6-3615a5cd.jpg)

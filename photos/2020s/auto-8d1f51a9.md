@@ -85,17 +85,13 @@ note: '一帧 2022 年的影像：韦布空间望远镜近红外相机拍摄的�
   看这帧影像先找条带的边缘：条带交汇处像奶油被搅动——木星的「天气」，在红外里是温度地图。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《Jupiter Showcases Auroras, Hazes (NIRCam Closeup)》，作者或署名为NASA，年代著录为2022。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An image from 2022: A close-up of Jupiter captured by the Webb Space Telescope''s near-infrared camera. Source
-  standing recording shows Jupiter in enhanced color. The Great Red Spot appears white in the frame, with bands of neon cyan,
-  periwinkle blue-violet, light pink and cream. Record signed by NASA James Webb Space Telescope. Image processing Judy Schmidt,
-  public domain.
-
-  The infrared image of Jupiter is completely different from that of visible light: the enhanced color makes the bright red
-  "red spot" fade to white, making the high-level haze belt appear layered - the focus of infrared obser'
-why_here_zh: 《Jupiter Showcases Auroras, Hazes (NIRCam Closeup)》（NASA，2022）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Jupiter Showcases Auroras, Hazes (NIRCam Closeup) (NASA, 2022) adds a 航天影像 sample to the 太空 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Jupiter Showcases Auroras, Hazes (NIRCam Closeup)（NASA，2022）以航天影像完成，属于太空的街巷题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: The space work Jupiter Showcases Auroras, Hazes (NIRCam Closeup) (NASA, 2022) is made in spaceflight image.
+  Note the arrangement of the subject, the setting behind it, and the grain and marks particular to the spaceflight image.
+why_here_zh: 给太空序列添上Jupiter Showcases Auroras, Hazes (NIRCam Closeup)（NASA，2022），理由与航天影像和街巷有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: NASA's Jupiter Showcases Auroras, Hazes (NIRCam Closeup) (2022) appears in the space sequence for the texture
+  of its spaceflight image and its handling of the streets theme; placed with works from other periods, lines of continuity
+  and break become clearer.
 story_routes:
 - body-fashion-gaze
 technique_tags:
@@ -117,14 +113,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 2022, for comparison with related works across periods.
+purpose_en: 'A spaceflight image entry for the space sequence: Jupiter Showcases Auroras, Hazes (NIRCam Closeup) (NASA, 2022),
+  set beside works of the same region and period.'
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为2022，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 太空序列的一件航天影像样本：Jupiter Showcases Auroras, Hazes (NIRCam Closeup)，2022，可与同地区及跨时段的街巷题材作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Jupiter Showcases Auroras, Hazes (NIRCam Closeup)](https://photo21c.chenhua.net/photos/2020s/auto-8d1f51a9-976e449a.jpg)

@@ -69,15 +69,14 @@ note: '一张 1940 年代演员梅尔文·道格拉斯的影棚肖像照片：�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: ee84db4dad6a10344175d3c5328316b6aef3d3e565a761323701de9a5d987b75
-description_zh: 本页是一件收录于北美图像序列的摄影文献《四十年代的影棚肖像》，作者或署名为Columbia Pictures Corp.，年代著录为c.1940s。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A studio portrait of actor Melvin Douglas from the 1940s: Attribution to Columbia Pictures Corp., from Wikimedia
-  Commons (date circa 1963), from Wikimedia Commons, Public Domain. The picture shows Douglas under studio lighting: the warm
-  brown tone of silver salt printing - the color mixing in that era was a liquid formula: gold and chrome tones made the photos
-  browner, and the tone not only showed a sense of age but was also conducive to archival preservation; Hollywood star photos
-  have a complete industrial process: studio lighting, background selection, color grading, distribution, and the p'
-why_here_zh: 《四十年代的影棚肖像》（Columbia Pictures Corp.，c.1940s）为北美序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Melvyn Douglas vintage 1940s studio portrait.jpg (Columbia Pictures Corp., c.1940s) adds a 摄影 sample to the 北美
-  sequence for comparison across periods, media and visual conventions.
+description_zh: Melvyn Douglas vintage 1940s studio portrait.jpg（Columbia Pictures Corp.，c.1940s）出自Columbia Pictures Corp.之手，北美，摄影。它属于面孔题材，归在历史主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: Melvyn Douglas vintage 1940s studio portrait.jpg (Columbia Pictures Corp., c.1940s) comes from North America
+  and is made in photography. It belongs to the faces theme under history; read with other entries for differences in composition,
+  light and material.
+why_here_zh: Melvyn Douglas vintage 1940s studio portrait.jpg归入北美序列，着眼点在摄影与面孔两个面向：c.1940s的这件作品可与同序列跨时段条目对照，也让北美摄影的脉络多一个坐标。
+why_here_en: Columbia Pictures Corp.'s Melvyn Douglas vintage 1940s studio portrait.jpg (c.1940s) appears in the North America
+  sequence for the texture of its photography and its handling of the faces theme; placed with works from other periods, lines
+  of continuity and break become clearer.
 story_routes:
 - rock-to-canvas
 technique_tags:
@@ -99,7 +98,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 摄影 sample to the 北美 sequence, dated c.1940s, for comparison with related works across periods.
+purpose_en: Adds Melvyn Douglas vintage 1940s studio portrait.jpg (Columbia Pictures Corp., c.1940s) to the North America
+  sequence as a photography sample for comparison across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 20century
@@ -110,10 +110,12 @@ image_bytes: 184976
 image_original_sha256: beb0c2608cd6f50a38e5ef18638cdcf5ac3e077067d4c35181f23d0540677622
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件摄影样本，年代著录为c.1940s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 北美序列又多了一件摄影：Melvyn Douglas vintage 1940s studio portrait.jpg（Columbia Pictures Corp.，c.1940s），可与面孔题材的其他作品对照。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

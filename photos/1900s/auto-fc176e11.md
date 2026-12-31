@@ -86,17 +86,14 @@ note: '一张 1900 至 1910 年间的纪实照片：蒸汽船「Potsdam」号（
   看这张照片先找烟囱与桅杆的组合：蒸汽与帆索并存是 1900 年班轮的过渡形态；再看船体的尺度——远洋邮轮的体量在画面里的比例。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Potsdam, steamship (1900) - LoC 4a20379u》，作者或署名为Fred Pansing，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo from 1900 to 1910 of the steamship Potsdam (ocean liner). The record is signed by Fred
-  Pansing (1854–1912), sourced from Wikimedia Commons, public domain, and stored in the Library of Congress (no. det. 4a20379);
-  the source directory indicates that this is an ocean liner.
-
-  Fred Pansing was a photographer and publisher active in New York at the turn of the century. He was famous for his photography
-  of ports, ships and cityscapes. The "Potsdam" recorded in this photo belongs to the era of ocean liner at the turn of the
-  century: steam-engined and sail-powered cruise ships regul'
-why_here_zh: 《Potsdam, steamship (1900) - LoC 4a20379u》（Fred Pansing，1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Potsdam, steamship (1900) - LoC 4a20379u (Fred Pansing, 1900) adds a 纪实照片 sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Fred Pansing的Potsdam, steamship (1900) - LoC 4a20379u（1900）以纪实照片呈现街巷题材，属于跨地域的人间一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: 'Potsdam, steamship (1900) - LoC 4a20379u (Fred Pansing, 1900) is executed in documentary photograph and belongs
+  to the streets theme of transregional. There is much to compare: the placing of the subject, the handling of empty space
+  and the texture of the material.'
+why_here_zh: Fred Pansing的Potsdam, steamship (1900) - LoC 4a20379u（1900）出现在跨地域序列，凭的是纪实照片的质地与街巷的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。
+why_here_en: In the transregional sequence, Potsdam, steamship (1900) - LoC 4a20379u (Fred Pansing, 1900) serves as an example
+  of documentary photograph and streets imagery; set against works from the same region and elsewhere, it shows how photography
+  conventions carried on and changed over time.
 story_routes:
 - renaissance-world
 technique_tags:
@@ -118,14 +115,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Adds Fred Pansing's Potsdam, steamship (1900) - LoC 4a20379u (1900) to the transregional sequence as a further
+  documentary photograph sample to read alongside related works.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Fred Pansing的Potsdam, steamship (1900) - LoC 4a20379u（1900）为跨地域序列补上一件纪实照片，可与同代及后世的同类作品对看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Potsdam, steamship (1900) - LoC 4a2037](https://photo20c.chenhua.net/photos/1900s/auto-fc176e11-6c2e4229.jpg)

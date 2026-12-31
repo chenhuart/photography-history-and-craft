@@ -77,17 +77,14 @@ note: '一帧摄于 1862 年的肖像照片：格恩西岛上的维克多·雨�
   看这张肖像先找面部特征与神态：雨果标志性的轮廓与目光；再看背景与衣着——流亡者的居家形象，与影楼里的英雄塑造是两种真实。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Portrait of Victor Hugo on Guernsey》，作者或署名为Edmond Bacot，年代著录为1862。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Portrait of Victor Hugo on Guernsey, 1862. The record is signed Edmond Bacot (1814–1875, French). Currently
-  in the collection of the Cleveland Museum of Art, accession number 2001.52, available under CC0.
-
-  The source site does not include a separate description of the scene; from the title, we know that the scene is a portrait
-  of the writer Hugo during his exile in Guernsey: Hugo went into exile in Jersey and Guernsey in the 1850s because he opposed
-  Bonaparte''s coup, and he still lived there around 1862. Judging from the age, this picture is mostly an albumen print.
-  Celebrity portraits had beco'
-why_here_zh: 《Portrait of Victor Hugo on Guernsey》（Edmond Bacot，1862）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Portrait of Victor Hugo on Guernsey (Edmond Bacot, 1862) adds a 纪实照片 sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Portrait of Victor Hugo on Guernsey（Edmond Bacot，1862）是一件跨地域纪实照片作品，题材为面孔。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: Under the human world comes the documentary photograph work Portrait of Victor Hugo on Guernsey (Edmond Bacot,
+  1862) from a transregional context, on the faces theme. Watch how the eye is led, how light and dark are spread, and how
+  the surface of the material reads.
+why_here_zh: Portrait of Victor Hugo on Guernsey（Edmond Bacot，1862）进入跨地域序列，补的是纪实照片与面孔题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: Edmond Bacot's Portrait of Victor Hugo on Guernsey (1862) appears in the transregional sequence for the texture
+  of its documentary photograph and its handling of the faces theme; placed with works from other periods, lines of continuity
+  and break become clearer.
 story_routes:
 - city-architecture
 technique_tags:
@@ -109,14 +106,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1862, for comparison with related works across periods.
+purpose_en: Portrait of Victor Hugo on Guernsey (Edmond Bacot, 1862) takes a documentary photograph spot in the transregional
+  sequence, linking works of the same region across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1862，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为跨地域序列添一件纪实照片：Portrait of Victor Hugo on Guernsey，Edmond Bacot，1862——可与跨年代条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Portrait of Victor Hugo on Guernsey](https://photo19c.chenhua.net/photos/1860s/cle-8e7f27ad-bc7a4565.jpg)

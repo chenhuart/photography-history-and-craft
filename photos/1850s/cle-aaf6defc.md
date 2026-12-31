@@ -74,17 +74,13 @@ note: '一张 1856 至 1858 年的照片：题名「鲍德莱尔像」（Portrai
   看这张照片先找眼神：纳达尔的镜头从不躲闪，鲍德莱尔的凝视也不——两位艺术家对视的那一秒，是 19 世纪肖像最著名的一次。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Portrait of Baudelaire》，作者或署名为Nadar，年代著录为1856–58。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo taken from 1856 to 1858: titled "Portrait of Baudelaire", the person in the painting is the poet
-  Charles Baudelaire, the author of "The Flowers of Evil", who was in his prime creative years. Record signed by Nadar (1820–1910),
-  whose real name was Gaspard-Félix Tournan-Nachon, a French photographer, cartoonist, and aviation pioneer. Now in the collection
-  of the Cleveland Museum of Art, No. 2022.350, open to CC0.
-
-  Nadar''s portrait library is the core archive of the cultural history of Paris during the Second Empire: Hugo, Balzac, Rossini,
-  and Baudelaire are all captured one by one - he el'
-why_here_zh: 《Portrait of Baudelaire》（Nadar，1856–58）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Portrait of Baudelaire (Nadar, 1856–58) adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: Nadar的Portrait of Baudelaire（1856–58）以纪实照片呈现面孔题材，属于跨地域的人间一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: Portrait of Baudelaire, made by Nadar in 1856–58, is from a transregional context, in documentary photograph,
+  on the faces theme. It sits within the human world and the transregional sequence, to be read beside works of the same region
+  and of other periods; details follow the source page.
+why_here_zh: 给跨地域序列添上Portrait of Baudelaire（Nadar，1856–58），理由与纪实照片和面孔有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: 'Adding Portrait of Baudelaire (Nadar, 1856–58) to the transregional sequence has to do with documentary photograph
+  and faces: it gives this thread one more comparable work and gives transregional comparison a foothold.'
 story_routes:
 - death-afterlife-dream
 technique_tags:
@@ -106,14 +102,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1856–58, for comparison with related works across periods.
+purpose_en: Adds Portrait of Baudelaire (Nadar, 1856–58) to the transregional sequence as a documentary photograph sample
+  for comparison across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1856–58，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Portrait of Baudelaire为跨地域序列的纪实照片注脚：Nadar，1856–58，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Portrait of Baudelaire](https://photo19c.chenhua.net/photos/1850s/cle-aaf6defc-9485696f.jpg)

@@ -71,17 +71,14 @@ note: '一张约 1882 至 1887 年间的多帧拼页相片：内穆奇（Neemuch
   内穆奇位于今中央邦，19 世纪是英属印度驻军点之一；军官携家眷驻防，摄影师应顾客之请拍摄全家合影，是当时通驻地的常态业务。这类家庭影像多以画室背景布完成，人物正襟危坐，但亲属间的站位与肢体距离仍泄露出真实关系——摄影术进入驻地家庭生活的证据，正在这类「不像合影的合影」里。看这张照片先找人物之间的视线与站位：谁被安排在中心、孩子的位置在哪里，家庭影像的价值恰在这些不经意的编排里，它们比任何族谱说明都更直观。家庭影像的珍贵恰在其松弛处：站位与视线里藏着文字族谱不会写的亲疏。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Col. Carpendale and family, Neemuch (recto, bottom)》，作者或署名为Raja Deen Dayal，年代著录为c. 1882–87。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A multi-frame photomontage of Col. Carpendale and his family at Neemuch, circa 1882-1887, bottom front. Record
-  signed as Raja Deen Dayal (1844–1905), now in the collection of the Cleveland Museum of Art (No. 2023.121.3.2), open to
-  CC0.
-
-  Neimuchi is located in present-day Madhya Pradesh. It was one of the garrison points in British India in the 19th century.
-  Officers were stationed with their families, and photographers took family photos at the request of customers. This was
-  a normal business at the garrison at that time. This type of family images are mostly done with studio backgrounds, with'
-why_here_zh: 《Col. Carpendale and family, Neemuch (recto, bottom》（Raja Deen Dayal，c. 1882–87）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Col. Carpendale and family, Neemuch (recto, bottom) (Raja Deen Dayal, c. 1882–87) adds a 纪实照片 sample to the 南亚
-  sequence for comparison across periods, media and visual conventions.
+description_zh: Col. Carpendale and family, Neemuch (recto, bottom)由Raja Deen Dayal作于c. 1882–87，南亚，纪实照片，面孔题材。它被放进人间主题与南亚序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: 'Col. Carpendale and family, Neemuch (recto, bottom) (Raja Deen Dayal, c. 1882–87) sits under the human world:
+  South Asia, documentary photograph, faces theme. It can be set against works on the faces theme from other periods to see
+  how a different documentary photograph treats the same subject.'
+why_here_zh: 在南亚序列里，Col. Carpendale and family, Neemuch (recto, bottom)（Raja Deen Dayal，c. 1882–87）是纪实照片与面孔题材的一件样本；与同地区及跨地域的作品对读，可看出南亚摄影在年代与媒介上的延续。
+why_here_en: The South Asia sequence keeps Col. Carpendale and family, Neemuch (recto, bottom) (Raja Deen Dayal, c. 1882–87)
+  for its documentary photograph handling of the faces theme; set beside neighbouring periods in the same sequence, both change
+  and continuity come into view.
 story_routes:
 - faith
 technique_tags:
@@ -103,14 +100,17 @@ related:
 - aic-darjeeling-india-1860
 - cma-bullock-cart-delhi-1863
 - cma-shimla-and-the-taj-mahal-1860
-purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated c. 1882–87, for comparison with related works across periods.
+purpose_en: Adds Col. Carpendale and family, Neemuch (recto, bottom) (Raja Deen Dayal, c. 1882–87) to the South Asia sequence
+  as a documentary photograph sample for comparison across periods.
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为c. 1882–87，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 南亚序列又多了一件纪实照片：Col. Carpendale and family, Neemuch (recto, bottom)（Raja Deen Dayal，c. 1882–87），可与面孔题材的其他作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Col. Carpendale and family, Neemuch (recto, bottom)](https://photo19c.chenhua.net/photos/1880s/cle-0fa22d49-aa77bab6.jpg)

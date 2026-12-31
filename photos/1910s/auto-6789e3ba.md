@@ -85,15 +85,19 @@ note: 一张 1918 年拍摄的纪实照片：美国红十字会救护车队前�
   20803448，经维基共享资源开放，公有领域。1918 年意大利前线是协约国与奥匈帝国对峙的主战场之一，红十字救护系统在米兰设立车队基地，把伤员从野战医院逐级后送。这类照片多为银盐印相，属于随军摄影与救护系统档案的交叉影像。看这张照片先找车队中救护车的数量与排列方式，再看车辆的品牌与红十字标识——那是救护系统的标准配置，也是这场战争中最庞大的民用后勤网络之一。
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《American Red Cross - Ambulances - American Red Cross Ambulances on the way to th》，作者或署名为作者不详（源站未著录），年代著录为1918。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: A 1918 documentary photo of an American Red Cross ambulance convoy heading to the front lines in Italy, showing
-  one of the hundreds of Red Cross ambulances that helped bring the wounded back from the battlefield in Italy in 1918; photographed
-  in Milan as the convoy was about to leave for the front lines. Authored by Cadell and Herbert, National Archives, No. 20803448,
-  public domain via Wikimedia Commons. In 1918, the Italian front was one of the main battlefields in the confrontation between
-  the Allied Powers and the Austro-Hungarian Empire. The Red Cross ambulance system set up a convoy base
-why_here_zh: 《American Red Cross - Ambulances - American Red Cro》（作者不详（源站未著录），1918）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: American Red Cross - Ambulances - American Red Cross Ambulances on the (作者不详（源站未著录）, 1918) adds a 纪实照片 sample
-  to the 北美 sequence for comparison across periods, media and visual conventions.
+description_zh: American Red Cross - Ambulances - American Red Cross Ambulances on the way to the Italian Front. Here are
+  seen some of the hundreds of Red Cross ambulances that were in Italy 1918, helping to bring back the wound(...) - NARA -
+  20803448由佚名作于1918，北美，纪实照片，战火题材。它被放进世事主题与北美序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: A documentary photograph work from North America, American Red Cross - Ambulances - American Red Cross Ambulances
+  on the way to the Italian Front. Here are seen some of the hundreds of Red Cross ambulances that were in Italy 1918, helping
+  to bring back the wound(...) - NARA - 20803448 (an unknown maker, 1918) presents the war theme under human affairs. Find
+  where the eye settles first, then see how the documentary photograph surface changes the pace of looking.
+why_here_zh: American Red Cross - Ambulances - American Red Cross Ambulances on the way to the Italian Front. Here are seen
+  some of the hundreds of Red Cross ambulances that were in Italy 1918, helping to bring back the wound(...) - NARA - 20803448（佚名，1918）进入北美序列，补的是纪实照片与战火题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: 'Adding American Red Cross - Ambulances - American Red Cross Ambulances on the way to the Italian Front. Here
+  are seen some of the hundreds of Red Cross ambulances that were in Italy 1918, helping to bring back the wound(...) - NARA
+  - 20803448 (an unknown maker, 1918) to the North America sequence has to do with documentary photograph and war: it gives
+  this thread one more comparable work and gives transregional comparison a foothold.'
 story_routes:
 - myth-epic-fable
 technique_tags:
@@ -115,14 +119,20 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1918, for comparison with related works across periods.
+purpose_en: American Red Cross - Ambulances - American Red Cross Ambulances on the way to the Italian Front. Here are seen
+  some of the hundreds of Red Cross ambulances that were in Italy 1918, helping to bring back the wound(...) - NARA - 20803448
+  (an unknown maker, 1918) fills a documentary photograph place in the North America sequence, allowing comparison of composition
+  and materials.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1918，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以American Red Cross - Ambulances - American Red Cross Ambulances on the way to the Italian Front. Here are seen
+  some of the hundreds of Red Cross ambulances that were in Italy 1918, helping to bring back the wound(...) - NARA - 20803448为北美序列的纪实照片注脚：佚名，1918，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![American Red Cross - Ambulances - Amer](https://photo20c.chenhua.net/photos/1910s/auto-6789e3ba-d3873e8b.jpg)

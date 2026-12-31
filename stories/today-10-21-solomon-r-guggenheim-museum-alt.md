@@ -15,11 +15,13 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Dancers_in_Green_and_Yellow_by_Edgar_Degas,_c._1903.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:'Composition'_by_Piet_Mondrian,_1929,_Solomon_R._Guggenheim_Museum.JPG
 chapters:
 - title: 缘起
   title_en: Origins
   text: 2019年作为弗兰克·劳埃德·赖特的20世纪建筑作品8座建筑之一被评为世界文化遗产。所罗门·R·古根汉美术馆也是纽约市继自由女神像后第2座确立的世界文化遗产。 这栋特殊的建筑物是莱特后期的重要作品。呈现现代主义建筑风格。建成后，期初得到建筑业界两极化的评价，不过时至今日它已广泛被接纳。从街上看过去，这栋建筑物看起来似乎像是沿著柱状方向缠绕堆起的白色头带，而且从底部往上稍微不断的加宽。古根汉的外观与它周围四四方方、典型的曼哈顿建筑物相较之下，更形成了强烈的对比，莱特曾表示他的美术馆使得附近的大都会美术馆看起来像个「异教徒的空屋」。
-    从内部来看，观景廊从地面形成缓缓升高的螺旋走道，直达建筑物顶部。艺术品沿著螺旋环绕的墙面依序陈列，有些也展示于走廊上台阶处的展示间内。
+    从内部来看，观景廊从地面形成缓缓升高的螺旋走道，直达建筑物顶部。艺术品沿著螺旋环绕的墙面依序陈列，有些也展示于走廊上台阶处的展示间内。所罗门·R·古根海姆美术馆位于纽约第五大道，由弗兰克·劳埃德·赖特设计，1959年10月21日对外开放。建筑以白色螺旋坡道闻名，被视为20世纪现代主义建筑的杰作；2019年作为赖特的20世纪建筑作品之一被列入世界文化遗产。馆藏以印象派、现代艺术与当代艺术为主。赖特在原设计中曾计划使用红色陶瓷板与玫瑰色大理石，最终采用了浅色石面。美术馆的藏品超过六千件，如今每年接待约一百万观众。古根海姆的螺旋坡道长约四百米，坡度平缓。
   text_en: The museum's collection has grown over the decades and is founded upon several important private collections, including
     those of Guggenheim, Karl Nierendorf, Katherine Sophie Dreier, Justin Thannhauser, Rebay, Giuseppe Panza, Robert Mapplethorpe
     and the Bohen Foundation. The collection, which includes around 8,000 works as of 2022, is shared with sister museums
@@ -76,9 +78,10 @@ chapters:
 today_rank: 2
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 74
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 所罗门·R·古根汉美术馆（英语：The Solomon R. Guggenheim Museum）是美国纽约市曼哈顿上东城的现代美术馆，成立于1937年。它是古根汉基金会（Solomon R. Guggenheim Foundation）名下所持有的几间美术馆之中最著名的一间，而且通常简称古根汉，它是纽约市最著名的美术馆之一。原先称作「The Museum of Non-Objective Painting」，古根汉成立以来展示了许多早期现代派艺术家如康定斯基和皮特·蒙德里安的前卫艺术品。 1943年著名建筑师法兰克·劳埃德·莱特收到古根汉基金会创办人古根汉先生的邀请设计这座美术馆，至1944年，莱特已经提出美术馆的建筑具体方案，但碍于第二次世界大战刚刚结束，以及古根汉先生的逝世，工程一直被拖延到1956年才动工，在1959年时，莱特已将目前建地的设计案完成，莱特却于同年四月去世，至同年十月，古根汉才搬到了它位在第五大道和第89街路口的现址，对街即为中央公园。

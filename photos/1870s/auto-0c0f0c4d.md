@@ -85,17 +85,14 @@ note: '一张约 1875 至 1940 年间拍摄的南亚纪实照片：印度查谟�
   看这张照片先找神像的位置：被举过人群的一尊，是画面的焦点；再看两侧建筑与人群密度——游行的规模，就藏在街道与人群的比值里。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Procession of Idols, Jammu, India, ca.1875-ca.1940》，作者或署名为作者不详（源站未著录），年代著录为1875。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photograph of South Asia, circa 1875-1940: a procession of idols in Jammu, India. Author unknown
-  (original site undocumented), open via Wikimedia Commons, public domain.
-
-  The source record states: The idols paraded through the streets of Jammu city, and crowds gathered in large numbers. On
-  the left side of the picture, there is an idol being lifted over the crowd; the streets where the parade took place were
-  lined with brick buildings. This type of image belongs to the category of "religious processions": the route, queues and
-  methods of carrying sedan chairs are materials for rea'
-why_here_zh: 《Procession of Idols, Jammu, India, ca.1875-ca.1940》（作者不详（源站未著录），1875）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Procession of Idols, Jammu, India, ca.1875-ca.1940 (作者不详（源站未著录）, 1875) adds a 纪实照片 sample to the 南亚 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Procession of Idols, Jammu, India, ca.1875-ca.1940（佚名，1875）以纪实照片完成，属于南亚的街巷题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: The South Asia work Procession of Idols, Jammu, India, ca.1875-ca.1940 (an unknown maker, 1875) is made in
+  documentary photograph. Note the arrangement of the subject, the setting behind it, and the grain and marks particular to
+  the documentary photograph.
+why_here_zh: 在南亚的街巷题材条目之间，Procession of Idols, Jammu, India, ca.1875-ca.1940（佚名，1875）以纪实照片的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: an unknown maker's Procession of Idols, Jammu, India, ca.1875-ca.1940 (1875) appears in the South Asia sequence
+  for the texture of its documentary photograph and its handling of the streets theme; placed with works from other periods,
+  lines of continuity and break become clearer.
 story_routes:
 - pilgrimage-trade-court
 technique_tags:
@@ -117,14 +114,17 @@ related:
 - aic-darjeeling-india-1860
 - cma-bullock-cart-delhi-1863
 - cma-shimla-and-the-taj-mahal-1860
-purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated 1875, for comparison with related works across periods.
+purpose_en: Procession of Idols, Jammu, India, ca.1875-ca.1940 (an unknown maker, 1875) takes a documentary photograph spot
+  in the South Asia sequence, linking works of the same region across periods.
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为1875，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 南亚序列的一件纪实照片样本：Procession of Idols, Jammu, India, ca.1875-ca.1940，1875，可与同地区及跨时段的街巷题材作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Procession of Idols, Jammu, India, ca.](https://photo19c.chenhua.net/photos/1870s/auto-0c0f0c4d-6a812377.jpg)

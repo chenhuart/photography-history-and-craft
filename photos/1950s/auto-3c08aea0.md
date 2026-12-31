@@ -80,17 +80,14 @@ note: '一张约 1960 年代的纪实照片：意大利阿科尔（Arcore）的 
   看这张照片先看装配线：传送带上的车架、工位上的工人——一条流水线，就是战后意大利工业奇迹的剖面，人与车架的节奏一致，1960 年代的意大利制造就是这样流动起来的，装配线即经济奇迹。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Gilera assembly line - ca. 1960s》，作者或署名为作者不详（源站未著录），年代著录为1959。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo, circa 1960s, of the Gilera Giubileo motorcycle assembly line at the Gilera factory in
-  Arcore, Italy. Recorded by unknown author (undocumented on the source site), image provided by gilera.com, open via Wikimedia
-  Commons, public domain. The source site records date from 1959 to 1970.
-
-  The 1950s and 1960s were Italy''s "economic miracle" period, and motorcycles were one of the protagonists of the post-war
-  European mobility revolution: Gilera is an Italian motorcycle brand with a long history, and Giubileo is its classic model.
-  The assembly line of the Acol factory records the'
-why_here_zh: 《Gilera assembly line - ca. 1960s》（作者不详（源站未著录），1959）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Gilera assembly line - ca. 1960s (作者不详（源站未著录）, 1959) adds a 纪实照片 sample to the 跨地域 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: Gilera assembly line - ca. 1960s（佚名，1959）是跨地域的一件纪实照片作品，题材属街巷，归在人间主题之下。看的时候可留意它怎样安排画面主体、如何处理纪实照片的表面与层次；题名、作者与年代均依来源页著录。
+description_en: Gilera assembly line - ca. 1960s (an unknown maker, 1959) — documentary photograph from a transregional context,
+  streets theme, listed under the human world. Composition, light and material can all serve as entry points for comparison
+  with other works in the sequence.
+why_here_zh: 跨地域序列用Gilera assembly line - ca. 1960s（佚名，1959）来代表纪实照片在街巷题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: In the transregional sequence, Gilera assembly line - ca. 1960s (an unknown maker, 1959) serves as an example
+  of documentary photograph and streets imagery; set against works from the same region and elsewhere, it shows how photography
+  conventions carried on and changed over time.
 story_routes:
 - faith-visualized
 technique_tags:
@@ -112,14 +109,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1959, for comparison with related works across periods.
+purpose_en: Brings Gilera assembly line - ca. 1960s (an unknown maker, 1959) into the transregional sequence as a documentary
+  photograph reference point for the streets theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1959，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 跨地域序列又多了一件纪实照片：Gilera assembly line - ca. 1960s（佚名，1959），可与街巷题材的其他作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Gilera assembly line - ca. 1960s](https://photo20c.chenhua.net/photos/1950s/auto-3c08aea0-1efd8881.jpg)

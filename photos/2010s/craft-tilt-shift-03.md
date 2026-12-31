@@ -71,17 +71,12 @@ note: '一张 2015 年 5 月 18 日拍摄的镜头器材照片：Hartblei 80mm f
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 00100f612637f221c902d9446a4808f58911e2f1e96bcb64bcef9301163d4577
-description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《Hartblei TS-PC 移轴镜头》，作者或署名为Opiumus，年代著录为2015-05-18。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo of lens equipment taken on May 18, 2015: Hartblei 80mm f/2.8 TS-PC Super-Rotator tilt-shift lens,
-  signed by Opiumus, licensed under CC BY-SA 4.0; the title of the source site is "Hartblei".
-
-  The original note reads "rotatable tilt-shift": This lens can rotate in the tilt/shift direction - the tilt and shift of
-  a conventional tilt-shift lens can only move along a fixed axis. The Super-Rotator makes the entire front group rotatable,
-  so that it is no longer tied horizontally and vertically when composing the picture. The division of labor of a tilt-shift
-  lens remains unchanged: shift contr'
-why_here_zh: 《Hartblei TS-PC 移轴镜头》（Opiumus，2015-05-18）为欧洲序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Hartblei .jpg (Opiumus, 2015-05-18) adds a 彩色照片 sample to the 欧洲 sequence for comparison across periods, media
-  and visual conventions.
+description_zh: Hartblei .jpg（Opiumus，2015-05-18）收在技艺主题之下，欧洲，彩色照片，技艺题材。它可与同地区及跨年代的技艺题材作品对照，看同一种题材怎样被不同的彩色照片处理。
+description_en: Hartblei .jpg (Opiumus, 2015-05-18) is a work from Europe in colour photograph on the 技艺 theme. Composition,
+  light and the handling of the material all reward a close look; catalogue details follow the source page.
+why_here_zh: 在欧洲的技艺题材条目之间，Hartblei .jpg（Opiumus，2015-05-18）以彩色照片的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。与跨地域的条目并置时，年代与媒介造成的差异更清楚。
+why_here_en: In the Europe sequence, Hartblei .jpg (Opiumus, 2015-05-18) is used as a colour photograph sample of the 技艺 theme;
+  entries from the same region and from elsewhere can be set against it, making shifts in photography tradition visible.
 story_routes:
 - pilgrimage-trade-court
 technique_tags:
@@ -103,7 +98,8 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated 2015-05-18, for comparison with related works across periods.
+purpose_en: Hartblei .jpg (Opiumus, 2015-05-18) fills a colour photograph place in the Europe sequence, allowing comparison
+  of composition and materials.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -114,10 +110,12 @@ image_bytes: 49186
 image_original_sha256: e80677e50e85ac41a7bafcec6b301288720c8e05d66eaae55c64364f1a642b90
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件彩色照片样本，年代著录为2015-05-18，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Hartblei .jpg为欧洲序列的彩色照片注脚：Opiumus，2015-05-18，可与同地区及跨地域条目并读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

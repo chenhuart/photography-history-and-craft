@@ -82,17 +82,14 @@ note: '一张 1914 至 1918 年间的纪实照片：英国桑德兰船厂，工�
   来源为帝国战争博物馆藏战时摄影档案（编号 Q 20117），公有领域。看这张照片先与同组照片对比：工人动作的细微变化说明这是连拍——一张照片是记录，一组连拍就是时间，这是这批战时工业照最独特的观看方式。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《The Shipbuilding Industry in Britain, 1914-1918 Q20117》，作者或署名为Horace Nicholls，年代著录为1914。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo from 1914 to 1918: Workers at Sunderland Shipyard, England, dismantled the slipway support
-  piers in preparation for the launch of a standard cargo ship (version Q20117). Record signed by official wartime photographer
-  Horace Nicholls, Imperial War Museum, public domain; a series of shots of the same scene Q20115 and Q20116.
-
-  During the war, British shipyards built cargo ships in batches based on the standard ship plan. Sunderland''s slipway photos
-  recorded the processes before and after launching with consecutive numbers - the removal of the slipway support piers was
-  just one'
-why_here_zh: 《The Shipbuilding Industry in Britain, 1914-1918 Q2》（Horace Nicholls，1914）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The Shipbuilding Industry in Britain, 1914-1918 Q20117 (Horace Nicholls, 1914) adds a 纪实照片 sample to the 欧洲 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: 欧洲的街巷题材作品The Shipbuilding Industry in Britain, 1914-1918 Q20117（Horace Nicholls，1914）以纪实照片完成。读这张图时不妨留意主体的安排、背景的衬托，以及纪实照片特有的质感与痕迹。
+description_en: 'The Shipbuilding Industry in Britain, 1914-1918 Q20117 (Horace Nicholls, 1914) sits under the human world:
+  Europe, documentary photograph, streets theme. It can be set against works on the streets theme from other periods to see
+  how a different documentary photograph treats the same subject.'
+why_here_zh: The Shipbuilding Industry in Britain, 1914-1918 Q20117（Horace Nicholls，1914）进入欧洲序列，补的是纪实照片与街巷题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: 'The Shipbuilding Industry in Britain, 1914-1918 Q20117 (Horace Nicholls, 1914) joins the Europe sequence because
+  it pairs documentary photograph with the streets theme: it can be read against entries from other periods and other regions
+  alike.'
 story_routes:
 - pilgrimage-trade-court
 technique_tags:
@@ -114,14 +111,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1914, for comparison with related works across periods.
+purpose_en: Adds The Shipbuilding Industry in Britain, 1914-1918 Q20117 (Horace Nicholls, 1914) to the Europe sequence as
+  a documentary photograph sample for comparison across periods.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1914，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为欧洲序列添一件纪实照片：The Shipbuilding Industry in Britain, 1914-1918 Q20117，Horace Nicholls，1914——可与跨年代条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![The Shipbuilding Industry in Britain, 1914-1918 Q20117](https://photo20c.chenhua.net/photos/1910s/auto-bfef1847-f0005fd9.jpg)

@@ -83,17 +83,14 @@ note: '一张 1900 年的黑白纪实照片：莫兰造船厂（Moran shipyard�
   看这张照片先找船肋与龙骨：建造中的船壳是一副骨架，骨架的节奏就是造船工艺的语言。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Inside hull of ship under construction》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1900 black and white documentary photograph of the interior of a ship under construction at the Moran shipyard,
-  unknown author, from the 1900 commemorative book Seattle and the Orient. Recorded in the edition edited by Alfred D. Bowen,
-  photo unattributed, public domain.
-
-  The source account is very specific: The picture is titled "Moran Bros. Co.—Interior of the ship during the initial construction
-  stage" and is published on page 54 of the volume; Moran Shipyard, located on the Seattle waterfront, was one of the important
-  shipbuilding companies in Puget Sound at the turn of the century, famous'
-why_here_zh: 《Inside hull of ship under construction》（作者不详（源站未著录），1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Inside hull of ship under construction (作者不详（源站未著录）, 1900) adds a 纪实照片 sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Inside hull of ship under construction（佚名，1900）以纪实照片完成，属于跨地域的劳作题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: 'Inside hull of ship under construction (an unknown maker, 1900) sits under the human world: transregional,
+  documentary photograph, labour theme. It can be set against works on the labour theme from other periods to see how a different
+  documentary photograph treats the same subject.'
+why_here_zh: Inside hull of ship under construction（佚名，1900）在跨地域序列中的位置由两点决定：纪实照片的媒材身份，以及劳作题材上的可比性；与跨地区作品并置，可见摄影传统的流变。
+why_here_en: The transregional sequence keeps Inside hull of ship under construction (an unknown maker, 1900) for its documentary
+  photograph handling of the labour theme; set beside neighbouring periods in the same sequence, both change and continuity
+  come into view.
 story_routes:
 - faces
 technique_tags:
@@ -115,14 +112,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Adds an unknown maker's Inside hull of ship under construction (1900) to the transregional sequence as a further
+  documentary photograph sample to read alongside related works.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 在跨地域劳作线索里加入Inside hull of ship under construction（佚名，1900），作为纪实照片的一例与同序列作品互证。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Inside hull of ship under construction](https://photo20c.chenhua.net/photos/1900s/auto-48bc7f00-b656f441.jpg)

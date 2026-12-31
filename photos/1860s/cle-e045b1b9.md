@@ -74,17 +74,14 @@ note: '一张 1868 年的北美纪实照片：犹他州东洪堡山脉的风景�
   看这张照片先看山体的层次：近景岩石、中景山脊、远景雾霭——地质照片的价值正在于把「深」拍成「远」；再看画面里有没有人，人的比例就是地貌的尺度尺。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《East Humboldt Mountains, Utah》，作者或署名为Timothy H. O'Sullivan，年代著录为1868。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1868 documentary photograph of North America: a view of Utah''s Eastern Humboldt Mountains. Attributed
-  to American photographer Timothy H. O Sullivan (1840–1882), now in the collection of the Cleveland Museum of Art (No. 1992.238),
-  open under CC0.
-
-  O''Sullivan was the chief photographer of the Western Geological Expedition: from 1867 to 1874, he entered the Western Territory
-  with Jinley and other expedition teams, photographed mountains, canyons and landforms with a large plate camera, leaving
-  the first systematic images for government reports. When Utah was territorial in 1868, photography wa'
-why_here_zh: 《East Humboldt Mountains, Utah》（Timothy H. O'Sullivan，1868）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: East Humboldt Mountains, Utah (Timothy H. O'Sullivan, 1868) adds a 纪实照片 sample to the 北美 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: East Humboldt Mountains, Utah（Timothy H. O'Sullivan，1868）出自Timothy H. O'Sullivan之手，北美，纪实照片。它属于风景题材，归在天地主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: Timothy H. O'Sullivan's East Humboldt Mountains, Utah (1868) renders the landscape theme in documentary photograph,
+  within the cosmos line of North America. Note how the view is framed, what is kept and what is left out, and the marks the
+  material leaves.
+why_here_zh: East Humboldt Mountains, Utah（Timothy H. O'Sullivan，1868）被收进北美序列，看重的是它的纪实照片质地与风景题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: Placed in the North America sequence, East Humboldt Mountains, Utah (Timothy H. O'Sullivan, 1868) adds a documentary
+  photograph sample and a reference point for the landscape theme; read with works from the same region and beyond, the thread
+  becomes fuller.
 story_routes:
 - city-streets
 technique_tags:
@@ -106,14 +103,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1868, for comparison with related works across periods.
+purpose_en: 'A documentary photograph entry for the North America sequence: East Humboldt Mountains, Utah (Timothy H. O''Sullivan,
+  1868), set beside works of the same region and period.'
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1868，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Timothy H. O'Sullivan的East Humboldt Mountains, Utah（1868）为北美序列补上一件纪实照片，可与同代及后世的同类作品对看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![East Humboldt Mountains, Utah](https://photo19c.chenhua.net/photos/1860s/cle-e045b1b9-dac29f3e.jpg)

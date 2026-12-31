@@ -81,17 +81,13 @@ note: '一帧 1972 年的航天影像：阿波罗 17 号任务中，指令长尤
   补充：塞尔南站于车侧，车身网眼座椅与金属车轮细节清晰，月面灰土无反射阴影；帧出自 NASA 档案。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《NASA Apollo 17 Lunar Roving Vehicle》，作者或署名为NASA，年代著录为1972。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A space image from 1972: During the Apollo 17 mission, Commander Eugene Cernan conducts a brief inspection
-  of the lunar rover at the beginning of the first extravehicular activity (EVA-1) at the Taurus-Littrow landing site, source
-  station records indicate December 1972. Attribution of record NASA, source Wikimedia Commons, public domain.
-
-  The Lunar Rover (LRV) is the last "additional purchase" equipment of the Apollo project: it was brought to the moon starting
-  from Apollo 15, allowing astronauts to expand the radius of activity from walking a few kilometers to dozens of kilometers.
-  The lunar r'
-why_here_zh: 《NASA Apollo 17 Lunar Roving Vehicle》（NASA，1972）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: NASA Apollo 17 Lunar Roving Vehicle (NASA, 1972) adds a 航天影像 sample to the 太空 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: 作为太空的一件航天影像，NASA Apollo 17 Lunar Roving Vehicle（NASA，1972）把远方题材放在天地主题里呈现。看画面时可先找到视线落点，再看航天影像的材质怎样改变观看的节奏。
+description_en: 'NASA Apollo 17 Lunar Roving Vehicle (NASA, 1972) sits under the cosmos: space, spaceflight image, distance
+  theme. It can be set against works on the distance theme from other periods to see how a different spaceflight image treats
+  the same subject.'
+why_here_zh: NASA Apollo 17 Lunar Roving Vehicle（NASA，1972）之所以在太空序列里，是因为它把远方题材做成了航天影像的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: 'Adding NASA Apollo 17 Lunar Roving Vehicle (NASA, 1972) to the space sequence has to do with spaceflight image
+  and distance: it gives this thread one more comparable work and gives transregional comparison a foothold.'
 story_routes:
 - pilgrimage-trade-court
 technique_tags:
@@ -113,14 +109,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1972, for comparison with related works across periods.
+purpose_en: Adds NASA Apollo 17 Lunar Roving Vehicle (NASA, 1972) to the space sequence as a spaceflight image sample for
+  comparison across periods.
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1972，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把NASA Apollo 17 Lunar Roving Vehicle（1972）放在太空天地主题下，作为航天影像样本与同序列作品互参。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![NASA Apollo 17 Lunar Roving Vehicle](https://photo20c.chenhua.net/photos/1970s/auto-085ae81b-450ad0f3.jpg)

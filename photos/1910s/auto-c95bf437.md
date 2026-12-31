@@ -84,17 +84,14 @@ note: '一张约 1912 年的照片：女飞行员 Blanche Stuart Scott 驾驶寇
   来源为维基共享资源，公有领域。看这张照片先注意剪影效果：飞机在多云天空的逆光下成为黑色轮廓，这种处理让照片有了海报感——女飞行员的形象被光线放大成一种时代象征，而非单纯的技术记录。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Blanche Scott in biplane over Dominguez Field at the Air Meet 1912 CHS-11726》，作者或署名为作者不详（源站未著录），年代著录为1912。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A circa 1912 photo of aviator Blanche Stuart Scott flying a Curtiss biplane over Dominguez Field. Record
-  without author, open via Wikimedia Commons, public domain; source site description: The aircraft is centered and climbs
-  toward the camera, silhouetted against the light, and a large number of spectators in the stands on the right watch the
-  first female pilot in the United States.
-
-  Blanche Stuart Scott was the first professional female pilot in the United States, performing at flying rallies across the
-  United States in the 1910s; the 1912 Dominguez Rally was the defining occasion of her caree'
-why_here_zh: 《Blanche Scott in biplane over Dominguez Field at t》（作者不详（源站未著录），1912）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Blanche Scott in biplane over Dominguez Field at the Air Meet 1912 CHS (作者不详（源站未著录）, 1912) adds a 纪实照片 sample
-  to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: Blanche Scott in biplane over Dominguez Field at the Air Meet 1912 CHS-11726由佚名作于1912，跨地域，纪实照片，街巷题材。它被放进人间主题与跨地域序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: Blanche Scott in biplane over Dominguez Field at the Air Meet 1912 CHS-11726, made by an unknown maker in
+  1912, is from a transregional context, in documentary photograph, on the streets theme. It sits within the human world and
+  the transregional sequence, to be read beside works of the same region and of other periods; details follow the source page.
+why_here_zh: 跨地域序列收下Blanche Scott in biplane over Dominguez Field at the Air Meet 1912 CHS-11726（佚名，1912），看的是它以纪实照片处理街巷题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: Blanche Scott in biplane over Dominguez Field at the Air Meet 1912 CHS-11726 was chosen to give the transregional
+  sequence a documentary photograph work on the streets theme (an unknown maker, 1912); it reads well against entries from
+  the same region and from other periods.
 story_routes:
 - rock-to-canvas
 technique_tags:
@@ -116,14 +113,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1912, for comparison with related works across periods.
+purpose_en: Blanche Scott in biplane over Dominguez Field at the Air Meet 1912 CHS-11726 (an unknown maker, 1912) joins the
+  transregional sequence as a documentary photograph point of reference on the streets theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1912，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Blanche Scott in biplane over Dominguez Field at the Air Meet 1912 CHS-11726（佚名，1912）是跨地域序列新收的纪实照片样本，可与人间主题下的其他作品互看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Blanche Scott in biplane over Domingue](https://photo20c.chenhua.net/photos/1910s/auto-c95bf437-0573c503.jpg)

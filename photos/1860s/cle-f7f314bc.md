@@ -73,17 +73,13 @@ note: '一张 1863 至 1870 年间拍摄的南亚纪实照片：西姆拉（Shim
   看这张照片先找房屋与坡度的关系：地基如何借势、台阶与围墙如何组织高差；再看植被——欧洲住宅区的树与花，是「异乡」被种进山里的证据。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Shimla. Houses of European Residents, Looking East》，作者或署名为Samuel Bourne，年代著录为1863–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photograph of South Asia taken between 1863 and 1870: European residential area of ​​Shimla
-  looking east. Attributed to British photographer Samuel Bourne (1834–1912), now in the collection of the Cleveland Museum
-  of Art (No. 2024.5.3), open under CC0.
-
-  The source station description only gives the title, and the details of the picture need to be verified. Shimla''s European
-  residential areas were the core of colonial mountain society: houses were built along the slopes, roads and gardens formed
-  public spaces, and residential photographs recorded a kind of British life transplanted'
-why_here_zh: 《Shimla. Houses of European Residents, Looking East》（Samuel Bourne，1863–70）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Shimla. Houses of European Residents, Looking East (Samuel Bourne, 1863–70) adds a 纪实照片 sample to the 南亚 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Shimla. Houses of European Residents, Looking East由Samuel Bourne作于1863–70，南亚，纪实照片，街巷题材。它被放进人间主题与南亚序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: Under the human world comes the documentary photograph work Shimla. Houses of European Residents, Looking
+  East (Samuel Bourne, 1863–70) from South Asia, on the streets theme. Watch how the eye is led, how light and dark are spread,
+  and how the surface of the material reads.
+why_here_zh: Shimla. Houses of European Residents, Looking East（Samuel Bourne，1863–70）在南亚序列中的位置由两点决定：纪实照片的媒材身份，以及街巷题材上的可比性；与跨地区作品并置，可见摄影传统的流变。
+why_here_en: Shimla. Houses of European Residents, Looking East was chosen to give the South Asia sequence a documentary photograph
+  work on the streets theme (Samuel Bourne, 1863–70); it reads well against entries from the same region and from other periods.
 story_routes:
 - renaissance-world
 technique_tags:
@@ -105,14 +101,17 @@ related:
 - aic-darjeeling-india-1860
 - cma-bullock-cart-delhi-1863
 - cma-shimla-and-the-taj-mahal-1860
-purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated 1863–70, for comparison with related works across periods.
+purpose_en: Brings Shimla. Houses of European Residents, Looking East (Samuel Bourne, 1863–70) into the South Asia sequence
+  as a documentary photograph reference point for the streets theme.
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为1863–70，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 南亚序列的纪实照片一栏里添上Shimla. Houses of European Residents, Looking East（Samuel Bourne，1863–70），供同题材作品交错参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Shimla. Houses of European Residents, Looking East](https://photo19c.chenhua.net/photos/1860s/cle-f7f314bc-e7497079.jpg)

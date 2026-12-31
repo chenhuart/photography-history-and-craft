@@ -64,20 +64,20 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Types of Nationalities in the Turkestan Krai. Afghans. Alym Khan WDL11020.png；Public domain；数字复制件。
-description_zh: 在中亚的中亚历史摄影脉络里，《Types of Nationalities in the Turkestan Krai. Afghans. Alym Khan WDL11020》（Kun, Aleksandr L.,
-  1840-1888，约1865年）是一件以彩色摄影完成的日常题材作品。读图时可以把它当作一次视觉选择的记录：画面保留了哪些细节、舍弃了哪些信息，彩色摄影的材质又如何改变观看节奏，都可以与来源页的档案说明互相印证。
-description_en: Types of Nationalities in the Turkestan Krai. Afghans. Alym Khan WDL11020 (Kun, Aleksandr L., 1840-1888, c.
-  1865) is a Colour photography work from Central Asia, placed within Historical photography of Central Asia and centred on
-  the theme of everyday life. Look first at the organisation of the picture and the handling of materials, then return to
-  the source page for title, medium and collection details.
-note: 在中亚的中亚历史摄影脉络里，《Types of Nationalities in the Turkestan Krai. Afghans. Alym Khan WDL11020》（Kun, Aleksandr L., 1840-1888，约1865年）是一件以彩色摄影完成的日常题材作品。读图时可以把它当作一次视觉选择的记录：画面保留了哪些细节、舍弃了哪些信息，彩色摄影的材质又如何改变观看节奏，都可以与来源页的档案说明互相印证。
-purpose_zh: 为中亚序列补充一件彩色摄影样本，扩展该地区在1865年前后的图像脉络，并与相关作品形成对读。
-purpose_en: Adds a Colour photography sample to the Central Asia sequence, broadening the region's visual record around 1865
-  and supporting comparison with related works.
-why_here_zh: 《Types of Nationalities in the Turkestan Krai. Afghans. Alym 》（Kun, Aleksandr L., 1840-1888，约1865年）纳入中亚图像序列，作为彩色摄影与日常题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察中亚历史摄影在不同年代与媒介条件下的延续与变化。
-why_here_en: In the Central Asia sequence, Types of Nationalities in the Turkestan Krai. Afghans. Alym Khan WDL11020 (Kun,
-  Aleksandr L., 1840-1888, 1865) serves as a Colour photography example of everyday life imagery and a point of comparison
-  with related works from the same region and across regions.
+description_zh: 中亚的人间主题下收有日常题材的彩色摄影作品《Types of Nationalities in the Turkestan Krai. Afghans. Alym Khan WDL11020》（Kun, Aleksandr
+  L., 1840-1888，1865）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: 'Types of Nationalities in the Turkestan Krai. Afghans. Alym Khan WDL11020 (Kun, Aleksandr L., 1840-1888,
+  1865) sits under the human world: Central Asia, colour photography, daily life theme. It can be set against works on the
+  daily life theme from other periods to see how a different colour photography treats the same subject.'
+note: 中亚的人间主题下收有日常题材的彩色摄影作品《Types of Nationalities in the Turkestan Krai. Afghans. Alym Khan WDL11020》（Kun, Aleksandr L.,
+  1840-1888，1865）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+purpose_zh: 中亚序列的一件彩色摄影样本：《Types of Nationalities in the Turkestan Krai. Afghans. Alym Khan WDL11020》，1865，可与同地区及跨时段的日常题材作品对照。
+purpose_en: Adds Kun, Aleksandr L., 1840-1888's Types of Nationalities in the Turkestan Krai. Afghans. Alym Khan WDL11020
+  (1865) to the Central Asia sequence as a further colour photography sample to read alongside related works.
+why_here_zh: 给中亚序列添上《Types of Nationalities in the Turkestan Krai. Afghans. Alym Khan WDL11020》（Kun, Aleksandr L., 1840-1888，1865），理由与彩色摄影和日常有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: 'Two things secure Types of Nationalities in the Turkestan Krai. Afghans. Alym Khan WDL11020 (Kun, Aleksandr
+  L., 1840-1888, 1865) its place in the Central Asia sequence: its colour photography medium and its comparability on the
+  daily life theme; set with works from elsewhere, photography traditions can be seen in flux.'
 story_routes:
 - landscape-empire-survey
 - social-documentary
@@ -156,26 +156,32 @@ commons_verification:
   description: This photograph is from the ethnographical part of Turkestan Album , a comprehensive visual survey of Central
     Asia undertaken after imperial Russia assumed control of the region in the 1860s. Commissioned by General Konstantin Petrovich
     von
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+year_audit_round: 45
+year_audit_class: matched_with_time
+year_audit_note: Commons DateTimeOriginal 为带时分的拍摄/上传时间（between 1865 and 1872date QS:P571,+1850-00-00T00:00:00Z/7,P1319,+1865-00-00T00:0），记录年份
+  1865 疑取自该日期；创作年代待核。
 ---
 
 ## 中文
 
 ![《Types of Nationalities in the Turkestan Krai. Afghans. Alym Khan WDL11020》](https://photo19c.chenhua.net/photos/1860s/curated-ca-1865-types-of-nationalities-in-the-tu-52c08b-3ba63e99.jpg)
 
-在中亚的中亚历史摄影脉络里，《Types of Nationalities in the Turkestan Krai. Afghans. Alym Khan WDL11020》（Kun, Aleksandr L., 1840-1888，约1865年）是一件以彩色摄影完成的日常题材作品。读图时可以把它当作一次视觉选择的记录：画面保留了哪些细节、舍弃了哪些信息，彩色摄影的材质又如何改变观看节奏，都可以与来源页的档案说明互相印证。
+中亚的人间主题下收有日常题材的彩色摄影作品《Types of Nationalities in the Turkestan Krai. Afghans. Alym Khan WDL11020》（Kun, Aleksandr L., 1840-1888，1865）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
 
 中亚的图像历史跨越多种媒介、语言与政治共同体。彩色摄影作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 中亚图像史交织着粟特壁画、佛教石窟、帖木儿与布哈拉/希瓦/浩罕手稿、波斯—突厥宫廷细密画与近代俄国帝国扩张。绿洲城市、丝绸之路、伊斯兰书法与诗歌传统共同塑造了图像的形式和流通；现代民族国家建立后，绘画又进入新的学院与展览体系。
 
-本条目为尘画全球绘画史与摄影史扩充计划（2026-12-29）收录条目，目的是补入中亚的彩色摄影样本，用于扩展该地区在1865年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+资料来源：维基共享资源文件页与许可元数据（2026-12-29 核对）。题名、作者、年代与材质均依该页著录，原作版权状态见来源页。本页不主张对公版或开放许可原作的新版权，亦不作为真伪、断代或归属的最终鉴定。
 
 ## English
 
 ![Types of Nationalities in the Turkestan Krai. Afghans. Alym Khan WDL11020](https://photo19c.chenhua.net/photos/1860s/curated-ca-1865-types-of-nationalities-in-the-tu-52c08b-3ba63e99.jpg)
 
-Types of Nationalities in the Turkestan Krai. Afghans. Alym Khan WDL11020 (Kun, Aleksandr L., 1840-1888, c. 1865) is a Colour photography work from Central Asia, placed within Historical photography of Central Asia and centred on the theme of everyday life. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+Types of Nationalities in the Turkestan Krai. Afghans. Alym Khan WDL11020 (Kun, Aleksandr L., 1840-1888, 1865) sits under the human world: Central Asia, colour photography, daily life theme. It can be set against works on the daily life theme from other periods to see how a different colour photography treats the same subject.
 
 The visual history of Central Asia spans many media, languages and political communities. Colour photography works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 
-The record was added in the 29 December 2026 global painting-history expansion and photography companion batch to broaden coverage of 中亚. It is compiled from the Wikimedia Commons file page and its license metadata (checked 29 December 2026); image rights follow the source page's marking (Public domain). The record does not claim a new copyright in the underlying work and is not a final attribution or dating judgement. Look first at framing, pose, dress and setting, then verify photographer, date, process and collection on the source page, attending to the relation between photographer and sitter.
+Based on the Wikimedia Commons file page and its licence metadata (checked 29 December 2026): the page's record governs title, maker, date and medium, and the underlying work's rights status follows its source page. No new copyright is claimed in the public-domain or openly licensed work, and this page is not a final attribution or dating judgement.

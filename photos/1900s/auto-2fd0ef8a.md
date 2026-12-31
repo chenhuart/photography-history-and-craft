@@ -83,17 +83,14 @@ note: '一张约 1900 年的纪实照片：迪宾溪原住民传教会（Deebing
   看这张照片先读人物的姿态与衣着——传统身体与传教会服装如何并置；再想帐篷的背景：一座传教会的日常空间，也是政策落地的现场。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于大洋洲图像序列的纪实照片文献《Aboriginal man, Bilin Bilin, sitting outside a tent at the Deebing Creek Aborigi》，作者或署名为Unindentified，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo from around 1900 of an Aboriginal man named Bilin Bilin sitting outside his tent at the
-  Deebing Creek Aboriginal Mission. Record of the undocumented photographer, held in the John Oxley Library, State Library
-  of Queensland, open via Wikimedia Commons, public domain.
-
-  The source station records explain the background of the organization: Dibbin Creek Mission is a Christian missionary institution
-  for Aboriginal people near Brisbane. It is part of the "protection-assimilation" policy across Australia from the late 19th
-  century to the early 20th century - Aboriginal people were'
-why_here_zh: 《Aboriginal man, Bilin Bilin, sitting outside a ten》（Unindentified，1900）为大洋洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Aboriginal man, Bilin Bilin, sitting outside a tent at the Deebing Cre (Unindentified, 1900) adds a 纪实照片 sample
-  to the 大洋洲 sequence for comparison across periods, media and visual conventions.
+description_zh: Aboriginal man, Bilin Bilin, sitting outside a tent at the Deebing Creek Aboriginal Mission, ca. 1900（Unindentified，1900）是一件大洋洲纪实照片作品，题材为面孔。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: Aboriginal man, Bilin Bilin, sitting outside a tent at the Deebing Creek Aboriginal Mission, ca. 1900 (Unindentified,
+  1900) — documentary photograph from Oceania, faces theme, listed under the human world. Composition, light and material
+  can all serve as entry points for comparison with other works in the sequence.
+why_here_zh: 大洋洲序列用Aboriginal man, Bilin Bilin, sitting outside a tent at the Deebing Creek Aboriginal Mission, ca. 1900（Unindentified，1900）来代表纪实照片在面孔题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: Unindentified's Aboriginal man, Bilin Bilin, sitting outside a tent at the Deebing Creek Aboriginal Mission,
+  ca. 1900 (1900) appears in the Oceania sequence for the texture of its documentary photograph and its handling of the faces
+  theme; placed with works from other periods, lines of continuity and break become clearer.
 story_routes:
 - children-mothers-family
 technique_tags:
@@ -115,14 +112,18 @@ related:
 - curated-oce-1850-young-girl-with-portrait-of-geor-fd6bb5
 - curated-oce-1867-2405-clifton-suspension-bridge-a-05d8b6
 - curated-oce-1871-american-photographic-company-au-852c55
-purpose_en: Adds a 纪实照片 sample to the 大洋洲 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Brings Aboriginal man, Bilin Bilin, sitting outside a tent at the Deebing Creek Aboriginal Mission, ca. 1900 (Unindentified,
+  1900) into the Oceania sequence as a documentary photograph reference point for the faces theme.
 collection_tier: core
-purpose_zh: 为大洋洲图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为大洋洲序列添一件纪实照片：Aboriginal man, Bilin Bilin, sitting outside a tent at the Deebing Creek Aboriginal Mission, ca.
+  1900，Unindentified，1900——可与跨年代条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Aboriginal man, Bilin Bilin, sitting o](https://photo20c.chenhua.net/photos/1900s/auto-2fd0ef8a-850a6d32.jpg)

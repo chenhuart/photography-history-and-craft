@@ -83,18 +83,14 @@ note: '一幅约 1890 至 1900 年间的 Photochrom 彩色印刷：「Bernese Al
   看这张印刷先注意山脊线与云的位置关系：彩色套印里，空气的远近靠蓝色调的深浅交代——这是 Photochrom 的看山方式，也是它区别于摄影灰阶的地方。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的彩色印刷文献《Bernese Alps, from Pilatus, Bernese Oberland, Switzerland》，作者或署名为Photochrom Print Collection，年代著录为1890。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A Photochrom print circa 1890-1900: "Bernese Alps, from Pilatus, Bernese Oberland, Switzerland" - View of
-  the Swiss Bernese Alps from Mount Pilatus. From the Photochrom Printing Collection, imprint number "9281", cataloged in
-  the 1905 Foreign Department Catalog J of the Detroit Publishing Company, Library of Congress, public domain via Wikimedia
-  Commons.
-
-  Since the 19th century, the Swiss mountains have been a pilgrimage destination for European travelers. The railways and
-  mountaineering industry have turned the Alps into accessible scenery; the Photochrom process has transformed this scenery
-  i'
-why_here_zh: 《Bernese Alps, from Pilatus, Bernese Oberland, Swit》（Photochrom Print Collection，1890）为欧洲序列提供一件彩色印刷样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Bernese Alps, from Pilatus, Bernese Oberland, Switzerland (Photochrom Print Collection, 1890) adds a 彩色印刷 sample
-  to the 欧洲 sequence for comparison across periods, media and visual conventions.
+description_zh: Bernese Alps, from Pilatus, Bernese Oberland, Switzerland（Photochrom Print Collection，1890）收在人间主题之下，欧洲，彩色印刷，街巷题材。它可与同地区及跨年代的街巷题材作品对照，看同一种题材怎样被不同的彩色印刷处理。
+description_en: Bernese Alps, from Pilatus, Bernese Oberland, Switzerland (Photochrom Print Collection, 1890) is a colour
+  print work from Europe on the streets theme, set with the human world works of the sequence. Begin with the overall layout,
+  then move to local detail and surface.
+why_here_zh: 欧洲序列用Bernese Alps, from Pilatus, Bernese Oberland, Switzerland（Photochrom Print Collection，1890）来代表彩色印刷在街巷题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: 'Bernese Alps, from Pilatus, Bernese Oberland, Switzerland (Photochrom Print Collection, 1890) joins the Europe
+  sequence because it pairs colour print with the streets theme: it can be read against entries from other periods and other
+  regions alike.'
 story_routes:
 - workshop-workshop-collector
 technique_tags:
@@ -116,14 +112,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 彩色印刷 sample to the 欧洲 sequence, dated 1890, for comparison with related works across periods.
+purpose_en: Adds Photochrom Print Collection's Bernese Alps, from Pilatus, Bernese Oberland, Switzerland (1890) to the Europe
+  sequence as a further colour print sample to read alongside related works.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件彩色印刷样本，年代著录为1890，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 作为欧洲的彩色印刷例证，Bernese Alps, from Pilatus, Bernese Oberland, Switzerland（1890）可与本序列人间主题下的作品并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Bernese Alps, from Pilatus, Bernese Ob](https://photo19c.chenhua.net/photos/1890s/auto-f1f44e91-9ece3f53.jpg)

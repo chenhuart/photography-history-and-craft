@@ -68,15 +68,14 @@ note: '一张 2009 年 1 月 21 日由 Ryan McFarland 拍摄的 Acer Aspire One 
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 748a7af1dc3b50a00b3647dea4aa62d78ad3d33a7a99d8a32d556d11651ebe17
-description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《外拍现场的上网本》，作者或署名为Ryan McFarland，年代著录为2009-01-21 17:49:03。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo of an Acer Aspire One netbook by Ryan McFarland on January 21, 2009: Record source Wikimedia Commons,
-  licensed under CC BY 2.0. The screen shows an Acer Aspire One netbook - a workstation for outdoor shooting: lightweight,
-  power-saving, and capable of running backup software. It is the most often overlooked piece of the three-piece set on-site.
-  The netbook in 2009 was the prototype of the "second computer": lighter than a notebook and more capable than a mobile phone.
-  It was used to organize photos, run backup software, and do on-site editing during outdoor shooting. "Backing up on the'
-why_here_zh: 《外拍现场的上网本》（Ryan McFarland，2009-01-21 17:49:03）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Acer Aspire One Netbook first impressions.jpg (Ryan McFarland, 2009-01-21 17:49:03) adds a 彩色照片 sample to the
-  跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: Acer Aspire One Netbook first impressions.jpg（Ryan McFarland，2009-01-21 17:49:03）收在技艺主题之下，跨地域，彩色照片，技艺题材。它可与同地区及跨年代的技艺题材作品对照，看同一种题材怎样被不同的彩色照片处理。
+description_en: Under craft comes the colour photograph work Acer Aspire One Netbook first impressions.jpg (Ryan McFarland,
+  2009-01-21 17:49:03) from a transregional context, on the 技艺 theme. Watch how the eye is led, how light and dark are spread,
+  and how the surface of the material reads.
+why_here_zh: 选入Acer Aspire One Netbook first impressions.jpg，是为了给跨地域序列的技艺题材补一件彩色照片（Ryan McFarland，2009-01-21 17:49:03）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: The transregional sequence keeps Acer Aspire One Netbook first impressions.jpg (Ryan McFarland, 2009-01-21 17:49:03)
+  for its colour photograph handling of the 技艺 theme; set beside neighbouring periods in the same sequence, both change and
+  continuity come into view.
 story_routes:
 - city-streets
 technique_tags:
@@ -98,7 +97,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2009-01-21 17:49:03, for comparison with related works across periods.
+purpose_en: Acer Aspire One Netbook first impressions.jpg (Ryan McFarland, 2009-01-21 17:49:03) fills a colour photograph
+  place in the transregional sequence, allowing comparison of composition and materials.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -109,10 +109,12 @@ image_bytes: 201464
 image_original_sha256: 81a43ead559aad7d3af00017542584caef7e133ac57359e8d1c81d25632bbc8c
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2009-01-21 17:49:03，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Acer Aspire One Netbook first impressions.jpg为跨地域序列的彩色照片注脚：Ryan McFarland，2009-01-21 17:49:03，可与同地区及跨地域条目并读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

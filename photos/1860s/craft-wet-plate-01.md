@@ -7,7 +7,7 @@ review_status: clean
 title: Ambrose Burnside.jpg
 title_zh: Burnside 将军湿版肖像
 year: 1860
-date_label: between 1860 and 1865 date QS:P,+1860-00-00T00:00:00Z/8,P131
+date_label: 1860–1865
 era: 19世纪
 kind: 历史影像
 theme: 历史
@@ -69,16 +69,14 @@ note: '一张联邦军将领安布罗斯·伯恩赛德的湿版火棉胶肖像�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 88100cd561ea82f1fa23c308b8c989bc5cb9616f37306a8a13e509794a2c27dc
-description_zh: 本页是一件收录于北美图像序列的摄影文献《Burnside 将军湿版肖像》，作者或署名为Mathew Benjamin Brady，年代著录为between 1860 and 1865 date QS:P,+1860-00。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A wetplate collodion portrait of Union Army General Ambrose Burnside, taken between 1860 and 1865: Attribution
-  to Matthew Brady (Brady Studio Director), Source Wikimedia Commons, Public Domain. In the picture, Burnside is captured
-  with his iconic broad sideburns and military uniform - his hairstyle later even got a name named after him; Brady Studio
-  was the largest photography agency in the United States during the Civil War, leaving standard portraits for a large number
-  of generals. Wet plate collodion was the mainstream process from the 1850s to the 1900s: from pouring collodion and silver
-  s'
-why_here_zh: 《Burnside 将军湿版肖像》（Mathew Benjamin Brady，between 1860 and 1865 date QS:P,+1860-00-00T00:00:00Z/8,P131）为北美序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Ambrose Burnside.jpg (Mathew Benjamin Brady, between 1860 and 1865 date QS:P,+1860-00-00T00:00:00Z/8,P131) adds
-  a 摄影 sample to the 北美 sequence for comparison across periods, media and visual conventions.
+description_zh: 作为北美的一件摄影，Ambrose Burnside.jpg（Mathew Benjamin Brady，1860）把面孔题材放在历史主题里呈现。看画面时可先找到视线落点，再看摄影的材质怎样改变观看的节奏。
+description_en: 'Ambrose Burnside.jpg (Mathew Benjamin Brady, 1860) sits under history: North America, photography, faces
+  theme. It can be set against works on the faces theme from other periods to see how a different photography treats the same
+  subject.'
+why_here_zh: 北美序列收下Ambrose Burnside.jpg（Mathew Benjamin Brady，1860），看的是它以摄影处理面孔题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: In the North America sequence, Ambrose Burnside.jpg (Mathew Benjamin Brady, 1860) is used as a photography sample
+  of the faces theme; entries from the same region and from elsewhere can be set against it, making shifts in photography
+  tradition visible.
 story_routes:
 - body-fashion-gaze
 technique_tags:
@@ -100,8 +98,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 摄影 sample to the 北美 sequence, dated between 1860 and 1865 date QS:P,+1860-00-00T00:00:00Z/8,P131, for comparison
-  with related works across periods.
+purpose_en: Within the North America sequence, Ambrose Burnside.jpg (Mathew Benjamin Brady, 1860) provides a photography point
+  of comparison on the faces theme.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 19century
@@ -112,10 +110,13 @@ image_bytes: 225516
 image_original_sha256: 99e41c88d42d645126b3e541967d33b61075152886e47d6658fe394d75aa0fd6
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件摄影样本，年代著录为between 1860 and 1865 date QS:P,+1860-00-00T00:00:00Z/8,P131，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 1860的北美摄影参照：Ambrose Burnside.jpg，可与相邻时段的作品并置阅读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+date_label_en: 1860–1865
 ---
 
 

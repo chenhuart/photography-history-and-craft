@@ -71,17 +71,13 @@ note: '一张 2013 年 7 月 11 日夜间拍摄的卡纸装裱照片，作者未
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 8a706a1269a704f1fc154c6b77ec2586ed9dd72c4a9ce8eed6f40e8cebb48711
-description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《摄影师的卡纸装裱》，作者或署名为na，年代著录为2013-07-11 22:31:42。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A cardboard-mounted photo taken on the night of July 11, 2013. The author is not listed (recorded as na),
-  public domain; the title of the source site indicates that this is a cardboard-mounted work (cropped version) of photographer
-  Lev Matusovsky.
-
-  The original note is read as "the way professional photographers display their finished products": the work is framed with
-  cardboard - the cardboard determines the distance and posture at which the photo is viewed. The cardboard window suppresses
-  the edge of the painting, leaving room for breathing; the color, width, and material of the cardboard all'
-why_here_zh: 《摄影师的卡纸装裱》（na，2013-07-11 22:31:42）为欧洲序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Lev Matusovsky’s passe-partout (cropped).jpg (na, 2013-07-11 22:31:42) adds a 彩色照片 sample to the 欧洲 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Lev Matusovsky’s passe-partout (cropped).jpg（na，2013-07-11 22:31:42）出自na之手，欧洲，彩色照片。它属于技艺题材，归在技艺主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: Lev Matusovsky’s passe-partout (cropped).jpg, made by na in 2013-07-11 22:31:42, is from Europe, in colour
+  photograph, on the 技艺 theme. It sits within craft and the Europe sequence, to be read beside works of the same region and
+  of other periods; details follow the source page.
+why_here_zh: Lev Matusovsky’s passe-partout (cropped).jpg归入欧洲序列，着眼点在彩色照片与技艺两个面向：2013-07-11 22:31:42的这件作品可与同序列跨时段条目对照，也让欧洲摄影的脉络多一个坐标。
+why_here_en: Lev Matusovsky’s passe-partout (cropped).jpg was chosen to give the Europe sequence a colour photograph work
+  on the 技艺 theme (na, 2013-07-11 22:31:42); it reads well against entries from the same region and from other periods.
 story_routes:
 - renaissance-world
 technique_tags:
@@ -103,7 +99,8 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated 2013-07-11 22:31:42, for comparison with related works across periods.
+purpose_en: Lev Matusovsky’s passe-partout (cropped).jpg (na, 2013-07-11 22:31:42) enters the Europe sequence as a colour
+  photograph specimen for comparison across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -114,10 +111,12 @@ image_bytes: 158376
 image_original_sha256: 369b2803c95fc0ccd1c37c2616e2645f38ccfadb1931b944d236456552744d08
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件彩色照片样本，年代著录为2013-07-11 22:31:42，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Lev Matusovsky’s passe-partout (cropped).jpg（na，2013-07-11 22:31:42）收入欧洲序列，让彩色照片在这一段年代里有了可比对的一件。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

@@ -74,17 +74,14 @@ note: '一张 1864 年的影像：阿拉伯乐师（Arab Musicians）。记录�
   看这张照片先找乐器：形制、持握方式与演奏姿态；再看人的排列——合奏的位置关系，往往藏着音乐的社会结构。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Arab Musicians》，作者或署名为Ludovico Wolfgang Hart，年代著录为1864。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An image from 1864: Arab Musicians. Attributed to British photographer Ludovico Wolfgang Hart, now in the
-  collection of the Cleveland Museum of Art (No. 1995.236), open under CC0.
-
-  The source station description only gives the title, and the details of the picture need to be verified. In the 1860s, the
-  Middle East and North Africa were new subject areas for European travelers and photographers. Photos of people and customs
-  were common contents in atlases: musicians, markets, and costumes, which constituted an image catalog of "Oriental daily
-  life." These photos were mostly distributed to the Eu'
-why_here_zh: 《Arab Musicians》（Ludovico Wolfgang Hart，1864）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Arab Musicians (Ludovico Wolfgang Hart, 1864) adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: Arab Musicians（Ludovico Wolfgang Hart，1864）为跨地域的纪实照片作品，题材属街巷，与同序列的人间主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: Under the human world comes the documentary photograph work Arab Musicians (Ludovico Wolfgang Hart, 1864)
+  from a transregional context, on the streets theme. Watch how the eye is led, how light and dark are spread, and how the
+  surface of the material reads.
+why_here_zh: Arab Musicians（Ludovico Wolfgang Hart，1864）被收进跨地域序列，看重的是它的纪实照片质地与街巷题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: In the transregional sequence, Arab Musicians (Ludovico Wolfgang Hart, 1864) serves as an example of documentary
+  photograph and streets imagery; set against works from the same region and elsewhere, it shows how photography conventions
+  carried on and changed over time.
 story_routes:
 - faces
 technique_tags:
@@ -106,14 +103,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1864, for comparison with related works across periods.
+purpose_en: Adds Ludovico Wolfgang Hart's Arab Musicians (1864) to the transregional sequence as a further documentary photograph
+  sample to read alongside related works.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1864，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 跨地域序列的一件纪实照片样本：Arab Musicians，1864，可与同地区及跨时段的街巷题材作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Arab Musicians](https://photo19c.chenhua.net/photos/1860s/cle-fe0afa4f-9134a2fb.jpg)

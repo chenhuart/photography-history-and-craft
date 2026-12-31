@@ -83,17 +83,14 @@ note: '一张约 1900 年的日本明信片：京都知恩院（Chionin）石阶
   看这张裁切版先注意构图与全幅版的差异——裁切改变视角，也改变叙事的重点；再找石阶与建筑的关系。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于东亚图像序列的明信片文献《Chionin, Kyoto (NYPL Hades-2360229-4044028) (cropped)》，作者或署名为Scan by NYPL，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A Japanese postcard circa 1900: View of the Chionin-in Temple steps in Kyoto, Scan by NYPL, public domain
-  via Wikimedia Commons, accession number Hades-2360229-4044028 (cropped). This is a cropped variation of the same postcard
-  image, originating from another Chion-in postcard record.
-
-  Chion-in Temple is the headquarters of the Pure Land Sect in Kyoto, and its stone steps are a classic view of Kyoto temples;
-  the cropped version shows that the image was recomposed during the digital editing process - the source site retains both
-  the full-size and cropped versions, which is a common practice in d'
-why_here_zh: 《Chionin, Kyoto (NYPL Hades-2360229-4044028) (cropp》（Scan by NYPL，1900）为东亚序列提供一件明信片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Chionin, Kyoto (NYPL Hades-2360229-4044028) (cropped) (Scan by NYPL, 1900) adds a 明信片 sample to the 东亚 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: 东亚的人间主题下收有街巷题材的明信片作品Chionin, Kyoto (NYPL Hades-2360229-4044028) (cropped)（Scan by NYPL，1900）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: Chionin, Kyoto (NYPL Hades-2360229-4044028) (cropped) (Scan by NYPL, 1900) is a postcard work from East Asia
+  on the streets theme, set with the human world works of the sequence. Begin with the overall layout, then move to local
+  detail and surface.
+why_here_zh: Chionin, Kyoto (NYPL Hades-2360229-4044028) (cropped)（Scan by NYPL，1900）在东亚序列中的位置由两点决定：明信片的媒材身份，以及街巷题材上的可比性；与跨地区作品并置，可见摄影传统的流变。
+why_here_en: 'Two things secure Chionin, Kyoto (NYPL Hades-2360229-4044028) (cropped) (Scan by NYPL, 1900) its place in the
+  East Asia sequence: its postcard medium and its comparability on the streets theme; set with works from elsewhere, photography
+  traditions can be seen in flux.'
 story_routes:
 - myth-epic-fable
 technique_tags:
@@ -115,14 +112,17 @@ related:
 - aic-articles-of-china-1843
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
-purpose_en: Adds a 明信片 sample to the 东亚 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: 'A postcard entry for the East Asia sequence: Chionin, Kyoto (NYPL Hades-2360229-4044028) (cropped) (Scan by NYPL,
+  1900), set beside works of the same region and period.'
 collection_tier: core
-purpose_zh: 为东亚图像序列补充一件明信片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 东亚序列的明信片一栏里添上Chionin, Kyoto (NYPL Hades-2360229-4044028) (cropped)（Scan by NYPL，1900），供同题材作品交错参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Chionin, Kyoto (NYPL Hades-2360229-4044028) (cropped)](https://photo20c.chenhua.net/photos/1900s/auto-8c26d5bc-338a7f8e.jpg)

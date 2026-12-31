@@ -66,15 +66,14 @@ note: '一张 2018 年 8 月 19 日由 Asghar Khamseh 拍摄的伊朗新闻机�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 4d10bd01e2e706389a4e2923a954a9b83e8314dac18ee29f727752d9d1839c71
-description_zh: 本页是一件收录于亚洲图像序列的彩色照片文献《图片社的编辑台》，作者或署名为Asghar Khamseh，年代著录为2018-08-19。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo of the editorial desk of the Iranian news agency Photo Agency by Asghar Khamseh on August 19, 2018:
-  Record source Wikimedia Commons, licensed CC BY 4.0. The picture shows the editing desk of a photo agency: photos are arranged
-  on the desktop - at the photo festival event of an Iranian news agency photo agency (such as Meher, ISNA), the editor arranges
-  the photos on the desktop, and the order and breathing feeling are formed on the desktop before the screen; this is the
-  "desktop method" of traditional editing: the photos are spread out, the editor uses his hands to indicate the order, a'
-why_here_zh: 《图片社的编辑台》（Asghar Khamseh，2018-08-19）为亚洲序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Photography Day in the Picture Desk of Iranian News Agencies 23.jpg (Asghar Khamseh, 2018-08-19) adds a 彩色照片
-  sample to the 亚洲 sequence for comparison across periods, media and visual conventions.
+description_zh: Photography Day in the Picture Desk of Iranian News Agencies 23.jpg（Asghar Khamseh，2018-08-19）以彩色照片完成，属于亚洲的技艺题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: Photography Day in the Picture Desk of Iranian News Agencies 23.jpg, made by Asghar Khamseh in 2018-08-19,
+  is from Asia, in colour photograph, on the 技艺 theme. It sits within craft and the Asia sequence, to be read beside works
+  of the same region and of other periods; details follow the source page.
+why_here_zh: Asghar Khamseh的Photography Day in the Picture Desk of Iranian News Agencies 23.jpg（2018-08-19）出现在亚洲序列，凭的是彩色照片的质地与技艺的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。
+why_here_en: Placed in the Asia sequence, Photography Day in the Picture Desk of Iranian News Agencies 23.jpg (Asghar Khamseh,
+  2018-08-19) adds a colour photograph sample and a reference point for the 技艺 theme; read with works from the same region
+  and beyond, the thread becomes fuller.
 story_routes:
 - faith
 technique_tags:
@@ -96,7 +95,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 亚洲 sequence, dated 2018-08-19, for comparison with related works across periods.
+purpose_en: Adds Asghar Khamseh's Photography Day in the Picture Desk of Iranian News Agencies 23.jpg (2018-08-19) to the
+  Asia sequence as a further colour photograph sample to read alongside related works.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -107,10 +107,12 @@ image_bytes: 144532
 image_original_sha256: 058442212e11df4100db76f7639dc575188a924bedbf4c700af5c73af99fb9ca
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为亚洲图像序列补充一件彩色照片样本，年代著录为2018-08-19，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为亚洲序列添一件彩色照片：Photography Day in the Picture Desk of Iranian News Agencies 23.jpg，Asghar Khamseh，2018-08-19——可与跨年代条目对照阅读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

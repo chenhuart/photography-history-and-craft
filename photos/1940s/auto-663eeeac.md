@@ -80,17 +80,13 @@ note: '一张 1940 年的伦敦纪实照片：塞西尔·比顿（Cecil Beaton�
   看这张照片先看损毁的层次：塌落的屋顶、烧焦的立面、还完好的部分——一处伦敦广场的伤口，就是整座城市战时处境的缩影，广场的砖石记得 1940 年的火，损毁是动员的证词——广场的砖石记得 1940 年的火。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《THE LONDON BLITZ, 1940 HU112275》，作者或署名为Cecil Beaton，年代著录为1941。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photograph of London in 1940: Cecil Beaton''s view of the bombing damage in Bloomsbury Square.
-  A print of this photo is held in the Imperial War Museum (No. HU 112275) and is in the public domain via Wikimedia Commons.
-
-  Beaton is one of the most important British photographers. During World War II, he was officially commissioned to record
-  the war: bombing damage, evacuation, and life on the home front were all captured under his lens. He moved from fashion
-  photography to battlefield documentary. Bloomsbury Square is a residential area in central London that was damaged during
-  the B'
-why_here_zh: 《THE LONDON BLITZ, 1940 HU112275》（Cecil Beaton，1941）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: THE LONDON BLITZ, 1940 HU112275 (Cecil Beaton, 1941) adds a 纪实照片 sample to the 欧洲 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: Cecil Beaton的THE LONDON BLITZ, 1940 HU112275（1941）以纪实照片呈现战火题材，属于欧洲的世事一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: A documentary photograph work from Europe, THE LONDON BLITZ, 1940 HU112275 (Cecil Beaton, 1941) presents the
+  war theme under human affairs. Find where the eye settles first, then see how the documentary photograph surface changes
+  the pace of looking.
+why_here_zh: 欧洲序列用THE LONDON BLITZ, 1940 HU112275（Cecil Beaton，1941）来代表纪实照片在战火题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: THE LONDON BLITZ, 1940 HU112275 was chosen to give the Europe sequence a documentary photograph work on the war
+  theme (Cecil Beaton, 1941); it reads well against entries from the same region and from other periods.
 story_routes:
 - body-fashion-gaze
 technique_tags:
@@ -112,14 +108,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1941, for comparison with related works across periods.
+purpose_en: Brings THE LONDON BLITZ, 1940 HU112275 (Cecil Beaton, 1941) into the Europe sequence as a documentary photograph
+  reference point for the war theme.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1941，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把THE LONDON BLITZ, 1940 HU112275（Cecil Beaton，1941）放进欧洲摄影的战火线索，与同序列的纪实照片作品互相参看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![THE LONDON BLITZ, 1940 HU112275](https://photo20c.chenhua.net/photos/1940s/auto-663eeeac-eda21995.jpg)

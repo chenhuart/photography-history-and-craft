@@ -71,17 +71,13 @@ note: '一张 2017 年 4 月 24 日拍摄的测光表照片：世光（Sekonic�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 1b1a2f7bc0873d8c503958017d40c9c20a899cbfba8260478d9cc553ac2fa9b7
-description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《世光 Twinmate L-208》，作者或署名为Gisling，年代著录为2017-04-24 19:33:03。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo of a light meter taken on April 24, 2017: Sekonic Twinmate L-208 analog light meter, signed Gisling,
-  licensed under CC BY-SA 4.0; the title of the source site is "SEKONIC TWINMATE L208".
-
-  The original note reads "the mode on the dial is clear at a glance": the two hands indicate the aperture and shutter combination
-  respectively, and the difference in metering mode is clear on the dial. In the metering mode, the evaluation metering looks
-  at the overall situation, the center-weighted metering looks at the center, and the spot metering looks at small areas;
-  the analog dial draws the apertu'
-why_here_zh: 《世光 Twinmate L-208》（Gisling，2017-04-24 19:33:03）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: SEKONIC TWINMATE L208.jpg (Gisling, 2017-04-24 19:33:03) adds a 彩色照片 sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: SEKONIC TWINMATE L208.jpg（Gisling，2017-04-24 19:33:03）出自Gisling之手，跨地域，彩色照片。它属于技艺题材，归在技艺主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: Under craft comes the colour photograph work SEKONIC TWINMATE L208.jpg (Gisling, 2017-04-24 19:33:03) from
+  a transregional context, on the 技艺 theme. Watch how the eye is led, how light and dark are spread, and how the surface of
+  the material reads.
+why_here_zh: SEKONIC TWINMATE L208.jpg（Gisling，2017-04-24 19:33:03）进入跨地域序列，补的是彩色照片与技艺题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: SEKONIC TWINMATE L208.jpg was chosen to give the transregional sequence a colour photograph work on the 技艺 theme
+  (Gisling, 2017-04-24 19:33:03); it reads well against entries from the same region and from other periods.
 story_routes:
 - orientalism-countergaze
 technique_tags:
@@ -103,7 +99,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2017-04-24 19:33:03, for comparison with related works across periods.
+purpose_en: Adds Gisling's SEKONIC TWINMATE L208.jpg (2017-04-24 19:33:03) to the transregional sequence as a further colour
+  photograph sample to read alongside related works.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -114,10 +111,12 @@ image_bytes: 535398
 image_original_sha256: f1a2037052ec21d343028a04403be74b4adf20ea07b59eb966c042ad3ca3c888
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2017-04-24 19:33:03，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进跨地域序列的彩色照片：SEKONIC TWINMATE L208.jpg（Gisling，2017-04-24 19:33:03），与同一脉络的其他条目互相参照。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

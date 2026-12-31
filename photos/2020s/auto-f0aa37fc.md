@@ -85,17 +85,14 @@ note: '一帧 2022 年 5 月的航天影像：NASA 宇航员 Bob Hines 拍摄的
   看这帧影像先找月亮与地平线的角度：残月的缺口朝哪边，就是太阳方位的提示——一帧照片里的天文课。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《Astronaut Bob Hines took this picture of the waning crescent moon on May 8, 2022》，作者或署名为NASA，年代著录为2025。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A frame of aerospace image in May 2022: the waning moon captured by NASA astronaut Bob Hines. The source
-  station record states that it was taken on May 8, 2022, when the International Space Station flew into orbit at sunrise,
-  located 418 kilometers above the Atlantic Ocean off the northwest coast of the United States; since the space station was
-  operational in November 2000, the crew has continued to take images of the earth and sky. The record is signed NASA/Bob
-  Hines, public domain.
-
-  "Orbital sunrise" is a phenomenon experienced by the space station crew 16 times a day: transitioning from the'
-why_here_zh: 《Astronaut Bob Hines took this picture of the wanin》（NASA，2025）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Astronaut Bob Hines took this picture of the waning crescent moon on M (NASA, 2025) adds a 航天影像 sample to the
-  太空 sequence for comparison across periods, media and visual conventions.
+description_zh: NASA的Astronaut Bob Hines took this picture of the waning crescent moon on May 8, 2022 (waning-crescent-moon)（2025）以航天影像呈现远方题材，属于太空的天地一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: Under the cosmos comes the spaceflight image work Astronaut Bob Hines took this picture of the waning crescent
+  moon on May 8, 2022 (waning-crescent-moon) (NASA, 2025) from space, on the distance theme. Watch how the eye is led, how
+  light and dark are spread, and how the surface of the material reads.
+why_here_zh: Astronaut Bob Hines took this picture of the waning crescent moon on May 8, 2022 (waning-crescent-moon)（NASA，2025）之所以在太空序列里，是因为它把远方题材做成了航天影像的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: In the space sequence, Astronaut Bob Hines took this picture of the waning crescent moon on May 8, 2022 (waning-crescent-moon)
+  (NASA, 2025) is used as a spaceflight image sample of the distance theme; entries from the same region and from elsewhere
+  can be set against it, making shifts in photography tradition visible.
 story_routes:
 - city-architecture
 technique_tags:
@@ -117,14 +114,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 2025, for comparison with related works across periods.
+purpose_en: Astronaut Bob Hines took this picture of the waning crescent moon on May 8, 2022 (waning-crescent-moon) (NASA,
+  2025) fills a spaceflight image place in the space sequence, allowing comparison of composition and materials.
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为2025，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Astronaut Bob Hines took this picture of the waning crescent moon on May 8, 2022 (waning-crescent-moon)（NASA，2025）补入太空序列，用来观察航天影像在同一地区不同年代的变化。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Astronaut Bob Hines took this picture of the waning crescent moon on May 8, 2022 (waning-crescent-moon)](https://photo21c.chenhua.net/photos/2020s/auto-f0aa37fc-1f93f4b3.jpg)

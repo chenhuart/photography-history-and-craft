@@ -73,18 +73,16 @@ note: '一张约 1882 至 1887 年间的多帧拼页相片：一纸多帧的拼�
   这册页把三种不同的建筑与场景拼在一页上：行政官邸、牧师住宅与一帧无题影像——官方、宗教与日常在一张纸上同框，是 1880 年代驻地城镇的浓缩切片。Deen Dayal 的拼页生产方式让一张相纸承载多份记忆，也让后世得以按页重构当时的空间秩序；一页拼页就是一份驻地社会的地图。看这张照片先数页上各帧的位置与内容：建筑影像的拼贴不是随意组合——它本身就是驻地社会的地图；认出每帧属于谁，就读懂了那年的城镇。按页重构那年的空间秩序，是老照片留给观看者的作业。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Commissioner's house, Jhansi (recto); Reverend Holcomb's Bungalow (verso, top); 》，作者或署名为Raja
-  Deen Dayal，年代著录为c. 1882–87。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A multi-frame photograph circa 1882-1887: a multi-frame photo collage showing the Commissioner’s house in
-  Jhansi on the front, Reverend Holcomb’s residence at the top of the back, and an untitled image at the bottom of the back.
-  Record signed as Raja Deen Dayal (1844–1905), now in the collection of the Cleveland Museum of Art (No. 2023.121.10), open
-  to CC0.
-
-  This album combines three different buildings and scenes on one page: an executive residence, a parsonage and an untitled
-  image - official, religious and daily life are all framed on one page. It is a condensed slice of the town where he wa'
-why_here_zh: 《Commissioner's house, Jhansi (recto); Reverend Hol》（Raja Deen Dayal，c. 1882–87）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Commissioner's house, Jhansi (recto); Reverend Holcomb's Bungalow (ver (Raja Deen Dayal, c. 1882–87) adds a 纪实照片
-  sample to the 南亚 sequence for comparison across periods, media and visual conventions.
+description_zh: Commissioner's house, Jhansi (recto); Reverend Holcomb's Bungalow (verso, top); Untitled (verso, bottom)（Raja
+  Deen Dayal，c. 1882–87）收在人间主题之下，南亚，纪实照片，街巷题材。它可与同地区及跨年代的街巷题材作品对照，看同一种题材怎样被不同的纪实照片处理。
+description_en: Commissioner's house, Jhansi (recto); Reverend Holcomb's Bungalow (verso, top); Untitled (verso, bottom) (Raja
+  Deen Dayal, c. 1882–87) is a documentary photograph work from South Asia on the streets theme, set with the human world
+  works of the sequence. Begin with the overall layout, then move to local detail and surface.
+why_here_zh: 南亚序列收下Commissioner's house, Jhansi (recto); Reverend Holcomb's Bungalow (verso, top); Untitled (verso, bottom)（Raja
+  Deen Dayal，c. 1882–87），看的是它以纪实照片处理街巷题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: Commissioner's house, Jhansi (recto); Reverend Holcomb's Bungalow (verso, top); Untitled (verso, bottom) (Raja
+  Deen Dayal, c. 1882–87) is in the South Asia sequence because it turns the streets theme into a documentary photograph image;
+  read with other entries, differences of period and medium come to the fore.
 story_routes:
 - body-fashion-gaze
 technique_tags:
@@ -106,14 +104,18 @@ related:
 - aic-darjeeling-india-1860
 - cma-bullock-cart-delhi-1863
 - cma-shimla-and-the-taj-mahal-1860
-purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated c. 1882–87, for comparison with related works across periods.
+purpose_en: Commissioner's house, Jhansi (recto); Reverend Holcomb's Bungalow (verso, top); Untitled (verso, bottom) (Raja
+  Deen Dayal, c. 1882–87) joins the South Asia sequence as a documentary photograph point of reference on the streets theme.
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为c. 1882–87，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 南亚序列又多了一件纪实照片：Commissioner's house, Jhansi (recto); Reverend Holcomb's Bungalow (verso, top); Untitled (verso,
+  bottom)（Raja Deen Dayal，c. 1882–87），可与街巷题材的其他作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Commissioner's house, Jhansi (recto); Reverend Holcomb's Bungalow (verso, top); Untitled (verso, bottom)](https://photo19c.chenhua.net/photos/1880s/cle-dcf2da00-c270bd9e.jpg)

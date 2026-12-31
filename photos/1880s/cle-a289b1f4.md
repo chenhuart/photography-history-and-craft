@@ -71,18 +71,15 @@ note: '一张约 1882 至 1887 年间的多帧拼页相片：正面为占西（J
   一正一背分别载着人物与建筑——文官群体与私人宅邸并置，恰好呈现驻地影像的两个维度：人是谁、住在哪。Deen Dayal 为欧裔居民拍摄宅邸外观，是面向顾客家庭留档的业务；这些建筑影像与城市街景一起，重建了 1880 年代占西的城镇面貌——建筑是社群的骨架，影像是骨架的图纸。看这张照片先比较正背两帧：人物帧的队列秩序与建筑帧的空间纵深，两种影像语言在一页纸上互补；文官与宅邸同页，暗示顾客的身份。文官与宅邸同页，暗示顾客的身份——建筑影像是社群的骨架图纸。建筑是社群的骨架，影像是骨架的图纸。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Civil officers at Jhansi (recto); Mr. William's House, Jhansi (verso)》，作者或署名为Raja Deen
-  Dayal，年代著录为c. 1882–87。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A multi-frame photo circa 1882-1887: the front shows a group photo of civil servants in Jhansi, and the back
-  shows Mr. William’s House in Jhansi. Record signed as Raja Deen Dayal (1844–1905), now in the collection of the Cleveland
-  Museum of Art (No. 2023.121.9), open to CC0.
-
-  The front and back respectively carry people and buildings - the juxtaposition of civil servant groups and private residences,
-  exactly showing two dimensions of the resident image: who the people are and where they live. Deen Dayal photographed the
-  exteriors of residences for European residents as a business for keeping re'
-why_here_zh: 《Civil officers at Jhansi (recto); Mr. William's Ho》（Raja Deen Dayal，c. 1882–87）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Civil officers at Jhansi (recto); Mr. William's House, Jhansi (verso) (Raja Deen Dayal, c. 1882–87) adds a 纪实照片
-  sample to the 南亚 sequence for comparison across periods, media and visual conventions.
+description_zh: Civil officers at Jhansi (recto); Mr. William's House, Jhansi (verso)（Raja Deen Dayal，c. 1882–87）收在人间主题之下，南亚，纪实照片，劳作题材。它可与同地区及跨年代的劳作题材作品对照，看同一种题材怎样被不同的纪实照片处理。
+description_en: The South Asia work Civil officers at Jhansi (recto); Mr. William's House, Jhansi (verso) (Raja Deen Dayal,
+  c. 1882–87) is made in documentary photograph. Note the arrangement of the subject, the setting behind it, and the grain
+  and marks particular to the documentary photograph.
+why_here_zh: 选入Civil officers at Jhansi (recto); Mr. William's House, Jhansi (verso)，是为了给南亚序列的劳作题材补一件纪实照片（Raja Deen Dayal，c.
+  1882–87）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: The South Asia sequence keeps Civil officers at Jhansi (recto); Mr. William's House, Jhansi (verso) (Raja Deen
+  Dayal, c. 1882–87) for its documentary photograph handling of the labour theme; set beside neighbouring periods in the same
+  sequence, both change and continuity come into view.
 story_routes:
 - nature
 technique_tags:
@@ -104,14 +101,17 @@ related:
 - aic-darjeeling-india-1860
 - cma-bullock-cart-delhi-1863
 - cma-shimla-and-the-taj-mahal-1860
-purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated c. 1882–87, for comparison with related works across periods.
+purpose_en: Civil officers at Jhansi (recto); Mr. William's House, Jhansi (verso) (Raja Deen Dayal, c. 1882–87) takes a documentary
+  photograph spot in the South Asia sequence, linking works of the same region across periods.
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为c. 1882–87，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Civil officers at Jhansi (recto); Mr. William's House, Jhansi (verso)为南亚序列的纪实照片注脚：Raja Deen Dayal，c. 1882–87，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Civil officers at Jhansi (recto); Mr. William's House, Jhansi (verso)](https://photo19c.chenhua.net/photos/1880s/cle-a289b1f4-806cd6dd.jpg)

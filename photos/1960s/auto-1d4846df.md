@@ -86,17 +86,17 @@ note: '一张 1961 年的纪实照片：黑猩猩汉姆（Ham）在安全溅落�
   看这张照片先看猩猩与苹果：汉姆伸手的位置、座椅与舱内的状态——一块苹果，就是载人航天第一程的庆功；递出苹果的手属于回收舰的机组。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的纪实照片文献《Photograph of Ham the Chimpanzee Reaching for an Apple after Landing Safely insi》，作者或署名为作者不详（源站未著录），年代著录为1961。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo from 1961: Ham the chimpanzee reaches for an apple from his seat in the Mercury spacecraft
-  after splashing safely down - his first food after a 430-mile flight aboard a Redstone rocket from Cape Canaveral on January
-  31, 1961. The apple is handed to him by the crew of the USS Donner recovery ship. Record from the archives of the U.S. Senate
-  Committee on Aeronautics and Astronautics (DPLA No. 2cf63f2c), public domain via Wikimedia Commons.
-
-  In the early days of the Mercury Project, the United States had not yet mastered orbital flight, so it first sent chimpanzees
-  into suborbi'
-why_here_zh: 《Photograph of Ham the Chimpanzee Reaching for an A》（作者不详（源站未著录），1961）为太空序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Photograph of Ham the Chimpanzee Reaching for an Apple after Landing S (作者不详（源站未著录）, 1961) adds a 纪实照片 sample
-  to the 太空 sequence for comparison across periods, media and visual conventions.
+description_zh: Photograph of Ham the Chimpanzee Reaching for an Apple after Landing Safely inside a Mercury Capsule - DPLA
+  - 2cf63f2c1265b620e70073f454aaac24（佚名，1961）是太空的一件纪实照片作品，题材属街巷，归在人间主题之下。看的时候可留意它怎样安排画面主体、如何处理纪实照片的表面与层次；题名、作者与年代均依来源页著录。
+description_en: The space work Photograph of Ham the Chimpanzee Reaching for an Apple after Landing Safely inside a Mercury
+  Capsule - DPLA - 2cf63f2c1265b620e70073f454aaac24 (an unknown maker, 1961) is made in documentary photograph. Note the arrangement
+  of the subject, the setting behind it, and the grain and marks particular to the documentary photograph.
+why_here_zh: 在太空序列里，Photograph of Ham the Chimpanzee Reaching for an Apple after Landing Safely inside a Mercury Capsule -
+  DPLA - 2cf63f2c1265b620e70073f454aaac24（佚名，1961）是纪实照片与街巷题材的一件样本；与同地区及跨地域的作品对读，可看出太空摄影在年代与媒介上的延续。
+why_here_en: In the space sequence, Photograph of Ham the Chimpanzee Reaching for an Apple after Landing Safely inside a Mercury
+  Capsule - DPLA - 2cf63f2c1265b620e70073f454aaac24 (an unknown maker, 1961) is used as a documentary photograph sample of
+  the streets theme; entries from the same region and from elsewhere can be set against it, making shifts in photography tradition
+  visible.
 story_routes:
 - cave-tomb-temple
 technique_tags:
@@ -118,14 +118,19 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 太空 sequence, dated 1961, for comparison with related works across periods.
+purpose_en: Brings Photograph of Ham the Chimpanzee Reaching for an Apple after Landing Safely inside a Mercury Capsule -
+  DPLA - 2cf63f2c1265b620e70073f454aaac24 (an unknown maker, 1961) into the space sequence as a documentary photograph reference
+  point for the streets theme.
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件纪实照片样本，年代著录为1961，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 太空序列的纪实照片一栏里添上Photograph of Ham the Chimpanzee Reaching for an Apple after Landing Safely inside a Mercury Capsule
+  - DPLA - 2cf63f2c1265b620e70073f454aaac24（佚名，1961），供同题材作品交错参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Photograph of Ham the Chimpanzee Reach](https://photo20c.chenhua.net/photos/1960s/auto-1d4846df-20097905.jpg)

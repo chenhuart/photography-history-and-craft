@@ -73,17 +73,14 @@ note: '一张约 1860 年的照片：《两人在棚内摆出打斗》。记录�
   补充：画面为两人在棚内摆出打斗，人物动态与棚内布景构成主体；观看时先找两人的姿态，再看棚内环境。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Two Men Staging a Fight in a Studio》，作者或署名为作者不详（源站未著录），年代著录为c. 1860。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph circa 1860: Two people posing for a fight in a shed. Recorded by unknown author, Cleveland Museum
-  of Art (No. 2003.303), open to CC0. There is no description attached to the source site, and the picture is based on the
-  title.
-
-  In the 1860s, photo studios began to "direct" scenes: the subjects not only sat upright, but also performed plot actions
-  according to the script - fights, family disputes, and literary scenes were all photographed. This type of studio photography
-  proves that early photography has moved beyond the stage of "replicating reality" and entered into "arranging real'
-why_here_zh: 《Two Men Staging a Fight in a Studio》（作者不详（源站未著录），c. 1860）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Two Men Staging a Fight in a Studio (作者不详（源站未著录）, c. 1860) adds a 纪实照片 sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Two Men Staging a Fight in a Studio（佚名，c. 1860）是一件跨地域纪实照片作品，题材为面孔。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: Two Men Staging a Fight in a Studio, made by an unknown maker in c. 1860, is from a transregional context,
+  in documentary photograph, on the faces theme. It sits within the human world and the transregional sequence, to be read
+  beside works of the same region and of other periods; details follow the source page.
+why_here_zh: 在跨地域序列中，Two Men Staging a Fight in a Studio（佚名，c. 1860）被当作纪实照片与面孔题材的样本使用；同地区与跨地域条目都可与它对照，摄影传统在不同年代的变化由此显形。
+why_here_en: 'Adding Two Men Staging a Fight in a Studio (an unknown maker, c. 1860) to the transregional sequence has to
+  do with documentary photograph and faces: it gives this thread one more comparable work and gives transregional comparison
+  a foothold.'
 story_routes:
 - feast-chess-market
 technique_tags:
@@ -105,14 +102,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated c. 1860, for comparison with related works across periods.
+purpose_en: Two Men Staging a Fight in a Studio (an unknown maker, c. 1860) enters the transregional sequence as a documentary
+  photograph specimen for comparison across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为c. 1860，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看跨地域纪实照片在这一时期的样子，可以把Two Men Staging a Fight in a Studio（佚名，c. 1860）与同序列作品对照着读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Two Men Staging a Fight in a Studio](https://photo19c.chenhua.net/photos/1860s/cle-149f37bb-9425e5b9.jpg)

@@ -67,15 +67,14 @@ note: '一张 2019 年 8 月 23 日由 Arriero Moran 拍摄的哥伦比亚骡夫
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 3cda2971934df85e5a0976c363a067ca28630f1d5f98060734dc18bf37ecb245
-description_zh: 本页是一件收录于北美图像序列的彩色照片文献《骡夫莫兰》，作者或署名为Arriero Moran，年代著录为2019-08-23。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo of Colombian muleteer Felipe Moran by Arriero Moran on August 23, 2019: Record source Wikimedia Commons,
-  licensed under CC BY-SA 4.0. The picture shows Felipe Moran, a Colombian muleteer: behind a documentary portrait is a mule
-  driving road - the people in the documentary sequence come from different places; "Arriero" means "mule driver" in Spanish:
-  Moran''s daily job is to transport goods by a mule team. The ropes, mule gear and clothing in the portrait are all evidence
-  of occupation, and a person''s professional history is written on his equipment. Documentary sequence practice: Behind'
-why_here_zh: 《骡夫莫兰》（Arriero Moran，2019-08-23）为北美序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Felipe Moran (Arriero Moran).jpg (Arriero Moran, 2019-08-23) adds a 彩色照片 sample to the 北美 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Felipe Moran (Arriero Moran).jpg（Arriero Moran，2019-08-23）以彩色照片完成，属于北美的面孔题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: Under craft comes the colour photograph work Felipe Moran (Arriero Moran).jpg (Arriero Moran, 2019-08-23)
+  from North America, on the faces theme. Watch how the eye is led, how light and dark are spread, and how the surface of
+  the material reads.
+why_here_zh: 把Felipe Moran (Arriero Moran).jpg（Arriero Moran，2019-08-23）放进北美序列，既补彩色照片样本，也给面孔题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: In the North America sequence, Felipe Moran (Arriero Moran).jpg (Arriero Moran, 2019-08-23) serves as an example
+  of colour photograph and faces imagery; set against works from the same region and elsewhere, it shows how photography conventions
+  carried on and changed over time.
 story_routes:
 - rock-to-canvas
 technique_tags:
@@ -97,7 +96,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 北美 sequence, dated 2019-08-23, for comparison with related works across periods.
+purpose_en: In the North America sequence, Felipe Moran (Arriero Moran).jpg (Arriero Moran, 2019-08-23) serves as a colour
+  photograph example of faces imagery.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -108,10 +108,12 @@ image_bytes: 228279
 image_original_sha256: 6b0bd9b6ded43b67dcd19f6c33e723244d76e1e2b68aa73e277ec8b38bd3951f
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件彩色照片样本，年代著录为2019-08-23，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为北美序列添一件彩色照片：Felipe Moran (Arriero Moran).jpg，Arriero Moran，2019-08-23——可与跨年代条目对照阅读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

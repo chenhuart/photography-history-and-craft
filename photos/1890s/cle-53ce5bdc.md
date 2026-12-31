@@ -73,17 +73,14 @@ note: '一张约 1890 年的照片：「Agra. Diwan-i-Chas」——阿格拉的�
   看这张照片先注意厅堂的拱券与柱列：Photoglob 的建筑影像取的是文献角度——结构清楚、细节可辨，为的是「记录」而非「风景」；这张图因此是阿格拉堡的一份图像档案。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Agra. Diwan-i-Chas》，作者或署名为Photoglob Co，年代著录为1890。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph circa 1890: "Agra. Diwan-i-Chas" - the "Diwan-i-Chas" hall in Agra. Recorded by Photoglob AG,
-  Zurich, Cleveland Museum of Art, no. 2018.214, open under CC0 1.0. The source station is recorded in a simplified form,
-  and the pictures are described in accordance with the title and the conventions of this batch of images.
-
-  Photoglob was the most important publisher of color lithography photos in Europe at the end of the century. It cooperated
-  with the Detroit Publishing Company to produce large quantities of color pictures of world famous places. Its Indian-themed
-  inventory covers Agra,'
-why_here_zh: 《Agra. Diwan-i-Chas》（Photoglob Co，1890）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Agra. Diwan-i-Chas (Photoglob Co, 1890) adds a 纪实照片 sample to the 南亚 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: Agra. Diwan-i-Chas（Photoglob Co，1890）收在人间主题之下，南亚，纪实照片，街巷题材。它可与同地区及跨年代的街巷题材作品对照，看同一种题材怎样被不同的纪实照片处理。
+description_en: 'Agra. Diwan-i-Chas (Photoglob Co, 1890) sits under the human world: South Asia, documentary photograph, streets
+  theme. It can be set against works on the streets theme from other periods to see how a different documentary photograph
+  treats the same subject.'
+why_here_zh: 南亚序列用Agra. Diwan-i-Chas（Photoglob Co，1890）来代表纪实照片在街巷题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: 'Two things secure Agra. Diwan-i-Chas (Photoglob Co, 1890) its place in the South Asia sequence: its documentary
+  photograph medium and its comparability on the streets theme; set with works from elsewhere, photography traditions can
+  be seen in flux.'
 story_routes:
 - pilgrimage-trade-colonization
 technique_tags:
@@ -105,14 +102,17 @@ related:
 - aic-darjeeling-india-1860
 - cma-bullock-cart-delhi-1863
 - cma-shimla-and-the-taj-mahal-1860
-purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated 1890, for comparison with related works across periods.
+purpose_en: In the South Asia sequence, Agra. Diwan-i-Chas (Photoglob Co, 1890) serves as a documentary photograph example
+  of streets imagery.
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为1890，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为南亚序列添一件纪实照片：Agra. Diwan-i-Chas，Photoglob Co，1890——可与跨年代条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Agra. Diwan-i-Chas](https://photo19c.chenhua.net/photos/1890s/cle-53ce5bdc-e607a1be.jpg)

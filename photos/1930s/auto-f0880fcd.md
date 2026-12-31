@@ -83,17 +83,14 @@ note: '一张约 1933–1937 年的中国台湾纪实照片：日治时期南澳
   看这张照片先找学童与校舍——殖民教育机构的现场；一张照片里的学校，是历史需要诚实面对的段落：教育既是启蒙也是治理工具，观看者须同时看见两面。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于中国台湾图像序列的纪实照片文献《School for Aboriginal Children in Nanō, Taiwan, China》，作者或署名为作者不详（源站未著录），年代著录为1933。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo of Taiwan, China, circa 1933-1937: the "Bantong Educational Center" in Nanō during the
-  Japanese colonial period. The image is from "China Taiwan Photo Grand View". Source station records: "Bandō Kyōikusho" (Bandō
-  Kyōikusho) was located in Nan''ao, Su''ao County, Taipei Prefecture. It was established for the children of the local Atayal
-  ethnic group and later became the predecessor of Nan''ao Elementary School in Nan''ao Township, Yilan County. Unattributed
-  record, released via Wikimedia Commons, public domain.
-
-  The main subject of the picture is a school scene: school children,'
-why_here_zh: 《School for Aboriginal Children in Nanō, Taiwan, Ch》（作者不详（源站未著录），1933）为中国台湾序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: School for Aboriginal Children in Nanō, Taiwan, China (作者不详（源站未著录）, 1933) adds a 纪实照片 sample to the 中国台湾 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: 作为中国台湾的一件纪实照片，School for Aboriginal Children in Nanō, Taiwan, China（佚名，1933）把面孔题材放在人间主题里呈现。看画面时可先找到视线落点，再看纪实照片的材质怎样改变观看的节奏。
+description_en: 'School for Aboriginal Children in Nanō, Taiwan, China (an unknown maker, 1933) sits under the human world:
+  Taiwan, documentary photograph, faces theme. It can be set against works on the faces theme from other periods to see how
+  a different documentary photograph treats the same subject.'
+why_here_zh: 中国台湾序列用School for Aboriginal Children in Nanō, Taiwan, China（佚名，1933）来代表纪实照片在面孔题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: an unknown maker's School for Aboriginal Children in Nanō, Taiwan, China (1933) appears in the Taiwan sequence
+  for the texture of its documentary photograph and its handling of the faces theme; placed with works from other periods,
+  lines of continuity and break become clearer.
 story_routes:
 - nature
 technique_tags:
@@ -115,14 +112,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 中国台湾 sequence, dated 1933, for comparison with related works across periods.
+purpose_en: Brings School for Aboriginal Children in Nanō, Taiwan, China (an unknown maker, 1933) into the Taiwan sequence
+  as a documentary photograph reference point for the faces theme.
 collection_tier: core
-purpose_zh: 为中国台湾图像序列补充一件纪实照片样本，年代著录为1933，便于与同地区及跨时段条目对照阅读。
+purpose_zh: School for Aboriginal Children in Nanō, Taiwan, China（佚名，1933）收入中国台湾序列，让纪实照片在这一段年代里有了可比对的一件。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:DaytonAgreement.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Aerial_photo_of_Mostar,_1996.JPEG
 chapters:
 - title: 缘起
   text: 以克罗地亚战争作为契机，想要寻求独立的克罗地亚人和波斯尼亚人同反对独立的塞尔维亚人之间的嫌隙加深。在这种情况之下1992年2月29日到3月1日之间该国进行了独立公投，因为多数的塞尔维亚人抵制投票，结果投票结果有90%以上的票赞成独立。根据此次投票，波斯尼亚和黑塞哥维那宣布独立，到4月6日并得到欧洲共同体的承认。但是对于独立表示不满的塞尔维亚人，以此事件为契机展开大规模的军事行动，翌日波黑的塞尔维亚人议会发布塞族共和国的独立宣言。
@@ -43,9 +45,10 @@ chapters:
     caption: 波士尼亚战争 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 83
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 波斯尼亚战争（又称波黑战争）是指从南斯拉夫联邦独立的波斯尼亚和黑塞哥维那与多方之间的战争，持续时间为1992年4月1日至1995年12月14日。 当时“波黑”（波斯尼亚和黑塞哥维那）全区约430万人口，民族的组成为33%的塞尔维亚族，17%的克罗地亚族和44%的波什尼亚克族。1992年，克罗地亚人和波族试图使波黑从南斯拉夫独立，而塞族坚决反对独立。1992年4月战争爆发，时间长达3年半。战争造成约20万人死亡，200万人沦为难民。

@@ -82,18 +82,14 @@ note: '一张约 1890 至 1900 年的照片：巴西里约热内卢的仁慈之�
   看这张照片先找建筑的立面：柱廊、拱窗与铭牌是判断机构等级的线索；再看门前的行人与车辆——慈善机构门口的人流，就是它服务对象的画像；最后看招牌文字，那是葡萄牙语城市景观的一部分。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于中南美图像序列的纪实照片文献《Santa Casa da Misericórdia do Rio de Janeiro (007A6P3F03-020)》，作者或署名为Núcleo de digitalização
-  / IMS，年代著录为1890。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo of the Santa Casa da Misericórdia do Rio de Janeiro, Rio de Janeiro, Brazil, circa 1890-1900. Record
-  from the collection of the Instituto Moreira Salles (IMS), Digital Division, available via Wikimedia Commons, in the public
-  domain; number 007A6P3F03-020.
-
-  The House of Mercy is a Portuguese-style charity fraternal (misericórdia) institution that served as a hospital, orphan
-  asylum and end-of-life care in colonial Brazil - the name "Mercy" is its function. Rio''s House of Mercy building, located
-  in the city center, was the hub of the city''s philanthropic network; charities were one of the'
-why_here_zh: 《Santa Casa da Misericórdia do Rio de Janeiro (007A》（Núcleo de digitalização / IM，1890）为中南美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Santa Casa da Misericórdia do Rio de Janeiro (007A6P3F03-020) (Núcleo de digitalização / IMS, 1890) adds a 纪实照片
-  sample to the 中南美 sequence for comparison across periods, media and visual conventions.
+description_zh: Santa Casa da Misericórdia do Rio de Janeiro (007A6P3F03-020)（Núcleo de digitalização / IMS，1890）收在人间主题之下，中南美，纪实照片，街巷题材。它可与同地区及跨年代的街巷题材作品对照，看同一种题材怎样被不同的纪实照片处理。
+description_en: 'Santa Casa da Misericórdia do Rio de Janeiro (007A6P3F03-020) (Núcleo de digitalização / IMS, 1890) is executed
+  in documentary photograph and belongs to the streets theme of Central and South America. There is much to compare: the placing
+  of the subject, the handling of empty space and the texture of the material.'
+why_here_zh: 在中南美的街巷题材条目之间，Santa Casa da Misericórdia do Rio de Janeiro (007A6P3F03-020)（Núcleo de digitalização / IMS，1890）以纪实照片的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: Placed in the Central and South America sequence, Santa Casa da Misericórdia do Rio de Janeiro (007A6P3F03-020)
+  (Núcleo de digitalização / IMS, 1890) adds a documentary photograph sample and a reference point for the streets theme;
+  read with works from the same region and beyond, the thread becomes fuller.
 story_routes:
 - mountains-landscape
 technique_tags:
@@ -115,14 +111,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 中南美 sequence, dated 1890, for comparison with related works across periods.
+purpose_en: Adds Santa Casa da Misericórdia do Rio de Janeiro (007A6P3F03-020) (Núcleo de digitalização / IMS, 1890) to the
+  Central and South America sequence as a documentary photograph sample for comparison across periods.
 collection_tier: core
-purpose_zh: 为中南美图像序列补充一件纪实照片样本，年代著录为1890，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Santa Casa da Misericórdia do Rio de Janeiro (007A6P3F03-020)为中南美序列的纪实照片注脚：Núcleo de digitalização / IMS，1890，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Santa Casa da Misericórdia do Rio de J](https://photo19c.chenhua.net/photos/1890s/auto-3b8d2be3-35078561.jpg)

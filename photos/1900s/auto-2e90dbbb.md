@@ -82,17 +82,14 @@ note: '一张约 1900 年的纪实照片：桑给巴尔（Zanzibar）的英国�
   看这张照片先读建筑的形制：立面、廊柱、屋顶与围墙如何组合；再看它与海岸、植被的关系——一座欧洲官邸在印度洋气候里如何自处。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于撒哈拉以南非洲图像序列的纪实照片文献《British Residency, Zanzibar LCCN897084》，作者或署名为Frank and Frances Carpenter Collection，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photograph of the British Residency in Zanzibar, circa 1900. Record from the Frank and Frances
-  Carpenter Collection, original image by P. De Lord Brothers, Library of Congress, accession number LCCN89708471, public
-  domain via Wikimedia Commons.
-
-  Zanzibar is a lilac island on the Swahili coast of the Indian Ocean that came under British control at the end of the nineteenth
-  century: in 1890 it became a British protectorate. The official residence of the resident minister is the facade of the
-  empire''s administrative agencies in the distance - white walls, arcades, palm trees, Europea'
-why_here_zh: 《British Residency, Zanzibar LCCN897084》（Frank and Frances Carpenter ，1900）为撒哈拉以南非洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: British Residency, Zanzibar LCCN897084 (Frank and Frances Carpenter Collect, 1900) adds a 纪实照片 sample to the
-  撒哈拉以南非洲 sequence for comparison across periods, media and visual conventions.
+description_zh: 作为撒哈拉以南非洲的一件纪实照片，British Residency, Zanzibar LCCN897084（Frank and Frances Carpenter Collection，1900）把街巷题材放在人间主题里呈现。看画面时可先找到视线落点，再看纪实照片的材质怎样改变观看的节奏。
+description_en: British Residency, Zanzibar LCCN897084 (Frank and Frances Carpenter Collection, 1900) is a work from sub-Saharan
+  Africa in documentary photograph on the streets theme. Composition, light and the handling of the material all reward a
+  close look; catalogue details follow the source page.
+why_here_zh: British Residency, Zanzibar LCCN897084（Frank and Frances Carpenter Collection，1900）之所以在撒哈拉以南非洲序列里，是因为它把街巷题材做成了纪实照片的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: In the sub-Saharan Africa sequence, British Residency, Zanzibar LCCN897084 (Frank and Frances Carpenter Collection,
+  1900) is used as a documentary photograph sample of the streets theme; entries from the same region and from elsewhere can
+  be set against it, making shifts in photography tradition visible.
 story_routes:
 - myth-epic-fable
 technique_tags:
@@ -114,14 +111,17 @@ related:
 - curated-ssa-1846-augustus-washington-john-brown-g-954014
 - curated-ssa-1846-john-brown-by-augustus-washingto-63a088
 - curated-ssa-1846-john-brown-by-augustus-washingto-9a3e14
-purpose_en: Adds a 纪实照片 sample to the 撒哈拉以南非洲 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Adds British Residency, Zanzibar LCCN897084 (Frank and Frances Carpenter Collection, 1900) to the sub-Saharan
+  Africa sequence as a documentary photograph sample for comparison across periods.
 collection_tier: core
-purpose_zh: 为撒哈拉以南非洲图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 在撒哈拉以南非洲街巷线索里加入British Residency, Zanzibar LCCN897084（Frank and Frances Carpenter Collection，1900），作为纪实照片的一例与同序列作品互证。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![British Residency, Zanzibar LCCN897084](https://photo20c.chenhua.net/photos/1900s/auto-2e90dbbb-af259783.jpg)

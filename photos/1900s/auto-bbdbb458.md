@@ -81,17 +81,14 @@ note: '一张 1906 年的纪实照片：从劳伦斯 captive airship（系留气
   1906 年是冒险的技术：摄影师乘气球升空，在废墟上方完成拍摄。这类影像与地面街景互为补充——只有俯瞰才能读出火灾过境的完整路径与街区尺度。俯瞰视角在灾难影像里是稀缺的：只有气球、风筝或高楼能提供。这张照片的烟迹与废墟分布因此具有情报价值——城市损毁的完整图景只有从空中才能读出。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《San Francisco in ruins from Lawrence Captive Airship, 1906 edit3》，作者或署名为作者不详（源站未著录），年代著录为1906。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1906 documentary photo of San Francisco in ruins from Lawrence''s captive airship. Record attributed to
-  unknown author, open via Wikimedia Commons, public domain; image is a digital copy or scan of the original photo.
-
-  The source station record explains the perspective: shot from the Lawrence Captive Airship - after the 1906 earthquake,
-  the photographer took off in a tethered balloon to capture the entire city''s destruction. This type of aerial photography
-  was the latest in 1906: balloons lifted into the air, with ruins in full view. When looking at this photo, first pay attention
-  to the overh'
-why_here_zh: 《San Francisco in ruins from Lawrence Captive Airsh》（作者不详（源站未著录），1906）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: San Francisco in ruins from Lawrence Captive Airship, 1906 edit3 (作者不详（源站未著录）, 1906) adds a 纪实照片 sample to the
-  北美 sequence for comparison across periods, media and visual conventions.
+description_zh: 北美的街巷题材作品San Francisco in ruins from Lawrence Captive Airship, 1906 edit3（佚名，1906）以纪实照片完成。读这张图时不妨留意主体的安排、背景的衬托，以及纪实照片特有的质感与痕迹。
+description_en: San Francisco in ruins from Lawrence Captive Airship, 1906 edit3 (an unknown maker, 1906) comes from North
+  America and is made in documentary photograph. It belongs to the streets theme under the human world; read with other entries
+  for differences in composition, light and material.
+why_here_zh: San Francisco in ruins from Lawrence Captive Airship, 1906 edit3（佚名，1906）被收进北美序列，看重的是它的纪实照片质地与街巷题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: 'San Francisco in ruins from Lawrence Captive Airship, 1906 edit3 (an unknown maker, 1906) joins the North America
+  sequence because it pairs documentary photograph with the streets theme: it can be read against entries from other periods
+  and other regions alike.'
 story_routes:
 - myth-epic-fable
 technique_tags:
@@ -113,14 +110,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1906, for comparison with related works across periods.
+purpose_en: Adds an unknown maker's San Francisco in ruins from Lawrence Captive Airship, 1906 edit3 (1906) to the North America
+  sequence as a further documentary photograph sample to read alongside related works.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1906，便于与同地区及跨时段条目对照阅读。
+purpose_zh: San Francisco in ruins from Lawrence Captive Airship, 1906 edit3（佚名，1906）是北美序列新收的纪实照片样本，可与人间主题下的其他作品互看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![San Francisco in ruins from Lawrence C](https://photo20c.chenhua.net/photos/1900s/auto-bbdbb458-8ebcd45a.jpg)

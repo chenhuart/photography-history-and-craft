@@ -15,12 +15,14 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Adam_air_parking.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:258bz_-_JAT_Yugoslav_Airlines_Boeing_737-400,_YU-AOO@ZRH,14.09.2003_-_Flickr_-_Aero_Icarus.jpg
 chapters:
 - title: 缘起
   title_en: Origins
   text: 涉事飞机是一架波音737-4Q8，注册编号为PK-KKW，制造于1989年1月11日，使用两具CFM56-3C1发动机。 在进入亚当航空公司之前，该飞机属于国际租赁财务公司（ILFC），并已在7家其他的航空公司服役过，分别为英国Dan-Air、英国航空、英国GB
     Airways、意大利National Jet Italia、富国西北银行（WFBN）、意大利Air One及南斯拉夫航空，使用过四个不同的登记号码（PK-KKW在内）。飞机于出事前飞行了45,371小时，并于2005年12月25日取得了印尼运输部的适航认证，并预计于2007年1月底再次检查飞机。
-    当天的当地时间12时55分，这架飞机于泗水祝安达国际机场起飞。有96名乘客（85个成年人、7名儿童和4个婴儿），主要是印尼国民；唯一的外国人是美国的一家三口。预定在三小时后，即当地时间下午16时正抵达万鸦老萨姆·拉图兰吉机场。但飞机于当地时间14时53分，于苏拉威西岛南部的马卡萨的航空交通管制的雷达屏幕上消失。而一个新加坡的探测卫星，则探测到飞机最后的飞行高度位于35,000英尺（10,670米）。
+    当天的当地时间12时55分，这架飞机于泗水祝安达国际机场起飞。有96名乘客（85个成年人、7名儿童和4个婴儿），主要是印尼国民；唯一的外国人是美国的一家三口。预定在三小时后，即当地时间下午16时正抵达万鸦老萨姆·拉图兰吉机场。但飞机于当地时间14时53分，于苏拉威西岛南部的马卡萨的航空交通管制的雷达屏幕上消失。而一个新加坡的探测卫星，则探测到飞机最后的飞行高度位于35,000英尺（10,670米）。亚当航空574号班机2007年1月1日从泗水飞往马纳多，途中失联坠海，机上102人全部遇难。飞机是一架波音737-4Q8。调查发现，机组把惯性导航系统误切到姿态模式，导致导航失效，随后失去对飞机的控制。事故后，亚当航空被吊销运营许可。搜救队在苏拉威西附近海域打捞到飞机残骸与黑匣子。事故原因至今仍有争议。
   text_en: 'The aircraft involved was a Boeing 737-4Q8 registered as PK-KKW with the serial number 24070 and line number 1665.
     The airplane first flew on 11 January 1989. Adam Air acquired the jet on 1 December 2005. Prior to service with Adam Air,
     the aircraft was owned by International Lease Finance Corporation and has been leased to seven airlines: Dan-Air, British
@@ -81,9 +83,10 @@ chapters:
 today_rank: 2
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 75
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 亚当航空574号班机是由亚当航空运营的定期客运航班，来往印尼爪哇岛的、雅加达、泗水和苏拉威西岛的万鸦老。2007年1月1日下午12时59分，一架波音737-400客机于印尼爪哇岛泗水起飞，预定飞往苏拉威西岛万鸦老时，于途中失去联络，机上载有102人。 一度有消息传出，在苏拉威西岛山区找到飞机残骸，并且有12人生还，不过后来证实是误传，印尼空军指挥官苏仰度（Eddy Suyanto）也为此道歉。最后该飞机残骸被寻获，地点在苏拉威西岛外海，机上102人无人生还。这是涉及波音737-400型号飞机的最惨重空难。

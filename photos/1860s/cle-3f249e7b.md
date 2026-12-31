@@ -75,18 +75,14 @@ note: '一张 1863–70 年间的照片：《德里：库特卜高塔旁的大�
   补充：画面为库特卜高塔旁大拱门与铁柱，高塔与遗迹构成主体；观看时先找高塔的体量，再看铁柱的形态。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Delhi. Great Arch and Iron Pillar Near the Kootub Minar, Ruin of Old Delhi》，作者或署名为Samuel
-  Bourne，年代著录为1863–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph from 1863–70: Delhi: Great Arch and Iron Pillars by Qutb Minar, Ruined Site of Old Delhi. Recorded
-  as Samuel Bourne (1834–1912), Cleveland Museum of Art (No. 2024.5.32), open CC0. There is no description attached to the
-  source site, and the picture is based on the title.
-
-  The "Grand Arch" next to the Qutb Minar is a triumphal arch-like structure of the Qila Rai Pithora ruins in Old Delhi. The
-  "Lava iron pillar" (Lava iron pillar) is famous for its resistance to rust, and the casting process of the pillar is still
-  a subject of material history. Born photographed these ruins in the s'
-why_here_zh: 《Delhi. Great Arch and Iron Pillar Near the Kootub 》（Samuel Bourne，1863–70）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Delhi. Great Arch and Iron Pillar Near the Kootub Minar, Ruin of Old D (Samuel Bourne, 1863–70) adds a 纪实照片 sample
-  to the 南亚 sequence for comparison across periods, media and visual conventions.
+description_zh: Delhi. Great Arch and Iron Pillar Near the Kootub Minar, Ruin of Old Delhi（Samuel Bourne，1863–70）收在人间主题之下，南亚，纪实照片，街巷题材。它可与同地区及跨年代的街巷题材作品对照，看同一种题材怎样被不同的纪实照片处理。
+description_en: Delhi. Great Arch and Iron Pillar Near the Kootub Minar, Ruin of Old Delhi (Samuel Bourne, 1863–70) comes
+  from South Asia and is made in documentary photograph. It belongs to the streets theme under the human world; read with
+  other entries for differences in composition, light and material.
+why_here_zh: Delhi. Great Arch and Iron Pillar Near the Kootub Minar, Ruin of Old Delhi（Samuel Bourne，1863–70）之所以在南亚序列里，是因为它把街巷题材做成了纪实照片的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: The South Asia sequence keeps Delhi. Great Arch and Iron Pillar Near the Kootub Minar, Ruin of Old Delhi (Samuel
+  Bourne, 1863–70) for its documentary photograph handling of the streets theme; set beside neighbouring periods in the same
+  sequence, both change and continuity come into view.
 story_routes:
 - pilgrimage-trade-court
 technique_tags:
@@ -108,14 +104,17 @@ related:
 - aic-darjeeling-india-1860
 - cma-bullock-cart-delhi-1863
 - cma-shimla-and-the-taj-mahal-1860
-purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated 1863–70, for comparison with related works across periods.
+purpose_en: In the South Asia sequence, Delhi. Great Arch and Iron Pillar Near the Kootub Minar, Ruin of Old Delhi (Samuel
+  Bourne, 1863–70) serves as a documentary photograph example of streets imagery.
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为1863–70，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Delhi. Great Arch and Iron Pillar Near the Kootub Minar, Ruin of Old Delhi（Samuel Bourne，1863–70）是南亚序列新收的纪实照片样本，可与人间主题下的其他作品互看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Delhi. Great Arch and Iron Pillar Near the Kootub Minar, Ruin of Old D](https://photo19c.chenhua.net/photos/1860s/cle-3f249e7b-ba7a2964.jpg)

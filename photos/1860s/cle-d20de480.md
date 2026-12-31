@@ -75,18 +75,14 @@ note: '一张 1860 年代中期的欧洲纪实照片：一组法国军事英雄�
   看这张照片先认人：军装的徽章、绶带、职务标识是判断身份的主要线索；再看排列方式——合影的次序，往往比面孔更说明问题。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Untitled (French Military Heroes and Political Leaders)》，作者或署名为André Adolphe-Eugène
-  Disdéri，年代著录为mid-1860s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photograph of Europe from the mid-1860s: a group portrait of French military heroes and political
-  figures. Attributed to French photographer André Adolphe-Eugène Disdéri (1819–1889), now in the collection of the Cleveland
-  Museum of Art (No. 2017.12), available under CC0.
-
-  The source station description only gives the title, and the details of the picture need to be verified. In France during
-  the Second Empire, military victories and political figures were the biggest demand for public images: newspapers, prints,
-  and photo albums all needed human images. Disdéri''s business card pho'
-why_here_zh: 《Untitled (French Military Heroes and Political Lea》（André Adolphe-Eugène Disdéri，mid-1860s）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Untitled (French Military Heroes and Political Leaders) (André Adolphe-Eugène Disdéri, mid-1860s) adds a 纪实照片
-  sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+description_zh: Untitled (French Military Heroes and Political Leaders)（André Adolphe-Eugène Disdéri，mid-1860s）——欧洲的纪实照片，战火题材，列在世事主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: The Europe work Untitled (French Military Heroes and Political Leaders) (André Adolphe-Eugène Disdéri, mid-1860s)
+  is made in documentary photograph. Note the arrangement of the subject, the setting behind it, and the grain and marks particular
+  to the documentary photograph.
+why_here_zh: Untitled (French Military Heroes and Political Leaders)（André Adolphe-Eugène Disdéri，mid-1860s）进入欧洲序列，补的是纪实照片与战火题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: Untitled (French Military Heroes and Political Leaders) was chosen to give the Europe sequence a documentary
+  photograph work on the war theme (André Adolphe-Eugène Disdéri, mid-1860s); it reads well against entries from the same
+  region and from other periods.
 story_routes:
 - faces
 technique_tags:
@@ -108,14 +104,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated mid-1860s, for comparison with related works across periods.
+purpose_en: Adds a documentary photograph work to the Europe sequence — Untitled (French Military Heroes and Political Leaders)
+  (André Adolphe-Eugène Disdéri, mid-1860s) — for comparison with related entries.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为mid-1860s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 作为欧洲的纪实照片例证，Untitled (French Military Heroes and Political Leaders)（mid-1860s）可与本序列世事主题下的作品并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Untitled (French Military Heroes and Political Leaders)](https://photo19c.chenhua.net/photos/1860s/cle-d20de480-a7a292ac.jpg)

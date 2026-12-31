@@ -77,17 +77,14 @@ note: '一张 1900 年代的照片：题为《无题（穿灰色纱丽与头巾�
   看这张照片先找织物：纱丽的灰色调与头巾的覆盖范围；再看姿态与视线——肖像的正式感来自被摄者的端坐与面向。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Untitled (Portrait of a Woman in Gray Sari and Veil)》，作者或署名为作者不详（源站未著录），年代著录为1900s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo from the 1900s: Untitled, Portrait of a Woman in Gray Sari and Veil. The author of the record is
-  unknown, sourced from Cleveland Museum of Art, open to CC0 1.0, collection number 2017.11; the source website does not include
-  a description of the scene.
-
-  The sari is the traditional clothing of women in the South Asian subcontinent: the entire cloth is wrapped around the garment,
-  and the veil serves as a covering and shelter. The 1900s were a time of social change in South Asia - the shapes of the
-  sari and headscarf varied among different regions and communities, and were slowly evolving.'
-why_here_zh: 《Untitled (Portrait of a Woman in Gray Sari and Vei》（作者不详（源站未著录），1900s）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Untitled (Portrait of a Woman in Gray Sari and Veil) (作者不详（源站未著录）, 1900s) adds a 纪实照片 sample to the 跨地域 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Untitled (Portrait of a Woman in Gray Sari and Veil)（佚名，1900s）收在人间主题之下，跨地域，纪实照片，面孔题材。它可与同地区及跨年代的面孔题材作品对照，看同一种题材怎样被不同的纪实照片处理。
+description_en: Under the human world comes the documentary photograph work Untitled (Portrait of a Woman in Gray Sari and
+  Veil) (an unknown maker, 1900s) from a transregional context, on the faces theme. Watch how the eye is led, how light and
+  dark are spread, and how the surface of the material reads.
+why_here_zh: 佚名的Untitled (Portrait of a Woman in Gray Sari and Veil)（1900s）出现在跨地域序列，凭的是纪实照片的质地与面孔的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。
+why_here_en: 'Two things secure Untitled (Portrait of a Woman in Gray Sari and Veil) (an unknown maker, 1900s) its place in
+  the transregional sequence: its documentary photograph medium and its comparability on the faces theme; set with works from
+  elsewhere, photography traditions can be seen in flux.'
 story_routes:
 - nature
 technique_tags:
@@ -109,14 +106,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900s, for comparison with related works across periods.
+purpose_en: Adds an unknown maker's Untitled (Portrait of a Woman in Gray Sari and Veil) (1900s) to the transregional sequence
+  as a further documentary photograph sample to read alongside related works.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 在跨地域面孔线索里加入Untitled (Portrait of a Woman in Gray Sari and Veil)（佚名，1900s），作为纪实照片的一例与同序列作品互证。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Untitled (Portrait of a Woman in Gray Sari and Veil)](https://photo20c.chenhua.net/photos/1900s/cle-0ffe8eaf-c12139dc.jpg)

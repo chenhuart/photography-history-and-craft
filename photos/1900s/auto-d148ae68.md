@@ -84,17 +84,14 @@ note: '一帧约 1900 年的照片：标题为「Suffern 夫妇裁缝」（Mr. &
   看这张照片先看标题给出的职业信息——以裁缝为业的夫妇在画面中如何并置；再找底片编号 LCCN2014687136 所在的档案痕迹：这是它进入公共馆藏的凭证。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Mr. & Mrs. S. Suffern Tailor LCCN20146》，作者或署名为Bain News Service, publisher，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph from about 1900: titled "Mr. & Mrs. S. Suffern Tailor", the scene records a couple working as
-  tailors. Record from Bain News Service, source Wikimedia Commons, public domain; source listing indicates this is a glass
-  negative, no larger than 5 × 7 inches, numbered LCCN2014687136.
-
-  Glass negatives were the standard medium for news and documentary photography at the turn of the century: photographers
-  shot images on glass, and photo printers mass-printed news photos from the negatives. Bain News Service is one of the companies
-  that supplies news photos to newspapers and periodicals. Th'
-why_here_zh: 《Mr. & Mrs. S. Suffern Tailor LCCN20146》（Bain News Service, publisher，1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Mr. & Mrs. S. Suffern Tailor LCCN20146 (Bain News Service, publisher, 1900) adds a 纪实照片 sample to the 跨地域 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: 作为跨地域的一件纪实照片，Mr. & Mrs. S. Suffern Tailor LCCN20146（Bain News Service, publisher，1900）把街巷题材放在人间主题里呈现。看画面时可先找到视线落点，再看纪实照片的材质怎样改变观看的节奏。
+description_en: Under the human world comes the documentary photograph work Mr. & Mrs. S. Suffern Tailor LCCN20146 (Bain News
+  Service, publisher, 1900) from a transregional context, on the streets theme. Watch how the eye is led, how light and dark
+  are spread, and how the surface of the material reads.
+why_here_zh: 跨地域序列用Mr. & Mrs. S. Suffern Tailor LCCN20146（Bain News Service, publisher，1900）来代表纪实照片在街巷题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: In the transregional sequence, Mr. & Mrs. S. Suffern Tailor LCCN20146 (Bain News Service, publisher, 1900) serves
+  as an example of documentary photograph and streets imagery; set against works from the same region and elsewhere, it shows
+  how photography conventions carried on and changed over time.
 story_routes:
 - feast-chess-market
 technique_tags:
@@ -116,14 +113,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Adds Mr. & Mrs. S. Suffern Tailor LCCN20146 (Bain News Service, publisher, 1900) to the transregional sequence
+  as a documentary photograph sample for comparison across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为跨地域序列添一件纪实照片：Mr. & Mrs. S. Suffern Tailor LCCN20146，Bain News Service, publisher，1900——可与跨年代条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Mr. & Mrs. S. Suffern Tailor LCCN20146](https://photo20c.chenhua.net/photos/1900s/auto-d148ae68-3f696ac4.jpg)

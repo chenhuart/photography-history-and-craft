@@ -81,17 +81,14 @@ note: '一张 1912 年 5 月 30 日的纪实照片：Clifford Turpin 的 Fowler-
   来源为维基共享资源，公有领域。看这张照片先注意飞机与看台之间的距离：照片拍于撞击前，这个『即将』的瞬间让影像有了纪实之外的张力——它记录的不是灾难本身，而是灾难前最后的平常；注意飞机的高度与姿态，那是判断事故原因的视觉线索。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Clifford Turpin, 1912 Fowler-Gage biplane crash, Meadows Race-Track, Seattle》，作者或署名为作者不详（源站未著录），年代著录为1912。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo from May 30, 1912: Clifford Turpin''s Fowler-Gage biplane crashes into the spectator
-  stands at Seattle''s Meadows Racetrack. Record without attribution, public domain via Wikimedia Commons; Source: Photo taken
-  before the plane hit the stands.
-
-  The 1912 Flying Rally in the American West was still a high-risk emerging show - aircraft structures were fragile, flying
-  at low altitudes, and crashes were common; this photo records the last moments of Turpin''s plane before hitting the stands,
-  and is a live record of early aviation accident images: the spectators in the stands are fram'
-why_here_zh: 《Clifford Turpin, 1912 Fowler-Gage biplane crash, M》（作者不详（源站未著录），1912）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Clifford Turpin, 1912 Fowler-Gage biplane crash, Meadows Race-Track, S (作者不详（源站未著录）, 1912) adds a 纪实照片 sample
-  to the 北美 sequence for comparison across periods, media and visual conventions.
+description_zh: 佚名的Clifford Turpin, 1912 Fowler-Gage biplane crash, Meadows Race-Track, Seattle（1912）以纪实照片呈现灾变题材，属于北美的世事一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: Under human affairs comes the documentary photograph work Clifford Turpin, 1912 Fowler-Gage biplane crash,
+  Meadows Race-Track, Seattle (an unknown maker, 1912) from North America, on the disasters theme. Watch how the eye is led,
+  how light and dark are spread, and how the surface of the material reads.
+why_here_zh: 北美序列用Clifford Turpin, 1912 Fowler-Gage biplane crash, Meadows Race-Track, Seattle（佚名，1912）来代表纪实照片在灾变题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: Clifford Turpin, 1912 Fowler-Gage biplane crash, Meadows Race-Track, Seattle was chosen to give the North America
+  sequence a documentary photograph work on the disasters theme (an unknown maker, 1912); it reads well against entries from
+  the same region and from other periods.
 story_routes:
 - africa-latinamerica-oceania
 technique_tags:
@@ -113,14 +110,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1912, for comparison with related works across periods.
+purpose_en: Adds a documentary photograph work to the North America sequence — Clifford Turpin, 1912 Fowler-Gage biplane crash,
+  Meadows Race-Track, Seattle (an unknown maker, 1912) — for comparison with related entries.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1912，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Clifford Turpin, 1912 Fowler-Gage biplane crash, Meadows Race-Track, Seattle为北美序列的纪实照片注脚：佚名，1912，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Clifford Turpin, 1912 Fowler-Gage bipl](https://photo20c.chenhua.net/photos/1910s/auto-d031b83f-c941f108.jpg)

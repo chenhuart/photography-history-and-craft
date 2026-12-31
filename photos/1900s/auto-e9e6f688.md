@@ -84,18 +84,15 @@ note: '一张 1908 年 12 月 21 日的纪实照片：北卡罗来纳州牛顿�
   看这张照片先数纱线：整经机上的经线排列就是劳动的对象；再看男孩的姿态——两年的经验刻在身体的习惯里。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Boy at warping machine in Newton Cotton Mill. Been there 2 years. Newton, N.C. -》，作者或署名为Lewis
-  Hine，年代著录为1908。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo from December 21, 1908: A boy works at a warping machine in a cotton mill in Newton,
-  North Carolina. The record is signed by Lewis Hine, sourced from Wikimedia Commons, public domain, and stored in the U.S.
-  National Archives (No. 523143); the source site record retains the record in the title: "Been there 2 years" - he worked
-  here for two years.
-
-  A warping machine is a device that arranges yarn into warps, and its operation requires continuous concentration; Hein''s
-  title directly gives the fact: the boy has been working at this machine for two years-"two years" means that th'
-why_here_zh: 《Boy at warping machine in Newton Cotton Mill. Been》（Lewis Hine，1908）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Boy at warping machine in Newton Cotton Mill. Been there 2 years. Newt (Lewis Hine, 1908) adds a 纪实照片 sample
-  to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: 跨地域的战火题材作品Boy at warping machine in Newton Cotton Mill. Been there 2 years. Newton, N.C. - NARA - 523143（Lewis
+  Hine，1908）以纪实照片完成。读这张图时不妨留意主体的安排、背景的衬托，以及纪实照片特有的质感与痕迹。
+description_en: The transregional work Boy at warping machine in Newton Cotton Mill. Been there 2 years. Newton, N.C. - NARA
+  - 523143 (Lewis Hine, 1908) is made in documentary photograph. Note the arrangement of the subject, the setting behind it,
+  and the grain and marks particular to the documentary photograph.
+why_here_zh: Boy at warping machine in Newton Cotton Mill. Been there 2 years. Newton, N.C. - NARA - 523143（Lewis Hine，1908）进入跨地域序列，补的是纪实照片与战火题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: Boy at warping machine in Newton Cotton Mill. Been there 2 years. Newton, N.C. - NARA - 523143 was chosen to
+  give the transregional sequence a documentary photograph work on the war theme (Lewis Hine, 1908); it reads well against
+  entries from the same region and from other periods.
 story_routes:
 - who-paints-anonymous-women
 technique_tags:
@@ -117,14 +114,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1908, for comparison with related works across periods.
+purpose_en: Brings Boy at warping machine in Newton Cotton Mill. Been there 2 years. Newton, N.C. - NARA - 523143 (Lewis Hine,
+  1908) into the transregional sequence as a documentary photograph reference point for the war theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1908，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 1908的跨地域纪实照片参照：Boy at warping machine in Newton Cotton Mill. Been there 2 years. Newton, N.C. - NARA - 523143，可与相邻时段的作品并置阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Boy at warping machine in Newton Cotto](https://photo20c.chenhua.net/photos/1900s/auto-e9e6f688-d5269f9a.jpg)

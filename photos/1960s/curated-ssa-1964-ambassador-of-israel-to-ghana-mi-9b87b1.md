@@ -64,19 +64,18 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Ambassador of Israel to Ghana Michael Arnon 1964.jpg；Public domain；数字复制件。
-description_zh: 在撒哈拉以南非洲的撒哈拉以南非洲历史摄影脉络里，《Ambassador of Israel to Ghana Michael Arnon 1964》（Israeli GPO photographer，约1964年）是一件以蛋白印相完成的日常题材作品。读图时可以把它当作一次视觉选择的记录：画面保留了哪些细节、舍弃了哪些信息，蛋白印相的材质又如何改变观看节奏，都可以与来源页的档案说明互相印证。
-description_en: 'Ambassador of Israel to Ghana Michael Arnon 1964 by Israeli GPO photographer (c. 1964) is a Albumen print
-  work in the Historical photography of Sub-Saharan Africa tradition of Sub-Saharan Africa. The image opens a everyday life
-  theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents
-  the object.'
-note: 在撒哈拉以南非洲的撒哈拉以南非洲历史摄影脉络里，《Ambassador of Israel to Ghana Michael Arnon 1964》（Israeli GPO photographer，约1964年）是一件以蛋白印相完成的日常题材作品。读图时可以把它当作一次视觉选择的记录：画面保留了哪些细节、舍弃了哪些信息，蛋白印相的材质又如何改变观看节奏，都可以与来源页的档案说明互相印证。
-purpose_zh: 为撒哈拉以南非洲序列补充一件蛋白印相样本，扩展该地区在1964年前后的图像脉络，并与相关作品形成对读。
-purpose_en: Adds a Albumen print sample to the Sub-Saharan Africa sequence, broadening the region's visual record around 1964
-  and supporting comparison with related works.
-why_here_zh: 《Ambassador of Israel to Ghana Michael Arnon 1964》（Israeli GPO photographer，约1964年）纳入撒哈拉以南非洲图像序列，作为蛋白印相与日常题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察撒哈拉以南非洲历史摄影在不同年代与媒介条件下的延续与变化。
-why_here_en: In the Sub-Saharan Africa sequence, Ambassador of Israel to Ghana Michael Arnon 1964 (Israeli GPO photographer,
-  1964) serves as a Albumen print example of everyday life imagery and a point of comparison with related works from the same
-  region and across regions.
+description_zh: 《Ambassador of Israel to Ghana Michael Arnon 1964》（Israeli GPO photographer，1964）收在人间主题之下，撒哈拉以南非洲，蛋白印相，日常题材。它可与同地区及跨年代的日常题材作品对照，看同一种题材怎样被不同的蛋白印相处理。
+description_en: An albumen print work from sub-Saharan Africa, Ambassador of Israel to Ghana Michael Arnon 1964 (Israeli GPO
+  photographer, 1964) presents the daily life theme under the human world. Find where the eye settles first, then see how
+  the albumen print surface changes the pace of looking.
+note: 《Ambassador of Israel to Ghana Michael Arnon 1964》（Israeli GPO photographer，1964）收在人间主题之下，撒哈拉以南非洲，蛋白印相，日常题材。它可与同地区及跨年代的日常题材作品对照，看同一种题材怎样被不同的蛋白印相处理。
+purpose_zh: Israeli GPO photographer的《Ambassador of Israel to Ghana Michael Arnon 1964》（1964）为撒哈拉以南非洲序列补上一件蛋白印相，可与同代及后世的同类作品对看。
+purpose_en: Ambassador of Israel to Ghana Michael Arnon 1964 (Israeli GPO photographer, 1964) is added to the sub-Saharan
+  Africa sequence for its albumen print treatment of the daily life theme.
+why_here_zh: 《Ambassador of Israel to Ghana Michael Arnon 1964》（Israeli GPO photographer，1964）进入撒哈拉以南非洲序列，补的是蛋白印相与日常题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: 'Two things secure Ambassador of Israel to Ghana Michael Arnon 1964 (Israeli GPO photographer, 1964) its place
+  in the sub-Saharan Africa sequence: its albumen print medium and its comparability on the daily life theme; set with works
+  from elsewhere, photography traditions can be seen in flux.'
 story_routes:
 - landscape-empire-survey
 - social-documentary
@@ -153,26 +152,31 @@ commons_verification:
   object_name: Ambassador of Israel to Ghana Michael Arnon 1964
   description: INDEPENDENCE DAY RECEPTION AT ISRAELI EMBASSY IN ACCRA, GHANA. L-R, GHANA BANK GOVERNOR W.M.Q. HALM, AMB. DESIGNATED
     JAMES MERCER, AMB. MICHAEL ARNON + WIVES.
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+year_audit_round: 45
+year_audit_class: matched_creation_year
+year_audit_note: 年份与 Commons 文件页著的 1964-04-01 一致。
 ---
 
 ## 中文
 
 ![《Ambassador of Israel to Ghana Michael Arnon 1964》](https://photo20c.chenhua.net/photos/1960s/curated-ssa-1964-ambassador-of-israel-to-ghana-mi-9b87b1-f7a8b1f2.jpg)
 
-在撒哈拉以南非洲的撒哈拉以南非洲历史摄影脉络里，《Ambassador of Israel to Ghana Michael Arnon 1964》（Israeli GPO photographer，约1964年）是一件以蛋白印相完成的日常题材作品。读图时可以把它当作一次视觉选择的记录：画面保留了哪些细节、舍弃了哪些信息，蛋白印相的材质又如何改变观看节奏，都可以与来源页的档案说明互相印证。
+《Ambassador of Israel to Ghana Michael Arnon 1964》（Israeli GPO photographer，1964）收在人间主题之下，撒哈拉以南非洲，蛋白印相，日常题材。它可与同地区及跨年代的日常题材作品对照，看同一种题材怎样被不同的蛋白印相处理。
 
 撒哈拉以南非洲的图像历史跨越多种媒介、语言与政治共同体。蛋白印相作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 撒哈拉以南非洲图像史包括撒哈拉与南部非洲岩画、努比亚与埃塞俄比亚基督教壁画和手抄本、西非与中非宫廷/仪式图像、殖民时期风景与肖像，以及20世纪以来的现代和当代艺术。观看时既要避免把非洲当成单一整体，也要追问收藏、传教、殖民记录与本地创作者之间的权力关系。
 
-本条目为尘画全球绘画史与摄影史扩充计划（2026-12-29）收录条目，目的是补入撒哈拉以南非洲的蛋白印相样本，用于扩展该地区在1964年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+本页依据维基共享资源文件页及其许可元数据整理（2026-12-29 核对）；原作的版权状态以来源页为准。本页不主张对公版或开放许可原作的新版权，也不把图像视为真伪、断代或归属的最终鉴定。
 
 ## English
 
 ![Ambassador of Israel to Ghana Michael Arnon 1964](https://photo20c.chenhua.net/photos/1960s/curated-ssa-1964-ambassador-of-israel-to-ghana-mi-9b87b1-f7a8b1f2.jpg)
 
-Ambassador of Israel to Ghana Michael Arnon 1964 by Israeli GPO photographer (c. 1964) is a Albumen print work in the Historical photography of Sub-Saharan Africa tradition of Sub-Saharan Africa. The image opens a everyday life theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+An albumen print work from sub-Saharan Africa, Ambassador of Israel to Ghana Michael Arnon 1964 (Israeli GPO photographer, 1964) presents the daily life theme under the human world. Find where the eye settles first, then see how the albumen print surface changes the pace of looking.
 
 The visual history of Sub-Saharan Africa spans many media, languages and political communities. Albumen print works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 
-The record was added in the 29 December 2026 global painting-history expansion and photography companion batch to broaden coverage of 撒哈拉以南非洲. It is compiled from the Wikimedia Commons file page and its license metadata (checked 29 December 2026); image rights follow the source page's marking (Public domain). The record does not claim a new copyright in the underlying work and is not a final attribution or dating judgement. Look first at framing, pose, dress and setting, then verify photographer, date, process and collection on the source page, attending to the relation between photographer and sitter.
+Based on the Wikimedia Commons file page and its licence metadata (checked 29 December 2026): the page's record governs title, maker, date and medium, and the underlying work's rights status follows its source page. No new copyright is claimed in the public-domain or openly licensed work, and this page is not a final attribution or dating judgement.

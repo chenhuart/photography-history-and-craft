@@ -78,17 +78,13 @@ note: '一张 1912 年 4 月 10 日的纪实照片：南安普敦码头边的泰
   来源为维基共享资源，公有领域。看这张照片先注意裁切边缘：船体与画框的关系被重新安排，原图中码头与人群的上下文被削弱——裁切改变的不只是画面，还有观看的焦点与叙事的指向；对比原始宽幅版，体会裁切如何把一艘船变成孤立的主体。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Titanic in Southampton (cropped)》，作者或署名为作者不详（源站未著录），年代著录为1912。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photograph of 10 April 1912: Titanic on the dockside in Southampton (cropped version). Credited
-  to no author, public domain via Wikimedia Commons; Source: This file was cropped from a wider original version.
-
-  The existence of cropped versions indicates that the original image was repeatedly edited during circulation—the edges of
-  the image were continuously tightened to fit the layout, composition, or theme. This cropped photo of the Titanic focuses
-  on the hull itself, with details of the dock environment partially removed. It is a typical image reuse: each crop is a
-  rewriting of t'
-why_here_zh: 《Titanic in Southampton (cropped)》（作者不详（源站未著录），1912）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Titanic in Southampton (cropped) (作者不详（源站未著录）, 1912) adds a 纪实照片 sample to the 欧洲 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: Titanic in Southampton (cropped)由佚名作于1912，欧洲，纪实照片，灾变题材。它被放进世事主题与欧洲序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: The Europe work Titanic in Southampton (cropped) (an unknown maker, 1912) is made in documentary photograph.
+  Note the arrangement of the subject, the setting behind it, and the grain and marks particular to the documentary photograph.
+why_here_zh: 在欧洲的灾变题材条目之间，Titanic in Southampton (cropped)（佚名，1912）以纪实照片的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: The Europe sequence keeps Titanic in Southampton (cropped) (an unknown maker, 1912) for its documentary photograph
+  handling of the disasters theme; set beside neighbouring periods in the same sequence, both change and continuity come into
+  view.
 story_routes:
 - cave-tomb-temple
 technique_tags:
@@ -110,14 +106,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1912, for comparison with related works across periods.
+purpose_en: Titanic in Southampton (cropped) (an unknown maker, 1912) joins the Europe sequence as a documentary photograph
+  point of reference on the disasters theme.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1912，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Titanic in Southampton (cropped)为欧洲序列的纪实照片注脚：佚名，1912，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Titanic in Southampton (cropped)](https://photo20c.chenhua.net/photos/1910s/auto-ec3b97ab-1e90287d.jpg)

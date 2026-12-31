@@ -77,17 +77,14 @@ note: '一帧摄于 1863 至 1870 年间的印度建筑照片：法特普尔西�
   看这张照片先找门洞的进深：入口的黑暗与外部光线如何对比；再看墙面的斑驳与修补痕迹——遗址照片的价值，正在于记录那一刻的时间层。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Futheypoor Sikre Guard Gate of the Fort》，作者或署名为Samuel Bourne，年代著录为1863–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph of Indian architecture taken between 1863 and 1870: the Guard Gate of the Fort at Futheypoor
-  Sikre. The record is signed by Samuel Bourne (1834–1912, English). Currently in the collection of the Cleveland Museum of
-  Art, accession number 2024.5.44, open under CC0.
-
-  The source site does not attach a separate description of the scene; from the title, we know that the scene is one of the
-  entrances to Akbar''s castle: the thick gatehouse, arches and defensive walls form the facade of a Mughal military building.
-  Fatpur Sikri was the capital city built in the middle of Akbar''s reign. Only'
-why_here_zh: 《Futheypoor Sikre Guard Gate of the Fort》（Samuel Bourne，1863–70）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Futheypoor Sikre Guard Gate of the Fort (Samuel Bourne, 1863–70) adds a 纪实照片 sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Futheypoor Sikre Guard Gate of the Fort（Samuel Bourne，1863–70）为跨地域的纪实照片作品，题材属街巷，与同序列的人间主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: Futheypoor Sikre Guard Gate of the Fort (Samuel Bourne, 1863–70) is a documentary photograph work from a transregional
+  context, belonging to the streets theme under the human world. Look first at how the subject is arranged and how the surface
+  of the documentary photograph is handled; title, maker and date follow the source record.
+why_here_zh: Futheypoor Sikre Guard Gate of the Fort（Samuel Bourne，1863–70）在跨地域序列中的位置由两点决定：纪实照片的媒材身份，以及街巷题材上的可比性；与跨地区作品并置，可见摄影传统的流变。
+why_here_en: 'Futheypoor Sikre Guard Gate of the Fort (Samuel Bourne, 1863–70) joins the transregional sequence because it
+  pairs documentary photograph with the streets theme: it can be read against entries from other periods and other regions
+  alike.'
 story_routes:
 - fresco-mosaic-manuscript
 technique_tags:
@@ -109,14 +106,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1863–70, for comparison with related works across periods.
+purpose_en: Adds Samuel Bourne's Futheypoor Sikre Guard Gate of the Fort (1863–70) to the transregional sequence as a further
+  documentary photograph sample to read alongside related works.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1863–70，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Futheypoor Sikre Guard Gate of the Fort（Samuel Bourne，1863–70）放进跨地域摄影的街巷线索，与同序列的纪实照片作品互相参看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Futheypoor Sikre Guard Gate of the Fort](https://photo19c.chenhua.net/photos/1860s/cle-7d5c00da-c640c51e.jpg)

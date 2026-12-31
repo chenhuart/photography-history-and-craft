@@ -78,17 +78,13 @@ note: '一张 1878 至 1880 年的蛋白印相照片，题名《South Wall, Bala
   看这张照片先找城墙的走向与要塞的高差，再看 Residency 的位置——城墙上谁在内、谁在外，是 1879 年喀布尔政治局势的图像化呈现。城堡、城墙与使团驻地同框，本身就是政治关系的图像呈现。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的蛋白印相文献《South Wall, Bala Hissar & Residency》，作者或署名为John Burke，年代著录为1878–80。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1878-1880 albumen print titled South Wall, Bala Hissar & Residency, recorded as John Burke; sourced from
-  the Cleveland Museum of Art (Acquisition No. 2024.6.ww), open to CC0 1.0.
-
-  The source site does not provide a description of the scene. The confirmable information comes from the title and the background
-  of the photographer: Burke is an Irish photographer based in India, and these photos belong to the records he took with
-  the British army during the second Anglo-Afghan War; Bala Hissar (castle) is the old city fortress of Kabul, and the Residency
-  (Residency) is the residence of foreign mi'
-why_here_zh: 《South Wall, Bala Hissar & Residency》（John Burke，1878–80）为跨地域序列提供一件蛋白印相样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: South Wall, Bala Hissar & Residency (John Burke, 1878–80) adds a 蛋白印相 sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: 跨地域的人间主题下收有街巷题材的蛋白印相作品South Wall, Bala Hissar & Residency（John Burke，1878–80）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: An albumen print work from a transregional context, South Wall, Bala Hissar & Residency (John Burke, 1878–80)
+  presents the streets theme under the human world. Find where the eye settles first, then see how the albumen print surface
+  changes the pace of looking.
+why_here_zh: 把South Wall, Bala Hissar & Residency（John Burke，1878–80）放进跨地域序列，既补蛋白印相样本，也给街巷题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: South Wall, Bala Hissar & Residency (John Burke, 1878–80) is in the transregional sequence because it turns the
+  streets theme into an albumen print image; read with other entries, differences of period and medium come to the fore.
 story_routes:
 - city-architecture
 technique_tags:
@@ -110,14 +106,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 蛋白印相 sample to the 跨地域 sequence, dated 1878–80, for comparison with related works across periods.
+purpose_en: South Wall, Bala Hissar & Residency (John Burke, 1878–80) enters the transregional sequence as an albumen print
+  specimen for comparison across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件蛋白印相样本，年代著录为1878–80，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 作为跨地域的蛋白印相例证，South Wall, Bala Hissar & Residency（1878–80）可与本序列人间主题下的作品并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![South Wall, Bala Hissar & Residency](https://photo19c.chenhua.net/photos/1870s/cle-ef7fdc4e-0163d424.jpg)

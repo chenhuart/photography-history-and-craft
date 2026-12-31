@@ -78,17 +78,14 @@ note: '一张 1878 年的北美纪实照片：布鲁克林大桥（Brooklyn Brid
   看这张照片先找缆索的方向：钢丝如何跨越水面、锚在哪里；再看桥塔与脚手架——施工的「现场感」，是这类照片区别于竣工照的地方。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Brooklyn Bridge Under Construction 1878》，作者或署名为佚名，年代著录为1878。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A North American documentary photo from 1878: Steel cables are being erected during construction of the Brooklyn
-  Bridge. Author unknown, released via Wikimedia Commons, public domain.
-
-  The source station record states: In 1878, the bridge connected Brooklyn and Manhattan, giving Wall Street employees an
-  additional commuting option; the picture shows the cable being erected. The Brooklyn Bridge was the longest suspension bridge
-  in the world at the time. It took more than ten years of construction before it opened to traffic in 1883; cable erection
-  was a key stage of the project - steel wires wer'
-why_here_zh: 《Brooklyn Bridge Under Construction 1878》（佚名，1878）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Brooklyn Bridge Under Construction 1878 (Anonymous, 1878) adds a 纪实照片 sample to the 北美 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Brooklyn Bridge Under Construction 1878（佚名，1878）以纪实照片完成，属于北美的街巷题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: Brooklyn Bridge Under Construction 1878 (an unknown maker, 1878) is a documentary photograph work from North
+  America, belonging to the streets theme under the human world. Look first at how the subject is arranged and how the surface
+  of the documentary photograph is handled; title, maker and date follow the source record.
+why_here_zh: Brooklyn Bridge Under Construction 1878（佚名，1878）之所以在北美序列里，是因为它把街巷题材做成了纪实照片的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: an unknown maker's Brooklyn Bridge Under Construction 1878 (1878) appears in the North America sequence for the
+  texture of its documentary photograph and its handling of the streets theme; placed with works from other periods, lines
+  of continuity and break become clearer.
 story_routes:
 - orientalism-countergaze
 technique_tags:
@@ -110,14 +107,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1878, for comparison with related works across periods.
+purpose_en: In the North America sequence, Brooklyn Bridge Under Construction 1878 (an unknown maker, 1878) serves as a documentary
+  photograph example of streets imagery.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1878，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 佚名的Brooklyn Bridge Under Construction 1878（1878）为北美序列补上一件纪实照片，可与同代及后世的同类作品对看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Brooklyn Bridge Under Construction 1878](https://photo19c.chenhua.net/photos/1870s/auto-f5c4b578-24c89773.jpg)

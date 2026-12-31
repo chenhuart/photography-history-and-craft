@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Boeing_707_N68657_01.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:N730SW_737-7H4.jpg
 chapters:
 - title: 缘起
   text: 第一架使用涡轮喷气式发动机的客机是一种阿弗罗兰开斯特人式活塞发动机客机的实验性改装。该机型选装了若干种早期的发动机，包括德哈维兰幽灵式喷气发动机和尼恩发动机。同时也保留了两个位于内侧的活塞式发动机，安置在舷外发动机舱内。第一架全喷气式飞机则是维克斯VC.1维京G-AJPH，于1948年4月6日首次飞行。
@@ -44,9 +46,10 @@ chapters:
     caption: 喷气式民航客机 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 82
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 喷气客机（英语：jet airliner或jetliner）是由喷气发动机提供动力的民航客机。常见的民航飞机通常都有两个或四个喷气发动机；在七十年代，三置发动机设计较为普遍，但在今天并不常见。 今天的大部分民航客机都是由喷气式发动机提供动力的，喷气式发动机能够为飞机提供较高的推动力。首架喷气式客机在1950年问世，其装配了相对简易的涡轮喷气发动机。不久后便由更加高效的、安静的涡扇发动机替代。

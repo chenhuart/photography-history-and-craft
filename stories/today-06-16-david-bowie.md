@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:David_Bowie_(1967).png
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Bowie_1983_serious_moonlight.jpg
 chapters:
 - title: 缘起
   text: 鲍伊对1970年代至今的摇滚乐有着显著影响。在票选百大摇滚乐手排名第七。BBC百大英国人当中，鲍伊排名第二十九。他的音乐作品销售总量约1亿4千万张，并进入了摇滚名人堂。 除了音乐上卓越表现，鲍伊也是个称职的好演员。曾参与演出《天降财神》（The
@@ -46,9 +48,10 @@ chapters:
     caption: 大卫·鲍伊 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 81
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 大卫·罗伯特·琼斯（英语：David Robert Jones，1947年1月8日—2016年1月10日），艺名大卫·鲍伊（David Bowie，发音： /ˈboʊ.i/ BOH-ee），是英国摇滚音乐家、词曲创作人、唱片制作人和演员。他是流行音乐界四十多年来的重要人物之一。他的作品，尤其是在1970年代的音乐探索，对整个乐坛起著开创性作用。他还以独特的声线、作品深度和折衷主义精神而闻名。 以带领时尚的先知先觉而被称为“摇滚变色龙”的鲍伊，十分坚持自己的理想及创意。首度受瞩目是1969年的乡村摇滚单曲《太空怪谈》，最广人知的是华丽摇滚时期的Hunky Dory（1971年），The Rise and Fall of Ziggy Stardust and the Spiders from Mars（1972年），以及Aladdin Sane（1973年）。其后拓展其音乐版图至电子乐、灵魂乐及新浪潮，往往都是在这些类型尚未受人注意时，鲍伊就先洞察到其中特质。去世前3天推出最后一支歌《Lazarus》的MV，透过歌词跟世人告别：“你望上这儿，我在天堂”。该曲收录于他去世前2天推出的最后专辑《Blackstar》。

@@ -82,17 +82,14 @@ note: '一张 1921 年的影像：撒马尔罕的沙-伊-津达（Shah-i-Zinda�
   看这张影像先看蓝色瓷砖穹顶与拱券的几何秩序——那是帖木儿王朝以来中亚建筑的招牌语言，颜料与光影的配方至今仍是研究课题；照片里的建筑，比文字里的更沉默，也更完整。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于中亚图像序列的纪实照片文献《Petrov-Vodkin. Shah-i-Zinda》，作者或署名为Kuzma Petrov-Vodkin，年代著录为1921。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1921 image of the Shah-i-Zinda shrine complex in Samarkand. The picture is associated with the description
-  of the painter Kuzma Petrov-Vodkin, published in Petrov-Vodkin: Letters, Articles, Speeches, Documents (Moscow: Soviet Artists
-  Publishing House, 1991, p. 220). Recorded via Wikimedia Commons and in the public domain.
-
-  The main body of the picture is the architectural complex of Shah-i-Zinda: blue tile domes, arches and brick facades constitute
-  a typical Central Asian Islamic architectural landscape. The preservation of buildings in images is part of the painter''s
-  travel record, so the ph'
-why_here_zh: 《Petrov-Vodkin. Shah-i-Zinda》（Kuzma Petrov-Vodkin，1921）为中亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Petrov-Vodkin. Shah-i-Zinda (Kuzma Petrov-Vodkin, 1921) adds a 纪实照片 sample to the 中亚 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Petrov-Vodkin. Shah-i-Zinda（Kuzma Petrov-Vodkin，1921）是一件中亚纪实照片作品，题材为街巷。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: Kuzma Petrov-Vodkin's Petrov-Vodkin. Shah-i-Zinda (1921) renders the streets theme in documentary photograph,
+  within the human world line of Central Asia. Note how the view is framed, what is kept and what is left out, and the marks
+  the material leaves.
+why_here_zh: Petrov-Vodkin. Shah-i-Zinda（Kuzma Petrov-Vodkin，1921）在中亚序列中的位置由两点决定：纪实照片的媒材身份，以及街巷题材上的可比性；与跨地区作品并置，可见摄影传统的流变。
+why_here_en: Kuzma Petrov-Vodkin's Petrov-Vodkin. Shah-i-Zinda (1921) appears in the Central Asia sequence for the texture
+  of its documentary photograph and its handling of the streets theme; placed with works from other periods, lines of continuity
+  and break become clearer.
 story_routes:
 - nature
 technique_tags:
@@ -114,14 +111,17 @@ related:
 - curated-ca-1865-saddle-gear-of-central-asians-wd-a4c8b4
 - curated-ca-1865-types-of-nationalities-in-the-tu-1887df
 - curated-ca-1865-types-of-nationalities-in-the-tu-52c08b
-purpose_en: Adds a 纪实照片 sample to the 中亚 sequence, dated 1921, for comparison with related works across periods.
+purpose_en: Petrov-Vodkin. Shah-i-Zinda (Kuzma Petrov-Vodkin, 1921) joins the Central Asia sequence as a documentary photograph
+  point of reference on the streets theme.
 collection_tier: core
-purpose_zh: 为中亚图像序列补充一件纪实照片样本，年代著录为1921，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Petrov-Vodkin. Shah-i-Zinda（Kuzma Petrov-Vodkin，1921）放进中亚摄影的街巷线索，与同序列的纪实照片作品互相参看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Petrov-Vodkin. Shah-i-Zinda](https://photo20c.chenhua.net/photos/1920s/auto-a13cd7d7-73aabe97.jpg)

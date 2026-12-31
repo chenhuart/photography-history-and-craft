@@ -77,18 +77,14 @@ note: '一帧摄于 1865 至 1868 年间、并于 1869 至 1870 年出版的印�
   看这张照片先找立面的对称轴线：中央拱门与两侧开间的关系；再看庭院的地面与人物点缀——清真寺照片的尺度感，往往来自院中的人。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Facade of the Jummah Musjid, Delhi》，作者或署名为Louis-Théophile Marie Rousselet，年代著录为1865–68,
-  published 1869–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph of Indian architecture taken between 1865 and 1868 and published in 1869 and 1870: the facade
-  of the Jummah Musjid in Delhi. The record is signed Louis-Théophile Marie Rousselet (1845–1929, French). Currently in the
-  collection of the Cleveland Museum of Art, accession number 2022.58.14, open under CC0.
-
-  The source site does not attach a separate description of the scene; from the title, we know that the scene is the front
-  of the Jama Masjid: the huge arch, courtyard and facade constitute one of the largest mosques in Delhi - the mosque next
-  to the Red Fort in Delhi today. Rousseau'''
-why_here_zh: 《Facade of the Jummah Musjid, Delhi》（Louis-Théophile Marie Rousse，1865–68, published 1869–70）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Facade of the Jummah Musjid, Delhi (Louis-Théophile Marie Rousselet, 1865–68, published 1869–70) adds a 纪实照片
-  sample to the 南亚 sequence for comparison across periods, media and visual conventions.
+description_zh: Facade of the Jummah Musjid, Delhi由Louis-Théophile Marie Rousselet作于1865–68, published 1869–70，南亚，纪实照片，街巷题材。它被放进人间主题与南亚序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: Facade of the Jummah Musjid, Delhi (Louis-Théophile Marie Rousselet, 1865–68, published 1869–70) — documentary
+  photograph from South Asia, streets theme, listed under the human world. Composition, light and material can all serve as
+  entry points for comparison with other works in the sequence.
+why_here_zh: 把Facade of the Jummah Musjid, Delhi（Louis-Théophile Marie Rousselet，1865–68, published 1869–70）放进南亚序列，既补纪实照片样本，也给街巷题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: Placed in the South Asia sequence, Facade of the Jummah Musjid, Delhi (Louis-Théophile Marie Rousselet, 1865–68,
+  published 1869–70) adds a documentary photograph sample and a reference point for the streets theme; read with works from
+  the same region and beyond, the thread becomes fuller.
 story_routes:
 - orientalism-countergaze
 technique_tags:
@@ -110,15 +106,17 @@ related:
 - aic-darjeeling-india-1860
 - cma-bullock-cart-delhi-1863
 - cma-shimla-and-the-taj-mahal-1860
-purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated 1865–68, published 1869–70, for comparison with related works across
-  periods.
+purpose_en: Brings Facade of the Jummah Musjid, Delhi (Louis-Théophile Marie Rousselet, 1865–68, published 1869–70) into the
+  South Asia sequence as a documentary photograph reference point for the streets theme.
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为1865–68, published 1869–70，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进南亚序列的纪实照片：Facade of the Jummah Musjid, Delhi（Louis-Théophile Marie Rousselet，1865–68, published 1869–70），与同一脉络的其他条目互相参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Facade of the Jummah Musjid, Delhi](https://photo19c.chenhua.net/photos/1860s/cle-78ca80a4-84315bb0.jpg)

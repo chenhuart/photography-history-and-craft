@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Books-aj.svg_aj_ashton_01.png
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:RodneyKingMemorial1_(7400273644).jpg
 chapters:
 - title: 缘起
   text: 1991年3月3日晚上，处于假释期间的罗德尼·金在洛杉矶的朋友家中观看了一场棒球比赛并喝下三大瓶烈性杜松子酒。比赛结束后，他和另外两名黑人朋友一共三人同乘一辆车向西开上了210号高速公路。凌晨12点30分，加利福尼亚州公路巡逻队的蒂姆·辛格和梅拉尼·辛格夫妇发现了行驶在他们身后的三人，并发现他们的行驶速度超过了每小时110
@@ -43,9 +45,10 @@ chapters:
     caption: 罗德尼·金 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 83
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 罗德尼·金（英语：Rodney Glen King，1965年4月2日—2012年6月17日），非裔美国人，出生于加利福尼亚首府沙加缅度。1991年3月3日，因超速被洛杉矶警方追逐，被截停后拒捕袭警，遭到警方用警棍暴力制服，1992年，法院判决逮捕罗德尼·金的四名白人警察（斯特西·孔恩、劳伦斯·鲍威尔、希欧多尔·布里森诺、蒂莫西·温迪）无罪，从而引发了1992年洛杉矶暴动。 罗德尼·金曾因为家庭暴力于1987年7月27日被判处缓刑。1989年11月3日，他因为用轮胎拆卸工具抢劫了一家便利商店200美元并打伤店员而被以抢劫罪判处2年有期徒刑。因为在狱中的表现良好，他于1990年12月27日被保释，监外服刑，条件之一是不能饮酒。

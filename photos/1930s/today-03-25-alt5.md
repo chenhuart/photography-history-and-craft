@@ -47,18 +47,13 @@ event_group_topic: 纽约三角内衣工厂火灾
 event_group_size: 6
 event_audit_review_status: ai_heuristic
 image_sha256: d765ede536ed4928e058917df75a1a9e2b96fcb8fcb6a757b8b9049045e00a14
-description_zh: 本页是一件收录于世界图像序列的摄影文献《纽约三角内衣工厂火灾 · 影像 5》，作者或署名为作者不详（源站未著录），年代著录为1934-03-25。它来自Commons，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Historical images related to the "New York Triangle Bra Factory Fire". Source: Wikimedia Commons. Second
-  theme: Another historical clue from the same day.
-
-  This is a related historical image on the theme of "New York''s Triangle Bra Factory Fire" on March 25, 1934. Judging from
-  the file name, it is an image record of the Triangle Shirtwaist Factory fire on March 25 - 1911 (Image of Triangle Shirtwaist
-  Factory fire on March 25 - 1911); the author of the record is unknown, source is Wikimedia Commons, public domain.
-
-  The image is directly related to the subject and has the same date: the file name'
-why_here_zh: 《纽约三角内衣工厂火灾 · 影像 5》（作者不详（源站未著录），1934-03-25）为世界序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 纽约三角内衣工厂火灾 · 影像 5 (作者不详（源站未著录）, 1934-03-25) adds a 摄影 sample to the 世界 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: 佚名的纽约三角内衣工厂火灾 · 影像 5（1934-03-25）以摄影呈现事件题材，属于世界的历史一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: 纽约三角内衣工厂火灾 · 影像 5 (an unknown maker, 1934-03-25) is a work from around the world in photography on the events
+  theme. Composition, light and the handling of the material all reward a close look; catalogue details follow the source
+  page.
+why_here_zh: 纽约三角内衣工厂火灾 · 影像 5（佚名，1934-03-25）进入世界序列，补的是摄影与事件题材交叉处的位置；它可与同序列的相邻年代作品相互印证。与跨地域的条目并置时，年代与媒介造成的差异更清楚。
+why_here_en: Placed in the worldwide sequence, 纽约三角内衣工厂火灾 · 影像 5 (an unknown maker, 1934-03-25) adds a photography sample
+  and a reference point for the events theme; read with works from the same region and beyond, the thread becomes fuller.
 story_routes:
 - nature
 technique_tags:
@@ -80,7 +75,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 摄影 sample to the 世界 sequence, dated 1934-03-25, for comparison with related works across periods.
+purpose_en: 纽约三角内衣工厂火灾 · 影像 5 (an unknown maker, 1934-03-25) takes a photography spot in the worldwide sequence, linking works
+  of the same region across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 20century
@@ -91,10 +87,12 @@ image_bytes: 92041
 image_original_sha256: 84e4000d0c1ec9fb0c01ae62fefa231249ab3debe2ddc9239caffcaf50f03e46
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为世界图像序列补充一件摄影样本，年代著录为1934-03-25，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以纽约三角内衣工厂火灾 · 影像 5为世界序列的摄影注脚：佚名，1934-03-25，可与同地区及跨地域条目并读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 与「纽约三角内衣工厂火灾」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。

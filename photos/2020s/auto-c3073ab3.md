@@ -80,17 +80,12 @@ note: '一帧 2021 年 2 月的影像：毅力号火星车着陆过程中的「�
   看这帧影像先找缆绳：一根绳子把两台机器连在一起——火星着陆最「细」的一根线，承载着最重的一步。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《Perseverance Landing Skycrane》，作者或署名为NASA，年代著录为2021。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An image from February 2021: the "Skycrane" stage during the landing of the Perseverance Mars rover. The
-  source station record stated that this is a high-resolution still image, from the landing video taken by multiple cameras.
-  The camera was installed on the descent stage. The shooting date was February 18, 2021. The record is signed NASA and is
-  in the public domain.
-
-  The aerial crane is a key design for the landing of Perseverance: the descent stage hovers, uses a cable to lower the rover
-  to the ground, and then flies away and crashes on its own - the rover does not carry a reverse thrust roc'
-why_here_zh: 《Perseverance Landing Skycrane》（NASA，2021）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Perseverance Landing Skycrane (NASA, 2021) adds a 航天影像 sample to the 太空 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: Perseverance Landing Skycrane（NASA，2021）为太空的航天影像作品，题材属街巷，与同序列的人间主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: Perseverance Landing Skycrane (NASA, 2021) — spaceflight image from space, streets theme, listed under the
+  human world. Composition, light and material can all serve as entry points for comparison with other works in the sequence.
+why_here_zh: NASA的Perseverance Landing Skycrane（2021）出现在太空序列，凭的是航天影像的质地与街巷的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。
+why_here_en: The space sequence keeps Perseverance Landing Skycrane (NASA, 2021) for its spaceflight image handling of the
+  streets theme; set beside neighbouring periods in the same sequence, both change and continuity come into view.
 story_routes:
 - baroque-global
 technique_tags:
@@ -112,14 +107,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 2021, for comparison with related works across periods.
+purpose_en: Brings Perseverance Landing Skycrane (NASA, 2021) into the space sequence as a spaceflight image reference point
+  for the streets theme.
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为2021，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为太空序列添一件航天影像：Perseverance Landing Skycrane，NASA，2021——可与跨年代条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Perseverance Landing Skycrane](https://photo21c.chenhua.net/photos/2020s/auto-c3073ab3-aff0c6be.jpg)

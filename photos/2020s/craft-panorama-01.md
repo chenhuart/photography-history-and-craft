@@ -70,17 +70,16 @@ note: '一张 2026 年 4 月 25 日中午拍摄的照片：死亡谷扎布里斯
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 1ac7881195acf8baeca152766653802d25ed757d4ea57d4334e34028e2cfd5ca
-description_zh: 本页是一件收录于北美图像序列的彩色照片文献《死亡谷全景》，作者或署名为Christian David，年代著录为2026-04-25 12:10:20。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo taken at noon on April 25, 2026: a panoramic view of Zabriskie Point in Death Valley, photographed
-  by Christian David, licensed under CC BY-SA 4.0; the source site title is fully documented: Death Valley National Park,
-  California, Zabriskie Point panorama.
-
-  The original note reads "The layers of the wasteland can only be unfolded in the banner": multiple frames spell out a wide-angle
-  view. Panoramic splicing uses multiple frames to synthesize a wide picture - the wasteland of Death Valley and the sea arches
-  of Iceland both require ultra-wide viewing angles; the difficulty of splicing is'
-why_here_zh: 《死亡谷全景》（Christian David，2026-04-25 12:10:20）为北美序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Badlands from Zabriskie Point, panorama, Death Valley National Park, C (Christian David, 2026-04-25 12:10:20)
-  adds a 彩色照片 sample to the 北美 sequence for comparison across periods, media and visual conventions.
+description_zh: Christian David的Badlands from Zabriskie Point, panorama, Death Valley National Park, California.jpg（2026-04-25
+  12:10:20）以彩色照片呈现风景题材，属于北美的技艺一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: 'Badlands from Zabriskie Point, panorama, Death Valley National Park, California.jpg (Christian David, 2026-04-25
+  12:10:20) is executed in colour photograph and belongs to the landscape theme of North America. There is much to compare:
+  the placing of the subject, the handling of empty space and the texture of the material.'
+why_here_zh: 在北美序列中，Badlands from Zabriskie Point, panorama, Death Valley National Park, California.jpg（Christian David，2026-04-25
+  12:10:20）被当作彩色照片与风景题材的样本使用；同地区与跨地域条目都可与它对照，摄影传统在不同年代的变化由此显形。
+why_here_en: The North America sequence keeps Badlands from Zabriskie Point, panorama, Death Valley National Park, California.jpg
+  (Christian David, 2026-04-25 12:10:20) for its colour photograph handling of the landscape theme; set beside neighbouring
+  periods in the same sequence, both change and continuity come into view.
 story_routes:
 - africa-latinamerica-oceania
 technique_tags:
@@ -102,7 +101,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 北美 sequence, dated 2026-04-25 12:10:20, for comparison with related works across periods.
+purpose_en: Badlands from Zabriskie Point, panorama, Death Valley National Park, California.jpg (Christian David, 2026-04-25
+  12:10:20) takes a colour photograph spot in the North America sequence, linking works of the same region across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -113,10 +113,13 @@ image_bytes: 126273
 image_original_sha256: 988835ab3e53ddfabaf121af04bbd3ecc923451475e118343b41165317c450e6
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件彩色照片样本，年代著录为2026-04-25 12:10:20，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 北美序列又多了一件彩色照片：Badlands from Zabriskie Point, panorama, Death Valley National Park, California.jpg（Christian David，2026-04-25
+  12:10:20），可与风景题材的其他作品对照。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

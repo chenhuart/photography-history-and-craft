@@ -85,18 +85,14 @@ note: '一张 1969 年 7 月 20 日的航天影像：宇航员埃德温·奥尔�
   看这张影像先看梯子与脚步：奥尔德林在梯子上的位置、月面的颗粒——人类在另一个星球上的第一级台阶，就拍在这一帧；哈苏相机的胶片把每一步都留在 70 毫米底片上，登月影像以此传世。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《Astronaut Edwin Aldrin descends the Lunar Module ladder, AS11-40-5868》，作者或署名为Neil A.
-  Armstrong，年代著录为1969。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A spaceflight image of July 20, 1969: Astronaut Edwin E. Buzz Aldrin Jr. descends the lunar module ladder
-  to the moon for the first time - taken by the Apollo 11 Hasselblad camera (Film Module 40/S). Image number AS11-40-5868,
-  attributed to Neil A. Armstrong, public domain via Wikimedia Commons. The NASA publication "Lunar Photographs from Apollos
-  8, 10, and 11" (1971) records this picture: Aldrin walked down the lunar module ladder and set foot on the moon for the
-  first time.
-
-  Aldrin followed Armstrong down the module and became the second person to set foot on the moon; this photo was taken b'
-why_here_zh: 《Astronaut Edwin Aldrin descends the Lunar Module l》（Neil A. Armstrong，1969）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Astronaut Edwin Aldrin descends the Lunar Module ladder, AS11-40-5868 (Neil A. Armstrong, 1969) adds a 航天影像 sample
-  to the 太空 sequence for comparison across periods, media and visual conventions.
+description_zh: Astronaut Edwin Aldrin descends the Lunar Module ladder, AS11-40-5868（Neil A. Armstrong，1969）以航天影像完成，属于太空的远方题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: Astronaut Edwin Aldrin descends the Lunar Module ladder, AS11-40-5868 (Neil A. Armstrong, 1969) is a spaceflight
+  image work from space, belonging to the distance theme under the cosmos. Look first at how the subject is arranged and how
+  the surface of the spaceflight image is handled; title, maker and date follow the source record.
+why_here_zh: Astronaut Edwin Aldrin descends the Lunar Module ladder, AS11-40-5868归入太空序列，着眼点在航天影像与远方两个面向：1969的这件作品可与同序列跨时段条目对照，也让太空摄影的脉络多一个坐标。
+why_here_en: Neil A. Armstrong's Astronaut Edwin Aldrin descends the Lunar Module ladder, AS11-40-5868 (1969) appears in the
+  space sequence for the texture of its spaceflight image and its handling of the distance theme; placed with works from other
+  periods, lines of continuity and break become clearer.
 story_routes:
 - mountains-landscape
 technique_tags:
@@ -118,14 +114,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1969, for comparison with related works across periods.
+purpose_en: Astronaut Edwin Aldrin descends the Lunar Module ladder, AS11-40-5868 (Neil A. Armstrong, 1969) fills a spaceflight
+  image place in the space sequence, allowing comparison of composition and materials.
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1969，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Astronaut Edwin Aldrin descends the Lunar Module ladder, AS11-40-5868为太空序列的航天影像注脚：Neil A. Armstrong，1969，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Astronaut Edwin Aldrin descends the Lu](https://photo20c.chenhua.net/photos/1960s/auto-961b5daa-c20d0b08.jpg)

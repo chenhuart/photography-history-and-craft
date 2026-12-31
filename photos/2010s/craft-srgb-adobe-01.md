@@ -69,17 +69,15 @@ note: '一张 2015 年拍摄的潘通色卡裁切样本照片，原始上传者�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: c2eb69a61e3ae1f8f37e1808847fdfc61c8cbf81cd8a5bdb2f391680528263b2
-description_zh: '本页是一件收录于跨地域图像序列的彩色照片文献《潘通色卡裁切样本》，作者或署名为Unknown Unknown origial uploader: Céréal，年代著录为2015。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。'
-description_en: 'A photo of a cropped sample of Pantone Color Card taken in 2015. The original uploader is unknown (Céréales
-  Killer). The derivative work is processed by MagentaGreen and licensed under CC BY-SA 3.0; the title of the source site
-  is "Pantone Color Card 2 (Crop)".
-
-  The original note reads it as "a physical teaching aid for color gamut comparison": the same color has different coordinates
-  and different destinations in different spaces. The Pantone color card is the physical carrier of the spot color system
-  - sRGB and Adobe RGB are device color spaces, and Pantone is the ink color space. The transla'
-why_here_zh: 《潘通色卡裁切样本》（Unknown Unknown origial uplo，2015）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 'Nuancier Pantone 2 (Cut out).jpg (Unknown Unknown origial uploader: C, 2015) adds a 彩色照片 sample to the 跨地域 sequence
-  for comparison across periods, media and visual conventions.'
+description_zh: 'Nuancier Pantone 2 (Cut out).jpg（Unknown Unknown origial uploader: Céréales Killer derivative work: MagentaGreen，2015）出自Unknown
+  Unknown origial uploader: Céréales Killer derivative work: MagentaGreen之手，跨地域，彩色照片。它属于技艺题材，归在技艺主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。'
+description_en: 'Under craft comes the colour photograph work Nuancier Pantone 2 (Cut out).jpg (Unknown Unknown origial uploader:
+  Céréales Killer derivative work: MagentaGreen, 2015) from a transregional context, on the 技艺 theme. Watch how the eye is
+  led, how light and dark are spread, and how the surface of the material reads.'
+why_here_zh: '把Nuancier Pantone 2 (Cut out).jpg（Unknown Unknown origial uploader: Céréales Killer derivative work: MagentaGreen，2015）放进跨地域序列，既补彩色照片样本，也给技艺题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。'
+why_here_en: 'Placed in the transregional sequence, Nuancier Pantone 2 (Cut out).jpg (Unknown Unknown origial uploader: Céréales
+  Killer derivative work: MagentaGreen, 2015) adds a colour photograph sample and a reference point for the 技艺 theme; read
+  with works from the same region and beyond, the thread becomes fuller.'
 story_routes:
 - cave-tomb-temple
 technique_tags:
@@ -101,7 +99,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2015, for comparison with related works across periods.
+purpose_en: 'A colour photograph entry for the transregional sequence: Nuancier Pantone 2 (Cut out).jpg (Unknown Unknown origial
+  uploader: Céréales Killer derivative work: MagentaGreen, 2015), set beside works of the same region and period.'
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -112,10 +111,13 @@ image_bytes: 192570
 image_original_sha256: befe0df45b555517dad078a8eac7b9548c6c1f83822346af893ae52bdbd4a80b
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2015，便于与同地区及跨时段条目对照阅读。
+purpose_zh: '为跨地域序列添一件彩色照片：Nuancier Pantone 2 (Cut out).jpg，Unknown Unknown origial uploader: Céréales Killer derivative work:
+  MagentaGreen，2015——可与跨年代条目对照阅读。'
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

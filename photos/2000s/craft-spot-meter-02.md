@@ -69,16 +69,14 @@ note: '一张 2009 年 9 月 12 日由 George Rex from London 拍摄的 Sangamo 
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: d419b44e2a0f5c81c95a6e752d4cbdfcb80fbf5c1665b7f5149ec7c7c7230cb2
-description_zh: 本页是一件收录于北美图像序列的彩色照片文献《Weston Master V 测光表》，作者或署名为George Rex from London, England，年代著录为2009-09-12 12:44。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo of the Sangamo Weston Master V light meter taken by George Rex from London on 12 September 2009:
-  Record source Wikimedia Commons, licensed under CC BY-SA 2.0. The picture shows the Weston Master V light meter - powered
-  by a selenium photovoltaic cell, it can work without batteries. It is a classic tool in the film era. The selenium photovoltaic
-  cell converts light energy directly into current and does not rely on batteries. Its disadvantage is that it has limited
-  response to low light, but "never runs out of power" is its selling point. The light meter losing its chain at critical
-  mome'
-why_here_zh: 《Weston Master V 测光表》（George Rex from London, Engl，2009-09-12 12:44）为北美序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: My Weston Master V (3912298288).jpg (George Rex from London, England, 2009-09-12 12:44) adds a 彩色照片 sample to
-  the 北美 sequence for comparison across periods, media and visual conventions.
+description_zh: My Weston Master V (3912298288).jpg（George Rex from London, England，2009-09-12 12:44）为北美的彩色照片作品，题材属技艺，与同序列的技艺主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: 'My Weston Master V (3912298288).jpg (George Rex from London, England, 2009-09-12 12:44) sits under craft:
+  North America, colour photograph, 技艺 theme. It can be set against works on the 技艺 theme from other periods to see how a
+  different colour photograph treats the same subject.'
+why_here_zh: 北美序列用My Weston Master V (3912298288).jpg（George Rex from London, England，2009-09-12 12:44）来代表彩色照片在技艺题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: In the North America sequence, My Weston Master V (3912298288).jpg (George Rex from London, England, 2009-09-12
+  12:44) is used as a colour photograph sample of the 技艺 theme; entries from the same region and from elsewhere can be set
+  against it, making shifts in photography tradition visible.
 story_routes:
 - pilgrimage-trade-colonization
 technique_tags:
@@ -100,7 +98,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 北美 sequence, dated 2009-09-12 12:44, for comparison with related works across periods.
+purpose_en: Within the North America sequence, My Weston Master V (3912298288).jpg (George Rex from London, England, 2009-09-12
+  12:44) provides a colour photograph point of comparison on the 技艺 theme.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -111,10 +110,12 @@ image_bytes: 222559
 image_original_sha256: 81cc170488f9b0d511106bb4d283618779d8122056a735c4b02d06c6d14222cc
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件彩色照片样本，年代著录为2009-09-12 12:44，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 北美序列的一件彩色照片样本：My Weston Master V (3912298288).jpg，2009-09-12 12:44，可与同地区及跨时段的技艺题材作品对照。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

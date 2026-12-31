@@ -75,19 +75,14 @@ note: '一张约 1860 年的摄影影像：法国演员 Pierre Bocage 与友人�
   看这张照片先看两个人的位置关系与衣着——合影的次序与距离，往往比表情更能说明关系；再看背景是否简单，那是早期肖像的典型布置。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Portrait of the Actor Pierre Bocage and Friend》，作者或署名为Jean-Baptiste Émile Colliau，年代著录为c.
-  1860。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photographic image circa 1860: French actor Pierre Bocage poses with friends. Recorded as Jean-Baptiste
-  Émile (Eugène) Colliau (French, 1826–1884), now in the collection of the Cleveland Museum of Art (no. 1999.21), open under
-  CC0.
-
-  The source standing recording is minimalist, and the details of the picture are yet to be verified; as can be seen from
-  the title, this is a double portrait: the actor and his friend are placed side by side in the mirror, which is a common
-  commemorative group photo of that era. The 1860s was the period when photography became commercialized - cameras moved from
-  la'
-why_here_zh: 《Portrait of the Actor Pierre Bocage and Friend》（Jean-Baptiste Émile Colliau，c. 1860）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Portrait of the Actor Pierre Bocage and Friend (Jean-Baptiste Émile Colliau, c. 1860) adds a 纪实照片 sample to the
-  跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: Portrait of the Actor Pierre Bocage and Friend（Jean-Baptiste Émile Colliau，c. 1860）——跨地域的纪实照片，面孔题材，列在人间主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: 'Portrait of the Actor Pierre Bocage and Friend (Jean-Baptiste Émile Colliau, c. 1860) is executed in documentary
+  photograph and belongs to the faces theme of transregional. There is much to compare: the placing of the subject, the handling
+  of empty space and the texture of the material.'
+why_here_zh: 把Portrait of the Actor Pierre Bocage and Friend（Jean-Baptiste Émile Colliau，c. 1860）放进跨地域序列，既补纪实照片样本，也给面孔题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: 'Adding Portrait of the Actor Pierre Bocage and Friend (Jean-Baptiste Émile Colliau, c. 1860) to the transregional
+  sequence has to do with documentary photograph and faces: it gives this thread one more comparable work and gives transregional
+  comparison a foothold.'
 story_routes:
 - war-disaster-witness
 technique_tags:
@@ -109,14 +104,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated c. 1860, for comparison with related works across periods.
+purpose_en: Portrait of the Actor Pierre Bocage and Friend (Jean-Baptiste Émile Colliau, c. 1860) fills a documentary photograph
+  place in the transregional sequence, allowing comparison of composition and materials.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为c. 1860，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Portrait of the Actor Pierre Bocage and Friend——跨地域序列中的纪实照片条目（c. 1860），供与同地区及跨区域的面孔题材作品对读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Portrait of the Actor Pierre Bocage and Friend](https://photo19c.chenhua.net/photos/1860s/cle-c1b2f953-03911e16.jpg)

@@ -53,18 +53,12 @@ event_group_topic: 得克萨斯农工大学
 event_group_size: 18
 event_audit_review_status: ai_heuristic
 image_sha256: de53a6e9ca2bc1acea310f9604bcb0a30a03de1ff54e49f25df057b3bf438844
-description_zh: 本页是一件收录于世界图像序列的摄影文献《得克萨斯农工大学 · 影像 1》，作者或署名为NASA，年代著录为1999-11-18。它来自Commons，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Historical images related to "Texas A&M University". Source: Wikimedia Commons. Second theme: Another historical
-  clue from the same day.
-
-  This picture is not directly related to the 1999-11-18 "Texas A&M University" theme: Judging from the file name, it is a
-  portrait of astronaut Michael E. Fossum released by NASA. Attribution of record NASA, source Wikimedia Commons, public domain.
-
-  It belongs to the space agency''s archival images: NASA takes official portraits of registered astronauts for mission records
-  and public records. The relationship between the image and the subject can only be marked'
-why_here_zh: 《得克萨斯农工大学 · 影像 1》（NASA，1999-11-18）为世界序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 得克萨斯农工大学 · 影像 1 (NASA, 1999-11-18) adds a 摄影 sample to the 世界 sequence for comparison across periods, media and
-  visual conventions.
+description_zh: NASA的得克萨斯农工大学 · 影像 1（1999-11-18）以摄影呈现事件题材，属于世界的历史一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: '得克萨斯农工大学 · 影像 1 (NASA, 1999-11-18) is executed in photography and belongs to the events theme of worldwide.
+  There is much to compare: the placing of the subject, the handling of empty space and the texture of the material.'
+why_here_zh: 选入得克萨斯农工大学 · 影像 1，是为了给世界序列的事件题材补一件摄影（NASA，1999-11-18）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: '得克萨斯农工大学 · 影像 1 (NASA, 1999-11-18) joins the worldwide sequence because it pairs photography with the events
+  theme: it can be read against entries from other periods and other regions alike.'
 story_routes:
 - baroque-global
 technique_tags:
@@ -86,7 +80,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 摄影 sample to the 世界 sequence, dated 1999-11-18, for comparison with related works across periods.
+purpose_en: Within the worldwide sequence, 得克萨斯农工大学 · 影像 1 (NASA, 1999-11-18) provides a photography point of comparison on
+  the events theme.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 20century
@@ -97,10 +92,12 @@ image_bytes: 293072
 image_original_sha256: 993d1d85e56e497912738318379dfdc82366fd07890724d16e10db330dbef414
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为世界图像序列补充一件摄影样本，年代著录为1999-11-18，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 1999-11-18的世界摄影参照：得克萨斯农工大学 · 影像 1，可与相邻时段的作品并置阅读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 与「得克萨斯农工大学」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。

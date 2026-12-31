@@ -81,17 +81,14 @@ note: '一张 1956 年的纪实照片：英国蒙矛斯（Monmouth）的 Priory 
   1956 年的合影成了地方档案，蒙矛斯的小学校史因此多了一页。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Priory Street School for boys, class of 1956》，作者或署名为Gardiner & James Families，年代著录为1956。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1956 documentary photo of a class group photo at Priory Street Boys'' School in Monmouth, England. Record
-  from the Gardiner & James Family Archive, image public domain via Wikimedia Commons.
-
-  In a small town school in England in 1956, the class photo was a standard record of the school year: students were seated
-  according to height, teachers were in the middle, and the background was mostly campus buildings. These photos, preserved
-  by the Gardiner and James families and put into public circulation, belong to the intersection of family memories and local
-  archives—the children in a class photo a'
-why_here_zh: 《Priory Street School for boys, class of 1956》（Gardiner & James Families，1956）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Priory Street School for boys, class of 1956 (Gardiner & James Families, 1956) adds a 纪实照片 sample to the 跨地域
-  sequence for comparison across periods, media and visual conventions.
+description_zh: 跨地域的人间主题下收有面孔题材的纪实照片作品Priory Street School for boys, class of 1956（Gardiner & James Families，1956）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: Priory Street School for boys, class of 1956 (Gardiner & James Families, 1956) is a documentary photograph
+  work from a transregional context on the faces theme, set with the human world works of the sequence. Begin with the overall
+  layout, then move to local detail and surface.
+why_here_zh: 给跨地域序列添上Priory Street School for boys, class of 1956（Gardiner & James Families，1956），理由与纪实照片和面孔有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: Gardiner & James Families's Priory Street School for boys, class of 1956 (1956) appears in the transregional
+  sequence for the texture of its documentary photograph and its handling of the faces theme; placed with works from other
+  periods, lines of continuity and break become clearer.
 story_routes:
 - landscape-empire-survey
 technique_tags:
@@ -113,14 +110,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1956, for comparison with related works across periods.
+purpose_en: Adds Priory Street School for boys, class of 1956 (Gardiner & James Families, 1956) to the transregional sequence
+  as a documentary photograph sample for comparison across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1956，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Priory Street School for boys, class of 1956（Gardiner & James Families，1956）放进跨地域摄影的面孔线索，与同序列的纪实照片作品互相参看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Priory Street School for boys, class o](https://photo20c.chenhua.net/photos/1950s/auto-e909a8b1-157ca00d.jpg)

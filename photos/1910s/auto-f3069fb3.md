@@ -78,17 +78,14 @@ note: '一张约 1910 年 9 月的纪实照片：中国铁路的特别客车。�
   来源为维基共享资源，公有领域。看这张照片先注意客车车厢的形制与车站环境：车窗、包厢与站台设施的细节，能反映 1910 年代铁路客运的标准配置——照片拍下的是一节车厢，也是铁路作为现代基础设施的早期样貌；注意车厢的装饰等级，那是特别客车的身份标识。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于中国图像序列的纪实照片文献《A special coach of Taiwan, China Railway 1910》，作者或署名为作者不详（源站未著录），年代著录为1910。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo, circa September 1910: China Railway''s special coaches. Record without authorship, from
-  the second volume of "History of Railways in China", Ministry of Railways, Bureau of Transportation, Governor-General, Taiwan
-  (Tokyo: Kondo Shoten Letterpress Department, 1910), open to the public domain via Wikimedia Commons.
-
-  Around 1910, the railways in Taiwan, China, continued to expand under the management of the Railway Ministry of the Governor-General.
-  Special coaches were temporary or special trains, often used for VIP travel and special transportation. This photo is from
-  an offic'
-why_here_zh: 《A special coach of Taiwan, China Railway 1910》（作者不详（源站未著录），1910）为中国序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: A special coach of Taiwan, China Railway 1910 (作者不详（源站未著录）, 1910) adds a 纪实照片 sample to the 中国 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: A special coach of Taiwan, China Railway 1910由佚名作于1910，中国，纪实照片，街巷题材。它被放进人间主题与中国序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: 'A special coach of Taiwan, China Railway 1910 (an unknown maker, 1910) sits under the human world: China,
+  documentary photograph, streets theme. It can be set against works on the streets theme from other periods to see how a
+  different documentary photograph treats the same subject.'
+why_here_zh: 给中国序列添上A special coach of Taiwan, China Railway 1910（佚名，1910），理由与纪实照片和街巷有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: 'Adding A special coach of Taiwan, China Railway 1910 (an unknown maker, 1910) to the China sequence has to do
+  with documentary photograph and streets: it gives this thread one more comparable work and gives transregional comparison
+  a foothold.'
 story_routes:
 - africa-latinamerica-oceania
 technique_tags:
@@ -110,14 +107,17 @@ related:
 - curated-chn-1900-a-cantonese-boat-girl-john-thoms-649d5c
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
-purpose_en: Adds a 纪实照片 sample to the 中国 sequence, dated 1910, for comparison with related works across periods.
+purpose_en: 'A documentary photograph entry for the China sequence: A special coach of Taiwan, China Railway 1910 (an unknown
+  maker, 1910), set beside works of the same region and period.'
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件纪实照片样本，年代著录为1910，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 1910的中国纪实照片参照：A special coach of Taiwan, China Railway 1910，可与相邻时段的作品并置阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

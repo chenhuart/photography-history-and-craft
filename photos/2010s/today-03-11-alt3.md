@@ -49,19 +49,14 @@ event_group_topic: 2011年日本東北地方太平洋近海地震
 event_group_size: 6
 event_audit_review_status: ai_heuristic
 image_sha256: 877d7947bd8a4ff1f29862163b24ab3dce359db2c7dee4633789e43bc20346de
-description_zh: 本页是一件收录于世界图像序列的摄影文献《2011年日本東北地方太平洋近海地震 · 影像 3》，作者或署名为作者不详（源站未著录），年代著录为2010-03-11。它来自Commons，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Historical images related to the "2011 Tohoku Japan Pacific Offshore Earthquake". Source: Wikimedia Commons.
-  Second theme: Another historical clue from the same day.
-
-  This is a historical image related to the theme anchor 2010-03-11 "2011 Tohoku Japan Pacific Offshore Earthquake": Inferred
-  from the file name, it is a NOAA (National Oceanic and Atmospheric Administration) image record of energy losses in Sendai
-  (Energylhvpd9-05) - possibly a diagram/image of post-earthquake infrastructure or energy systems. Record author unknown,
-  public domain.
-
-  The relationship between the two is "disaster conse'
-why_here_zh: 《2011年日本東北地方太平洋近海地震 · 影像 3》（作者不详（源站未著录），2010-03-11）为世界序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 2011年日本東北地方太平洋近海地震 · 影像 3 (作者不详（源站未著录）, 2010-03-11) adds a 摄影 sample to the 世界 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: 2011年日本東北地方太平洋近海地震 · 影像 3（佚名，2010-03-11）是世界的一件摄影作品，题材属事件，归在历史主题之下。看的时候可留意它怎样安排画面主体、如何处理摄影的表面与层次；题名、作者与年代均依来源页著录。
+description_en: '2011年日本東北地方太平洋近海地震 · 影像 3 (an unknown maker, 2010-03-11) sits under history: worldwide, photography, events
+  theme. It can be set against works on the events theme from other periods to see how a different photography treats the
+  same subject.'
+why_here_zh: 2011年日本東北地方太平洋近海地震 · 影像 3（佚名，2010-03-11）被收进世界序列，看重的是它的摄影质地与事件题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: In the worldwide sequence, 2011年日本東北地方太平洋近海地震 · 影像 3 (an unknown maker, 2010-03-11) is used as a photography
+  sample of the events theme; entries from the same region and from elsewhere can be set against it, making shifts in photography
+  tradition visible.
 story_routes:
 - pilgrimage-trade-court
 technique_tags:
@@ -83,7 +78,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 摄影 sample to the 世界 sequence, dated 2010-03-11, for comparison with related works across periods.
+purpose_en: Adds an unknown maker's 2011年日本東北地方太平洋近海地震 · 影像 3 (2010-03-11) to the worldwide sequence as a further photography
+  sample to read alongside related works.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -94,10 +90,12 @@ image_bytes: 185709
 image_original_sha256: a56a8a2acdd54fc77ab1fc22491e4974029df00e89c538436124663be61eb783
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为世界图像序列补充一件摄影样本，年代著录为2010-03-11，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 2011年日本東北地方太平洋近海地震 · 影像 3——世界序列中的摄影条目（2010-03-11），供与同地区及跨区域的事件题材作品对读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 与「2011年日本東北地方太平洋近海地震」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。

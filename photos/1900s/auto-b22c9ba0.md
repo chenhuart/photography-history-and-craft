@@ -77,17 +77,14 @@ note: '一张约 1900 年的纪实照片：秘鲁探险家、农夫 Agustín Liz
   年代安第斯地区知识分子的肖像形制；再想他与马丘比丘的关系，那是秘鲁考古史里常被忽略的一环。Lizárraga 作为当地农夫向导，在 1911 年把 Bingham 一行带上山顶，却在秘鲁叙事里长期被边缘化。这张肖像让他的形象先于考古叙事留存下来，是秘鲁学界重新讲述发现史时常用的一张脸。安第斯地区的农夫肖像在世纪之交多由旅行摄影师拍摄，用于出版物与收藏。这张照片的刊出渠道是西班牙报纸，说明人物形象已经跨过大西洋进入伊比利亚媒体的视野。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于中南美图像序列的纪实照片文献《Retrato de Agustin Lizarraga》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo circa 1900: Portrait of Peruvian explorer and farmer Agustín Lizárraga. The author of
-  the record is unknown. It was published by the Spanish newspaper El País. It is open to Wikimedia Commons and is in the
-  public domain.
-
-  The source account explains the identity of the character: Lizárraga was a Peruvian explorer and farmer, known as the "official
-  discoverer" of Machu Picchu - in 1911 Hiram Bingham had learned about the location of the site before Lizárraga led local
-  residents there. This photo records his image as an adult. When looking at this photo, first pay attention to'
-why_here_zh: 《Retrato de Agustin Lizarraga》（作者不详（源站未著录），1900）为中南美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Retrato de Agustin Lizarraga (作者不详（源站未著录）, 1900) adds a 纪实照片 sample to the 中南美 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: 佚名的Retrato de Agustin Lizarraga（1900）以纪实照片呈现面孔题材，属于中南美的人间一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: Retrato de Agustin Lizarraga (an unknown maker, 1900) is a work from Central and South America in documentary
+  photograph on the faces theme. Composition, light and the handling of the material all reward a close look; catalogue details
+  follow the source page.
+why_here_zh: 给中南美序列添上Retrato de Agustin Lizarraga（佚名，1900），理由与纪实照片和面孔有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: 'Adding Retrato de Agustin Lizarraga (an unknown maker, 1900) to the Central and South America sequence has to
+  do with documentary photograph and faces: it gives this thread one more comparable work and gives transregional comparison
+  a foothold.'
 story_routes:
 - cave-tomb-temple
 technique_tags:
@@ -109,14 +106,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 中南美 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: 'A documentary photograph entry for the Central and South America sequence: Retrato de Agustin Lizarraga (an unknown
+  maker, 1900), set beside works of the same region and period.'
 collection_tier: core
-purpose_zh: 为中南美图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 作为中南美的纪实照片例证，Retrato de Agustin Lizarraga（1900）可与本序列人间主题下的作品并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Retrato de Agustin Lizarraga](https://photo20c.chenhua.net/photos/1900s/auto-b22c9ba0-abd68892.jpg)

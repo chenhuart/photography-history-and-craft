@@ -88,18 +88,16 @@ note: '一张约 1900 年的纪实照片：美国新墨西哥州阿科马普韦�
   看这张照片先数队列的规模与朝向，再看两侧高墙如何把人群夹在中间——墙即建筑，建筑即信仰共同体的边界。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Procession for the Fiesta de San Esteban (Saint Stephen), Acoma Pueblo, ca.1900 》，作者或署名为George
-  Wharton James , 1858—1923，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo from about 1900: the Fiesta de San Esteban parade in Acoma Pueblo, New Mexico, USA. The
-  record is signed by George Wharton James (1858-1923) - he was a photographer and ethnographic recorder who traveled in the
-  southwestern United States in that era. He was famous for photographing the religion and life rituals of the Pueblo Aboriginal
-  people. The work is released under Wikimedia Commons, Public Domain, number CHS-4522.
-
-  The source station description describes: A large group of people marching along the right side of the road between the
-  high pueblo walls on both sides. The'
-why_here_zh: 《Procession for the Fiesta de San Esteban (Saint St》（George Wharton James , 1858—，1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Procession for the Fiesta de San Esteban (Saint Stephen), Acoma Pueblo (George Wharton James , 1858—1923, 1900)
-  adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: Procession for the Fiesta de San Esteban (Saint Stephen), Acoma Pueblo, ca.1900 (CHS-4522)（George Wharton
+  James , 1858—1923，1900）收在人间主题之下，跨地域，纪实照片，街巷题材。它可与同地区及跨年代的街巷题材作品对照，看同一种题材怎样被不同的纪实照片处理。
+description_en: Under the human world comes the documentary photograph work Procession for the Fiesta de San Esteban (Saint
+  Stephen), Acoma Pueblo, ca.1900 (CHS-4522) (George Wharton James , 1858—1923, 1900) from a transregional context, on the
+  streets theme. Watch how the eye is led, how light and dark are spread, and how the surface of the material reads.
+why_here_zh: 在跨地域的街巷题材条目之间，Procession for the Fiesta de San Esteban (Saint Stephen), Acoma Pueblo, ca.1900 (CHS-4522)（George
+  Wharton James , 1858—1923，1900）以纪实照片的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: Procession for the Fiesta de San Esteban (Saint Stephen), Acoma Pueblo, ca.1900 (CHS-4522) (George Wharton James
+  , 1858—1923, 1900) is in the transregional sequence because it turns the streets theme into a documentary photograph image;
+  read with other entries, differences of period and medium come to the fore.
 story_routes:
 - pilgrimage-trade-court
 technique_tags:
@@ -121,14 +119,19 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Procession for the Fiesta de San Esteban (Saint Stephen), Acoma Pueblo, ca.1900 (CHS-4522) (George Wharton James
+  , 1858—1923, 1900) takes a documentary photograph spot in the transregional sequence, linking works of the same region across
+  periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Procession for the Fiesta de San Esteban (Saint Stephen), Acoma Pueblo, ca.1900 (CHS-4522)（George Wharton James
+  , 1858—1923，1900）收入跨地域序列，让纪实照片在这一段年代里有了可比对的一件。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Procession for the Fiesta de San Esteb](https://photo20c.chenhua.net/photos/1900s/auto-6e72acfa-f5cfe3ab.jpg)

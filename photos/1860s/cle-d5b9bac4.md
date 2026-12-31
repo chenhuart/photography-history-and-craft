@@ -73,17 +73,14 @@ note: '一张约 1860 年代的欧洲纪实照片：巴黎凯旋门的影像。�
   看这张照片先找建筑与天空的关系：纪念性建筑的照片多取仰角或正面平视，强调体量；再看周围有没有人流与车流——城市的活力就藏在纪念碑的脚下。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Arc de Triomphe de l'Etoile, Paris》，作者或署名为Édouard Baldus，年代著录为c. 1860s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photograph of Europe circa 1860s: image of the Arc de Triomphe in Paris. Attributed to French
-  photographer Édouard Baldus (1813–1889), now in the collection of the Cleveland Museum of Art (No. 2022.16), available under
-  CC0.
-
-  Baldus was a representative of French official documentary photography in the 1850s and 1860s: he was commissioned by the
-  state to photograph churches, monuments and large-scale projects, using photography as a tool for archiving cultural relics.
-  The Arc de Triomphe is a monument built by Napoleon to commemorate his victory in the war. It was completed in 1836'
-why_here_zh: 《Arc de Triomphe de l'Etoile, Paris》（Édouard Baldus，c. 1860s）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Arc de Triomphe de l'Etoile, Paris (Édouard Baldus, c. 1860s) adds a 纪实照片 sample to the 欧洲 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Arc de Triomphe de l'Etoile, Paris（Édouard Baldus，c. 1860s）出自Édouard Baldus之手，欧洲，纪实照片。它属于街巷题材，归在人间主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: Arc de Triomphe de l'Etoile, Paris (Édouard Baldus, c. 1860s) is a documentary photograph work from Europe,
+  belonging to the streets theme under the human world. Look first at how the subject is arranged and how the surface of the
+  documentary photograph is handled; title, maker and date follow the source record.
+why_here_zh: Arc de Triomphe de l'Etoile, Paris归入欧洲序列，着眼点在纪实照片与街巷两个面向：c. 1860s的这件作品可与同序列跨时段条目对照，也让欧洲摄影的脉络多一个坐标。
+why_here_en: Placed in the Europe sequence, Arc de Triomphe de l'Etoile, Paris (Édouard Baldus, c. 1860s) adds a documentary
+  photograph sample and a reference point for the streets theme; read with works from the same region and beyond, the thread
+  becomes fuller.
 story_routes:
 - workshop-workshop-collector
 technique_tags:
@@ -105,14 +102,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated c. 1860s, for comparison with related works across periods.
+purpose_en: Adds a documentary photograph work to the Europe sequence — Arc de Triomphe de l'Etoile, Paris (Édouard Baldus,
+  c. 1860s) — for comparison with related entries.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为c. 1860s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 欧洲序列的一件纪实照片样本：Arc de Triomphe de l'Etoile, Paris，c. 1860s，可与同地区及跨时段的街巷题材作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Arc de Triomphe de l'Etoile, Paris](https://photo19c.chenhua.net/photos/1860s/cle-d5b9bac4-86f00c9c.jpg)

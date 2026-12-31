@@ -74,17 +74,14 @@ note: '一张约 1855 年的照片，源站题名「Artist with His Palette and 
   看这张照片先找调色板上的颜色与画笔的握法：一张「艺术家」照片的重点不在脸，而在手与工具——1855 年的摄影已经懂得，道具就是身份的注脚；调色板与画笔入镜，等于艺术家在照片里给自己写了一份简历。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Artist with His Palette and Brushes》，作者或署名为作者不详（源站未著录），年代著录为c. 1855。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo from about 1855, titled "Artist with His Palette and Brushes" on the source site. Author unknown,
-  now in the collection of the Cleveland Museum of Art (No. 2002.36), open to CC0.
-
-  "Artist portraits" in the 1850s often used tools to identify themselves: palettes, brushes, and easels were the painter''s
-  "professional business cards"—the artist in the photo was not the person being painted, but the "person painting." This
-  subject appeared after the popularization of photography, which itself shows that photography entered the art circle: photographers
-  and painters captured each other and re'
-why_here_zh: 《Artist with His Palette and Brushes》（作者不详（源站未著录），c. 1855）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Artist with His Palette and Brushes (作者不详（源站未著录）, c. 1855) adds a 纪实照片 sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Artist with His Palette and Brushes（佚名，c. 1855）收在人间主题之下，跨地域，纪实照片，街巷题材。它可与同地区及跨年代的街巷题材作品对照，看同一种题材怎样被不同的纪实照片处理。
+description_en: Artist with His Palette and Brushes (an unknown maker, c. 1855) comes from a transregional context and is
+  made in documentary photograph. It belongs to the streets theme under the human world; read with other entries for differences
+  in composition, light and material.
+why_here_zh: 跨地域序列收下Artist with His Palette and Brushes（佚名，c. 1855），看的是它以纪实照片处理街巷题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: 'Adding Artist with His Palette and Brushes (an unknown maker, c. 1855) to the transregional sequence has to
+  do with documentary photograph and streets: it gives this thread one more comparable work and gives transregional comparison
+  a foothold.'
 story_routes:
 - renaissance-world
 technique_tags:
@@ -106,14 +103,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated c. 1855, for comparison with related works across periods.
+purpose_en: Adds a documentary photograph work to the transregional sequence — Artist with His Palette and Brushes (an unknown
+  maker, c. 1855) — for comparison with related entries.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为c. 1855，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Artist with His Palette and Brushes（佚名，c. 1855）在跨地域序列中占一个纪实照片的位置，便于比较同题材作品的构图与材料。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Artist with His Palette and Brushes](https://photo19c.chenhua.net/photos/1850s/cle-4aabd982-b96a68ea.jpg)

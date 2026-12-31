@@ -85,16 +85,14 @@ note: '一张 1893 年的纪实照片：「Approach and Portico of the Transport
   看这张照片先找门廊的柱式与拱券，再看人群在入口处的集散——场馆照片的看点，是建筑如何引导人流，人流如何印证建筑的尺度。 ——交通馆前的集散空间是世博会的动脉，这张照片记录的就是动脉的入口：门廊、台阶与人流，构成一个展馆的门面经济学。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Approach and Portico of the Transportation Building - Chicago World's Fair 1893》，作者或署名为Aussie~mobs，年代著录为1893。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1893 documentary photo: “Approach and Portico of the Transportation Building – Chicago World’s Fair”—the
-  entrance and portico of the Transportation Building at the Chicago World’s Fair. From the Exhibition Catalog of the World''s
-  Fair by J. W. Buel, published by the Historical Publishing Company, January 1894, in the public domain via Wikimedia Commons.
-
-  The Transportation Pavilion was one of the main venues of the 1893 Columbian Exposition, displaying transportation technologies
-  such as railways, automobiles, and shipping. In an era when railways had just formed a continental network, "trans'
-why_here_zh: 《Approach and Portico of the Transportation Buildin》（Aussie~mobs，1893）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Approach and Portico of the Transportation Building - Chicago World's  (Aussie~mobs, 1893) adds a 纪实照片 sample
-  to the 北美 sequence for comparison across periods, media and visual conventions.
+description_zh: Approach and Portico of the Transportation Building - Chicago World's Fair 1893（Aussie~mobs，1893）是北美的一件纪实照片作品，题材属街巷，归在人间主题之下。看的时候可留意它怎样安排画面主体、如何处理纪实照片的表面与层次；题名、作者与年代均依来源页著录。
+description_en: Approach and Portico of the Transportation Building - Chicago World's Fair 1893 (Aussie~mobs, 1893) is a documentary
+  photograph work from North America on the streets theme, set with the human world works of the sequence. Begin with the
+  overall layout, then move to local detail and surface.
+why_here_zh: 北美序列用Approach and Portico of the Transportation Building - Chicago World's Fair 1893（Aussie~mobs，1893）来代表纪实照片在街巷题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: In the North America sequence, Approach and Portico of the Transportation Building - Chicago World's Fair 1893
+  (Aussie~mobs, 1893) serves as an example of documentary photograph and streets imagery; set against works from the same
+  region and elsewhere, it shows how photography conventions carried on and changed over time.
 story_routes:
 - sky-sea-mountain-sublime
 technique_tags:
@@ -116,14 +114,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1893, for comparison with related works across periods.
+purpose_en: Approach and Portico of the Transportation Building - Chicago World's Fair 1893 (Aussie~mobs, 1893) joins the
+  North America sequence as a documentary photograph point of reference on the streets theme.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1893，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Approach and Portico of the Transportation Building - Chicago World's Fair 1893（Aussie~mobs，1893）补入北美序列，用来观察纪实照片在同一地区不同年代的变化。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Approach and Portico of the Transporta](https://photo19c.chenhua.net/photos/1890s/auto-fa22908c-d4c23c4f.jpg)

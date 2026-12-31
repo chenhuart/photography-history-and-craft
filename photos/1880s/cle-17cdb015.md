@@ -74,18 +74,17 @@ note: '一张约 1882 至 1887 年间的多帧拼页相片：正面顶部为信�
   1880 年代驻地影像市场的缩影——顾客要什么，页上就有什么。组织与个人、工程与骑术同页并置——一张拼页，就是驻地影像市场的全景图。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: '本页是一件收录于跨地域图像序列的纪实照片文献《Managing staff of Meprs. Glover & Co. at Sindh Bridge (recto, top); Untitled: Wo》，作者或署名为Raja
-  Deen Dayal，年代著录为c. 1882–87。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。'
-description_en: 'A multi-frame photograph circa 1882-1887: a group photo of the management staff of Messrs. Glover & Co. on
-  the top front, and an untitled image of a woman on horseback on the right side of the back. Record signed as Raja Deen Dayal
-  (1844–1905), now in the collection of the Cleveland Museum of Art (No. 2023.121.16), open to CC0.
-
-  The Sindh Bridge Company participated in the construction of the Indus River Bridge and Railway Project in the 19th century,
-  and took photos of all employees of the engineering company. This is a standard category for corporate photographers. The
-  group photo is both a c'
-why_here_zh: 《Managing staff of Meprs. Glover & Co. at Sindh Bri》（Raja Deen Dayal，c. 1882–87）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Managing staff of Meprs. Glover & Co. at Sindh Bridge (recto, top); Un (Raja Deen Dayal, c. 1882–87) adds a 纪实照片
-  sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: 'Managing staff of Meprs. Glover & Co. at Sindh Bridge (recto, top); Untitled: Woman on horse (verso, right)（Raja
+  Deen Dayal，c. 1882–87）为跨地域的纪实照片作品，题材属街巷，与同序列的人间主题作品并置。可先看整体布局，再看局部细节与材料质感。'
+description_en: 'Managing staff of Meprs. Glover & Co. at Sindh Bridge (recto, top); Untitled: Woman on horse (verso, right)
+  (Raja Deen Dayal, c. 1882–87) sits under the human world: transregional, documentary photograph, streets theme. It can be
+  set against works on the streets theme from other periods to see how a different documentary photograph treats the same
+  subject.'
+why_here_zh: '在跨地域序列中，Managing staff of Meprs. Glover & Co. at Sindh Bridge (recto, top); Untitled: Woman on horse (verso,
+  right)（Raja Deen Dayal，c. 1882–87）被当作纪实照片与街巷题材的样本使用；同地区与跨地域条目都可与它对照，摄影传统在不同年代的变化由此显形。'
+why_here_en: 'Managing staff of Meprs. Glover & Co. at Sindh Bridge (recto, top); Untitled: Woman on horse (verso, right)
+  (Raja Deen Dayal, c. 1882–87) is in the transregional sequence because it turns the streets theme into a documentary photograph
+  image; read with other entries, differences of period and medium come to the fore.'
 story_routes:
 - gold-screen-decoration
 technique_tags:
@@ -107,14 +106,19 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated c. 1882–87, for comparison with related works across periods.
+purpose_en: 'Managing staff of Meprs. Glover & Co. at Sindh Bridge (recto, top); Untitled: Woman on horse (verso, right) (Raja
+  Deen Dayal, c. 1882–87) takes a documentary photograph spot in the transregional sequence, linking works of the same region
+  across periods.'
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为c. 1882–87，便于与同地区及跨时段条目对照阅读。
+purpose_zh: '跨地域序列的纪实照片一栏里添上Managing staff of Meprs. Glover & Co. at Sindh Bridge (recto, top); Untitled: Woman on horse (verso,
+  right)（Raja Deen Dayal，c. 1882–87），供同题材作品交错参照。'
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Managing staff of Meprs. Glover & Co. at Sindh Bridge (recto, top); Un](https://photo19c.chenhua.net/photos/1880s/cle-17cdb015-8975e71a.jpg)

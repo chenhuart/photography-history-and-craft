@@ -67,16 +67,15 @@ note: '一张 2010 年 9 月 19 日由 CHIN.DENG 拍摄的尼康 D700 装电池�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 823769628bea8f79ecf2b6b3662a7a63e937ec88f9c3d27166b5560963437df9
-description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《尼康 D700 电池手柄》，作者或署名为CHIN.DENG，年代著录为2010-09-19 11:21。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo of the Nikon D700 battery grip taken by CHIN.DENG on September 19, 2010: Record source Wikimedia
-  Commons, licensed under CC BY 2.0. The picture shows the Nikon D700 equipped with a battery handle: the vertical shutter
-  speed and double the power. The handle is the battery life solution for long exposures and vertical portrait compositions;
-  the D700 is a full-frame classic body. After the MB-D80 handle is installed, the vertical shooting holding and power are
-  doubled, and the vertical composition is no longer "just look at it horizontally". The battery is a consumable part of the
-  photogr'
-why_here_zh: 《尼康 D700 电池手柄》（CHIN.DENG，2010-09-19 11:21）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Nikon D700 with AF-S Nikkor 85mm F1.4G lens, Lens hood and Battery gri (CHIN.DENG, 2010-09-19 11:21) adds a 彩色照片
-  sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: 跨地域的技艺主题下收有技艺题材的彩色照片作品Nikon D700 with AF-S Nikkor 85mm F1.4G lens, Lens hood and Battery grip.jpg（CHIN.DENG，2010-09-19
+  11:21）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: Nikon D700 with AF-S Nikkor 85mm F1.4G lens, Lens hood and Battery grip.jpg (CHIN.DENG, 2010-09-19 11:21)
+  is a work from a transregional context in colour photograph on the 技艺 theme. Composition, light and the handling of the
+  material all reward a close look; catalogue details follow the source page.
+why_here_zh: Nikon D700 with AF-S Nikkor 85mm F1.4G lens, Lens hood and Battery grip.jpg（CHIN.DENG，2010-09-19 11:21）在跨地域序列中的位置由两点决定：彩色照片的媒材身份，以及技艺题材上的可比性；与跨地区作品并置，可见摄影传统的流变。
+why_here_en: 'Two things secure Nikon D700 with AF-S Nikkor 85mm F1.4G lens, Lens hood and Battery grip.jpg (CHIN.DENG, 2010-09-19
+  11:21) its place in the transregional sequence: its colour photograph medium and its comparability on the 技艺 theme; set
+  with works from elsewhere, photography traditions can be seen in flux.'
 story_routes:
 - landscape-empire-survey
 technique_tags:
@@ -98,7 +97,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2010-09-19 11:21, for comparison with related works across periods.
+purpose_en: Nikon D700 with AF-S Nikkor 85mm F1.4G lens, Lens hood and Battery grip.jpg (CHIN.DENG, 2010-09-19 11:21) enters
+  the transregional sequence as a colour photograph specimen for comparison across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -109,10 +109,12 @@ image_bytes: 79897
 image_original_sha256: 7d80a6e2be3d0f0cd5c5d50074328bde584d01e0cf9b423910b520b95b4c058c
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2010-09-19 11:21，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 跨地域序列的一件彩色照片样本：Nikon D700 with AF-S Nikkor 85mm F1.4G lens, Lens hood and Battery grip.jpg，2010-09-19 11:21，可与同地区及跨时段的技艺题材作品对照。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

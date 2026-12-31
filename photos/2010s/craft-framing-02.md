@@ -70,17 +70,14 @@ note: '一张 2012 年 6 月 20 日拍摄的画框照片：大尺寸的琥珀嵌
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 5a5a22a8ec86c25f8ac03b0040f57674ee0c88075a7b4f20aa6b2327509f2706
-description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《琥珀嵌花画框》，作者或署名为Shakko，年代著录为2012-06-20 12:13:29。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo of the frame taken on June 20, 2012: Large amber inlaid frame, photo by Shakko, licensed under CC
-  BY-SA 4.0; the source site credits it as a modern reproduction of the Florentine mosaic "Taste".
-
-  The original note reads "the relationship between the frame and the work": a modern reproduction of Florentine mosaic craftsmanship
-  - the frame can be part of the work, or just the background. Florentine mosaic (commesso fiorentino) is an ancient craft
-  that uses colored stone flakes to spell out patterns. It is famous for inlaying gem-like stone flakes; this large amber
-  frame is decorated with'
-why_here_zh: 《琥珀嵌花画框》（Shakko，2012-06-20 12:13:29）为欧洲序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Amber frame with florentine mosaic Taste (modern reconstruction) 01.JP (Shakko, 2012-06-20 12:13:29) adds a 彩色照片
-  sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+description_zh: Amber frame with florentine mosaic Taste (modern reconstruction) 01.JPG（Shakko，2012-06-20 12:13:29）以彩色照片完成，属于欧洲的技艺题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: 'Amber frame with florentine mosaic Taste (modern reconstruction) 01.JPG (Shakko, 2012-06-20 12:13:29) is
+  executed in colour photograph and belongs to the 技艺 theme of Europe. There is much to compare: the placing of the subject,
+  the handling of empty space and the texture of the material.'
+why_here_zh: 欧洲序列收下Amber frame with florentine mosaic Taste (modern reconstruction) 01.JPG（Shakko，2012-06-20 12:13:29），看的是它以彩色照片处理技艺题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: In the Europe sequence, Amber frame with florentine mosaic Taste (modern reconstruction) 01.JPG (Shakko, 2012-06-20
+  12:13:29) is used as a colour photograph sample of the 技艺 theme; entries from the same region and from elsewhere can be
+  set against it, making shifts in photography tradition visible.
 story_routes:
 - gold-screen-decoration
 technique_tags:
@@ -102,7 +99,8 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated 2012-06-20 12:13:29, for comparison with related works across periods.
+purpose_en: Adds Shakko's Amber frame with florentine mosaic Taste (modern reconstruction) 01.JPG (2012-06-20 12:13:29) to
+  the Europe sequence as a further colour photograph sample to read alongside related works.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -113,10 +111,12 @@ image_bytes: 342366
 image_original_sha256: accce94353d22d9709383478aed6d918e81b3828046e8ec9880bdc560d5f53d1
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件彩色照片样本，年代著录为2012-06-20 12:13:29，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Amber frame with florentine mosaic Taste (modern reconstruction) 01.JPG（2012-06-20 12:13:29）放在欧洲技艺主题下，作为彩色照片样本与同序列作品互参。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

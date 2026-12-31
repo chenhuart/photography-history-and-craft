@@ -7,7 +7,7 @@ review_status: clean
 title: Brooklyn Museum 2000.38.5 Storage Box (2).jpg
 title_zh: 博物馆的收藏盒
 year: 1850
-date_label: 19 th century date QS:P571,+1850-00-00T00:00:00Z/7
+date_label: 19世纪
 era: 19世纪
 kind: 当代
 theme: 技艺
@@ -66,15 +66,14 @@ note: '一张布鲁克林博物馆藏品收纳盒的彩色照片：盒具断代�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 10123eab600eb31e257201df14dffdac642f971c83e8d65b02bca53022392201
-description_zh: 本页是一件收录于北美图像序列的彩色照片文献《博物馆的收藏盒》，作者或署名为Unknown author Unknown author，年代著录为19 th century date QS:P571,+1850-00-00T0。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A color photograph of a storage box from the Brooklyn Museum collection: The box is dated to the 19th century
-  (recorded around 1850). The box bears the collection number 2000.38.5. The photo is signed by an unknown author. Source:
-  Wikimedia Commons, licensed under CC BY 3.0. Storage boxes are the "residence" of collections: most museum collections are
-  stored instead of displayed. The numbers are written on the outside of the boxes, which is the identity of the objects in
-  the collection system. Retrieval, borrowing, and inventory all rely on numbers rather than memory. Boxes correspond to numbe'
-why_here_zh: 《博物馆的收藏盒》（Unknown author Unknown autho，19 th century date QS:P571,+1850-00-00T00:00:00Z/7）为北美序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Brooklyn Museum 2000.38.5 Storage Box (2).jpg (Unknown author Unknown author, 19 th century date QS:P571,+1850-00-00T00:00:00Z/7)
-  adds a 彩色照片 sample to the 北美 sequence for comparison across periods, media and visual conventions.
+description_zh: Brooklyn Museum 2000.38.5 Storage Box (2).jpg（佚名，1850）——北美的彩色照片，技艺题材，列在技艺主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: Brooklyn Museum 2000.38.5 Storage Box (2).jpg (an unknown maker, 1850) is a work from North America in colour
+  photograph on the 技艺 theme. Composition, light and the handling of the material all reward a close look; catalogue details
+  follow the source page.
+why_here_zh: 选入Brooklyn Museum 2000.38.5 Storage Box (2).jpg，是为了给北美序列的技艺题材补一件彩色照片（佚名，1850）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: In the North America sequence, Brooklyn Museum 2000.38.5 Storage Box (2).jpg (an unknown maker, 1850) is used
+  as a colour photograph sample of the 技艺 theme; entries from the same region and from elsewhere can be set against it, making
+  shifts in photography tradition visible.
 story_routes:
 - children-mothers-family
 technique_tags:
@@ -96,8 +95,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 北美 sequence, dated 19 th century date QS:P571,+1850-00-00T00:00:00Z/7, for comparison
-  with related works across periods.
+purpose_en: Brooklyn Museum 2000.38.5 Storage Box (2).jpg (an unknown maker, 1850) joins the North America sequence as a colour
+  photograph point of reference on the 技艺 theme.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 19century
@@ -108,10 +107,13 @@ image_bytes: 140892
 image_original_sha256: f91f19b688eb1f920b89891228b85168cfd9b788b9439e34780ad0c45c3deab7
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件彩色照片样本，年代著录为19 th century date QS:P571,+1850-00-00T00:00:00Z/7，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 作为北美的彩色照片例证，Brooklyn Museum 2000.38.5 Storage Box (2).jpg（1850）可与本序列技艺主题下的作品并读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+date_label_en: 19世纪
 ---
 
 

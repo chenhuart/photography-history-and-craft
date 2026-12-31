@@ -64,17 +64,18 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:St Peter's Church, Onehunga, 1080503.jpg；Public domain；数字复制件。
-description_zh: 在大洋洲的大洋洲历史摄影脉络里，《St Peter's Church, Onehunga, 1080503》（佚名，约1890年）是一件以湿版摄影完成的日常题材作品。读图时可以把它当作一次视觉选择的记录：画面保留了哪些细节、舍弃了哪些信息，湿版摄影的材质又如何改变观看节奏，都可以与来源页的档案说明互相印证。
-description_en: St Peter's Church, Onehunga, 1080503 (Anonymous, c. 1890) is a Wet collodion work from Oceania, placed within
-  Historical photography of Oceania and centred on the theme of everyday life. Look first at the organisation of the picture
-  and the handling of materials, then return to the source page for title, medium and collection details.
-note: 在大洋洲的大洋洲历史摄影脉络里，《St Peter's Church, Onehunga, 1080503》（佚名，约1890年）是一件以湿版摄影完成的日常题材作品。读图时可以把它当作一次视觉选择的记录：画面保留了哪些细节、舍弃了哪些信息，湿版摄影的材质又如何改变观看节奏，都可以与来源页的档案说明互相印证。
-purpose_zh: 为大洋洲序列补充一件湿版摄影样本，扩展该地区在1890年前后的图像脉络，并与相关作品形成对读。
-purpose_en: Adds a Wet collodion sample to the Oceania sequence, broadening the region's visual record around 1890 and supporting
-  comparison with related works.
-why_here_zh: 《St Peter's Church, Onehunga, 1080503》（佚名，约1890年）纳入大洋洲图像序列，作为湿版摄影与日常题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察大洋洲历史摄影在不同年代与媒介条件下的延续与变化。
-why_here_en: In the Oceania sequence, St Peter's Church, Onehunga, 1080503 (Anonymous, 1890) serves as a Wet collodion example
-  of everyday life imagery and a point of comparison with related works from the same region and across regions.
+description_zh: 《St Peter's Church, Onehunga, 1080503》（佚名，1890）以湿版摄影完成，属于大洋洲的日常题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: 'St Peter''s Church, Onehunga, 1080503 (佚名 / Unknown, 1890) sits under the human world: Oceania, wet-collodion
+  photograph, daily life theme. It can be set against works on the daily life theme from other periods to see how a different
+  wet-collodion photograph treats the same subject.'
+note: 《St Peter's Church, Onehunga, 1080503》（佚名，1890）以湿版摄影完成，属于大洋洲的日常题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+purpose_zh: 把《St Peter's Church, Onehunga, 1080503》（1890）放在大洋洲人间主题下，作为湿版摄影样本与同序列作品互参。
+purpose_en: Adds St Peter's Church, Onehunga, 1080503 (佚名 / Unknown, 1890) to the Oceania sequence as a wet-collodion photograph
+  sample for comparison across periods.
+why_here_zh: 《St Peter's Church, Onehunga, 1080503》（佚名，1890）进入大洋洲序列，补的是湿版摄影与日常题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: In the Oceania sequence, St Peter's Church, Onehunga, 1080503 (佚名 / Unknown, 1890) serves as an example of wet-collodion
+  photograph and daily life imagery; set against works from the same region and elsewhere, it shows how photography conventions
+  carried on and changed over time.
 story_routes:
 - landscape-empire-survey
 - social-documentary
@@ -150,26 +151,32 @@ commons_verification:
   license: Public domain
   object_name: St Peter's Church, Onehunga, 1080503
   description: ''
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+year_audit_round: 45
+year_audit_class: matched_with_time
+year_audit_note: Commons DateTimeOriginal 为带时分的拍摄/上传时间（circa 1890date QS:P571,+1890-00-00T00:00:00Z/9,P1480,Q5727902），记录年份
+  1890 疑取自该日期；创作年代待核。
 ---
 
 ## 中文
 
 ![《St Peter's Church, Onehunga, 1080503》](https://photo19c.chenhua.net/photos/1890s/curated-oce-1890-st-peter-s-church-onehunga-10805-08df78-14500b6b.jpg)
 
-在大洋洲的大洋洲历史摄影脉络里，《St Peter's Church, Onehunga, 1080503》（佚名，约1890年）是一件以湿版摄影完成的日常题材作品。读图时可以把它当作一次视觉选择的记录：画面保留了哪些细节、舍弃了哪些信息，湿版摄影的材质又如何改变观看节奏，都可以与来源页的档案说明互相印证。
+《St Peter's Church, Onehunga, 1080503》（佚名，1890）以湿版摄影完成，属于大洋洲的日常题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
 
 大洋洲的图像历史跨越多种媒介、语言与政治共同体。湿版摄影作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 大洋洲不是单一风格区域：澳大利亚原住民岩画、树皮画与丙烯画，波利尼西亚、密克罗尼西亚与美拉尼西亚的树皮布和木雕绘画传统，以及18世纪后欧洲探险版画、殖民风景、近代海德堡画派和太平洋现代主义彼此并存。观看时需区分原住民文化实践与探险、传教和殖民收藏的再再现。
 
-本条目为尘画全球绘画史与摄影史扩充计划（2026-12-29）收录条目，目的是补入大洋洲的湿版摄影样本，用于扩展该地区在1890年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+资料来源：维基共享资源文件页与许可元数据（2026-12-29 核对）。题名、作者、年代与材质均依该页著录，原作版权状态见来源页。本页不主张对公版或开放许可原作的新版权，亦不作为真伪、断代或归属的最终鉴定。
 
 ## English
 
 ![St Peter's Church, Onehunga, 1080503](https://photo19c.chenhua.net/photos/1890s/curated-oce-1890-st-peter-s-church-onehunga-10805-08df78-14500b6b.jpg)
 
-St Peter's Church, Onehunga, 1080503 (Anonymous, c. 1890) is a Wet collodion work from Oceania, placed within Historical photography of Oceania and centred on the theme of everyday life. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+St Peter's Church, Onehunga, 1080503 (佚名 / Unknown, 1890) sits under the human world: Oceania, wet-collodion photograph, daily life theme. It can be set against works on the daily life theme from other periods to see how a different wet-collodion photograph treats the same subject.
 
 The visual history of Oceania spans many media, languages and political communities. Wet collodion works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 
-The record was added in the 29 December 2026 global painting-history expansion and photography companion batch to broaden coverage of 大洋洲. It is compiled from the Wikimedia Commons file page and its license metadata (checked 29 December 2026); image rights follow the source page's marking (Public domain). The record does not claim a new copyright in the underlying work and is not a final attribution or dating judgement. Look first at framing, pose, dress and setting, then verify photographer, date, process and collection on the source page, attending to the relation between photographer and sitter.
+Compiled from the Wikimedia Commons file page and its licence metadata (checked 29 December 2026). Catalogue details follow that page; the underlying work's rights status is as marked at the source. This page claims no new copyright in the public-domain or openly licensed work and offers no final attribution or dating judgement.

@@ -7,7 +7,7 @@ review_status: clean
 title: A Brown Study LACMA AC1992.197.58.jpg
 title_zh: 褐色的研究（1895）
 year: 1895
-date_label: 1895 date QS:P571,+1895-00-00T00:00:00Z/9
+date_label: '1895'
 era: 19世纪
 kind: 历史影像
 theme: 历史
@@ -69,15 +69,14 @@ note: '一张 1895 年的画意派风格摄影作品《A Brown Study》的照片
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 062c1818f96c870976800366aeeec7da9855a21cdcb629eadd3f959381e87dc6
-description_zh: 本页是一件收录于北美图像序列的摄影文献《褐色的研究（1895）》，作者或署名为Dallet Fuguet (United States, 1868-1933)，年代著录为1895 date QS:P571,+1895-00-00T00:00:00Z/。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph of the 1895 Pictorialist-style photograph A Brown Study: Attribution to Dallet Fuguet (1868–1933),
-  Los Angeles County Museum of Art (No. AC1992.197.58), from Wikimedia Commons, public domain. The picture has a sepia tone,
-  soft focus processing and traces of hand printing - Photo-Secession pursues a painting-like atmosphere. Soft focus, brown
-  tones, scratches and manual modifications are all deliberate aesthetics: if photography wants to look like a painting, it
-  must be "processed" by hand. It is in perfect contrast to the proposition of pure photography: straight photography requi'
-why_here_zh: 《褐色的研究（1895）》（Dallet Fuguet (United States，1895 date QS:P571,+1895-00-00T00:00:00Z/9）为北美序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: A Brown Study LACMA AC1992.197.58.jpg (Dallet Fuguet (United States, 1868-, 1895 date QS:P571,+1895-00-00T00:00:00Z/9)
-  adds a 摄影 sample to the 北美 sequence for comparison across periods, media and visual conventions.
+description_zh: Dallet Fuguet (United States, 1868-1933)的A Brown Study LACMA AC1992.197.58.jpg（1895）以摄影呈现历史题材，属于北美的历史一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: A Brown Study LACMA AC1992.197.58.jpg (Dallet Fuguet (United States, 1868-1933), 1895) is a work from North
+  America in photography on the history theme. Composition, light and the handling of the material all reward a close look;
+  catalogue details follow the source page.
+why_here_zh: A Brown Study LACMA AC1992.197.58.jpg（Dallet Fuguet (United States, 1868-1933)，1895）进入北美序列，补的是摄影与历史题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: Placed in the North America sequence, A Brown Study LACMA AC1992.197.58.jpg (Dallet Fuguet (United States, 1868-1933),
+  1895) adds a photography sample and a reference point for the history theme; read with works from the same region and beyond,
+  the thread becomes fuller.
 story_routes:
 - pilgrimage-trade-colonization
 technique_tags:
@@ -99,8 +98,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 摄影 sample to the 北美 sequence, dated 1895 date QS:P571,+1895-00-00T00:00:00Z/9, for comparison with related
-  works across periods.
+purpose_en: Adds a photography work to the North America sequence — A Brown Study LACMA AC1992.197.58.jpg (Dallet Fuguet (United
+  States, 1868-1933), 1895) — for comparison with related entries.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 19century
@@ -111,10 +110,13 @@ image_bytes: 269714
 image_original_sha256: 538a231cb41f5434e686b0e1bfe1f8bcd2b1cf84096a388be6c7ff6589c15b88
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件摄影样本，年代著录为1895 date QS:P571,+1895-00-00T00:00:00Z/9，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为北美序列添一件摄影：A Brown Study LACMA AC1992.197.58.jpg，Dallet Fuguet (United States, 1868-1933)，1895——可与跨年代条目对照阅读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+date_label_en: '1895'
 ---
 
 

@@ -73,17 +73,13 @@ note: '一张约 1860–65 年的照片：《母亲与孩子》（Mother and Chi
   补充：画面为母亲与孩子，人物亲密姿态构成主体；观看时先找两人的位置关系，再看背景处理。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Mother and Child》，作者或署名为作者不详（源站未著录），年代著录为c. 1860–65。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph circa 1860–65: Mother and Child. Record author unknown, Cleveland Museum of Art (No. 2002.31),
-  open under CC0. There is no description attached to the source site, and the picture is based on the title.
-
-  The "Madonna and Child"-style portrait of mother and child was not only a family record in 19th-century photography, but
-  also borrowed the subject matter tradition of painting: the mother holds her child in her arms and sits facing the camera,
-  which was a common posture in photo studios at the time. In the 1860s, when the wet plate process matured, middle-class
-  families began to ta'
-why_here_zh: 《Mother and Child》（作者不详（源站未著录），c. 1860–65）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Mother and Child (作者不详（源站未著录）, c. 1860–65) adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: 跨地域的人间主题下收有面孔题材的纪实照片作品Mother and Child（佚名，c. 1860–65）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: Mother and Child (an unknown maker, c. 1860–65) is a documentary photograph work from a transregional context
+  on the faces theme, set with the human world works of the sequence. Begin with the overall layout, then move to local detail
+  and surface.
+why_here_zh: 佚名的Mother and Child（c. 1860–65）出现在跨地域序列，凭的是纪实照片的质地与面孔的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。
+why_here_en: Placed in the transregional sequence, Mother and Child (an unknown maker, c. 1860–65) adds a documentary photograph
+  sample and a reference point for the faces theme; read with works from the same region and beyond, the thread becomes fuller.
 story_routes:
 - faces
 technique_tags:
@@ -105,14 +101,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated c. 1860–65, for comparison with related works across periods.
+purpose_en: Within the transregional sequence, Mother and Child (an unknown maker, c. 1860–65) provides a documentary photograph
+  point of comparison on the faces theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为c. 1860–65，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 作为跨地域的纪实照片例证，Mother and Child（c. 1860–65）可与本序列人间主题下的作品并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Mother and Child](https://photo19c.chenhua.net/photos/1860s/cle-1ead8db9-289771c6.jpg)

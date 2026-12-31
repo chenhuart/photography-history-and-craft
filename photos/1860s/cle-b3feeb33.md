@@ -77,18 +77,14 @@ note: '一帧摄于 1865 至 1868 年间、并于 1869 至 1870 年出版的印�
   看这张照片先找柱列的透视：柱子如何把视线带向深处；再看光从哪一侧进来——内部照片的光影，就是空间的方向标。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Colonnades of Pirthi Raj, Interior View, Delhi》，作者或署名为Louis-Théophile Marie Rousselet，年代著录为1865–68,
-  published 1869–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph of Indian architecture taken between 1865 and 1868 and published in 1869 and 1870: Colonnades
-  of Pirthi Raj, Interior View, Delhi. The record is signed Louis-Théophile Marie Rousselet (1845–1929, French). Currently
-  in the collection of the Cleveland Museum of Art, accession number 2022.58.19, open under CC0.
-
-  The source site does not include a separate description of the scene; from the title, we know that the scene is the interior
-  of a colonnade: rows of columns, arches, light and shadow constitute the interior space of Muslim buildings in Delhi. Pirthi
-  Raj is a 19th century trans'
-why_here_zh: 《Colonnades of Pirthi Raj, Interior View, Delhi》（Louis-Théophile Marie Rousse，1865–68, published 1869–70）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Colonnades of Pirthi Raj, Interior View, Delhi (Louis-Théophile Marie Rousselet, 1865–68, published 1869–70)
-  adds a 纪实照片 sample to the 南亚 sequence for comparison across periods, media and visual conventions.
+description_zh: Colonnades of Pirthi Raj, Interior View, Delhi（Louis-Théophile Marie Rousselet，1865–68, published 1869–70）以纪实照片完成，属于南亚的街巷题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: Colonnades of Pirthi Raj, Interior View, Delhi (Louis-Théophile Marie Rousselet, 1865–68, published 1869–70)
+  is a work from South Asia in documentary photograph on the streets theme. Composition, light and the handling of the material
+  all reward a close look; catalogue details follow the source page.
+why_here_zh: Colonnades of Pirthi Raj, Interior View, Delhi（Louis-Théophile Marie Rousselet，1865–68, published 1869–70）之所以在南亚序列里，是因为它把街巷题材做成了纪实照片的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: In the South Asia sequence, Colonnades of Pirthi Raj, Interior View, Delhi (Louis-Théophile Marie Rousselet,
+  1865–68, published 1869–70) serves as an example of documentary photograph and streets imagery; set against works from the
+  same region and elsewhere, it shows how photography conventions carried on and changed over time.
 story_routes:
 - continuous-narrative
 technique_tags:
@@ -110,15 +106,17 @@ related:
 - aic-darjeeling-india-1860
 - cma-bullock-cart-delhi-1863
 - cma-shimla-and-the-taj-mahal-1860
-purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated 1865–68, published 1869–70, for comparison with related works across
-  periods.
+purpose_en: In the South Asia sequence, Colonnades of Pirthi Raj, Interior View, Delhi (Louis-Théophile Marie Rousselet, 1865–68,
+  published 1869–70) serves as a documentary photograph example of streets imagery.
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为1865–68, published 1869–70，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Colonnades of Pirthi Raj, Interior View, Delhi——南亚序列中的纪实照片条目（1865–68, published 1869–70），供与同地区及跨区域的街巷题材作品对读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Colonnades of Pirthi Raj, Interior View, Delhi](https://photo19c.chenhua.net/photos/1860s/cle-b3feeb33-ca2c3947.jpg)

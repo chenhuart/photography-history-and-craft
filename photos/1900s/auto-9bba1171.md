@@ -81,17 +81,12 @@ note: '一张约 1900 年的纪实照片：彼得保罗灯塔（Петропав
   看这张照片先找灯塔的塔身结构与周边环境，再想灯塔的命名传统——一座灯塔的名字，往往就是一个社区的信仰史。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Petropavlovsky Lighthouse 1900》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo from around 1900: Petropavlovsky Lighthouse (Петропавловский маяк / Petropavlovsky Lighthouse),
-  the source Russian bibliography indicates "Photograph of the Early Twentieth Century" (Фото начала XX века), the author
-  is unknown, the image is open to the public domain through Wikimedia Commons. The source site description gives the source
-  link (lot1959.livejournal.com), which is an image that is entered into the shared resource platform after being organized
-  from online archives.
-
-  The name Peter and Paul Lighthouse refers to St. Peter and Paul - a common name for lighthouses i'
-why_here_zh: 《Petropavlovsky Lighthouse 1900》（作者不详（源站未著录），1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Petropavlovsky Lighthouse 1900 (作者不详（源站未著录）, 1900) adds a 纪实照片 sample to the 跨地域 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: Petropavlovsky Lighthouse 1900由佚名作于1900，跨地域，纪实照片，街巷题材。它被放进人间主题与跨地域序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: The transregional work Petropavlovsky Lighthouse 1900 (an unknown maker, 1900) is made in documentary photograph.
+  Note the arrangement of the subject, the setting behind it, and the grain and marks particular to the documentary photograph.
+why_here_zh: Petropavlovsky Lighthouse 1900（佚名，1900）进入跨地域序列，补的是纪实照片与街巷题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: 'Petropavlovsky Lighthouse 1900 (an unknown maker, 1900) joins the transregional sequence because it pairs documentary
+  photograph with the streets theme: it can be read against entries from other periods and other regions alike.'
 story_routes:
 - material
 technique_tags:
@@ -113,14 +108,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Petropavlovsky Lighthouse 1900 (an unknown maker, 1900) enters the transregional sequence as a documentary photograph
+  specimen for comparison across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Petropavlovsky Lighthouse 1900——跨地域序列中的纪实照片条目（1900），供与同地区及跨区域的街巷题材作品对读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Petropavlovsky Lighthouse 1900](https://photo20c.chenhua.net/photos/1900s/auto-9bba1171-fe4ba80f.jpg)

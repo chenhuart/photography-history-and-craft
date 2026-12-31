@@ -83,17 +83,13 @@ note: '一张 1860 年的纪实照片：《安布罗斯·伯恩赛德》肖像�
   看这张照片先注意军装与佩剑的规整度：工作室肖像把军人塑造成仪容齐整的指挥官，与其后来战地形象（如战俘交换、狼狈撤退）之间的落差，正是内战影像研究的看点。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Ambrose Burnside》，作者或署名为Mathew Benjamin Brady，年代著录为1860。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photograph from 1860: Portrait of Ambrose Burnside. Record attributed to Mathew Benjamin Brady,
-  open via Wikimedia Commons, public domain. Source site description: This is "Portrait of Major General Ambrose E. Burnside,
-  Union Army Officer." The negative is a glass wet plate; the digital version is available from the Photographic Prints Division
-  of the Library of Congress under the number cwpb.05368.
-
-  Burnside is famous for the battles of Fredericksburg and Petersburg in the early Civil War and his iconic "burnsides". Brady
-  Studio systematically photographed generals in the early d'
-why_here_zh: 《Ambrose Burnside》（Mathew Benjamin Brady，1860）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Ambrose Burnside (Mathew Benjamin Brady, 1860) adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: Mathew Benjamin Brady的Ambrose Burnside（1860）以纪实照片呈现面孔题材，属于跨地域的人间一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: Under the human world comes the documentary photograph work Ambrose Burnside (Mathew Benjamin Brady, 1860)
+  from a transregional context, on the faces theme. Watch how the eye is led, how light and dark are spread, and how the surface
+  of the material reads.
+why_here_zh: 给跨地域序列添上Ambrose Burnside（Mathew Benjamin Brady，1860），理由与纪实照片和面孔有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: Ambrose Burnside was chosen to give the transregional sequence a documentary photograph work on the faces theme
+  (Mathew Benjamin Brady, 1860); it reads well against entries from the same region and from other periods.
 story_routes:
 - renaissance-world
 technique_tags:
@@ -115,14 +111,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1860, for comparison with related works across periods.
+purpose_en: In the transregional sequence, Ambrose Burnside (Mathew Benjamin Brady, 1860) serves as a documentary photograph
+  example of faces imagery.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1860，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 跨地域序列的纪实照片一栏里添上Ambrose Burnside（Mathew Benjamin Brady，1860），供同题材作品交错参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Ambrose Burnside](https://photo19c.chenhua.net/photos/1860s/auto-9d51e82c-cc193013.jpg)

@@ -80,17 +80,14 @@ note: '一张 1948 年的纪实照片：马歇尔计划帮助敦刻尔克（Dunk
   看这张照片先看重建的迹象：港口的设施、作业的场面——一座城市的复兴，从码头开始装卸——援助的物资先上岸，生活才回到岸上——码头重启之日，就是城市重生之时。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的航天影像文献《Dunkirk) - (Marshall Plan Helps Revive》，作者或署名为U.S. Department of State，年代著录为1948。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo from 1948: The Marshall Plan helped revive Dunkirk. Record attributed to the U.S. Department
-  of State, image transferred from the U.S. National Archives (digitized through the Digital Public Library DPLA Collaboration),
-  public domain via Wikimedia Commons.
-
-  Dunkirk was severely bombed during World War II, and the city and port facilities were destroyed. In 1948, aid from the
-  Marshall Plan began to be imported into France, and Dunkirk''s port reconstruction and industrial restoration were among
-  the aid projects. This batch of photos comes from the Public Image Archives of the'
-why_here_zh: 《Dunkirk) - (Marshall Plan Helps Revive》（U.S. Department of State，1948）为跨地域序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Dunkirk) - (Marshall Plan Helps Revive (U.S. Department of State, 1948) adds a 航天影像 sample to the 跨地域 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Dunkirk) - (Marshall Plan Helps Revive（U.S. Department of State，1948）为跨地域的航天影像作品，题材属远方，与同序列的天地主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: The transregional work Dunkirk) - (Marshall Plan Helps Revive (U.S. Department of State, 1948) is made in
+  spaceflight image. Note the arrangement of the subject, the setting behind it, and the grain and marks particular to the
+  spaceflight image.
+why_here_zh: Dunkirk) - (Marshall Plan Helps Revive归入跨地域序列，着眼点在航天影像与远方两个面向：1948的这件作品可与同序列跨时段条目对照，也让跨地域摄影的脉络多一个坐标。
+why_here_en: The transregional sequence keeps Dunkirk) - (Marshall Plan Helps Revive (U.S. Department of State, 1948) for
+  its spaceflight image handling of the distance theme; set beside neighbouring periods in the same sequence, both change
+  and continuity come into view.
 story_routes:
 - fresco-mosaic-manuscript
 technique_tags:
@@ -112,14 +109,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 跨地域 sequence, dated 1948, for comparison with related works across periods.
+purpose_en: Dunkirk) - (Marshall Plan Helps Revive (U.S. Department of State, 1948) takes a spaceflight image spot in the
+  transregional sequence, linking works of the same region across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件航天影像样本，年代著录为1948，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 在跨地域远方线索里加入Dunkirk) - (Marshall Plan Helps Revive（U.S. Department of State，1948），作为航天影像的一例与同序列作品互证。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Dunkirk) - (Marshall Plan Helps Revive](https://photo20c.chenhua.net/photos/1940s/auto-f8f928c6-373d8447.jpg)

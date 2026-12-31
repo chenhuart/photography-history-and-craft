@@ -83,17 +83,14 @@ note: '一张约 1900 至 1920 年的黑白纪实照片：悉尼渡轮 KURRABA �
   看这张照片先找两艘渡轮的并排：船队停泊维护的场面，就是一座城市交通系统的休息姿势。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于大洋洲图像序列的纪实照片文献《Sydney ferry KURRABA at former Milsons》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A black and white documentary photograph, circa 1900-1920, of the Sydney ferry KURRABA docked at the former
-  ferry train terminal at Milsons Point, with the KIANDRA visible in the background, unknown author (uncredited), public domain.
-  The source station record states: Sydney Ferries Ltd once owned more than 50 operating ferries, which were often moored
-  during the day for maintenance and refueling; recorder Graeme Andrews noted that this is a photo of the ferry KURRABA at
-  Point Meres.
-
-  In Sydney at the turn of the century, ferries were the backbone of daily traffic in Sydney Harbor: the connecti'
-why_here_zh: 《Sydney ferry KURRABA at former Milsons》（作者不详（源站未著录），1900）为大洋洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Sydney ferry KURRABA at former Milsons (作者不详（源站未著录）, 1900) adds a 纪实照片 sample to the 大洋洲 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Sydney ferry KURRABA at former Milsons（佚名，1900）收在人间主题之下，大洋洲，纪实照片，街巷题材。它可与同地区及跨年代的街巷题材作品对照，看同一种题材怎样被不同的纪实照片处理。
+description_en: Sydney ferry KURRABA at former Milsons (an unknown maker, 1900) is a documentary photograph work from Oceania,
+  belonging to the streets theme under the human world. Look first at how the subject is arranged and how the surface of the
+  documentary photograph is handled; title, maker and date follow the source record.
+why_here_zh: 在大洋洲序列中，Sydney ferry KURRABA at former Milsons（佚名，1900）被当作纪实照片与街巷题材的样本使用；同地区与跨地域条目都可与它对照，摄影传统在不同年代的变化由此显形。
+why_here_en: Placed in the Oceania sequence, Sydney ferry KURRABA at former Milsons (an unknown maker, 1900) adds a documentary
+  photograph sample and a reference point for the streets theme; read with works from the same region and beyond, the thread
+  becomes fuller.
 story_routes:
 - city-architecture
 technique_tags:
@@ -115,14 +112,17 @@ related:
 - curated-oce-1850-young-girl-with-portrait-of-geor-fd6bb5
 - curated-oce-1867-2405-clifton-suspension-bridge-a-05d8b6
 - curated-oce-1871-american-photographic-company-au-852c55
-purpose_en: Adds a 纪实照片 sample to the 大洋洲 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: In the Oceania sequence, Sydney ferry KURRABA at former Milsons (an unknown maker, 1900) serves as a documentary
+  photograph example of streets imagery.
 collection_tier: core
-purpose_zh: 为大洋洲图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Sydney ferry KURRABA at former Milsons为大洋洲序列的纪实照片注脚：佚名，1900，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Sydney ferry KURRABA at former Milsons](https://photo20c.chenhua.net/photos/1900s/auto-6cf3eb70-5dae4bcd.jpg)

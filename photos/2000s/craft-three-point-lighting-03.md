@@ -67,15 +67,14 @@ note: '一张 2007 年 10 月 23 日由 James Jeffrey 拍摄的三点布光人�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 35d4e72ab5470feb4abe02c4c3fe4c552976d90990526f1007ef9a00b66204db
-description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《三点布光人像样张》，作者或署名为James Jeffrey，年代著录为2007-10-23 22:19:51。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A decent photo of a person with three-point lighting taken by James Jeffrey on October 23, 2007: Documented
-  source Wikimedia Commons, licensed CC BY 2.0. The picture shows an example portrait of three-point lighting - the original
-  picture description records the configuration: 300 watts of main light plus 150 watts of contour light; the main light sets
-  the tone, the fill light fills in the darkness, and the contour light separates the background: the light ratio of the main
-  light and the fill light determines the contrast. The contour light lifts the subject out of the background. The three li'
-why_here_zh: 《三点布光人像样张》（James Jeffrey，2007-10-23 22:19:51）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Example portrait with three-point lighting, by James Jeffrey.jpg (James Jeffrey, 2007-10-23 22:19:51) adds a
-  彩色照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: Example portrait with three-point lighting, by James Jeffrey.jpg（James Jeffrey，2007-10-23 22:19:51）收在技艺主题之下，跨地域，彩色照片，面孔题材。它可与同地区及跨年代的面孔题材作品对照，看同一种题材怎样被不同的彩色照片处理。
+description_en: Example portrait with three-point lighting, by James Jeffrey.jpg (James Jeffrey, 2007-10-23 22:19:51) is a
+  colour photograph work from a transregional context, belonging to the faces theme under craft. Look first at how the subject
+  is arranged and how the surface of the colour photograph is handled; title, maker and date follow the source record.
+why_here_zh: 跨地域序列收下Example portrait with three-point lighting, by James Jeffrey.jpg（James Jeffrey，2007-10-23 22:19:51），看的是它以彩色照片处理面孔题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: 'Example portrait with three-point lighting, by James Jeffrey.jpg (James Jeffrey, 2007-10-23 22:19:51) joins
+  the transregional sequence because it pairs colour photograph with the faces theme: it can be read against entries from
+  other periods and other regions alike.'
 story_routes:
 - city-architecture
 technique_tags:
@@ -97,7 +96,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2007-10-23 22:19:51, for comparison with related works across periods.
+purpose_en: Example portrait with three-point lighting, by James Jeffrey.jpg (James Jeffrey, 2007-10-23 22:19:51) is added
+  to the transregional sequence for its colour photograph treatment of the faces theme.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -108,10 +108,12 @@ image_bytes: 197195
 image_original_sha256: a59ef93fe5a08eeee1046b7cfbac731f7ef06dba576d1b7ee3c75efd86d2c1b4
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2007-10-23 22:19:51，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 在跨地域面孔线索里加入Example portrait with three-point lighting, by James Jeffrey.jpg（James Jeffrey，2007-10-23 22:19:51），作为彩色照片的一例与同序列作品互证。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

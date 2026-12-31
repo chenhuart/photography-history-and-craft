@@ -69,17 +69,13 @@ note: '一张 2022 年 1 月 7 日晚间拍摄的照片：SD 卡读卡器，Dine
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: fc77de81ccd3d54f64d196587667e72ef5a40ec6a2ceb5fdb94ea3389d42c2ad
-description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《SD 卡读卡器》，作者或署名为Dineshkumar Nallaveerappan，年代著录为2022-01-07 21:26:30。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo taken on the evening of January 7, 2022: SD card reader, photographed by Dineshkumar Nallaveerappan,
-  licensed under CC BY-SA 4.0; the title of the source site is "SD Card Reader".
-
-  The original note is read as "transfer station in the import process": speed determines efficiency - RAW files are large,
-  and card readers and interface bandwidth are frequent bottlenecks. The first lesson of the RAW workflow is to import: memory
-  card, card reader, computer interface. The bandwidth of each link determines the efficiency; the frames in the card cannot
-  be deleted before the backup is completed.'
-why_here_zh: 《SD 卡读卡器》（Dineshkumar Nallaveerappan，2022-01-07 21:26:30）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: SD card reader.jpg (Dineshkumar Nallaveerappan, 2022-01-07 21:26:30) adds a 彩色照片 sample to the 跨地域 sequence for
-  comparison across periods, media and visual conventions.
+description_zh: Dineshkumar Nallaveerappan的SD card reader.jpg（2022-01-07 21:26:30）以彩色照片呈现技艺题材，属于跨地域的技艺一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: SD card reader.jpg (Dineshkumar Nallaveerappan, 2022-01-07 21:26:30) comes from a transregional context and
+  is made in colour photograph. It belongs to the 技艺 theme under craft; read with other entries for differences in composition,
+  light and material.
+why_here_zh: SD card reader.jpg（Dineshkumar Nallaveerappan，2022-01-07 21:26:30）进入跨地域序列，补的是彩色照片与技艺题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: 'SD card reader.jpg (Dineshkumar Nallaveerappan, 2022-01-07 21:26:30) joins the transregional sequence because
+  it pairs colour photograph with the 技艺 theme: it can be read against entries from other periods and other regions alike.'
 story_routes:
 - nature
 technique_tags:
@@ -101,7 +97,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2022-01-07 21:26:30, for comparison with related works across periods.
+purpose_en: SD card reader.jpg (Dineshkumar Nallaveerappan, 2022-01-07 21:26:30) takes a colour photograph spot in the transregional
+  sequence, linking works of the same region across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -112,10 +109,12 @@ image_bytes: 246908
 image_original_sha256: e9b4d8bba488c54a55d478b753c353ae9726275678ad6b389a5b8c43f1cf4900
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2022-01-07 21:26:30，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 跨地域序列的彩色照片一栏里添上SD card reader.jpg（Dineshkumar Nallaveerappan，2022-01-07 21:26:30），供同题材作品交错参照。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

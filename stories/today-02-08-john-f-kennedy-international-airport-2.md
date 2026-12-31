@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Aviacionavion.png
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:JFK_Airport_FAA_Diagram.png
 chapters:
 - title: 缘起
   text: 机场于1948年通航，时称纽约国际机场（英语：New York International Airport）或伊德尔维尔德机场（英语：Idlewild Airport）。1963年，因美国总统肯尼迪遇刺身亡，机场易名为约翰·F·肯尼迪国际机场以兹纪念。
@@ -43,9 +45,10 @@ chapters:
     caption: 约翰·甘迺迪国际机场 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 83
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 约翰·F·肯尼迪国际机场（英语：John F. Kennedy International Airport、IATA代码：JFK；ICAO代码：KJFK，俗称JFK机场、肯尼迪机场、纽约肯尼迪机场或JFK）是美国纽约市的主要国际机场。该机场是纽约机场中最繁忙者，并蝉联全美第十三繁忙机场及全北美国际旅客吞吐量最高者。超过九十家业者在该机场运营遍布六大洲的国内外航线。 肯尼迪机场地处皇后区牙买加，距曼哈顿中城16英里（26千米）。机场目前设有六座航站楼及四条跑道。旅客可通过肯尼迪机场高速公路或678号州际公路（范威克高速公路）或搭乘火车前往机场。肯尼迪机场目前为美国航空和达美航空之枢纽机场暨捷蓝航空的运营基地。该机场亦曾为布兰尼夫国际航空、东方航空、国家航空、东北航空、泛美航空、塔航空和环球航空的枢纽。

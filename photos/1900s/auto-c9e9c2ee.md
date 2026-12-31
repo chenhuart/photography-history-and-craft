@@ -80,18 +80,14 @@ note: '一张约 1900 年的纪实照片：俄亥俄州迈阿密与伊利运河�
   1830 年代通航，连接辛辛那提与托莱多，是俄亥俄早期的运输干线。骡队与运河船的组合同时出现，正好记录了运河时代动力与运输的完整链条。运河船运的影像在俄亥俄历史里是运输史的基层材料：船、骡队与运河水面的关系，记录了人力与畜力如何配合完成长距离运输。迈阿密与伊利运河的废弃史也让这类照片更显珍贵。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Portrait of workers on the Miami and Erie Canal, Ohio (approximately 1900) - DPL》，作者或署名为File
-  URL IIIF manifest Catalog record，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photograph of workers on the Miami and Erie Canal in Ohio, circa 1900. Record attributed to
-  unknown author, from DPLA Digital Collection, open via Wikimedia Commons, public domain.
-
-  The original recording describes the scene: three men posing on their canal boat, and another man standing on the shore
-  with his mule team; the boat is parked on the Miami and Erie Canal. Canal shipping was an important mode of transportation
-  between Lake Erie and the Ohio River, and mule trains were a standard powerhouse during the canal era. When looking at this
-  photo, first pay attention to the divi'
-why_here_zh: 《Portrait of workers on the Miami and Erie Canal, O》（File URL IIIF manifest Catal，1900）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Portrait of workers on the Miami and Erie Canal, Ohio (approximately 1 (File URL IIIF manifest Catalog reco,
-  1900) adds a 纪实照片 sample to the 北美 sequence for comparison across periods, media and visual conventions.
+description_zh: Portrait of workers on the Miami and Erie Canal, Ohio (approximately 1900) - DPLA - 289e0758f6244191df3ca643e129bc46（佚名，1900）出自佚名之手，北美，纪实照片。它属于面孔题材，归在人间主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: Portrait of workers on the Miami and Erie Canal, Ohio (approximately 1900) - DPLA - 289e0758f6244191df3ca643e129bc46
+  (an unknown maker, 1900) comes from North America and is made in documentary photograph. It belongs to the faces theme under
+  the human world; read with other entries for differences in composition, light and material.
+why_here_zh: 佚名的Portrait of workers on the Miami and Erie Canal, Ohio (approximately 1900) - DPLA - 289e0758f6244191df3ca643e129bc46（1900）出现在北美序列，凭的是纪实照片的质地与面孔的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。
+why_here_en: 'Two things secure Portrait of workers on the Miami and Erie Canal, Ohio (approximately 1900) - DPLA - 289e0758f6244191df3ca643e129bc46
+  (an unknown maker, 1900) its place in the North America sequence: its documentary photograph medium and its comparability
+  on the faces theme; set with works from elsewhere, photography traditions can be seen in flux.'
 story_routes:
 - light
 technique_tags:
@@ -113,14 +109,18 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: 'A documentary photograph entry for the North America sequence: Portrait of workers on the Miami and Erie Canal,
+  Ohio (approximately 1900) - DPLA - 289e0758f6244191df3ca643e129bc46 (an unknown maker, 1900), set beside works of the same
+  region and period.'
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Portrait of workers on the Miami and Erie Canal, Ohio (approximately 1900) - DPLA - 289e0758f6244191df3ca643e129bc46（佚名，1900）放进北美摄影的面孔线索，与同序列的纪实照片作品互相参看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Portrait of workers on the Miami and E](https://photo20c.chenhua.net/photos/1900s/auto-c9e9c2ee-e4b5908b.jpg)

@@ -72,17 +72,14 @@ note: '一张 2014 年 5 月 20 日拍摄的色标组照片：喷墨输出的色
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 5027b4e5e14790c9c290f1e6e2f3444c183a97d410467f94969266c53190d65f
-description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《喷墨介质色彩管理色标》，作者或署名为Smokeonthewater，年代著录为2014-05-20 11:58:02。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo of the color mark group taken on May 20, 2014: the color management color mark of inkjet output,
-  photographed by Smokeonthewater, licensed under CC BY-SA 4.0; the title of the source site is "Color Management Color Marker".
-
-  The reading of the original note is "for the same process, different media require one cross-section": textile, ceramics,
-  paper, and transfer film each require one color code. In the color management link, cameras, monitors, and printers each
-  have color profile (ICC), and link verification relies on standard color patches—IT8 calibration target pieces and inkjet
-  med'
-why_here_zh: 《喷墨介质色彩管理色标》（Smokeonthewater，2014-05-20 11:58:02）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: LFP Color Management Charts.jpg (Smokeonthewater, 2014-05-20 11:58:02) adds a 彩色照片 sample to the 跨地域 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Smokeonthewater的LFP Color Management Charts.jpg（2014-05-20 11:58:02）以彩色照片呈现技艺题材，属于跨地域的技艺一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: LFP Color Management Charts.jpg (Smokeonthewater, 2014-05-20 11:58:02) comes from a transregional context
+  and is made in colour photograph. It belongs to the 技艺 theme under craft; read with other entries for differences in composition,
+  light and material.
+why_here_zh: LFP Color Management Charts.jpg归入跨地域序列，着眼点在彩色照片与技艺两个面向：2014-05-20 11:58:02的这件作品可与同序列跨时段条目对照，也让跨地域摄影的脉络多一个坐标。
+why_here_en: LFP Color Management Charts.jpg (Smokeonthewater, 2014-05-20 11:58:02) is in the transregional sequence because
+  it turns the 技艺 theme into a colour photograph image; read with other entries, differences of period and medium come to
+  the fore.
 story_routes:
 - body-fashion-gaze
 technique_tags:
@@ -104,7 +101,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2014-05-20 11:58:02, for comparison with related works across periods.
+purpose_en: Adds a colour photograph work to the transregional sequence — LFP Color Management Charts.jpg (Smokeonthewater,
+  2014-05-20 11:58:02) — for comparison with related entries.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -115,10 +113,12 @@ image_bytes: 285092
 image_original_sha256: eeb41b668ec8369b735abbae9c5d56d1e778ec8a21b6f28d42070dcaf4531479
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2014-05-20 11:58:02，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把LFP Color Management Charts.jpg（2014-05-20 11:58:02）放在跨地域技艺主题下，作为彩色照片样本与同序列作品互参。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

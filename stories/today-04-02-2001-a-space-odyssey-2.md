@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Walt_Crowley_illustration_for_2001_A_Space_Odyssey.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Dr._Strangelove_-_Riding_the_Bomb.png
 chapters:
 - title: 缘起
   text: 《2001太空漫游》在首映后引起评论界的两极反应，随后逐渐引发众多解读，从黑暗的末世预言到对人类希望的乐观诠释不一而足。评论者指出，本片探讨了人类进化、科技、人工智能与外星生命等多重主题。电影曾获得四项奥斯卡金像奖提名，最终由库布力克荣获奥斯卡最佳视觉效果奖，这也是他生涯中唯一一次获得奥斯卡奖。
@@ -42,9 +44,10 @@ chapters:
     caption: 2001太空漫游 (电影) · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 83
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 《2001太空漫游》（英语：2001: A Space Odyssey）是一部1968年上映的史诗科幻电影，由斯坦利·库布里克制作并执导。剧本由库布力克与亚瑟·查理斯·克拉克共同撰写。其剧情灵感来自克拉克的多篇短篇小说，主要包括〈前哨〉与〈黎明邂逅〉等被选购的作品。本片由凯尔·杜拉、盖瑞·洛克伍德、威廉·席维斯特与道格拉斯·雷恩主演，讲述一群太空人与科学家，以及具备意识的超级电脑HAL 9000，前往木星调查一座神秘的黑石板的旅程。 本片以其对太空飞行的科学精准描绘、开创性的特效技术与寓意深远的主题而广受赞誉。库布力克刻意回避传统的电影叙事手法，对白运用极为克制，大片段的叙述仅以音乐衬托。与多数大片惯例使用原创配乐不同，《2001太空漫游》的电影原声带选用了多首古典音乐作品，包括理查·施特劳斯、小约翰·施特劳斯、阿拉姆·哈恰图良与利盖蒂·捷尔吉等作曲家的作品。

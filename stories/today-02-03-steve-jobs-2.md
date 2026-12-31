@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:A_Bug%27s_Life_crew_in_Oval_Office_1998.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:President_Ronald_Reagan_During_a_Ceremony_to_Present_The_1985_National_Technology_Awards_to_Steven_Jobs_in_The_East_Room_-_DPLA_-_1815e3d0c5e1c7a7dbd5d0956ab485cc.jpg
 chapters:
 - title: 缘起
   text: 在1996年，苹果公司董事会决议买下NeXT公司，把乔布斯带回他参与创立，却正在垂死边缘的苹果公司担任临时CEO。他在2000年起成为正式CEO，领导苹果开创了辉煌的iPod、iPhone、iPad时代。 从2003年10月起，乔布斯与胰腺神经内分泌肿瘤奋战了8年，最终于2011年8月辞任首席执行官一职，在他第3次病假期间，乔布斯当选为苹果公司的董事长。在他生活的年代里，乔布斯被认为是电脑业界与娱乐业界的标志性人物，同时人们也把他视作Mac、iPod、iPhone、iPad等知名数字产品的缔造者。他亦曾七次登上《时代杂志》封面，被认为是当时全球最为成功的商人之一。2007年，乔布斯被《财富》杂志评为了年度最强有力商人。乔布斯的生涯极大地影响了硅谷风险创业的传奇，他将美学至上的设计理念在世界上推广开。他对简约及便利设计推崇为他赢得了许多忠实追随者。
@@ -40,9 +42,10 @@ chapters:
     caption: 史蒂夫·乔布斯 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 80
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 斯蒂芬·保罗·乔布斯（英语：Steven Paul Jobs，1955年2月24日—2011年10月5日），通称史蒂夫·乔布斯（英语：Steve Jobs），美国发明家、企业家、营销家，苹果公司（Apple）联合创始人之一，曾任董事长、首席执行官职位，NeXT创办人及首席执行官，也是皮克斯动画创办人并曾任首席执行官，2006年为瓦尔特迪士尼公司董事会成员。2017年9月12日苹果公司在苹果园区内首次召开的苹果发布会上，将苹果园区内的礼堂以他的名字命名为史蒂夫·乔布斯剧院。 大学期间，乔布斯专注于课外的艺术与禅学，他因故休学后，在1970年代末个人电脑的热潮中创业，与苹果公司另一始创人史蒂夫·沃兹尼亚克及首任投资者迈克·马库拉协同其他人设计、开发及销售Apple II系列。在1980年代初，乔布斯是最早看到施乐帕洛奥图中心（Xerox PARC）的鼠标驱动图形用户界面的商业潜力的人，并将其应用于Apple Lisa及一年后的麦金塔电脑，苹果引入这项技术后大大加强了电脑的易用性和普及。1985年，在董事会的斗争失势后，乔布斯离开苹果公司及成立了NeXT公司(一间电脑平台开发公司，专门从事高等教育及商业市场)在1986年，他收购了卢卡斯影业的电脑绘图部门，成立了皮克斯（Pixar）。他被誉为《玩具总动员》（1995年）的执行制片人。

@@ -77,17 +77,14 @@ note: '一帧约 1860 年的法国桥梁照片：里昂，罗讷河高架桥（V
   看这张照片先数桥拱：跨度与墩高揭示当时的结构逻辑；再看桥面上下的空间关系——工程影像的价值正在于把「怎么建起来的」拍成一页可查阅的图。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Lyon. Viaduc du Rhône》，作者或署名为Édouard Baldus，年代著录为c. 1860。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph of a French bridge circa 1860: Viaduc du Rhône, Lyon. The record is signed by Édouard Baldus
-  (1813–1889, French) - one of the most important official photographers during the Second Empire, who is responsible for
-  most of the archives of railways, public works and classical architecture. Currently in the collection of the Cleveland
-  Museum of Art, accession number 2022.33, available under CC0.
-
-  The source station does not attach a separate description of the scene; from the title, we know that the scene is a railway
-  viaduct crossing the Rhône Valley: multi-span stone arches, bridge p'
-why_here_zh: 《Lyon. Viaduc du Rhône》（Édouard Baldus，c. 1860）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Lyon. Viaduc du Rhône (Édouard Baldus, c. 1860) adds a 纪实照片 sample to the 欧洲 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: Lyon. Viaduc du Rhône（Édouard Baldus，c. 1860）是一件欧洲纪实照片作品，题材为街巷。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: Lyon. Viaduc du Rhône (Édouard Baldus, c. 1860) is a documentary photograph work from Europe, belonging to
+  the streets theme under the human world. Look first at how the subject is arranged and how the surface of the documentary
+  photograph is handled; title, maker and date follow the source record.
+why_here_zh: 在欧洲序列中，Lyon. Viaduc du Rhône（Édouard Baldus，c. 1860）被当作纪实照片与街巷题材的样本使用；同地区与跨地域条目都可与它对照，摄影传统在不同年代的变化由此显形。
+why_here_en: Édouard Baldus's Lyon. Viaduc du Rhône (c. 1860) appears in the Europe sequence for the texture of its documentary
+  photograph and its handling of the streets theme; placed with works from other periods, lines of continuity and break become
+  clearer.
 story_routes:
 - orientalism-countergaze
 technique_tags:
@@ -109,14 +106,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated c. 1860, for comparison with related works across periods.
+purpose_en: In the Europe sequence, Lyon. Viaduc du Rhône (Édouard Baldus, c. 1860) serves as a documentary photograph example
+  of streets imagery.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为c. 1860，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 欧洲序列又多了一件纪实照片：Lyon. Viaduc du Rhône（Édouard Baldus，c. 1860），可与街巷题材的其他作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Lyon. Viaduc du Rhône](https://photo19c.chenhua.net/photos/1860s/cle-5fb1d914-2b9604e6.jpg)

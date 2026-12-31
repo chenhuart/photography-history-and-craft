@@ -69,16 +69,14 @@ note: '一张 1896 年 3 月 2 日由米哈伊洛·普平拍摄的霰弹枪伤�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 98a09be8110515bd2489114f9fafcee038f4cdd761a1b971d5dc13094e2cb2e1
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《霰弹伤手 X 光（1896）》，作者或署名为Mihajlo Pupin，年代著录为1896-03-02。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An X-ray of a shotgun-wounded hand taken by Mihailo Pupin on March 2, 1896: Record source Wikimedia Commons,
-  Public Domain. The image shows the bones of the hand and the scattered shadows of projectiles - the discovery of X-rays
-  was used in clinical diagnosis the following year: Pupin used new rays to examine gunshot wound patients. For the first
-  time, the position of projectiles in soft tissue could be determined without cutting into the body, giving surgeons "see-through
-  eyes". This frame is a landmark step for medical imaging from demonstration to application: Roentgen''s X-ray was just a
-  no'
-why_here_zh: 《霰弹伤手 X 光（1896）》（Mihajlo Pupin，1896-03-02）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: X-Ray of a hand injured by shot-gun.jpg (Mihajlo Pupin, 1896-03-02) adds a 纪实照片 sample to the 跨地域 sequence for
-  comparison across periods, media and visual conventions.
+description_zh: 跨地域的历史题材作品X-Ray of a hand injured by shot-gun.jpg（Mihajlo Pupin，1896-03-02）以纪实照片完成。读这张图时不妨留意主体的安排、背景的衬托，以及纪实照片特有的质感与痕迹。
+description_en: 'X-Ray of a hand injured by shot-gun.jpg (Mihajlo Pupin, 1896-03-02) sits under history: transregional, documentary
+  photograph, history theme. It can be set against works on the history theme from other periods to see how a different documentary
+  photograph treats the same subject.'
+why_here_zh: 在跨地域的历史题材条目之间，X-Ray of a hand injured by shot-gun.jpg（Mihajlo Pupin，1896-03-02）以纪实照片的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: 'X-Ray of a hand injured by shot-gun.jpg (Mihajlo Pupin, 1896-03-02) joins the transregional sequence because
+  it pairs documentary photograph with the history theme: it can be read against entries from other periods and other regions
+  alike.'
 story_routes:
 - garden-still-life-seasons
 technique_tags:
@@ -100,7 +98,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1896-03-02, for comparison with related works across periods.
+purpose_en: 'A documentary photograph entry for the transregional sequence: X-Ray of a hand injured by shot-gun.jpg (Mihajlo
+  Pupin, 1896-03-02), set beside works of the same region and period.'
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 19century
@@ -111,10 +110,12 @@ image_bytes: 173504
 image_original_sha256: 4f31c62834e0400b7c00280ab4514c8519b9b91869164ed38fb919bb1161460e
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1896-03-02，便于与同地区及跨时段条目对照阅读。
+purpose_zh: X-Ray of a hand injured by shot-gun.jpg（Mihajlo Pupin，1896-03-02）在跨地域序列中占一个纪实照片的位置，便于比较同题材作品的构图与材料。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

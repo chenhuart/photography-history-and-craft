@@ -86,17 +86,14 @@ note: '一张 1930 年的澳大利亚纪实照片：Frank Forde 驾驶火车驶�
   看这张照片先找火车与驾驶位的人物——政治人物的媒体形象管理；一张照片里的试驾，是政客的表演，也是交通史的记录。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于大洋洲图像序列的纪实照片文献《StateLibQld 1 42043 Frank Forde pilots》，作者或署名为作者不详（源站未著录），年代著录为1930。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An Australian documentary photo from 1930: Frank Forde driving a train into Brisbane. Image from the State
-  Library of Queensland (No. StateLibQld 1 42043), contributed by The Queenslander newspaper; Source site note: Francis Michael
-  Forde, then Acting Minister for Markets and Transport, drove this train into Brisbane; Forde served as Prime Minister of
-  Australia for just eight days from 6–13 July 1945. Open domain via Wikimedia Commons.
-
-  The main body of the picture is a train and people: Forde drives a train into Brisbane; the political news nature of the
-  photo is clear - the ministerial test d'
-why_here_zh: 《StateLibQld 1 42043 Frank Forde pilots》（作者不详（源站未著录），1930）为大洋洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: StateLibQld 1 42043 Frank Forde pilots (作者不详（源站未著录）, 1930) adds a 纪实照片 sample to the 大洋洲 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: StateLibQld 1 42043 Frank Forde pilots（佚名，1930）收在人间主题之下，大洋洲，纪实照片，街巷题材。它可与同地区及跨年代的街巷题材作品对照，看同一种题材怎样被不同的纪实照片处理。
+description_en: StateLibQld 1 42043 Frank Forde pilots, made by an unknown maker in 1930, is from Oceania, in documentary
+  photograph, on the streets theme. It sits within the human world and the Oceania sequence, to be read beside works of the
+  same region and of other periods; details follow the source page.
+why_here_zh: 在大洋洲的街巷题材条目之间，StateLibQld 1 42043 Frank Forde pilots（佚名，1930）以纪实照片的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: 'Two things secure StateLibQld 1 42043 Frank Forde pilots (an unknown maker, 1930) its place in the Oceania sequence:
+  its documentary photograph medium and its comparability on the streets theme; set with works from elsewhere, photography
+  traditions can be seen in flux.'
 story_routes:
 - sky-sea-mountain-sublime
 technique_tags:
@@ -118,14 +115,17 @@ related:
 - curated-oce-1850-young-girl-with-portrait-of-geor-fd6bb5
 - curated-oce-1867-2405-clifton-suspension-bridge-a-05d8b6
 - curated-oce-1871-american-photographic-company-au-852c55
-purpose_en: Adds a 纪实照片 sample to the 大洋洲 sequence, dated 1930, for comparison with related works across periods.
+purpose_en: Adds StateLibQld 1 42043 Frank Forde pilots (an unknown maker, 1930) to the Oceania sequence as a documentary
+  photograph sample for comparison across periods.
 collection_tier: core
-purpose_zh: 为大洋洲图像序列补充一件纪实照片样本，年代著录为1930，便于与同地区及跨时段条目对照阅读。
+purpose_zh: StateLibQld 1 42043 Frank Forde pilots（佚名，1930）在大洋洲序列中占一个纪实照片的位置，便于比较同题材作品的构图与材料。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![StateLibQld 1 42043 Frank Forde pilots](https://photo20c.chenhua.net/photos/1930s/auto-d282d24e-9a3070f2.jpg)

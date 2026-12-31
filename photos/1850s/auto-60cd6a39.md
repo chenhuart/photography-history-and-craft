@@ -84,17 +84,14 @@ note: '一张约 1850–1900 年间的蛋白印相照片，源站荷兰文题名
   看这张照片先找陵墓背面与正面视角的区别：对称的立面、穹顶与尖塔的角度——泰姬陵被拍了上百年，每张都是一次重新定位；背面照少见，正因为游客多从正面与水中倒影取景。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Gezicht op de achterzijde van de Taj Mahal in Agra Agra-Taj-Mahal back view》，作者或署名为Rijksmuseum，年代著录为1850。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An albumen print from about 1850–1900, with the Dutch title "Gezicht op de achterzijde van de Taj Mahal in
-  Agra" - view from the rear of the Taj Mahal. Unknown author, Collection of the Rijksmuseum (No. RP-F-F02434), available
-  via Wikimedia Commons, CC0. The source website description indicates that the carrier is albumin print (albuminedruk), and
-  it is mounted on paper and cardboard.
-
-  In the mid-to-late 19th century, the Taj Mahal was a must-see destination for European tourists and photographers in India:
-  from the peak of the Mughal dynasty to its decline, this white mausoleum carried the ima'
-why_here_zh: 《Gezicht op de achterzijde van de Taj Mahal in Agra》（Rijksmuseum，1850）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Gezicht op de achterzijde van de Taj Mahal in Agra Agra-Taj-Mahal back (Rijksmuseum, 1850) adds a 纪实照片 sample
-  to the 南亚 sequence for comparison across periods, media and visual conventions.
+description_zh: Gezicht op de achterzijde van de Taj Mahal in Agra Agra-Taj-Mahal back view（Rijksmuseum，1850）出自Rijksmuseum之手，南亚，纪实照片。它属于街巷题材，归在人间主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: A documentary photograph work from South Asia, Gezicht op de achterzijde van de Taj Mahal in Agra Agra-Taj-Mahal
+  back view (Rijksmuseum, 1850) presents the streets theme under the human world. Find where the eye settles first, then see
+  how the documentary photograph surface changes the pace of looking.
+why_here_zh: Gezicht op de achterzijde van de Taj Mahal in Agra Agra-Taj-Mahal back view（Rijksmuseum，1850）在南亚序列中的位置由两点决定：纪实照片的媒材身份，以及街巷题材上的可比性；与跨地区作品并置，可见摄影传统的流变。
+why_here_en: 'Two things secure Gezicht op de achterzijde van de Taj Mahal in Agra Agra-Taj-Mahal back view (Rijksmuseum,
+  1850) its place in the South Asia sequence: its documentary photograph medium and its comparability on the streets theme;
+  set with works from elsewhere, photography traditions can be seen in flux.'
 story_routes:
 - mountains-landscape
 technique_tags:
@@ -116,14 +113,17 @@ related:
 - aic-darjeeling-india-1860
 - cma-bullock-cart-delhi-1863
 - cma-shimla-and-the-taj-mahal-1860
-purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated 1850, for comparison with related works across periods.
+purpose_en: 'A documentary photograph entry for the South Asia sequence: Gezicht op de achterzijde van de Taj Mahal in Agra
+  Agra-Taj-Mahal back view (Rijksmuseum, 1850), set beside works of the same region and period.'
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为1850，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Gezicht op de achterzijde van de Taj Mahal in Agra Agra-Taj-Mahal back view为南亚序列的纪实照片注脚：Rijksmuseum，1850，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Gezicht op de achterzijde van de Taj M](https://photo19c.chenhua.net/photos/1850s/auto-60cd6a39-b3636f3c.jpg)

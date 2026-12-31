@@ -84,18 +84,14 @@ note: '一帧 2022 年 1 月的影像：韦布空间望远镜第二主镜翼展�
   看这帧影像先找监控屏：一块屏幕连着 150 万公里外的一面镜子——工程的「手感」，是数据给的；手感，是工程师的「第六感」，数据是它的介质。手感是工程师的第六感，数据是它的介质与证据。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《James Webb Space Telescope Second Primary Mirror Deployment (NHQ202201080010)》，作者或署名为Bill
-  Ingalls，年代著录为2022。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A January 2022 image: NASA Ground Systems Engineer Carl Reis monitors progress at the Mission Operations
-  Center in Baltimore during the deployment of the Webb Space Telescope''s second primary mirror wing, Saturday, January 8,
-  2022, Record Attribution Bill Ingalls, NASA Works, Public Domain.
-
-  The list value of institutional photography is reflected here: the names of engineers are recorded in the image archives
-  - people in every position in the deployment chain are "present" in this way; presence is the archive''s recognition of
-  individuals. The expansion of Webb''s main mirror wings is remotely m'
-why_here_zh: 《James Webb Space Telescope Second Primary Mirror D》（Bill Ingalls，2022）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: James Webb Space Telescope Second Primary Mirror Deployment (NHQ202201 (Bill Ingalls, 2022) adds a 航天影像 sample
-  to the 太空 sequence for comparison across periods, media and visual conventions.
+description_zh: James Webb Space Telescope Second Primary Mirror Deployment (NHQ202201080010)（Bill Ingalls，2022）出自Bill Ingalls之手，太空，航天影像。它属于远方题材，归在天地主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: James Webb Space Telescope Second Primary Mirror Deployment (NHQ202201080010) (Bill Ingalls, 2022) is a work
+  from space in spaceflight image on the distance theme. Composition, light and the handling of the material all reward a
+  close look; catalogue details follow the source page.
+why_here_zh: 给太空序列添上James Webb Space Telescope Second Primary Mirror Deployment (NHQ202201080010)（Bill Ingalls，2022），理由与航天影像和远方有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: Placed in the space sequence, James Webb Space Telescope Second Primary Mirror Deployment (NHQ202201080010) (Bill
+  Ingalls, 2022) adds a spaceflight image sample and a reference point for the distance theme; read with works from the same
+  region and beyond, the thread becomes fuller.
 story_routes:
 - fresco-mosaic-manuscript
 technique_tags:
@@ -117,14 +113,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 2022, for comparison with related works across periods.
+purpose_en: Brings James Webb Space Telescope Second Primary Mirror Deployment (NHQ202201080010) (Bill Ingalls, 2022) into
+  the space sequence as a spaceflight image reference point for the distance theme.
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为2022，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把James Webb Space Telescope Second Primary Mirror Deployment (NHQ202201080010)（Bill Ingalls，2022）放进太空摄影的远方线索，与同序列的航天影像作品互相参看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![James Webb Space Telescope Second Prim](https://photo21c.chenhua.net/photos/2020s/auto-344c1abb-c0272527.jpg)

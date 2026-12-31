@@ -75,17 +75,13 @@ note: '一张 1878–80 年间的蛋白印相照片：「Khyber Side of Sarkai H
   看这张照片先读坡面：山体的植被、岩层与山径如何分布——坡面影像的看点是「可通行性」：哪一段可以走人马、哪一段只剩岩壁；再看山径上有没有人的痕迹，那是画面里唯一的活动线索。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的蛋白印相文献《Khyber Side of Sarkai Hill》，作者或署名为John Burke，年代著录为1878–80。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An albumen print from 1878–80: “Khyber Side of Sarkai Hill”. Record signed John Burke (Irish, 1845–1915),
-  Source Cleveland Museum of Art, Collection No. 2024.6.i, Open CC0 1.0. The source station is recorded in a simplified form,
-  and the pictures are described in accordance with the title and the conventions of this batch of images.
-
-  Most of these photos are records of the march of the British Indian Army in the northwest frontier between 1878 and 1880:
-  the Khyber Pass is the most famous pass in the Hindu Kush Mountains, and has always been a military and trade corridor between
-  South Asia and C'
-why_here_zh: 《Khyber Side of Sarkai Hill》（John Burke，1878–80）为跨地域序列提供一件蛋白印相样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Khyber Side of Sarkai Hill (John Burke, 1878–80) adds a 蛋白印相 sample to the 跨地域 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: 跨地域的街巷题材作品Khyber Side of Sarkai Hill（John Burke，1878–80）以蛋白印相完成。读这张图时不妨留意主体的安排、背景的衬托，以及蛋白印相特有的质感与痕迹。
+description_en: Khyber Side of Sarkai Hill, made by John Burke in 1878–80, is from a transregional context, in albumen print,
+  on the streets theme. It sits within the human world and the transregional sequence, to be read beside works of the same
+  region and of other periods; details follow the source page.
+why_here_zh: Khyber Side of Sarkai Hill归入跨地域序列，着眼点在蛋白印相与街巷两个面向：1878–80的这件作品可与同序列跨时段条目对照，也让跨地域摄影的脉络多一个坐标。
+why_here_en: The transregional sequence keeps Khyber Side of Sarkai Hill (John Burke, 1878–80) for its albumen print handling
+  of the streets theme; set beside neighbouring periods in the same sequence, both change and continuity come into view.
 story_routes:
 - continuous-narrative
 technique_tags:
@@ -107,14 +103,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 蛋白印相 sample to the 跨地域 sequence, dated 1878–80, for comparison with related works across periods.
+purpose_en: Within the transregional sequence, Khyber Side of Sarkai Hill (John Burke, 1878–80) provides an albumen print
+  point of comparison on the streets theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件蛋白印相样本，年代著录为1878–80，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 跨地域序列的一件蛋白印相样本：Khyber Side of Sarkai Hill，1878–80，可与同地区及跨时段的街巷题材作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Khyber Side of Sarkai Hill](https://photo19c.chenhua.net/photos/1870s/cle-5bdbb494-97e65135.jpg)

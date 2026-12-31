@@ -80,18 +80,17 @@ note: '一张 1900 至 1910 年间的纪实照片：昆士兰州 Blackall 地区
   是昆士兰内陆的牧业镇，巡回理发师是内陆生活的常见职业。随片说明把理发归入「周日消遣」，记录了劳动之余的自我打理——内陆生活的尊严就藏在这样的细节里。内陆理发的影像在澳大利亚牧业史里是生活史的注脚：巡回理发师、户外操作与周日时间，共同构成丛林生活的节奏。照片里的工具与姿态值得细看——那是资源有限时代的实用美学。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于大洋洲图像序列的纪实照片文献《StateLibQld 2 159178 Man receiving a haircut on a farm in the Blackall District,》，作者或署名为State
-  Library of Queensland，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photograph from 1900 to 1910 of a man getting his hair cut on a farm in the Blackall region
-  of Queensland. Record from the John Oxley Library, State Library of Queensland, public domain via Wikimedia Commons, accession
-  number StateLibQld 2 159178; accompanying caption reads "Sunday Pastime in the Jungle".
-
-  The source recording describes the scene: a man was getting a haircut outdoors on a farm on Sunday. Life-recording images
-  in the inland pastures (the bush) are mostly taken by traveling photographers or community recorders: haircuts are a daily
-  necessity, and outdoor operations'
-why_here_zh: 《StateLibQld 2 159178 Man receiving a haircut on a 》（State Library of Queensland，1900）为大洋洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: StateLibQld 2 159178 Man receiving a haircut on a farm in the Blackall (State Library of Queensland, 1900) adds
-  a 纪实照片 sample to the 大洋洲 sequence for comparison across periods, media and visual conventions.
+description_zh: StateLibQld 2 159178 Man receiving a haircut on a farm in the Blackall District, Queensland, 1900-1910（State
+  Library of Queensland，1900）是一件大洋洲纪实照片作品，题材为面孔。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: StateLibQld 2 159178 Man receiving a haircut on a farm in the Blackall District, Queensland, 1900-1910, made
+  by State Library of Queensland in 1900, is from Oceania, in documentary photograph, on the faces theme. It sits within the
+  human world and the Oceania sequence, to be read beside works of the same region and of other periods; details follow the
+  source page.
+why_here_zh: 选入StateLibQld 2 159178 Man receiving a haircut on a farm in the Blackall District, Queensland, 1900-1910，是为了给大洋洲序列的面孔题材补一件纪实照片（State
+  Library of Queensland，1900）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: The Oceania sequence keeps StateLibQld 2 159178 Man receiving a haircut on a farm in the Blackall District, Queensland,
+  1900-1910 (State Library of Queensland, 1900) for its documentary photograph handling of the faces theme; set beside neighbouring
+  periods in the same sequence, both change and continuity come into view.
 story_routes:
 - body-fashion-gaze
 technique_tags:
@@ -113,14 +112,18 @@ related:
 - curated-oce-1850-young-girl-with-portrait-of-geor-fd6bb5
 - curated-oce-1867-2405-clifton-suspension-bridge-a-05d8b6
 - curated-oce-1871-american-photographic-company-au-852c55
-purpose_en: Adds a 纪实照片 sample to the 大洋洲 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: In the Oceania sequence, StateLibQld 2 159178 Man receiving a haircut on a farm in the Blackall District, Queensland,
+  1900-1910 (State Library of Queensland, 1900) serves as a documentary photograph example of faces imagery.
 collection_tier: core
-purpose_zh: 为大洋洲图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以StateLibQld 2 159178 Man receiving a haircut on a farm in the Blackall District, Queensland, 1900-1910（State
+  Library of Queensland，1900）补入大洋洲序列，用来观察纪实照片在同一地区不同年代的变化。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![StateLibQld 2 159178 Man receiving a h](https://photo20c.chenhua.net/photos/1900s/auto-c29f94d6-6275e441.jpg)

@@ -69,15 +69,13 @@ note: '一张 1877 年伦敦 Covent Garden 卖花女的 woodburytype 照片：�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 44c855adaf3b7f0664d1c333cd680ba5e516bfd39ac0cf929824d5ac3b5c6102
-description_zh: 本页是一件收录于欧洲图像序列的印刷品文献《Covent Garden 卖花女》，作者或署名为John Thomson (Scottish, 1837–1921)，年代著录为1877。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1877 woodburytype photograph of a flower girl at Covent Garden, London: recorded signature John Thomson
-  (1837–1921), Cleveland Museum of Art Collection (No. 2019.49), CC0. Covent Garden was a flower and fruit market in London
-  at that time. Flower sellers and flower girls in the early morning were the most common characters in Thomson''s street
-  scene series - he asked them to stand in the frame holding bouquets of flowers. The photos were therefore both market records
-  and portraits; flowers were a symbol of their livelihood and the only bright color in the frame. Labor and beauty were juxtapo'
-why_here_zh: 《Covent Garden 卖花女》（John Thomson (Scottish, 1837，1877）为欧洲序列提供一件印刷品样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Covent Garden Flower Women (John Thomson (Scottish, 1837–1921), 1877) adds a 印刷品 sample to the 欧洲 sequence for
-  comparison across periods, media and visual conventions.
+description_zh: John Thomson (Scottish, 1837–1921)的Covent Garden Flower Women（1877）以印刷品呈现劳作题材，属于欧洲的历史一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: Covent Garden Flower Women (John Thomson (Scottish, 1837–1921), 1877) comes from Europe and is made in printed
+  matter. It belongs to the labour theme under history; read with other entries for differences in composition, light and
+  material.
+why_here_zh: 欧洲序列收下Covent Garden Flower Women（John Thomson (Scottish, 1837–1921)，1877），看的是它以印刷品处理劳作题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: Covent Garden Flower Women (John Thomson (Scottish, 1837–1921), 1877) is in the Europe sequence because it turns
+  the labour theme into a printed matter image; read with other entries, differences of period and medium come to the fore.
 story_routes:
 - city-streets
 technique_tags:
@@ -99,7 +97,8 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 印刷品 sample to the 欧洲 sequence, dated 1877, for comparison with related works across periods.
+purpose_en: Covent Garden Flower Women (John Thomson (Scottish, 1837–1921), 1877) joins the Europe sequence as a printed matter
+  point of reference on the labour theme.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 19century
@@ -110,10 +109,12 @@ image_bytes: 125493
 image_original_sha256: 387a0cf0b6ab03cccbb1401c6a277052d01861a1ac0e186f3e05b4e387042f47
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件印刷品样本，年代著录为1877，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 1877的欧洲印刷品参照：Covent Garden Flower Women，可与相邻时段的作品并置阅读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

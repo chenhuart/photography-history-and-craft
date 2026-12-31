@@ -85,17 +85,13 @@ note: '一张约 1930 年代东京银座的纪实照片：身着「モガ」（m
   看这张照片先看 moga 的装束细节——帽子、大衣与发型如何把西方时尚本地化；一张街拍里的时尚，是城市开放的证据，也是性别史的材料。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于东亚图像序列的纪实照片文献《Moga women in Ginza, Tokyo, circa 1930s》，作者或署名为Kineo Kuwabara，年代著录为1930。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo of Ginza, Tokyo, circa 1930s: women dressed in "moga" (modan gāru, modern girl) attire.
-  The photography is by Kineo Kuwabara, and the image is included in The Guardian''s 2019 "Lost Metropolis: 1930s Tokyo Street
-  Life" album. Recorded via Wikimedia Commons and in the public domain.
-
-  The main subject of the picture is a modern girl: Western-style fashion, hair style and makeup constitute the scene; Ginza
-  was the Westernized consumption center of Tokyo at that time, and the moga style was a visible symbol of the city''s modernity.
-  The photo is therefore an image specimen of urba'
-why_here_zh: 《Moga women in Ginza, Tokyo, circa 1930s》（Kineo Kuwabara，1930）为东亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Moga women in Ginza, Tokyo, circa 1930s (Kineo Kuwabara, 1930) adds a 纪实照片 sample to the 东亚 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Moga women in Ginza, Tokyo, circa 1930s（Kineo Kuwabara，1930）是东亚的一件纪实照片作品，题材属面孔，归在人间主题之下。看的时候可留意它怎样安排画面主体、如何处理纪实照片的表面与层次；题名、作者与年代均依来源页著录。
+description_en: Moga women in Ginza, Tokyo, circa 1930s, made by Kineo Kuwabara in 1930, is from East Asia, in documentary
+  photograph, on the faces theme. It sits within the human world and the East Asia sequence, to be read beside works of the
+  same region and of other periods; details follow the source page.
+why_here_zh: Moga women in Ginza, Tokyo, circa 1930s（Kineo Kuwabara，1930）在东亚序列中的位置由两点决定：纪实照片的媒材身份，以及面孔题材上的可比性；与跨地区作品并置，可见摄影传统的流变。
+why_here_en: 'Adding Moga women in Ginza, Tokyo, circa 1930s (Kineo Kuwabara, 1930) to the East Asia sequence has to do with
+  documentary photograph and faces: it gives this thread one more comparable work and gives transregional comparison a foothold.'
 story_routes:
 - body
 technique_tags:
@@ -117,14 +113,17 @@ related:
 - aic-articles-of-china-1843
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
-purpose_en: Adds a 纪实照片 sample to the 东亚 sequence, dated 1930, for comparison with related works across periods.
+purpose_en: Moga women in Ginza, Tokyo, circa 1930s (Kineo Kuwabara, 1930) joins the East Asia sequence as a documentary photograph
+  point of reference on the faces theme.
 collection_tier: core
-purpose_zh: 为东亚图像序列补充一件纪实照片样本，年代著录为1930，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 作为东亚的纪实照片例证，Moga women in Ginza, Tokyo, circa 1930s（1930）可与本序列人间主题下的作品并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Moga women in Ginza, Tokyo, circa 1930](https://photo20c.chenhua.net/photos/1930s/auto-04ca9a34-01591273.jpg)

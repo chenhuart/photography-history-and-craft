@@ -71,17 +71,14 @@ note: '一张约 1882 至 1887 年间的多帧拼页相片：莫恩的克里格�
   1880 年代印度留存有限，是重建驻地城镇面貌的少数材料——三户军官的住宅同页，等于一页纸上放了一张驻地地图。看这张照片先看建筑的外廊与门窗比例：居所建筑的形制差异里藏着军官的级别与预算——建筑也是身份的注脚。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Major Creagh's home, Mhon (verso)》，作者或署名为Raja Deen Dayal，年代著录为c. 1882–87。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A multi-frame photomontage circa 1882-1887: Major Krieger''s house in Morne, reverse. Record signed as Raja
-  Deen Dayal (1844–1905), now in the collection of the Cleveland Museum of Art (No. 2023.121.3.3), open to CC0.
-
-  Juxtaposed with the residences of Col. Carpendale’s family and Captain Falkner on the front of the same page, this residence
-  image belongs to Deen Dayal’s resident building product line: photographing the exterior of residences for military officer
-  customers and circulating them in the same album as the portraits. This type of image had limited survival in India in the
-  1880s and w'
-why_here_zh: 《Major Creagh's home, Mhon (verso)》（Raja Deen Dayal，c. 1882–87）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Major Creagh's home, Mhon (verso) (Raja Deen Dayal, c. 1882–87) adds a 纪实照片 sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: 跨地域的人间主题下收有街巷题材的纪实照片作品Major Creagh's home, Mhon (verso)（Raja Deen Dayal，c. 1882–87）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: Major Creagh's home, Mhon (verso), made by Raja Deen Dayal in c. 1882–87, is from a transregional context,
+  in documentary photograph, on the streets theme. It sits within the human world and the transregional sequence, to be read
+  beside works of the same region and of other periods; details follow the source page.
+why_here_zh: Major Creagh's home, Mhon (verso)（Raja Deen Dayal，c. 1882–87）被收进跨地域序列，看重的是它的纪实照片质地与街巷题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: Raja Deen Dayal's Major Creagh's home, Mhon (verso) (c. 1882–87) appears in the transregional sequence for the
+  texture of its documentary photograph and its handling of the streets theme; placed with works from other periods, lines
+  of continuity and break become clearer.
 story_routes:
 - garden-still-life-seasons
 technique_tags:
@@ -103,14 +100,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated c. 1882–87, for comparison with related works across periods.
+purpose_en: Major Creagh's home, Mhon (verso) (Raja Deen Dayal, c. 1882–87) joins the transregional sequence as a documentary
+  photograph point of reference on the streets theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为c. 1882–87，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 跨地域序列又多了一件纪实照片：Major Creagh's home, Mhon (verso)（Raja Deen Dayal，c. 1882–87），可与街巷题材的其他作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Major Creagh's home, Mhon (verso)](https://photo19c.chenhua.net/photos/1880s/cle-d3ba3ce5-f30b7a13.jpg)

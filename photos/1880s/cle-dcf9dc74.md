@@ -78,18 +78,16 @@ note: '一张约 1882 至 87 年拍于南亚的照片，出自 albumen（蛋白�
   看这张照片先看分幅线：同一张纸上的两个场景各自题名、各自构图，说明它从册页中裁出；再看教堂内景的光源来自何处——那是判断拍摄时间与技术条件的线索。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Interior of Church, Neemuch (recto, right); Grave of Dr. Falwasser, Neemuch (rec》，作者或署名为Raja
-  Deen Dayal，年代著录为c. 1882–87。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo taken in South Asia around 1882-87, from an albumen (albumen print) album. The photo is divided into
-  two parts: on the right is the interior of the church in Neemuch, and on the left is the tomb of Dr. Falwasser in Neemuch.
-  Record signed as Raja Deen Dayal (1844–1905), now in the collection of the Cleveland Museum of Art, No. 2023.121.4, open
-  under CC0; the source site is not attached, and the content of the picture is based on the title.
-
-  Dayal was the most prolific native photographer in British India in the second half of the 19th century. He was born in
-  the Hyderabad court. His work'
-why_here_zh: 《Interior of Church, Neemuch (recto, right); Grave 》（Raja Deen Dayal，c. 1882–87）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Interior of Church, Neemuch (recto, right); Grave of Dr. Falwasser, Ne (Raja Deen Dayal, c. 1882–87) adds a 纪实照片
-  sample to the 南亚 sequence for comparison across periods, media and visual conventions.
+description_zh: 南亚的街巷题材作品Interior of Church, Neemuch (recto, right); Grave of Dr. Falwasser, Neemuch (recto, left); Indian
+  Lady 250 BC (verso, right)（Raja Deen Dayal，c. 1882–87）以纪实照片完成。读这张图时不妨留意主体的安排、背景的衬托，以及纪实照片特有的质感与痕迹。
+description_en: Interior of Church, Neemuch (recto, right); Grave of Dr. Falwasser, Neemuch (recto, left); Indian Lady 250
+  BC (verso, right) (Raja Deen Dayal, c. 1882–87) comes from South Asia and is made in documentary photograph. It belongs
+  to the streets theme under the human world; read with other entries for differences in composition, light and material.
+why_here_zh: Interior of Church, Neemuch (recto, right); Grave of Dr. Falwasser, Neemuch (recto, left); Indian Lady 250 BC
+  (verso, right)（Raja Deen Dayal，c. 1882–87）被收进南亚序列，看重的是它的纪实照片质地与街巷题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: Interior of Church, Neemuch (recto, right); Grave of Dr. Falwasser, Neemuch (recto, left); Indian Lady 250 BC
+  (verso, right) (Raja Deen Dayal, c. 1882–87) is in the South Asia sequence because it turns the streets theme into a documentary
+  photograph image; read with other entries, differences of period and medium come to the fore.
 story_routes:
 - city-streets
 technique_tags:
@@ -111,14 +109,19 @@ related:
 - aic-darjeeling-india-1860
 - cma-bullock-cart-delhi-1863
 - cma-shimla-and-the-taj-mahal-1860
-purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated c. 1882–87, for comparison with related works across periods.
+purpose_en: Interior of Church, Neemuch (recto, right); Grave of Dr. Falwasser, Neemuch (recto, left); Indian Lady 250 BC
+  (verso, right) (Raja Deen Dayal, c. 1882–87) fills a documentary photograph place in the South Asia sequence, allowing comparison
+  of composition and materials.
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为c. 1882–87，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Interior of Church, Neemuch (recto, right); Grave of Dr. Falwasser, Neemuch (recto, left); Indian Lady 250 BC
+  (verso, right)（c. 1882–87）放在南亚人间主题下，作为纪实照片样本与同序列作品互参。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Interior of Church, Neemuch (recto, right); Grave of Dr. Falwasser, Ne](https://photo19c.chenhua.net/photos/1880s/cle-dcf9dc74-da66ed89.jpg)

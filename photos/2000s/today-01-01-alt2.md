@@ -54,18 +54,14 @@ event_group_topic: 亞當航空574號班機空難
 event_group_size: 6
 event_audit_review_status: ai_heuristic
 image_sha256: cdd1b518bf77d32419c76be1681a6a3d3d018a31a9e700aac2b7e55530dc886b
-description_zh: 本页是一件收录于世界图像序列的摄影文献《亞當航空574號班機空難 · 影像 2》，作者或署名为Aero Icarus from Zürich, Switzerland，年代著录为2007-01-01。它来自Commons，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Historical images related to the Adam Air Flight 574 crash. Source: Wikimedia Commons. Second theme: Another
-  historical clue from the same day.
-
-  This picture is not directly related to the theme of the 2007-01-01 "Addam Air Flight 574 crash": Judging from the file
-  name, it is of a Yugoslavia Airlines (JAT) Boeing 737-400 - number YU-AOO - at Zurich Airport on September 14, 2003. Attribution
-  of record to Aero Icarus (from Zurich, Switzerland), from Wikimedia Commons, licensed under CC BY-SA 2.0.
-
-  The relationship between the image and the subject can only be marked as "contemporaneous background'
-why_here_zh: 《亞當航空574號班機空難 · 影像 2》（Aero Icarus from Zürich, Swi，2007-01-01）为世界序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 亞當航空574號班機空難 · 影像 2 (Aero Icarus from Zürich, Switzerlan, 2007-01-01) adds a 摄影 sample to the 世界 sequence for
-  comparison across periods, media and visual conventions.
+description_zh: 亞當航空574號班機空難 · 影像 2（Aero Icarus from Zürich, Switzerland，2007-01-01）以摄影完成，属于世界的事件题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: Aero Icarus from Zürich, Switzerland's 亞當航空574號班機空難 · 影像 2 (2007-01-01) renders the events theme in photography,
+  within the history line of worldwide. Note how the view is framed, what is kept and what is left out, and the marks the
+  material leaves.
+why_here_zh: Aero Icarus from Zürich, Switzerland的亞當航空574號班機空難 · 影像 2（2007-01-01）出现在世界序列，凭的是摄影的质地与事件的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。
+why_here_en: Placed in the worldwide sequence, 亞當航空574號班機空難 · 影像 2 (Aero Icarus from Zürich, Switzerland, 2007-01-01) adds
+  a photography sample and a reference point for the events theme; read with works from the same region and beyond, the thread
+  becomes fuller.
 story_routes:
 - faith-visualized
 technique_tags:
@@ -87,7 +83,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 摄影 sample to the 世界 sequence, dated 2007-01-01, for comparison with related works across periods.
+purpose_en: 亞當航空574號班機空難 · 影像 2 (Aero Icarus from Zürich, Switzerland, 2007-01-01) takes a photography spot in the worldwide
+  sequence, linking works of the same region across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -98,10 +95,12 @@ image_bytes: 229941
 image_original_sha256: 30c768104ccc3459eaf6df7c99f6f1255a7286c2fd54ccc9203982d0cdc1e2f5
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为世界图像序列补充一件摄影样本，年代著录为2007-01-01，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 亞當航空574號班機空難 · 影像 2（Aero Icarus from Zürich, Switzerland，2007-01-01）是世界序列新收的摄影样本，可与历史主题下的其他作品互看。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 与「亞當航空574號班機空難」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。

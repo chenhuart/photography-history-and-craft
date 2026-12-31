@@ -89,17 +89,14 @@ note: '一张 1886 年的摄影影像：曼德勒华人区的面包店（Bakers 
   看这张照片先找店面的招牌与陈列，再看店主与顾客的活动——华人社区的日常，就藏在这样的店铺照片里。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于东南亚图像序列的纪实照片文献《Baker's shop, Mandalay Chinatown》，作者或署名为Willoughby Wallace Hooper，年代著录为1886。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1886 photograph of the Bakers shop in the Chinese Quarter of Mandalay, Mandalay, Myanmar, by Willoughby
-  Wallace Hooper; Source Wikimedia Commons, public domain.
-
-  The source station records explain the background: the photo was taken in 1886 in the Chinese quarter of Mandalay, Myanmar;
-  the war of the same year ended with the British annexation of Upper Burma on January 1, 1886. The Chinese community in Myanmar
-  has a long history. Most of them moved overland from Yunnan, China, and operated catering, groceries and handicrafts in
-  towns. This bakery photo records one of the business forms of the'
-why_here_zh: 《Baker's shop, Mandalay Chinatown》（Willoughby Wallace Hooper，1886）为东南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Baker's shop, Mandalay Chinatown (Willoughby Wallace Hooper, 1886) adds a 纪实照片 sample to the 东南亚 sequence for
-  comparison across periods, media and visual conventions.
+description_zh: Baker's shop, Mandalay Chinatown（Willoughby Wallace Hooper，1886）为东南亚的纪实照片作品，题材属面孔，与同序列的人间主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: 'Baker''s shop, Mandalay Chinatown (Willoughby Wallace Hooper, 1886) sits under the human world: Southeast
+  Asia, documentary photograph, faces theme. It can be set against works on the faces theme from other periods to see how
+  a different documentary photograph treats the same subject.'
+why_here_zh: 在东南亚的面孔题材条目之间，Baker's shop, Mandalay Chinatown（Willoughby Wallace Hooper，1886）以纪实照片的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: The Southeast Asia sequence keeps Baker's shop, Mandalay Chinatown (Willoughby Wallace Hooper, 1886) for its
+  documentary photograph handling of the faces theme; set beside neighbouring periods in the same sequence, both change and
+  continuity come into view.
 story_routes:
 - sky-sea-mountain-sublime
 technique_tags:
@@ -121,14 +118,17 @@ related:
 - curated-sea-1860-samurai-with-sword-e86821
 - curated-sea-1890-burmese-paddy-boat-photograph-by-980b33
 - curated-sea-1895-burmese-man-fbe393
-purpose_en: Adds a 纪实照片 sample to the 东南亚 sequence, dated 1886, for comparison with related works across periods.
+purpose_en: 'A documentary photograph entry for the Southeast Asia sequence: Baker''s shop, Mandalay Chinatown (Willoughby
+  Wallace Hooper, 1886), set beside works of the same region and period.'
 collection_tier: core
-purpose_zh: 为东南亚图像序列补充一件纪实照片样本，年代著录为1886，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看东南亚纪实照片在这一时期的样子，可以把Baker's shop, Mandalay Chinatown（Willoughby Wallace Hooper，1886）与同序列作品对照着读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Baker's shop, Mandalay Chinatown](https://photo19c.chenhua.net/photos/1880s/auto-9d31ad73-d6b1c7fe.jpg)

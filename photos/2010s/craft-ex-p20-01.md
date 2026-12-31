@@ -71,17 +71,14 @@ note: '一张 2018 年 9 月 23 日拍摄的彩色负片条照片，LoMit 摄，
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 2c9e5a24b22cac9c86951055d03b2eeec0655d9e6a8745a2f62ad1a425a13e21
-description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《彩色负片条》，作者或署名为LoMit，年代著录为2018-09-23 12:50:24。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A color negative strip photo taken on September 23, 2018, photographed by LoMit, licensed under CC BY 4.0;
-  the title of the source site is "Color Negative Strip 01 - Negative Image".
-
-  The original note positions it as the starting point of scanning teaching: the original negative image of a color negative
-  film, with an orange film base wrapping the silver shadow - the first lesson in scanning is to read the negative image back
-  to the positive image. The base of color negative film itself has an orange mask, which is used to correct the color deviation
-  of the emulsion layer; this layer of orange'
-why_here_zh: 《彩色负片条》（LoMit，2018-09-23 12:50:24）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Color print film strip 01 - negative.jpg (LoMit, 2018-09-23 12:50:24) adds a 彩色照片 sample to the 跨地域 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Color print film strip 01 - negative.jpg（LoMit，2018-09-23 12:50:24）是跨地域的一件彩色照片作品，题材属技艺，归在技艺主题之下。看的时候可留意它怎样安排画面主体、如何处理彩色照片的表面与层次；题名、作者与年代均依来源页著录。
+description_en: Color print film strip 01 - negative.jpg (LoMit, 2018-09-23 12:50:24) is a work from a transregional context
+  in colour photograph on the 技艺 theme. Composition, light and the handling of the material all reward a close look; catalogue
+  details follow the source page.
+why_here_zh: Color print film strip 01 - negative.jpg（LoMit，2018-09-23 12:50:24）被收进跨地域序列，看重的是它的彩色照片质地与技艺题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: Color print film strip 01 - negative.jpg (LoMit, 2018-09-23 12:50:24) is in the transregional sequence because
+  it turns the 技艺 theme into a colour photograph image; read with other entries, differences of period and medium come to
+  the fore.
 story_routes:
 - feast-chess-market
 technique_tags:
@@ -103,7 +100,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2018-09-23 12:50:24, for comparison with related works across periods.
+purpose_en: Color print film strip 01 - negative.jpg (LoMit, 2018-09-23 12:50:24) takes a colour photograph spot in the transregional
+  sequence, linking works of the same region across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -114,10 +112,12 @@ image_bytes: 145497
 image_original_sha256: 077cacdf44b7ac0b7be00ea08bf90cf907a8bf8193fcf43ee63fca111462cdf6
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2018-09-23 12:50:24，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 作为跨地域的彩色照片例证，Color print film strip 01 - negative.jpg（2018-09-23 12:50:24）可与本序列技艺主题下的作品并读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

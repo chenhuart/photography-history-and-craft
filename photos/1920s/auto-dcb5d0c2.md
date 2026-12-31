@@ -85,17 +85,14 @@ note: '一张 1920 年 6 月 13 日的立体照片：法国菲尼斯泰尔省朗
   看这张照片先想立体观看：双影合一后，游行的纵深感会跳出来——那是平面照片给不了的；观看方式本身就是工艺史，立体镜是家庭里的「VR」。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《La procession - Plaque de verascope -》，作者或署名为Bibliothèque nationale de France，年代著录为1920。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A stereoscopic photograph of June 13, 1920: a Catholic religious procession in Landéda, Finistere, France.
-  Image is a Verascope plaque de verascope, digitized by the Bibliothèque nationale de France in collaboration with the digitisation
-  project (document collection GMBrst001), open via Wikimedia Commons, and in the public domain.
-
-  The picture records the procession: the queue of the religious ceremony, the crowd and the village space constitute the
-  scene; the shape of the three-dimensional glass plate means double image recording, and it must be viewed with a stereoscope
-  to restore the depth.'
-why_here_zh: 《La procession - Plaque de verascope -》（Bibliothèque nationale de Fr，1920）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: La procession - Plaque de verascope - (Bibliothèque nationale de France, 1920) adds a 纪实照片 sample to the 跨地域
-  sequence for comparison across periods, media and visual conventions.
+description_zh: 作为跨地域的一件纪实照片，La procession - Plaque de verascope -（Bibliothèque nationale de France，1920）把街巷题材放在人间主题里呈现。看画面时可先找到视线落点，再看纪实照片的材质怎样改变观看的节奏。
+description_en: La procession - Plaque de verascope -, made by Bibliothèque nationale de France in 1920, is from a transregional
+  context, in documentary photograph, on the streets theme. It sits within the human world and the transregional sequence,
+  to be read beside works of the same region and of other periods; details follow the source page.
+why_here_zh: La procession - Plaque de verascope -（Bibliothèque nationale de France，1920）被收进跨地域序列，看重的是它的纪实照片质地与街巷题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: In the transregional sequence, La procession - Plaque de verascope - (Bibliothèque nationale de France, 1920)
+  is used as a documentary photograph sample of the streets theme; entries from the same region and from elsewhere can be
+  set against it, making shifts in photography tradition visible.
 story_routes:
 - myth-epic-fable
 technique_tags:
@@ -117,14 +114,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1920, for comparison with related works across periods.
+purpose_en: La procession - Plaque de verascope - (Bibliothèque nationale de France, 1920) takes a documentary photograph
+  spot in the transregional sequence, linking works of the same region across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1920，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把La procession - Plaque de verascope -（1920）放在跨地域人间主题下，作为纪实照片样本与同序列作品互参。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![La procession - Plaque de verascope -](https://photo20c.chenhua.net/photos/1920s/auto-dcb5d0c2-074dd200.jpg)

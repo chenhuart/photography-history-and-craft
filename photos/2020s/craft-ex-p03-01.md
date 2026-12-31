@@ -69,17 +69,13 @@ note: '一张 2025 年 9 月 10 日上午拍摄的生态照片：熊蜂停在一
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 6aed674503985d6243fcf82b36d1b130b9741a71493cff9965a53605dc32a4fc
-description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《花上的熊蜂》，作者或署名为Kmarshall512，年代著录为2025-09-10 09:14:00。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An ecological photo taken on the morning of September 10, 2025: a bumblebee resting on a flower, photographed
-  by Kmarshall512, licensed under CC BY 4.0; the title of the source site is "Bumblebee on a Flower".
-
-  The reading of the original note is "a standard sample of shallow depth of field": the bumblebee stops the flower and the
-  background melts away - a large aperture with a shallow depth of field makes the subject sharp and dissolves everything
-  outside the focal plane; soft focus is a choice rather than a failure. With the same lens, when the aperture is reduced,
-  all the blurred flowers wil'
-why_here_zh: 《花上的熊蜂》（Kmarshall512，2025-09-10 09:14:00）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Bumble Bee at the Bloom.jpg (Kmarshall512, 2025-09-10 09:14:00) adds a 彩色照片 sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Bumble Bee at the Bloom.jpg（Kmarshall512，2025-09-10 09:14:00）是跨地域的一件彩色照片作品，题材属技艺，归在技艺主题之下。看的时候可留意它怎样安排画面主体、如何处理彩色照片的表面与层次；题名、作者与年代均依来源页著录。
+description_en: Bumble Bee at the Bloom.jpg (Kmarshall512, 2025-09-10 09:14:00) is a colour photograph work from a transregional
+  context on the 技艺 theme, set with the craft works of the sequence. Begin with the overall layout, then move to local detail
+  and surface.
+why_here_zh: 在跨地域序列里，Bumble Bee at the Bloom.jpg（Kmarshall512，2025-09-10 09:14:00）是彩色照片与技艺题材的一件样本；与同地区及跨地域的作品对读，可看出跨地域摄影在年代与媒介上的延续。
+why_here_en: Bumble Bee at the Bloom.jpg was chosen to give the transregional sequence a colour photograph work on the 技艺
+  theme (Kmarshall512, 2025-09-10 09:14:00); it reads well against entries from the same region and from other periods.
 story_routes:
 - faith-visualized
 technique_tags:
@@ -101,7 +97,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2025-09-10 09:14:00, for comparison with related works across periods.
+purpose_en: Adds Kmarshall512's Bumble Bee at the Bloom.jpg (2025-09-10 09:14:00) to the transregional sequence as a further
+  colour photograph sample to read alongside related works.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -112,10 +109,12 @@ image_bytes: 201985
 image_original_sha256: 890342fb57f2be5fdf2da36b2a2b937ea6051cc4b368e3861db39f8b4b06a0f2
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2025-09-10 09:14:00，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 跨地域序列又多了一件彩色照片：Bumble Bee at the Bloom.jpg（Kmarshall512，2025-09-10 09:14:00），可与技艺题材的其他作品对照。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

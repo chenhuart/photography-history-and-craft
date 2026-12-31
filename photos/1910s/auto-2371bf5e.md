@@ -74,16 +74,13 @@ note: 一张 1910 年 10 月 23 日出版的图像：莫斯科足球联赛国家
   F. 罗扎诺夫。作者不详，来源为维基共享资源，公有领域。1910 年代是足球在俄国刚开始普及的年代：这项运动经由英国侨民与学生传入莫斯科与圣彼得堡，城市俱乐部陆续成立，国际比赛成为新鲜事。照片刊出于一份不详名的俄国插图杂志，说明这场胜利曾被当作体育新闻来报道——一支城市联赛选出的队伍赢下来访的英国球队，在当时是值得上杂志的冷门。合影式球队照片是当时体育记录的常见形态，队员排成几排、面向镜头。看这张合影先数前排与后排的人数与排列方式，再找队服上的标识——那是早期足球俱乐部视觉识别的形态，也是这项运动在俄国落地的痕迹。
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《MFS football team 1910》，作者或署名为作者不详（源站未著录），年代著录为1910。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An image published on October 23, 1910: the Moscow Football League national team poses after winning their
-  first international match in 1910 against the Czech team Corinthians. The photo comes from a Russian illustrated magazine,
-  which lists the eleven players: Mikhail Rom, Gebhard, Parker, Allison, Tripp, Edward Charnock, Whitehead, Harry Newman,
-  Lern, Victor Charnock and F. Rozanov. Author unknown, source Wikimedia Commons, public domain. The 1910s were the time when
-  football first became popular in Russia: the sport was introduced to Moscow and St. Petersburg via British expatriates and
-  stu'
-why_here_zh: 《MFS football team 1910》（作者不详（源站未著录），1910）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: MFS football team 1910 (作者不详（源站未著录）, 1910) adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: MFS football team 1910（佚名，1910）是跨地域的一件纪实照片作品，题材属街巷，归在人间主题之下。看的时候可留意它怎样安排画面主体、如何处理纪实照片的表面与层次；题名、作者与年代均依来源页著录。
+description_en: MFS football team 1910 (an unknown maker, 1910) is a documentary photograph work from a transregional context,
+  belonging to the streets theme under the human world. Look first at how the subject is arranged and how the surface of the
+  documentary photograph is handled; title, maker and date follow the source record.
+why_here_zh: 把MFS football team 1910（佚名，1910）放进跨地域序列，既补纪实照片样本，也给街巷题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: MFS football team 1910 was chosen to give the transregional sequence a documentary photograph work on the streets
+  theme (an unknown maker, 1910); it reads well against entries from the same region and from other periods.
 story_routes:
 - city-architecture
 technique_tags:
@@ -105,14 +102,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1910, for comparison with related works across periods.
+purpose_en: In the transregional sequence, MFS football team 1910 (an unknown maker, 1910) serves as a documentary photograph
+  example of streets imagery.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1910，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以MFS football team 1910（佚名，1910）补入跨地域序列，用来观察纪实照片在同一地区不同年代的变化。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![MFS football team 1910](https://photo20c.chenhua.net/photos/1910s/auto-2371bf5e-cb20196f.jpg)

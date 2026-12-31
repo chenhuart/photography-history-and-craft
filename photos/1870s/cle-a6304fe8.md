@@ -75,17 +75,14 @@ note: '一张 1872 年的照片：「Canon of Kanab Wash, Looking South, Colorad
   看这张照片先找河：科罗拉多河的细线在峡谷里如何被崖壁夹住——这类影像的看点是「切割的深度」：河道与崖顶的高差就是地形的叙事；再看崖层的水平分界，那是拍摄角度交代地质的方式。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Canon of Kanab Wash, Looking South, Colorado River》，作者或署名为William H. Bell，年代著录为1872。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1872 photograph: "Canon of Kanab Wash, Looking South, Colorado River." Recorded as William H. Bell (American,
-  1830–1910), Source Cleveland Museum of Art, Collection No. 2021.204, Open CC0 1.0. The source station is recorded in a simplified
-  form, and the pictures are described in accordance with the title and the conventions of this batch of photos.
-
-  William H. Bell and John K. Hill took images of the Grand Canyon area for the Union Pacific Railroad Survey in 1871–72.
-  These photos were among the first to systematically record the area and served for geographical survey and publicity along
-  the'
-why_here_zh: 《Canon of Kanab Wash, Looking South, Colorado River》（William H. Bell，1872）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Canon of Kanab Wash, Looking South, Colorado River (William H. Bell, 1872) adds a 纪实照片 sample to the 北美 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: William H. Bell的Canon of Kanab Wash, Looking South, Colorado River（1872）以纪实照片呈现风景题材，属于北美的天地一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: The North America work Canon of Kanab Wash, Looking South, Colorado River (William H. Bell, 1872) is made
+  in documentary photograph. Note the arrangement of the subject, the setting behind it, and the grain and marks particular
+  to the documentary photograph.
+why_here_zh: 选入Canon of Kanab Wash, Looking South, Colorado River，是为了给北美序列的风景题材补一件纪实照片（William H. Bell，1872）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: Placed in the North America sequence, Canon of Kanab Wash, Looking South, Colorado River (William H. Bell, 1872)
+  adds a documentary photograph sample and a reference point for the landscape theme; read with works from the same region
+  and beyond, the thread becomes fuller.
 story_routes:
 - cave-tomb-temple
 technique_tags:
@@ -107,14 +104,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1872, for comparison with related works across periods.
+purpose_en: Canon of Kanab Wash, Looking South, Colorado River (William H. Bell, 1872) joins the North America sequence as
+  a documentary photograph point of reference on the landscape theme.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1872，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Canon of Kanab Wash, Looking South, Colorado River（William H. Bell，1872）收入北美序列，让纪实照片在这一段年代里有了可比对的一件。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Canon of Kanab Wash, Looking South, Colorado River](https://photo19c.chenhua.net/photos/1870s/cle-a6304fe8-09367799.jpg)

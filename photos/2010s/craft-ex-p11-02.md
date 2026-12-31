@@ -76,17 +76,14 @@ note: '一张 2014 年 3 月 1 日拍摄于纽约的几何题材照片，作者�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 63bd140b5b159b94ca6c0e91db18d3d41b55b3444abbf8a798309cb7cfac4d31
-description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《垂直线》，作者或署名为Bosc d'Anjou from New York, NY, USA，年代著录为2014-03-01 16:00。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A geometric-themed photo taken in New York on March 1, 2014, authored by Bosc d’Anjou from New York, licensed
-  under CC BY 2.0; the title recorded on the source site is "Vertical Lines" - the photo itself is a composition.
-
-  The original note positioned it as "the first lesson in architectural geometry": whichever way the lines tilt, that''s where
-  the perspective will fall. The vertical lines of the colonnade are the lifeblood of architectural photos - once the camera
-  tilts up or down, the vertical lines will converge towards the top or bottom of the picture, and shifting the axis or correcting
-  th'
-why_here_zh: 《垂直线》（Bosc d'Anjou from New York, ，2014-03-01 16:00）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Vertical lines (13921845034).jpg (Bosc d'Anjou from New York, NY, USA, 2014-03-01 16:00) adds a 彩色照片 sample to
-  the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: 跨地域的技艺主题下收有技艺题材的彩色照片作品Vertical lines (13921845034).jpg（Bosc d'Anjou from New York, NY, USA，2014-03-01 16:00）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: A colour photograph work from a transregional context, Vertical lines (13921845034).jpg (Bosc d'Anjou from
+  New York, NY, USA, 2014-03-01 16:00) presents the 技艺 theme under craft. Find where the eye settles first, then see how the
+  colour photograph surface changes the pace of looking.
+why_here_zh: 在跨地域序列里，Vertical lines (13921845034).jpg（Bosc d'Anjou from New York, NY, USA，2014-03-01 16:00）是彩色照片与技艺题材的一件样本；与同地区及跨地域的作品对读，可看出跨地域摄影在年代与媒介上的延续。
+why_here_en: 'Vertical lines (13921845034).jpg (Bosc d''Anjou from New York, NY, USA, 2014-03-01 16:00) joins the transregional
+  sequence because it pairs colour photograph with the 技艺 theme: it can be read against entries from other periods and other
+  regions alike.'
 story_routes:
 - body-fashion-gaze
 technique_tags:
@@ -108,7 +105,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2014-03-01 16:00, for comparison with related works across periods.
+purpose_en: 'A colour photograph entry for the transregional sequence: Vertical lines (13921845034).jpg (Bosc d''Anjou from
+  New York, NY, USA, 2014-03-01 16:00), set beside works of the same region and period.'
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -119,10 +117,12 @@ image_bytes: 268466
 image_original_sha256: 9ac096f1601d0fc0936b70ea825f2864e00a14a6b09063bc40a748504c026d97
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2014-03-01 16:00，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 2014-03-01 16:00的跨地域彩色照片参照：Vertical lines (13921845034).jpg，可与相邻时段的作品并置阅读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

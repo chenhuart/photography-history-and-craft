@@ -79,17 +79,14 @@ note: '一张约 1900 年的纪实照片：悉尼渡轮 FAIRLIGHT 号停在道�
   源站著录只有一句地点说明：渡轮 FAIRLIGHT 在道斯角，约 1900 年。道斯角位于悉尼港入口，是港口交通的节点；渡轮则是悉尼港百年来的骨干交通。这张照片的价值在于记录城市基础设施的日常一面：船、码头、岸线，没有仪式，只有交通。看这张照片先找船体与岸线的关系，再注意水面与背景建筑——港湾影像里的「日常」往往比仪式更能说明一座城市如何运转。渡轮影像在悉尼城市档案里数量惊人，因为港口是这个城市的立身之本。道斯角的位置今天仍属悉尼港入口，照片里的船与岸线关系，是解读这座城市百年变迁的第一手材料。渡轮与码头的位置关系决定了城市的生长方向：道斯角的渡轮线把北岸人口与市中心连在一起，港湾影像因此也是城市空间史的证据。看这张照片可以把船、岸、桥三条线分开读——各自的形制对应着不同的年代层。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于大洋洲图像序列的纪实照片文献《Sydney Ferry FAIRLIGHT at Dawes Point circa 1900》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photograph circa 1900: Sydney ferry FAIRLIGHT docked at Dawes Point. Record signed Graeme Andrews,
-  City of Sydney Archives, No. A-00076220, Public domain via Wikimedia Commons.
-
-  The source station description has only one location description: FAIRLIGHT at Tawes Point, circa 1900. Dawes Point is located
-  at the entrance of Sydney Harbor and is the node of port transportation; ferries have been the backbone of transportation
-  in Sydney Harbor for hundreds of years. The value of this photo lies in documenting the everyday side of urban infrastructure:
-  boats, docks, shorelines, no cere'
-why_here_zh: 《Sydney Ferry FAIRLIGHT at Dawes Point circa 1900》（作者不详（源站未著录），1900）为大洋洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Sydney Ferry FAIRLIGHT at Dawes Point circa 1900 (作者不详（源站未著录）, 1900) adds a 纪实照片 sample to the 大洋洲 sequence for
-  comparison across periods, media and visual conventions.
+description_zh: Sydney Ferry FAIRLIGHT at Dawes Point circa 1900（佚名，1900）是大洋洲的一件纪实照片作品，题材属街巷，归在人间主题之下。看的时候可留意它怎样安排画面主体、如何处理纪实照片的表面与层次；题名、作者与年代均依来源页著录。
+description_en: Sydney Ferry FAIRLIGHT at Dawes Point circa 1900 (an unknown maker, 1900) is a documentary photograph work
+  from Oceania, belonging to the streets theme under the human world. Look first at how the subject is arranged and how the
+  surface of the documentary photograph is handled; title, maker and date follow the source record.
+why_here_zh: 把Sydney Ferry FAIRLIGHT at Dawes Point circa 1900（佚名，1900）放进大洋洲序列，既补纪实照片样本，也给街巷题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: Placed in the Oceania sequence, Sydney Ferry FAIRLIGHT at Dawes Point circa 1900 (an unknown maker, 1900) adds
+  a documentary photograph sample and a reference point for the streets theme; read with works from the same region and beyond,
+  the thread becomes fuller.
 story_routes:
 - body-fashion-gaze
 technique_tags:
@@ -111,14 +108,17 @@ related:
 - curated-oce-1850-young-girl-with-portrait-of-geor-fd6bb5
 - curated-oce-1867-2405-clifton-suspension-bridge-a-05d8b6
 - curated-oce-1871-american-photographic-company-au-852c55
-purpose_en: Adds a 纪实照片 sample to the 大洋洲 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Adds Sydney Ferry FAIRLIGHT at Dawes Point circa 1900 (an unknown maker, 1900) to the Oceania sequence as a documentary
+  photograph sample for comparison across periods.
 collection_tier: core
-purpose_zh: 为大洋洲图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 大洋洲序列的纪实照片一栏里添上Sydney Ferry FAIRLIGHT at Dawes Point circa 1900（佚名，1900），供同题材作品交错参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Sydney Ferry FAIRLIGHT at Dawes Point circa 1900](https://photo20c.chenhua.net/photos/1900s/auto-a4d6ad8e-5e51907d.jpg)

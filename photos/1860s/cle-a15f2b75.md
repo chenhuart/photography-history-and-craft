@@ -77,17 +77,14 @@ note: '一帧摄于 1863 至 1870 年间的山站照片：西姆拉，Rabq 别�
   看这张照片先找道路两旁的建筑：别墅的样式与间距揭示山站社会的密度；再看远山的轮廓——人工道路与自然山景的并置，是山站照片的固定主题。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Shimla. The Mall near Rabq Lodge》，作者或署名为Samuel Bourne，年代著录为1863–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph of the hill station taken between 1863 and 1870: The Mall near Rabq Villa, Shimla. The record
-  is signed by Samuel Bourne (1834–1912, English). Currently in the collection of the Cleveland Museum of Art, accession number
-  2024.5.6, open under CC0.
-
-  The source site does not attach a separate description of the scene; from the title, we know that the scene is a section
-  of the main road of The Mall in Shimla: villas and trees are scattered on both sides of the road, and mountains are in the
-  distance. The Mall was the public stage of the summer capital of British India, with villas sprea'
-why_here_zh: 《Shimla. The Mall near Rabq Lodge》（Samuel Bourne，1863–70）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Shimla. The Mall near Rabq Lodge (Samuel Bourne, 1863–70) adds a 纪实照片 sample to the 南亚 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Shimla. The Mall near Rabq Lodge（Samuel Bourne，1863–70）是一件南亚纪实照片作品，题材为街巷。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: 'Shimla. The Mall near Rabq Lodge (Samuel Bourne, 1863–70) is executed in documentary photograph and belongs
+  to the streets theme of South Asia. There is much to compare: the placing of the subject, the handling of empty space and
+  the texture of the material.'
+why_here_zh: 把Shimla. The Mall near Rabq Lodge（Samuel Bourne，1863–70）放进南亚序列，既补纪实照片样本，也给街巷题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: In the South Asia sequence, Shimla. The Mall near Rabq Lodge (Samuel Bourne, 1863–70) is used as a documentary
+  photograph sample of the streets theme; entries from the same region and from elsewhere can be set against it, making shifts
+  in photography tradition visible.
 story_routes:
 - rock-to-canvas
 technique_tags:
@@ -109,14 +106,17 @@ related:
 - aic-darjeeling-india-1860
 - cma-bullock-cart-delhi-1863
 - cma-shimla-and-the-taj-mahal-1860
-purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated 1863–70, for comparison with related works across periods.
+purpose_en: Shimla. The Mall near Rabq Lodge (Samuel Bourne, 1863–70) fills a documentary photograph place in the South Asia
+  sequence, allowing comparison of composition and materials.
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为1863–70，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 南亚序列的纪实照片一栏里添上Shimla. The Mall near Rabq Lodge（Samuel Bourne，1863–70），供同题材作品交错参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Shimla. The Mall near Rabq Lodge](https://photo19c.chenhua.net/photos/1860s/cle-a15f2b75-4dc7d991.jpg)

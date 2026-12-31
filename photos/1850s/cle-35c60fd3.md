@@ -75,17 +75,14 @@ note: '一张 1850 年代的蛋白印相照片，源站题名「Untitled (Farm A
   看这张照片先看动物的姿态与谷仓的光：一张无题的农场动物照片，没有主角也没有故事——这正是它的价值：1850 年代的乡村日常，就这样被蛋白相纸留住。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的蛋白印相文献《Untitled (Farm Animals)》，作者或署名为Adolphe Braun，年代著录为1850s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An albumen print from the 1850s, titled "Untitled (Farm Animals)" on the source site. Attributed to Adolphe
-  Braun (French, 1812–1877), an Alsace-based textile designer who later became famous for his large-scale photographic publications.
-  Cleveland Museum of Art (No. 1991.162), open to CC0.
-
-  Braun''s photography career began in the 1850s: he ran a textile printing factory with his cousins, picked up a camera to
-  record patterns and products, and later expanded photography into a large-scale publishing project of landscapes, animals
-  and artistic reproductions. Farm animals were a common subject in'
-why_here_zh: 《Untitled (Farm Animals)》（Adolphe Braun，1850s）为跨地域序列提供一件蛋白印相样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Untitled (Farm Animals) (Adolphe Braun, 1850s) adds a 蛋白印相 sample to the 跨地域 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: 跨地域的人间主题下收有街巷题材的蛋白印相作品Untitled (Farm Animals)（Adolphe Braun，1850s）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: Untitled (Farm Animals) (Adolphe Braun, 1850s) comes from a transregional context and is made in albumen print.
+  It belongs to the streets theme under the human world; read with other entries for differences in composition, light and
+  material.
+why_here_zh: Untitled (Farm Animals)归入跨地域序列，着眼点在蛋白印相与街巷两个面向：1850s的这件作品可与同序列跨时段条目对照，也让跨地域摄影的脉络多一个坐标。
+why_here_en: In the transregional sequence, Untitled (Farm Animals) (Adolphe Braun, 1850s) serves as an example of albumen
+  print and streets imagery; set against works from the same region and elsewhere, it shows how photography conventions carried
+  on and changed over time.
 story_routes:
 - mountains-landscape
 technique_tags:
@@ -107,14 +104,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 蛋白印相 sample to the 跨地域 sequence, dated 1850s, for comparison with related works across periods.
+purpose_en: Adds Adolphe Braun's Untitled (Farm Animals) (1850s) to the transregional sequence as a further albumen print
+  sample to read alongside related works.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件蛋白印相样本，年代著录为1850s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Adolphe Braun的Untitled (Farm Animals)（1850s）为跨地域序列补上一件蛋白印相，可与同代及后世的同类作品对看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Untitled (Farm Animals)](https://photo19c.chenhua.net/photos/1850s/cle-35c60fd3-5c36bd81.jpg)

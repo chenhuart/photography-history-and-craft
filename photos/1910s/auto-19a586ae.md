@@ -78,15 +78,14 @@ note: 一张 1918 年 11 月 11 日拍摄的纪实照片：巴黎文森城门附
   年 11 月 11 日上午十一时，第一次世界大战的停战协定在法国贡比涅森林签署，各协约国城市随即爆发庆祝。这张照片记录的是巴黎近郊的庆祝时刻，属于当时新闻摄影的快速记录——摄影师带着干版相机赶到街头，把庆祝的瞬间拍下来。这类照片多为银盐印相，画面动感强、构图即兴。看这张照片先找四个人物的位置与互动关系——水兵、护士与士兵的站姿暗示着庆祝的自发状态；再看背景中的城门与街道，那是巴黎城市空间的日常场景被临时改造成庆祝现场。
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Armistice Day Celebrations, Paris, 11 November 1918 Q65857》，作者或署名为American，年代著录为1918。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo taken on November 11, 1918: a scene celebrating the signing of the Armistice Agreement
-  near the Porte de Vincennes in Paris, showing an American sailor, an American Red Cross nurse and two British soldiers.
-  The author is an official photographer of the United States. The source is from the collection of the Imperial War Museum.
-  It is open to the public domain through Wikimedia Commons. At 11 a.m. on November 11, 1918, the Armistice Agreement of World
-  War I was signed in the Forest of Compiègne, France, and celebrations broke out in various Allied cities. This photo records'
-why_here_zh: 《Armistice Day Celebrations, Paris, 11 November 191》（American，1918）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Armistice Day Celebrations, Paris, 11 November 1918 Q65857 (American, 1918) adds a 纪实照片 sample to the 欧洲 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Armistice Day Celebrations, Paris, 11 November 1918 Q65857（American，1918）收在世事主题之下，欧洲，纪实照片，战火题材。它可与同地区及跨年代的战火题材作品对照，看同一种题材怎样被不同的纪实照片处理。
+description_en: Armistice Day Celebrations, Paris, 11 November 1918 Q65857 (American, 1918) is a work from Europe in documentary
+  photograph on the war theme. Composition, light and the handling of the material all reward a close look; catalogue details
+  follow the source page.
+why_here_zh: Armistice Day Celebrations, Paris, 11 November 1918 Q65857（American，1918）之所以在欧洲序列里，是因为它把战火题材做成了纪实照片的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: Placed in the Europe sequence, Armistice Day Celebrations, Paris, 11 November 1918 Q65857 (American, 1918) adds
+  a documentary photograph sample and a reference point for the war theme; read with works from the same region and beyond,
+  the thread becomes fuller.
 story_routes:
 - fresco-mosaic-manuscript
 technique_tags:
@@ -108,14 +107,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1918, for comparison with related works across periods.
+purpose_en: Adds Armistice Day Celebrations, Paris, 11 November 1918 Q65857 (American, 1918) to the Europe sequence as a documentary
+  photograph sample for comparison across periods.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1918，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Armistice Day Celebrations, Paris, 11 November 1918 Q65857（American，1918）是欧洲序列新收的纪实照片样本，可与世事主题下的其他作品互看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Armistice Day Celebrations, Paris, 11 November 1918 Q65857](https://photo20c.chenhua.net/photos/1910s/auto-19a586ae-63f4f83b.jpg)

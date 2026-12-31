@@ -68,15 +68,13 @@ note: '一张法国摄影师艾蒂安·卡尔雅 1876 年为维克多·雨果拍
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 6003db15b5b7bc57053705d92db8c6aa86a9396f1be90d3de52338bb1f84bdd9
-description_zh: 本页是一件收录于欧洲图像序列的摄影文献《雨果肖像（1876）》，作者或署名为Étienne Carjat，年代著录为1876。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1876 portrait of Victor Hugo by the French photographer Étienne Calyard: Record Source Wikimedia Commons,
-  Public Domain. In the picture, Hugo is captured with his iconic long hair and beard - the image of Hugo in his later years
-  has long been solidified into national memory. This photo shoot by Kalja is a standard "portrait" in Parisian literary circles.
-  The photo shows the brown-toned temperament of silver salt photos, which shows that "monochrome" itself is a color choice
-  rather than a physical necessity: silver salt images can be treated with gold, chromium, selenium and other chemicals'
-why_here_zh: 《雨果肖像（1876）》（Étienne Carjat，1876）为欧洲序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Victor Hugo by Étienne Carjat 1876 - full.jpg (Étienne Carjat, 1876) adds a 摄影 sample to the 欧洲 sequence for
-  comparison across periods, media and visual conventions.
+description_zh: Victor Hugo by Étienne Carjat 1876 - full.jpg（Étienne Carjat，1876）是欧洲的一件摄影作品，题材属面孔，归在历史主题之下。看的时候可留意它怎样安排画面主体、如何处理摄影的表面与层次；题名、作者与年代均依来源页著录。
+description_en: 'Victor Hugo by Étienne Carjat 1876 - full.jpg (Étienne Carjat, 1876) is executed in photography and belongs
+  to the faces theme of Europe. There is much to compare: the placing of the subject, the handling of empty space and the
+  texture of the material.'
+why_here_zh: Victor Hugo by Étienne Carjat 1876 - full.jpg（Étienne Carjat，1876）在欧洲序列中的位置由两点决定：摄影的媒材身份，以及面孔题材上的可比性；与跨地区作品并置，可见摄影传统的流变。
+why_here_en: 'Adding Victor Hugo by Étienne Carjat 1876 - full.jpg (Étienne Carjat, 1876) to the Europe sequence has to do
+  with photography and faces: it gives this thread one more comparable work and gives transregional comparison a foothold.'
 story_routes:
 - fresco-mosaic-manuscript
 technique_tags:
@@ -98,7 +96,8 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 摄影 sample to the 欧洲 sequence, dated 1876, for comparison with related works across periods.
+purpose_en: 'A photography entry for the Europe sequence: Victor Hugo by Étienne Carjat 1876 - full.jpg (Étienne Carjat, 1876),
+  set beside works of the same region and period.'
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 19century
@@ -109,10 +108,12 @@ image_bytes: 307334
 image_original_sha256: 499145fedfcd089db94f090b6024e6e9c828b1a5ddb3df4e4fce85c7eb662dba
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件摄影样本，年代著录为1876，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 作为欧洲的摄影例证，Victor Hugo by Étienne Carjat 1876 - full.jpg（1876）可与本序列历史主题下的作品并读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

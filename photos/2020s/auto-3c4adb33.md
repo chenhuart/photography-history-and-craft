@@ -86,16 +86,16 @@ note: '一帧 2022 年 6 月的影像：科学家在空间望远镜科学研究�
   补充：画面为科学家首次看到韦布影像的现场记录；观看时先找屏幕位置，再看人物的反应——科学史的决定性瞬间，常常拍成这样的现场照。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《The James Webb Space Telescope First Image Review Meetings B-Roll (SVS14182 - We》，作者或署名为NASA，年代著录为2022。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A frame of images in June 2022: an on-site record (B-roll) of scientists seeing Webb''s first batch of images
-  for the first time at the Space Telescope Science Institute. The source site record is dated June 4, 2022, and the upload
-  date is July 19. The record is signed by NASA Scientific Visualization Studio and other teams, and it is in the public domain.
-
-  The on-site record of "first sighting" is a hidden link in scientific communication: before the official press conference,
-  scientists first see the image in private - their expressions, reactions and discussions are the first-hand emotions of'
-why_here_zh: 《The James Webb Space Telescope First Image Review 》（NASA，2022）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The James Webb Space Telescope First Image Review Meetings B-Roll (SVS (NASA, 2022) adds a 航天影像 sample to the
-  太空 sequence for comparison across periods, media and visual conventions.
+description_zh: The James Webb Space Telescope First Image Review Meetings B-Roll (SVS14182 - Webb First Images Review 6 4
+  2022 SS)（NASA，2022）以航天影像完成，属于太空的远方题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: The James Webb Space Telescope First Image Review Meetings B-Roll (SVS14182 - Webb First Images Review 6 4
+  2022 SS) (NASA, 2022) is a work from space in spaceflight image on the distance theme. Composition, light and the handling
+  of the material all reward a close look; catalogue details follow the source page.
+why_here_zh: 给太空序列添上The James Webb Space Telescope First Image Review Meetings B-Roll (SVS14182 - Webb First Images Review
+  6 4 2022 SS)（NASA，2022），理由与航天影像和远方有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: The space sequence keeps The James Webb Space Telescope First Image Review Meetings B-Roll (SVS14182 - Webb First
+  Images Review 6 4 2022 SS) (NASA, 2022) for its spaceflight image handling of the distance theme; set beside neighbouring
+  periods in the same sequence, both change and continuity come into view.
 story_routes:
 - body-fashion-gaze
 technique_tags:
@@ -117,14 +117,18 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 2022, for comparison with related works across periods.
+purpose_en: Adds a spaceflight image work to the space sequence — The James Webb Space Telescope First Image Review Meetings
+  B-Roll (SVS14182 - Webb First Images Review 6 4 2022 SS) (NASA, 2022) — for comparison with related entries.
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为2022，便于与同地区及跨时段条目对照阅读。
+purpose_zh: The James Webb Space Telescope First Image Review Meetings B-Roll (SVS14182 - Webb First Images Review 6 4 2022
+  SS)（NASA，2022）在太空序列中占一个航天影像的位置，便于比较同题材作品的构图与材料。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![The James Webb Space Telescope First I](https://photo21c.chenhua.net/photos/2020s/auto-3c4adb33-9c796849.png)

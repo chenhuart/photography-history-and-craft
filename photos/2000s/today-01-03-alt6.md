@@ -54,19 +54,14 @@ event_group_topic: Flash Airlines Flight 604
 event_group_size: 6
 event_audit_review_status: ai_heuristic
 image_sha256: 4ddf3d2f99d044f4f0a8be3b9823852d2066d1c59369e066e779ec4c6b27f7ad
-description_zh: 本页是一件收录于世界图像序列的摄影文献《Flash Airlines Flight 604 · 影像 6》，作者或署名为From a variety of images credited above，年代著录为2004-01-03。它来自Commons，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Historical images related to "Flash Airlines Flight 604". Source: Wikimedia Commons. Second theme: Another
-  historical clue from the same day.
-
-  This picture is not directly related to the theme of "Flash Airlines Flight 604" on 2004-01-03: Judging from the file name,
-  it is a multi-picture mosaic of "2004 events" (16-frame version) - bringing together important events of that year in one
-  picture. Attribution is recorded to multiple co-authors of the recorded image, sourced from Wikimedia Commons, licensed
-  under CC BY 4.0.
-
-  The theme anchor records the aviation accident on January 3, 2004 - Flash A'
-why_here_zh: 《Flash Airlines Flight 604 · 影像 6》（From a variety of images cre，2004-01-03）为世界序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Flash Airlines Flight 604 · 影像 6 (From a variety of images credited a, 2004-01-03) adds a 摄影 sample to the 世界
-  sequence for comparison across periods, media and visual conventions.
+description_zh: Flash Airlines Flight 604 · 影像 6（From a variety of images credited above，2004-01-03）是世界的一件摄影作品，题材属事件，归在历史主题之下。看的时候可留意它怎样安排画面主体、如何处理摄影的表面与层次；题名、作者与年代均依来源页著录。
+description_en: 'Flash Airlines Flight 604 · 影像 6 (From a variety of images credited above, 2004-01-03) is executed in photography
+  and belongs to the events theme of worldwide. There is much to compare: the placing of the subject, the handling of empty
+  space and the texture of the material.'
+why_here_zh: 世界序列用Flash Airlines Flight 604 · 影像 6（From a variety of images credited above，2004-01-03）来代表摄影在事件题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: 'Flash Airlines Flight 604 · 影像 6 (From a variety of images credited above, 2004-01-03) joins the worldwide sequence
+  because it pairs photography with the events theme: it can be read against entries from other periods and other regions
+  alike.'
 story_routes:
 - garden-still-life-seasons
 technique_tags:
@@ -88,7 +83,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 摄影 sample to the 世界 sequence, dated 2004-01-03, for comparison with related works across periods.
+purpose_en: Adds Flash Airlines Flight 604 · 影像 6 (From a variety of images credited above, 2004-01-03) to the worldwide sequence
+  as a photography sample for comparison across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -99,10 +95,12 @@ image_bytes: 404376
 image_original_sha256: e5f4c537183ac84503b90db5341f0d6cca211c534cc8f60da51c04c9a9f84f5e
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为世界图像序列补充一件摄影样本，年代著录为2004-01-03，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Flash Airlines Flight 604 · 影像 6——世界序列中的摄影条目（2004-01-03），供与同地区及跨区域的事件题材作品对读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 与「Flash Airlines Flight 604」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。

@@ -85,16 +85,15 @@ note: '一张 1900 年的立体照片：巴黎世界博览会上的阿尔及利�
   看这张立体照片先找殖民展馆的立面语言：穹顶、拱券与瓷砖纹样——一座殖民展馆的设计，就是把帝国的地理画成建筑。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《84. EXPON 1900. PALAIS DE L'ALGERIE, PH24625》，作者或署名为Société Industrielle de Photographie，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1900 stereogram: Algeria Pavilion at the Paris Universal Exhibition, No. PH24625, recorded attribution
-  Société Industrielle de Photographie (S.I.P.), open under CC0. The source station record gives another title (proposed title):
-  "1900 World''s Fair. Algerian Pavilion at Trocadéro, District 16", and the type of artifact is a three-dimensional photograph.
-
-  The Trocadéro Palace and the Palais de Chaillot area of ​​the 1900 Paris World Expo were the focus of colonial pavilions—France
-  moved colonies such as Algeria and Tunisia into the exhibition venue to display the wealth and governance achievem'
-why_here_zh: 《84. EXPON 1900. PALAIS DE L'ALGERIE, PH24625》（Société Industrielle de Phot，1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 84. EXPON 1900. PALAIS DE L'ALGERIE, PH24625 (Société Industrielle de Photographi, 1900) adds a 纪实照片 sample to
-  the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: 84. EXPON 1900. PALAIS DE L'ALGERIE, PH24625（Société Industrielle de Photographie，1900）出自Société Industrielle
+  de Photographie之手，跨地域，纪实照片。它属于街巷题材，归在人间主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: '84. EXPON 1900. PALAIS DE L''ALGERIE, PH24625 (Société Industrielle de Photographie, 1900) is executed in
+  documentary photograph and belongs to the streets theme of transregional. There is much to compare: the placing of the subject,
+  the handling of empty space and the texture of the material.'
+why_here_zh: 84. EXPON 1900. PALAIS DE L'ALGERIE, PH24625归入跨地域序列，着眼点在纪实照片与街巷两个面向：1900的这件作品可与同序列跨时段条目对照，也让跨地域摄影的脉络多一个坐标。
+why_here_en: '84. EXPON 1900. PALAIS DE L''ALGERIE, PH24625 (Société Industrielle de Photographie, 1900) joins the transregional
+  sequence because it pairs documentary photograph with the streets theme: it can be read against entries from other periods
+  and other regions alike.'
 story_routes:
 - city-streets
 technique_tags:
@@ -116,14 +115,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: 84. EXPON 1900. PALAIS DE L'ALGERIE, PH24625 (Société Industrielle de Photographie, 1900) is added to the transregional
+  sequence for its documentary photograph treatment of the streets theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 84. EXPON 1900. PALAIS DE L'ALGERIE, PH24625（Société Industrielle de Photographie，1900）收入跨地域序列，让纪实照片在这一段年代里有了可比对的一件。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![84. EXPON 1900. PALAIS DE L'ALGERIE, P](https://photo20c.chenhua.net/photos/1900s/auto-589eb51c-1495f47d.jpg)

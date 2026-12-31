@@ -86,18 +86,16 @@ note: '一张约 1900 至 1910 年代的照片：一名小男孩与他的婴儿�
   看这张照片先找男孩与婴儿的位置关系，再想水手服——二十世纪初的童年，连服装都有跨国的统一款式。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《StateLibQld 2 197243 Young boy posing for a photograph with his baby sister or b》，作者或署名为State
-  Library of Queensland，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph from the 1900s to 1910s of a young boy posing with his infant brother or sister, the boy wearing
-  a sailor suit and sitting on a chair, the baby nestled in a pillow in the chair, from the collection of the John Oxley Library,
-  State Library of Queensland, Australia, accession number StateLibQld 2 197243, in the public domain via Wikimedia Commons.
-  The source website description only gives the relationship between the characters and clothing characteristics, and the
-  shooting location and author are unknown.
-
-  Sailor uniform is a classic style of children''s clothing at the turn of the c'
-why_here_zh: 《StateLibQld 2 197243 Young boy posing for a photog》（State Library of Queensland，1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: StateLibQld 2 197243 Young boy posing for a photograph with his baby s (State Library of Queensland, 1900) adds
-  a 纪实照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: StateLibQld 2 197243 Young boy posing for a photograph with his baby sister or brother, 1900-1910（State Library
+  of Queensland，1900）为跨地域的纪实照片作品，题材属面孔，与同序列的人间主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: Under the human world comes the documentary photograph work StateLibQld 2 197243 Young boy posing for a photograph
+  with his baby sister or brother, 1900-1910 (State Library of Queensland, 1900) from a transregional context, on the faces
+  theme. Watch how the eye is led, how light and dark are spread, and how the surface of the material reads.
+why_here_zh: 在跨地域序列里，StateLibQld 2 197243 Young boy posing for a photograph with his baby sister or brother, 1900-1910（State
+  Library of Queensland，1900）是纪实照片与面孔题材的一件样本；与同地区及跨地域的作品对读，可看出跨地域摄影在年代与媒介上的延续。
+why_here_en: 'Adding StateLibQld 2 197243 Young boy posing for a photograph with his baby sister or brother, 1900-1910 (State
+  Library of Queensland, 1900) to the transregional sequence has to do with documentary photograph and faces: it gives this
+  thread one more comparable work and gives transregional comparison a foothold.'
 story_routes:
 - faith
 technique_tags:
@@ -119,14 +117,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: StateLibQld 2 197243 Young boy posing for a photograph with his baby sister or brother, 1900-1910 (State Library
+  of Queensland, 1900) is added to the transregional sequence for its documentary photograph treatment of the faces theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: StateLibQld 2 197243 Young boy posing for a photograph with his baby sister or brother, 1900-1910——跨地域序列中的纪实照片条目（1900），供与同地区及跨区域的面孔题材作品对读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![StateLibQld 2 197243 Young boy posing for a photograph with his baby sister or brother, 1900-1910](https://photo20c.chenhua.net/photos/1900s/auto-98cc4fff-2e4b255b.jpg)

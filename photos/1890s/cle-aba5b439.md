@@ -74,18 +74,14 @@ note: '一张约 1890 至 1910 年的照片：「India. Benares. Aurangzeb’s M
   看这张照片先注意清真寺的穹顶与宣礼塔：宗教建筑照的看点在轮廓线与天空的关系——Photoglob 的年代里，这张图是「印度」在西方客厅里的样子；一座清真寺，就这样被印成了明信片。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《India. Benares. Aurangzeb's Mosque, after a photo by Dr. Kurt Boeck》，作者或署名为Photoglob
-  Co，年代著录为c. 1890–1910。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph circa 1890-1910: “India. Benares. Aurangzeb’s Mosque”—Aurangzeb’s Mosque in Benares (Varanasi),
-  India, based on the original photo by Dr. Kurt Bock. Recorded by Photoglob, Zurich, Cleveland Museum of Art, accession 2019.185,
-  open under CC0 1.0. The source station is recorded in a simplified form, and the pictures are described in accordance with
-  the title and the conventions of this batch of images.
-
-  Benares is a Hindu holy city with a dense concentration of religious buildings on the banks of the Ganges. The title of
-  "Aurangzeb Mosque" points to the mosque built in Benares during'
-why_here_zh: 《India. Benares. Aurangzeb's Mosque, after a photo 》（Photoglob Co，c. 1890–1910）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: India. Benares. Aurangzeb's Mosque, after a photo by Dr. Kurt Boeck (Photoglob Co, c. 1890–1910) adds a 纪实照片
-  sample to the 南亚 sequence for comparison across periods, media and visual conventions.
+description_zh: Photoglob Co的India. Benares. Aurangzeb's Mosque, after a photo by Dr. Kurt Boeck（c. 1890–1910）以纪实照片呈现街巷题材，属于南亚的人间一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: Photoglob Co's India. Benares. Aurangzeb's Mosque, after a photo by Dr. Kurt Boeck (c. 1890–1910) renders
+  the streets theme in documentary photograph, within the human world line of South Asia. Note how the view is framed, what
+  is kept and what is left out, and the marks the material leaves.
+why_here_zh: India. Benares. Aurangzeb's Mosque, after a photo by Dr. Kurt Boeck（Photoglob Co，c. 1890–1910）进入南亚序列，补的是纪实照片与街巷题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: 'India. Benares. Aurangzeb''s Mosque, after a photo by Dr. Kurt Boeck (Photoglob Co, c. 1890–1910) joins the
+  South Asia sequence because it pairs documentary photograph with the streets theme: it can be read against entries from
+  other periods and other regions alike.'
 story_routes:
 - myth-epic-fable
 technique_tags:
@@ -107,14 +103,17 @@ related:
 - aic-darjeeling-india-1860
 - cma-bullock-cart-delhi-1863
 - cma-shimla-and-the-taj-mahal-1860
-purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated c. 1890–1910, for comparison with related works across periods.
+purpose_en: India. Benares. Aurangzeb's Mosque, after a photo by Dr. Kurt Boeck (Photoglob Co, c. 1890–1910) takes a documentary
+  photograph spot in the South Asia sequence, linking works of the same region across periods.
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为c. 1890–1910，便于与同地区及跨时段条目对照阅读。
+purpose_zh: India. Benares. Aurangzeb's Mosque, after a photo by Dr. Kurt Boeck（Photoglob Co，c. 1890–1910）是南亚序列新收的纪实照片样本，可与人间主题下的其他作品互看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![India. Benares. Aurangzeb's Mosque, after a photo by Dr. Kurt Boeck](https://photo19c.chenhua.net/photos/1890s/cle-aba5b439-cbdcfd02.jpg)

@@ -82,17 +82,14 @@ note: '一帧 1974 年 6 月的航天影像：阿波罗-联盟测试计划（AST
   补充：四人站成两排，教练器座舱盖敞开，室内照明均匀；帧出自 NASA 档案编号 S74-25259。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《TRAINING - APOLLO-SOYUZ TEST PROJECT (ASTP) (MOSCOW) (S74-25259)》，作者或署名为NASA，年代著录为1974-06。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A June 1974 aerospace image: Four Apollo-Soyuz Test Program (ASTP) crew members stand next to the Soyuz spacecraft
-  trainer, taken at the Gagarin Cosmonaut Training Center (Star City) near Moscow, No. S74-25259, NASA work, public domain.
-  The source site directory lists the characters: American docking module pilot Donald Slayton and Soviet crew engineer Valery
-  Kubasov, among others.
-
-  ASTP is the first joint space mission between the United States and the Soviet Union, which was docked in July 1975; joint
-  training has been carried out in the Soviet Union since 1974 - astronauts training together,'
-why_here_zh: 《TRAINING - APOLLO-SOYUZ TEST PROJECT (ASTP) (MOSCO》（NASA，1974-06）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: TRAINING - APOLLO-SOYUZ TEST PROJECT (ASTP) (MOSCOW) (S74-25259) (NASA, 1974-06) adds a 航天影像 sample to the 太空
-  sequence for comparison across periods, media and visual conventions.
+description_zh: 太空的天地主题下收有远方题材的航天影像作品TRAINING - APOLLO-SOYUZ TEST PROJECT (ASTP) (MOSCOW) (S74-25259)（NASA，1974-06）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: Under the cosmos comes the spaceflight image work TRAINING - APOLLO-SOYUZ TEST PROJECT (ASTP) (MOSCOW) (S74-25259)
+  (NASA, 1974-06) from space, on the distance theme. Watch how the eye is led, how light and dark are spread, and how the
+  surface of the material reads.
+why_here_zh: TRAINING - APOLLO-SOYUZ TEST PROJECT (ASTP) (MOSCOW) (S74-25259)（NASA，1974-06）被收进太空序列，看重的是它的航天影像质地与远方题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: Placed in the space sequence, TRAINING - APOLLO-SOYUZ TEST PROJECT (ASTP) (MOSCOW) (S74-25259) (NASA, 1974-06)
+  adds a spaceflight image sample and a reference point for the distance theme; read with works from the same region and beyond,
+  the thread becomes fuller.
 story_routes:
 - rock-to-canvas
 technique_tags:
@@ -114,14 +111,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1974-06, for comparison with related works across periods.
+purpose_en: In the space sequence, TRAINING - APOLLO-SOYUZ TEST PROJECT (ASTP) (MOSCOW) (S74-25259) (NASA, 1974-06) serves
+  as a spaceflight image example of distance imagery.
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1974-06，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以TRAINING - APOLLO-SOYUZ TEST PROJECT (ASTP) (MOSCOW) (S74-25259)为太空序列的航天影像注脚：NASA，1974-06，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![TRAINING - APOLLO-SOYUZ TEST PROJECT (ASTP) (MOSCOW) (S74-25259)](https://photo20c.chenhua.net/photos/1970s/auto-05caa297-2f2dca51.jpg)

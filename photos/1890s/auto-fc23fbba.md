@@ -85,18 +85,15 @@ note: '一张约 1895 至 1900 年的照片：「Photograph of a young Armenian 
   看这张照片先注意衣饰与姿态的摆置：工作室人像的端坐是世纪末波斯的规约——服饰的纹样与头巾的裹法，都是身份的语言，这张照片因此也是一份城市民族志。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于西亚·北非图像序列的纪实照片文献《Photograph of a young Armenian woman in Tehran by Antoin Sevruguin (1895 - 1900)》，作者或署名为Antoin
-  Sevruguin (，年代著录为1895。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph from around 1895-1900: “Photograph of a young Armenian woman in Tehran”. Record attributed to
-  Antoin Sevruguin, public domain via Wikimedia Commons. The source record states: The photos are from the C.R. Smith archives—a
-  volume of approximately 60 albumen prints (mostly portraits and landscapes of Iran and Iraq), 24 loose pages, and a batch
-  of correspondence notes.
-
-  Sefrukin was the most important photography studio owner in Tehran at the end of the century. His images recorded the cities,
-  people and palaces of Persia at the end of the Qajar Dynasty. Albumen printing was the mainst'
-why_here_zh: 《Photograph of a young Armenian woman in Tehran by 》（Antoin Sevruguin (，1895）为西亚·北非序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Photograph of a young Armenian woman in Tehran by Antoin Sevruguin (18 (Antoin Sevruguin (, 1895) adds a 纪实照片
-  sample to the 西亚·北非 sequence for comparison across periods, media and visual conventions.
+description_zh: Photograph of a young Armenian woman in Tehran by Antoin Sevruguin (1895 - 1900)（Antoin Sevruguin (，1895）为西亚·北非的纪实照片作品，题材属面孔，与同序列的人间主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: Photograph of a young Armenian woman in Tehran by Antoin Sevruguin (1895 - 1900) (Antoin Sevruguin (, 1895)
+  is a documentary photograph work from West Asia and North Africa, belonging to the faces theme under the human world. Look
+  first at how the subject is arranged and how the surface of the documentary photograph is handled; title, maker and date
+  follow the source record.
+why_here_zh: Photograph of a young Armenian woman in Tehran by Antoin Sevruguin (1895 - 1900)（Antoin Sevruguin (，1895）之所以在西亚·北非序列里，是因为它把面孔题材做成了纪实照片的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: In the West Asia and North Africa sequence, Photograph of a young Armenian woman in Tehran by Antoin Sevruguin
+  (1895 - 1900) (Antoin Sevruguin (, 1895) serves as an example of documentary photograph and faces imagery; set against works
+  from the same region and elsewhere, it shows how photography conventions carried on and changed over time.
 story_routes:
 - africa-latinamerica-oceania
 technique_tags:
@@ -118,14 +115,17 @@ related:
 - aic-ibsamboul-colosse-medial-enfoui-du-speos-d-1849
 - aic-karnak-propylone-du-temple-de-khons-thebes-1849
 - aic-le-sphynx-vu-de-face-egypte-moyenne-plate-1849
-purpose_en: Adds a 纪实照片 sample to the 西亚·北非 sequence, dated 1895, for comparison with related works across periods.
+purpose_en: Photograph of a young Armenian woman in Tehran by Antoin Sevruguin (1895 - 1900) (Antoin Sevruguin (, 1895) is
+  added to the West Asia and North Africa sequence for its documentary photograph treatment of the faces theme.
 collection_tier: core
-purpose_zh: 为西亚·北非图像序列补充一件纪实照片样本，年代著录为1895，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Photograph of a young Armenian woman in Tehran by Antoin Sevruguin (1895 - 1900)（Antoin Sevruguin (，1895）补入西亚·北非序列，用来观察纪实照片在同一地区不同年代的变化。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Photograph of a young Armenian woman i](https://photo19c.chenhua.net/photos/1890s/auto-fc23fbba-d309cdaa.jpg)

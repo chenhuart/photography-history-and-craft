@@ -87,17 +87,14 @@ note: '一张 1880 年的摄影影像：仰光大金塔周边的龛室与 shrine
   看这张照片先找大金塔的金色塔尖与周边小龛的层次，再看棕榈树的位置——圣地景观的尺度感，就藏在大塔与小龛的对比里。手写题记说明这张照片曾被收藏者系统命名，属于档案化的影像。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于东南亚图像序列的纪实照片文献《Grafkamers rond de Grote Pagode, Rangoon, Myanmar》，作者或署名为Rijksmuseum，年代著录为1880。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1880 photographic image of the niches and shrine surrounding the Shwedagon Pagoda in Yangon, Burma (circa
-  1880), from the Rijksmuseum album no. RP-F-00-6382-1; source Wikimedia Commons, CC0.
-
-  The source station record describes the scene and inscription: the Shwedagon Pagoda (Shwedagon Pagoda) and the surrounding
-  grafkamers and palm trees were taken from an open area; there is a handwritten inscription on the front of the photo "Shrines
-  round the great Pagoda, Rangoon". The Shwedagon Pagoda is a Buddhist holy place in Myanmar. The base of the pagoda is surrounded
-  by niches, shrines and memor'
-why_here_zh: 《Grafkamers rond de Grote Pagode, Rangoon, Myanmar》（Rijksmuseum，1880）为东南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Grafkamers rond de Grote Pagode, Rangoon, Myanmar (Rijksmuseum, 1880) adds a 纪实照片 sample to the 东南亚 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Rijksmuseum的Grafkamers rond de Grote Pagode, Rangoon, Myanmar（1880）以纪实照片呈现街巷题材，属于东南亚的人间一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: Grafkamers rond de Grote Pagode, Rangoon, Myanmar (Rijksmuseum, 1880) is a work from Southeast Asia in documentary
+  photograph on the streets theme. Composition, light and the handling of the material all reward a close look; catalogue
+  details follow the source page.
+why_here_zh: Grafkamers rond de Grote Pagode, Rangoon, Myanmar（Rijksmuseum，1880）进入东南亚序列，补的是纪实照片与街巷题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: In the Southeast Asia sequence, Grafkamers rond de Grote Pagode, Rangoon, Myanmar (Rijksmuseum, 1880) is used
+  as a documentary photograph sample of the streets theme; entries from the same region and from elsewhere can be set against
+  it, making shifts in photography tradition visible.
 story_routes:
 - pilgrimage-trade-colonization
 technique_tags:
@@ -119,14 +116,17 @@ related:
 - curated-sea-1860-samurai-with-sword-e86821
 - curated-sea-1890-burmese-paddy-boat-photograph-by-980b33
 - curated-sea-1895-burmese-man-fbe393
-purpose_en: Adds a 纪实照片 sample to the 东南亚 sequence, dated 1880, for comparison with related works across periods.
+purpose_en: Brings Grafkamers rond de Grote Pagode, Rangoon, Myanmar (Rijksmuseum, 1880) into the Southeast Asia sequence
+  as a documentary photograph reference point for the streets theme.
 collection_tier: core
-purpose_zh: 为东南亚图像序列补充一件纪实照片样本，年代著录为1880，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 东南亚序列的纪实照片一栏里添上Grafkamers rond de Grote Pagode, Rangoon, Myanmar（Rijksmuseum，1880），供同题材作品交错参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Grafkamers rond de Grote Pagode, Rango](https://photo19c.chenhua.net/photos/1880s/auto-3b3b6b3c-a0ba74e6.jpg)

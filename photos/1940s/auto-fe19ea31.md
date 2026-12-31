@@ -82,17 +82,14 @@ note: '一张 1945 年 7 月 16 日的柏林纪实照片：英国首相丘吉尔
   看这张照片先看人物与废墟的关系：丘吉尔一行人的站位、总理府残骸的规模——一场巡览，就是一次胜利者的宣示。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Prime Minister Tours Ruins of Berlin BU8953》，作者或署名为No 5 Army Film & Photographic Unit，年代著录为1945。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo of Berlin on July 16, 1945: British Prime Minister Churchill and his entourage tour the
-  ruins of Hitler''s Chancellery. Recorded by the British Army''s 5th Army Film and Photography Unit. Image belongs to the
-  Imperial War Museum Collection (No. BU 8953) and is in the public domain via Wikimedia Commons.
-
-  During the Potsdam Conference in July 1945, Churchill visited the ruins of the Nazi power center in Berlin; the accompanying
-  army photography team took a series of photos of "The Prime Minister''s Inspection of the Ruins". The ruins of the Chancellery
-  are the most visual eviden'
-why_here_zh: 《Prime Minister Tours Ruins of Berlin BU8953》（No 5 Army Film & Photographi，1945）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Prime Minister Tours Ruins of Berlin BU8953 (No 5 Army Film & Photographic Unit, 1945) adds a 纪实照片 sample to
-  the 欧洲 sequence for comparison across periods, media and visual conventions.
+description_zh: Prime Minister Tours Ruins of Berlin BU8953（No 5 Army Film & Photographic Unit，1945）收在世事主题之下，欧洲，纪实照片，战火题材。它可与同地区及跨年代的战火题材作品对照，看同一种题材怎样被不同的纪实照片处理。
+description_en: A documentary photograph work from Europe, Prime Minister Tours Ruins of Berlin BU8953 (No 5 Army Film & Photographic
+  Unit, 1945) presents the war theme under human affairs. Find where the eye settles first, then see how the documentary photograph
+  surface changes the pace of looking.
+why_here_zh: 把Prime Minister Tours Ruins of Berlin BU8953（No 5 Army Film & Photographic Unit，1945）放进欧洲序列，既补纪实照片样本，也给战火题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: No 5 Army Film & Photographic Unit's Prime Minister Tours Ruins of Berlin BU8953 (1945) appears in the Europe
+  sequence for the texture of its documentary photograph and its handling of the war theme; placed with works from other periods,
+  lines of continuity and break become clearer.
 story_routes:
 - nature
 technique_tags:
@@ -114,14 +111,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1945, for comparison with related works across periods.
+purpose_en: 'A documentary photograph entry for the Europe sequence: Prime Minister Tours Ruins of Berlin BU8953 (No 5 Army
+  Film & Photographic Unit, 1945), set beside works of the same region and period.'
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1945，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Prime Minister Tours Ruins of Berlin BU8953（No 5 Army Film & Photographic Unit，1945）放进欧洲摄影的战火线索，与同序列的纪实照片作品互相参看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Prime Minister Tours Ruins of Berlin B](https://photo20c.chenhua.net/photos/1940s/auto-fe19ea31-50fba83d.jpg)

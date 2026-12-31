@@ -74,17 +74,13 @@ note: '一张 1855 年的照片：题名「斯旺西港，威尔士」（Harbour
   Rosling 的存世作品不多，这张港口记录因此更显难得。看这张照片先找水面上的桅杆与岸上的建筑：港口的纵深如何被镜头组织——斯旺西的「工业感」在 1855 年还含蓄，但镜头已经在为它作证。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Harbour, Swansea, Wales》，作者或署名为Alfred Rosling，年代著录为1855。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1855 photo: titled "Harbour, Swansea, Wales", the subject of the picture is the port of Swansea, Wales.
-  Attributed to Alfred Rosling (1802–c. 1880s), British photographer, now in the collection of the Cleveland Museum of Art,
-  no. 1996.353, open to CC0.
-
-  Swansea was a British copper and coal export port in the mid-19th century. The industrial port city was rapidly expanding:
-  docks, warehouses, sailing ships and distant factories formed a typical picture of a "boom town". In Britain in the 1850s,
-  local images were mostly produced by local or traveling photographers, with clients including merc'
-why_here_zh: 《Harbour, Swansea, Wales》（Alfred Rosling，1855）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Harbour, Swansea, Wales (Alfred Rosling, 1855) adds a 纪实照片 sample to the 欧洲 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: Harbour, Swansea, Wales（Alfred Rosling，1855）是一件欧洲纪实照片作品，题材为风景。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: Harbour, Swansea, Wales (Alfred Rosling, 1855) — documentary photograph from Europe, landscape theme, listed
+  under the cosmos. Composition, light and material can all serve as entry points for comparison with other works in the sequence.
+why_here_zh: 把Harbour, Swansea, Wales（Alfred Rosling，1855）放进欧洲序列，既补纪实照片样本，也给风景题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: Alfred Rosling's Harbour, Swansea, Wales (1855) appears in the Europe sequence for the texture of its documentary
+  photograph and its handling of the landscape theme; placed with works from other periods, lines of continuity and break
+  become clearer.
 story_routes:
 - who-paints-anonymous-women
 technique_tags:
@@ -106,14 +102,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1855, for comparison with related works across periods.
+purpose_en: Harbour, Swansea, Wales (Alfred Rosling, 1855) takes a documentary photograph spot in the Europe sequence, linking
+  works of the same region across periods.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1855，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 1855的欧洲纪实照片参照：Harbour, Swansea, Wales，可与相邻时段的作品并置阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Harbour, Swansea, Wales](https://photo19c.chenhua.net/photos/1850s/cle-df20ec79-67f678f7.jpg)

@@ -73,17 +73,14 @@ note: '一张约 1860 年的照片：《特拉华与哈得孙运河公司 F 号�
   补充：画面为斜面升船机，机械与运河构成主体；观看时先找升船机的结构，再看运河的走向。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Inclined Plane F, Delaware and Hudson Canal Co.》，作者或署名为Thomas H. Johnson，年代著录为c. 1860。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A circa 1860 photograph of Delaware & Hudson Canal Company Incline Ship Lift No. F. Attributed to American
-  photographer Thomas H. Johnson (b. circa 1821), Cleveland Museum of Art (No. 2002.42), open to CC0. There is no description
-  attached to the source site, and the picture is based on the title.
-
-  The inclined plane was an engineering device from the canal era in which coal ships were winched up and down on inclined
-  rails to cross the high watershed; the Delaware & Hudson Company was New York State''s dominant coal hauler in the 19th
-  century. This type of photo takes industrial equipment as a l'
-why_here_zh: 《Inclined Plane F, Delaware and Hudson Canal Co.》（Thomas H. Johnson，c. 1860）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Inclined Plane F, Delaware and Hudson Canal Co. (Thomas H. Johnson, c. 1860) adds a 纪实照片 sample to the 北美 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Inclined Plane F, Delaware and Hudson Canal Co.由Thomas H. Johnson作于c. 1860，北美，纪实照片，战火题材。它被放进世事主题与北美序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: Under human affairs comes the documentary photograph work Inclined Plane F, Delaware and Hudson Canal Co.
+  (Thomas H. Johnson, c. 1860) from North America, on the war theme. Watch how the eye is led, how light and dark are spread,
+  and how the surface of the material reads.
+why_here_zh: 选入Inclined Plane F, Delaware and Hudson Canal Co.，是为了给北美序列的战火题材补一件纪实照片（Thomas H. Johnson，c. 1860）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: 'Inclined Plane F, Delaware and Hudson Canal Co. (Thomas H. Johnson, c. 1860) joins the North America sequence
+  because it pairs documentary photograph with the war theme: it can be read against entries from other periods and other
+  regions alike.'
 story_routes:
 - renaissance-world
 technique_tags:
@@ -105,14 +102,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated c. 1860, for comparison with related works across periods.
+purpose_en: Inclined Plane F, Delaware and Hudson Canal Co. (Thomas H. Johnson, c. 1860) joins the North America sequence
+  as a documentary photograph point of reference on the war theme.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为c. 1860，便于与同地区及跨时段条目对照阅读。
+purpose_zh: c. 1860的北美纪实照片参照：Inclined Plane F, Delaware and Hudson Canal Co.，可与相邻时段的作品并置阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Inclined Plane F, Delaware and Hudson Canal Co.](https://photo19c.chenhua.net/photos/1860s/cle-33f824bd-a696be6c.jpg)

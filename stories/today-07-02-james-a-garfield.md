@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Garfield_assassination_engraving_cropped.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Chester_A._Arthur_by_Abraham_Bogardus_(cropped)_(2).jpg
 chapters:
 - title: 缘起
   text: 加菲尔德本无意入主白宫，但1880年共和党全国大会代表一直无法达成共识，最后在第36轮投票选中他为折衷人选。他在1880年总统大选中采用低调的前门廊竞选，以微弱优势战胜民主党候选人温菲尔德·斯科特·汉考克。担任总统的半年时间内，加菲尔德主张总统权威，反对参议院礼貌否决；他打击邮政部腐败，曾任命美国最高法院大法官。加菲尔德强调总统权威，不顾极具影响的纽约州联邦参议员罗斯科·康克林反对，坚持任命威廉·罗伯逊担任油水颇丰的纽约港关税员职务，最后参议院批准任命，康克林愤而辞职。加菲尔德倡导发展农业技术，为选民提供教育，支持非裔美国人的公民权利。他还提出重大公务员制度改革，法案在他去世后由国会于1883年通过，再由继任总统职位的切斯特·艾伦·阿瑟签字颁布，史称《彭德尔顿公务员制度改革法》。
@@ -47,9 +49,10 @@ chapters:
     caption: 詹姆斯·艾布拉姆·加菲尔德 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 83
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 詹姆斯·艾布拉姆·加菲尔德（英语：James Abram Garfield，1831年11月19日—1881年9月19日）是第二十任美国总统，1881年3月4日上任，仅六个半月后就遇刺身亡。他是至今唯一在职时当选美国总统的联邦众议员。 加菲尔德出身东北俄亥俄贫困家庭，从威廉斯学院毕业后研读法律并当上律师，1857年加入共和党从政。1859至1861年，他在俄亥俄州参议院任职。加菲尔德反对南方邦联分裂国家，南北战争期间在联邦军服役，官拜少将，曾参与米德尔克里克之役、夏罗之役和奇卡莫加战役。1862年，他当选俄亥俄州第十九国会选区联邦众议员，此后持续任职十七年半。加菲尔德在国会始终坚定支持金本位，并以高超的演说功底闻名。他起初认可激进派共和党的重建思想，后来逐渐偏向以温和手段保障自由民的公民权利。

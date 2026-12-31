@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:NH-Pluto-WaterIceDetected-BlueRegions-Released-20151008.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Charon_in_True_Color_-_High-Res.jpg
 chapters:
 - title: 缘起
   text: 已知冥王星拥有五颗卫星：卡戎（最大且直径略超过冥王星的一半）、斯堤克斯、尼克斯、科伯罗司，和许德拉。冥王星和卡戎有时被视为双星系统]，因为它们轨道的重心（即质心）不位于任一天体内，且它们潮汐锁定。“新视野号”是首艘造访冥王星及其卫星的航天器，于2015年7月14日进行飞越，并进行了详细的测量与观测。
@@ -41,9 +43,10 @@ chapters:
     caption: 冥王星 · 影像 5
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 77
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 冥王星（小行星序号 134340）是位于柯伊伯带中的一颗矮行星，该带是位于海王星轨道之外的天体环。它是已知第九大体积、第十大质量，直接绕太阳运行的天体。它是已知体积最大的海王星外天体，但质量比矮行星阋神星还要小。与其它柯伊伯带天体一样，冥王星主要由冰和岩石组成，体积远小于内行星。冥王星的质量约为月球的六分之一，体积约为月球的三分之一。最初被视为行星，但随着天文学家采用新的行星定义，并采用新标准，使其地位有所改变。 冥王星的轨道属于中等偏心和倾角，范围为距离太阳 30至49天文单位（4.5至7.3 × 109千米；2.8至4.6 × 109英里）。以39.5 AU（5.91 × 109 km；3.67 × 109 mi）的距离，太阳光到达冥王星需耗费5.5小时。冥王星的偏心轨道周期性地使其比海王星更接近太阳，但稳定的轨道共振阻止了它们碰撞。

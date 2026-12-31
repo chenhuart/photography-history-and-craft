@@ -85,18 +85,14 @@ note: '一张约 1900 年的纪实照片：「La Rue des nations, Exposition Uni
   看这张照片先注意西班牙王宫的立面与街道的透视：各国馆并置的排场——「民族街」的名字，就是它的策展逻辑；一张照片里，一条街的宽度装下了半个世界。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《La Rue des nations, Exposition Universelle 1900 (cropped). Pavillon royal de l'E》，作者或署名为Brown
-  University Library，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo from around 1900: “La Rue des nations, Exposition Universelle 1900” - the “Rue des Nations”
-  at the 1900 World’s Fair in Paris, showing the Pavillon royal de l’Espagne. Record from Brown University Library (Digital
-  ID 1303846758468752), public domain via Wikimedia Commons. The source station record states: The Rue des Nations is located
-  on the left bank of the Seine, between the Eiffel Tower and the Place des Invalides. It houses most of the foreign pavilions
-  of the exposition and is partly located in the Trocadéro Gardens.
-
-  The 1900 World Expo in Paris was the largest intern'
-why_here_zh: 《La Rue des nations, Exposition Universelle 1900 (c》（Brown University Library，1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: La Rue des nations, Exposition Universelle 1900 (cropped). Pavillon ro (Brown University Library, 1900) adds
-  a 纪实照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: La Rue des nations, Exposition Universelle 1900 (cropped). Pavillon royal de l'Espagne（Brown University Library，1900）是一件跨地域纪实照片作品，题材为街巷。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: The transregional work La Rue des nations, Exposition Universelle 1900 (cropped). Pavillon royal de l'Espagne
+  (Brown University Library, 1900) is made in documentary photograph. Note the arrangement of the subject, the setting behind
+  it, and the grain and marks particular to the documentary photograph.
+why_here_zh: La Rue des nations, Exposition Universelle 1900 (cropped). Pavillon royal de l'Espagne（Brown University Library，1900）进入跨地域序列，补的是纪实照片与街巷题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: La Rue des nations, Exposition Universelle 1900 (cropped). Pavillon royal de l'Espagne (Brown University Library,
+  1900) is in the transregional sequence because it turns the streets theme into a documentary photograph image; read with
+  other entries, differences of period and medium come to the fore.
 story_routes:
 - garden-still-life-seasons
 technique_tags:
@@ -118,14 +114,18 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Brings La Rue des nations, Exposition Universelle 1900 (cropped). Pavillon royal de l'Espagne (Brown University
+  Library, 1900) into the transregional sequence as a documentary photograph reference point for the streets theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进跨地域序列的纪实照片：La Rue des nations, Exposition Universelle 1900 (cropped). Pavillon royal de l'Espagne（Brown University
+  Library，1900），与同一脉络的其他条目互相参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![La Rue des nations, Exposition Univers](https://photo20c.chenhua.net/photos/1900s/auto-18037cff-c2c343b2.jpg)

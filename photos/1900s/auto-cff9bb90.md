@@ -88,17 +88,14 @@ note: '一帧约 1900 年的纪实照片：一页表格的影像——加利福�
   看这张照片先找品牌符号那一列：每个牧场的标记各不相同——那是写在纸上的牲畜产权；再看年份列：1833、1836、1852——牧场时代的年代刻度。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Brands of the California ranches, ca.1840-1900》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photograph circa 1900: an image of a page of tables—early ranches in California and their registered
-  livestock brand symbols. Records from the Title Insurance and Trust and C.C. Pierce Photography Collection (1860–1960),
-  source Wikimedia Commons, public domain.
-
-  The source station description lists some of the entries in the table: Juan Avila''s El Niguel Ranch (1833), Maria Ygnacio
-  Verdugo''s Los Verdugos (1836), John Roland''s La Puente (1852), José Sepúlveda''s San Joaquin (1839), etc. - the ranch
-  name, owner and year of registration are arranged in rows, each row corresponding to'
-why_here_zh: 《Brands of the California ranches, ca.1840-1900》（作者不详（源站未著录），1900）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Brands of the California ranches, ca.1840-1900 (作者不详（源站未著录）, 1900) adds a 纪实照片 sample to the 北美 sequence for
-  comparison across periods, media and visual conventions.
+description_zh: Brands of the California ranches, ca.1840-1900（佚名，1900）收在人间主题之下，北美，纪实照片，街巷题材。它可与同地区及跨年代的街巷题材作品对照，看同一种题材怎样被不同的纪实照片处理。
+description_en: Brands of the California ranches, ca.1840-1900 (an unknown maker, 1900) comes from North America and is made
+  in documentary photograph. It belongs to the streets theme under the human world; read with other entries for differences
+  in composition, light and material.
+why_here_zh: Brands of the California ranches, ca.1840-1900（佚名，1900）被收进北美序列，看重的是它的纪实照片质地与街巷题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: 'Brands of the California ranches, ca.1840-1900 (an unknown maker, 1900) joins the North America sequence because
+  it pairs documentary photograph with the streets theme: it can be read against entries from other periods and other regions
+  alike.'
 story_routes:
 - cave-tomb-temple
 technique_tags:
@@ -120,14 +117,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Brands of the California ranches, ca.1840-1900 (an unknown maker, 1900) fills a documentary photograph place in
+  the North America sequence, allowing comparison of composition and materials.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Brands of the California ranches, ca.1840-1900（佚名，1900）在北美序列中占一个纪实照片的位置，便于比较同题材作品的构图与材料。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Brands of the California ranches, ca.1](https://photo20c.chenhua.net/photos/1900s/auto-cff9bb90-7a46ff67.jpg)

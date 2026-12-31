@@ -74,17 +74,14 @@ note: '一张 1850 年的盐纸照片：题名「菲莱的伊西斯大神殿（�
   看这张照片先找神庙立面的柱列与尼罗河的相对位置：菲莱神庙在 1850 年代仍近水，水位与沙丘的消长是研究其保存状态的第一手证据——照片在这里是「环境监测」。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的盐纸文献《Grand Temple D’Isis, à Philoe (vue générale prise du nord), Nubie》，作者或署名为Maxime Du Camp，年代著录为1850。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1850 salt paper photo: titled “Grand Temple d’Isis, à Philoe, vue générale prise du nord, Nubie” (Grand
-  Temple d’Isis, à Philoe, vue générale prise du nord, Nubie), the subject of the picture is the Temple of Isis on the Egyptian
-  island of Philae. Attribution to Maxime Du Camp (1822–1894), French writer, Cleveland Museum of Art, no. 2022.18, open to
-  CC0.
-
-  Deacon is an unavoidable name in the history of photography: in 1850, he and the painter Flamanni photographed Egypt and
-  Nubia along the Nile River and compiled "Egypt, Nubia and Palestine" - recognized as one of the earliest photographic a'
-why_here_zh: 《Grand Temple D’Isis, à Philoe (vue générale prise 》（Maxime Du Camp，1850）为跨地域序列提供一件盐纸样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Grand Temple D’Isis, à Philoe (vue générale prise du nord), Nubie (Maxime Du Camp, 1850) adds a 盐纸 sample to
-  the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: 作为跨地域的一件盐纸，Grand Temple D’Isis, à Philoe (vue générale prise du nord), Nubie（Maxime Du Camp，1850）把街巷题材放在人间主题里呈现。看画面时可先找到视线落点，再看盐纸的材质怎样改变观看的节奏。
+description_en: Grand Temple D’Isis, à Philoe (vue générale prise du nord), Nubie (Maxime Du Camp, 1850) comes from a transregional
+  context and is made in salted paper. It belongs to the streets theme under the human world; read with other entries for
+  differences in composition, light and material.
+why_here_zh: Maxime Du Camp的Grand Temple D’Isis, à Philoe (vue générale prise du nord), Nubie（1850）出现在跨地域序列，凭的是盐纸的质地与街巷的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。
+why_here_en: Placed in the transregional sequence, Grand Temple D’Isis, à Philoe (vue générale prise du nord), Nubie (Maxime
+  Du Camp, 1850) adds a salted paper sample and a reference point for the streets theme; read with works from the same region
+  and beyond, the thread becomes fuller.
 story_routes:
 - faces
 technique_tags:
@@ -106,14 +103,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 盐纸 sample to the 跨地域 sequence, dated 1850, for comparison with related works across periods.
+purpose_en: Grand Temple D’Isis, à Philoe (vue générale prise du nord), Nubie (Maxime Du Camp, 1850) fills a salted paper
+  place in the transregional sequence, allowing comparison of composition and materials.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件盐纸样本，年代著录为1850，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Grand Temple D’Isis, à Philoe (vue générale prise du nord), Nubie为跨地域序列的盐纸注脚：Maxime Du Camp，1850，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Grand Temple D’Isis, à Philoe (vue générale prise du nord), Nubie](https://photo19c.chenhua.net/photos/1850s/cle-ede88dcd-4a65dd0b.jpg)

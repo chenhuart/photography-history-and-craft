@@ -74,16 +74,14 @@ note: '一张 1878–80 年间的蛋白印相照片：「The Kabul River, Jellal
   看这张照片先看河：喀布尔河在画面里的宽度与流向——灾难叙事的看点是「景物不动、故事已散」：河岸的平静与题名的沉重形成的落差，就是这类影像最动人的部分。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于南亚图像序列的蛋白印相文献《The Kabul River, Jellalabad, Scene of the Disaster》，作者或署名为John Burke，年代著录为1878–80。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An albumen print from 1878–80: “The Kabul River, Jellalabad, Scene of the Disaster.” Recorded signed as John
-  Burke (Irish, 1845–1915), from Cleveland Museum of Art, Collection No. 2024.6.ll, open CC0 1.0. The source station is recorded
-  in a simplified form, and the pictures are described in accordance with the title and the conventions of this batch of images.
-
-  Most of these photos are records of the march of the British Indian Army in the northwest frontier between 1878 and 1880:
-  Geralabad is located along the Kabul River. The "disaster scene" refers to the destruction that the British army su'
-why_here_zh: 《The Kabul River, Jellalabad, Scene of the Disaster》（John Burke，1878–80）为南亚序列提供一件蛋白印相样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The Kabul River, Jellalabad, Scene of the Disaster (John Burke, 1878–80) adds a 蛋白印相 sample to the 南亚 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: John Burke的The Kabul River, Jellalabad, Scene of the Disaster（1878–80）以蛋白印相呈现灾变题材，属于南亚的世事一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: The Kabul River, Jellalabad, Scene of the Disaster (John Burke, 1878–80) is an albumen print work from South
+  Asia on the disasters theme, set with the human affairs works of the sequence. Begin with the overall layout, then move
+  to local detail and surface.
+why_here_zh: John Burke的The Kabul River, Jellalabad, Scene of the Disaster（1878–80）出现在南亚序列，凭的是蛋白印相的质地与灾变的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。
+why_here_en: In the South Asia sequence, The Kabul River, Jellalabad, Scene of the Disaster (John Burke, 1878–80) serves as
+  an example of albumen print and disasters imagery; set against works from the same region and elsewhere, it shows how photography
+  conventions carried on and changed over time.
 story_routes:
 - city-architecture
 technique_tags:
@@ -105,14 +103,17 @@ related:
 - aic-darjeeling-india-1860
 - cma-bullock-cart-delhi-1863
 - cma-shimla-and-the-taj-mahal-1860
-purpose_en: Adds a 蛋白印相 sample to the 南亚 sequence, dated 1878–80, for comparison with related works across periods.
+purpose_en: Adds an albumen print work to the South Asia sequence — The Kabul River, Jellalabad, Scene of the Disaster (John
+  Burke, 1878–80) — for comparison with related entries.
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件蛋白印相样本，年代著录为1878–80，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 作为南亚的蛋白印相例证，The Kabul River, Jellalabad, Scene of the Disaster（1878–80）可与本序列世事主题下的作品并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![The Kabul River, Jellalabad, Scene of the Disaster](https://photo19c.chenhua.net/photos/1870s/cle-6edf9355-f92f1b7c.jpg)

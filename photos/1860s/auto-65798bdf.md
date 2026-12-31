@@ -83,17 +83,14 @@ note: '一帧 1860 年的纪实照片影像：《安布罗斯·伯恩赛德面�
   看这张照片先回到完整肖像：面部特写放大了军装领口与佩饰，也放大了一个问题——内战将领的影像如何被工作室塑造成公众记忆里的将军形象。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Face detail, from- Ambrose Burnside (cropped)》，作者或署名为Mathew Benjamin Brady，年代著录为1860。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photographic image from 1860: "Close-up of the Face of Ambrose Burnside" (cropped). Record
-  attributed to Mathew Benjamin Brady, open via Wikimedia Commons, public domain. Source site description: This is "Portrait
-  of Major General Ambrose E. Burnside, Union Army Officer." The negative is a glass wet plate; the digital version is available
-  from the Photographic Prints Division of the Library of Congress under the number cwpb.05368.
-
-  Brady''s "Brady Studio" systematically photographed a large number of portraits of generals and battlefields during the
-  American Civil War, forming the'
-why_here_zh: 《Face detail, from- Ambrose Burnside (cropped)》（Mathew Benjamin Brady，1860）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Face detail, from- Ambrose Burnside (cropped) (Mathew Benjamin Brady, 1860) adds a 纪实照片 sample to the 跨地域 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Face detail, from- Ambrose Burnside (cropped)（Mathew Benjamin Brady，1860）是一件跨地域纪实照片作品，题材为面孔。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: 'Face detail, from- Ambrose Burnside (cropped) (Mathew Benjamin Brady, 1860) sits under the human world: transregional,
+  documentary photograph, faces theme. It can be set against works on the faces theme from other periods to see how a different
+  documentary photograph treats the same subject.'
+why_here_zh: 跨地域序列收下Face detail, from- Ambrose Burnside (cropped)（Mathew Benjamin Brady，1860），看的是它以纪实照片处理面孔题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: In the transregional sequence, Face detail, from- Ambrose Burnside (cropped) (Mathew Benjamin Brady, 1860) is
+  used as a documentary photograph sample of the faces theme; entries from the same region and from elsewhere can be set against
+  it, making shifts in photography tradition visible.
 story_routes:
 - fresco-mosaic-manuscript
 technique_tags:
@@ -115,14 +112,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1860, for comparison with related works across periods.
+purpose_en: Face detail, from- Ambrose Burnside (cropped) (Mathew Benjamin Brady, 1860) is added to the transregional sequence
+  for its documentary photograph treatment of the faces theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1860，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 跨地域序列又多了一件纪实照片：Face detail, from- Ambrose Burnside (cropped)（Mathew Benjamin Brady，1860），可与面孔题材的其他作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Face detail, from- Ambrose Burnside (cropped)](https://photo19c.chenhua.net/photos/1860s/auto-65798bdf-e94b7ca0.jpg)

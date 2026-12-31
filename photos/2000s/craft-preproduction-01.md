@@ -67,16 +67,13 @@ note: '一张 2009 年 3 月 28 日由 DanaJill Photography 拍摄的手绘分�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: c1d9aeb7e8eec286bb4965ca03ce126f9bbf9de8c5527057771e2e537e0d4cdf
-description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《分镜草图》，作者或署名为DanaJill Photography，年代著录为2009-03-28。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A hand-drawn storyboard sketch photo taken by DanaJill Photography on March 28, 2009: Record source Wikimedia
-  Commons, Public Domain. The screen shows a hand-drawn storyboard sketch - a preview before shooting: The storyboard sketch
-  is a preview of the scene, and the survey team is a preview of the scene. In the early stage, "what to shoot" is drawn out
-  in advance. Each frame corresponds to a shot. The scene, camera position and content are all arranged on paper. The cost
-  of trial and error on paper is zero, while the cost of trial and error on site is a whole day''s travel. The CRATER team
-  hik'
-why_here_zh: 《分镜草图》（DanaJill Photography，2009-03-28）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Storyboard draft rs.jpg (DanaJill Photography, 2009-03-28) adds a 彩色照片 sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Storyboard draft rs.jpg（DanaJill Photography，2009-03-28）是跨地域的一件彩色照片作品，题材属技艺，归在技艺主题之下。看的时候可留意它怎样安排画面主体、如何处理彩色照片的表面与层次；题名、作者与年代均依来源页著录。
+description_en: 'Storyboard draft rs.jpg (DanaJill Photography, 2009-03-28) is executed in colour photograph and belongs to
+  the 技艺 theme of transregional. There is much to compare: the placing of the subject, the handling of empty space and the
+  texture of the material.'
+why_here_zh: 给跨地域序列添上Storyboard draft rs.jpg（DanaJill Photography，2009-03-28），理由与彩色照片和技艺有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: The transregional sequence keeps Storyboard draft rs.jpg (DanaJill Photography, 2009-03-28) for its colour photograph
+  handling of the 技艺 theme; set beside neighbouring periods in the same sequence, both change and continuity come into view.
 story_routes:
 - body-fashion-gaze
 technique_tags:
@@ -98,7 +95,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2009-03-28, for comparison with related works across periods.
+purpose_en: 'A colour photograph entry for the transregional sequence: Storyboard draft rs.jpg (DanaJill Photography, 2009-03-28),
+  set beside works of the same region and period.'
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -109,10 +107,12 @@ image_bytes: 323539
 image_original_sha256: 1451405d6d08126ceab9f1e4224267dd06370ef612e0753b7db596e532666a6e
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2009-03-28，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 跨地域序列又多了一件彩色照片：Storyboard draft rs.jpg（DanaJill Photography，2009-03-28），可与技艺题材的其他作品对照。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

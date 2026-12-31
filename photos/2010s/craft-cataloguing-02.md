@@ -67,16 +67,14 @@ note: '一张 2018 年 7 月 21 日由 Alexandre Dulaunoy 拍摄的艺术摄影�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 7823fdbea239850b7f67c83dccbedda45098d6187f3df6b58a730f8b98d893eb
-description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《艺术摄影接触印相》，作者或署名为Alexandre Dulaunoy，年代著录为2018-07-21 15:16:46。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An art photography contact print by Alexandre Dulaunoy on July 21, 2018: Record source Wikimedia Commons,
-  licensed CC BY-SA 2.0. The picture shows a multi-frame contact printing page - the contact printing of contemporary art
-  photography: the arrangement of multiple frames in a page facilitates comparison and selection, and the edition and status
-  are recorded during cataloging. This logic is still used in the digital age; digital files can be copied infinitely, but
-  the action of "comparison and selection" has not changed - the grid is the eternal editing interface of photography. Contact
-  print'
-why_here_zh: 《艺术摄影接触印相》（Alexandre Dulaunoy，2018-07-21 15:16:46）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Namaka - Contact sheet art photography.jpg (Alexandre Dulaunoy, 2018-07-21 15:16:46) adds a 彩色照片 sample to the
-  跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: Namaka - Contact sheet art photography.jpg由Alexandre Dulaunoy作于2018-07-21 15:16:46，跨地域，彩色照片，技艺题材。它被放进技艺主题与跨地域序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: Alexandre Dulaunoy's Namaka - Contact sheet art photography.jpg (2018-07-21 15:16:46) renders the 技艺 theme
+  in colour photograph, within the craft line of transregional. Note how the view is framed, what is kept and what is left
+  out, and the marks the material leaves.
+why_here_zh: 在跨地域序列里，Namaka - Contact sheet art photography.jpg（Alexandre Dulaunoy，2018-07-21 15:16:46）是彩色照片与技艺题材的一件样本；与同地区及跨地域的作品对读，可看出跨地域摄影在年代与媒介上的延续。
+why_here_en: Namaka - Contact sheet art photography.jpg was chosen to give the transregional sequence a colour photograph
+  work on the 技艺 theme (Alexandre Dulaunoy, 2018-07-21 15:16:46); it reads well against entries from the same region and from
+  other periods.
 story_routes:
 - workshop-workshop-collector
 technique_tags:
@@ -98,7 +96,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2018-07-21 15:16:46, for comparison with related works across periods.
+purpose_en: Brings Namaka - Contact sheet art photography.jpg (Alexandre Dulaunoy, 2018-07-21 15:16:46) into the transregional
+  sequence as a colour photograph reference point for the 技艺 theme.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -109,10 +108,12 @@ image_bytes: 153181
 image_original_sha256: 2bf7f8bcef93c0929bab71b289b8db9bf3483e70e8caba4951483d423d8441af
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2018-07-21 15:16:46，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看跨地域彩色照片在这一时期的样子，可以把Namaka - Contact sheet art photography.jpg（Alexandre Dulaunoy，2018-07-21 15:16:46）与同序列作品对照着读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

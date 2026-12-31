@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Iniki_1992_path.png
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Iniki_1992-09-11_1931Z.jpg
 chapters:
 - title: 缘起
   text: 中太平洋飓风中心未能提前24小时发出任何热带气旋警告或观察预警，但考虑到缺乏预警，风暴的致死人数并不多。考艾岛受灾程度最重，有1400余套房屋被毁，另有5000余套严重受损。气旋的风眼虽未直接从瓦胡岛上空经过，但该岛仍因狂风和风暴潮遭受中等程度破坏。
@@ -43,9 +45,10 @@ chapters:
     caption: 飓风伊尼基 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 80
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 飓风伊尼基（英语：Hurricane Iniki）于1992年9月5日形成，是有纪录以来吹袭夏威夷州的最强飓风。1990至1995年间，受强烈的厄尔尼诺现象影响，太平洋的热带天气活动非常活跃，伊尼基便是在此期间形成，是1992年太平洋飓风季的11个中太平洋热带气旋之一。9月8日，气旋达到热带风暴强度，次日又进一步强化成飓风。伊尼基转向北上，于9月11日以最高强度吹袭考艾岛，其风速达到每小时230公里，已属萨菲尔-辛普森飓风等级下的四级飓风标准，不但是1982年的飓风伊娃过后首场袭击夏威夷州的飓风，还是1959年的飓风多特之后首场吹袭该州的大型飓风。9月13日，伊尼基在夏威夷州和阿拉斯加州之间的中途海域消散。 气旋共造成6人死亡，经济损失约有18亿美元（1992年美元，相当于2026年的41.3亿美元），是美国历史上造成破坏最严重的飓风之一，也是有纪录以来东太平洋造成破坏最大的飓风之一。伊尼基来袭数周前，飓风安德鲁刚刚袭击佛罗里达州，创下单场热带气旋损失数额的新纪录。

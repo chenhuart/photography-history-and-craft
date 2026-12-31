@@ -70,17 +70,14 @@ note: '一张 2025 年 10 月 2 日拍摄的照片：中画幅黑白试印——
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: ed92471ac15b3bae0309655d3f21a2c7419957cbba0d04d256508cc220956f78
-description_zh: 本页是一件收录于跨地域图像序列的摄影文献《中画幅黑白试印》，作者或署名为ArildV，年代著录为2025-10-02。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo taken on October 2, 2025: medium format black and white test print - shot with Minolta 645 medium
-  format camera, developed by Ilford HP5, photographed by ArildV, licensed under CC BY-SA 4.0; the title of the source site
-  is "Black and White Photographic Print 645".
-
-  The original note reads as "a routine in the darkroom": test prints one by one to determine exposure and development times,
-  and verify them on test paper before formal enlargement. Test printing is a routine in the darkroom: the grid of medium
-  format black and white test printing is a reflection of darkroom discipline - enlar'
-why_here_zh: 《中画幅黑白试印》（ArildV，2025-10-02）为跨地域序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
-why_here_en: Photographic printing BW 645.jpg (ArildV, 2025-10-02) adds a 摄影 sample to the 跨地域 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: Photographic printing BW 645.jpg（ArildV，2025-10-02）——跨地域的摄影，技艺题材，列在技艺主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: Photographic printing BW 645.jpg (ArildV, 2025-10-02) is a work from a transregional context in photography
+  on the 技艺 theme. Composition, light and the handling of the material all reward a close look; catalogue details follow the
+  source page.
+why_here_zh: Photographic printing BW 645.jpg（ArildV，2025-10-02）被收进跨地域序列，看重的是它的摄影质地与技艺题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: ArildV's Photographic printing BW 645.jpg (2025-10-02) appears in the transregional sequence for the texture
+  of its photography and its handling of the 技艺 theme; placed with works from other periods, lines of continuity and break
+  become clearer.
 story_routes:
 - children-mothers-family
 technique_tags:
@@ -102,7 +99,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 摄影 sample to the 跨地域 sequence, dated 2025-10-02, for comparison with related works across periods.
+purpose_en: Brings Photographic printing BW 645.jpg (ArildV, 2025-10-02) into the transregional sequence as a photography
+  reference point for the 技艺 theme.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -113,10 +111,12 @@ image_bytes: 391222
 image_original_sha256: a76d0f8005e43d98d54945206bc77292eeec9bc1a5c0a57d26feededf4ebfaf2
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件摄影样本，年代著录为2025-10-02，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 跨地域序列的一件摄影样本：Photographic printing BW 645.jpg，2025-10-02，可与同地区及跨时段的技艺题材作品对照。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

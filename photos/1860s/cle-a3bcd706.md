@@ -77,17 +77,14 @@ note: '一帧约摄于 1860 年代初的巴黎建筑照片：巴黎圣母院（N
   看这张照片先找西立面的三层结构：拱廊、玫瑰窗与成排雕像的横向分层；再看塔顶与尖塔——大修前后的差异，在照片里就是哥特复兴的实物证据。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Notre Dame de Paris》，作者或署名为Charles Soulier，年代著录为early 1860s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph of Parisian architecture taken around the early 1860s: Notre Dame de Paris. The record is signed
-  by Charles Soulier (1840–1875, French). Currently in the collection of the Cleveland Museum of Art, accession number 1989.56,
-  available under CC0.
-
-  The source site does not include a separate description of the scene; from the title, we can tell that the scene is the
-  appearance of Notre Dame de Paris: the twin towers, rose windows and flying buttresses on the west facade constitute the
-  classic facade of Gothic architecture. In the 1860s, Notre Dame was undergoing major renovations led b'
-why_here_zh: 《Notre Dame de Paris》（Charles Soulier，early 1860s）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Notre Dame de Paris (Charles Soulier, early 1860s) adds a 纪实照片 sample to the 欧洲 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: Notre Dame de Paris（Charles Soulier，early 1860s）以纪实照片完成，属于欧洲的街巷题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: Notre Dame de Paris (Charles Soulier, early 1860s) comes from Europe and is made in documentary photograph.
+  It belongs to the streets theme under the human world; read with other entries for differences in composition, light and
+  material.
+why_here_zh: 在欧洲序列中，Notre Dame de Paris（Charles Soulier，early 1860s）被当作纪实照片与街巷题材的样本使用；同地区与跨地域条目都可与它对照，摄影传统在不同年代的变化由此显形。
+why_here_en: Charles Soulier's Notre Dame de Paris (early 1860s) appears in the Europe sequence for the texture of its documentary
+  photograph and its handling of the streets theme; placed with works from other periods, lines of continuity and break become
+  clearer.
 story_routes:
 - body
 technique_tags:
@@ -109,14 +106,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated early 1860s, for comparison with related works across periods.
+purpose_en: Adds Notre Dame de Paris (Charles Soulier, early 1860s) to the Europe sequence as a documentary photograph sample
+  for comparison across periods.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为early 1860s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 在欧洲街巷线索里加入Notre Dame de Paris（Charles Soulier，early 1860s），作为纪实照片的一例与同序列作品互证。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Notre Dame de Paris](https://photo19c.chenhua.net/photos/1860s/cle-a3bcd706-13b6dbbe.jpg)

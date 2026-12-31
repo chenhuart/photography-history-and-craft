@@ -73,18 +73,14 @@ note: '一张 1875 年的照片（馆藏断代为 19 世纪后期）：「威尼
   看这张照片先找三个地名的位置：两座岛与沙洲在画面里如何分层——这类全景水景的看点是视线的纵深：前景的水、中景的岛、远景的天；再看水面是否有船，船是判断画面「活气」的细节。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Venice - Island of San Giorgio, San Lazzaro degli Armeni, the Lido》，作者或署名为作者不详（源站未著录），年代著录为late
-  1800s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph from 1875 (the collection dates to the late 19th century): "Venice: Islands of San Giorgio,
-  San Lazaro Armeni and Lido". Record author unknown (original site not documented), source Cleveland Museum of Art, collection
-  number 1986.170, CC0 1.0 open. The source station is recorded in a simplified form, and the pictures are described in accordance
-  with the title and the conventions of this batch of photos.
-
-  The title strings together the names of three places off the coast of Venice: the island of San Giorgio Maggiore, San Lazzaro
-  degli Armeni (the monastery on the Armenian island) an'
-why_here_zh: 《Venice - Island of San Giorgio, San Lazzaro degli 》（作者不详（源站未著录），late 1800s）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Venice - Island of San Giorgio, San Lazzaro degli Armeni, the Lido (作者不详（源站未著录）, late 1800s) adds a 纪实照片 sample
-  to the 欧洲 sequence for comparison across periods, media and visual conventions.
+description_zh: Venice - Island of San Giorgio, San Lazzaro degli Armeni, the Lido（佚名，late 1800s）以纪实照片完成，属于欧洲的风景题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: A documentary photograph work from Europe, Venice - Island of San Giorgio, San Lazzaro degli Armeni, the Lido
+  (an unknown maker, late 1800s) presents the landscape theme under the cosmos. Find where the eye settles first, then see
+  how the documentary photograph surface changes the pace of looking.
+why_here_zh: 欧洲序列用Venice - Island of San Giorgio, San Lazzaro degli Armeni, the Lido（佚名，late 1800s）来代表纪实照片在风景题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: Venice - Island of San Giorgio, San Lazzaro degli Armeni, the Lido was chosen to give the Europe sequence a documentary
+  photograph work on the landscape theme (an unknown maker, late 1800s); it reads well against entries from the same region
+  and from other periods.
 story_routes:
 - workshop-workshop-collector
 technique_tags:
@@ -106,14 +102,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated late 1800s, for comparison with related works across periods.
+purpose_en: Adds a documentary photograph work to the Europe sequence — Venice - Island of San Giorgio, San Lazzaro degli
+  Armeni, the Lido (an unknown maker, late 1800s) — for comparison with related entries.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为late 1800s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 作为欧洲的纪实照片例证，Venice - Island of San Giorgio, San Lazzaro degli Armeni, the Lido（late 1800s）可与本序列天地主题下的作品并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Venice - Island of San Giorgio, San Lazzaro degli Armeni, the Lido](https://photo19c.chenhua.net/photos/1870s/cle-5a88a0b2-4cdf74d3.jpg)

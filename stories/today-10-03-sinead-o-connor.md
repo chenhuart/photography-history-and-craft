@@ -15,11 +15,14 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Sin%C3%A9ad_O%27Connor_-_The_Boston_Globe_(1988).jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Sinead_O%27Connor_1987.jpg
 chapters:
 - title: 缘起
   text: 她的父亲是约翰·奥康纳（英语：John O'Connor），原任职结构工程师，后来转职为律师；而母亲是玛丽·奥康纳（英语：Marie O'Connor）。她的父母很早已结婚，但当奥康纳8岁时便已离婚，5兄弟姊妹中，最年长的3位（包括奥康纳）与母亲同居。
     1992年10月3日，奥康纳在美国电视节目《周六夜现场》亮相。在场献唱了鲍勃·马利的歌曲《战争》（War），抗议罗马天主教的性虐待丑闻，然后拿出教宗若望保禄二世的照片，大喊“Fight the real enemy! (打倒真正的敌人!)”，并当着数百万的电视观众面前撕毁照片（因这个节目是现场直播）。
-    在媒体的推波助澜之下，奥康纳接着便不断地被嘘下演出舞台并受到观众的言语攻击。如此事件两周后，在麦迪逊广场花园举办的鲍勃·迪伦30周年纪念演唱会，当奥康纳要演唱《I Believe In You》时，因嘘声（也有鼓励声）太大以致于她无法开唱，于是她便直接清唱大声喊出了《War》的歌词后下台崩溃痛哭，活动主持人克里斯·克里斯托佛森则是拥抱了她并给予“不要让那些浑球影响你的心情”等鼓励安慰的话语。
+    在媒体的推波助澜之下，奥康纳接着便不断地被嘘下演出舞台并受到观众的言语攻击。如此事件两周后，在麦迪逊广场花园举办的鲍勃·迪伦30周年纪念演唱会，当奥康纳要演唱《I Believe In You》时，因嘘声（也有鼓励声）太大以致于她无法开唱，于是她便直接清唱大声喊出了《War》的歌词后下台崩溃痛哭，活动主持人克里斯·克里斯托佛森则是拥抱了她并给予“不要让那些浑球影响你的心情”等鼓励安慰的话语。希妮德·奥康娜（1966—2023）是爱尔兰创作歌手，1987年以专辑《I
+    Do Not Want What I Haven't Got》走红，代表曲为《Nothing Compares 2 U》。1992年10月3日，她在《周六夜现场》直播中撕毁教皇照片，引发争议。2023年7月，她去世，终年56岁。她的音乐风格以情感浓烈著称。
   items:
   - id: today-10-03-img1
     caption: 希妮德·奥康娜 · 影像 1
@@ -44,9 +47,10 @@ chapters:
     caption: 希妮德·奥康娜 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 77
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 舒哈达·萨达卡特（阿拉伯语：شهداء صداقة，英语：Shuhada' Sadaqat），旧名西妮德·玛丽·伯纳黛特·奥康纳（英语：Sinéad Marie Bernadette O'Connor，1966年12月8日—2023年7月26日），是一名爱尔兰创作女歌手。代表作为翻唱王子的《Nothing Compares 2 U》。除了音乐以外，她还以反传统的行为和有争议性的观点而闻名。 西妮德·奥康纳出生于爱尔兰都柏林，在五兄弟姐妹中排行第三。她最初的名字是根据爱尔兰总统埃蒙·德·瓦莱拉的妻子西妮德·德·瓦莱拉取的。

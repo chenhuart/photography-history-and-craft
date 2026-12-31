@@ -76,18 +76,16 @@ note: '一帧约 1860 年代拍摄、背面另有一帧约 1880 年代影像的�
   看这张照片先找商铺招牌与行人的服饰：中外混处的痕迹、轿子的形制，都是读 1860 年代广州的具体入口。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于中国图像序列的纪实照片文献《Commercial Street, Canton (recto); Untitled (man being carried in sedan chair, v》，作者或署名为Lai
-  Fong，年代著录为c. 1860s & c. 1880s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'One frame was taken around the 1860s, and another frame on the back was taken around the 1880s: a commercial
-  street scene in Guangzhou; the other frame on the back shows a scene of people being carried in sedan chairs. Record attributed
-  to Chinese photographer Lai Fong (Afang Photography Studio, c. 1839–1890), now in the collection of the Cleveland Museum
-  of Art (No. 2022.425), open under CC0.
-
-  In the 1860s, Guangzhou was a treaty port, and street view images were mostly aimed at foreign customers and businessmen
-  visiting China: street shops, banners, pedestrians, and sedan chairs were the most'
-why_here_zh: 《Commercial Street, Canton (recto); Untitled (man b》（Lai Fong，c. 1860s & c. 1880s）为中国序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Commercial Street, Canton (recto); Untitled (man being carried in seda (Lai Fong, c. 1860s & c. 1880s) adds a
-  纪实照片 sample to the 中国 sequence for comparison across periods, media and visual conventions.
+description_zh: Commercial Street, Canton (recto); Untitled (man being carried in sedan chair, verso)（Lai Fong，c. 1860s &
+  c. 1880s）——中国的纪实照片，街巷题材，列在人间主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: Commercial Street, Canton (recto); Untitled (man being carried in sedan chair, verso), made by Lai Fong in
+  c. 1860s & c. 1880s, is from China, in documentary photograph, on the streets theme. It sits within the human world and
+  the China sequence, to be read beside works of the same region and of other periods; details follow the source page.
+why_here_zh: Commercial Street, Canton (recto); Untitled (man being carried in sedan chair, verso)（Lai Fong，c. 1860s & c.
+  1880s）进入中国序列，补的是纪实照片与街巷题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: 'Two things secure Commercial Street, Canton (recto); Untitled (man being carried in sedan chair, verso) (Lai
+  Fong, c. 1860s & c. 1880s) its place in the China sequence: its documentary photograph medium and its comparability on the
+  streets theme; set with works from elsewhere, photography traditions can be seen in flux.'
 story_routes:
 - children-mothers-family
 technique_tags:
@@ -109,14 +107,18 @@ related:
 - curated-chn-1900-a-cantonese-boat-girl-john-thoms-649d5c
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
-purpose_en: Adds a 纪实照片 sample to the 中国 sequence, dated c. 1860s & c. 1880s, for comparison with related works across periods.
+purpose_en: Commercial Street, Canton (recto); Untitled (man being carried in sedan chair, verso) (Lai Fong, c. 1860s & c.
+  1880s) enters the China sequence as a documentary photograph specimen for comparison across periods.
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件纪实照片样本，年代著录为c. 1860s & c. 1880s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Commercial Street, Canton (recto); Untitled (man being carried in sedan chair, verso)（Lai Fong，c. 1860s & c.
+  1880s）补入中国序列，用来观察纪实照片在同一地区不同年代的变化。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Commercial Street, Canton (recto); Untitled (man being carried in sedan chair, verso)](https://photo19c.chenhua.net/photos/1860s/cle-c56cad85-cd203bb7.jpg)

@@ -77,17 +77,14 @@ note: '一张 1941 年的纪实照片：美国的「印第安牛仔」（Indian 
   看这张照片先看放牧场面：骑手、牛群与开阔地——一组 1941 年的牛仔影像，记录的是西部生活方式的延续——马背上的日常，也是战时大后方的一页——1941 年的美国，西部的牧歌还没被战争打断。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Indian cowboys working cattle - NARA -》，作者或署名为作者不详（源站未著录），年代著录为1941。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1941 documentary photo of American "Indian cowboys" grazing cattle. The author of the record is unknown
-  (the source site does not record it). The image belongs to the collection of the National Archives of the United States
-  (NARA) and is open to the public domain through Wikimedia Commons.
-
-  In 1941, the United States was on the eve of wartime mobilization, and the cowboy tradition in the western pastoral areas
-  continued. The term "Indian cowboy" pointed to ranch workers with Native American backgrounds. In reservations such as Navajo
-  and western ranches, indigenous people had long been respon'
-why_here_zh: 《Indian cowboys working cattle - NARA -》（作者不详（源站未著录），1941）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Indian cowboys working cattle - NARA - (作者不详（源站未著录）, 1941) adds a 纪实照片 sample to the 南亚 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Indian cowboys working cattle - NARA -（佚名，1941）收在人间主题之下，南亚，纪实照片，面孔题材。它可与同地区及跨年代的面孔题材作品对照，看同一种题材怎样被不同的纪实照片处理。
+description_en: Under the human world comes the documentary photograph work Indian cowboys working cattle - NARA - (an unknown
+  maker, 1941) from South Asia, on the faces theme. Watch how the eye is led, how light and dark are spread, and how the surface
+  of the material reads.
+why_here_zh: 给南亚序列添上Indian cowboys working cattle - NARA -（佚名，1941），理由与纪实照片和面孔有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: 'Adding Indian cowboys working cattle - NARA - (an unknown maker, 1941) to the South Asia sequence has to do
+  with documentary photograph and faces: it gives this thread one more comparable work and gives transregional comparison
+  a foothold.'
 story_routes:
 - body-fashion-gaze
 technique_tags:
@@ -109,14 +106,17 @@ related:
 - aic-darjeeling-india-1860
 - cma-bullock-cart-delhi-1863
 - cma-shimla-and-the-taj-mahal-1860
-purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated 1941, for comparison with related works across periods.
+purpose_en: 'A documentary photograph entry for the South Asia sequence: Indian cowboys working cattle - NARA - (an unknown
+  maker, 1941), set beside works of the same region and period.'
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为1941，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 南亚序列又多了一件纪实照片：Indian cowboys working cattle - NARA -（佚名，1941），可与面孔题材的其他作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Indian cowboys working cattle - NARA -](https://photo20c.chenhua.net/photos/1940s/auto-ca575c93-3f817e6d.jpg)

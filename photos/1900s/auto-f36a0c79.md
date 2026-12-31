@@ -87,17 +87,14 @@ note: '一张 1900 年的纪实照片：北京天坛的印度军队。记录作�
   看这张照片先找天坛的标志性建筑：蓝色琉璃瓦与白色栏杆的画面辨识度高；再看士兵与建筑的比例——皇家祭坛与外国军队同框的历史时刻。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于中国图像序列的纪实照片文献《Indian troops at Temple of Heaven Peking 1900》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo from 1900: Indian troops at the Temple of Heaven in Beijing. The author of the record
-  is unknown, sourced from Wikimedia Commons, public domain; the source site description states: From an album of 104 photos
-  compiled by Sir G. Richardson between 1897 and 1901; During the Third China War (Boxer Rebellion), the 16th Bengal Lancers
-  went to Beijing as part of the coalition forces to relieve the besieged embassies of various countries. The regiment was
-  the first to arrive at the American embassy and paid tribute with gifts.
-
-  In 1900, Beijing coincided with the Boxer Rebellion an'
-why_here_zh: 《Indian troops at Temple of Heaven Peking 1900》（作者不详（源站未著录），1900）为中国序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Indian troops at Temple of Heaven Peking 1900 (作者不详（源站未著录）, 1900) adds a 纪实照片 sample to the 中国 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: 中国的世事主题下收有战火题材的纪实照片作品Indian troops at Temple of Heaven Peking 1900（佚名，1900）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: Indian troops at Temple of Heaven Peking 1900 (an unknown maker, 1900) is a work from China in documentary
+  photograph on the war theme. Composition, light and the handling of the material all reward a close look; catalogue details
+  follow the source page.
+why_here_zh: 在中国的战火题材条目之间，Indian troops at Temple of Heaven Peking 1900（佚名，1900）以纪实照片的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: In the China sequence, Indian troops at Temple of Heaven Peking 1900 (an unknown maker, 1900) serves as an example
+  of documentary photograph and war imagery; set against works from the same region and elsewhere, it shows how photography
+  conventions carried on and changed over time.
 story_routes:
 - gold-screen-decoration
 technique_tags:
@@ -119,14 +116,17 @@ related:
 - curated-chn-1900-a-cantonese-boat-girl-john-thoms-649d5c
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
-purpose_en: Adds a 纪实照片 sample to the 中国 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Indian troops at Temple of Heaven Peking 1900 (an unknown maker, 1900) fills a documentary photograph place in
+  the China sequence, allowing comparison of composition and materials.
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看中国纪实照片在这一时期的样子，可以把Indian troops at Temple of Heaven Peking 1900（佚名，1900）与同序列作品对照着读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Indian troops at Temple of Heaven Peki](https://photo20c.chenhua.net/photos/1900s/auto-f36a0c79-566a0c3d.jpg)

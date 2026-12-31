@@ -84,17 +84,14 @@ note: '一张 1893 年的纪实照片：「Samoan Girls – Chicago World’s Fa
   看这张照片先注意拍摄的视角与距离：展示者与被展示者的位置关系，就是那个年代跨文化观看的结构——先看人，再看这个「看」字是怎么安排的。 ——这批图录照片今天已成为世博会研究的基本材料，每一张都对应会场的一个角落。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Samoan Girls - Chicago World's Fair 1893》，作者或署名为Aussie~mobs，年代著录为1893。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1893 documentary photo: “Samoan Girls – Chicago World’s Fair” – Samoan girls at the Chicago World’s Fair.
-  From the catalog of the World''s Fair by J. W. Buel, published by the Historical Publishing Company in January 1894 (containing
-  approximately 300 photographs covering all aspects of the Exposition), open to the public domain via Wikimedia Commons.
-  The 1893 Chicago Columbian Exposition commemorated the four hundredth anniversary of Columbus''s arrival in the New World.
-
-  That Expo featured an “Ethnic and Racial Exhibition” that introduced Pacific Islanders to the venue as a living display
-  of'
-why_here_zh: 《Samoan Girls - Chicago World's Fair 1893》（Aussie~mobs，1893）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Samoan Girls - Chicago World's Fair 1893 (Aussie~mobs, 1893) adds a 纪实照片 sample to the 北美 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Samoan Girls - Chicago World's Fair 1893（Aussie~mobs，1893）——北美的纪实照片，面孔题材，列在人间主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: 'Samoan Girls - Chicago World''s Fair 1893 (Aussie~mobs, 1893) is executed in documentary photograph and belongs
+  to the faces theme of North America. There is much to compare: the placing of the subject, the handling of empty space and
+  the texture of the material.'
+why_here_zh: 在北美序列中，Samoan Girls - Chicago World's Fair 1893（Aussie~mobs，1893）被当作纪实照片与面孔题材的样本使用；同地区与跨地域条目都可与它对照，摄影传统在不同年代的变化由此显形。
+why_here_en: Samoan Girls - Chicago World's Fair 1893 (Aussie~mobs, 1893) is in the North America sequence because it turns
+  the faces theme into a documentary photograph image; read with other entries, differences of period and medium come to the
+  fore.
 story_routes:
 - city-architecture
 technique_tags:
@@ -116,14 +113,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1893, for comparison with related works across periods.
+purpose_en: 'A documentary photograph entry for the North America sequence: Samoan Girls - Chicago World''s Fair 1893 (Aussie~mobs,
+  1893), set beside works of the same region and period.'
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1893，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 作为北美的纪实照片例证，Samoan Girls - Chicago World's Fair 1893（1893）可与本序列人间主题下的作品并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Samoan Girls - Chicago World's Fair 18](https://photo19c.chenhua.net/photos/1890s/auto-e43e796f-b6943463.jpg)

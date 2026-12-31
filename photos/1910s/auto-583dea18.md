@@ -76,15 +76,14 @@ image_processing: long-edge-1600-q82
 note: 一张约 1890 至 1910 年间拍摄的纪实照片：从西马德雷别墅远眺帕萨迪纳的橙园与农舍景观。作者为 C.C. 皮尔斯，来源为南加州历史学会收藏，经维基共享资源开放，公有领域。源站著录记载：画面左侧一条窄路蜿蜒，路的左侧是低矮的深色灌木、右侧是浅色的树木。帕萨迪纳在十九世纪末至二十世纪初因加州铁路开发与柑橘种植业而迅速繁荣，橙园是南加州农业的代表性景观，吸引东海岸居民前来置业与度假。这类风景照片多为银盐印相，属于风光摄影与地产宣传交叉的常见题材。看这张照片先找道路的蜿蜒走向与两侧植被的差异，再看远景中的地平线与建筑轮廓——那是橙园时代的帕萨迪纳景观，也是南加州「阳光乐园」形象被影像建构的方式之一。
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《View of orange groves near a homestead》，作者或署名为Pierce, C.C. , 1861-1946，年代著录为1910。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photograph taken circa 1890-1910: View of Pasadena''s orange groves and farmhouses from Villa
-  Madre Occidental. Author: C.C. Pierce, Source: Southern California Historical Society Collection, Public Domain via Wikimedia
-  Commons. The source station records record: A narrow road winds on the left side of the picture. There are low dark shrubs
-  on the left side of the road and light trees on the right side. Pasadena prospered rapidly due to the development of the
-  California Railway and the citrus growing industry from the late 19th century to the early 20th century. Orange groves are'
-why_here_zh: 《View of orange groves near a homestead》（Pierce, C.C. , 1861-1946，1910）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: View of orange groves near a homestead (Pierce, C.C. , 1861-1946, 1910) adds a 纪实照片 sample to the 跨地域 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: View of orange groves near a homestead（Pierce, C.C. , 1861-1946，1910）出自Pierce, C.C. , 1861-1946之手，跨地域，纪实照片。它属于风景题材，归在天地主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: Under the cosmos comes the documentary photograph work View of orange groves near a homestead (Pierce, C.C.
+  , 1861-1946, 1910) from a transregional context, on the landscape theme. Watch how the eye is led, how light and dark are
+  spread, and how the surface of the material reads.
+why_here_zh: View of orange groves near a homestead（Pierce, C.C. , 1861-1946，1910）在跨地域序列中的位置由两点决定：纪实照片的媒材身份，以及风景题材上的可比性；与跨地区作品并置，可见摄影传统的流变。
+why_here_en: Pierce, C.C. , 1861-1946's View of orange groves near a homestead (1910) appears in the transregional sequence
+  for the texture of its documentary photograph and its handling of the landscape theme; placed with works from other periods,
+  lines of continuity and break become clearer.
 story_routes:
 - rock-to-canvas
 technique_tags:
@@ -106,14 +105,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1910, for comparison with related works across periods.
+purpose_en: View of orange groves near a homestead (Pierce, C.C. , 1861-1946, 1910) is added to the transregional sequence
+  for its documentary photograph treatment of the landscape theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1910，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以View of orange groves near a homestead为跨地域序列的纪实照片注脚：Pierce, C.C. , 1861-1946，1910，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![View of orange groves near a homestead](https://photo20c.chenhua.net/photos/1910s/auto-583dea18-bb551b5d.jpg)

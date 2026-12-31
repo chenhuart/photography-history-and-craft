@@ -81,17 +81,14 @@ note: '一帧 2015 年 7 月的航天影像：国际空间站第 44 期长期考
   看这帧影像先找极光与城市光的对比：一种来自太阳，一种来自人类——夜侧的地球，两种光在同一个画面里；太阳的光与人的光，在轨道上第一次平起平坐。太阳的光与人的光在轨道上第一次平起平坐，这帧影像拍了平权。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《ISS-44 Night Earth Observation of an Aurora Australis》，作者或署名为NASA，年代著录为2015。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A space image from July 2015: Nighttime Earth observation of the International Space Station''s Long-Term
-  Expedition 44 crew - Southern Hemisphere aurora, taken by NASA astronaut Scott Kelly, source station record capture date
-  July 13, 2015, record signed NASA/Scott Kelly, public domain.
-
-  Nighttime observation is the "overtime" of astronaut photography: the daytime orbit takes pictures of the earth''s surface,
-  and the nighttime orbit takes pictures of city lights, lightning, and aurora—Kelly''s frame captured the edge of the Southern
-  Hemisphere aurora on the night side. The night on the space stat'
-why_here_zh: 《ISS-44 Night Earth Observation of an Aurora Austra》（NASA，2015）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: ISS-44 Night Earth Observation of an Aurora Australis (NASA, 2015) adds a 航天影像 sample to the 太空 sequence for
-  comparison across periods, media and visual conventions.
+description_zh: 太空的街巷题材作品ISS-44 Night Earth Observation of an Aurora Australis（NASA，2015）以航天影像完成。读这张图时不妨留意主体的安排、背景的衬托，以及航天影像特有的质感与痕迹。
+description_en: ISS-44 Night Earth Observation of an Aurora Australis, made by NASA in 2015, is from space, in spaceflight
+  image, on the streets theme. It sits within the human world and the space sequence, to be read beside works of the same
+  region and of other periods; details follow the source page.
+why_here_zh: ISS-44 Night Earth Observation of an Aurora Australis（NASA，2015）在太空序列中的位置由两点决定：航天影像的媒材身份，以及街巷题材上的可比性；与跨地区作品并置，可见摄影传统的流变。
+why_here_en: 'Two things secure ISS-44 Night Earth Observation of an Aurora Australis (NASA, 2015) its place in the space
+  sequence: its spaceflight image medium and its comparability on the streets theme; set with works from elsewhere, photography
+  traditions can be seen in flux.'
 story_routes:
 - body
 technique_tags:
@@ -113,14 +110,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 2015, for comparison with related works across periods.
+purpose_en: ISS-44 Night Earth Observation of an Aurora Australis (NASA, 2015) joins the space sequence as a spaceflight image
+  point of reference on the streets theme.
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为2015，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 在太空街巷线索里加入ISS-44 Night Earth Observation of an Aurora Australis（NASA，2015），作为航天影像的一例与同序列作品互证。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![ISS-44 Night Earth Observation of an A](https://photo21c.chenhua.net/photos/2010s/auto-6eddacc9-7994905d.jpg)

@@ -85,17 +85,14 @@ note: '一幅彩色石印（Photochrom）印刷品：《Lavanderas, Mexico City�
   看这幅图先看人物的姿态与器皿，再看 Photochrom 的色层——彩色印刷让纪实照片第一次「有了颜色」。Photochrom 的分色制版工艺，让纪实照片第一次「有了颜色」。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于中南美图像序列的彩色印刷文献《Lavanderas, Mexico City, ca. 1900》，作者或署名为William Henry Jackson，年代著录为1884。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photochrom print: Lavanderas, Mexico City, attributed to William Henry Jackson, Library of Congress, Prints
-  and Photographs Division, cph.3g07193; Source: Wikimedia Commons, public domain.
-
-  The source station record explains the medium and era: the photo was taken around 1900 and was printed in color using the
-  Photochrom process - Photochrom was a color platemaking process popular from the 1880s to the 1900s. The black and white
-  photos were separated into color plates and then overprinted to create color images. Jackson was a landscape photographer
-  of the American West and a publisher of publ'
-why_here_zh: 《Lavanderas, Mexico City, ca. 1900》（William Henry Jackson，1884）为中南美序列提供一件彩色印刷样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Lavanderas, Mexico City, ca. 1900 (William Henry Jackson, 1884) adds a 彩色印刷 sample to the 中南美 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Lavanderas, Mexico City, ca. 1900（William Henry Jackson，1884）是中南美的一件彩色印刷作品，题材属街巷，归在人间主题之下。看的时候可留意它怎样安排画面主体、如何处理彩色印刷的表面与层次；题名、作者与年代均依来源页著录。
+description_en: Lavanderas, Mexico City, ca. 1900, made by William Henry Jackson in 1884, is from Central and South America,
+  in colour print, on the streets theme. It sits within the human world and the Central and South America sequence, to be
+  read beside works of the same region and of other periods; details follow the source page.
+why_here_zh: Lavanderas, Mexico City, ca. 1900（William Henry Jackson，1884）之所以在中南美序列里，是因为它把街巷题材做成了彩色印刷的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: 'Adding Lavanderas, Mexico City, ca. 1900 (William Henry Jackson, 1884) to the Central and South America sequence
+  has to do with colour print and streets: it gives this thread one more comparable work and gives transregional comparison
+  a foothold.'
 story_routes:
 - faces
 technique_tags:
@@ -117,14 +114,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色印刷 sample to the 中南美 sequence, dated 1884, for comparison with related works across periods.
+purpose_en: Brings Lavanderas, Mexico City, ca. 1900 (William Henry Jackson, 1884) into the Central and South America sequence
+  as a colour print reference point for the streets theme.
 collection_tier: core
-purpose_zh: 为中南美图像序列补充一件彩色印刷样本，年代著录为1884，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Lavanderas, Mexico City, ca. 1900（William Henry Jackson，1884）是中南美序列新收的彩色印刷样本，可与人间主题下的其他作品互看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Lavanderas, Mexico City, ca. 1900](https://photo19c.chenhua.net/photos/1880s/auto-f7762b5f-23896a3a.jpg)

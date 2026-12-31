@@ -75,17 +75,14 @@ note: '一张 1858 年的照片，源站题名「Avenue of the Banian Trees, Ser
   1858 年只有官方摄影师才有条件拍到——树与庙同框，正是南印度影像的独特视角。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Avenue of the Banian Trees, Seringham, India》，作者或署名为Captain Linnaeus Tripe，年代著录为1858。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo from 1858, titled "Avenue of the Banian Trees, Seringham, India" - Banyan Tree Avenue in Seringham.
-  Record signed Captain Linnaeus Tripe (British, 1822–1902), now in the collection of the Cleveland Museum of Art (no. 1994.18),
-  open CC0.
-
-  Thiriam (today''s Srirangam) is a religious center near Thanjavur in South India. The temple complex coexists with banyan
-  trees: huge banyan branches hang down to the ground and form pillars, forming a natural "boulevard". As an official photographer,
-  Tripe photographed a large number of temples and natural themes in South India. This "Avenue of Trees" i'
-why_here_zh: 《Avenue of the Banian Trees, Seringham, India》（Captain Linnaeus Tripe，1858）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Avenue of the Banian Trees, Seringham, India (Captain Linnaeus Tripe, 1858) adds a 纪实照片 sample to the 南亚 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: 作为南亚的一件纪实照片，Avenue of the Banian Trees, Seringham, India（Captain Linnaeus Tripe，1858）把街巷题材放在人间主题里呈现。看画面时可先找到视线落点，再看纪实照片的材质怎样改变观看的节奏。
+description_en: 'Avenue of the Banian Trees, Seringham, India (Captain Linnaeus Tripe, 1858) sits under the human world: South
+  Asia, documentary photograph, streets theme. It can be set against works on the streets theme from other periods to see
+  how a different documentary photograph treats the same subject.'
+why_here_zh: 选入Avenue of the Banian Trees, Seringham, India，是为了给南亚序列的街巷题材补一件纪实照片（Captain Linnaeus Tripe，1858）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: In the South Asia sequence, Avenue of the Banian Trees, Seringham, India (Captain Linnaeus Tripe, 1858) serves
+  as an example of documentary photograph and streets imagery; set against works from the same region and elsewhere, it shows
+  how photography conventions carried on and changed over time.
 story_routes:
 - nature
 technique_tags:
@@ -107,14 +104,17 @@ related:
 - aic-darjeeling-india-1860
 - cma-bullock-cart-delhi-1863
 - cma-shimla-and-the-taj-mahal-1860
-purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated 1858, for comparison with related works across periods.
+purpose_en: Adds Captain Linnaeus Tripe's Avenue of the Banian Trees, Seringham, India (1858) to the South Asia sequence as
+  a further documentary photograph sample to read alongside related works.
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为1858，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Avenue of the Banian Trees, Seringham, India（Captain Linnaeus Tripe，1858）放进南亚摄影的街巷线索，与同序列的纪实照片作品互相参看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Avenue of the Banian Trees, Seringham, India](https://photo19c.chenhua.net/photos/1850s/cle-2a2fe772-dabee405.jpg)

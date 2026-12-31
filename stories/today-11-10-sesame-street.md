@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Jim_Henson,_creator,_The_Muppets.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Kaufman_Univ_Studio_LIC_jeh.JPG
 chapters:
 - title: 缘起
   text: 在创作了《芝麻街》不久后，其制片人开发了一个用于策划、制作和评估电视节目的系统，该系统是基于制片人、作家、教育者和研究人员的合作而运作的，后被称为“CTW模型”（以制片公司的原名命名）。《芝麻街》最初由政府和私人基金会资助，但有来自许可协议、国际销售和其他媒体的收入后，其已实现了资金自给。到2006年，已有20个国家及地区播出了《芝麻街》的独立制作或“联名制作”节目。2001年，《芝麻街》国际版的观众已超过了1.2亿，到2009年节目成立40周年时，《芝麻街》已在140多个国家及地区播出。
@@ -42,9 +44,10 @@ chapters:
     caption: 芝麻街 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 80
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 《芝麻街》（英语：Sesame Street）是由美国芝麻街工作室（在2000年6月前被称为儿童电视工作室）制作的一档儿童教育电视节目，创始人为琼·甘兹·库尼（Joan Ganz Cooney）及劳埃德·莫里塞特（Lloyd Morrisett）。节目形式包括真人表演，喜剧素描，动画，木偶和寓教于乐，吉姆·亨森创作的木偶表演是《芝麻街》的著名环节。节目中还有一些带有文化内涵的幽默短片。该系列影片于1969年11月10日首播，播出后受到了观众的好评，收视率也因而一路上涨，当然其中也夹杂着一些争议；自首次播出以来，它便一直在公共广播电视公司（PBS）上播出，并于2016年1月16日首次转播至付费频道HBO。 《芝麻街》的内容是商业电视制作元素和技术的结合，这些技术的进化反映了美国文化的变迁和观众观影习惯的改变。在打造《芝麻街》时，儿童电视节目制片人和作家首次使用了教育目标和课程来塑造节目内容。这也是一个节目的教育效果第一次被正式研究。为了反映课程的变化，创作者们对《芝麻街》的形式和内容进行了不断的调整，因此该节目在其发展史上经历了重大变化。

@@ -46,18 +46,14 @@ event_group_topic: 纽约三角内衣工厂火灾
 event_group_size: 6
 event_audit_review_status: ai_heuristic
 image_sha256: d0059166c8bd5f8702ed22dd821db370ffde155228e22102c045e9ad47db3fd7
-description_zh: 本页是一件收录于世界图像序列的摄影文献《纽约三角内衣工厂火灾 · 影像 2》，作者或署名为George Grantham Bain Collection，年代著录为1934-03-25。它来自Commons，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Historical images related to the "New York Triangle Bra Factory Fire". Source: Wikimedia Commons. Second
-  theme: Another historical clue from the same day.
-
-  This is a related historical image on the theme of "New York''s Triangle Bra Factory Fire" on March 25, 1934. Judging from
-  the file name, it is a close-up of a fire engine at the Triangle Fireengine crop; the record is signed by George Grantham
-  Bain Collection (Bain Library), sourced from Wikimedia Commons, public domain.
-
-  The image is directly related to the theme: the Triangle Fire on March 25, 1911 was one of the deadliest industrial disast'
-why_here_zh: 《纽约三角内衣工厂火灾 · 影像 2》（George Grantham Bain Collect，1934-03-25）为世界序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 纽约三角内衣工厂火灾 · 影像 2 (George Grantham Bain Collection, 1934-03-25) adds a 摄影 sample to the 世界 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: 作为世界的一件摄影，纽约三角内衣工厂火灾 · 影像 2（George Grantham Bain Collection，1934-03-25）把事件题材放在历史主题里呈现。看画面时可先找到视线落点，再看摄影的材质怎样改变观看的节奏。
+description_en: '纽约三角内衣工厂火灾 · 影像 2 (George Grantham Bain Collection, 1934-03-25) is executed in photography and belongs to
+  the events theme of worldwide. There is much to compare: the placing of the subject, the handling of empty space and the
+  texture of the material.'
+why_here_zh: 纽约三角内衣工厂火灾 · 影像 2归入世界序列，着眼点在摄影与事件两个面向：1934-03-25的这件作品可与同序列跨时段条目对照，也让世界摄影的脉络多一个坐标。
+why_here_en: In the worldwide sequence, 纽约三角内衣工厂火灾 · 影像 2 (George Grantham Bain Collection, 1934-03-25) is used as a photography
+  sample of the events theme; entries from the same region and from elsewhere can be set against it, making shifts in photography
+  tradition visible.
 story_routes:
 - baroque-global
 technique_tags:
@@ -79,7 +75,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 摄影 sample to the 世界 sequence, dated 1934-03-25, for comparison with related works across periods.
+purpose_en: Adds a photography work to the worldwide sequence — 纽约三角内衣工厂火灾 · 影像 2 (George Grantham Bain Collection, 1934-03-25)
+  — for comparison with related entries.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 20century
@@ -90,10 +87,12 @@ image_bytes: 155606
 image_original_sha256: a2abaebfaa546c840208e5206b4222597a71756a77dc6cb943e609c4cbbf76da
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为世界图像序列补充一件摄影样本，年代著录为1934-03-25，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 世界序列又多了一件摄影：纽约三角内衣工厂火灾 · 影像 2（George Grantham Bain Collection，1934-03-25），可与事件题材的其他作品对照。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 与「纽约三角内衣工厂火灾」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。

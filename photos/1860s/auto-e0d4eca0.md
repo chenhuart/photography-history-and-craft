@@ -80,17 +80,14 @@ note: '一张约 1860 年的照片：《阿尔弗雷德·达里蒙》肖像。�
   补充：画面为阿尔弗雷德·达里蒙肖像，照片的服装与姿态构成主体；观看时先找面部刻画，再看服饰细节。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Darimon, Alfred, Reutlinger, BNF Gallica》，作者或署名为Charles Reutlinger，年代著录为1860。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph circa 1860: Portrait of Alfred Dalimon. Record signed by German-born Parisian photographer Charles
-  Reutlinger, collected by the National Library of France (digitized by Gallica), open to the public domain via Wikimedia
-  Commons. The source record states: Darimon (1819–1902), French politician and journalist.
-
-  Reutlinger was the leading portrait photographer in Paris during the Second Empire, with clients ranging from political,
-  literary and social circles. His studio was famous for its background curtains and lighting control, and was a representative
-  of the "industrialization of po'
-why_here_zh: 《Darimon, Alfred, Reutlinger, BNF Gallica》（Charles Reutlinger，1860）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Darimon, Alfred, Reutlinger, BNF Gallica (Charles Reutlinger, 1860) adds a 纪实照片 sample to the 跨地域 sequence for
-  comparison across periods, media and visual conventions.
+description_zh: Darimon, Alfred, Reutlinger, BNF Gallica由Charles Reutlinger作于1860，跨地域，纪实照片，街巷题材。它被放进人间主题与跨地域序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: Charles Reutlinger's Darimon, Alfred, Reutlinger, BNF Gallica (1860) renders the streets theme in documentary
+  photograph, within the human world line of transregional. Note how the view is framed, what is kept and what is left out,
+  and the marks the material leaves.
+why_here_zh: 把Darimon, Alfred, Reutlinger, BNF Gallica（Charles Reutlinger，1860）放进跨地域序列，既补纪实照片样本，也给街巷题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: The transregional sequence keeps Darimon, Alfred, Reutlinger, BNF Gallica (Charles Reutlinger, 1860) for its
+  documentary photograph handling of the streets theme; set beside neighbouring periods in the same sequence, both change
+  and continuity come into view.
 story_routes:
 - faith
 technique_tags:
@@ -112,14 +109,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1860, for comparison with related works across periods.
+purpose_en: Darimon, Alfred, Reutlinger, BNF Gallica (Charles Reutlinger, 1860) enters the transregional sequence as a documentary
+  photograph specimen for comparison across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1860，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Darimon, Alfred, Reutlinger, BNF Gallica（1860）放在跨地域人间主题下，作为纪实照片样本与同序列作品互参。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Darimon, Alfred, Reutlinger, BNF Galli](https://photo19c.chenhua.net/photos/1860s/auto-e0d4eca0-b93ab950.jpg)

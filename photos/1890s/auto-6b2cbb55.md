@@ -83,17 +83,14 @@ note: '一张约 1890 至 1900 年的照片：南加州一间酒馆（saloon）�
   看这张照片先找吧台的层次：酒瓶、杯子与镜子构成酒馆的标准布景；再看调酒师的姿势——举杯向镜头是 1890 年代照片里罕见的直接互动；最后看桌边人的衣饰：马甲、领带与帽子，是判断他们职业身份的线索。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Men in a tavern in Southern California》，作者或署名为Pierce, C.C. , 1861-1946，年代著录为1890。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph of a group of men in a Southern California saloon, circa 1890-1900. Attribution of record to
-  Pierce, C.C., 1861–1946, California Historical Society, No. CHS-802, Public Domain via Wikimedia Commons. The source website
-  description describes: There are at least sixteen men in the pub, some standing at the bar and some sitting at two tables;
-  the bartender wearing a vest stands behind the bar and raises his glass to greet the camera.
-
-  California taverns at the end of the 19th century were the hub of small town life: immigrants, miners, railroad workers
-  and farmers exchanged news at the'
-why_here_zh: 《Men in a tavern in Southern California》（Pierce, C.C. , 1861-1946，1890）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Men in a tavern in Southern California (Pierce, C.C. , 1861-1946, 1890) adds a 纪实照片 sample to the 北美 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Men in a tavern in Southern California（Pierce, C.C. , 1861-1946，1890）出自Pierce, C.C. , 1861-1946之手，北美，纪实照片。它属于面孔题材，归在人间主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: Men in a tavern in Southern California (Pierce, C.C. , 1861-1946, 1890) is a documentary photograph work from
+  North America, belonging to the faces theme under the human world. Look first at how the subject is arranged and how the
+  surface of the documentary photograph is handled; title, maker and date follow the source record.
+why_here_zh: 在北美的面孔题材条目之间，Men in a tavern in Southern California（Pierce, C.C. , 1861-1946，1890）以纪实照片的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: Men in a tavern in Southern California was chosen to give the North America sequence a documentary photograph
+  work on the faces theme (Pierce, C.C. , 1861-1946, 1890); it reads well against entries from the same region and from other
+  periods.
 story_routes:
 - africa-latinamerica-oceania
 technique_tags:
@@ -115,14 +112,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1890, for comparison with related works across periods.
+purpose_en: 'A documentary photograph entry for the North America sequence: Men in a tavern in Southern California (Pierce,
+  C.C. , 1861-1946, 1890), set beside works of the same region and period.'
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1890，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Men in a tavern in Southern California（Pierce, C.C. , 1861-1946，1890）是北美序列新收的纪实照片样本，可与人间主题下的其他作品互看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Men in a tavern in Southern California](https://photo19c.chenhua.net/photos/1890s/auto-6b2cbb55-e6b25dbc.jpg)

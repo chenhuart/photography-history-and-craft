@@ -88,16 +88,14 @@ note: '一张 1903 年 12 月 17 日的纪实照片：历史上第一次有动�
   看这张照片先找两个人：一个在机上、一个在机旁——1903 年飞行的全部成员；再看机翼的扭曲形态：那是翅膀的替代物。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Wright First Flight 1903Dec17 (full restore 115)》，作者或署名为John T. Daniels，年代著录为1903。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo of December 17, 1903: the first powered, controllable, sustained aircraft flight in history.
-  Attribution of record John T. Daniels, Source Wikimedia Commons, Public Domain. The source website recorded the scene completely:
-  32-year-old Orville Wright was lying prone on the lower wing to control, with his buttocks sitting in the cradle that drives
-  the wing tilt mechanism; 36-year-old Wilbur Wright was letting go of his hands to help the fuselage maintain balance.
-
-  This photo and the record numbered auto-d58c5344 belong to the Kitty Hawk first flight image: a restored version o'
-why_here_zh: 《Wright First Flight 1903Dec17 (full restore 115)》（John T. Daniels，1903）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Wright First Flight 1903Dec17 (full restore 115) (John T. Daniels, 1903) adds a 纪实照片 sample to the 跨地域 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Wright First Flight 1903Dec17 (full restore 115)（John T. Daniels，1903）为跨地域的纪实照片作品，题材属街巷，与同序列的人间主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: A documentary photograph work from a transregional context, Wright First Flight 1903Dec17 (full restore 115)
+  (John T. Daniels, 1903) presents the streets theme under the human world. Find where the eye settles first, then see how
+  the documentary photograph surface changes the pace of looking.
+why_here_zh: 给跨地域序列添上Wright First Flight 1903Dec17 (full restore 115)（John T. Daniels，1903），理由与纪实照片和街巷有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: The transregional sequence keeps Wright First Flight 1903Dec17 (full restore 115) (John T. Daniels, 1903) for
+  its documentary photograph handling of the streets theme; set beside neighbouring periods in the same sequence, both change
+  and continuity come into view.
 story_routes:
 - children-mothers-family
 technique_tags:
@@ -119,14 +117,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1903, for comparison with related works across periods.
+purpose_en: Wright First Flight 1903Dec17 (full restore 115) (John T. Daniels, 1903) takes a documentary photograph spot in
+  the transregional sequence, linking works of the same region across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1903，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Wright First Flight 1903Dec17 (full restore 115)（John T. Daniels，1903）放进跨地域摄影的街巷线索，与同序列的纪实照片作品互相参看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Wright First Flight 1903Dec17 (full restore 115)](https://photo20c.chenhua.net/photos/1900s/auto-e7ca592a-fc817f76.jpg)

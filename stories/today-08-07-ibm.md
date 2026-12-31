@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:IBM360-67AtUmichWithMikeAlexander.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:IBM_Electronic_Data_Processing_Machine_-_GPN-2000-001881.jpg
 chapters:
 - title: 缘起
   text: 1981年，IBM凭借个人电脑进入微型计算机市场；其架构至今仍是市面上大多数个人电脑的基础。公司后来又靠ThinkPad在笔记本电脑领域获取成功。20世纪90年代以来，IBM专注于计算机服务、软件、超级计算机和科学研究；2005年把微型计算机部门卖给联想。IBM继续开发大型机，进入21世纪后，其超级计算机在TOP500中始终位居全球最强之列。
@@ -44,9 +46,10 @@ chapters:
     caption: IBM · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 83
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 国际商业机器公司（美国英语：International Business Machines Corporation，旧译为万国商业机器公司），以英文简称IBM名义经营，绰号Big Blue（蓝色巨人），是一家美国跨国科技公司，总部设在纽约州阿蒙克，业务遍及175个以上国家。公司公开上市，是道琼斯工业平均指数30家成分股公司之一。IBM是全球最大的工业研究机构，在十几个国家设有19处研究设施；1993年至2021年连续29年保持企业年度美国专利数量最高的纪录。 IBM创立于1911年，当时名为Computing-Tabulating-Recording Company（计算-制表-记录公司，英文简称CTR），是一家由记录与测量系统制造商组成的控股公司。1924年更名为“国际商业机器”，很快成为打孔卡制表系统的主要制造商。20世纪60至70年代，以System/360及其后续机型为代表的IBM大型机是全球占主导地位的计算平台，公司生产了美国80%、全球70%的计算机。System/360同时面向商业与科学计算，是第一个设计用来覆盖从小到大完整应用范围的计算机家族。

@@ -81,17 +81,14 @@ note: '一帧 1973 年 6 月的航天影像：天空实验室 2 号乘组拍摄�
   补充：画面中太阳表面亮核醒目，延伸结构呈丝状向外展开；帧出自艾姆斯研究中心编目影像，编号见记录字段，是乘组在轨记录。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《Photograph by Skylab 2 Solar eruption (flare) (ARC-1973-AC79-7110)》，作者或署名为NASA，年代著录为1973。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A spaceflight image from June 1973: a solar flare captured by the Skylab 2 crew, recorded at the sun source
-  station on June 10, 1973, number ARC-1973-AC79-7110, cataloged by Ames Research Center, NASA work, public domain.
-
-  A flare is a sudden release of the sun''s magnetic field energy, which can eject radiation and high-energy particles into
-  interplanetary space. For astronauts in low-Earth orbit, flares are not a scenery but a risk - the protective shielding
-  in orbit is limited, and they need to return to the cabin to avoid when the solar activity is intense. Photographing flares
-  in orbit is n'
-why_here_zh: 《Photograph by Skylab 2 Solar eruption (flare) (ARC》（NASA，1973）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Photograph by Skylab 2 Solar eruption (flare) (ARC-1973-AC79-7110) (NASA, 1973) adds a 航天影像 sample to the 太空
-  sequence for comparison across periods, media and visual conventions.
+description_zh: Photograph by Skylab 2 Solar eruption (flare) (ARC-1973-AC79-7110)（NASA，1973）是太空的一件航天影像作品，题材属街巷，归在人间主题之下。看的时候可留意它怎样安排画面主体、如何处理航天影像的表面与层次；题名、作者与年代均依来源页著录。
+description_en: Photograph by Skylab 2 Solar eruption (flare) (ARC-1973-AC79-7110) (NASA, 1973) is a spaceflight image work
+  from space, belonging to the streets theme under the human world. Look first at how the subject is arranged and how the
+  surface of the spaceflight image is handled; title, maker and date follow the source record.
+why_here_zh: 在太空的街巷题材条目之间，Photograph by Skylab 2 Solar eruption (flare) (ARC-1973-AC79-7110)（NASA，1973）以航天影像的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: The space sequence keeps Photograph by Skylab 2 Solar eruption (flare) (ARC-1973-AC79-7110) (NASA, 1973) for
+  its spaceflight image handling of the streets theme; set beside neighbouring periods in the same sequence, both change and
+  continuity come into view.
 story_routes:
 - material
 technique_tags:
@@ -113,14 +110,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1973, for comparison with related works across periods.
+purpose_en: Adds Photograph by Skylab 2 Solar eruption (flare) (ARC-1973-AC79-7110) (NASA, 1973) to the space sequence as
+  a spaceflight image sample for comparison across periods.
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1973，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 太空序列又多了一件航天影像：Photograph by Skylab 2 Solar eruption (flare) (ARC-1973-AC79-7110)（NASA，1973），可与街巷题材的其他作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Photograph by Skylab 2 Solar eruption (flare) (ARC-1973-AC79-7110)](https://photo20c.chenhua.net/photos/1970s/auto-1efaa35a-408a2103.jpg)

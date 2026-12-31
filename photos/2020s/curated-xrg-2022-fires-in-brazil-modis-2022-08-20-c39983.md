@@ -64,18 +64,20 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Fires in Brazil (MODIS 2022-08-20).jpg；Public domain；数字复制件。
-description_zh: 《Fires in Brazil (MODIS 2022-08-20)》（MODIS Land Rapid Response Team, NASA GSFC，约2022年）以数字摄影创作，属于跨地域的日常题材。它可作为理解跨地域历史摄影的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
-description_en: Dated around 2022 and attributed to MODIS Land Rapid Response Team, NASA GSFC, Fires in Brazil (MODIS 2022-08-20)
-  uses Photograph to address everyday life imagery in the visual culture of transregional contexts. Read it as part of Historical
-  photography of Transregional, comparing its composition and surface with related works from the same region and period.
-note: 《Fires in Brazil (MODIS 2022-08-20)》（MODIS Land Rapid Response Team, NASA GSFC，约2022年）以数字摄影创作，属于跨地域的日常题材。它可作为理解跨地域历史摄影的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
-purpose_zh: 为跨地域序列补充一件数字摄影样本，扩展该地区在2022年前后的图像脉络，并与相关作品形成对读。
-purpose_en: Adds a Photograph sample to the transregional contexts sequence, broadening the region's visual record around
-  2022 and supporting comparison with related works.
-why_here_zh: 《Fires in Brazil (MODIS 2022-08-20)》（MODIS Land Rapid Response Team，约2022年）纳入跨地域图像序列，作为数字摄影与日常题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察跨地域历史摄影在不同年代与媒介条件下的延续与变化。
-why_here_en: In the transregional contexts sequence, Fires in Brazil (MODIS 2022-08-20) (MODIS Land Rapid Response Team, NASA
-  GSF, 2022) serves as a Photograph example of everyday life imagery and a point of comparison with related works from the
-  same region and across regions.
+description_zh: 《Fires in Brazil (MODIS 2022-08-20)》（MODIS Land Rapid Response Team, NASA GSFC，2022）出自MODIS Land Rapid Response
+  Team, NASA GSFC之手，跨地域，数字摄影。它属于日常题材，归在人间主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: Fires in Brazil (MODIS 2022-08-20) (MODIS Land Rapid Response Team, NASA GSFC, 2022) — digital photography
+  from a transregional context, daily life theme, listed under the human world. Composition, light and material can all serve
+  as entry points for comparison with other works in the sequence.
+note: 《Fires in Brazil (MODIS 2022-08-20)》（MODIS Land Rapid Response Team, NASA GSFC，2022）出自MODIS Land Rapid Response Team,
+  NASA GSFC之手，跨地域，数字摄影。它属于日常题材，归在人间主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+purpose_zh: 跨地域序列的一件数字摄影样本：《Fires in Brazil (MODIS 2022-08-20)》，2022，可与同地区及跨时段的日常题材作品对照。
+purpose_en: Fires in Brazil (MODIS 2022-08-20) (MODIS Land Rapid Response Team, NASA GSFC, 2022) joins the transregional sequence
+  as a digital photography point of reference on the daily life theme.
+why_here_zh: 把《Fires in Brazil (MODIS 2022-08-20)》（MODIS Land Rapid Response Team, NASA GSFC，2022）放进跨地域序列，既补数字摄影样本，也给日常题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: Fires in Brazil (MODIS 2022-08-20) was chosen to give the transregional sequence a digital photography work on
+  the daily life theme (MODIS Land Rapid Response Team, NASA GSFC, 2022); it reads well against entries from the same region
+  and from other periods.
 story_routes:
 - landscape-empire-survey
 - social-documentary
@@ -155,26 +157,31 @@ commons_verification:
   description: 'Despite a canopy of heavy cloud and thick smoke, dozens of fires can be seen burning in the forests of the
     states of Amazonas and Pará, northern Brazil in mid-August 2022. The Moderate Resolution Imaging Spectroradiometer (MODIS)
     on NASA’s '
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+year_audit_round: 45
+year_audit_class: matched_creation_year
+year_audit_note: 年份与 Commons 文件页著的 Taken on 19 August 2022 一致。
 ---
 
 ## 中文
 
 ![《Fires in Brazil (MODIS 2022-08-20)》](https://photo21c.chenhua.net/photos/2020s/curated-xrg-2022-fires-in-brazil-modis-2022-08-20-c39983-27d85224.jpg)
 
-《Fires in Brazil (MODIS 2022-08-20)》（MODIS Land Rapid Response Team, NASA GSFC，约2022年）以数字摄影创作，属于跨地域的日常题材。它可作为理解跨地域历史摄影的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
+《Fires in Brazil (MODIS 2022-08-20)》（MODIS Land Rapid Response Team, NASA GSFC，2022）出自MODIS Land Rapid Response Team, NASA GSFC之手，跨地域，数字摄影。它属于日常题材，归在人间主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
 
 跨地域的图像历史跨越多种媒介、语言与政治共同体。数字摄影作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 跨地域条目跨越现代国界与单一文化圈，往往来自贸易路线、宗教传播、帝国迁徙、殖民档案或跨国艺术家网络。它们提醒读者：风格、材料和图像主题的流动并不总与今天的地图重合。阅读时应核对作品的创作地、收藏地、流通路径和来源页的地理著录，避免把跨文化对象强行归入单一民族国家叙事。
 
-本条目为尘画全球绘画史与摄影史扩充计划（2026-12-29）收录条目，目的是补入跨地域的数字摄影样本，用于扩展该地区在2022年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+本条目的资料来自维基共享资源文件页及其许可元数据（2026-12-29 核对），图像与著录信息以该页为准，原作版权状态依来源页标注。本页不主张对公版或开放许可原作的新版权，也不把图像作为真伪、断代或归属的最终鉴定。
 
 ## English
 
 ![Fires in Brazil (MODIS 2022-08-20)](https://photo21c.chenhua.net/photos/2020s/curated-xrg-2022-fires-in-brazil-modis-2022-08-20-c39983-27d85224.jpg)
 
-Dated around 2022 and attributed to MODIS Land Rapid Response Team, NASA GSFC, Fires in Brazil (MODIS 2022-08-20) uses Photograph to address everyday life imagery in the visual culture of transregional contexts. Read it as part of Historical photography of Transregional, comparing its composition and surface with related works from the same region and period.
+Fires in Brazil (MODIS 2022-08-20) (MODIS Land Rapid Response Team, NASA GSFC, 2022) — digital photography from a transregional context, daily life theme, listed under the human world. Composition, light and material can all serve as entry points for comparison with other works in the sequence.
 
 The visual history of Transregional spans many media, languages and political communities. Photograph works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 
-The record was added in the 29 December 2026 global painting-history expansion and photography companion batch to broaden coverage of 跨地域. It is compiled from the Wikimedia Commons file page and its license metadata (checked 29 December 2026); image rights follow the source page's marking (Public domain). The record does not claim a new copyright in the underlying work and is not a final attribution or dating judgement. Look first at framing, pose, dress and setting, then verify photographer, date, process and collection on the source page, attending to the relation between photographer and sitter.
+Source: the Wikimedia Commons file page and its licence metadata (checked 29 December 2026); title, maker, date and medium follow that page, and the copyright status of the underlying work is as marked there. This page claims no new copyright in the public-domain or openly licensed work and is not a final attribution or dating judgement.

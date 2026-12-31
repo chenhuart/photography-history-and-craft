@@ -77,17 +77,14 @@ note: '一张约 1870 年的摄影影像，题名《Portrait of a Man at Nanking
   看这张照片先找神道石刻的体量与风化的表面，再看构图里有没有人物入镜——早期中国风景照常以人为尺度，也常为外销市场而拍。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于中国图像序列的纪实照片文献《Portrait of a Man at Nanking Tombs/Stone Warriors》，作者或署名为Lai Fong，年代著录为c. 1870。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photographic image circa 1870, titled "Portrait of a Man at Nanking Tombs / Stone Warriors" (Stone Man
-  and Stone Beast at Xiaoling Tomb in the Ming Dynasty), recorded and signed by Lai Fong (Lai Fong, owner of Afang Photography
-  Studio, circa 1839–1890), a Chinese photographer active in Guangzhou and Hong Kong; source is the Cleveland Museum of Art
-  (collection number 2026.69.a), CC0 1.0 open.
-
-  The source site does not provide a description of the scene, but the confirmable information comes from the title and author:
-  Lai Fang was one of the most famous Chinese photographers in South China in t'
-why_here_zh: 《Portrait of a Man at Nanking Tombs/Stone Warriors》（Lai Fong，c. 1870）为中国序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Portrait of a Man at Nanking Tombs/Stone Warriors (Lai Fong, c. 1870) adds a 纪实照片 sample to the 中国 sequence for
-  comparison across periods, media and visual conventions.
+description_zh: Portrait of a Man at Nanking Tombs/Stone Warriors（Lai Fong，c. 1870）为中国的纪实照片作品，题材属战火，与同序列的世事主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: Under human affairs comes the documentary photograph work Portrait of a Man at Nanking Tombs/Stone Warriors
+  (Lai Fong, c. 1870) from China, on the war theme. Watch how the eye is led, how light and dark are spread, and how the surface
+  of the material reads.
+why_here_zh: Portrait of a Man at Nanking Tombs/Stone Warriors（Lai Fong，c. 1870）被收进中国序列，看重的是它的纪实照片质地与战火题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: Lai Fong's Portrait of a Man at Nanking Tombs/Stone Warriors (c. 1870) appears in the China sequence for the
+  texture of its documentary photograph and its handling of the war theme; placed with works from other periods, lines of
+  continuity and break become clearer.
 story_routes:
 - nature
 technique_tags:
@@ -109,14 +106,17 @@ related:
 - curated-chn-1900-a-cantonese-boat-girl-john-thoms-649d5c
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
-purpose_en: Adds a 纪实照片 sample to the 中国 sequence, dated c. 1870, for comparison with related works across periods.
+purpose_en: Brings Portrait of a Man at Nanking Tombs/Stone Warriors (Lai Fong, c. 1870) into the China sequence as a documentary
+  photograph reference point for the war theme.
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件纪实照片样本，年代著录为c. 1870，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 中国序列的纪实照片一栏里添上Portrait of a Man at Nanking Tombs/Stone Warriors（Lai Fong，c. 1870），供同题材作品交错参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Portrait of a Man at Nanking Tombs/Stone Warriors](https://photo19c.chenhua.net/photos/1870s/cle-c034ba81-279c25ec.jpg)

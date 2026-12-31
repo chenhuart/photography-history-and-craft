@@ -81,17 +81,14 @@ note: '一张约 1900 年的纪实照片：塔斯马尼亚板球协会（TCA）�
   verandah 上，服装与姿态都值得细看。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于大洋洲图像序列的纪实照片文献《Original members stand at TCA Ground, Hobart, c.1900》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photograph circa 1900: the original members'' stand at the Tasmanian Cricket Association (TCA)
-  ground at the Queen''s Domain in Hobart. Record from Tasmanian Archives, author unknown, open via Wikimedia Commons, public
-  domain.
-
-  The source account describes early spectator facilities and wooden pavilion buildings, where spectators gathered on the
-  verandah. Cricket was one of the most important transplanted sports of the Victorian era, and the stadium stands are monuments
-  to community sport. When looking at this photo, first look for the structure of the stands: the wooden pavilion, v'
-why_here_zh: 《Original members stand at TCA Ground, Hobart, c.19》（作者不详（源站未著录），1900）为大洋洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Original members stand at TCA Ground, Hobart, c.1900 (作者不详（源站未著录）, 1900) adds a 纪实照片 sample to the 大洋洲 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Original members stand at TCA Ground, Hobart, c.1900（佚名，1900）为大洋洲的纪实照片作品，题材属街巷，与同序列的人间主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: Original members stand at TCA Ground, Hobart, c.1900 (an unknown maker, 1900) is a documentary photograph
+  work from Oceania on the streets theme, set with the human world works of the sequence. Begin with the overall layout, then
+  move to local detail and surface.
+why_here_zh: Original members stand at TCA Ground, Hobart, c.1900（佚名，1900）之所以在大洋洲序列里，是因为它把街巷题材做成了纪实照片的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: 'Two things secure Original members stand at TCA Ground, Hobart, c.1900 (an unknown maker, 1900) its place in
+  the Oceania sequence: its documentary photograph medium and its comparability on the streets theme; set with works from
+  elsewhere, photography traditions can be seen in flux.'
 story_routes:
 - city-streets
 technique_tags:
@@ -113,14 +110,17 @@ related:
 - curated-oce-1850-young-girl-with-portrait-of-geor-fd6bb5
 - curated-oce-1867-2405-clifton-suspension-bridge-a-05d8b6
 - curated-oce-1871-american-photographic-company-au-852c55
-purpose_en: Adds a 纪实照片 sample to the 大洋洲 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: In the Oceania sequence, Original members stand at TCA Ground, Hobart, c.1900 (an unknown maker, 1900) serves
+  as a documentary photograph example of streets imagery.
 collection_tier: core
-purpose_zh: 为大洋洲图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Original members stand at TCA Ground, Hobart, c.1900（1900）放在大洋洲人间主题下，作为纪实照片样本与同序列作品互参。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Original members stand at TCA Ground, Hobart, c.1900](https://photo20c.chenhua.net/photos/1900s/auto-aa8706ae-482bf1dd.jpg)

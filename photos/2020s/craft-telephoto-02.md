@@ -70,17 +70,14 @@ note: '一张 2022 年 9 月 11 日下午拍摄的镜头照片：卡尔·蔡司�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 96924dbd10b9ce49bf578d5d4de9b2ede080599974cc501a68601eacf3b2ca37
-description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《蔡司 Triotar 135mm 镜头》，作者或署名为Alexey V. Kurochkin，年代著录为2022-09-11 14:15:45。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A lens photo taken on the afternoon of September 11, 2022: Carl Zeiss Jena Triotar 135mm medium telephoto
-  lens, photographed by Alexey V. Kurochkin, licensed under CC BY-SA 4.0; the title of the source site is "Carl Zeiss Jena
-  Triotar 135 mm".
-
-  The original note reads "East German classic design": a three-layer structure corrected to a large aperture. A telephoto
-  lens compresses space and exaggerates the background: at the same distance, telephoto brings the distance closer and flattens
-  the front and rear scenery; the core of 135mm, 200mm portrait telephoto and sports telephoto is "isolation" -'
-why_here_zh: 《蔡司 Triotar 135mm 镜头》（Alexey V. Kurochkin，2022-09-11 14:15:45）为欧洲序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Carl Zeiss Jena Triotar 135 mm fr 02.jpg (Alexey V. Kurochkin, 2022-09-11 14:15:45) adds a 彩色照片 sample to the
-  欧洲 sequence for comparison across periods, media and visual conventions.
+description_zh: Carl Zeiss Jena Triotar 135 mm fr 02.jpg由Alexey V. Kurochkin作于2022-09-11 14:15:45，欧洲，彩色照片，技艺题材。它被放进技艺主题与欧洲序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: Carl Zeiss Jena Triotar 135 mm fr 02.jpg (Alexey V. Kurochkin, 2022-09-11 14:15:45) — colour photograph from
+  Europe, 技艺 theme, listed under craft. Composition, light and material can all serve as entry points for comparison with
+  other works in the sequence.
+why_here_zh: 在欧洲序列中，Carl Zeiss Jena Triotar 135 mm fr 02.jpg（Alexey V. Kurochkin，2022-09-11 14:15:45）被当作彩色照片与技艺题材的样本使用；同地区与跨地域条目都可与它对照，摄影传统在不同年代的变化由此显形。
+why_here_en: In the Europe sequence, Carl Zeiss Jena Triotar 135 mm fr 02.jpg (Alexey V. Kurochkin, 2022-09-11 14:15:45) serves
+  as an example of colour photograph and 技艺 imagery; set against works from the same region and elsewhere, it shows how photography
+  conventions carried on and changed over time.
 story_routes:
 - continuous-narrative
 technique_tags:
@@ -102,7 +99,8 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated 2022-09-11 14:15:45, for comparison with related works across periods.
+purpose_en: Adds a colour photograph work to the Europe sequence — Carl Zeiss Jena Triotar 135 mm fr 02.jpg (Alexey V. Kurochkin,
+  2022-09-11 14:15:45) — for comparison with related entries.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -113,10 +111,12 @@ image_bytes: 498531
 image_original_sha256: 6216948bf3549e87d1446a2e50031bcd89ca40e8d59d27aff0422d42456b4f7e
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件彩色照片样本，年代著录为2022-09-11 14:15:45，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看欧洲彩色照片在这一时期的样子，可以把Carl Zeiss Jena Triotar 135 mm fr 02.jpg（Alexey V. Kurochkin，2022-09-11 14:15:45）与同序列作品对照着读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

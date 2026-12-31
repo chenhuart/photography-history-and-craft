@@ -86,16 +86,15 @@ note: '一张约 1910 年的肖像照片：戴帽子的女士坐在风景挂毯�
   的构成敏感。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Portret van een vrouw met hoed, zittend voor een wandtapijt met landschap》，作者或署名为Rijksmuseum，年代著录为1910。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A portrait circa 1910 of a lady in a hat seated in front of a landscape tapestry, viewed from the front and
-  side. Document attributed to photographer Francis Bruguière, Rijksmuseum, Amsterdam (no. RP-F-F15156), open under CC0.
-
-  Bruguière was a photographer active in Paris and New York at the turn of the century. He was famous for his pictorial photography
-  and later stage lighting design. The composition of this photo is noteworthy - the figure is placed in front of a landscape
-  tapestry, and the fabric pattern and the figure''s clothing form a layer-by-layer spatial superposition. The juxtapositi'
-why_here_zh: 《Portret van een vrouw met hoed, zittend voor een w》（Rijksmuseum，1910）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Portret van een vrouw met hoed, zittend voor een wandtapijt met landsc (Rijksmuseum, 1910) adds a 纪实照片 sample
-  to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: 跨地域的人间主题下收有面孔题材的纪实照片作品Portret van een vrouw met hoed, zittend voor een wandtapijt met landschap（Rijksmuseum，1910）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: Portret van een vrouw met hoed, zittend voor een wandtapijt met landschap (Rijksmuseum, 1910) is a documentary
+  photograph work from a transregional context, belonging to the faces theme under the human world. Look first at how the
+  subject is arranged and how the surface of the documentary photograph is handled; title, maker and date follow the source
+  record.
+why_here_zh: 把Portret van een vrouw met hoed, zittend voor een wandtapijt met landschap（Rijksmuseum，1910）放进跨地域序列，既补纪实照片样本，也给面孔题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: Placed in the transregional sequence, Portret van een vrouw met hoed, zittend voor een wandtapijt met landschap
+  (Rijksmuseum, 1910) adds a documentary photograph sample and a reference point for the faces theme; read with works from
+  the same region and beyond, the thread becomes fuller.
 story_routes:
 - faith
 technique_tags:
@@ -117,14 +116,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1910, for comparison with related works across periods.
+purpose_en: Brings Portret van een vrouw met hoed, zittend voor een wandtapijt met landschap (Rijksmuseum, 1910) into the
+  transregional sequence as a documentary photograph reference point for the faces theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1910，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Portret van een vrouw met hoed, zittend voor een wandtapijt met landschap（Rijksmuseum，1910）收入跨地域序列，让纪实照片在这一段年代里有了可比对的一件。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Portret van een vrouw met hoed, zitten](https://photo20c.chenhua.net/photos/1910s/auto-843ff6a2-5baa326f.jpg)

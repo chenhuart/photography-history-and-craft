@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:KSC-20200527-PH-KLS02_0180~orig.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Crew_Dragon_Demo-2_Bob_and_Doug.jpg
 chapters:
 - title: 缘起
   text: 此次为9年来美国终于再度有能力将人送上太空的里程碑，也是首次由民间公司发射，标志了载人太空领域的第四位玩家加入（继美国、俄罗斯、中国之后）。发射的实况转播非常受欢迎，美国本地与不同国家的观众有300万人收看了NASA的官方直播，而SpaceX直播达到了410万观众的峰值。据美国国家航空航天局估计，在各种在线平台上收看的网络订阅大约有1000万人，虽然有疫情的影响，仍大约有15万人聚集在佛罗里达的太空海岸观看，而美国总统川普与副总统彭斯等政府官员也到场观看，此外还有数目未知的人数在电视节目上收看直播。
@@ -43,9 +45,10 @@ chapters:
     caption: 载人龙飞船示范2号 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 80
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 载人龙飞船示范2号（又译作：载人龙飞船先行2号，英语：Crew Dragon Demo-2，简称：DM-2）是民营航天制造商SpaceX发射的首艘载人飞船，也是美国自2011年航天飞机退役后的首次本土载人轨道飞行任务。火箭通过龙飞船2号将两名宇航员送往国际空间站，此次任务的指令长由曾担任美国航天飞机最后一次任务STS-135的飞行员道格拉斯·赫尔利担任，操作手则由罗伯特·本肯担任。 火箭此前计划在美国东部时间2020年5月27日发射，受热带风暴伯莎的影响，原定于5月27日的发射被迫中止，发射日期推迟到5月30日下午3时22分45秒（东八区5月31日凌晨3时22分45秒）发射。该航天飞船于2020年5月31日美国东部时间上午10:16（UTC 14:16）与国际空间站进行了软对接，比美国东部时间上午10:29（UTC 14:29）的预定时间稍早。

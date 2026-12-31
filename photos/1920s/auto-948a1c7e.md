@@ -90,18 +90,17 @@ note: '一张约 1920 年的银盐肖像照片：作家 Waldo David Frank 的半
   看这张照片先看面部的光如何分配——那是现代主义肖像的招牌：不靠服饰与布景堆砌身份，靠光与角度塑造人。裁剪与全幅的差别，本身就是阅读照片的一堂课。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print, from the N》，作者或署名为Alfred
-  Stieglitz，年代著录为1920。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A silver halide portrait circa 1920: bust of author Waldo David Frank. Photograph by Alfred Stieglitz, founder
-  of the Photographic Secession and a key figure in putting photography at the heart of modern art; cropped image is in the
-  collection of the National Portrait Gallery (No. NPG-S-NPG 95 393), which released this digital image under CC0 and is open
-  through Wikimedia Commons.
-
-  The picture is a typical modernist portrait: the half-length figure, the face is clearly illuminated, and the background
-  is simple; the tones of the silver salt photo are delicate, and the cropped version puts the fo'
-why_here_zh: 《Waldo David Frank by Alfred Stieglitz, c. 1920, ge》（Alfred Stieglitz，1920）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print,  (Alfred Stieglitz, 1920) adds a 纪实照片 sample
-  to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: 跨地域的人间主题下收有面孔题材的纪实照片作品Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print, from the National
+  Portrait Gallery - NPG-S-NPG 95 393 (cropped)（Alfred Stieglitz，1920）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: 'Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print, from the National Portrait Gallery
+  - NPG-S-NPG 95 393 (cropped) (Alfred Stieglitz, 1920) is executed in documentary photograph and belongs to the faces theme
+  of transregional. There is much to compare: the placing of the subject, the handling of empty space and the texture of the
+  material.'
+why_here_zh: Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print, from the National Portrait Gallery - NPG-S-NPG
+  95 393 (cropped)归入跨地域序列，着眼点在纪实照片与面孔两个面向：1920的这件作品可与同序列跨时段条目对照，也让跨地域摄影的脉络多一个坐标。
+why_here_en: The transregional sequence keeps Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print, from the
+  National Portrait Gallery - NPG-S-NPG 95 393 (cropped) (Alfred Stieglitz, 1920) for its documentary photograph handling
+  of the faces theme; set beside neighbouring periods in the same sequence, both change and continuity come into view.
 story_routes:
 - faces
 technique_tags:
@@ -123,14 +122,19 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1920, for comparison with related works across periods.
+purpose_en: Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print, from the National Portrait Gallery - NPG-S-NPG
+  95 393 (cropped) (Alfred Stieglitz, 1920) is added to the transregional sequence for its documentary photograph treatment
+  of the faces theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1920，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 1920的跨地域纪实照片参照：Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print, from the National Portrait
+  Gallery - NPG-S-NPG 95 393 (cropped)，可与相邻时段的作品并置阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print, from the National Portrait Gallery - NPG-S-NPG 95 393 (cropped)](https://photo20c.chenhua.net/photos/1920s/auto-948a1c7e-ff2d8aa7.jpg)

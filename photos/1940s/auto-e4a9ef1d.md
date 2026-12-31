@@ -87,18 +87,16 @@ note: '一张约 1945 年 8 月 15 日的伦敦纪实照片：日本投降消息
   看这张照片先看人群的状态：等待的表情、街头的密度——一群人在白厅街口站着，就是 1945 年 8 月伦敦的时间。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Britain Hears News of End of Jap War- Celebrating Victory in Japan, London, Engl》，作者或署名为Ministry
-  of Information Photo Division，年代著录为1945。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo of London, circa August 15, 1945: Crowds gather at the junction of Whitehall and Downing
-  Street to await official confirmation as news of Japan''s surrender arrives - soldiers and civilians mingling, awaiting
-  final confirmation from the radio and government. Record from the Ministry of Information Photo Division. Image is in the
-  Imperial War Museum Collection (no. D 25639) and is in the public domain via Wikimedia Commons.
-
-  Japan announced its surrender on August 14, 1945, but it was officially signed on September 2. When the news came, crowds
-  on the streets of London greeted'
-why_here_zh: 《Britain Hears News of End of Jap War- Celebrating 》（Ministry of Information Phot，1945）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Britain Hears News of End of Jap War- Celebrating Victory in Japan, Lo (Ministry of Information Photo Divis,
-  1945) adds a 纪实照片 sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+description_zh: Britain Hears News of End of Jap War- Celebrating Victory in Japan, London, England, UK, c 15 August 1945
+  D25639（Ministry of Information Photo Division，1945）是一件欧洲纪实照片作品，题材为战火。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: Britain Hears News of End of Jap War- Celebrating Victory in Japan, London, England, UK, c 15 August 1945
+  D25639 (Ministry of Information Photo Division, 1945) comes from Europe and is made in documentary photograph. It belongs
+  to the war theme under human affairs; read with other entries for differences in composition, light and material.
+why_here_zh: 在欧洲序列中，Britain Hears News of End of Jap War- Celebrating Victory in Japan, London, England, UK, c 15 August 1945
+  D25639（Ministry of Information Photo Division，1945）被当作纪实照片与战火题材的样本使用；同地区与跨地域条目都可与它对照，摄影传统在不同年代的变化由此显形。
+why_here_en: The Europe sequence keeps Britain Hears News of End of Jap War- Celebrating Victory in Japan, London, England,
+  UK, c 15 August 1945 D25639 (Ministry of Information Photo Division, 1945) for its documentary photograph handling of the
+  war theme; set beside neighbouring periods in the same sequence, both change and continuity come into view.
 story_routes:
 - pilgrimage-trade-court
 technique_tags:
@@ -120,14 +118,19 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1945, for comparison with related works across periods.
+purpose_en: In the Europe sequence, Britain Hears News of End of Jap War- Celebrating Victory in Japan, London, England, UK,
+  c 15 August 1945 D25639 (Ministry of Information Photo Division, 1945) serves as a documentary photograph example of war
+  imagery.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1945，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 在欧洲战火线索里加入Britain Hears News of End of Jap War- Celebrating Victory in Japan, London, England, UK, c 15 August
+  1945 D25639（Ministry of Information Photo Division，1945），作为纪实照片的一例与同序列作品互证。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Britain Hears News of End of Jap War- Celebrating Victory in Japan, London, England, UK, c 15 August 1945 D25639](https://photo20c.chenhua.net/photos/1940s/auto-e4a9ef1d-0d46e347.jpg)

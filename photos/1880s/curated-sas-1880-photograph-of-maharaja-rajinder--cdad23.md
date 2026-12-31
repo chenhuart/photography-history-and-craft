@@ -65,19 +65,18 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Photograph of Maharaja Rajinder Singh of Patiala State, Bourne and Shepherd, ca.1880.jpg；Public
   domain；数字复制件。
-description_zh: 《Photograph of Maharaja Rajinder Singh of Patiala State, Bourne and Shepherd, ca.1880》（Bourne and Shepherd，约1880年）以湿版摄影创作，属于南亚的日常题材。它可作为理解南亚历史摄影的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
-description_en: 'Created around 1880 by Bourne and Shepherd, Photograph of Maharaja Rajinder Singh of Patiala State, Bourne
-  and Shepherd, ca.1880 belongs to the visual tradition of South Asia and is rendered in Wet collodion. It can be read as
-  a everyday life image within Historical photography of South Asia: begin with composition, light and surface, then check
-  the source page for cataloguing and rights.'
-note: 《Photograph of Maharaja Rajinder Singh of Patiala State, Bourne and Shepherd, ca.1880》（Bourne and Shepherd，约1880年）以湿版摄影创作，属于南亚的日常题材。它可作为理解南亚历史摄影的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
-purpose_zh: 为南亚序列补充一件湿版摄影样本，扩展该地区在1880年前后的图像脉络，并与相关作品形成对读。
-purpose_en: Adds a Wet collodion sample to the South Asia sequence, broadening the region's visual record around 1880 and
-  supporting comparison with related works.
-why_here_zh: 《Photograph of Maharaja Rajinder Singh of Patiala State, Bour》（Bourne and Shepherd，约1880年）纳入南亚图像序列，作为湿版摄影与日常题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察南亚历史摄影在不同年代与媒介条件下的延续与变化。
-why_here_en: In the South Asia sequence, Photograph of Maharaja Rajinder Singh of Patiala State, Bourne and Shepherd, ca.
-  (Bourne and Shepherd, 1880) serves as a Wet collodion example of everyday life imagery and a point of comparison with related
-  works from the same region and across regions.
+description_zh: 《Photograph of Maharaja Rajinder Singh of Patiala State, Bourne and Shepherd, ca.1880》（Bourne and Shepherd，1880）是一件南亚湿版摄影作品，题材为日常。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: A wet-collodion photograph work from South Asia, Photograph of Maharaja Rajinder Singh of Patiala State, Bourne
+  and Shepherd, ca.1880 (Bourne and Shepherd, 1880) presents the daily life theme under the human world. Find where the eye
+  settles first, then see how the wet-collodion photograph surface changes the pace of looking.
+note: 《Photograph of Maharaja Rajinder Singh of Patiala State, Bourne and Shepherd, ca.1880》（Bourne and Shepherd，1880）是一件南亚湿版摄影作品，题材为日常。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+purpose_zh: 《Photograph of Maharaja Rajinder Singh of Patiala State, Bourne and Shepherd, ca.1880》（Bourne and Shepherd，1880）收入南亚序列，让湿版摄影在这一段年代里有了可比对的一件。
+purpose_en: Brings Photograph of Maharaja Rajinder Singh of Patiala State, Bourne and Shepherd, ca.1880 (Bourne and Shepherd,
+  1880) into the South Asia sequence as a wet-collodion photograph reference point for the daily life theme.
+why_here_zh: 在南亚序列里，《Photograph of Maharaja Rajinder Singh of Patiala State, Bourne and Shepherd, ca.1880》（Bourne and Shepherd，1880）是湿版摄影与日常题材的一件样本；与同地区及跨地域的作品对读，可看出南亚摄影在年代与媒介上的延续。
+why_here_en: 'Two things secure Photograph of Maharaja Rajinder Singh of Patiala State, Bourne and Shepherd, ca.1880 (Bourne
+  and Shepherd, 1880) its place in the South Asia sequence: its wet-collodion photograph medium and its comparability on the
+  daily life theme; set with works from elsewhere, photography traditions can be seen in flux.'
 story_routes:
 - landscape-empire-survey
 - social-documentary
@@ -156,26 +155,31 @@ commons_verification:
   description: 'Photograph of Maharaja Rajinder Singh of Patiala State, Bourne and Shepherd, ca.1880. Bonhams description
     for the auction-lot: A group of photographs of Sikh rulers and notables, comprising: A. two carte de visite photographs
     of Rajinder Si'
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+year_audit_round: 45
+year_audit_class: matched_creation_year
+year_audit_note: 年份与 Commons 文件页著的 ca.1880 一致。
 ---
 
 ## 中文
 
 ![《Photograph of Maharaja Rajinder Singh of Patiala State, Bourne and Shepherd, ca.1880》](https://photo19c.chenhua.net/photos/1880s/curated-sas-1880-photograph-of-maharaja-rajinder--cdad23-0eb8167c.jpg)
 
-《Photograph of Maharaja Rajinder Singh of Patiala State, Bourne and Shepherd, ca.1880》（Bourne and Shepherd，约1880年）以湿版摄影创作，属于南亚的日常题材。它可作为理解南亚历史摄影的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
+《Photograph of Maharaja Rajinder Singh of Patiala State, Bourne and Shepherd, ca.1880》（Bourne and Shepherd，1880）是一件南亚湿版摄影作品，题材为日常。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
 
 南亚的图像历史跨越多种媒介、语言与政治共同体。湿版摄影作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 南亚绘画涵盖佛教石窟壁画、耆那教与伊斯兰写本、莫卧儿与拉贾斯坦/帕哈里细密画、德干宫廷画、公司画派、孟加拉学派与现代/当代绘画。作品常在寺庙、苏丹宫廷、拉杰普特王公、商人和殖民市场之间流通，诗歌与图像关系紧密，需要留意赞助制度、地域画派与殖民地收藏的再编排。
 
-本条目为尘画全球绘画史与摄影史扩充计划（2026-12-29）收录条目，目的是补入南亚的湿版摄影样本，用于扩展该地区在1880年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或开放许可原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先描述画面可见的构图、人物动作、光线与空间，再核对来源页的题名、作者、年代、材质与收藏信息，并把它放回区域历史与媒介条件中理解。
+本条目的资料来自维基共享资源文件页及其许可元数据（2026-12-29 核对），图像与著录信息以该页为准，原作版权状态依来源页标注。本页不主张对公版或开放许可原作的新版权，也不把图像作为真伪、断代或归属的最终鉴定。
 
 ## English
 
 ![Photograph of Maharaja Rajinder Singh of Patiala State, Bourne and Shepherd, ca.1880](https://photo19c.chenhua.net/photos/1880s/curated-sas-1880-photograph-of-maharaja-rajinder--cdad23-0eb8167c.jpg)
 
-Created around 1880 by Bourne and Shepherd, Photograph of Maharaja Rajinder Singh of Patiala State, Bourne and Shepherd, ca.1880 belongs to the visual tradition of South Asia and is rendered in Wet collodion. It can be read as a everyday life image within Historical photography of South Asia: begin with composition, light and surface, then check the source page for cataloguing and rights.
+A wet-collodion photograph work from South Asia, Photograph of Maharaja Rajinder Singh of Patiala State, Bourne and Shepherd, ca.1880 (Bourne and Shepherd, 1880) presents the daily life theme under the human world. Find where the eye settles first, then see how the wet-collodion photograph surface changes the pace of looking.
 
 The visual history of South Asia spans many media, languages and political communities. Wet collodion works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 
-The record was added in the 29 December 2026 global painting-history expansion and photography companion batch to broaden coverage of 南亚. It is compiled from the Wikimedia Commons file page and its license metadata (checked 29 December 2026); image rights follow the source page's marking (Public domain). The record does not claim a new copyright in the underlying work and is not a final attribution or dating judgement. Look first at framing, pose, dress and setting, then verify photographer, date, process and collection on the source page, attending to the relation between photographer and sitter.
+Source: the Wikimedia Commons file page and its licence metadata (checked 29 December 2026); title, maker, date and medium follow that page, and the copyright status of the underlying work is as marked there. This page claims no new copyright in the public-domain or openly licensed work and is not a final attribution or dating judgement.

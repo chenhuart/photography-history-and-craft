@@ -77,17 +77,14 @@ note: '一帧约 1860 年的英国风土照片：北威尔士科尔文的 Rhagat
   看这张照片先找人物的衣着差异：仆役的制服与宅邸主人的服饰如何区分；再看站位与姿态——合影的秩序里，藏着维多利亚社会的等级。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Servants at Rhagatt, Corwen, North Wales》，作者或署名为John Lloyd，年代著录为c. 1860。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A British landscape photograph circa 1860: Servants at Rhagatt, Corwen, North Wales. The record is signed
-  by John Lloyd (1811–1865, English) - Welsh photographer known for documenting country houses, servants and social customs.
-  Currently in the collection of the Cleveland Museum of Art, accession number 1987.22, available under CC0.
-
-  The source site does not include a separate description of the scene; from the title, we can tell that the scene is a group
-  of portraits of servants: the servants in a country house were photographed one by one or grouped together, and their clothing
-  and posture s'
-why_here_zh: 《Servants at Rhagatt, Corwen, North Wales》（John Lloyd，c. 1860）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Servants at Rhagatt, Corwen, North Wales (John Lloyd, c. 1860) adds a 纪实照片 sample to the 欧洲 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Servants at Rhagatt, Corwen, North Wales（John Lloyd，c. 1860）以纪实照片完成，属于欧洲的劳作题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: Servants at Rhagatt, Corwen, North Wales (John Lloyd, c. 1860) is a documentary photograph work from Europe
+  on the labour theme, set with the human world works of the sequence. Begin with the overall layout, then move to local detail
+  and surface.
+why_here_zh: 欧洲序列用Servants at Rhagatt, Corwen, North Wales（John Lloyd，c. 1860）来代表纪实照片在劳作题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: In the Europe sequence, Servants at Rhagatt, Corwen, North Wales (John Lloyd, c. 1860) serves as an example of
+  documentary photograph and labour imagery; set against works from the same region and elsewhere, it shows how photography
+  conventions carried on and changed over time.
 story_routes:
 - continuous-narrative
 technique_tags:
@@ -109,14 +106,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated c. 1860, for comparison with related works across periods.
+purpose_en: Adds John Lloyd's Servants at Rhagatt, Corwen, North Wales (c. 1860) to the Europe sequence as a further documentary
+  photograph sample to read alongside related works.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为c. 1860，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Servants at Rhagatt, Corwen, North Wales（c. 1860）放在欧洲人间主题下，作为纪实照片样本与同序列作品互参。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Servants at Rhagatt, Corwen, North Wales](https://photo19c.chenhua.net/photos/1860s/cle-a1ab6850-8838b5fc.jpg)

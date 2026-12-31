@@ -7,7 +7,7 @@ review_status: clean
 title: Agfa, logo on photographic paper used for postcards.jpg
 title_zh: 明信片相纸上的厂标
 year: 1965
-date_label: circa 1965 date QS:P,+1965-00-00T00:00:00Z/9,P1480,Q5727902
+date_label: 约1965
 era: 20世纪
 kind: 历史影像
 theme: 历史
@@ -66,15 +66,14 @@ note: '一张约 1965 年的明信片相纸照片：相纸背面印有 Agfa（�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 74d1de47e2d99ff3246a85933827869e1feb339943d5e2f81c974c2e5182240d
-description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《明信片相纸上的厂标》，作者或署名为Unknown author Unknown author，年代著录为circa 1965 date QS:P,+1965-00-00T00:00:0。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph of postcard paper, circa 1965: The paper has the Agfa factory logo printed on the back, and
-  the author is unknown. Source: Wikimedia Commons, public domain. The picture shows the back and logo of the photo paper
-  - the brand and name of the photo paper are printed on the back of the paper, which is the manufacturer''s factory registration:
-  the brand, name (glossy, suede, matte) and batch determine the contrast, hue and texture of the print; paper selection starts
-  with paper recognition. Every box of photo paper in the darkroom has its own temperament. Test strip practice is a daily'
-why_here_zh: 《明信片相纸上的厂标》（Unknown author Unknown autho，circa 1965 date QS:P,+1965-00-00T00:00:00Z/9,P1480,Q5727902）为欧洲序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Agfa, logo on photographic paper used for postcards.jpg (Unknown author Unknown author, circa 1965 date QS:P,+1965-00-00T00:00:00Z/9,P1480,Q5727902)
-  adds a 彩色照片 sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+description_zh: 欧洲的历史题材作品Agfa, logo on photographic paper used for postcards.jpg（佚名，1965）以彩色照片完成。读这张图时不妨留意主体的安排、背景的衬托，以及彩色照片特有的质感与痕迹。
+description_en: The Europe work Agfa, logo on photographic paper used for postcards.jpg (an unknown maker, 1965) is made in
+  colour photograph. Note the arrangement of the subject, the setting behind it, and the grain and marks particular to the
+  colour photograph.
+why_here_zh: 在欧洲的历史题材条目之间，Agfa, logo on photographic paper used for postcards.jpg（佚名，1965）以彩色照片的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: In the Europe sequence, Agfa, logo on photographic paper used for postcards.jpg (an unknown maker, 1965) is used
+  as a colour photograph sample of the history theme; entries from the same region and from elsewhere can be set against it,
+  making shifts in photography tradition visible.
 story_routes:
 - orientalism-countergaze
 technique_tags:
@@ -96,8 +95,8 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated circa 1965 date QS:P,+1965-00-00T00:00:00Z/9,P1480,Q5727902, for
-  comparison with related works across periods.
+purpose_en: Agfa, logo on photographic paper used for postcards.jpg (an unknown maker, 1965) enters the Europe sequence as
+  a colour photograph specimen for comparison across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 20century
@@ -108,10 +107,13 @@ image_bytes: 132068
 image_original_sha256: 952ccd14ccb89803a3b3819feac656a38d152b434b5026ab310e76faed0ef183
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件彩色照片样本，年代著录为circa 1965 date QS:P,+1965-00-00T00:00:00Z/9,P1480,Q5727902，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Agfa, logo on photographic paper used for postcards.jpg（佚名，1965）补入欧洲序列，用来观察彩色照片在同一地区不同年代的变化。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+date_label_en: 约1965
 ---
 
 

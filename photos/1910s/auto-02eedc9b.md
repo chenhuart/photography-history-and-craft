@@ -73,16 +73,13 @@ note: 一张 1912 年 4 月 10 日拍摄的纪实照片：「泰坦尼克号」�
   4 月 14 日夜，这艘船撞上冰山，15 日凌晨沉没，船上两千二百余人只有约七百人获救——当天离港的影像因此成为她存在过的直接证明。看这张照片先找船体与码头、拖轮的比例关系——那是当时最大客轮的尺度感，再看烟囱冒烟的方向，那往往暗示着船的行动方向。
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Titanic leaving Southampton》，作者或署名为作者不详（源站未著录），年代著录为1912。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo taken on April 10, 1912: "Titanic" leaving the port of Southampton, recording the day
-  of the White Star Line''s luxury liner''s maiden voyage. Author unknown, source Wikimedia Commons, public domain. Five days
-  later, the ship hit an iceberg in the North Atlantic and sank, becoming one of the most famous images of the disaster. Most
-  of these pier photos were silver prints taken on the shore or from nearby ships, which were a common recording method for
-  news photography at the time. The Titanic series of photos were widely reprinted and disseminated after the First World
-  War du'
-why_here_zh: 《Titanic leaving Southampton》（作者不详（源站未著录），1912）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Titanic leaving Southampton (作者不详（源站未著录）, 1912) adds a 纪实照片 sample to the 欧洲 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: 作为欧洲的一件纪实照片，Titanic leaving Southampton（佚名，1912）把灾变题材放在世事主题里呈现。看画面时可先找到视线落点，再看纪实照片的材质怎样改变观看的节奏。
+description_en: 'Titanic leaving Southampton (an unknown maker, 1912) is executed in documentary photograph and belongs to
+  the disasters theme of Europe. There is much to compare: the placing of the subject, the handling of empty space and the
+  texture of the material.'
+why_here_zh: Titanic leaving Southampton（佚名，1912）之所以在欧洲序列里，是因为它把灾变题材做成了纪实照片的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: 'Titanic leaving Southampton (an unknown maker, 1912) joins the Europe sequence because it pairs documentary
+  photograph with the disasters theme: it can be read against entries from other periods and other regions alike.'
 story_routes:
 - children-mothers-family
 technique_tags:
@@ -104,14 +101,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1912, for comparison with related works across periods.
+purpose_en: Adds a documentary photograph work to the Europe sequence — Titanic leaving Southampton (an unknown maker, 1912)
+  — for comparison with related entries.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1912，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 在欧洲灾变线索里加入Titanic leaving Southampton（佚名，1912），作为纪实照片的一例与同序列作品互证。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Titanic leaving Southampton](https://photo20c.chenhua.net/photos/1910s/auto-02eedc9b-c46cc78c.png)

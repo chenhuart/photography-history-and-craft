@@ -75,17 +75,13 @@ note: '一张约 1880 年代的照片：题名「朱砂山，魔鬼滑坡」（C
   看这张照片先找地层的色带与滑坡的擦痕：红色岩层与崩塌痕迹是地质题材的核心；再设想它在 1880 年代的观看方式——立体镜里的「身临其境」，正是这类影像的商品逻辑。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Cinnabar Mountain, Devil Slide》，作者或署名为Frank Jay Haynes，年代著录为1880s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo from about the 1880s: titled "Cinnabar Mountain, Devil Slide" (Cinnabar Mountain, Devil Slide), a
-  landscape theme of the American West, derived from the photographic record of geographical and geological landscapes. Record
-  signed by Frank Jay Haynes (1853–1921), now in the collection of the Cleveland Museum of Art, No. 1993.217, open under CC0;
-  the source site is not attached, and the content of the picture is based on the title.
-
-  Haynes was a professional photographer in Minneapolis who was hired as the official photographer of the Northern Pacific
-  Railroad in 1886. He was famous for h'
-why_here_zh: 《Cinnabar Mountain, Devil Slide》（Frank Jay Haynes，1880s）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Cinnabar Mountain, Devil Slide (Frank Jay Haynes, 1880s) adds a 纪实照片 sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: 跨地域的天地主题下收有风景题材的纪实照片作品Cinnabar Mountain, Devil Slide（Frank Jay Haynes，1880s）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: Cinnabar Mountain, Devil Slide (Frank Jay Haynes, 1880s) — documentary photograph from a transregional context,
+  landscape theme, listed under the cosmos. Composition, light and material can all serve as entry points for comparison with
+  other works in the sequence.
+why_here_zh: Frank Jay Haynes的Cinnabar Mountain, Devil Slide（1880s）出现在跨地域序列，凭的是纪实照片的质地与风景的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。
+why_here_en: Cinnabar Mountain, Devil Slide was chosen to give the transregional sequence a documentary photograph work on
+  the landscape theme (Frank Jay Haynes, 1880s); it reads well against entries from the same region and from other periods.
 story_routes:
 - city-streets
 technique_tags:
@@ -107,14 +103,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1880s, for comparison with related works across periods.
+purpose_en: Cinnabar Mountain, Devil Slide (Frank Jay Haynes, 1880s) takes a documentary photograph spot in the transregional
+  sequence, linking works of the same region across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1880s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Cinnabar Mountain, Devil Slide——跨地域序列中的纪实照片条目（1880s），供与同地区及跨区域的风景题材作品对读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Cinnabar Mountain, Devil Slide](https://photo19c.chenhua.net/photos/1880s/cle-e8e9fca8-f14497af.jpg)

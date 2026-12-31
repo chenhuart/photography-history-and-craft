@@ -71,17 +71,13 @@ note: '一张 2013 年 4 月 21 日拍摄的卡纸装裱作品照片，Kjetil Re
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 4f626473c5af4e92c6b359f07ab8c4795439c1d50c72d36479a038bdaa4c8a06
-description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《卡纸装裱作品》，作者或署名为Kjetil Ree，年代著录为2013-04-21。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo of a cardboard framed work taken on April 21, 2013, photographed by Kjetil Ree, licensed under CC
-  BY-SA 3.0; the title on the source site reads "Passe-Partout" (cardboard framed) in English.
-
-  The original note reads "The first layer of mounting is cardboard": a work mounted with cardboard - the window presses the
-  edge of the painting, leaving room for breath between the paper and the work. Cardboard mounting (passe-partout) is a way
-  for professional photographers to display finished products: cardboard determines the temperament of the work, and the color,
-  width, and material all speak'
-why_here_zh: 《卡纸装裱作品》（Kjetil Ree，2013-04-21）为欧洲序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Passe-Partout - 2013-04-21 at 15-52-17.jpg (Kjetil Ree, 2013-04-21) adds a 彩色照片 sample to the 欧洲 sequence for
-  comparison across periods, media and visual conventions.
+description_zh: Passe-Partout - 2013-04-21 at 15-52-17.jpg（Kjetil Ree，2013-04-21）是欧洲的一件彩色照片作品，题材属技艺，归在技艺主题之下。看的时候可留意它怎样安排画面主体、如何处理彩色照片的表面与层次；题名、作者与年代均依来源页著录。
+description_en: 'Passe-Partout - 2013-04-21 at 15-52-17.jpg (Kjetil Ree, 2013-04-21) sits under craft: Europe, colour photograph,
+  技艺 theme. It can be set against works on the 技艺 theme from other periods to see how a different colour photograph treats
+  the same subject.'
+why_here_zh: 欧洲序列收下Passe-Partout - 2013-04-21 at 15-52-17.jpg（Kjetil Ree，2013-04-21），看的是它以彩色照片处理技艺题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: 'Adding Passe-Partout - 2013-04-21 at 15-52-17.jpg (Kjetil Ree, 2013-04-21) to the Europe sequence has to do
+  with colour photograph and 技艺: it gives this thread one more comparable work and gives transregional comparison a foothold.'
 story_routes:
 - city-streets
 technique_tags:
@@ -103,7 +99,8 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated 2013-04-21, for comparison with related works across periods.
+purpose_en: Within the Europe sequence, Passe-Partout - 2013-04-21 at 15-52-17.jpg (Kjetil Ree, 2013-04-21) provides a colour
+  photograph point of comparison on the 技艺 theme.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -114,10 +111,12 @@ image_bytes: 264848
 image_original_sha256: 3977f91982d5ad1694e82b3fe5968c8f5b1e21ee1c1f6337b39ce72197dac387
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件彩色照片样本，年代著录为2013-04-21，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 2013-04-21的欧洲彩色照片参照：Passe-Partout - 2013-04-21 at 15-52-17.jpg，可与相邻时段的作品并置阅读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

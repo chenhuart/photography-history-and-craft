@@ -74,17 +74,13 @@ note: '一张 1870 年代末的蛋白印相照片：「Man with Walking Stick」
   看这张照片先读手杖：它如何被握持、点在何处——道具在类型片里是「身份句」；再看人物的站姿与视线：是摆定的姿态还是瞬间的抓取，决定了这是档案还是观察。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的蛋白印相文献《Man with Walking Stick》，作者或署名为Auguste Giraudon's Artist，年代著录为late 1870s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An albumen print from the late 1870s: "Man with Walking Stick." Recorded attribution Auguste Giraudon Studio
-  Creator (France), Source Cleveland Museum of Art, Collection No. 2010.7, Open CC0 1.0. The source station is recorded in
-  a simplified form, and the pictures are described in accordance with the title and the conventions of this batch of photos.
-
-  Giraudon Studio is famous for undertaking reproductions of artworks, landscapes, and folkloric images. The works are often
-  produced under the name of a team rather than an individual. This "Man with a Stick" belongs to the collection of "type
-  fig'
-why_here_zh: 《Man with Walking Stick》（Auguste Giraudon's Artist，late 1870s）为跨地域序列提供一件蛋白印相样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Man with Walking Stick (Auguste Giraudon's Artist, late 1870s) adds a 蛋白印相 sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Man with Walking Stick（Auguste Giraudon's Artist，late 1870s）是一件跨地域蛋白印相作品，题材为面孔。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: Man with Walking Stick (Auguste Giraudon's Artist, late 1870s) comes from a transregional context and is made
+  in albumen print. It belongs to the faces theme under the human world; read with other entries for differences in composition,
+  light and material.
+why_here_zh: Man with Walking Stick归入跨地域序列，着眼点在蛋白印相与面孔两个面向：late 1870s的这件作品可与同序列跨时段条目对照，也让跨地域摄影的脉络多一个坐标。
+why_here_en: 'Man with Walking Stick (Auguste Giraudon''s Artist, late 1870s) joins the transregional sequence because it
+  pairs albumen print with the faces theme: it can be read against entries from other periods and other regions alike.'
 story_routes:
 - faith-visualized
 technique_tags:
@@ -106,14 +102,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 蛋白印相 sample to the 跨地域 sequence, dated late 1870s, for comparison with related works across periods.
+purpose_en: Man with Walking Stick (Auguste Giraudon's Artist, late 1870s) takes an albumen print spot in the transregional
+  sequence, linking works of the same region across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件蛋白印相样本，年代著录为late 1870s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Man with Walking Stick（Auguste Giraudon's Artist，late 1870s）放进跨地域摄影的面孔线索，与同序列的蛋白印相作品互相参看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Man with Walking Stick](https://photo19c.chenhua.net/photos/1870s/cle-7f62a63c-997787e0.jpg)

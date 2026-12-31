@@ -70,17 +70,14 @@ note: '一张 2023 年 1 月 15 日傍晚拍摄的照片：宾得 MZ-30 的内�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: d26d3aaeaf4f0b930d75d468c884589e4954efdda7dfa848251ee19e0b067eca
-description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《MZ-30 内置闪光触发》，作者或署名为W.carter，年代著录为2023-01-15 18:18:06。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo taken on the evening of January 15, 2023: The built-in flash of the Pentax MZ-30 is being triggered,
-  photographed by W.carter, licensed under CC BY-SA 4.0; the title of the source site is "The built-in flash of the SLR camera,
-  Pentax MZ-30, is being triggered."
-
-  The original note is read as "the smallest unit of the flash system": the moment the camera top pops up - the fill light
-  is learned from the first light on the camera top. In the practice of flash plus slow door smear, the built-in flash trigger
-  is the smallest unit of the flash system: front curtain synchronization and rear cur'
-why_here_zh: 《MZ-30 内置闪光触发》（W.carter，2023-01-15 18:18:06）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The built in flash of a SLR camera, Pentax MZ-30, firing 1.jpg (W.carter, 2023-01-15 18:18:06) adds a 彩色照片 sample
-  to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: The built in flash of a SLR camera, Pentax MZ-30, firing 1.jpg（W.carter，2023-01-15 18:18:06）为跨地域的彩色照片作品，题材属技艺，与同序列的技艺主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: 'The built in flash of a SLR camera, Pentax MZ-30, firing 1.jpg (W.carter, 2023-01-15 18:18:06) sits under
+  craft: transregional, colour photograph, 技艺 theme. It can be set against works on the 技艺 theme from other periods to see
+  how a different colour photograph treats the same subject.'
+why_here_zh: The built in flash of a SLR camera, Pentax MZ-30, firing 1.jpg（W.carter，2023-01-15 18:18:06）进入跨地域序列，补的是彩色照片与技艺题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: In the transregional sequence, The built in flash of a SLR camera, Pentax MZ-30, firing 1.jpg (W.carter, 2023-01-15
+  18:18:06) is used as a colour photograph sample of the 技艺 theme; entries from the same region and from elsewhere can be
+  set against it, making shifts in photography tradition visible.
 story_routes:
 - renaissance-world
 technique_tags:
@@ -102,7 +99,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2023-01-15 18:18:06, for comparison with related works across periods.
+purpose_en: Brings The built in flash of a SLR camera, Pentax MZ-30, firing 1.jpg (W.carter, 2023-01-15 18:18:06) into the
+  transregional sequence as a colour photograph reference point for the 技艺 theme.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -113,10 +111,12 @@ image_bytes: 85939
 image_original_sha256: 68630908db5c603c4e2fa135661d8c80e3f565e5b9ef12e6023962760085bee9
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2023-01-15 18:18:06，便于与同地区及跨时段条目对照阅读。
+purpose_zh: The built in flash of a SLR camera, Pentax MZ-30, firing 1.jpg——跨地域序列中的彩色照片条目（2023-01-15 18:18:06），供与同地区及跨区域的技艺题材作品对读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

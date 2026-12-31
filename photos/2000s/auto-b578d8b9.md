@@ -82,17 +82,13 @@ note: '一帧 2007 年的航天影像：「发现号」航天飞机与 STS-120 �
   看这帧影像先找发射台的烟 cloud 与机身的角度：修正倾斜后，画面稳了——但稳的是构图，不是推力。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的航天影像文献《STS120LaunchHiRes-edit1》，作者或署名为NASA，年代著录为2007。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 2007 aerospace image: The space shuttle Discovery and the seven-person crew of STS-120 lifted off and headed
-  for the International Space Station to rendezvous. The source station record stated that the launch was from launch pad
-  39A at the Kennedy Space Center at 11:38 minutes and 19 seconds Eastern Daylight Time. The record is attributed to NASA;
-  this version has been tilted by Wikimedia Commons user jjron and is in the public domain.
-
-  STS-120 transports the "harmony" node module and crew. The mission itself is a routine part of the space station''s supply
-  - but the launch images are never di'
-why_here_zh: 《STS120LaunchHiRes-edit1》（NASA，2007）为跨地域序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: STS120LaunchHiRes-edit1 (NASA, 2007) adds a 航天影像 sample to the 跨地域 sequence for comparison across periods, media
-  and visual conventions.
+description_zh: STS120LaunchHiRes-edit1（NASA，2007）是跨地域的一件航天影像作品，题材属街巷，归在人间主题之下。看的时候可留意它怎样安排画面主体、如何处理航天影像的表面与层次；题名、作者与年代均依来源页著录。
+description_en: 'STS120LaunchHiRes-edit1 (NASA, 2007) is executed in spaceflight image and belongs to the streets theme of
+  transregional. There is much to compare: the placing of the subject, the handling of empty space and the texture of the
+  material.'
+why_here_zh: NASA的STS120LaunchHiRes-edit1（2007）出现在跨地域序列，凭的是航天影像的质地与街巷的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。
+why_here_en: The transregional sequence keeps STS120LaunchHiRes-edit1 (NASA, 2007) for its spaceflight image handling of the
+  streets theme; set beside neighbouring periods in the same sequence, both change and continuity come into view.
 story_routes:
 - pilgrimage-trade-court
 technique_tags:
@@ -114,14 +110,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 跨地域 sequence, dated 2007, for comparison with related works across periods.
+purpose_en: Brings STS120LaunchHiRes-edit1 (NASA, 2007) into the transregional sequence as a spaceflight image reference point
+  for the streets theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件航天影像样本，年代著录为2007，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 2007的跨地域航天影像参照：STS120LaunchHiRes-edit1，可与相邻时段的作品并置阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![STS120LaunchHiRes-edit1](https://photo21c.chenhua.net/photos/2000s/auto-b578d8b9-9c9e3337.jpg)

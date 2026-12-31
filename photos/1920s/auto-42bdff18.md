@@ -84,17 +84,14 @@ note: '一张 1921 年 1 月 27 日的新闻照片：法国布尔歇（Le Bourge
   来源为法国国家图书馆 Meurisse 影像档案，公有领域。看这张照片先注意试验装备与人物姿态：降落伞的折叠状态与两人的位置关系，说明这是试验前后的准备场景——照片记录的是一次技术验证，也是一次公开表演；注意地面设备与人群，那是试验的公共性。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Le Bourget - expérience de parachute -》，作者或署名为Agence de presse Meurisse，年代著录为1921。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A press photo from January 27, 1921: Parachute trials in Le Bourget, France - Ms. Carmen Soler with parachute
-  inventor Captain Orlée. Attribution to Meurisse News Agency, Bibliothèque Nationale de France (no. Meurisse, 86420), public
-  domain.
-
-  In the 1920s, parachutes transitioned from military equipment to civilian and performance use; Le Bourget was the center
-  of French aeronautical activity, and this photo records Ms. Soler''s experiment with her inventor. Women often appeared
-  as performers and experimental participants in the early history of aviation. This photo is an example of one of them:'
-why_here_zh: 《Le Bourget - expérience de parachute -》（Agence de presse Meurisse，1921）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Le Bourget - expérience de parachute - (Agence de presse Meurisse, 1921) adds a 纪实照片 sample to the 跨地域 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Le Bourget - expérience de parachute -由Agence de presse Meurisse作于1921，跨地域，纪实照片，面孔题材。它被放进人间主题与跨地域序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: Le Bourget - expérience de parachute - (Agence de presse Meurisse, 1921) is a work from a transregional context
+  in documentary photograph on the faces theme. Composition, light and the handling of the material all reward a close look;
+  catalogue details follow the source page.
+why_here_zh: 在跨地域序列中，Le Bourget - expérience de parachute -（Agence de presse Meurisse，1921）被当作纪实照片与面孔题材的样本使用；同地区与跨地域条目都可与它对照，摄影传统在不同年代的变化由此显形。
+why_here_en: 'Two things secure Le Bourget - expérience de parachute - (Agence de presse Meurisse, 1921) its place in the
+  transregional sequence: its documentary photograph medium and its comparability on the faces theme; set with works from
+  elsewhere, photography traditions can be seen in flux.'
 story_routes:
 - who-paints-anonymous-women
 technique_tags:
@@ -116,14 +113,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1921, for comparison with related works across periods.
+purpose_en: Adds Agence de presse Meurisse's Le Bourget - expérience de parachute - (1921) to the transregional sequence as
+  a further documentary photograph sample to read alongside related works.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1921，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Le Bourget - expérience de parachute -（1921）放在跨地域人间主题下，作为纪实照片样本与同序列作品互参。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Le Bourget - expérience de parachute -](https://photo20c.chenhua.net/photos/1920s/auto-42bdff18-bef19a88.jpg)

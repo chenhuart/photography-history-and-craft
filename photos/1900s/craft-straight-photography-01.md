@@ -70,15 +70,17 @@ note: '一张 1906 年纽约摄影分离派小画廊（Little Galleries of the P
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: cba6ca3dc2579963adae5f0eb8142abd915382e83dcc564c51b1e81a14d0427e
-description_zh: 本页是一件收录于北美图像序列的摄影文献《摄影分离派小画廊》，作者或署名为Miscellaneous Items in High Demand, PPOC，年代著录为1906。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph of the 1906 opening exhibition at the Little Galleries of the Photo-Secession in New York: November
-  24, 1905 to January 5, 1906, Library of Congress (No. LCCN2003652522), public domain. The picture presents the gallery space
-  and the audience - the Photographic Secession was promoted by Alfred Stieglitz around 1905: he wanted to establish the highest
-  standard of pictorial photography in the United States. Small galleries were their exhibition halls, and later published
-  the publication "Camera Work"; Pictorialism was the counterpoint to pure photography that wanted to draw a clear l'
-why_here_zh: 《摄影分离派小画廊》（Miscellaneous Items in High ，1906）为北美序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The Little Galleries of the Photo-Secession ... opening exhibition, No (Miscellaneous Items in High Demand,,
-  1906) adds a 摄影 sample to the 北美 sequence for comparison across periods, media and visual conventions.
+description_zh: 北美的历史主题下收有历史题材的摄影作品The Little Galleries of the Photo-Secession ... opening exhibition, November 24, 1905-January
+  5, 1906 LCCN2003652522.jpg（Miscellaneous Items in High Demand, PPOC, Library of Congress，1906）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: The North America work The Little Galleries of the Photo-Secession ... opening exhibition, November 24, 1905-January
+  5, 1906 LCCN2003652522.jpg (Miscellaneous Items in High Demand, PPOC, Library of Congress, 1906) is made in photography.
+  Note the arrangement of the subject, the setting behind it, and the grain and marks particular to the photography.
+why_here_zh: 北美序列收下The Little Galleries of the Photo-Secession ... opening exhibition, November 24, 1905-January 5, 1906 LCCN2003652522.jpg（Miscellaneous
+  Items in High Demand, PPOC, Library of Congress，1906），看的是它以摄影处理历史题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: In the North America sequence, The Little Galleries of the Photo-Secession ... opening exhibition, November 24,
+  1905-January 5, 1906 LCCN2003652522.jpg (Miscellaneous Items in High Demand, PPOC, Library of Congress, 1906) is used as
+  a photography sample of the history theme; entries from the same region and from elsewhere can be set against it, making
+  shifts in photography tradition visible.
 story_routes:
 - material
 technique_tags:
@@ -100,7 +102,9 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 摄影 sample to the 北美 sequence, dated 1906, for comparison with related works across periods.
+purpose_en: The Little Galleries of the Photo-Secession ... opening exhibition, November 24, 1905-January 5, 1906 LCCN2003652522.jpg
+  (Miscellaneous Items in High Demand, PPOC, Library of Congress, 1906) joins the North America sequence as a photography
+  point of reference on the history theme.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 20century
@@ -111,10 +115,13 @@ image_bytes: 415963
 image_original_sha256: 40e6ae43334b13b6f49696baed8177f8c5bf9d99b84e2be267dd730d64d92f5b
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件摄影样本，年代著录为1906，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看北美摄影在这一时期的样子，可以把The Little Galleries of the Photo-Secession ... opening exhibition, November 24, 1905-January
+  5, 1906 LCCN2003652522.jpg（Miscellaneous Items in High Demand, PPOC, Library of Congress，1906）与同序列作品对照着读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![摄影分离派小画廊](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/The_Little_Galleries_of_the_Photo-Secession_..._opening_exhibition%2C_November_24%2C_1905-January_5%2C_1906_LCCN2003652522.jpg/1920px-The_Little_Galleries_of_the_Photo-Secession_..._opening_exhibition%2C_November_24%2C_1905-January_5%2C_1906_LCCN2003652522.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)

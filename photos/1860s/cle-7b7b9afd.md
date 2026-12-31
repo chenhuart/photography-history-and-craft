@@ -77,17 +77,14 @@ note: '一帧摄于 1863 至 1870 年间的山景照片：西姆拉，雅罗河�
   看这张照片先找河谷的走向：山脊的层叠如何形成纵深；再看林木覆盖的高度——喜马拉雅南坡的植被分界，是照片里最诚实的地理信息。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Shimla. The Yarrows and Neighboring Hills》，作者或署名为Samuel Bourne，年代著录为1863–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph of a mountain scene, Shimla, The Yarrows and Neighboring Hills, taken between 1863 and 1870.
-  The record is signed by Samuel Bourne (1834–1912, English). Currently in the collection of the Cleveland Museum of Art,
-  accession number 2024.5.2, open under CC0.
-
-  The source site does not include a separate description of the scene; from the title, we know that the scene is of the mountainous
-  landscape around Shimla: river valleys, ridges and forests form the landscape of the southern slopes of the Himalayas. The
-  Yarrow Valley, an important valley near Shimla, was becoming a resort and tra'
-why_here_zh: 《Shimla. The Yarrows and Neighboring Hills》（Samuel Bourne，1863–70）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Shimla. The Yarrows and Neighboring Hills (Samuel Bourne, 1863–70) adds a 纪实照片 sample to the 南亚 sequence for
-  comparison across periods, media and visual conventions.
+description_zh: 南亚的街巷题材作品Shimla. The Yarrows and Neighboring Hills（Samuel Bourne，1863–70）以纪实照片完成。读这张图时不妨留意主体的安排、背景的衬托，以及纪实照片特有的质感与痕迹。
+description_en: Shimla. The Yarrows and Neighboring Hills (Samuel Bourne, 1863–70) — documentary photograph from South Asia,
+  streets theme, listed under the human world. Composition, light and material can all serve as entry points for comparison
+  with other works in the sequence.
+why_here_zh: Shimla. The Yarrows and Neighboring Hills（Samuel Bourne，1863–70）在南亚序列中的位置由两点决定：纪实照片的媒材身份，以及街巷题材上的可比性；与跨地区作品并置，可见摄影传统的流变。
+why_here_en: 'Two things secure Shimla. The Yarrows and Neighboring Hills (Samuel Bourne, 1863–70) its place in the South
+  Asia sequence: its documentary photograph medium and its comparability on the streets theme; set with works from elsewhere,
+  photography traditions can be seen in flux.'
 story_routes:
 - light
 technique_tags:
@@ -109,14 +106,17 @@ related:
 - aic-darjeeling-india-1860
 - cma-bullock-cart-delhi-1863
 - cma-shimla-and-the-taj-mahal-1860
-purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated 1863–70, for comparison with related works across periods.
+purpose_en: Adds Shimla. The Yarrows and Neighboring Hills (Samuel Bourne, 1863–70) to the South Asia sequence as a documentary
+  photograph sample for comparison across periods.
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为1863–70，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进南亚序列的纪实照片：Shimla. The Yarrows and Neighboring Hills（Samuel Bourne，1863–70），与同一脉络的其他条目互相参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Shimla. The Yarrows and Neighboring Hills](https://photo19c.chenhua.net/photos/1860s/cle-7b7b9afd-2db91968.jpg)

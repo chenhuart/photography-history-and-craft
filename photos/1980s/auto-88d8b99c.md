@@ -80,17 +80,12 @@ note: '一帧 1981 年 4 月 12 日的航天影像：「哥伦比亚号」STS-1 
   补充：画面中发射瞬间烟焰清晰，为原始影像的降噪版本，原始版另存于 NASA 档案，两个版本可对照查看，修改公开透明。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《Space Shuttle Columbia launching edit》，作者或署名为NASA，年代著录为1981。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A frame of aerospace image from April 12, 1981: a post-processed version of the Columbia STS-1 launch. The
-  source record states that this is a digital modification of the original image, with only noise reduction. The modifier
-  is Wikimedia Commons user Fir0002. The original image is also archived, NASA, and public domain.
-
-  The value of this image lies in the "archive chain": the agency''s original negative, the community scanned version, and
-  the volunteer noise-reduced version—a launch photo from 1981 has been organized layer by layer in the digital age. Noise
-  reduction is not tampering. The pre'
-why_here_zh: 《Space Shuttle Columbia launching edit》（NASA，1981）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Space Shuttle Columbia launching edit (NASA, 1981) adds a 航天影像 sample to the 太空 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: 作为太空的一件航天影像，Space Shuttle Columbia launching edit（NASA，1981）把远方题材放在天地主题里呈现。看画面时可先找到视线落点，再看航天影像的材质怎样改变观看的节奏。
+description_en: Space Shuttle Columbia launching edit (NASA, 1981) — spaceflight image from space, distance theme, listed
+  under the cosmos. Composition, light and material can all serve as entry points for comparison with other works in the sequence.
+why_here_zh: 把Space Shuttle Columbia launching edit（NASA，1981）放进太空序列，既补航天影像样本，也给远方题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: 'Space Shuttle Columbia launching edit (NASA, 1981) joins the space sequence because it pairs spaceflight image
+  with the distance theme: it can be read against entries from other periods and other regions alike.'
 story_routes:
 - gold-screen-decoration
 technique_tags:
@@ -112,14 +107,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1981, for comparison with related works across periods.
+purpose_en: Within the space sequence, Space Shuttle Columbia launching edit (NASA, 1981) provides a spaceflight image point
+  of comparison on the distance theme.
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1981，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为太空序列添一件航天影像：Space Shuttle Columbia launching edit，NASA，1981——可与跨年代条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Space Shuttle Columbia launching edit](https://photo20c.chenhua.net/photos/1980s/auto-88d8b99c-8ebcccc7.jpg)

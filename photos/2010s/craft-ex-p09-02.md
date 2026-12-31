@@ -72,17 +72,14 @@ note: '一张 2010 年 3 月 27 日拍摄的伦敦婚礼纪实照片：Jay Rowde
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: aec827ae6557e273d7df08f550d141231a18239f6a38e25fc77a65cd99ef2002
-description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《伦敦婚礼纪实》，作者或署名为Jayrowden，年代著录为2010-03-27 21:38:28。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo of a London wedding taken on March 27, 2010: the ceremony scene through the lens of Jay
-  Rowden - record signed by Jayrowden, sourced from Wikimedia Commons, licensed under CC BY-SA 4.0, and is a frame in the
-  author''s "Creative Wedding Documentary" series.
-
-  The key word in the original note is "sequence": the ceremony, the crowd and the details are all in place - a complete narrative
-  of a small event, from entry to farewell. Documentary is not a single photo, but a sequence with origin and rhythm: the
-  characters have their own backgrounds, and the scenes have their origins. A'
-why_here_zh: 《伦敦婚礼纪实》（Jayrowden，2010-03-27 21:38:28）为欧洲序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Jay Rowden creative wedding reportage photography London-2.jpg (Jayrowden, 2010-03-27 21:38:28) adds a 彩色照片 sample
-  to the 欧洲 sequence for comparison across periods, media and visual conventions.
+description_zh: Jayrowden的Jay Rowden creative wedding reportage photography London-2.jpg（2010-03-27 21:38:28）以彩色照片呈现技艺题材，属于欧洲的技艺一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: Jay Rowden creative wedding reportage photography London-2.jpg (Jayrowden, 2010-03-27 21:38:28) is a colour
+  photograph work from Europe on the 技艺 theme, set with the craft works of the sequence. Begin with the overall layout, then
+  move to local detail and surface.
+why_here_zh: 在欧洲序列中，Jay Rowden creative wedding reportage photography London-2.jpg（Jayrowden，2010-03-27 21:38:28）被当作彩色照片与技艺题材的样本使用；同地区与跨地域条目都可与它对照，摄影传统在不同年代的变化由此显形。
+why_here_en: Placed in the Europe sequence, Jay Rowden creative wedding reportage photography London-2.jpg (Jayrowden, 2010-03-27
+  21:38:28) adds a colour photograph sample and a reference point for the 技艺 theme; read with works from the same region and
+  beyond, the thread becomes fuller.
 story_routes:
 - death-afterlife-dream
 technique_tags:
@@ -104,7 +101,8 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated 2010-03-27 21:38:28, for comparison with related works across periods.
+purpose_en: Brings Jay Rowden creative wedding reportage photography London-2.jpg (Jayrowden, 2010-03-27 21:38:28) into the
+  Europe sequence as a colour photograph reference point for the 技艺 theme.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -115,10 +113,12 @@ image_bytes: 170091
 image_original_sha256: 200e91eaa9afc34c220733d5800bb485db4f2f51996f9a05b7486f31d2571209
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件彩色照片样本，年代著录为2010-03-27 21:38:28，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Jay Rowden creative wedding reportage photography London-2.jpg（Jayrowden，2010-03-27 21:38:28）在欧洲序列中占一个彩色照片的位置，便于比较同题材作品的构图与材料。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

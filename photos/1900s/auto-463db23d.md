@@ -81,17 +81,14 @@ note: '一张约 1900 至 1920 年代的黑白纪实照片：苏格兰设得兰�
   看这张照片先分辨三处人的位置——船上、码头与堤岸：渔业港口的劳动分工，就写在这三处站位里。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Lerwick fishing boat early 1900s》，作者或署名为Bain News Service，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A black and white documentary photo, circa 1900-1920s, of a fishing boat in the harbor of Lerwick, Shetland
-  Islands, Scotland, with people on board and on the dock. Attribution of record: Bain News Service—a news agency in New York;
-  image courtesy of the Library of Congress, Prints and Photographs Division, cph.3c25901, public domain.
-
-  Lerwick is the northernmost port in the UK and an important town in the fishing era of the Shetland Islands: during the
-  North Sea cod and herring fishing seasons, this port gathers fishing boats, dockworkers and the fish industry, and is an
-  important fishing base'
-why_here_zh: 《Lerwick fishing boat early 1900s》（Bain News Service，1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Lerwick fishing boat early 1900s (Bain News Service, 1900) adds a 纪实照片 sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Lerwick fishing boat early 1900s（Bain News Service，1900）是一件跨地域纪实照片作品，题材为劳作。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: A documentary photograph work from a transregional context, Lerwick fishing boat early 1900s (Bain News Service,
+  1900) presents the labour theme under the human world. Find where the eye settles first, then see how the documentary photograph
+  surface changes the pace of looking.
+why_here_zh: 在跨地域的劳作题材条目之间，Lerwick fishing boat early 1900s（Bain News Service，1900）以纪实照片的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: Lerwick fishing boat early 1900s (Bain News Service, 1900) is in the transregional sequence because it turns
+  the labour theme into a documentary photograph image; read with other entries, differences of period and medium come to
+  the fore.
 story_routes:
 - faith-visualized
 technique_tags:
@@ -113,14 +110,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: 'A documentary photograph entry for the transregional sequence: Lerwick fishing boat early 1900s (Bain News Service,
+  1900), set beside works of the same region and period.'
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Lerwick fishing boat early 1900s（1900）放在跨地域人间主题下，作为纪实照片样本与同序列作品互参。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Lerwick fishing boat early 1900s](https://photo20c.chenhua.net/photos/1900s/auto-463db23d-0d38a384.jpg)

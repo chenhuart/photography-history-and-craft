@@ -77,17 +77,14 @@ note: '一帧摄于 1861 年的肖像照片：《梅兰先生》（Monsieur Merl
   看这张肖像先找衣着的体面细节：领结、背心与外套的剪裁——那是 1861 年市民身份的标配；再看姿态的端正程度：名片照的规矩里，个人是被「规格化」呈现的。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Monsieur Merlen》，作者或署名为André Adolphe-Eugène Disdéri，年代著录为1861。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A portrait taken in 1861: Monsieur Merlen. The record is signed by André Adolphe-Eugène Disdéri (1819–1889,
-  French) - the inventor of the "carte de visite" business card photo. The most successful commercial photographer in Paris
-  in the 1860s, he turned photography into a mass industry. Currently in the collection of the Cleveland Museum of Art, accession
-  number 1995.179, available under CC0.
-
-  The source site does not include a separate description of the scene; inferring from the category, this is a portrait of
-  a man in a studio: Most of the photos in 1861 were albumen prints, with the figure'
-why_here_zh: 《Monsieur Merlen》（André Adolphe-Eugène Disdéri，1861）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Monsieur Merlen (André Adolphe-Eugène Disdéri, 1861) adds a 纪实照片 sample to the 跨地域 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: 作为跨地域的一件纪实照片，Monsieur Merlen（André Adolphe-Eugène Disdéri，1861）把街巷题材放在人间主题里呈现。看画面时可先找到视线落点，再看纪实照片的材质怎样改变观看的节奏。
+description_en: Monsieur Merlen (André Adolphe-Eugène Disdéri, 1861) is a documentary photograph work from a transregional
+  context on the streets theme, set with the human world works of the sequence. Begin with the overall layout, then move to
+  local detail and surface.
+why_here_zh: 跨地域序列收下Monsieur Merlen（André Adolphe-Eugène Disdéri，1861），看的是它以纪实照片处理街巷题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: André Adolphe-Eugène Disdéri's Monsieur Merlen (1861) appears in the transregional sequence for the texture of
+  its documentary photograph and its handling of the streets theme; placed with works from other periods, lines of continuity
+  and break become clearer.
 story_routes:
 - orientalism-countergaze
 technique_tags:
@@ -109,14 +106,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1861, for comparison with related works across periods.
+purpose_en: Monsieur Merlen (André Adolphe-Eugène Disdéri, 1861) is added to the transregional sequence for its documentary
+  photograph treatment of the streets theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1861，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Monsieur Merlen——跨地域序列中的纪实照片条目（1861），供与同地区及跨区域的街巷题材作品对读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Monsieur Merlen](https://photo19c.chenhua.net/photos/1860s/cle-b1cb925e-25ec0b4d.jpg)

@@ -86,18 +86,16 @@ note: '一张 1927 年 4 月的新闻照片：巴黎大清真寺内的咖啡馆�
   看这张照片先看前景咖啡座与背景炉灶构成的层次——新闻摄影记「空间」的方式，就是让读者看见一个地方如何被使用；炉灶在背景里，是这张照片最诚实的细节。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: '本页是一件收录于欧洲图像序列的纪实照片文献《Mosquée de Paris, le café, au fond le fourneau : [photographie de presse] / [Age》，作者或署名为Agence
-  Rol. Agence photographique，年代著录为1927。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。'
-description_en: '![Mosquée de Paris, le café, au fond le fourneau : \[photographie de presse\] / \[Agence Rol\]](https://photo20c.chenhua.net/photos/1920s/auto-b2bea56f-fa645af1.jpg)
-
-  A press photo from April 1927: a café scene inside the Grand Mosque in Paris, with a fourneau visible in the background.
-  The image was taken by the French Rol news agency (Agence Rol). It belongs to the press photo archive of the French National
-  Library (No. Rol 118080, part of the Pho20Rol collection). It is open to the public domain through Wikimedia Commons.
-
-  The picture is distinguished by its depth: a cafe in the foreground an'
-why_here_zh: '《Mosquée de Paris, le café, au fond le fourneau : [》（Agence Rol. Agence photograp，1927）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。'
-why_here_en: 'Mosquée de Paris, le café, au fond le fourneau : [photographie de pres (Agence Rol. Agence photographique, 1927)
-  adds a 纪实照片 sample to the 欧洲 sequence for comparison across periods, media and visual conventions.'
+description_zh: 'Mosquée de Paris, le café, au fond le fourneau : [photographie de presse] / [Agence Rol]（Agence Rol. Agence
+  photographique，1927）收在人间主题之下，欧洲，纪实照片，街巷题材。它可与同地区及跨年代的街巷题材作品对照，看同一种题材怎样被不同的纪实照片处理。'
+description_en: 'A documentary photograph work from Europe, Mosquée de Paris, le café, au fond le fourneau : [photographie
+  de presse] / [Agence Rol] (Agence Rol. Agence photographique, 1927) presents the streets theme under the human world. Find
+  where the eye settles first, then see how the documentary photograph surface changes the pace of looking.'
+why_here_zh: '在欧洲序列里，Mosquée de Paris, le café, au fond le fourneau : [photographie de presse] / [Agence Rol]（Agence Rol.
+  Agence photographique，1927）是纪实照片与街巷题材的一件样本；与同地区及跨地域的作品对读，可看出欧洲摄影在年代与媒介上的延续。'
+why_here_en: 'In the Europe sequence, Mosquée de Paris, le café, au fond le fourneau : [photographie de presse] / [Agence
+  Rol] (Agence Rol. Agence photographique, 1927) serves as an example of documentary photograph and streets imagery; set against
+  works from the same region and elsewhere, it shows how photography conventions carried on and changed over time.'
 story_routes:
 - cave-tomb-temple
 technique_tags:
@@ -119,14 +117,18 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1927, for comparison with related works across periods.
+purpose_en: 'Adds a documentary photograph work to the Europe sequence — Mosquée de Paris, le café, au fond le fourneau :
+  [photographie de presse] / [Agence Rol] (Agence Rol. Agence photographique, 1927) — for comparison with related entries.'
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1927，便于与同地区及跨时段条目对照阅读。
+purpose_zh: '看欧洲纪实照片在这一时期的样子，可以把Mosquée de Paris, le café, au fond le fourneau : [photographie de presse] / [Agence Rol]（Agence
+  Rol. Agence photographique，1927）与同序列作品对照着读。'
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Mosquée de Paris, le café, au fond le fourneau : \[photographie de presse\] / \[Agence Rol\]](https://photo20c.chenhua.net/photos/1920s/auto-b2bea56f-fa645af1.jpg)

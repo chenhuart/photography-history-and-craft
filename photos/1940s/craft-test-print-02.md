@@ -67,15 +67,16 @@ note: '一张 1947 年 1 月 13 日福特·鲍尔斯在陶氏化学摄影实验�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 9aba0441e1b61ad9dc5107776cb907f4e0a68e96356aa461059b0315d52a2be0
-description_zh: 本页是一件收录于北美图像序列的摄影文献《工业实验室的印相师》，作者或署名为Dow Chemical Company，年代著录为1947-Jan-13。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph of Ford Powers printed at the Dow Chemical Photography Laboratory on January 13, 1947: Attribution
-  to Dow Chemical Company, made public domain via Wikimedia Commons via the Digital Public Library (DPLA). The picture shows
-  the printing process in an industrial laboratory - Bowers is operating in front of the enlarger, and the test strips are
-  at hand; in the era of mass production of photos, test printing was the first step in the assembly line: small strips were
-  used to test out the exposure and development time, and then formal photo paper was applied. Industrial discipline turned'
-why_here_zh: 《工业实验室的印相师》（Dow Chemical Company，1947-Jan-13）为北美序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Ford Bowers printing photographs in Dow Photographic Laboratory - DPLA (Dow Chemical Company, 1947-Jan-13) adds
-  a 摄影 sample to the 北美 sequence for comparison across periods, media and visual conventions.
+description_zh: 作为北美的一件摄影，Ford Bowers printing photographs in Dow Photographic Laboratory - DPLA - e3bd18f48093cf13c394dda1fd42c2b6.jpg（Dow
+  Chemical Company，1947-Jan-13）把历史题材放在历史主题里呈现。看画面时可先找到视线落点，再看摄影的材质怎样改变观看的节奏。
+description_en: Ford Bowers printing photographs in Dow Photographic Laboratory - DPLA - e3bd18f48093cf13c394dda1fd42c2b6.jpg
+  (Dow Chemical Company, 1947-Jan-13) comes from North America and is made in photography. It belongs to the history theme
+  under history; read with other entries for differences in composition, light and material.
+why_here_zh: Ford Bowers printing photographs in Dow Photographic Laboratory - DPLA - e3bd18f48093cf13c394dda1fd42c2b6.jpg（Dow
+  Chemical Company，1947-Jan-13）被收进北美序列，看重的是它的摄影质地与历史题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: 'Adding Ford Bowers printing photographs in Dow Photographic Laboratory - DPLA - e3bd18f48093cf13c394dda1fd42c2b6.jpg
+  (Dow Chemical Company, 1947-Jan-13) to the North America sequence has to do with photography and history: it gives this
+  thread one more comparable work and gives transregional comparison a foothold.'
 story_routes:
 - light
 technique_tags:
@@ -97,7 +98,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 摄影 sample to the 北美 sequence, dated 1947-Jan-13, for comparison with related works across periods.
+purpose_en: Adds Ford Bowers printing photographs in Dow Photographic Laboratory - DPLA - e3bd18f48093cf13c394dda1fd42c2b6.jpg
+  (Dow Chemical Company, 1947-Jan-13) to the North America sequence as a photography sample for comparison across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 20century
@@ -108,10 +110,13 @@ image_bytes: 390720
 image_original_sha256: b7b9e5bc91d3a64f5f627e64440b41e62f681ddf6fa26b45243cac2802947666
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件摄影样本，年代著录为1947-Jan-13，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看北美摄影在这一时期的样子，可以把Ford Bowers printing photographs in Dow Photographic Laboratory - DPLA - e3bd18f48093cf13c394dda1fd42c2b6.jpg（Dow
+  Chemical Company，1947-Jan-13）与同序列作品对照着读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![工业实验室的印相师](https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Ford_Bowers_printing_photographs_in_Dow_Photographic_Laboratory_-_DPLA_-_e3bd18f48093cf13c394dda1fd42c2b6.jpg/1920px-Ford_Bowers_printing_photographs_in_Dow_Photographic_Laboratory_-_DPLA_-_e3bd18f48093cf13c394dda1fd42c2b6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)

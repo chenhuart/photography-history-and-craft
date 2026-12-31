@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Her_Majesty%27s_Theatre_-_The_Phantom_of_the_Opera.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:The_Phantom_of_the_Opera_title_card.jpg
 chapters:
 - title: 缘起
   text: 1986年10月9日，《剧院魅影》在伦敦的女王陛下剧院首演，随后成为英国其中一部最长寿的音乐剧，一直到2020年才因2019冠状病毒而暂停演出。1988年1月26日，首演时的主要角色，如饰演魅影的Howard McGillin，饰演克里斯汀的Sarah
@@ -50,9 +52,10 @@ chapters:
     caption: 歌剧魅影 (音乐剧) · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 83
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 《剧院魅影》（英语：The Phantom of the Opera），是一部知名的音乐剧，由安德鲁·劳埃德·韦伯作曲，剧本根据法国侦探小说家加斯东·勒鲁所撰著的爱情惊悚小说《剧院魅影》改编。音乐剧的歌词和对白由Richard Stilgoe创作。1986年在伦敦西区首演，1988年登陆百老汇，并于1988年获得七项托尼奖，是史上最成功的音乐剧之一。这部音乐剧于2004年被翻拍为电影。 由于受到2019冠状病毒病疫情影响，剧院魅影（百老汇）一度停演19个月。2021年10月22日，剧院魅影重新公演。剧院魅影（伦敦西区）将演出至2024年3月2日。美国纽约百老汇于2023年4月16日晚进行最后一场演出。

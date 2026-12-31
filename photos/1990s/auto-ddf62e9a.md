@@ -77,17 +77,12 @@ note: '一帧 1998 年 12 月的航天影像：机械臂抓起「统一号」的
   看这帧影像先找机械臂与舱体的连接点：一个抓持销，承担整段历史的重量——历史的重量，物理上就是一个连接件。历史的重量物理上就是一个连接件，这帧影像拍了它的特写。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《Unity lifted by RMS》，作者或署名为NASA，年代著录为1998-12。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A space image from December 1998: The early stages of a robotic arm picking up Unity. The source station
-  record shows Unity being hoisted toward the docking system in the foreground, STS-88 mission, record signed NASA, public
-  domain.
-
-  Lifting a several-ton cabin section out of the cargo hold and transferring it to the docking position is one of the heaviest
-  tasks for the robotic arm. This image captures the first few seconds of "lifting": the cabin leaves the cabin and the attitude
-  is fine-tuned. Each step is jointly controlled by the astronauts on the rear flight deck and the ground control; t'
-why_here_zh: 《Unity lifted by RMS》（NASA，1998-12）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Unity lifted by RMS (NASA, 1998-12) adds a 航天影像 sample to the 太空 sequence for comparison across periods, media
-  and visual conventions.
+description_zh: Unity lifted by RMS（NASA，1998-12）是一件太空航天影像作品，题材为远方。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: 'Unity lifted by RMS (NASA, 1998-12) is executed in spaceflight image and belongs to the distance theme of
+  space. There is much to compare: the placing of the subject, the handling of empty space and the texture of the material.'
+why_here_zh: 太空序列用Unity lifted by RMS（NASA，1998-12）来代表航天影像在远方题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: Unity lifted by RMS was chosen to give the space sequence a spaceflight image work on the distance theme (NASA,
+  1998-12); it reads well against entries from the same region and from other periods.
 story_routes:
 - death-afterlife-dream
 technique_tags:
@@ -109,14 +104,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1998-12, for comparison with related works across periods.
+purpose_en: 'A spaceflight image entry for the space sequence: Unity lifted by RMS (NASA, 1998-12), set beside works of the
+  same region and period.'
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1998-12，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Unity lifted by RMS为太空序列的航天影像注脚：NASA，1998-12，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Unity lifted by RMS](https://photo20c.chenhua.net/photos/1990s/auto-ddf62e9a-8c306ac6.jpg)

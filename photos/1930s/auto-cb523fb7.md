@@ -88,17 +88,14 @@ note: '一张 1936 年的布宜诺斯艾利斯街景照片：Florida 街的遮�
   看这张照片先找连续的遮阳篷与店面——商业步行街的景观；一张照片里的街，是南美城市商业史的切片，连档案的矛盾都诚实保留。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于中南美图像序列的纪实照片文献《Horacio Coppola - Buenos Aires 1936 - Florida 2》，作者或署名为Horacio Coppola，年代著录为1936。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1936 photo of a Buenos Aires street scene: Marquesinas sobre la calle Florida (Marquesinas sobre la calle
-  Florida). Photography by Horacio Coppola; source site description: According to the original file name, the image should
-  be the 900 section of Corrientes Street, but the widening project of this section was completed before 1936, so it is doubtful;
-  the left side of the screen is the Lutz Ferrando watch and eyewear store at Florida 240. Image from the photo album "Buenos
-  Aires 1936". Open domain via Wikimedia Commons.
-
-  The main subject of the picture is Florida Street: continuous awnings,'
-why_here_zh: 《Horacio Coppola - Buenos Aires 1936 - Florida 2》（Horacio Coppola，1936）为中南美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Horacio Coppola - Buenos Aires 1936 - Florida 2 (Horacio Coppola, 1936) adds a 纪实照片 sample to the 中南美 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Horacio Coppola - Buenos Aires 1936 - Florida 2由Horacio Coppola作于1936，中南美，纪实照片，街巷题材。它被放进人间主题与中南美序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: The Central and South America work Horacio Coppola - Buenos Aires 1936 - Florida 2 (Horacio Coppola, 1936)
+  is made in documentary photograph. Note the arrangement of the subject, the setting behind it, and the grain and marks particular
+  to the documentary photograph.
+why_here_zh: Horacio Coppola的Horacio Coppola - Buenos Aires 1936 - Florida 2（1936）出现在中南美序列，凭的是纪实照片的质地与街巷的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。
+why_here_en: Horacio Coppola - Buenos Aires 1936 - Florida 2 was chosen to give the Central and South America sequence a documentary
+  photograph work on the streets theme (Horacio Coppola, 1936); it reads well against entries from the same region and from
+  other periods.
 story_routes:
 - landscape-empire-survey
 technique_tags:
@@ -120,14 +117,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 中南美 sequence, dated 1936, for comparison with related works across periods.
+purpose_en: Horacio Coppola - Buenos Aires 1936 - Florida 2 (Horacio Coppola, 1936) fills a documentary photograph place in
+  the Central and South America sequence, allowing comparison of composition and materials.
 collection_tier: core
-purpose_zh: 为中南美图像序列补充一件纪实照片样本，年代著录为1936，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Horacio Coppola - Buenos Aires 1936 - Florida 2为中南美序列的纪实照片注脚：Horacio Coppola，1936，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Horacio Coppola - Buenos Aires 1936 - Florida 2](https://photo20c.chenhua.net/photos/1930s/auto-cb523fb7-7f9a9ad1.jpg)

@@ -83,17 +83,12 @@ note: '一帧 1976 年的影像：航天飞机原型机「企业号」驶出帕�
   补充：画面中原型机与剧组演员并立，机身比例特异，背景为制造厂；帧编号 GPN-2000-001363，出自 NASA 档案影像。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《The Shuttle Enterprise - GPN-2000-001363》，作者或署名为NASA，年代著录为1976。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1976 image of the space shuttle prototype "Enterprise" leaving Palmdale Manufacturing, framed with the
-  cast of "Star Trek", number GPN-2000-001363, NASA work, public domain. Source website records list those present: NASA Administrator
-  Fletcher, "Star Trek" actors DeForest Kelly ("Bones" McCoy), George Takei (Sulu), James Doohan (Scott), Nichelle Nichols
-  (Uhura) and Leonard Nimoy, etc.
-
-  The name Enterprise comes from the TV series: NASA put the name of the prototype to a public vote around 1976. "Star Trek"''s
-  "Enterprise" won, and the crew immediately attended the factory ceremony. This is a'
-why_here_zh: 《The Shuttle Enterprise - GPN-2000-001363》（NASA，1976）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The Shuttle Enterprise - GPN-2000-001363 (NASA, 1976) adds a 航天影像 sample to the 太空 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: The Shuttle Enterprise - GPN-2000-001363（NASA，1976）出自NASA之手，太空，航天影像。它属于远方题材，归在天地主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: NASA's The Shuttle Enterprise - GPN-2000-001363 (1976) renders the distance theme in spaceflight image, within
+  the cosmos line of space. Note how the view is framed, what is kept and what is left out, and the marks the material leaves.
+why_here_zh: 给太空序列添上The Shuttle Enterprise - GPN-2000-001363（NASA，1976），理由与航天影像和远方有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: The Shuttle Enterprise - GPN-2000-001363 (NASA, 1976) is in the space sequence because it turns the distance
+  theme into a spaceflight image image; read with other entries, differences of period and medium come to the fore.
 story_routes:
 - nature
 technique_tags:
@@ -115,14 +110,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1976, for comparison with related works across periods.
+purpose_en: 'A spaceflight image entry for the space sequence: The Shuttle Enterprise - GPN-2000-001363 (NASA, 1976), set
+  beside works of the same region and period.'
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1976，便于与同地区及跨时段条目对照阅读。
+purpose_zh: The Shuttle Enterprise - GPN-2000-001363（NASA，1976）收入太空序列，让航天影像在这一段年代里有了可比对的一件。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![The Shuttle Enterprise - GPN-2000-0013](https://photo20c.chenhua.net/photos/1970s/auto-ee07251d-eda8d736.jpg)

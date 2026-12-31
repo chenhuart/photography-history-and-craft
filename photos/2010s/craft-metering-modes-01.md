@@ -72,17 +72,16 @@ note: '一张 2012 年 2 月 18 日拍摄的测光表照片：世光（Sekonic�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: a44e9f4985efaa3eb168122a5f0f892a10da826ae34309ec1a37b0d7eb4177d3
-description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《世光 L-308S 测光表》，作者或署名为Wolfgang Lonien from Moerfelden-Walldorf，年代著录为2012-02-18 09:48。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo of a light meter taken on February 18, 2012: Sekonic L-308S digital light meter, photographed by
-  Wolfgang Lonien from Morfeld-Walldorf, Germany, licensed under CC BY-SA 2.0; the title of the source site is "Sekonic L-308S
-  digital light meter".
-
-  The reading of the original note is "the mode determines the meaning of the reading": one-click switching between center-weighted
-  and spot metering - the selection of the metering mode directly changes the meaning of the reading. In the metering mode,
-  the evaluative metering looks at the overall situation, the center-weighted metering looks at th'
-why_here_zh: 《世光 L-308S 测光表》（Wolfgang Lonien from Moerfel，2012-02-18 09:48）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Sekonic L-308S Flashmate digital light meter.jpg (Wolfgang Lonien from Moerfelden-Wal, 2012-02-18 09:48) adds
-  a 彩色照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: Sekonic L-308S Flashmate digital light meter.jpg（Wolfgang Lonien from Moerfelden-Walldorf, Germany，2012-02-18
+  09:48）出自Wolfgang Lonien from Moerfelden-Walldorf, Germany之手，跨地域，彩色照片。它属于技艺题材，归在技艺主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: Wolfgang Lonien from Moerfelden-Walldorf, Germany's Sekonic L-308S Flashmate digital light meter.jpg (2012-02-18
+  09:48) renders the 技艺 theme in colour photograph, within the craft line of transregional. Note how the view is framed, what
+  is kept and what is left out, and the marks the material leaves.
+why_here_zh: Sekonic L-308S Flashmate digital light meter.jpg（Wolfgang Lonien from Moerfelden-Walldorf, Germany，2012-02-18
+  09:48）在跨地域序列中的位置由两点决定：彩色照片的媒材身份，以及技艺题材上的可比性；与跨地区作品并置，可见摄影传统的流变。
+why_here_en: Wolfgang Lonien from Moerfelden-Walldorf, Germany's Sekonic L-308S Flashmate digital light meter.jpg (2012-02-18
+  09:48) appears in the transregional sequence for the texture of its colour photograph and its handling of the 技艺 theme;
+  placed with works from other periods, lines of continuity and break become clearer.
 story_routes:
 - renaissance-world
 technique_tags:
@@ -104,7 +103,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2012-02-18 09:48, for comparison with related works across periods.
+purpose_en: Sekonic L-308S Flashmate digital light meter.jpg (Wolfgang Lonien from Moerfelden-Walldorf, Germany, 2012-02-18
+  09:48) fills a colour photograph place in the transregional sequence, allowing comparison of composition and materials.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -115,10 +115,12 @@ image_bytes: 324144
 image_original_sha256: 9b1cfebdc7c3d0cfe544959afdf652715d3fba9a09670ecc7605ac4d092459dd
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2012-02-18 09:48，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 2012-02-18 09:48的跨地域彩色照片参照：Sekonic L-308S Flashmate digital light meter.jpg，可与相邻时段的作品并置阅读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

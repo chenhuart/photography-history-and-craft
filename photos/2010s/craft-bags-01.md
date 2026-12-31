@@ -66,16 +66,14 @@ note: '一张 2017 年 4 月 26 日由 Alexander Andrews 拍摄的摄影师背�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 9bbf54573c25a804ec1b52bcb964359ceca6ed5b928523c43961dcb138d3effd
-description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《摄影师背包》，作者或署名为Alexander Andrews alex_andrews，年代著录为2017-04-26。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo of a photographer''s backpack taken by Alexander Andrews on April 26, 2017: Record via Unsplash,
-  source Wikimedia Commons, CC0. The picture shows a photography backpack filled with equipment—a home with two cameras, two
-  mirrors, lights, and a computer: The center of gravity of the backpack system and the order in which it is placed determines
-  the feel of a day''s shooting; the bag is not just a container, it is a "mobile entrance to the darkroom": the order in
-  which the equipment is placed determines whether you will miss that half-second when you capture the photo. The carrying
-  system o'
-why_here_zh: 《摄影师背包》（Alexander Andrews alex_andre，2017-04-26）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The Photographers Backpack (Unsplash).jpg (Alexander Andrews alex_andrews, 2017-04-26) adds a 彩色照片 sample to
-  the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: The Photographers Backpack (Unsplash).jpg（Alexander Andrews alex_andrews，2017-04-26）是一件跨地域彩色照片作品，题材为技艺。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: The transregional work The Photographers Backpack (Unsplash).jpg (Alexander Andrews alex_andrews, 2017-04-26)
+  is made in colour photograph. Note the arrangement of the subject, the setting behind it, and the grain and marks particular
+  to the colour photograph.
+why_here_zh: The Photographers Backpack (Unsplash).jpg（Alexander Andrews alex_andrews，2017-04-26）之所以在跨地域序列里，是因为它把技艺题材做成了彩色照片的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: 'Two things secure The Photographers Backpack (Unsplash).jpg (Alexander Andrews alex_andrews, 2017-04-26) its
+  place in the transregional sequence: its colour photograph medium and its comparability on the 技艺 theme; set with works
+  from elsewhere, photography traditions can be seen in flux.'
 story_routes:
 - mountains-landscape
 technique_tags:
@@ -97,7 +95,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2017-04-26, for comparison with related works across periods.
+purpose_en: In the transregional sequence, The Photographers Backpack (Unsplash).jpg (Alexander Andrews alex_andrews, 2017-04-26)
+  serves as a colour photograph example of 技艺 imagery.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -108,10 +107,12 @@ image_bytes: 408621
 image_original_sha256: 7ade37390a37f14179aeebdb19d2a71d9ffbd8448b8fa41ffd4a8bdb9f45ba79
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2017-04-26，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 跨地域序列的一件彩色照片样本：The Photographers Backpack (Unsplash).jpg，2017-04-26，可与同地区及跨时段的技艺题材作品对照。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

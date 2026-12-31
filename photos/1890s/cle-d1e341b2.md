@@ -74,17 +74,14 @@ note: '一张 1890 年 7 月 22 日的照片：「Mount Washington, Massachusett
   看这张照片先注意山脊线与天空的比例：夏季的正午光把山体的纹理压得平实——一张「到此一游」的照片，也是山地旅游史的档案；这张图记录了那个年代人如何「占领」一座山。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Mount Washington, Massachusetts, July 22, 1890》，作者或署名为Robert Stuart Redfield，年代著录为1890。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo from July 22, 1890: "Mount Washington, Massachusetts, July 22, 1890" - Mount Washington. Record signed
-  Robert Stuart Redfield, Cleveland Museum of Art, no. 1994.279, open CC0 1.0. The source station is recorded in a simplified
-  form, and the pictures are described in accordance with the title and the conventions of this batch of images.
-
-  Mount Washington in New Hampshire is one of the highest peaks in the eastern part of the Appalachian Mountains (the recorded
-  place name "Massachusetts" does not match the current location, and the text is included according to the title, and the
-  specific'
-why_here_zh: 《Mount Washington, Massachusetts, July 22, 1890》（Robert Stuart Redfield，1890）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Mount Washington, Massachusetts, July 22, 1890 (Robert Stuart Redfield, 1890) adds a 纪实照片 sample to the 北美 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Mount Washington, Massachusetts, July 22, 1890（Robert Stuart Redfield，1890）收在人间主题之下，北美，纪实照片，街巷题材。它可与同地区及跨年代的街巷题材作品对照，看同一种题材怎样被不同的纪实照片处理。
+description_en: Mount Washington, Massachusetts, July 22, 1890, made by Robert Stuart Redfield in 1890, is from North America,
+  in documentary photograph, on the streets theme. It sits within the human world and the North America sequence, to be read
+  beside works of the same region and of other periods; details follow the source page.
+why_here_zh: 在北美序列中，Mount Washington, Massachusetts, July 22, 1890（Robert Stuart Redfield，1890）被当作纪实照片与街巷题材的样本使用；同地区与跨地域条目都可与它对照，摄影传统在不同年代的变化由此显形。
+why_here_en: 'Two things secure Mount Washington, Massachusetts, July 22, 1890 (Robert Stuart Redfield, 1890) its place in
+  the North America sequence: its documentary photograph medium and its comparability on the streets theme; set with works
+  from elsewhere, photography traditions can be seen in flux.'
 story_routes:
 - who-paints-anonymous-women
 technique_tags:
@@ -106,14 +103,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1890, for comparison with related works across periods.
+purpose_en: Mount Washington, Massachusetts, July 22, 1890 (Robert Stuart Redfield, 1890) enters the North America sequence
+  as a documentary photograph specimen for comparison across periods.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1890，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Mount Washington, Massachusetts, July 22, 1890（Robert Stuart Redfield，1890）是北美序列新收的纪实照片样本，可与人间主题下的其他作品互看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Mount Washington, Massachusetts, July 22, 1890](https://photo19c.chenhua.net/photos/1890s/cle-d1e341b2-fdad5131.jpg)

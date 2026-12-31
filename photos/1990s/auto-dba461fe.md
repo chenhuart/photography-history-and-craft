@@ -83,17 +83,14 @@ note: '一帧 1990 年的航天影像：哈勃空间望远镜仍被「发现号�
   补充：画面中机械臂抓持望远镜，背景为下方地球，一块太阳翼已展开；帧出自 NASA 档案影像。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《Hubble Space Telescope Deployment from Shuttle Discovery (27512135784)》，作者或署名为NASA，年代著录为1990。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A space image from 1990: The Hubble Space Telescope is still held by the "Discovery" robotic arm, with the
-  Earth 332 nautical miles below in the background. The source standing record states that at this time, the telescope has
-  deployed one solar wing and the second has not yet deployed. The image was taken with a 35mm camera through the porthole.
-  The record is signed NASA, public domain.
-
-  The composition of this image is a "triple structure": robotic arm, telescope, and earth. The robotic arm is an extension
-  of human beings, the telescope is a machine, and the Earth is the background and desti'
-why_here_zh: 《Hubble Space Telescope Deployment from Shuttle Dis》（NASA，1990）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Hubble Space Telescope Deployment from Shuttle Discovery (27512135784) (NASA, 1990) adds a 航天影像 sample to the
-  太空 sequence for comparison across periods, media and visual conventions.
+description_zh: Hubble Space Telescope Deployment from Shuttle Discovery (27512135784)（NASA，1990）以航天影像完成，属于太空的远方题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: Hubble Space Telescope Deployment from Shuttle Discovery (27512135784) (NASA, 1990) is a spaceflight image
+  work from space on the distance theme, set with the cosmos works of the sequence. Begin with the overall layout, then move
+  to local detail and surface.
+why_here_zh: Hubble Space Telescope Deployment from Shuttle Discovery (27512135784)（NASA，1990）被收进太空序列，看重的是它的航天影像质地与远方题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: In the space sequence, Hubble Space Telescope Deployment from Shuttle Discovery (27512135784) (NASA, 1990) serves
+  as an example of spaceflight image and distance imagery; set against works from the same region and elsewhere, it shows
+  how photography conventions carried on and changed over time.
 story_routes:
 - faces
 technique_tags:
@@ -115,14 +112,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1990, for comparison with related works across periods.
+purpose_en: Adds a spaceflight image work to the space sequence — Hubble Space Telescope Deployment from Shuttle Discovery
+  (27512135784) (NASA, 1990) — for comparison with related entries.
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1990，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 太空序列的航天影像一栏里添上Hubble Space Telescope Deployment from Shuttle Discovery (27512135784)（NASA，1990），供同题材作品交错参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Hubble Space Telescope Deployment from Shuttle Discovery (27512135784)](https://photo20c.chenhua.net/photos/1990s/auto-dba461fe-7b5b5302.jpg)

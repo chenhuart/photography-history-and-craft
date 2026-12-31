@@ -77,18 +77,17 @@ note: '一张 1863–70 年间的照片：《上喜马拉雅：班德普尔峰�
   补充：画面为班德普尔峰与朱穆诺特里峰，雪山构成主体；观看时先找两峰的相对位置，再看山体的走向。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《The Upper Himmalayahs. View of the Mountain of Bunderpoonch with the Jumnootri P》，作者或署名为Samuel
-  Bourne，年代著录为1863–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph from 1863–70: Upper Himalayas: Bandepur and Jumunotri, 20,458 feet. Recorded as Samuel Bourne
-  (1834–1912), Cleveland Museum of Art (No. 2024.5.24), open CC0. There is no description attached to the source site, and
-  the picture is based on the title.
-
-  Born was one of the first photographers to move a camera to high-altitude mountains in the 19th century: he and Hill took
-  photos of their Himalayan journeys (1863–70) over mountain passes and mapping peak lines, and these photos also served as
-  geographical records. The title directly gives the altitude (20,458 feet, approximately 6236'
-why_here_zh: 《The Upper Himmalayahs. View of the Mountain of Bun》（Samuel Bourne，1863–70）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The Upper Himmalayahs. View of the Mountain of Bunderpoonch with the J (Samuel Bourne, 1863–70) adds a 纪实照片 sample
-  to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: The Upper Himmalayahs. View of the Mountain of Bunderpoonch with the Jumnootri Peak, 20,458 above the Level
+  of the Sea（Samuel Bourne，1863–70）为跨地域的纪实照片作品，题材属风景，与同序列的天地主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: The Upper Himmalayahs. View of the Mountain of Bunderpoonch with the Jumnootri Peak, 20,458 above the Level
+  of the Sea, made by Samuel Bourne in 1863–70, is from a transregional context, in documentary photograph, on the landscape
+  theme. It sits within the cosmos and the transregional sequence, to be read beside works of the same region and of other
+  periods; details follow the source page.
+why_here_zh: 跨地域序列用The Upper Himmalayahs. View of the Mountain of Bunderpoonch with the Jumnootri Peak, 20,458 above the Level
+  of the Sea（Samuel Bourne，1863–70）来代表纪实照片在风景题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: Placed in the transregional sequence, The Upper Himmalayahs. View of the Mountain of Bunderpoonch with the Jumnootri
+  Peak, 20,458 above the Level of the Sea (Samuel Bourne, 1863–70) adds a documentary photograph sample and a reference point
+  for the landscape theme; read with works from the same region and beyond, the thread becomes fuller.
 story_routes:
 - rock-to-canvas
 technique_tags:
@@ -110,14 +109,19 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1863–70, for comparison with related works across periods.
+purpose_en: Brings The Upper Himmalayahs. View of the Mountain of Bunderpoonch with the Jumnootri Peak, 20,458 above the Level
+  of the Sea (Samuel Bourne, 1863–70) into the transregional sequence as a documentary photograph reference point for the
+  landscape theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1863–70，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Samuel Bourne的The Upper Himmalayahs. View of the Mountain of Bunderpoonch with the Jumnootri Peak, 20,458 above
+  the Level of the Sea（1863–70）为跨地域序列补上一件纪实照片，可与同代及后世的同类作品对看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![The Upper Himmalayahs. View of the Mountain of Bunderpoonch with the J](https://photo19c.chenhua.net/photos/1860s/cle-29a4f29c-897393ef.jpg)

@@ -74,17 +74,14 @@ note: '一张约 1853 年的照片，源站题名「Fountain of Notre-Dame at Sa
   看这张照片先找喷泉的雕塑与建筑背景：一座喷泉的影像等于一份「城镇公共生活」的记录——水、石头、雕像与路过的人，1853 年的布列塔尼小城就这样被一帧画面收进档案；喷泉是城市的心脏，照片替它把心跳留了下来。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Fountain of Notre-Dame at Saint-Brieuc, Brittany》，作者或署名为Louis-Rémy Robert，年代著录为c. 1853。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph from around 1853, titled "Fountain of Notre-Dame at Saint-Brieuc, Brittany" - the Fountain of
-  Notre-Dame at Saint-Brieuc, Brittany. Recorded signed Louis-Rémy Robert (French, 1811–1882), now in the collection of the
-  Cleveland Museum of Art (no. 1984.17), open CC0.
-
-  Saint-Brieuc is a city in Brittany, and the Fountain of Our Lady is a local public monument: the fountain is both a municipal
-  facility and a symbol of faith. Photographers in the 19th century often photographed such "town public spaces" as archives.
-  Robert''s photography covers a wide range of subjects, ranging from artwo'
-why_here_zh: 《Fountain of Notre-Dame at Saint-Brieuc, Brittany》（Louis-Rémy Robert，c. 1853）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Fountain of Notre-Dame at Saint-Brieuc, Brittany (Louis-Rémy Robert, c. 1853) adds a 纪实照片 sample to the 欧洲 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: 作为欧洲的一件纪实照片，Fountain of Notre-Dame at Saint-Brieuc, Brittany（Louis-Rémy Robert，c. 1853）把街巷题材放在人间主题里呈现。看画面时可先找到视线落点，再看纪实照片的材质怎样改变观看的节奏。
+description_en: Under the human world comes the documentary photograph work Fountain of Notre-Dame at Saint-Brieuc, Brittany
+  (Louis-Rémy Robert, c. 1853) from Europe, on the streets theme. Watch how the eye is led, how light and dark are spread,
+  and how the surface of the material reads.
+why_here_zh: 在欧洲的街巷题材条目之间，Fountain of Notre-Dame at Saint-Brieuc, Brittany（Louis-Rémy Robert，c. 1853）以纪实照片的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: 'Two things secure Fountain of Notre-Dame at Saint-Brieuc, Brittany (Louis-Rémy Robert, c. 1853) its place in
+  the Europe sequence: its documentary photograph medium and its comparability on the streets theme; set with works from elsewhere,
+  photography traditions can be seen in flux.'
 story_routes:
 - war-disaster-witness
 technique_tags:
@@ -106,14 +103,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated c. 1853, for comparison with related works across periods.
+purpose_en: Adds Louis-Rémy Robert's Fountain of Notre-Dame at Saint-Brieuc, Brittany (c. 1853) to the Europe sequence as
+  a further documentary photograph sample to read alongside related works.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为c. 1853，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 作为欧洲的纪实照片例证，Fountain of Notre-Dame at Saint-Brieuc, Brittany（c. 1853）可与本序列人间主题下的作品并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Fountain of Notre-Dame at Saint-Brieuc, Brittany](https://photo19c.chenhua.net/photos/1850s/cle-5221dbd5-2fca728d.jpg)

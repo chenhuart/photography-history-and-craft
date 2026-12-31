@@ -71,17 +71,14 @@ note: '一张约 1880 至 1890 年代的照片：一名系蕾丝领、手持玩�
   Reutlinger 工作室把儿童摄影做成了商品门类：男孩的蕾丝领与玩具步枪是当时中产家庭男孩的标准装扮——成人的微缩版。这类影像在巴黎的相册市场大量流通，儿童像的「可爱」与「庄重」并存，恰是维多利亚时代童年观的写照：孩子被当作小大人来拍。看这张照片先看玩具与服装的并置：玩具步枪的严肃感与孩童的体型反差，就是这类儿童肖像的全部戏剧性——镜头里的童年，是一场小型的成人仪式。镜头里的童年，是一场小型的成人仪式——玩具与蕾丝领的反差即全部戏剧性。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Untitled (young boy with lace collar and toy rifle)》，作者或署名为Reutlinger Studios，年代著录为1880s–90s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph circa 1880s-1890s: Untitled portrait of a young boy wearing a lace collar and holding a toy
-  rifle. Record signed Reutlinger Studios (France, active 1850s-1937) - one of the most successful photography studios in
-  Paris during the second half of the 19th century, known for its artistic portraits of children and celebrities; now in the
-  collection of the Cleveland Museum of Art (no. 2022.421), open to CC0.
-
-  The Reutlinger studio turned children''s photography into a product category: the boy''s lace collar and toy rifle were
-  the standard outfits for boys from middle-class families at the'
-why_here_zh: 《Untitled (young boy with lace collar and toy rifle》（Reutlinger Studios，1880s–90s）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Untitled (young boy with lace collar and toy rifle) (Reutlinger Studios, 1880s–90s) adds a 纪实照片 sample to the
-  跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: Untitled (young boy with lace collar and toy rifle)（Reutlinger Studios，1880s–90s）——跨地域的纪实照片，面孔题材，列在人间主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: A documentary photograph work from a transregional context, Untitled (young boy with lace collar and toy rifle)
+  (Reutlinger Studios, 1880s–90s) presents the faces theme under the human world. Find where the eye settles first, then see
+  how the documentary photograph surface changes the pace of looking.
+why_here_zh: Untitled (young boy with lace collar and toy rifle)（Reutlinger Studios，1880s–90s）进入跨地域序列，补的是纪实照片与面孔题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: In the transregional sequence, Untitled (young boy with lace collar and toy rifle) (Reutlinger Studios, 1880s–90s)
+  serves as an example of documentary photograph and faces imagery; set against works from the same region and elsewhere,
+  it shows how photography conventions carried on and changed over time.
 story_routes:
 - faith-visualized
 technique_tags:
@@ -103,14 +100,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1880s–90s, for comparison with related works across periods.
+purpose_en: Brings Untitled (young boy with lace collar and toy rifle) (Reutlinger Studios, 1880s–90s) into the transregional
+  sequence as a documentary photograph reference point for the faces theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1880s–90s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Untitled (young boy with lace collar and toy rifle)（Reutlinger Studios，1880s–90s）收入跨地域序列，让纪实照片在这一段年代里有了可比对的一件。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Untitled (young boy with lace collar and toy rifle)](https://photo19c.chenhua.net/photos/1880s/cle-c4633de1-28070bbd.jpg)

@@ -80,17 +80,14 @@ note: '一帧 2000 年 11 月的航天影像：国际空间站第 1 期长期考
   看这帧影像先找编号的序列感：ISS001 是「第一批」——历史感有时就藏在一个编号里；编号是档案的心跳，每一次跳动都算数。编号是档案的心跳，每一次跳动都算数，ISS001 是第一声。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《ISS001-E-5011 - First Image of Earth from the International Space Station》，作者或署名为作者不详（源站未著录），年代著录为2000。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A space image from November 2000: an image of the Earth taken during the first long-term expedition of the
-  International Space Station, numbered ISS001-E-5011. The source station record indicates that the image is a scene in the
-  United States. It was provided by the Earth Science and Remote Sensing Unit of the Johnson Space Center. The record is signed
-  NASA-related files and is in the public domain.
-
-  The ISS001 number means that this is the first batch of images of the Earth after the operation of the space station: In
-  November 2000, the first batch of astronauts arrived, and the camera immedia'
-why_here_zh: 《ISS001-E-5011 - First Image of Earth from the Inte》（作者不详（源站未著录），2000）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: ISS001-E-5011 - First Image of Earth from the International Space Stat (作者不详（源站未著录）, 2000) adds a 航天影像 sample
-  to the 太空 sequence for comparison across periods, media and visual conventions.
+description_zh: ISS001-E-5011 - First Image of Earth from the International Space Station（佚名，2000）是一件太空航天影像作品，题材为远方。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: ISS001-E-5011 - First Image of Earth from the International Space Station (an unknown maker, 2000) — spaceflight
+  image from space, distance theme, listed under the cosmos. Composition, light and material can all serve as entry points
+  for comparison with other works in the sequence.
+why_here_zh: ISS001-E-5011 - First Image of Earth from the International Space Station（佚名，2000）进入太空序列，补的是航天影像与远方题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: an unknown maker's ISS001-E-5011 - First Image of Earth from the International Space Station (2000) appears in
+  the space sequence for the texture of its spaceflight image and its handling of the distance theme; placed with works from
+  other periods, lines of continuity and break become clearer.
 story_routes:
 - faces
 technique_tags:
@@ -112,14 +109,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 2000, for comparison with related works across periods.
+purpose_en: ISS001-E-5011 - First Image of Earth from the International Space Station (an unknown maker, 2000) is added to
+  the space sequence for its spaceflight image treatment of the distance theme.
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为2000，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看太空航天影像在这一时期的样子，可以把ISS001-E-5011 - First Image of Earth from the International Space Station（佚名，2000）与同序列作品对照着读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![ISS001-E-5011 - First Image of Earth f](https://photo21c.chenhua.net/photos/2000s/auto-be0e7d35-9e0b9152.jpg)

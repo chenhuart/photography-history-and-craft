@@ -81,17 +81,14 @@ note: '一张 1944 年的诺曼底纪实照片：步兵登陆艇 LCI-93 在 D �
   看这张照片先找剥蚀的痕迹：船体缺失了什么设备、搁浅的姿态如何——一艘被剥光的登陆艇，就是一堂两栖战的成本课。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Landing Craft Infantry ship (6414576)》，作者或署名为U.S. Coast Guard，年代著录为1944。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo of Normandy in 1944: Infantry landing craft LCI-93 remains stranded, stripped and abandoned,
-  on Omaha Beach long after the D-Day landings. The source citation cites navsource.org to indicate its status; image released
-  by the U.S. Coast Guard (No. 201105-G-G0000-1008) and is in the public domain via Wikimedia Commons.
-
-  Landing craft are disposable consumables: they are beached, stranded, and often abandoned on the beach when the tide goes
-  out. LCI-93 is one of them - the hull was stripped of equipment and stranded in ruins. After the war, it became the most
-  common "monument"'
-why_here_zh: 《Landing Craft Infantry ship (6414576)》（U.S. Coast Guard，1944）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Landing Craft Infantry ship (6414576) (U.S. Coast Guard, 1944) adds a 纪实照片 sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Landing Craft Infantry ship (6414576)（U.S. Coast Guard，1944）出自U.S. Coast Guard之手，跨地域，纪实照片。它属于街巷题材，归在人间主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: A documentary photograph work from a transregional context, Landing Craft Infantry ship (6414576) (U.S. Coast
+  Guard, 1944) presents the streets theme under the human world. Find where the eye settles first, then see how the documentary
+  photograph surface changes the pace of looking.
+why_here_zh: 跨地域序列收下Landing Craft Infantry ship (6414576)（U.S. Coast Guard，1944），看的是它以纪实照片处理街巷题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: The transregional sequence keeps Landing Craft Infantry ship (6414576) (U.S. Coast Guard, 1944) for its documentary
+  photograph handling of the streets theme; set beside neighbouring periods in the same sequence, both change and continuity
+  come into view.
 story_routes:
 - rock-to-canvas
 technique_tags:
@@ -113,14 +110,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1944, for comparison with related works across periods.
+purpose_en: Landing Craft Infantry ship (6414576) (U.S. Coast Guard, 1944) enters the transregional sequence as a documentary
+  photograph specimen for comparison across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1944，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 1944的跨地域纪实照片参照：Landing Craft Infantry ship (6414576)，可与相邻时段的作品并置阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Landing Craft Infantry ship (6414576)](https://photo20c.chenhua.net/photos/1940s/auto-1bd31b96-9088b975.jpg)

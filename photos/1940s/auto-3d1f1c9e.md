@@ -80,18 +80,14 @@ note: '一张 1943 年 1 月 3 日的纪实照片：亚利桑那州波斯顿（P
   看这张照片先看她们的姿态：搬砖的女工、搅拌台的布局——一座营中砖厂，就是隔离营经济最朴素的剖面。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Poston, Arizona. Adobe factory. Women workers carrying adobe to the mixing table》，作者或署名为Francis
-  Stewart，年代著录为1943。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo from January 3, 1943: In the adobe factory of the Japanese segregation camp in Poston,
-  Arizona, female workers loaded adobe bricks onto a mixing table. The record is signed by Francis Stewart. The image belongs
-  to the collection of the National Archives of the United States (NARA) and is open to the public domain through Wikimedia
-  Commons.
-
-  In 1942, Roosevelt signed Executive Order No. 9066, which forced about 120,000 Japanese Americans into segregation camps
-  in the West. Boston was one of them. Residents in the camps made their own livelihoods within the confines of barbed'
-why_here_zh: 《Poston, Arizona. Adobe factory. Women workers carr》（Francis Stewart，1943）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Poston, Arizona. Adobe factory. Women workers carrying adobe to the mi (Francis Stewart, 1943) adds a 纪实照片 sample
-  to the 北美 sequence for comparison across periods, media and visual conventions.
+description_zh: Poston, Arizona. Adobe factory. Women workers carrying adobe to the mixing table.（Francis Stewart，1943）是北美的一件纪实照片作品，题材属面孔，归在人间主题之下。看的时候可留意它怎样安排画面主体、如何处理纪实照片的表面与层次；题名、作者与年代均依来源页著录。
+description_en: 'Poston, Arizona. Adobe factory. Women workers carrying adobe to the mixing table. (Francis Stewart, 1943)
+  is executed in documentary photograph and belongs to the faces theme of North America. There is much to compare: the placing
+  of the subject, the handling of empty space and the texture of the material.'
+why_here_zh: 在北美序列中，Poston, Arizona. Adobe factory. Women workers carrying adobe to the mixing table.（Francis Stewart，1943）被当作纪实照片与面孔题材的样本使用；同地区与跨地域条目都可与它对照，摄影传统在不同年代的变化由此显形。
+why_here_en: 'Two things secure Poston, Arizona. Adobe factory. Women workers carrying adobe to the mixing table. (Francis
+  Stewart, 1943) its place in the North America sequence: its documentary photograph medium and its comparability on the faces
+  theme; set with works from elsewhere, photography traditions can be seen in flux.'
 story_routes:
 - city-architecture
 technique_tags:
@@ -113,14 +109,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1943, for comparison with related works across periods.
+purpose_en: 'A documentary photograph entry for the North America sequence: Poston, Arizona. Adobe factory. Women workers
+  carrying adobe to the mixing table. (Francis Stewart, 1943), set beside works of the same region and period.'
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1943，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Poston, Arizona. Adobe factory. Women workers carrying adobe to the mixing table.（Francis Stewart，1943）是北美序列新收的纪实照片样本，可与人间主题下的其他作品互看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Poston, Arizona. Adobe factory. Women workers carrying adobe to the mixing table.](https://photo20c.chenhua.net/photos/1940s/auto-3d1f1c9e-b0a39c9a.jpg)

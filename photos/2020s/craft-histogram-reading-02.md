@@ -70,17 +70,16 @@ note: '一张 2020 年 5 月 5 日下午拍摄的照片：手持引闪器的设�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 98b429485b5276cce72b31b49105b1b48c326747120f1475922b4456bd831393
-description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《手持引闪器设置屏》，作者或署名为Shixart1985，年代著录为2020-05-05 16:51:18。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo taken on the afternoon of May 5, 2020: the setting screen of a handheld flash trigger, photographed
-  by Shixart1985, licensed under CC BY 2.0; the title of the source site is "Details of a handheld camera flash trigger, settings
-  displayed on the screen."
-
-  The reading of the original note is "replace the feeling with the reading": the parameter screen is the same as the histogram,
-  both replace the "feeling" with the "reading", and the exposure judgment will now be based on evidence. The histogram is
-  an objective reading of exposure: the left end is the shadow, the right end is the highlig'
-why_here_zh: 《手持引闪器设置屏》（Shixart1985，2020-05-05 16:51:18）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Detailed view of a camera flash trigger held in hand with settings dis (Shixart1985, 2020-05-05 16:51:18) adds
-  a 彩色照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: Detailed view of a camera flash trigger held in hand with settings displayed on screen.jpg由Shixart1985作于2020-05-05
+  16:51:18，跨地域，彩色照片，技艺题材。它被放进技艺主题与跨地域序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: Detailed view of a camera flash trigger held in hand with settings displayed on screen.jpg, made by Shixart1985
+  in 2020-05-05 16:51:18, is from a transregional context, in colour photograph, on the 技艺 theme. It sits within craft and
+  the transregional sequence, to be read beside works of the same region and of other periods; details follow the source page.
+why_here_zh: 在跨地域的技艺题材条目之间，Detailed view of a camera flash trigger held in hand with settings displayed on screen.jpg（Shixart1985，2020-05-05
+  16:51:18）以彩色照片的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: In the transregional sequence, Detailed view of a camera flash trigger held in hand with settings displayed on
+  screen.jpg (Shixart1985, 2020-05-05 16:51:18) is used as a colour photograph sample of the 技艺 theme; entries from the same
+  region and from elsewhere can be set against it, making shifts in photography tradition visible.
 story_routes:
 - mountains-landscape
 technique_tags:
@@ -102,7 +101,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2020-05-05 16:51:18, for comparison with related works across periods.
+purpose_en: 'A colour photograph entry for the transregional sequence: Detailed view of a camera flash trigger held in hand
+  with settings displayed on screen.jpg (Shixart1985, 2020-05-05 16:51:18), set beside works of the same region and period.'
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -113,10 +113,13 @@ image_bytes: 181222
 image_original_sha256: 39f60d858a83297bdbc0bc2f541de55c0f5085f472ed8dbfb9ab0d254eaaaa05
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2020-05-05 16:51:18，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Shixart1985的Detailed view of a camera flash trigger held in hand with settings displayed on screen.jpg（2020-05-05
+  16:51:18）为跨地域序列补上一件彩色照片，可与同代及后世的同类作品对看。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

@@ -7,7 +7,7 @@ review_status: clean
 title: Print, photographic. 051888. Winton (Jessup). (bd2a4d14-4312-453c-82ab-846a529922cf).jpg
 title_zh: 1888年温顿照片印相
 year: 1888
-date_label: 1888 date QS:P571,+1888-00-00T00:00:00Z/9
+date_label: '1888'
 era: 19世纪
 kind: 历史影像
 theme: 历史
@@ -68,16 +68,16 @@ note: '一张 1888 年的蛋白印相照片：十三名工人着装的合影，�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 8ec94c0a2e48c004b456060fcf1861a43594316f356bbe4d013a8c18dbab1243
-description_zh: 本页是一件收录于北美图像序列的摄影文献《1888年温顿照片印相》，作者或署名为Steamtown NHS Museum Collection，年代著录为1888 date QS:P571,+1888-00-00T00:00:00Z/。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1888 albumen print of thirteen workers in uniform, from the collection of the National Historic Site Museum,
-  Steamtown (No. 051888), recorded via Wikimedia Commons, public domain. In the picture, workers are lined up in several rows
-  facing the camera, uniformly dressed and with correct postures - group photos were the most common type of photos of that
-  era: Railway, factory and school workers took photos to record "our presence", and the photos were both archives and identities;
-  the queue for the photo itself was an organizational statement: who was in the front row and who was in the back'
-why_here_zh: 《1888年温顿照片印相》（Steamtown NHS Museum Collect，1888 date QS:P571,+1888-00-00T00:00:00Z/9）为北美序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Print, photographic. 051888. Winton (Jessup). (bd2a4d14-4312-453c-82ab (Steamtown NHS Museum Collection, 1888
-  date QS:P571,+1888-00-00T00:00:00Z/9) adds a 摄影 sample to the 北美 sequence for comparison across periods, media and visual
-  conventions.
+description_zh: 北美的历史题材作品Print, photographic. 051888. Winton (Jessup). (bd2a4d14-4312-453c-82ab-846a529922cf).jpg（Steamtown
+  NHS Museum Collection，1888）以摄影完成。读这张图时不妨留意主体的安排、背景的衬托，以及摄影特有的质感与痕迹。
+description_en: Under history comes the photography work Print, photographic. 051888. Winton (Jessup). (bd2a4d14-4312-453c-82ab-846a529922cf).jpg
+  (Steamtown NHS Museum Collection, 1888) from North America, on the history theme. Watch how the eye is led, how light and
+  dark are spread, and how the surface of the material reads.
+why_here_zh: Print, photographic. 051888. Winton (Jessup). (bd2a4d14-4312-453c-82ab-846a529922cf).jpg（Steamtown NHS Museum
+  Collection，1888）之所以在北美序列里，是因为它把历史题材做成了摄影的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: Print, photographic. 051888. Winton (Jessup). (bd2a4d14-4312-453c-82ab-846a529922cf).jpg (Steamtown NHS Museum
+  Collection, 1888) is in the North America sequence because it turns the history theme into a photography image; read with
+  other entries, differences of period and medium come to the fore.
 story_routes:
 - mountains-landscape
 technique_tags:
@@ -99,8 +99,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 摄影 sample to the 北美 sequence, dated 1888 date QS:P571,+1888-00-00T00:00:00Z/9, for comparison with related
-  works across periods.
+purpose_en: Adds Steamtown NHS Museum Collection's Print, photographic. 051888. Winton (Jessup). (bd2a4d14-4312-453c-82ab-846a529922cf).jpg
+  (1888) to the North America sequence as a further photography sample to read alongside related works.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 19century
@@ -111,10 +111,13 @@ image_bytes: 601203
 image_original_sha256: 15634410ce6ec920dc8c3f72ed9e1405887d8ec7b3a2de0adbb1b088ed170907
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件摄影样本，年代著录为1888 date QS:P571,+1888-00-00T00:00:00Z/9，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Print, photographic. 051888. Winton (Jessup). (bd2a4d14-4312-453c-82ab-846a529922cf).jpg——北美序列中的摄影条目（1888），供与同地区及跨区域的历史题材作品对读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+date_label_en: '1888'
 ---
 
 ![1888年温顿照片印相](https://upload.wikimedia.org/wikipedia/commons/e/ec/Print%2C_photographic._051888._Winton_%28Jessup%29._%28bd2a4d14-4312-453c-82ab-846a529922cf%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)

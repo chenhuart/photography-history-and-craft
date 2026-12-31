@@ -79,18 +79,16 @@ note: '一帧摄于 1863 至 1870 年间的阿格拉照片：《阿格拉。从�
   看这张照片先找陵墓与水面的关系：河面视角带来的倒影或距离感；再读题名——「世界之光」的传说名与照片的实景之间，正是 19 世纪观看印度的两种方式。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Agra. View of the Taj in Front of Nootkan (The Light of the World), Wife of the 》，作者或署名为Samuel
-  Bourne，年代著录为1863–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph of Agra taken between 1863 and 1870: "Agra. View of the Taj in Front of Nootkan (The Light of
-  the World), Wife of the Emperor Akbar, View from the River. The record is signed by Samuel Bourne (1834–1912, English).
-  Currently in the collection of the Cleveland Museum of Art, accession number 2024.5.37, open under CC0.
-
-  The source site does not attach a separate description of the scene; from the title, we can tell that the scene is taken
-  from the direction of the river, and the title mentions Emperor Akbar''s wife Nootkan (named "Light of the World") - this
-  is the legendary name of th'
-why_here_zh: 《Agra. View of the Taj in Front of Nootkan (The Lig》（Samuel Bourne，1863–70）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Agra. View of the Taj in Front of Nootkan (The Light of the World), Wi (Samuel Bourne, 1863–70) adds a 纪实照片 sample
-  to the 南亚 sequence for comparison across periods, media and visual conventions.
+description_zh: 作为南亚的一件纪实照片，Agra. View of the Taj in Front of Nootkan (The Light of the World), Wife of the Emperor Akbar,
+  View from the River（Samuel Bourne，1863–70）把风景题材放在天地主题里呈现。看画面时可先找到视线落点，再看纪实照片的材质怎样改变观看的节奏。
+description_en: Agra. View of the Taj in Front of Nootkan (The Light of the World), Wife of the Emperor Akbar, View from the
+  River (Samuel Bourne, 1863–70) comes from South Asia and is made in documentary photograph. It belongs to the landscape
+  theme under the cosmos; read with other entries for differences in composition, light and material.
+why_here_zh: 在南亚序列里，Agra. View of the Taj in Front of Nootkan (The Light of the World), Wife of the Emperor Akbar, View from
+  the River（Samuel Bourne，1863–70）是纪实照片与风景题材的一件样本；与同地区及跨地域的作品对读，可看出南亚摄影在年代与媒介上的延续。
+why_here_en: The South Asia sequence keeps Agra. View of the Taj in Front of Nootkan (The Light of the World), Wife of the
+  Emperor Akbar, View from the River (Samuel Bourne, 1863–70) for its documentary photograph handling of the landscape theme;
+  set beside neighbouring periods in the same sequence, both change and continuity come into view.
 story_routes:
 - sky-sea-mountain-sublime
 technique_tags:
@@ -112,14 +110,19 @@ related:
 - aic-darjeeling-india-1860
 - cma-bullock-cart-delhi-1863
 - cma-shimla-and-the-taj-mahal-1860
-purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated 1863–70, for comparison with related works across periods.
+purpose_en: 'A documentary photograph entry for the South Asia sequence: Agra. View of the Taj in Front of Nootkan (The Light
+  of the World), Wife of the Emperor Akbar, View from the River (Samuel Bourne, 1863–70), set beside works of the same region
+  and period.'
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为1863–70，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 南亚序列的纪实照片一栏里添上Agra. View of the Taj in Front of Nootkan (The Light of the World), Wife of the Emperor Akbar, View
+  from the River（Samuel Bourne，1863–70），供同题材作品交错参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Agra. View of the Taj in Front of Nootkan (The Light of the World), Wi](https://photo19c.chenhua.net/photos/1860s/cle-89b25dc5-5c607e4f.jpg)

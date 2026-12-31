@@ -76,17 +76,12 @@ note: '一帧约 1860 年的欧洲风景照片：罗马远景（View of Rome）�
   看这张照片先找天际线里的穹顶与塔楼：罗马的城市轮廓自文艺复兴以来就以穹顶为标志；再看前景与远景的层次——远景照片的功力全在空气透视的处理。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《View of Rome》，作者或署名为作者不详（源站未著录），年代著录为c. 1860。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph of a European landscape circa 1860: View of Rome. The author is unknown, and the source site
-  does not record the photographer. Currently in the collection of the Cleveland Museum of Art, accession number 2012.443,
-  available under CC0.
-
-  The source site does not include a description of the scene; from the title, it is inferred that the scene is a cityscape
-  of Rome - long-distance photos of Rome in the 1860s were mostly taken from a highland perspective: the outline of the ancient
-  city, the dome and the skyline of the square are a standard combination, and the photos often use distan'
-why_here_zh: 《View of Rome》（作者不详（源站未著录），c. 1860）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: View of Rome (作者不详（源站未著录）, c. 1860) adds a 纪实照片 sample to the 欧洲 sequence for comparison across periods, media
-  and visual conventions.
+description_zh: 欧洲的风景题材作品View of Rome（佚名，c. 1860）以纪实照片完成。读这张图时不妨留意主体的安排、背景的衬托，以及纪实照片特有的质感与痕迹。
+description_en: View of Rome (an unknown maker, c. 1860) is a documentary photograph work from Europe on the landscape theme,
+  set with the cosmos works of the sequence. Begin with the overall layout, then move to local detail and surface.
+why_here_zh: 在欧洲序列里，View of Rome（佚名，c. 1860）是纪实照片与风景题材的一件样本；与同地区及跨地域的作品对读，可看出欧洲摄影在年代与媒介上的延续。与跨地域的条目并置时，年代与媒介造成的差异更清楚。
+why_here_en: The Europe sequence keeps View of Rome (an unknown maker, c. 1860) for its documentary photograph handling of
+  the landscape theme; set beside neighbouring periods in the same sequence, both change and continuity come into view.
 story_routes:
 - pilgrimage-trade-colonization
 technique_tags:
@@ -108,14 +103,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated c. 1860, for comparison with related works across periods.
+purpose_en: View of Rome (an unknown maker, c. 1860) joins the Europe sequence as a documentary photograph point of reference
+  on the landscape theme.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为c. 1860，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以View of Rome（佚名，c. 1860）补入欧洲序列，用来观察纪实照片在同一地区不同年代的变化。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![View of Rome](https://photo19c.chenhua.net/photos/1860s/cle-7e4c527e-b0335221.jpg)

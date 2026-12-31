@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:St._Francis_Dam_after_the_1928_failure.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Sepulvedadam.jpg
 chapters:
 - title: 缘起
   text: 水坝建造的目的是满足洛杉矶不断增长的用水需求，形成大型调节与储水水库，并作为洛杉矶引水渠的重要组成部分。坝址位于内华达狮子山内的圣弗朗西斯基托峡谷，距洛杉矶市中心约40英里（64千米），距今的圣塔克拉利塔约10英里（16千米）。然而，由于地基条件不佳及设计缺陷，水坝于完工仅两年后即崩溃。此次溃坝事故终结了威廉·穆赫兰的职业生涯，他当时担任洛杉矶水务与供应局（今洛杉矶水电局）的总经理与总工程师。
@@ -42,9 +44,10 @@ chapters:
     caption: 圣法兰西斯水坝 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 80
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 圣弗朗西斯水坝（英语：St. Francis Dam），又称圣弗朗西斯基托坝（英语：San Francisquito Dam），是一座位于美国加利福尼亚州洛杉矶县北部圣弗朗西斯基托峡谷的重力拱坝，建造期间为1924年至1926年。 1928年，该坝发生溃坝事故，洪水造成至少431人死亡， 被认为是20世纪美国最严重的土木工程灾难之一，也是加利福尼亚州历史上造成第三大生命损失的事件。

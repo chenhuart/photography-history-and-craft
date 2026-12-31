@@ -80,17 +80,13 @@ note: '一张 1918 年 11 月 11 日的纪实照片：美国陆军第 64 团（�
   来源为美国国家档案馆藏品，公有领域。看这张照片先找人物的表情与肢体语言：没有战斗装备的紧绷，取而代之的是松弛与聚集——从战斗到庆祝的转换，就发生在同一支部队身上，这是照片最动人的地方；注意有没有人还穿着战斗装备，那是战争尚未远去的证据。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《US 64th regiment celebrate the Armistice》，作者或署名为U.S. Army，年代著录为1918。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo from November 11, 1918: U.S. Army 64th Regiment (7th Infantry Division) celebrates the
-  news of the armistice. Record from the U.S. National Archives, public domain via Wikimedia Commons; Source: Soldiers celebrating
-  the Armistice, dated November 11, 1918.
-
-  On the morning of November 11, 1918, the Allied Powers and Germany signed an armistice agreement, ending World War I; U.S.
-  troops in France gathered to celebrate when news of the armistice came. The 64th Regiment is part of the 7th Division of
-  the New York National Guard. This photo records the moment when ordinary soldier'
-why_here_zh: 《US 64th regiment celebrate the Armistice》（U.S. Army，1918）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: US 64th regiment celebrate the Armistice (U.S. Army, 1918) adds a 纪实照片 sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: 跨地域的战火题材作品US 64th regiment celebrate the Armistice（U.S. Army，1918）以纪实照片完成。读这张图时不妨留意主体的安排、背景的衬托，以及纪实照片特有的质感与痕迹。
+description_en: U.S. Army's US 64th regiment celebrate the Armistice (1918) renders the war theme in documentary photograph,
+  within the human affairs line of transregional. Note how the view is framed, what is kept and what is left out, and the
+  marks the material leaves.
+why_here_zh: US 64th regiment celebrate the Armistice（U.S. Army，1918）在跨地域序列中的位置由两点决定：纪实照片的媒材身份，以及战火题材上的可比性；与跨地区作品并置，可见摄影传统的流变。
+why_here_en: US 64th regiment celebrate the Armistice was chosen to give the transregional sequence a documentary photograph
+  work on the war theme (U.S. Army, 1918); it reads well against entries from the same region and from other periods.
 story_routes:
 - fresco-mosaic-manuscript
 technique_tags:
@@ -112,14 +108,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1918, for comparison with related works across periods.
+purpose_en: In the transregional sequence, US 64th regiment celebrate the Armistice (U.S. Army, 1918) serves as a documentary
+  photograph example of war imagery.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1918，便于与同地区及跨时段条目对照阅读。
+purpose_zh: US 64th regiment celebrate the Armistice——跨地域序列中的纪实照片条目（1918），供与同地区及跨区域的战火题材作品对读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![US 64th regiment celebrate the Armisti](https://photo20c.chenhua.net/photos/1910s/auto-aee0e73c-0ff85737.jpg)

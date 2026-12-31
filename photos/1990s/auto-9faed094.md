@@ -83,17 +83,12 @@ note: '一帧 1990 年 4 月 25 日的航天影像：哈勃空间望远镜的部
   补充：画面中货舱边缘与望远镜距离极近，望远镜主体清晰，背景为舱内结构；帧出自 NASA 档案，由 IMAX 货舱相机拍摄，摄于部署当日。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《Deployment of the Hubble Space Telescope》，作者或署名为NASA，年代著录为1990。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A spaceflight image from April 25, 1990: the deployment of the Hubble Space Telescope. The source station
-  record states that it was taken by the IMAX Cargo Bay Camera (ICBC) installed in the container on the left side of the Discovery
-  payload bay. The record is signed by NASA and is in the public domain.
-
-  The IMAX cargo bay camera is the "official propaganda machine" of the space shuttle: large format, high resolution, designed
-  for critical moments and theatrical release. The Hubble release was the climax of STS-31. This frame of image came from
-  the same set of equipment as the release moment r'
-why_here_zh: 《Deployment of the Hubble Space Telescope》（NASA，1990）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Deployment of the Hubble Space Telescope (NASA, 1990) adds a 航天影像 sample to the 太空 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: 太空的远方题材作品Deployment of the Hubble Space Telescope（NASA，1990）以航天影像完成。读这张图时不妨留意主体的安排、背景的衬托，以及航天影像特有的质感与痕迹。
+description_en: NASA's Deployment of the Hubble Space Telescope (1990) renders the distance theme in spaceflight image, within
+  the cosmos line of space. Note how the view is framed, what is kept and what is left out, and the marks the material leaves.
+why_here_zh: 在太空的远方题材条目之间，Deployment of the Hubble Space Telescope（NASA，1990）以航天影像的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: Deployment of the Hubble Space Telescope was chosen to give the space sequence a spaceflight image work on the
+  distance theme (NASA, 1990); it reads well against entries from the same region and from other periods.
 story_routes:
 - city-architecture
 technique_tags:
@@ -115,14 +110,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1990, for comparison with related works across periods.
+purpose_en: In the space sequence, Deployment of the Hubble Space Telescope (NASA, 1990) serves as a spaceflight image example
+  of distance imagery.
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1990，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 太空序列的航天影像一栏里添上Deployment of the Hubble Space Telescope（NASA，1990），供同题材作品交错参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Deployment of the Hubble Space Telesco](https://photo20c.chenhua.net/photos/1990s/auto-9faed094-99d496c1.jpg)

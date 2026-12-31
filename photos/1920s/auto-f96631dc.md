@@ -87,17 +87,14 @@ note: '一张 1920 年的棒球肖像照片：克利夫兰队球员 Bill Wambsga
   看这张照片先看队服与姿态——球员肖像的定型姿势（手置背后、下颌微收），是二十年代体育摄影的通用语法；一张肖像里的冠军，是商业体育的起点。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Bill Wambsganss in Cleveland Uniform, 1920 p4014coll27 117 full》，作者或署名为作者不详（源站未著录），年代著录为1920。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1920 baseball portrait of Cleveland player Bill Wambsganss (1894–1985) in uniform. Source site notes: This
-  photo was taken during the season in which he recorded an unassisted three-kill game against Brooklyn; image from the collection
-  of Charles Willard Mears (1874–1942). Unattributed record, released via Wikimedia Commons, public domain.
-
-  The picture is a portrait of a player: the team uniform, posture and face form the main body; the photographer of the portrait
-  is a person in the collection record. The photo has entered public circulation through the sports archive system and belongs
-  to t'
-why_here_zh: 《Bill Wambsganss in Cleveland Uniform, 1920 p4014co》（作者不详（源站未著录），1920）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Bill Wambsganss in Cleveland Uniform, 1920 p4014coll27 117 full (作者不详（源站未著录）, 1920) adds a 纪实照片 sample to the
-  北美 sequence for comparison across periods, media and visual conventions.
+description_zh: Bill Wambsganss in Cleveland Uniform, 1920 p4014coll27 117 full（佚名，1920）收在人间主题之下，北美，纪实照片，面孔题材。它可与同地区及跨年代的面孔题材作品对照，看同一种题材怎样被不同的纪实照片处理。
+description_en: A documentary photograph work from North America, Bill Wambsganss in Cleveland Uniform, 1920 p4014coll27 117
+  full (an unknown maker, 1920) presents the faces theme under the human world. Find where the eye settles first, then see
+  how the documentary photograph surface changes the pace of looking.
+why_here_zh: Bill Wambsganss in Cleveland Uniform, 1920 p4014coll27 117 full（佚名，1920）进入北美序列，补的是纪实照片与面孔题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: Placed in the North America sequence, Bill Wambsganss in Cleveland Uniform, 1920 p4014coll27 117 full (an unknown
+  maker, 1920) adds a documentary photograph sample and a reference point for the faces theme; read with works from the same
+  region and beyond, the thread becomes fuller.
 story_routes:
 - light
 technique_tags:
@@ -119,14 +116,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1920, for comparison with related works across periods.
+purpose_en: Bill Wambsganss in Cleveland Uniform, 1920 p4014coll27 117 full (an unknown maker, 1920) joins the North America
+  sequence as a documentary photograph point of reference on the faces theme.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1920，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Bill Wambsganss in Cleveland Uniform, 1920 p4014coll27 117 full（佚名，1920）是北美序列新收的纪实照片样本，可与人间主题下的其他作品互看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Bill Wambsganss in Cleveland Uniform, 1920 p4014coll27 117 full](https://photo20c.chenhua.net/photos/1920s/auto-f96631dc-de3726cb.jpg)

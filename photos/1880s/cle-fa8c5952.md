@@ -75,17 +75,12 @@ note: '一张约 1880 年代的照片：题名「帕特农神庙景观」（View
   看这张照片先找柱列的残损与脚手架：19 世纪的帕特农尚未经过 20 世纪的大规模修复，断柱与墙体缺口是它「废墟浪漫」的核心；再看天空与山丘的留白—— Braun 的构图总带着风景画的呼吸。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《View of the Parthenon》，作者或署名为Adolphe Braun & Co，年代著录为c. 1880s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo from around the 1880s: titled "View of the Parthenon", a theme of classical ruins in Athens, Greece.
-  Record from Adolphe Braun & Co. (France 1845–1894), now in the collection of the Cleveland Museum of Art, No. 2021.61, open
-  under CC0; the source site is not attached, and the content of the picture is based on the title.
-
-  Braun was the largest photography publishing company in France in the second half of the 19th century: Alps, Greece, Egypt
-  and the ruins of the Near East were all photographed and sold in albumen format to European tourists and scholars on the
-  Grand Tour. The Parthenon'
-why_here_zh: 《View of the Parthenon》（Adolphe Braun & Co，c. 1880s）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: View of the Parthenon (Adolphe Braun & Co, c. 1880s) adds a 纪实照片 sample to the 欧洲 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: 欧洲的风景题材作品View of the Parthenon（Adolphe Braun & Co，c. 1880s）以纪实照片完成。读这张图时不妨留意主体的安排、背景的衬托，以及纪实照片特有的质感与痕迹。
+description_en: View of the Parthenon (Adolphe Braun & Co, c. 1880s) comes from Europe and is made in documentary photograph.
+  It belongs to the landscape theme under the cosmos; read with other entries for differences in composition, light and material.
+why_here_zh: 把View of the Parthenon（Adolphe Braun & Co，c. 1880s）放进欧洲序列，既补纪实照片样本，也给风景题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: View of the Parthenon (Adolphe Braun & Co, c. 1880s) is in the Europe sequence because it turns the landscape
+  theme into a documentary photograph image; read with other entries, differences of period and medium come to the fore.
 story_routes:
 - africa-latinamerica-oceania
 technique_tags:
@@ -107,14 +102,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated c. 1880s, for comparison with related works across periods.
+purpose_en: View of the Parthenon (Adolphe Braun & Co, c. 1880s) joins the Europe sequence as a documentary photograph point
+  of reference on the landscape theme.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为c. 1880s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 欧洲序列的一件纪实照片样本：View of the Parthenon，c. 1880s，可与同地区及跨时段的风景题材作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![View of the Parthenon](https://photo19c.chenhua.net/photos/1880s/cle-fa8c5952-2bd4571a.jpg)

@@ -73,17 +73,14 @@ note: '一张 1866–73 年间的照片：《无题（河流，中国香港的�
   补充：画面为香港的河流，水面与岸线构成主体；观看时先找河流的走向，再看岸线的排布。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于中国图像序列的纪实照片文献《Untitled (River, Hong Kong or Macau, China)》，作者或署名为William Pryor Floyd，年代著录为1866–73。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph from 1866–73: Untitled (River, River in Hong Kong, China). Record signed by British photographer
-  William Pryor Floyd (1834–circa 1900), collected by the Cleveland Museum of Art (No. 2020.235), open to CC0. There is no
-  description attached to the source site, and the picture is based on the title.
-
-  Freud was a practicing photographer in Hong Kong in the 1860s and 1970s. His works cover the street scenes, bays and coastlines
-  of Hong Kong Island. This "river" image belongs to his landscape series. The "or Macau" in the title indicates that the
-  collection cannot completely identify the'
-why_here_zh: 《Untitled (River, Hong Kong or Macau, China)》（William Pryor Floyd，1866–73）为中国序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Untitled (River, Hong Kong or Macau, China) (William Pryor Floyd, 1866–73) adds a 纪实照片 sample to the 中国 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Untitled (River, Hong Kong or Macau, China)（William Pryor Floyd，1866–73）是一件中国纪实照片作品，题材为风景。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: William Pryor Floyd's Untitled (River, Hong Kong or Macau, China) (1866–73) renders the landscape theme in
+  documentary photograph, within the cosmos line of China. Note how the view is framed, what is kept and what is left out,
+  and the marks the material leaves.
+why_here_zh: 在中国序列里，Untitled (River, Hong Kong or Macau, China)（William Pryor Floyd，1866–73）是纪实照片与风景题材的一件样本；与同地区及跨地域的作品对读，可看出中国摄影在年代与媒介上的延续。
+why_here_en: In the China sequence, Untitled (River, Hong Kong or Macau, China) (William Pryor Floyd, 1866–73) serves as an
+  example of documentary photograph and landscape imagery; set against works from the same region and elsewhere, it shows
+  how photography conventions carried on and changed over time.
 story_routes:
 - mountains-landscape
 technique_tags:
@@ -105,14 +102,17 @@ related:
 - curated-chn-1900-a-cantonese-boat-girl-john-thoms-649d5c
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
-purpose_en: Adds a 纪实照片 sample to the 中国 sequence, dated 1866–73, for comparison with related works across periods.
+purpose_en: Untitled (River, Hong Kong or Macau, China) (William Pryor Floyd, 1866–73) joins the China sequence as a documentary
+  photograph point of reference on the landscape theme.
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件纪实照片样本，年代著录为1866–73，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 中国序列的一件纪实照片样本：Untitled (River, Hong Kong or Macau, China)，1866–73，可与同地区及跨时段的风景题材作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Untitled (River, Hong Kong or Macau, China)](https://photo19c.chenhua.net/photos/1860s/cle-1e6bf358-81ea9e95.jpg)

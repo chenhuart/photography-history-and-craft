@@ -88,18 +88,18 @@ note: '一张约 1918 年的新闻照片：巴黎一家伤兵医院的庭院里�
   来源为美国国会图书馆 Prints & Photographs 部门，公有领域。看这张照片先注意演奏者与听者的位置关系：乐队与病床、士兵与音乐的互动，说明照片记录的是战争后方的人性时刻——音乐在这里不是装饰，是疗法；注意乐器类型，那是爵士乐早期的编制形态。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Genuine jazz for the yankee wounded In the courtyard of a Paris hospital for the》，作者或署名为U.S.
-  Army Signal Corps，年代著录为1918。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A circa 1918 press photo: A black U.S. military band, led by Lieutenant James R. Europe, plays for wounded
-  soldiers in the courtyard of a wounded soldiers'' hospital in Paris. The record comes from the U.S. Army Signal Corps, is
-  stored in the Library of Congress (No. LCCN2016651602), and is in the public domain; the source title is "Genuine jazz for
-  the yankee wounded".
-
-  During World War I, the U.S. military set up hospitals for wounded soldiers in France, and band playing was part of the
-  rehabilitation and entertainment; this photo records the scene of a black military band playing for wounded'
-why_here_zh: 《Genuine jazz for the yankee wounded In the courtya》（U.S. Army Signal Corps，1918）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Genuine jazz for the yankee wounded In the courtyard of a Paris hospit (U.S. Army Signal Corps, 1918) adds a
-  纪实照片 sample to the 北美 sequence for comparison across periods, media and visual conventions.
+description_zh: Genuine jazz for the yankee wounded In the courtyard of a Paris hospital for the American wounded, an American
+  negro military band, led by L（U.S. Army Signal Corps，1918）收在世事主题之下，北美，纪实照片，战火题材。它可与同地区及跨年代的战火题材作品对照，看同一种题材怎样被不同的纪实照片处理。
+description_en: Genuine jazz for the yankee wounded In the courtyard of a Paris hospital for the American wounded, an American
+  negro military band, led by L (U.S. Army Signal Corps, 1918) — documentary photograph from North America, war theme, listed
+  under human affairs. Composition, light and material can all serve as entry points for comparison with other works in the
+  sequence.
+why_here_zh: Genuine jazz for the yankee wounded In the courtyard of a Paris hospital for the American wounded, an American
+  negro military band, led by L（U.S. Army Signal Corps，1918）之所以在北美序列里，是因为它把战火题材做成了纪实照片的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: In the North America sequence, Genuine jazz for the yankee wounded In the courtyard of a Paris hospital for the
+  American wounded, an American negro military band, led by L (U.S. Army Signal Corps, 1918) is used as a documentary photograph
+  sample of the war theme; entries from the same region and from elsewhere can be set against it, making shifts in photography
+  tradition visible.
 story_routes:
 - mountains-landscape
 technique_tags:
@@ -121,14 +121,19 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1918, for comparison with related works across periods.
+purpose_en: Genuine jazz for the yankee wounded In the courtyard of a Paris hospital for the American wounded, an American
+  negro military band, led by L (U.S. Army Signal Corps, 1918) joins the North America sequence as a documentary photograph
+  point of reference on the war theme.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1918，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看北美纪实照片在这一时期的样子，可以把Genuine jazz for the yankee wounded In the courtyard of a Paris hospital for the American wounded,
+  an American negro military band, led by L（U.S. Army Signal Corps，1918）与同序列作品对照着读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Genuine jazz for the yankee wounded In the courtyard of a Paris hospital for the American wounded, an American negro military band, led by L](https://photo20c.chenhua.net/photos/1910s/auto-fa939bb8-df6e07b8.jpg)

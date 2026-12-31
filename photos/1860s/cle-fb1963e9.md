@@ -76,18 +76,16 @@ note: '一张 1860 年的纪实照片：北京安定门城墙顶部，英法军�
   看这张照片先找城墙的构造：砖石、垛口与门的形制；再看墙头的人与旗帜——占领的记录，往往藏在这些细节里。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Top of the Wall from Anting Gate, Pekin, taken possession by English and French 》，作者或署名为Felice
-  A. Beato，年代著录为1860。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1860 documentary photo: The top of the Andingmen city wall in Beijing, after the occupation by British
-  and French troops on October 21. Attribution to the Italian-born British photographer Felice A. Beato (1832–1909), now in
-  the collection of the Cleveland Museum of Art (no. 2026.59), open under CC0.
-
-  Beato was the most important battlefield photographer during the Second Opium War: he accompanied the British and French
-  forces to photograph the entire process from Dagu to Beijing, which is one of the earliest extant documentary images of
-  the war. In October 1860, the Allied forces occupied B'
-why_here_zh: 《Top of the Wall from Anting Gate, Pekin, taken pos》（Felice A. Beato，1860）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Top of the Wall from Anting Gate, Pekin, taken possession by English a (Felice A. Beato, 1860) adds a 纪实照片 sample
-  to the 欧洲 sequence for comparison across periods, media and visual conventions.
+description_zh: Top of the Wall from Anting Gate, Pekin, taken possession by English and French Troops, October 21（Felice
+  A. Beato，1860）是欧洲的一件纪实照片作品，题材属街巷，归在人间主题之下。看的时候可留意它怎样安排画面主体、如何处理纪实照片的表面与层次；题名、作者与年代均依来源页著录。
+description_en: Top of the Wall from Anting Gate, Pekin, taken possession by English and French Troops, October 21, made by
+  Felice A. Beato in 1860, is from Europe, in documentary photograph, on the streets theme. It sits within the human world
+  and the Europe sequence, to be read beside works of the same region and of other periods; details follow the source page.
+why_here_zh: Top of the Wall from Anting Gate, Pekin, taken possession by English and French Troops, October 21（Felice A.
+  Beato，1860）被收进欧洲序列，看重的是它的纪实照片质地与街巷题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: Top of the Wall from Anting Gate, Pekin, taken possession by English and French Troops, October 21 was chosen
+  to give the Europe sequence a documentary photograph work on the streets theme (Felice A. Beato, 1860); it reads well against
+  entries from the same region and from other periods.
 story_routes:
 - garden-still-life-seasons
 technique_tags:
@@ -109,14 +107,18 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1860, for comparison with related works across periods.
+purpose_en: Adds a documentary photograph work to the Europe sequence — Top of the Wall from Anting Gate, Pekin, taken possession
+  by English and French Troops, October 21 (Felice A. Beato, 1860) — for comparison with related entries.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1860，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 欧洲序列又多了一件纪实照片：Top of the Wall from Anting Gate, Pekin, taken possession by English and French Troops, October
+  21（Felice A. Beato，1860），可与街巷题材的其他作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Top of the Wall from Anting Gate, Pekin, taken possession by English a](https://photo19c.chenhua.net/photos/1860s/cle-fb1963e9-1447f387.jpg)

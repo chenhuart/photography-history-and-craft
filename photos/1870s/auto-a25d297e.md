@@ -81,16 +81,14 @@ note: '一张 1873 年的肖像照片：法国东方学家与阿拉伯语翻译�
   看这张照片先看面部与姿态：1873 年的 de Slane 已年逾七旬，照片记录的是学者的晚年；再看服装与背景——东方学家肖像常见的书斋元素，是身份布置的一部分；Reutlinger 的肖像，因此也是学术史与出版史的注脚。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Mac Guckin de Slane, William. Ch.Reutlinger. BNF Gallica》，作者或署名为Charles Reutlinger，年代著录为1873。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1873 portrait of French Orientalist and Arabic translator William Mac Guckin de Slane (1801–1878). Record
-  signed by Charles Reutlinger Studio, now in the French National Library (Gallica), open via Wikimedia Commons, public domain.
-
-  The source site record states: Mac Guckin de Slane is a French Orientalist and Arabic translator of Irish descent. The photo
-  was taken by the Reutlinger Studio and belongs to the Image Archive of the National Library of France. Paris in the 1870s
-  was the center of Orientalism: Arabic manuscripts, translations, and collections formed an academic ecosystem. Orienta'
-why_here_zh: 《Mac Guckin de Slane, William. Ch.Reutlinger. BNF G》（Charles Reutlinger，1873）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Mac Guckin de Slane, William. Ch.Reutlinger. BNF Gallica (Charles Reutlinger, 1873) adds a 纪实照片 sample to the
-  跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: 跨地域的人间主题下收有街巷题材的纪实照片作品Mac Guckin de Slane, William. Ch.Reutlinger. BNF Gallica（Charles Reutlinger，1873）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: Charles Reutlinger's Mac Guckin de Slane, William. Ch.Reutlinger. BNF Gallica (1873) renders the streets theme
+  in documentary photograph, within the human world line of transregional. Note how the view is framed, what is kept and what
+  is left out, and the marks the material leaves.
+why_here_zh: 跨地域序列收下Mac Guckin de Slane, William. Ch.Reutlinger. BNF Gallica（Charles Reutlinger，1873），看的是它以纪实照片处理街巷题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: Mac Guckin de Slane, William. Ch.Reutlinger. BNF Gallica was chosen to give the transregional sequence a documentary
+  photograph work on the streets theme (Charles Reutlinger, 1873); it reads well against entries from the same region and
+  from other periods.
 story_routes:
 - city-streets
 technique_tags:
@@ -112,14 +110,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1873, for comparison with related works across periods.
+purpose_en: 'A documentary photograph entry for the transregional sequence: Mac Guckin de Slane, William. Ch.Reutlinger. BNF
+  Gallica (Charles Reutlinger, 1873), set beside works of the same region and period.'
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1873，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Mac Guckin de Slane, William. Ch.Reutlinger. BNF Gallica（Charles Reutlinger，1873）放进跨地域摄影的街巷线索，与同序列的纪实照片作品互相参看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Mac Guckin de Slane, William. Ch.Reutl](https://photo19c.chenhua.net/photos/1870s/auto-a25d297e-1ce02d32.jpg)

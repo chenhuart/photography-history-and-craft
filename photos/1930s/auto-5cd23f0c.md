@@ -80,19 +80,14 @@ note: '一张 1935 年 5 月 27 日的纪实照片：胡佛水坝（当时称 Bo
   1935 年水坝开始蓄水，进水塔与坝体是画面核心；国家档案馆与胡佛总统图书馆的收藏覆盖施工全程，这批照片既是工程档案也是新政视觉史，日期精确到日是其特征。看这张照片先找坝体与峡谷的关系——混凝土坝在峡谷中的尺度；一张照片里的坝，是那个年代国家能力的物证。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Hoover Dam 1935》，作者或署名为U.S. National Archives，年代著录为1935-05-27。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A May 27, 1935 documentary photo of Hoover Dam (then called Boulder Dam) looking downstream from the Arizona
-  side. Image from the U.S. National Archives (No. 31-al21-244), Boulder Canyon. Unattributed record, released via Wikimedia
-  Commons, public domain.
-
-  The main body of the picture is a panoramic view of the dam: the dam body, canyon and reservoir constitute the scene; the
-  series number of the National Archives (31-al21) indicates that this is a systematic project record photo with an accurate
-  date, so the photo is an image part of the construction log.
-
-  In 1935, the Hoover Dam was nearing co'
-why_here_zh: 《Hoover Dam 1935》（U.S. National Archives，1935-05-27）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Hoover Dam 1935 (U.S. National Archives, 1935-05-27) adds a 纪实照片 sample to the 北美 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: Hoover Dam 1935（U.S. National Archives，1935-05-27）是北美的一件纪实照片作品，题材属劳作，归在人间主题之下。看的时候可留意它怎样安排画面主体、如何处理纪实照片的表面与层次；题名、作者与年代均依来源页著录。
+description_en: Hoover Dam 1935 (U.S. National Archives, 1935-05-27) is a documentary photograph work from North America on
+  the labour theme, set with the human world works of the sequence. Begin with the overall layout, then move to local detail
+  and surface.
+why_here_zh: Hoover Dam 1935归入北美序列，着眼点在纪实照片与劳作两个面向：1935-05-27的这件作品可与同序列跨时段条目对照，也让北美摄影的脉络多一个坐标。
+why_here_en: The North America sequence keeps Hoover Dam 1935 (U.S. National Archives, 1935-05-27) for its documentary photograph
+  handling of the labour theme; set beside neighbouring periods in the same sequence, both change and continuity come into
+  view.
 story_routes:
 - gold-screen-decoration
 technique_tags:
@@ -114,14 +109,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1935-05-27, for comparison with related works across periods.
+purpose_en: Hoover Dam 1935 (U.S. National Archives, 1935-05-27) enters the North America sequence as a documentary photograph
+  specimen for comparison across periods.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1935-05-27，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Hoover Dam 1935（U.S. National Archives，1935-05-27）收入北美序列，让纪实照片在这一段年代里有了可比对的一件。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Hoover Dam 1935](https://photo20c.chenhua.net/photos/1930s/auto-5cd23f0c-de103c10.jpg)

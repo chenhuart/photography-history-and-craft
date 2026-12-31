@@ -84,17 +84,14 @@ note: '一张约 1900 年的纪实照片：阿姆斯特丹罗金（Rokin）84 �
   看这张照片先找 Rokin 与 Dam 的方向关系：朝西北看的视角就是老城的地理课；再看两侧的巷道名字——Enge 与 Wijde Kapelsteeg 是老城街名里少数保留下来的历史记忆。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《A T Rooswinkel, Afb OSIM00001004444》，作者或署名为A. T. Rooswinkel，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photograph from around 1900 of the area between 84 and 80 Rokin, Amsterdam, taken by A. T.
-  Rooswinkel, looking northwest towards Dam Square; Enge Kapelsteeg on the left and Wijde Kapelsteeg on the right. Record
-  signed A. T. Rooswinkel, source Wikimedia Commons, public domain, in the Photographs Department of the Amsterdam Municipal
-  Archives.
-
-  Rokin is the core street of the old town of Amsterdam, extending from Central Station to Dam Square; this photo records
-  the street scene of Rojin at the turn of the century: commercial buildings along the street, narrow lanes (Kapelsteeg mean'
-why_here_zh: 《A T Rooswinkel, Afb OSIM00001004444》（A. T. Rooswinkel，1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: A T Rooswinkel, Afb OSIM00001004444 (A. T. Rooswinkel, 1900) adds a 纪实照片 sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: A T Rooswinkel, Afb OSIM00001004444（A. T. Rooswinkel，1900）出自A. T. Rooswinkel之手，跨地域，纪实照片。它属于街巷题材，归在人间主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: A T Rooswinkel, Afb OSIM00001004444 (A. T. Rooswinkel, 1900) comes from a transregional context and is made
+  in documentary photograph. It belongs to the streets theme under the human world; read with other entries for differences
+  in composition, light and material.
+why_here_zh: 在跨地域序列里，A T Rooswinkel, Afb OSIM00001004444（A. T. Rooswinkel，1900）是纪实照片与街巷题材的一件样本；与同地区及跨地域的作品对读，可看出跨地域摄影在年代与媒介上的延续。
+why_here_en: In the transregional sequence, A T Rooswinkel, Afb OSIM00001004444 (A. T. Rooswinkel, 1900) serves as an example
+  of documentary photograph and streets imagery; set against works from the same region and elsewhere, it shows how photography
+  conventions carried on and changed over time.
 story_routes:
 - body
 technique_tags:
@@ -116,14 +113,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Adds A T Rooswinkel, Afb OSIM00001004444 (A. T. Rooswinkel, 1900) to the transregional sequence as a documentary
+  photograph sample for comparison across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 跨地域序列又多了一件纪实照片：A T Rooswinkel, Afb OSIM00001004444（A. T. Rooswinkel，1900），可与街巷题材的其他作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![A T Rooswinkel, Afb OSIM00001004444](https://photo20c.chenhua.net/photos/1900s/auto-ddd283a7-633c7d5f.jpg)

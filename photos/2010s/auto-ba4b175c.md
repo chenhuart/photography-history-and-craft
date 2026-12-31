@@ -79,17 +79,12 @@ note: '一帧 2012 年 8 月的火星影像：好奇号火星车以桅杆相机�
   看这帧影像先找沙与岩石的交界：交界线就是「可行驶」与「不可行驶」的边界——火星车的路线，是从这类画面里画出来的。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《Photograph of Mars by NASA's Curiosity》，作者或署名为NASA，年代著录为2012。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A frame of Mars in August 2012: The Martian surface captured by the Curiosity rover''s Mast Camera (left).
-  The source station record is Martian Sol 3 (05:34:05 UTC on August 9, 2012). The record is signed by NASA/JPL-Caltech/Malvern
-  Space Science Systems. Public domain.
-
-  This frame is in the middle of Sol 3''s panning sequence: the camera continues to rotate, taking in the rocks, sand around
-  the landing site, and the edge of the crater in the distance one by one. This kind of "repeated shooting" would be considered
-  redundant on Earth, but it is necessary on Mars - the terrain must be re-confirmed'
-why_here_zh: 《Photograph of Mars by NASA's Curiosity》（NASA，2012）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Photograph of Mars by NASA's Curiosity (NASA, 2012) adds a 航天影像 sample to the 太空 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: 太空的远方题材作品Photograph of Mars by NASA's Curiosity（NASA，2012）以航天影像完成。读这张图时不妨留意主体的安排、背景的衬托，以及航天影像特有的质感与痕迹。
+description_en: The space work Photograph of Mars by NASA's Curiosity (NASA, 2012) is made in spaceflight image. Note the
+  arrangement of the subject, the setting behind it, and the grain and marks particular to the spaceflight image.
+why_here_zh: 在太空的远方题材条目之间，Photograph of Mars by NASA's Curiosity（NASA，2012）以航天影像的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: Photograph of Mars by NASA's Curiosity was chosen to give the space sequence a spaceflight image work on the
+  distance theme (NASA, 2012); it reads well against entries from the same region and from other periods.
 story_routes:
 - rock-to-canvas
 technique_tags:
@@ -111,14 +106,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 2012, for comparison with related works across periods.
+purpose_en: 'A spaceflight image entry for the space sequence: Photograph of Mars by NASA''s Curiosity (NASA, 2012), set beside
+  works of the same region and period.'
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为2012，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 太空序列的航天影像一栏里添上Photograph of Mars by NASA's Curiosity（NASA，2012），供同题材作品交错参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Photograph of Mars by NASA's Curiosity](https://photo21c.chenhua.net/photos/2010s/auto-ba4b175c-dcbb352c.jpg)

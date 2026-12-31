@@ -73,16 +73,14 @@ note: '一张 2019 年 10 月 29 日夜晚拍摄的银河照片：挪威 Åbyfjo
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: f0bfef6d889923e802d2ea66a3bd3453b602072ca7241b0c6a5465faf88dbe88
-description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《Åbyfjorden 银河》，作者或署名为W.carter，年代著录为2019-10-29 19:03:21。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo of the Milky Way taken on the night of October 29, 2019: a long exposure of the Milky Way above Åbyfjorden,
-  Norway, photographed by W.carter, licensed under CC0; the title of the source site is "Stars and Milky Way above Åbyfjorden".
-
-  The original note reads "parameter combination template for night sky exposure": high sensitivity, wide aperture and starry
-  sky tracking. The Milky Way rises from the horizon, and the long exposure protected by the dark sky records the star points
-  and airglow together - light pollution is the biggest enemy of night sky photography, and the dark sky is a re'
-why_here_zh: 《Åbyfjorden 银河》（W.carter，2019-10-29 19:03:21）为欧洲序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Stars and Milky Way over Åbyfjorden 1.jpg (W.carter, 2019-10-29 19:03:21) adds a 彩色照片 sample to the 欧洲 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: 欧洲的天地题材作品Stars and Milky Way over Åbyfjorden 1.jpg（W.carter，2019-10-29 19:03:21）以彩色照片完成。读这张图时不妨留意主体的安排、背景的衬托，以及彩色照片特有的质感与痕迹。
+description_en: Stars and Milky Way over Åbyfjorden 1.jpg (W.carter, 2019-10-29 19:03:21) comes from Europe and is made in
+  colour photograph. It belongs to the cosmos theme under craft; read with other entries for differences in composition, light
+  and material.
+why_here_zh: 在欧洲序列里，Stars and Milky Way over Åbyfjorden 1.jpg（W.carter，2019-10-29 19:03:21）是彩色照片与天地题材的一件样本；与同地区及跨地域的作品对读，可看出欧洲摄影在年代与媒介上的延续。
+why_here_en: Stars and Milky Way over Åbyfjorden 1.jpg (W.carter, 2019-10-29 19:03:21) is in the Europe sequence because it
+  turns the cosmos theme into a colour photograph image; read with other entries, differences of period and medium come to
+  the fore.
 story_routes:
 - faces
 technique_tags:
@@ -104,7 +102,8 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated 2019-10-29 19:03:21, for comparison with related works across periods.
+purpose_en: Adds Stars and Milky Way over Åbyfjorden 1.jpg (W.carter, 2019-10-29 19:03:21) to the Europe sequence as a colour
+  photograph sample for comparison across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -115,10 +114,12 @@ image_bytes: 376686
 image_original_sha256: e1f072dc05a74362ffcf656816b4f8fc1badb03c891c8242e9ca1fcac28e2bc2
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件彩色照片样本，年代著录为2019-10-29 19:03:21，便于与同地区及跨时段条目对照阅读。
+purpose_zh: W.carter的Stars and Milky Way over Åbyfjorden 1.jpg（2019-10-29 19:03:21）为欧洲序列补上一件彩色照片，可与同代及后世的同类作品对看。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

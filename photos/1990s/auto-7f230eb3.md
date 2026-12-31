@@ -81,17 +81,14 @@ note: '一帧 1990 年 4 月 24 日的航天影像：「发现号」轨道器（
   补充：画面中发射台塔架清晰，烟柱浓密，机身稳离台；帧编号 STS031-S-064，出自 NASA 档案影像。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《STS-31 Discovery, Orbiter Vehicle (OV) 103, lifts off from KSC LC Pad 39B》，作者或署名为NASA，年代著录为1990-04-24。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A space image from April 24, 1990: the Discovery orbiter (OV-103) lifted off from launch pad 39B at the Kennedy
-  Space Center, STS-31 mission, number STS031-S-064. The source station record states that the official launch time was 8
-  hours, 33 minutes and 51.0492 seconds (Eastern Daylight Time). It was crewed by five senior astronauts: Shriver, Bolden
-  Jr., McCandless, Sullivan and Hawley. The Hubble Space Telescope was carried on board. The record is signed NASA and is
-  in the public domain.
-
-  The horizontal view of the launch image is a standard record of the orbiter''s onboard camera or ground cam'
-why_here_zh: 《STS-31 Discovery, Orbiter Vehicle (OV) 103, lifts 》（NASA，1990-04-24）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: STS-31 Discovery, Orbiter Vehicle (OV) 103, lifts off from KSC LC Pad  (NASA, 1990-04-24) adds a 航天影像 sample
-  to the 太空 sequence for comparison across periods, media and visual conventions.
+description_zh: STS-31 Discovery, Orbiter Vehicle (OV) 103, lifts off from KSC LC Pad 39B由NASA作于1990-04-24，太空，航天影像，远方题材。它被放进天地主题与太空序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: STS-31 Discovery, Orbiter Vehicle (OV) 103, lifts off from KSC LC Pad 39B, made by NASA in 1990-04-24, is
+  from space, in spaceflight image, on the distance theme. It sits within the cosmos and the space sequence, to be read beside
+  works of the same region and of other periods; details follow the source page.
+why_here_zh: NASA的STS-31 Discovery, Orbiter Vehicle (OV) 103, lifts off from KSC LC Pad 39B（1990-04-24）出现在太空序列，凭的是航天影像的质地与远方的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。
+why_here_en: Placed in the space sequence, STS-31 Discovery, Orbiter Vehicle (OV) 103, lifts off from KSC LC Pad 39B (NASA,
+  1990-04-24) adds a spaceflight image sample and a reference point for the distance theme; read with works from the same
+  region and beyond, the thread becomes fuller.
 story_routes:
 - faces
 technique_tags:
@@ -113,14 +110,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1990-04-24, for comparison with related works across periods.
+purpose_en: STS-31 Discovery, Orbiter Vehicle (OV) 103, lifts off from KSC LC Pad 39B (NASA, 1990-04-24) is added to the space
+  sequence for its spaceflight image treatment of the distance theme.
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1990-04-24，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 太空序列的航天影像一栏里添上STS-31 Discovery, Orbiter Vehicle (OV) 103, lifts off from KSC LC Pad 39B（NASA，1990-04-24），供同题材作品交错参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![STS-31 Discovery, Orbiter Vehicle (OV) 103, lifts off from KSC LC Pad 39B](https://photo20c.chenhua.net/photos/1990s/auto-7f230eb3-31b1a2e1.jpg)

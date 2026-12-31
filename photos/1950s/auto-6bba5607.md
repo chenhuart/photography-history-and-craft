@@ -82,19 +82,13 @@ note: '一张约 1950 年的哈瓦那明信片：格兰美洲酒店（Hotel Gran
   看这张明信片先看正面图：酒店立面的印刷风格、街角的位置标注——一张酒店明信片，就是 1950 年哈瓦那接待业的门面——街角的方位在图上一目了然。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于中南美图像序列的明信片文献《Havana - Gran America Hotel》，作者或署名为Hotel "Gran America", Havana，年代著录为1950。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A circa 1950 Havana postcard: Hotel Gran America, photomechanical print, divided back, self-published by
-  the hotel. The original site record states its location: the junction of Industry Street and Barcelona Street (Industria,
-  esq. Barcelona street).
-
-  Record signed Hotel "Gran America", Havana (publisher), the image is a digital scan of the postcard, opened through Wikimedia
-  Commons, and is in the public domain.
-
-  In 1950, the hotel industry in Havana was booming. The Grand America Hotel was located at the junction of Industrial Street
-  and Barcelona Street. Streets in Havana were often named afte'
-why_here_zh: 《Havana - Gran America Hotel》（Hotel "Gran America", Havana，1950）为中南美序列提供一件明信片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Havana - Gran America Hotel (Hotel "Gran America", Havana, 1950) adds a 明信片 sample to the 中南美 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Havana - Gran America Hotel（Hotel "Gran America", Havana，1950）出自Hotel "Gran America", Havana之手，中南美，明信片。它属于街巷题材，归在人间主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: The Central and South America work Havana - Gran America Hotel (Hotel "Gran America", Havana, 1950) is made
+  in postcard. Note the arrangement of the subject, the setting behind it, and the grain and marks particular to the postcard.
+why_here_zh: Havana - Gran America Hotel（Hotel "Gran America", Havana，1950）被收进中南美序列，看重的是它的明信片质地与街巷题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: Placed in the Central and South America sequence, Havana - Gran America Hotel (Hotel "Gran America", Havana,
+  1950) adds a postcard sample and a reference point for the streets theme; read with works from the same region and beyond,
+  the thread becomes fuller.
 story_routes:
 - city-streets
 technique_tags:
@@ -116,14 +110,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 明信片 sample to the 中南美 sequence, dated 1950, for comparison with related works across periods.
+purpose_en: In the Central and South America sequence, Havana - Gran America Hotel (Hotel "Gran America", Havana, 1950) serves
+  as a postcard example of streets imagery.
 collection_tier: core
-purpose_zh: 为中南美图像序列补充一件明信片样本，年代著录为1950，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Havana - Gran America Hotel（Hotel "Gran America", Havana，1950）在中南美序列中占一个明信片的位置，便于比较同题材作品的构图与材料。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Havana - Gran America Hotel](https://photo20c.chenhua.net/photos/1950s/auto-6bba5607-6bac8279.jpg)

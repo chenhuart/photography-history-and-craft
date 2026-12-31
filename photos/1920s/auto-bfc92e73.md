@@ -86,17 +86,14 @@ note: '一张 1925 年的新闻照片：英国戴维特里（Daventry）的 5XX 
   看这张照片先找双桅天线与机房——两根杆子撑起的不只是信号，还有跨大西洋媒体竞争的开局；照片里的天线高度，就是那个年代的传播野心。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《British radio station 5XX, 1925 photo by Kadel & Herbert》，作者或署名为Kadel & Herbert，年代著录为1925。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1925 press photo of radio station 5XX in Daventry, England. Photography from Kadel & Herbert Photo Agency;
-  source site citation: The station has a power of 25 kilowatts and is located at about 600 feet above sea level. Two 500-foot-tall
-  mast antennas will soon allow "John Bull" and "Uncle Sam" to broadcast entertainment programs to each other. Open domain
-  via Wikimedia Commons.
-
-  The main body of the picture is the radio station facilities: two towering mast antennas and computer room buildings; the
-  photo agency''s captions combine technical parameters with anthropomorphic narratives (John Bull'
-why_here_zh: 《British radio station 5XX, 1925 photo by Kadel & H》（Kadel & Herbert，1925）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: British radio station 5XX, 1925 photo by Kadel & Herbert (Kadel & Herbert, 1925) adds a 纪实照片 sample to the 欧洲
-  sequence for comparison across periods, media and visual conventions.
+description_zh: British radio station 5XX, 1925 photo by Kadel & Herbert（Kadel & Herbert，1925）出自Kadel & Herbert之手，欧洲，纪实照片。它属于街巷题材，归在人间主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: British radio station 5XX, 1925 photo by Kadel & Herbert, made by Kadel & Herbert in 1925, is from Europe,
+  in documentary photograph, on the streets theme. It sits within the human world and the Europe sequence, to be read beside
+  works of the same region and of other periods; details follow the source page.
+why_here_zh: 在欧洲的街巷题材条目之间，British radio station 5XX, 1925 photo by Kadel & Herbert（Kadel & Herbert，1925）以纪实照片的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: Placed in the Europe sequence, British radio station 5XX, 1925 photo by Kadel & Herbert (Kadel & Herbert, 1925)
+  adds a documentary photograph sample and a reference point for the streets theme; read with works from the same region and
+  beyond, the thread becomes fuller.
 story_routes:
 - workshop-workshop-collector
 technique_tags:
@@ -118,14 +115,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1925, for comparison with related works across periods.
+purpose_en: 'A documentary photograph entry for the Europe sequence: British radio station 5XX, 1925 photo by Kadel & Herbert
+  (Kadel & Herbert, 1925), set beside works of the same region and period.'
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1925，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进欧洲序列的纪实照片：British radio station 5XX, 1925 photo by Kadel & Herbert（Kadel & Herbert，1925），与同一脉络的其他条目互相参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![British radio station 5XX, 1925 photo by Kadel & Herbert](https://photo20c.chenhua.net/photos/1920s/auto-bfc92e73-384ad4ed.jpg)

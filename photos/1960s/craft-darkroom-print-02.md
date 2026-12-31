@@ -7,7 +7,7 @@ review_status: clean
 title: Photographic darkroom, probably Geoff Charles's darkroom, Bangor (1532104).jpg
 title_zh: 班戈的摄影暗房
 year: 1969
-date_label: 1 December 1969 date QS:P571,+1969-12-01T00:00:00Z/11
+date_label: '1969-12-01'
 era: 20世纪
 kind: 当代
 theme: 技艺
@@ -67,15 +67,14 @@ note: '一张 1969 年 12 月 1 日英国班戈（Bangor）摄影暗房的照片
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: dbf43748c01dd664681abd84ab50e9380c925dadd652b722e2c09c4e9de0c7b9
-description_zh: 本页是一件收录于欧洲图像序列的摄影文献《班戈的摄影暗房》，作者或署名为Geoff Charles，年代著录为1 December 1969 date QS:P571,+1969-12-01。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph of the Photographic Darkroom in Bangor, England, December 1, 1969: Attribution to Geoff Charles
-  (1923–2005), from the Britannia Gallery (No. 1532104), from Wikimedia Commons, licensed under CC BY-SA 4.0. The picture
-  shows the standard configuration of a darkroom: the enlarger, developing disk and safe light all have their own places -
-  Charles is a geologist and amateur photographer, and his darkroom is the epitome of post-war amateur photography. The standard
-  configuration of an amateur darkroom is not luxurious, but the optical path of the enlarger, the order of chemical solution'
-why_here_zh: 《班戈的摄影暗房》（Geoff Charles，1 December 1969 date QS:P571,+1969-12-01T00:00:00Z/11）为欧洲序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Photographic darkroom, probably Geoff Charles's darkroom, Bangor (1532 (Geoff Charles, 1 December 1969 date QS:P571,+1969-12-01T00:00:00Z/11)
-  adds a 摄影 sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+description_zh: Photographic darkroom, probably Geoff Charles's darkroom, Bangor (1532104).jpg由Geoff Charles作于1969，欧洲，摄影，技艺题材。它被放进技艺主题与欧洲序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: Photographic darkroom, probably Geoff Charles's darkroom, Bangor (1532104).jpg (Geoff Charles, 1969) is a
+  photography work from Europe on the 技艺 theme, set with the craft works of the sequence. Begin with the overall layout, then
+  move to local detail and surface.
+why_here_zh: 在欧洲序列里，Photographic darkroom, probably Geoff Charles's darkroom, Bangor (1532104).jpg（Geoff Charles，1969）是摄影与技艺题材的一件样本；与同地区及跨地域的作品对读，可看出欧洲摄影在年代与媒介上的延续。
+why_here_en: Photographic darkroom, probably Geoff Charles's darkroom, Bangor (1532104).jpg was chosen to give the Europe
+  sequence a photography work on the 技艺 theme (Geoff Charles, 1969); it reads well against entries from the same region and
+  from other periods.
 story_routes:
 - baroque-global
 technique_tags:
@@ -97,8 +96,8 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 摄影 sample to the 欧洲 sequence, dated 1 December 1969 date QS:P571,+1969-12-01T00:00:00Z/11, for comparison
-  with related works across periods.
+purpose_en: Within the Europe sequence, Photographic darkroom, probably Geoff Charles's darkroom, Bangor (1532104).jpg (Geoff
+  Charles, 1969) provides a photography point of comparison on the 技艺 theme.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 20century
@@ -109,10 +108,13 @@ image_bytes: 309718
 image_original_sha256: 0e72364334629e0dd478d58fc580669b96832b10560f7b6f1d4914dd892db67f
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件摄影样本，年代著录为1 December 1969 date QS:P571,+1969-12-01T00:00:00Z/11，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看欧洲摄影在这一时期的样子，可以把Photographic darkroom, probably Geoff Charles's darkroom, Bangor (1532104).jpg（Geoff Charles，1969）与同序列作品对照着读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+date_label_en: '1969-12-01'
 ---
 
 

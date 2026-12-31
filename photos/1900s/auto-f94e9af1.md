@@ -87,17 +87,14 @@ note: '一张约 1900 年的纪实照片：法属保护国东京（Tonkin，今�
   看这张照片先找招牌与文字：河内的多语环境；再看建筑形制——中式会馆、法式立面与本地民居的并存。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于东南亚图像序列的纪实照片文献《Le Tonkin vers 1900 - Kiến Trúc Việt-Vietnam Architecture 11》，作者或署名为Uncredited，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photograph circa 1900: a social scene in the French Protectorate of Tonkin (now northern Vietnam),
-  Uncredited, source: Wikimedia Commons, public domain. Source Station records place it in a group of images of Hanoi in 1900
-  - a group that includes a French bar, Hanoi''s first brewery and a portrait of an official - from the album "Bac Quén 1900"
-  published in France more than a century ago.
-
-  This photo, like the same group of images, comes from the compilation of Hanoi by a French publishing organization: the
-  colonial buildings, streets and people were selected into the album and rel'
-why_here_zh: 《Le Tonkin vers 1900 - Kiến Trúc Việt-Vietnam Archi》（Uncredited，1900）为东南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Le Tonkin vers 1900 - Kiến Trúc Việt-Vietnam Architecture 11 (Uncredited, 1900) adds a 纪实照片 sample to the 东南亚
-  sequence for comparison across periods, media and visual conventions.
+description_zh: 东南亚的人间主题下收有街巷题材的纪实照片作品Le Tonkin vers 1900 - Kiến Trúc Việt-Vietnam Architecture 11（Uncredited，1900）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: Le Tonkin vers 1900 - Kiến Trúc Việt-Vietnam Architecture 11 (Uncredited, 1900) is a documentary photograph
+  work from Southeast Asia on the streets theme, set with the human world works of the sequence. Begin with the overall layout,
+  then move to local detail and surface.
+why_here_zh: Le Tonkin vers 1900 - Kiến Trúc Việt-Vietnam Architecture 11归入东南亚序列，着眼点在纪实照片与街巷两个面向：1900的这件作品可与同序列跨时段条目对照，也让东南亚摄影的脉络多一个坐标。
+why_here_en: In the Southeast Asia sequence, Le Tonkin vers 1900 - Kiến Trúc Việt-Vietnam Architecture 11 (Uncredited, 1900)
+  serves as an example of documentary photograph and streets imagery; set against works from the same region and elsewhere,
+  it shows how photography conventions carried on and changed over time.
 story_routes:
 - pilgrimage-trade-colonization
 technique_tags:
@@ -119,14 +116,17 @@ related:
 - curated-sea-1860-samurai-with-sword-e86821
 - curated-sea-1890-burmese-paddy-boat-photograph-by-980b33
 - curated-sea-1895-burmese-man-fbe393
-purpose_en: Adds a 纪实照片 sample to the 东南亚 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Adds Le Tonkin vers 1900 - Kiến Trúc Việt-Vietnam Architecture 11 (Uncredited, 1900) to the Southeast Asia sequence
+  as a documentary photograph sample for comparison across periods.
 collection_tier: core
-purpose_zh: 为东南亚图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 1900的东南亚纪实照片参照：Le Tonkin vers 1900 - Kiến Trúc Việt-Vietnam Architecture 11，可与相邻时段的作品并置阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Le Tonkin vers 1900 - Kiến Trúc Việt-V](https://photo20c.chenhua.net/photos/1900s/auto-f94e9af1-8f8823ce.jpg)

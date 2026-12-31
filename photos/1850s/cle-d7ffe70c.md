@@ -76,18 +76,18 @@ note: '一张约 1856 年拍摄、1862 年印制的照片：题名记录了图�
   看这张图版先找面部肌肉的收缩形态：迪尚纳的镜头不美，但诚实——疼痛与痉挛被凝固成编号 45 的医学事实，照片在这里是听诊器的延伸。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: '本页是一件收录于跨地域图像序列的纪实照片文献《Figure 45: Contraction électrique forte des triangulaires des lèvres et des sour》，作者或署名为Guillaume-Benjamin-Amand
-  Duchenne，年代著录为c. 1856, printed 1862。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。'
-description_en: 'A photo taken around 1856 and printed in 1862: the title records the identity of the plate - "Figure 45:
-  Strong electrical contraction of the deltoid muscles of the lips and eyebrows: pain and spasm". The main subject of the
-  picture is a record of an experiment using electrical stimulation of facial muscles. Recorded as Guillaume-Benjamin-Amand
-  Duchenne, de Boulogne (1806–1875), French neurologist, Cleveland Museum of Art, No. 2018.7, open to CC0.
-
-  Deschanel is an unavoidable name in the history of neurology: he used electric current to stimulate muscles to map facial
-  expressions, and used this'
-why_here_zh: '《Figure 45: Contraction électrique forte des triang》（Guillaume-Benjamin-Amand Duc，c. 1856, printed 1862）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。'
-why_here_en: 'Figure 45: Contraction électrique forte des triangulaires des lèvres e (Guillaume-Benjamin-Amand Duchenne, c.
-  1856, printed 1862) adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.'
+description_zh: 'Guillaume-Benjamin-Amand Duchenne的Figure 45: Contraction électrique forte des triangulaires des lèvres et
+  des sourciliers: douleur et déspoir（c. 1856, printed 1862）以纪实照片呈现街巷题材，属于跨地域的人间一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。'
+description_en: 'Guillaume-Benjamin-Amand Duchenne''s Figure 45: Contraction électrique forte des triangulaires des lèvres
+  et des sourciliers: douleur et déspoir (c. 1856, printed 1862) renders the streets theme in documentary photograph, within
+  the human world line of transregional. Note how the view is framed, what is kept and what is left out, and the marks the
+  material leaves.'
+why_here_zh: '选入Figure 45: Contraction électrique forte des triangulaires des lèvres et des sourciliers: douleur et déspoir，是为了给跨地域序列的街巷题材补一件纪实照片（Guillaume-Benjamin-Amand
+  Duchenne，c. 1856, printed 1862）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。'
+why_here_en: 'In the transregional sequence, Figure 45: Contraction électrique forte des triangulaires des lèvres et des sourciliers:
+  douleur et déspoir (Guillaume-Benjamin-Amand Duchenne, c. 1856, printed 1862) serves as an example of documentary photograph
+  and streets imagery; set against works from the same region and elsewhere, it shows how photography conventions carried
+  on and changed over time.'
 story_routes:
 - light
 technique_tags:
@@ -109,15 +109,19 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated c. 1856, printed 1862, for comparison with related works across
-  periods.
+purpose_en: 'Figure 45: Contraction électrique forte des triangulaires des lèvres et des sourciliers: douleur et déspoir (Guillaume-Benjamin-Amand
+  Duchenne, c. 1856, printed 1862) enters the transregional sequence as a documentary photograph specimen for comparison across
+  periods.'
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为c. 1856, printed 1862，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 'Figure 45: Contraction électrique forte des triangulaires des lèvres et des sourciliers: douleur et déspoir（Guillaume-Benjamin-Amand
+  Duchenne，c. 1856, printed 1862）在跨地域序列中占一个纪实照片的位置，便于比较同题材作品的构图与材料。'
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Figure 45: Contraction électrique forte des triangulaires des lèvres e](https://photo19c.chenhua.net/photos/1850s/cle-d7ffe70c-d778413f.jpg)

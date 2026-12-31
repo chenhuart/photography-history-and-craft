@@ -72,17 +72,14 @@ note: '一张约 1882 至 1887 年间的纪实照片：内穆奇（Neemuch）教
   1880 年代摄影的难题，曝光不足与暗角常使画面偏暗，这反而成为辨认那个年代室内照的特征。看这张照片先找光从哪扇窗进来：内景影像的纵深全靠自然光，暗部里藏着的结构比亮部更多——暗处的细节是检验老照片的入口。暗处的细节，正是检验那个年代室内照的入口。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Interior of Church, Neemuch (recto, right)》，作者或署名为Raja Deen Dayal，年代著录为c. 1882–87。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Documentary photo from around 1882 to 1887: Interior of the Neemuch church, front right. Record signed as
-  Raja Deen Dayal (1844–1905), now in the collection of the Cleveland Museum of Art (No. 2023.121.4.1), open to CC0.
-
-  Most of the Indian resident churches in the 19th century were built with funding from the church or the garrison. The interior
-  furnishings - benches, pulpits, and altars - were the core places of the religious life of the colonial community. Deen
-  Dayal recorded the interiors along with the resident buildings when photographing them. Therefore, the church images have
-  the value'
-why_here_zh: 《Interior of Church, Neemuch (recto, right)》（Raja Deen Dayal，c. 1882–87）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Interior of Church, Neemuch (recto, right) (Raja Deen Dayal, c. 1882–87) adds a 纪实照片 sample to the 南亚 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Interior of Church, Neemuch (recto, right)由Raja Deen Dayal作于c. 1882–87，南亚，纪实照片，街巷题材。它被放进人间主题与南亚序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: Interior of Church, Neemuch (recto, right) (Raja Deen Dayal, c. 1882–87) — documentary photograph from South
+  Asia, streets theme, listed under the human world. Composition, light and material can all serve as entry points for comparison
+  with other works in the sequence.
+why_here_zh: Interior of Church, Neemuch (recto, right)（Raja Deen Dayal，c. 1882–87）进入南亚序列，补的是纪实照片与街巷题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: 'Interior of Church, Neemuch (recto, right) (Raja Deen Dayal, c. 1882–87) joins the South Asia sequence because
+  it pairs documentary photograph with the streets theme: it can be read against entries from other periods and other regions
+  alike.'
 story_routes:
 - light
 technique_tags:
@@ -104,14 +101,17 @@ related:
 - aic-darjeeling-india-1860
 - cma-bullock-cart-delhi-1863
 - cma-shimla-and-the-taj-mahal-1860
-purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated c. 1882–87, for comparison with related works across periods.
+purpose_en: Interior of Church, Neemuch (recto, right) (Raja Deen Dayal, c. 1882–87) takes a documentary photograph spot in
+  the South Asia sequence, linking works of the same region across periods.
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为c. 1882–87，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Interior of Church, Neemuch (recto, right)（Raja Deen Dayal，c. 1882–87）是南亚序列新收的纪实照片样本，可与人间主题下的其他作品互看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Interior of Church, Neemuch (recto, right)](https://photo19c.chenhua.net/photos/1880s/cle-4bfaa838-c53537d6.jpg)

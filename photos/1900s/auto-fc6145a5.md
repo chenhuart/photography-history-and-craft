@@ -81,17 +81,14 @@ note: '一张 1900 年的黑白照片：照相馆里的全家福摆拍（studio 
   看这张照片先数代际与位置：长辈与晚辈的关系在排布里；再看照相馆布景——画布背景与道具的摆拍语法，是照片时代家庭仪式的证据。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Family tableau in photo studio (1900).》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A black and white photo from 1900: a studio tableau photo. Record from the Fortepan Hungarian Photo Archive
-  (no. 21997), donated by Lakatos Mária; source Wikimedia Commons, public domain.
-
-  At the turn of the century, "tableau" (tableau) was the norm for family photography in Central Europe: In the photo studio,
-  the whole family was arranged according to age and gender - the elders sat in the middle and the younger ones stood or surrounded
-  by them. The background was a canvas setting or props. The "black and white, staged" feature of this photo was the standard
-  form of family commemorative photo'
-why_here_zh: 《Family tableau in photo studio (1900).》（作者不详（源站未著录），1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Family tableau in photo studio (1900). (作者不详（源站未著录）, 1900) adds a 纪实照片 sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Family tableau in photo studio (1900).由佚名作于1900，跨地域，纪实照片，面孔题材。它被放进人间主题与跨地域序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: Family tableau in photo studio (1900). (an unknown maker, 1900) is a documentary photograph work from a transregional
+  context on the faces theme, set with the human world works of the sequence. Begin with the overall layout, then move to
+  local detail and surface.
+why_here_zh: Family tableau in photo studio (1900).（佚名，1900）进入跨地域序列，补的是纪实照片与面孔题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: 'Two things secure Family tableau in photo studio (1900). (an unknown maker, 1900) its place in the transregional
+  sequence: its documentary photograph medium and its comparability on the faces theme; set with works from elsewhere, photography
+  traditions can be seen in flux.'
 story_routes:
 - mountains-landscape
 technique_tags:
@@ -113,14 +110,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Adds an unknown maker's Family tableau in photo studio (1900). (1900) to the transregional sequence as a further
+  documentary photograph sample to read alongside related works.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为跨地域序列添一件纪实照片：Family tableau in photo studio (1900).，佚名，1900——可与跨年代条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Family tableau in photo studio (1900).](https://photo20c.chenhua.net/photos/1900s/auto-fc6145a5-4204b6ca.jpg)

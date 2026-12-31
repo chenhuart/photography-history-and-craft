@@ -86,17 +86,13 @@ note: '一张约 1900 年的纪实照片：摩洛哥卡萨布兰卡（Casablanca
   看这张照片先看残存墙体的砌法与残损程度，再想「殖民神话」这个书名——遗迹既是被记录的对象，也是城市叙事的一部分。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Remains of the Portuguese prison c. 1900》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo circa 1900 of the remains of a Portuguese prison in Casablanca, Morocco, by unknown author.
-  Image is in the public domain via Wikimedia Commons. The source site notes the source as "Casablanca: Colonial Myths and
-  Architectural Ventures" co-authored by Cohen and Eleb.
-
-  Casablanca was just a small port on the Atlantic coast at the end of the 19th century. After the Lisbon earthquake in 1755,
-  the Portuguese occupied and left a stronghold here. The "Portuguese prison" refers to the remnants of this early colonial
-  trace. These ruins were in ruins around 1900, and the photographs'
-why_here_zh: 《Remains of the Portuguese prison c. 1900》（作者不详（源站未著录），1900）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Remains of the Portuguese prison c. 1900 (作者不详（源站未著录）, 1900) adds a 纪实照片 sample to the 欧洲 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: 作为欧洲的一件纪实照片，Remains of the Portuguese prison c. 1900（佚名，1900）把街巷题材放在人间主题里呈现。看画面时可先找到视线落点，再看纪实照片的材质怎样改变观看的节奏。
+description_en: Remains of the Portuguese prison c. 1900 (an unknown maker, 1900) — documentary photograph from Europe, streets
+  theme, listed under the human world. Composition, light and material can all serve as entry points for comparison with other
+  works in the sequence.
+why_here_zh: 把Remains of the Portuguese prison c. 1900（佚名，1900）放进欧洲序列，既补纪实照片样本，也给街巷题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: Remains of the Portuguese prison c. 1900 was chosen to give the Europe sequence a documentary photograph work
+  on the streets theme (an unknown maker, 1900); it reads well against entries from the same region and from other periods.
 story_routes:
 - africa-latinamerica-oceania
 technique_tags:
@@ -118,14 +114,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Remains of the Portuguese prison c. 1900 (an unknown maker, 1900) takes a documentary photograph spot in the Europe
+  sequence, linking works of the same region across periods.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Remains of the Portuguese prison c. 1900（1900）放在欧洲人间主题下，作为纪实照片样本与同序列作品互参。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Remains of the Portuguese prison c. 19](https://photo20c.chenhua.net/photos/1900s/auto-7498ab8d-52797b19.jpg)

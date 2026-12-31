@@ -75,17 +75,14 @@ note: '一张 1870–80 年代的照片：「不列颠士兵、乘担架轿者�
   看这张照片先排人物：士兵、轿中被抬者、劳工的位置与视线方向——三类人物同框却不互动，这种「并置而不交流」正是殖民现场影像的典型结构；再看轿的形制，那是判断地点与年代的关键物证。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Untitled (British soldiers, man on palequin, and indgenous workers, recto)》，作者或署名为作者不详（源站未著录），年代著录为1870s-1880s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph from the 1870s–1880s: "British soldiers, stretcher bearers and native laborers (front)" - untitled
-  group photo. Record author unknown (original site undocumented), sourced from Cleveland Museum of Art, collection number
-  2022.424.a, CC0 1.0 open. The source station is recorded in a simplified form, and the pictures are described in a condensed
-  manner according to the title.
-
-  The title describes the three types of characters in the picture: British soldiers, people sitting in palequins (a kind
-  of covered litter), and local laborers. This combination is often seen in the colonial cont'
-why_here_zh: 《Untitled (British soldiers, man on palequin, and i》（作者不详（源站未著录），1870s-1880s）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Untitled (British soldiers, man on palequin, and indgenous workers, re (作者不详（源站未著录）, 1870s-1880s) adds a 纪实照片
-  sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+description_zh: 作为欧洲的一件纪实照片，Untitled (British soldiers, man on palequin, and indgenous workers, recto)（佚名，1870s-1880s）把战火题材放在世事主题里呈现。看画面时可先找到视线落点，再看纪实照片的材质怎样改变观看的节奏。
+description_en: The Europe work Untitled (British soldiers, man on palequin, and indgenous workers, recto) (an unknown maker,
+  1870s-1880s) is made in documentary photograph. Note the arrangement of the subject, the setting behind it, and the grain
+  and marks particular to the documentary photograph.
+why_here_zh: 在欧洲序列中，Untitled (British soldiers, man on palequin, and indgenous workers, recto)（佚名，1870s-1880s）被当作纪实照片与战火题材的样本使用；同地区与跨地域条目都可与它对照，摄影传统在不同年代的变化由此显形。
+why_here_en: 'Untitled (British soldiers, man on palequin, and indgenous workers, recto) (an unknown maker, 1870s-1880s) joins
+  the Europe sequence because it pairs documentary photograph with the war theme: it can be read against entries from other
+  periods and other regions alike.'
 story_routes:
 - war-disaster-witness
 technique_tags:
@@ -107,14 +104,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1870s-1880s, for comparison with related works across periods.
+purpose_en: Untitled (British soldiers, man on palequin, and indgenous workers, recto) (an unknown maker, 1870s-1880s) joins
+  the Europe sequence as a documentary photograph point of reference on the war theme.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1870s-1880s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Untitled (British soldiers, man on palequin, and indgenous workers, recto)（佚名，1870s-1880s）收入欧洲序列，让纪实照片在这一段年代里有了可比对的一件。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Untitled (British soldiers, man on palequin, and indgenous workers, recto)](https://photo19c.chenhua.net/photos/1870s/cle-43a49ffe-b78c7fe8.jpg)

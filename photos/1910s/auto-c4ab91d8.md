@@ -80,17 +80,14 @@ note: '一张 1911 年的照片：马丘比丘的部分城址景象。记录署�
   来源为维基共享资源，公有领域。看这张照片先找植被掩埋的边界：哪些石墙已露出、哪些还埋在土坡里——1911 年的马丘比丘还不是今天游客所见的遗址，照片记录的正是这个被误读的中间状态；对照 1912 年的照片，你会对『发现』这个词有新的理解。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于中南美图像序列的纪实照片文献《Partial view of Machu Picchu in 1911》，作者或署名为H. L. Tucker，年代著录为1911。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1911 photo showing part of Machu Picchu. Record signed H. L. Tucker, associated with the Bingham Expedition
-  Image Report, open via Wikimedia Commons, public domain; source site description: Comparison with the photos from the following
-  year shows the huge effort expended by the 1912 expedition in clearing the ruins.
-
-  When Bingham first visited Machu Picchu in 1911, most of the site was covered by forest and crops; these photos record the
-  original state before clearing - stone walls emerging from the vines, farmland intertwined with the ruins. As visual evidence
-  of the "discovery site", they f'
-why_here_zh: 《Partial view of Machu Picchu in 1911》（H. L. Tucker，1911）为中南美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Partial view of Machu Picchu in 1911 (H. L. Tucker, 1911) adds a 纪实照片 sample to the 中南美 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Partial view of Machu Picchu in 1911（H. L. Tucker，1911）是一件中南美纪实照片作品，题材为风景。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: 'Partial view of Machu Picchu in 1911 (H. L. Tucker, 1911) is executed in documentary photograph and belongs
+  to the landscape theme of Central and South America. There is much to compare: the placing of the subject, the handling
+  of empty space and the texture of the material.'
+why_here_zh: 中南美序列用Partial view of Machu Picchu in 1911（H. L. Tucker，1911）来代表纪实照片在风景题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: In the Central and South America sequence, Partial view of Machu Picchu in 1911 (H. L. Tucker, 1911) serves as
+  an example of documentary photograph and landscape imagery; set against works from the same region and elsewhere, it shows
+  how photography conventions carried on and changed over time.
 story_routes:
 - landscape-empire-survey
 technique_tags:
@@ -112,14 +109,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 中南美 sequence, dated 1911, for comparison with related works across periods.
+purpose_en: 'A documentary photograph entry for the Central and South America sequence: Partial view of Machu Picchu in 1911
+  (H. L. Tucker, 1911), set beside works of the same region and period.'
 collection_tier: core
-purpose_zh: 为中南美图像序列补充一件纪实照片样本，年代著录为1911，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Partial view of Machu Picchu in 1911（H. L. Tucker，1911）补入中南美序列，用来观察纪实照片在同一地区不同年代的变化。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Partial view of Machu Picchu in 1911](https://photo20c.chenhua.net/photos/1910s/auto-c4ab91d8-c3a27056.jpg)

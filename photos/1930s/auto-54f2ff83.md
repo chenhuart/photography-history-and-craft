@@ -82,18 +82,13 @@ note: '一张约 1936 年的纪实照片：桑给巴尔市场中的香蕉摊。�
   看这张照片先找香蕉摊的陈设与人物——市集的经济学在照片里；一张照片里的市场，是印度洋贸易网络的末端节点。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于撒哈拉以南非洲图像序列的纪实照片文献《Zanzibar 1900 to 1920》，作者或署名为Matson Photo Service，年代著录为1936。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo, circa 1936, of a banana stall in a Zanzibar market. From the Matson Photo Service Collection
-  (Library of Congress no. matpc.07422). Unattributed record, released via Wikimedia Commons, public domain.
-
-  The main part of the picture is a market and a banana stand: stalls, fruits and possible traders form the scene; Mattson''s
-  imaging system is famous for systematically recording markets in the Middle East and East Africa. This photo is a record
-  of Zanzibar. The image and the published description jointly preserve the form of the market.
-
-  Zanzibar, circa 1936, was an East African'
-why_here_zh: 《Zanzibar 1900 to 1920》（Matson Photo Service，1936）为撒哈拉以南非洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Zanzibar 1900 to 1920 (Matson Photo Service, 1936) adds a 纪实照片 sample to the 撒哈拉以南非洲 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: 作为撒哈拉以南非洲的一件纪实照片，Zanzibar 1900 to 1920（Matson Photo Service，1936）把街巷题材放在人间主题里呈现。看画面时可先找到视线落点，再看纪实照片的材质怎样改变观看的节奏。
+description_en: Zanzibar 1900 to 1920 (Matson Photo Service, 1936) is a work from sub-Saharan Africa in documentary photograph
+  on the streets theme. Composition, light and the handling of the material all reward a close look; catalogue details follow
+  the source page.
+why_here_zh: Zanzibar 1900 to 1920归入撒哈拉以南非洲序列，着眼点在纪实照片与街巷两个面向：1936的这件作品可与同序列跨时段条目对照，也让撒哈拉以南非洲摄影的脉络多一个坐标。
+why_here_en: Zanzibar 1900 to 1920 was chosen to give the sub-Saharan Africa sequence a documentary photograph work on the
+  streets theme (Matson Photo Service, 1936); it reads well against entries from the same region and from other periods.
 story_routes:
 - africa-latinamerica-oceania
 technique_tags:
@@ -115,14 +110,17 @@ related:
 - curated-ssa-1846-augustus-washington-john-brown-g-954014
 - curated-ssa-1846-john-brown-by-augustus-washingto-63a088
 - curated-ssa-1846-john-brown-by-augustus-washingto-9a3e14
-purpose_en: Adds a 纪实照片 sample to the 撒哈拉以南非洲 sequence, dated 1936, for comparison with related works across periods.
+purpose_en: In the sub-Saharan Africa sequence, Zanzibar 1900 to 1920 (Matson Photo Service, 1936) serves as a documentary
+  photograph example of streets imagery.
 collection_tier: core
-purpose_zh: 为撒哈拉以南非洲图像序列补充一件纪实照片样本，年代著录为1936，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Zanzibar 1900 to 1920为撒哈拉以南非洲序列的纪实照片注脚：Matson Photo Service，1936，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Zanzibar 1900 to 1920](https://photo20c.chenhua.net/photos/1930s/auto-54f2ff83-7824f20e.jpg)

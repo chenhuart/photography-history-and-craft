@@ -73,13 +73,16 @@ title_original: 'The center part of the Hondōri street '
 title_note: 按源站描述补全题名
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于东亚图像序列的纪实照片文献《The center part of the Hondōri street Hiroshima City scattered corpses - 7 Augus》，作者或署名为Kishida
-  Mitsugi，年代著录为1945。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: '1945, East Asia. Kishida Mitsugi; Source: Wikimedia Commons, Collection Number File:The center part of the
-  Hondōri street Hiroshima City scattered corpses - 7 August 1945 - Kishida Mitsugi.png. This is a photographic image.'
-why_here_zh: 《The center part of the Hondōri street Hiroshima Ci》（Kishida Mitsugi，1945）为东亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The center part of the Hondōri street Hiroshima City scattered corpses (Kishida Mitsugi, 1945) adds a 纪实照片 sample
-  to the 东亚 sequence for comparison across periods, media and visual conventions.
+description_zh: The center part of the Hondōri street Hiroshima City scattered corpses - 7 August 1945 - Kishida Mitsugi（Kishida
+  Mitsugi，1945）——东亚的纪实照片，街巷题材，列在人间主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: The center part of the Hondōri street Hiroshima City scattered corpses - 7 August 1945 - Kishida Mitsugi (Kishida
+  Mitsugi, 1945) — documentary photograph from East Asia, streets theme, listed under the human world. Composition, light
+  and material can all serve as entry points for comparison with other works in the sequence.
+why_here_zh: 选入The center part of the Hondōri street Hiroshima City scattered corpses - 7 August 1945 - Kishida Mitsugi，是为了给东亚序列的街巷题材补一件纪实照片（Kishida
+  Mitsugi，1945）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: In the East Asia sequence, The center part of the Hondōri street Hiroshima City scattered corpses - 7 August
+  1945 - Kishida Mitsugi (Kishida Mitsugi, 1945) serves as an example of documentary photograph and streets imagery; set against
+  works from the same region and elsewhere, it shows how photography conventions carried on and changed over time.
 story_routes:
 - pilgrimage-trade-court
 technique_tags:
@@ -101,15 +104,19 @@ related:
 - aic-articles-of-china-1843
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
-purpose_en: Adds a 纪实照片 sample to the 东亚 sequence, dated 1945, for comparison with related works across periods.
+purpose_en: The center part of the Hondōri street Hiroshima City scattered corpses - 7 August 1945 - Kishida Mitsugi (Kishida
+  Mitsugi, 1945) takes a documentary photograph spot in the East Asia sequence, linking works of the same region across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 collection_tier: core
-purpose_zh: 为东亚图像序列补充一件纪实照片样本，年代著录为1945，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为东亚序列添一件纪实照片：The center part of the Hondōri street Hiroshima City scattered corpses - 7 August 1945 - Kishida
+  Mitsugi，Kishida Mitsugi，1945——可与跨年代条目对照阅读。
 note: 《广岛本通街中心区域散落的遗体——1945年8月7日》，岸田贡（Kishida Mitsugi）摄。1945年8月6日上午，原子弹在广岛市中心上空爆炸；次日，摄影师在本通（Hondōri）商业街残存的瓦砾之间拍下这幅画面。作为广岛原爆最直接的影像证据之一，它长期被用于战争史教育、和平运动与核裁军讨论。它也引出关于灾难影像传播伦理的持续争论：遇难者的尊严、遗属的感受与公众知情权之间应当如何平衡，是观看这类照片时绕不开的问题。本条目依据维基共享资源文件页著录，文件属公有领域，可供历史研究与教学使用；展示与引用时请保持克制，并以敬重逝者为先。原照为黑白照片，拍摄于1945年8月7日，正值日本宣布无条件投降前夕。此后数十年间，本通街一带重建为和平纪念长廊，原爆圆顶馆被列入世界文化遗产名录。通过同一地点今日与当年的对照，人们更能理解这幅影像所承载的城市创伤与记忆。照片中街道两侧建筑物尽毁，仅余钢筋与瓦砾，本通街昔日是广岛最繁华的商业街之一。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![The center part of the Hondōri street Hiroshima City scattered corpses - 7 August 1945 - Kishida Mitsugi](https://photo20c.chenhua.net/photos/1940s/auto-fcdea7ef-eb1d170c.png)

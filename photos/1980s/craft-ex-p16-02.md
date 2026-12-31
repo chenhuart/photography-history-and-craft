@@ -67,15 +67,17 @@ note: '一张 1989 年 10 月 19 日白宫新闻处的接触样张照片：属�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 439d99464a938c492b61f51066050e9cd5744bc6d093dce49e3e08e2d0eea74f
-description_zh: '本页是一件收录于北美图像序列的摄影文献《布什总统样张 1989》，作者或署名为Series: George H. W. Bush Presidential P，年代著录为1989-10-19。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。'
-description_en: 'A White House Press Office contact sample photo from October 19, 1989: belonging to the George H.W. Bush
-  Presidential Photograph Archive (January 20, 1989 to January 20, 1993), records from the Library of Congress, source Wikimedia
-  Commons, public domain. The picture shows a whole roll of contact proofs arranged in thumbnails in a grid - a roll of negatives
-  from the president''s trip has been contacted and printed into a grid, and the candidates and discards are clearly visible;
-  this is how the film selection scene for political documentaries is: the photographer selects ten publishable frames'
-why_here_zh: '《布什总统样张 1989》（Series: George H. W. Bush Pr，1989-10-19）为北美序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。'
-why_here_en: 'Bush Contact Sheet P07296.jpg (Series: George H. W. Bush President, 1989-10-19) adds a 摄影 sample to the 北美 sequence
-  for comparison across periods, media and visual conventions.'
+description_zh: 'Bush Contact Sheet P07296.jpg（Series: George H. W. Bush Presidential Photographs, 1/20/1989 - 1/20/1993 Collection:
+  Records of the，1989-10-19）为北美的摄影作品，题材属历史，与同序列的历史主题作品并置。可先看整体布局，再看局部细节与材料质感。'
+description_en: 'Bush Contact Sheet P07296.jpg (Series: George H. W. Bush Presidential Photographs, 1/20/1989 - 1/20/1993
+  Collection: Records of the, 1989-10-19) is a photography work from North America, belonging to the history theme under history.
+  Look first at how the subject is arranged and how the surface of the photography is handled; title, maker and date follow
+  the source record.'
+why_here_zh: '选入Bush Contact Sheet P07296.jpg，是为了给北美序列的历史题材补一件摄影（Series: George H. W. Bush Presidential Photographs, 1/20/1989
+  - 1/20/1993 Collection: Records of the，1989-10-19）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。'
+why_here_en: 'The North America sequence keeps Bush Contact Sheet P07296.jpg (Series: George H. W. Bush Presidential Photographs,
+  1/20/1989 - 1/20/1993 Collection: Records of the, 1989-10-19) for its photography handling of the history theme; set beside
+  neighbouring periods in the same sequence, both change and continuity come into view.'
 story_routes:
 - faith
 technique_tags:
@@ -97,7 +99,9 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 摄影 sample to the 北美 sequence, dated 1989-10-19, for comparison with related works across periods.
+purpose_en: 'Bush Contact Sheet P07296.jpg (Series: George H. W. Bush Presidential Photographs, 1/20/1989 - 1/20/1993 Collection:
+  Records of the, 1989-10-19) takes a photography spot in the North America sequence, linking works of the same region across
+  periods.'
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 20century
@@ -108,10 +112,13 @@ image_bytes: 411930
 image_original_sha256: 2db002cf60ae9db376d4523fc41950ed26268bbeca4a441ce45f38051e5d2447
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件摄影样本，年代著录为1989-10-19，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 'Bush Contact Sheet P07296.jpg（Series: George H. W. Bush Presidential Photographs, 1/20/1989 - 1/20/1993 Collection:
+  Records of the，1989-10-19）在北美序列中占一个摄影的位置，便于比较同题材作品的构图与材料。'
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

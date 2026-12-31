@@ -71,17 +71,14 @@ note: '一张 2024 年 9 月 6 日夜间拍摄的照片：瑞典 Tuntorp 天线�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 26907d2f775943d4a6e98cdb67139ef58ad2880fd06a3ba5e217ee7fe7cbfca1
-description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《天线上空拱极星轨》，作者或署名为W.carter，年代著录为2024-09-06 22:26:44。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo taken on the night of September 6, 2024: the arctic star track over the Tuntorp antenna in Sweden,
-  photographed by W.carter, licensed under CC BY-SA 4.0; the title of the source site is "The arcpolar star track over the
-  Tuntorp antenna in Sweden".
-
-  The original note reads "The Earth''s rotation is visible to the naked eye": the arc of stars rotating around the North
-  Pole, and the long-term series record makes the Earth''s rotation visible to the naked eye. Time-lapse photography compresses
-  long periods of time into short videos. Starstax is its extreme form—multiple night sky images are s'
-why_here_zh: 《天线上空拱极星轨》（W.carter，2024-09-06 22:26:44）为欧洲序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Circumpolar stars in star trails over antennas in Tuntorp, Brastad.jpg (W.carter, 2024-09-06 22:26:44) adds a
-  彩色照片 sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+description_zh: 作为欧洲的一件彩色照片，Circumpolar stars in star trails over antennas in Tuntorp, Brastad.jpg（W.carter，2024-09-06 22:26:44）把天地题材放在技艺主题里呈现。看画面时可先找到视线落点，再看彩色照片的材质怎样改变观看的节奏。
+description_en: Circumpolar stars in star trails over antennas in Tuntorp, Brastad.jpg, made by W.carter in 2024-09-06 22:26:44,
+  is from Europe, in colour photograph, on the cosmos theme. It sits within craft and the Europe sequence, to be read beside
+  works of the same region and of other periods; details follow the source page.
+why_here_zh: 把Circumpolar stars in star trails over antennas in Tuntorp, Brastad.jpg（W.carter，2024-09-06 22:26:44）放进欧洲序列，既补彩色照片样本，也给天地题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: 'Adding Circumpolar stars in star trails over antennas in Tuntorp, Brastad.jpg (W.carter, 2024-09-06 22:26:44)
+  to the Europe sequence has to do with colour photograph and the cosmos: it gives this thread one more comparable work and
+  gives transregional comparison a foothold.'
 story_routes:
 - fresco-mosaic-manuscript
 technique_tags:
@@ -103,7 +100,8 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated 2024-09-06 22:26:44, for comparison with related works across periods.
+purpose_en: Circumpolar stars in star trails over antennas in Tuntorp, Brastad.jpg (W.carter, 2024-09-06 22:26:44) joins the
+  Europe sequence as a colour photograph point of reference on the cosmos theme.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -114,10 +112,12 @@ image_bytes: 241712
 image_original_sha256: 20025f3ac60e0281253666f18f89374bf1bfbf8d015e57631f5cc1987031fe8d
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件彩色照片样本，年代著录为2024-09-06 22:26:44，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Circumpolar stars in star trails over antennas in Tuntorp, Brastad.jpg——欧洲序列中的彩色照片条目（2024-09-06 22:26:44），供与同地区及跨区域的天地题材作品对读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

@@ -7,7 +7,7 @@ review_status: clean
 title: Postcard, photographic print (BM Am,B59.60).jpg
 title_zh: 原住民领袖肖像明信片
 year: 1900
-date_label: circa 1900 date QS:P571,+1900-00-00T00:00:00Z/9,P1480,Q57279
+date_label: 约1900
 era: 20世纪
 kind: 历史影像
 theme: 历史
@@ -67,15 +67,14 @@ note: '一张约 1900 年的照片明信片：斯夸米什（Squaxin）领袖的
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 2ce01561c7f5c6b7789073e9ea0304a1eeca29ae4bf2e4d4349518938a2bed83
-description_zh: 本页是一件收录于北美图像序列的摄影文献《原住民领袖肖像明信片》，作者或署名为Unknown author，年代著录为circa 1900 date QS:P571,+1900-00-00T00:0。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo postcard circa 1900: Portrait of a Squaxin leader, printed margin surrounding frame, attributed unknown
-  author, Wikimedia Commons, public domain. The leader in the picture is in traditional clothing and accessories, and the
-  portrait is frontal. This type of portrait is part of the wave of "documentation" of Aboriginal people in the United States
-  at the end of the 19th century: the portrait was printed on postcards and circulated, and the image became a mass consumer
-  product. The printed margins of postcards were the earliest popular design language: the picture is surrounded by margins'
-why_here_zh: 《原住民领袖肖像明信片》（Unknown author，circa 1900 date QS:P571,+1900-00-00T00:00:00Z/9,P1480,Q57279）为北美序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Postcard, photographic print (BM Am,B59.60).jpg (Unknown author, circa 1900 date QS:P571,+1900-00-00T00:00:00Z/9,P1480,Q57279)
-  adds a 摄影 sample to the 北美 sequence for comparison across periods, media and visual conventions.
+description_zh: 作为北美的一件摄影，Postcard, photographic print (BM Am,B59.60).jpg（佚名，1900）把历史题材放在历史主题里呈现。看画面时可先找到视线落点，再看摄影的材质怎样改变观看的节奏。
+description_en: Postcard, photographic print (BM Am,B59.60).jpg, made by an unknown maker in 1900, is from North America,
+  in photography, on the history theme. It sits within history and the North America sequence, to be read beside works of
+  the same region and of other periods; details follow the source page.
+why_here_zh: Postcard, photographic print (BM Am,B59.60).jpg（佚名，1900）之所以在北美序列里，是因为它把历史题材做成了摄影的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: Placed in the North America sequence, Postcard, photographic print (BM Am,B59.60).jpg (an unknown maker, 1900)
+  adds a photography sample and a reference point for the history theme; read with works from the same region and beyond,
+  the thread becomes fuller.
 story_routes:
 - who-paints-anonymous-women
 technique_tags:
@@ -97,8 +96,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 摄影 sample to the 北美 sequence, dated circa 1900 date QS:P571,+1900-00-00T00:00:00Z/9,P1480,Q57279, for comparison
-  with related works across periods.
+purpose_en: Postcard, photographic print (BM Am,B59.60).jpg (an unknown maker, 1900) enters the North America sequence as
+  a photography specimen for comparison across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 20century
@@ -109,10 +108,13 @@ image_bytes: 487650
 image_original_sha256: 649563891ab06228deb29a8b234f1817af6c58f9f5ae7af5450c583ae359c09d
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件摄影样本，年代著录为circa 1900 date QS:P571,+1900-00-00T00:00:00Z/9,P1480,Q57279，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为北美序列添一件摄影：Postcard, photographic print (BM Am,B59.60).jpg，佚名，1900——可与跨年代条目对照阅读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+date_label_en: 约1900
 ---
 
 

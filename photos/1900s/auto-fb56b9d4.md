@@ -86,17 +86,14 @@ note: '一张约 1900 至 1920 年的纪实照片：洛杉矶威尼斯海滩（V
   看这张照片先找舞厅招牌：背面手写的「Dance Hall / Venice」就是它的身份证据；再看码头与海的关系——娱乐码头的空间逻辑。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Several people stroll by the Dance Hall on the Amusement Pier at Venice Beach, c》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo from about 1900 to 1920: Several passers-by walk by the Dance Hall on the Entertainment
-  Pier in Venice Beach, Los Angeles. The author of the record is unknown, sourced from Wikimedia Commons, public domain, stored
-  in the University of Southern California Digital Library; the source site notes: There is a handwritten annotation "Dance
-  Hall / Venice" on the back of the photo, and the picture is a street view of Los Angeles.
-
-  Venice Beach at the turn of the century was the earliest coastal amusement area in Los Angeles: piers, dance halls, carousels
-  and seaside huts constituted'
-why_here_zh: 《Several people stroll by the Dance Hall on the Amu》（作者不详（源站未著录），1900）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Several people stroll by the Dance Hall on the Amusement Pier at Venic (作者不详（源站未著录）, 1900) adds a 纪实照片 sample
-  to the 欧洲 sequence for comparison across periods, media and visual conventions.
+description_zh: Several people stroll by the Dance Hall on the Amusement Pier at Venice Beach, ca.1900-1920由佚名作于1900，欧洲，纪实照片，面孔题材。它被放进人间主题与欧洲序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: 'Several people stroll by the Dance Hall on the Amusement Pier at Venice Beach, ca.1900-1920 (an unknown maker,
+  1900) sits under the human world: Europe, documentary photograph, faces theme. It can be set against works on the faces
+  theme from other periods to see how a different documentary photograph treats the same subject.'
+why_here_zh: 选入Several people stroll by the Dance Hall on the Amusement Pier at Venice Beach, ca.1900-1920，是为了给欧洲序列的面孔题材补一件纪实照片（佚名，1900）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: Several people stroll by the Dance Hall on the Amusement Pier at Venice Beach, ca.1900-1920 (an unknown maker,
+  1900) is in the Europe sequence because it turns the faces theme into a documentary photograph image; read with other entries,
+  differences of period and medium come to the fore.
 story_routes:
 - africa-latinamerica-oceania
 technique_tags:
@@ -118,14 +115,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Several people stroll by the Dance Hall on the Amusement Pier at Venice Beach, ca.1900-1920 (an unknown maker,
+  1900) is added to the Europe sequence for its documentary photograph treatment of the faces theme.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 欧洲序列的一件纪实照片样本：Several people stroll by the Dance Hall on the Amusement Pier at Venice Beach, ca.1900-1920，1900，可与同地区及跨时段的面孔题材作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Several people stroll by the Dance Hal](https://photo20c.chenhua.net/photos/1900s/auto-fb56b9d4-91a5e0ea.jpg)

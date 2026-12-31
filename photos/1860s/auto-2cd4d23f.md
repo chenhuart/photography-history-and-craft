@@ -79,17 +79,14 @@ note: '一张 1866 年的照片：出自《伦敦新闻画报》1866 年 11 月 
   看这张照片先找原画的构图：摄影如何把油画的笔触压平为影调——复制得越忠实，越说明博物馆对藏品的「再现」意图。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Taming of the Shrew》，作者或署名为William Luson Thomas / After Charles Rob，年代著录为1866。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1866 photograph: From the Illustrated London News, November 3, 1866 (page 429), showing a scene from C.
-  R. Leslie''s The Taming of the Shrew in the South Kensington Museum (now the Victoria and Albert Museum), photo credit:
-  William Luson Thomas. Source Wikimedia Commons, public domain.
-
-  This is the category of "reproduction of paintings through photography": in the mid-19th century, museums and galleries
-  began to systematically photograph their collections for purposes including catalog production, academic research, printmaking
-  and educational dissemination - the photos were "stand-ins" for'
-why_here_zh: 《Taming of the Shrew》（William Luson Thomas / After，1866）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Taming of the Shrew (William Luson Thomas / After Charle, 1866) adds a 纪实照片 sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Taming of the Shrew（William Luson Thomas / After Charles Robert Leslie，1866）以纪实照片完成，属于跨地域的街巷题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: 'Taming of the Shrew (William Luson Thomas / After Charles Robert Leslie, 1866) sits under the human world:
+  transregional, documentary photograph, streets theme. It can be set against works on the streets theme from other periods
+  to see how a different documentary photograph treats the same subject.'
+why_here_zh: 把Taming of the Shrew（William Luson Thomas / After Charles Robert Leslie，1866）放进跨地域序列，既补纪实照片样本，也给街巷题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: William Luson Thomas / After Charles Robert Leslie's Taming of the Shrew (1866) appears in the transregional
+  sequence for the texture of its documentary photograph and its handling of the streets theme; placed with works from other
+  periods, lines of continuity and break become clearer.
 story_routes:
 - landscape-empire-survey
 technique_tags:
@@ -111,14 +108,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1866, for comparison with related works across periods.
+purpose_en: Adds Taming of the Shrew (William Luson Thomas / After Charles Robert Leslie, 1866) to the transregional sequence
+  as a documentary photograph sample for comparison across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1866，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进跨地域序列的纪实照片：Taming of the Shrew（William Luson Thomas / After Charles Robert Leslie，1866），与同一脉络的其他条目互相参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Taming of the Shrew](https://photo19c.chenhua.net/photos/1860s/auto-2cd4d23f-a2e47ab0.jpg)

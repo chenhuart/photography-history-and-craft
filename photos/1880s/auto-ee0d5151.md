@@ -81,17 +81,14 @@ note: '一张约 1880 年的摄影影像：地质学家与古生物学家埃德�
   看这张照片先看人物的学者姿态——书桌、书籍或手稿往往入镜；再想肖像的用途：它既是个人记录，也是学科史的图像证据。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Edmond Hébert Reutlinger BNF Gallica》，作者或署名为Charles Reutlinger，年代著录为1880。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Photographic image circa 1880: Portrait of geologist and paleontologist Edmond Hébert (1812–1890), documented
-  by Charles Reutlinger, BnF Gallica; Source Wikimedia Commons, public domain.
-
-  The original site description explains who and where it came from: Photo included in the Gallica digital archive of the
-  Bibliothèque nationale de France, circa 1880. Rothlinger was a famous photo studio operator in Paris in the 19th century.
-  His studio photos were famous for his portraits of figures in the literary, artistic and academic circles; Hébert was a
-  pioneer of French geology and paleontology and a pr'
-why_here_zh: 《Edmond Hébert Reutlinger BNF Gallica》（Charles Reutlinger，1880）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Edmond Hébert Reutlinger BNF Gallica (Charles Reutlinger, 1880) adds a 纪实照片 sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: 作为跨地域的一件纪实照片，Edmond Hébert Reutlinger BNF Gallica（Charles Reutlinger，1880）把街巷题材放在人间主题里呈现。看画面时可先找到视线落点，再看纪实照片的材质怎样改变观看的节奏。
+description_en: Edmond Hébert Reutlinger BNF Gallica (Charles Reutlinger, 1880) is a documentary photograph work from a transregional
+  context on the streets theme, set with the human world works of the sequence. Begin with the overall layout, then move to
+  local detail and surface.
+why_here_zh: Edmond Hébert Reutlinger BNF Gallica（Charles Reutlinger，1880）被收进跨地域序列，看重的是它的纪实照片质地与街巷题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: 'Adding Edmond Hébert Reutlinger BNF Gallica (Charles Reutlinger, 1880) to the transregional sequence has to
+  do with documentary photograph and streets: it gives this thread one more comparable work and gives transregional comparison
+  a foothold.'
 story_routes:
 - garden-still-life-seasons
 technique_tags:
@@ -113,14 +110,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1880, for comparison with related works across periods.
+purpose_en: Edmond Hébert Reutlinger BNF Gallica (Charles Reutlinger, 1880) takes a documentary photograph spot in the transregional
+  sequence, linking works of the same region across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1880，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 跨地域序列又多了一件纪实照片：Edmond Hébert Reutlinger BNF Gallica（Charles Reutlinger，1880），可与街巷题材的其他作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Edmond Hébert Reutlinger BNF Gallica](https://photo19c.chenhua.net/photos/1880s/auto-ee0d5151-877fa4fb.jpg)

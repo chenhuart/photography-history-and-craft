@@ -73,17 +73,13 @@ note: "一张 1965 年 6 月 1 日的航天影像：双子星 4 号乘组肖像�
   \ \n\n看这张影像先看两人的排布：舱内服、姓名与站位——一张标准乘组照，就是双子星任务的门面；拍摄于发射前两天，是任务的官方形象记录；双子星乘组照是标准档案格式。"
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《Gemini 4 crew portrait》，作者或署名为NASA，年代著录为1965-06-01。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A spaceflight image from June 1, 1965: Portrait of the Gemini 4 crew—Pilot Edward H. White II, left, Commander
-  James A. McDivitt, right. Record attribution NASA, image available via Wikimedia Commons, public domain.
-
-  The official portraits of the Gemini 4 crew are standard for mission files: astronauts dressed, arranged, facing the camera.
-  McDivitt and White were launched two days later, carrying out four days of orbit and the first American spacewalk; this
-  portrait was the starting point of the mission archives, and the subsequent fate of the two men belonged to the history
-  of spaceflight. Thi'
-why_here_zh: 《Gemini 4 crew portrait》（NASA，1965-06-01）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Gemini 4 crew portrait (NASA, 1965-06-01) adds a 航天影像 sample to the 太空 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: 作为太空的一件航天影像，Gemini 4 crew portrait（NASA，1965-06-01）把远方题材放在天地主题里呈现。看画面时可先找到视线落点，再看航天影像的材质怎样改变观看的节奏。
+description_en: A spaceflight image work from space, Gemini 4 crew portrait (NASA, 1965-06-01) presents the distance theme
+  under the cosmos. Find where the eye settles first, then see how the spaceflight image surface changes the pace of looking.
+why_here_zh: Gemini 4 crew portrait（NASA，1965-06-01）在太空序列中的位置由两点决定：航天影像的媒材身份，以及远方题材上的可比性；与跨地区作品并置，可见摄影传统的流变。
+why_here_en: In the space sequence, Gemini 4 crew portrait (NASA, 1965-06-01) serves as an example of spaceflight image and
+  distance imagery; set against works from the same region and elsewhere, it shows how photography conventions carried on
+  and changed over time.
 story_routes:
 - sky-sea-mountain-sublime
 technique_tags:
@@ -105,14 +101,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1965-06-01, for comparison with related works across periods.
+purpose_en: Adds Gemini 4 crew portrait (NASA, 1965-06-01) to the space sequence as a spaceflight image sample for comparison
+  across periods.
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1965-06-01，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Gemini 4 crew portrait（1965-06-01）放在太空天地主题下，作为航天影像样本与同序列作品互参。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Gemini 4 crew portrait](https://photo20c.chenhua.net/photos/1960s/auto-d99f3f9e-e3161d84.jpg)

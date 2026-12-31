@@ -85,17 +85,15 @@ note: '一张 1870 年的东南亚纪实照片：曼谷玉佛寺（Wat Pra Keo�
   看这张照片先找主殿的屋顶与山墙：泰式寺庙的多层屋顶与装饰；再看殿前空间——朝拜路线与庭院布局，是读寺庙空间的基本入口。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于东南亚图像序列的纪实照片文献《Hoofdgebouw van het tempelcomplex van Wat Pra Keo (Tempel van de Smaragdgroene B》，作者或署名为Rijksmuseum，年代著录为1870。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1870 documentary photo of Southeast Asia: the main hall of the Wat Pra Keo (Temple of the Emerald Buddha)
-  complex in Bangkok. Record from the Rijksmuseum of the Netherlands (no. RP-F-F01197-AC), part of the album "50 Frames from
-  Travels in Southeast Asia", stamped G.R. Lambert Singapore, open under CC0.
-
-  The source record states: The front of the photo is stamped by G.R. Lambert in Singapore and belongs to a 50-frame Southeast
-  Asia travel album; the picture is of the main hall of the Temple of the Emerald Buddha. The Temple of the Emerald Buddha
-  is the most important temple in Bangkok. The m'
-why_here_zh: 《Hoofdgebouw van het tempelcomplex van Wat Pra Keo 》（Rijksmuseum，1870）为东南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Hoofdgebouw van het tempelcomplex van Wat Pra Keo (Tempel van de Smara (Rijksmuseum, 1870) adds a 纪实照片 sample
-  to the 东南亚 sequence for comparison across periods, media and visual conventions.
+description_zh: 作为东南亚的一件纪实照片，Hoofdgebouw van het tempelcomplex van Wat Pra Keo (Tempel van de Smaragdgroene Boeddha) in Bangkok,
+  RP-F-F01197-AC（Rijksmuseum，1870）把街巷题材放在人间主题里呈现。看画面时可先找到视线落点，再看纪实照片的材质怎样改变观看的节奏。
+description_en: Rijksmuseum's Hoofdgebouw van het tempelcomplex van Wat Pra Keo (Tempel van de Smaragdgroene Boeddha) in Bangkok,
+  RP-F-F01197-AC (1870) renders the streets theme in documentary photograph, within the human world line of Southeast Asia.
+  Note how the view is framed, what is kept and what is left out, and the marks the material leaves.
+why_here_zh: 在东南亚序列里，Hoofdgebouw van het tempelcomplex van Wat Pra Keo (Tempel van de Smaragdgroene Boeddha) in Bangkok, RP-F-F01197-AC（Rijksmuseum，1870）是纪实照片与街巷题材的一件样本；与同地区及跨地域的作品对读，可看出东南亚摄影在年代与媒介上的延续。
+why_here_en: Hoofdgebouw van het tempelcomplex van Wat Pra Keo (Tempel van de Smaragdgroene Boeddha) in Bangkok, RP-F-F01197-AC
+  (Rijksmuseum, 1870) is in the Southeast Asia sequence because it turns the streets theme into a documentary photograph image;
+  read with other entries, differences of period and medium come to the fore.
 story_routes:
 - orientalism-countergaze
 technique_tags:
@@ -117,14 +115,17 @@ related:
 - curated-sea-1860-samurai-with-sword-e86821
 - curated-sea-1890-burmese-paddy-boat-photograph-by-980b33
 - curated-sea-1895-burmese-man-fbe393
-purpose_en: Adds a 纪实照片 sample to the 东南亚 sequence, dated 1870, for comparison with related works across periods.
+purpose_en: Brings Hoofdgebouw van het tempelcomplex van Wat Pra Keo (Tempel van de Smaragdgroene Boeddha) in Bangkok, RP-F-F01197-AC
+  (Rijksmuseum, 1870) into the Southeast Asia sequence as a documentary photograph reference point for the streets theme.
 collection_tier: core
-purpose_zh: 为东南亚图像序列补充一件纪实照片样本，年代著录为1870，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Hoofdgebouw van het tempelcomplex van Wat Pra Keo (Tempel van de Smaragdgroene Boeddha) in Bangkok, RP-F-F01197-AC（Rijksmuseum，1870）在东南亚序列中占一个纪实照片的位置，便于比较同题材作品的构图与材料。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Hoofdgebouw van het tempelcomplex van Wat Pra Keo (Tempel van de Smaragdgroene Boeddha) in Bangkok, RP-F-F01197-AC](https://photo19c.chenhua.net/photos/1870s/auto-b7a2d9d2-a24bf902.jpg)

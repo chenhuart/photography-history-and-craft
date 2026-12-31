@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Allison_2001_path.png
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:2001_Atlantic_hurricane_season_summary.png
 chapters:
 - title: 缘起
   text: 风暴过去后，美国总统乔治·沃克·布什宣布阿利森沿途的75个县成为灾区，以便灾民申请援助。由于风暴造成的灾难性破坏和大量人员伤亡，其名称“阿利森”因此退役，今后永远都不会再在北大西洋热带气旋命名时使用。截至2013年，这仍然是唯一一场未达飓风强度但却导致名称退役的大西洋风暴。
@@ -42,9 +44,10 @@ chapters:
     caption: 热带风暴阿利森 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 80
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 热带风暴阿利森（英语：Tropical Storm Allison）是2001年大西洋飓风季期间于6月对得克萨斯州东南部构成灾难性打击的一场热带风暴。作为飓风季的首场风暴，阿利森的持续时间在6月风暴中异常之长，保持热带或亚热带气旋状态达15天之久。系统于2001年6月4日由墨西哥湾北部的一股东风波发展形成，之后不久就袭击了得克萨斯州北部海岸。气旋向北飘移穿越该州后转向南下，再度进入墨西哥湾。风暴继续向东北偏北方向移动，登陆路易斯安那州后穿越美国东南部和中大西洋各州。阿利森是继1998年的热带风暴弗朗西丝以来第一个吹袭得克萨斯州北部海岸线的风暴。 风暴沿途普降暴雨，得克萨斯州的最高降雨量超过1000毫米。休斯敦爆发了最严重的洪灾，成为受阿利森打击最沉重的地区。洪水淹没了超过7万间房屋，还摧毁了2744间民宅，导致3万人无家可归。休斯敦市区也被洪水淹没，对多家医院和商户构成严重破坏，全州共有23人死亡。阿利森沿途一共造成41人丧生，经济损失高达55亿美元（2001年美元，相当于2026年的100亿美元）。除得克萨斯州以外，受灾最严重的地区分别是路易斯安那州和宾夕法尼亚州东南部。

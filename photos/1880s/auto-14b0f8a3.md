@@ -82,17 +82,13 @@ note: '一张 1880 年代（约 1880 年）的摄影影像：东京银座街景�
   看这张照片先找砖造建筑与街面铺装的轮廓，再看店招与行人衣着——新旧并存，是明治银座街景的关键特征。这类收入画册的影像，多经制版后流通，是明治城市图像的标准载体。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于东亚图像序列的纪实照片文献《Ginza in 1880s》，作者或署名为Kimbei Kusakabe，年代著录为1880。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photographic image from the 1880s (circa 1880): Street scene in Ginza, Tokyo, attributed to Kimbei Kusakabe,
-  East Asia; source Wikimedia Commons, public domain.
-
-  Source station records provide clues to publication: this photo was included in the Japanese book "Shogunate and Meiji Era
-  Photography Collection" ("Bakumo and Meiji Era", World Culture Publishing)—that is, it was circulated as a compilation of
-  Meiji photos. Ginza was redesigned with brick buildings after a fire in the 1870s. It was the first "modern" neighborhood
-  in Tokyo, with banks, restaurants and shops spread out along the stree'
-why_here_zh: 《Ginza in 1880s》（Kimbei Kusakabe，1880）为东亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Ginza in 1880s (Kimbei Kusakabe, 1880) adds a 纪实照片 sample to the 东亚 sequence for comparison across periods, media
-  and visual conventions.
+description_zh: Ginza in 1880s（Kimbei Kusakabe，1880）是一件东亚纪实照片作品，题材为街巷。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: Ginza in 1880s (Kimbei Kusakabe, 1880) — documentary photograph from East Asia, streets theme, listed under
+  the human world. Composition, light and material can all serve as entry points for comparison with other works in the sequence.
+why_here_zh: Kimbei Kusakabe的Ginza in 1880s（1880）出现在东亚序列，凭的是纪实照片的质地与街巷的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。
+why_here_en: In the East Asia sequence, Ginza in 1880s (Kimbei Kusakabe, 1880) serves as an example of documentary photograph
+  and streets imagery; set against works from the same region and elsewhere, it shows how photography conventions carried
+  on and changed over time.
 story_routes:
 - renaissance-world
 technique_tags:
@@ -114,14 +110,17 @@ related:
 - aic-articles-of-china-1843
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
-purpose_en: Adds a 纪实照片 sample to the 东亚 sequence, dated 1880, for comparison with related works across periods.
+purpose_en: In the East Asia sequence, Ginza in 1880s (Kimbei Kusakabe, 1880) serves as a documentary photograph example of
+  streets imagery.
 collection_tier: core
-purpose_zh: 为东亚图像序列补充一件纪实照片样本，年代著录为1880，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看东亚纪实照片在这一时期的样子，可以把Ginza in 1880s（Kimbei Kusakabe，1880）与同序列作品对照着读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Ginza in 1880s](https://photo19c.chenhua.net/photos/1880s/auto-14b0f8a3-69b2cea5.jpg)

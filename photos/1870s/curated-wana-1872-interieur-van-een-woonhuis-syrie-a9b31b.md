@@ -70,19 +70,25 @@ attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Interieur van een woonhuis (SyrieIntérieur de Maison - Damas) Architecture antique Égypte,
   Grèce, Asie Mineure album de photographies (serietitel), BI-F-B-SCHOLEN-0098-28.jpg；CC0；数字复制件。
-description_zh: 《Interieur van een woonhuis (SyrieIntérieur de Maison - Damas) Architecture antique Égypte,》（Rijksmuseum，约1872年）以蛋白印相创作，属于西亚·北非的日常题材。它可作为理解西亚·北非历史摄影的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
-description_en: 'Created around 1872 by Rijksmuseum, Interieur van een woonhuis (SyrieIntérieur de Maison - Damas) Architecture
-  antique Égypte, belongs to the visual tradition of West Asia and North Africa and is rendered in Albumen print. It can be
-  read as a everyday life image within Historical photography of West Asia and North Africa: begin with composition, light
-  and surface, then check the source page for cataloguing and rights.'
-note: 《Interieur van een woonhuis (SyrieIntérieur de Maison - Damas) Architecture antique Égypte,》（Rijksmuseum，约1872年）以蛋白印相创作，属于西亚·北非的日常题材。它可作为理解西亚·北非历史摄影的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
-purpose_zh: 为西亚·北非序列补充一件蛋白印相样本，扩展该地区在1872年前后的图像脉络，并与相关作品形成对读。
-purpose_en: Adds a Albumen print sample to the West Asia and North Africa sequence, broadening the region's visual record
-  around 1872 and supporting comparison with related works.
-why_here_zh: 《Interieur van een woonhuis (SyrieIntérieur de Maison - Damas》（Rijksmuseum，约1872年）纳入西亚·北非图像序列，作为蛋白印相与日常题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察西亚·北非历史摄影在不同年代与媒介条件下的延续与变化。
+description_zh: 《Interieur van een woonhuis (SyrieIntérieur de Maison - Damas) Architecture antique Égypte, Grèce, Asie Mineure
+  album de photographies (serietitel), BI》（Rijksmuseum，1872）收在人间主题之下，西亚·北非，蛋白印相，日常题材。它可与同地区及跨年代的日常题材作品对照，看同一种题材怎样被不同的蛋白印相处理。
+description_en: Interieur van een woonhuis (SyrieIntérieur de Maison - Damas) Architecture antique Égypte, Grèce, Asie Mineure
+  album de photographies (serietitel), BI (Rijksmuseum, 1872) is a work from West Asia and North Africa in albumen print on
+  the daily life theme. Composition, light and the handling of the material all reward a close look; catalogue details follow
+  the source page.
+note: 《Interieur van een woonhuis (SyrieIntérieur de Maison - Damas) Architecture antique Égypte, Grèce, Asie Mineure album
+  de photographies (serietitel), BI》（Rijksmuseum，1872）收在人间主题之下，西亚·北非，蛋白印相，日常题材。它可与同地区及跨年代的日常题材作品对照，看同一种题材怎样被不同的蛋白印相处理。
+purpose_zh: 看西亚·北非蛋白印相在这一时期的样子，可以把《Interieur van een woonhuis (SyrieIntérieur de Maison - Damas) Architecture antique Égypte,
+  Grèce, Asie Mineure album de photographies (serietitel), BI》（Rijksmuseum，1872）与同序列作品对照着读。
+purpose_en: 'An albumen print entry for the West Asia and North Africa sequence: Interieur van een woonhuis (SyrieIntérieur
+  de Maison - Damas) Architecture antique Égypte, Grèce, Asie Mineure album de photographies (serietitel), BI (Rijksmuseum,
+  1872), set beside works of the same region and period.'
+why_here_zh: 在西亚·北非序列中，《Interieur van een woonhuis (SyrieIntérieur de Maison - Damas) Architecture antique Égypte, Grèce,
+  Asie Mineure album de photographies (serietitel), BI》（Rijksmuseum，1872）被当作蛋白印相与日常题材的样本使用；同地区与跨地域条目都可与它对照，摄影传统在不同年代的变化由此显形。
 why_here_en: In the West Asia and North Africa sequence, Interieur van een woonhuis (SyrieIntérieur de Maison - Damas) Architecture
-  antiq (Rijksmuseum, 1872) serves as a Albumen print example of everyday life imagery and a point of comparison with related
-  works from the same region and across regions.
+  antique Égypte, Grèce, Asie Mineure album de photographies (serietitel), BI (Rijksmuseum, 1872) serves as an example of
+  albumen print and daily life imagery; set against works from the same region and elsewhere, it shows how photography conventions
+  carried on and changed over time.
 story_routes:
 - landscape-empire-survey
 - social-documentary
@@ -166,26 +172,31 @@ commons_verification:
   description: 'Identificatie Titel(s): Interieur van een woonhuis (Syrie/Intérieur de Maison - Damas). Architecture antique
     : Égypte, Grèce, Asie Mineure : album de photographies (serietitel) Objecttype: foto Objectnummer: BI-F-B-SCHOLEN-0098-28
     Opschrift'
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+year_audit_round: 45
+year_audit_class: matched_creation_year
+year_audit_note: 年份与 Commons 文件页著的 1872 一致。
 ---
 
 ## 中文
 
 ![《Interieur van een woonhuis (SyrieIntérieur de Maison - Damas) Architecture antique Égypte, Grèce, Asie Mineure album de photographies (serietitel), BI》](https://photo19c.chenhua.net/photos/1870s/curated-wana-1872-interieur-van-een-woonhuis-syrie-a9b31b-d168217c.jpg)
 
-《Interieur van een woonhuis (SyrieIntérieur de Maison - Damas) Architecture antique Égypte,》（Rijksmuseum，约1872年）以蛋白印相创作，属于西亚·北非的日常题材。它可作为理解西亚·北非历史摄影的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
+《Interieur van een woonhuis (SyrieIntérieur de Maison - Damas) Architecture antique Égypte, Grèce, Asie Mineure album de photographies (serietitel), BI》（Rijksmuseum，1872）收在人间主题之下，西亚·北非，蛋白印相，日常题材。它可与同地区及跨年代的日常题材作品对照，看同一种题材怎样被不同的蛋白印相处理。
 
 西亚·北非的图像历史跨越多种媒介、语言与政治共同体。蛋白印相作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 西亚与北非图像传统包括手抄本细密画、奥斯曼与萨法维绘画、北非与黎凡特圣像、奥斯曼帝国晚期的摄影与绘画等。画面往往处在宗教、宫廷、诗学与欧洲东方主义凝视的交汇处，阅读时需同时把握本地视觉传统与外部的再再现。
 
-本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入西亚·北非的蛋白印相样本，用于扩展该地区在1872年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先看取景、人物姿态、服饰与环境细节，再核对来源页所记摄影者、年代、工艺与收藏信息，并注意摄影者与被摄者之间的观看关系。
+本条目的资料来自维基共享资源文件页及其许可元数据（2026-12-29 核对），图像与著录信息以该页为准，原作版权状态依来源页标注。本页不主张对公版或开放许可原作的新版权，也不把图像作为真伪、断代或归属的最终鉴定。
 
 ## English
 
 ![Interieur van een woonhuis (SyrieIntérieur de Maison - Damas) Architecture antique Égypte, Grèce, Asie Mineure album de photographies (serietitel), BI](https://photo19c.chenhua.net/photos/1870s/curated-wana-1872-interieur-van-een-woonhuis-syrie-a9b31b-d168217c.jpg)
 
-Created around 1872 by Rijksmuseum, Interieur van een woonhuis (SyrieIntérieur de Maison - Damas) Architecture antique Égypte, belongs to the visual tradition of West Asia and North Africa and is rendered in Albumen print. It can be read as a everyday life image within Historical photography of West Asia and North Africa: begin with composition, light and surface, then check the source page for cataloguing and rights.
+Interieur van een woonhuis (SyrieIntérieur de Maison - Damas) Architecture antique Égypte, Grèce, Asie Mineure album de photographies (serietitel), BI (Rijksmuseum, 1872) is a work from West Asia and North Africa in albumen print on the daily life theme. Composition, light and the handling of the material all reward a close look; catalogue details follow the source page.
 
 The visual history of West Asia and North Africa spans many media, languages and political communities. Albumen print works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 
-The record was added in the 29 December 2026 curated regional-top-up batch to address the relative absence of 西亚·北非 in recent museum selections. It is compiled from the Wikimedia Commons file page and its license metadata (checked 29 December 2026); image rights follow the source page's public-domain/CC0 marking. The record does not claim a new copyright in the underlying public-domain work and is not a final attribution or dating judgement. Look first at framing, pose, dress and setting, then verify photographer, date, process and collection on the source page, attending to the relation between photographer and sitter.
+Based on the Wikimedia Commons file page and its licence metadata (checked 29 December 2026): the page's record governs title, maker, date and medium, and the underlying work's rights status follows its source page. No new copyright is claimed in the public-domain or openly licensed work, and this page is not a final attribution or dating judgement.

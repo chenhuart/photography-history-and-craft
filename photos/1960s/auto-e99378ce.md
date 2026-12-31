@@ -83,17 +83,14 @@ note: '一张 1960 年 6 月 29 日的纪实照片：斯洛文尼亚语「Ribiš
   看这张照片先看演出：孩子的表演姿态、观众席的排布——一场 1960 年的幼儿园结业演出，与同场另一帧互为补充；两个编号的存档说明这场演出被完整记录，结业表演是学年的收尾仪式，孩子的节目是小镇的节目，结业演出是社区日历上的大事，照片编号连续说明存档完整。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Nastop cicibanov v vrtcu v Ribiški ulici - zaključna prireditev 1960》，作者或署名为作者不详（源站未著录），年代著录为1960。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo from June 29, 1960: scene from "Nastop cicibanov v vrtcu v Ribiški ulici - zaključna
-  prireditev" (Nastop cicibanov v vrtcu v Ribiški ulici - zaključna prireditev) in Slovene. The author of the record is unknown
-  (the source site is not documented). The image is from the Večer website (No. 155576), open to the public domain via Wikimedia
-  Commons.
-
-  The same title as another frame in the same series: June 29, 1960, the closing performance of Ribiška Street Kindergarten
-  - children performed and parents watched, which is a daily record of public education in the socialist era. The'
-why_here_zh: 《Nastop cicibanov v vrtcu v Ribiški ulici - zaključ》（作者不详（源站未著录），1960）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Nastop cicibanov v vrtcu v Ribiški ulici - zaključna prireditev 1960 (作者不详（源站未著录）, 1960) adds a 纪实照片 sample to
-  the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: Nastop cicibanov v vrtcu v Ribiški ulici - zaključna prireditev 1960（佚名，1960）收在人间主题之下，跨地域，纪实照片，街巷题材。它可与同地区及跨年代的街巷题材作品对照，看同一种题材怎样被不同的纪实照片处理。
+description_en: Nastop cicibanov v vrtcu v Ribiški ulici - zaključna prireditev 1960 (an unknown maker, 1960) is a work from
+  a transregional context in documentary photograph on the streets theme. Composition, light and the handling of the material
+  all reward a close look; catalogue details follow the source page.
+why_here_zh: 在跨地域序列里，Nastop cicibanov v vrtcu v Ribiški ulici - zaključna prireditev 1960（佚名，1960）是纪实照片与街巷题材的一件样本；与同地区及跨地域的作品对读，可看出跨地域摄影在年代与媒介上的延续。
+why_here_en: 'Nastop cicibanov v vrtcu v Ribiški ulici - zaključna prireditev 1960 (an unknown maker, 1960) joins the transregional
+  sequence because it pairs documentary photograph with the streets theme: it can be read against entries from other periods
+  and other regions alike.'
 story_routes:
 - nature
 technique_tags:
@@ -115,14 +112,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1960, for comparison with related works across periods.
+purpose_en: Nastop cicibanov v vrtcu v Ribiški ulici - zaključna prireditev 1960 (an unknown maker, 1960) fills a documentary
+  photograph place in the transregional sequence, allowing comparison of composition and materials.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1960，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 在跨地域街巷线索里加入Nastop cicibanov v vrtcu v Ribiški ulici - zaključna prireditev 1960（佚名，1960），作为纪实照片的一例与同序列作品互证。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Nastop cicibanov v vrtcu v Ribiški uli](https://photo20c.chenhua.net/photos/1960s/auto-e99378ce-eb1da6dd.jpg)

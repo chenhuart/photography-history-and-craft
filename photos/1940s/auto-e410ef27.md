@@ -82,18 +82,16 @@ note: '一张 1948 年的纪实照片：马歇尔计划的链霉素（Streptomyc
   看这张照片先找医疗场景：婴儿、药品与医护的姿态——一剂药的画面，就是马歇尔计划最柔软的证明。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的航天影像文献《Marshall Plan Streptomycin Saves French Baby - DPLA - 91b8d5a90cbf2517424b35e627》，作者或署名为U.S.
-  Department of State，年代著录为1948。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1948 documentary photo of a French baby saved by Marshall Plan streptomycin aid. Record attributed to the
-  U.S. Department of State, image transferred from the U.S. National Archives (digitized through the Digital Public Library
-  DPLA Collaboration), public domain via Wikimedia Commons.
-
-  Streptomycin was an antibiotic that came out in the mid-1940s and was very effective in treating bacterial infections such
-  as tuberculosis. In 1948, the aid of the Marshall Plan introduced drugs and medical supplies to Europe. The theme of "Streptomycin
-  saved French babies" was the most touching narrative unit'
-why_here_zh: 《Marshall Plan Streptomycin Saves French Baby - DPL》（U.S. Department of State，1948）为欧洲序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Marshall Plan Streptomycin Saves French Baby - DPLA - 91b8d5a90cbf2517 (U.S. Department of State, 1948) adds
-  a 航天影像 sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+description_zh: 欧洲的天地主题下收有远方题材的航天影像作品Marshall Plan Streptomycin Saves French Baby - DPLA - 91b8d5a90cbf2517424b35e627dd4ac8（U.S.
+  Department of State，1948）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: U.S. Department of State's Marshall Plan Streptomycin Saves French Baby - DPLA - 91b8d5a90cbf2517424b35e627dd4ac8
+  (1948) renders the distance theme in spaceflight image, within the cosmos line of Europe. Note how the view is framed, what
+  is kept and what is left out, and the marks the material leaves.
+why_here_zh: 欧洲序列收下Marshall Plan Streptomycin Saves French Baby - DPLA - 91b8d5a90cbf2517424b35e627dd4ac8（U.S. Department
+  of State，1948），看的是它以航天影像处理远方题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: Marshall Plan Streptomycin Saves French Baby - DPLA - 91b8d5a90cbf2517424b35e627dd4ac8 (U.S. Department of State,
+  1948) is in the Europe sequence because it turns the distance theme into a spaceflight image image; read with other entries,
+  differences of period and medium come to the fore.
 story_routes:
 - pilgrimage-trade-colonization
 technique_tags:
@@ -115,14 +113,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 航天影像 sample to the 欧洲 sequence, dated 1948, for comparison with related works across periods.
+purpose_en: Marshall Plan Streptomycin Saves French Baby - DPLA - 91b8d5a90cbf2517424b35e627dd4ac8 (U.S. Department of State,
+  1948) is added to the Europe sequence for its spaceflight image treatment of the distance theme.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件航天影像样本，年代著录为1948，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 1948的欧洲航天影像参照：Marshall Plan Streptomycin Saves French Baby - DPLA - 91b8d5a90cbf2517424b35e627dd4ac8，可与相邻时段的作品并置阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Marshall Plan Streptomycin Saves Frenc](https://photo20c.chenhua.net/photos/1940s/auto-e410ef27-f9ae4163.jpg)

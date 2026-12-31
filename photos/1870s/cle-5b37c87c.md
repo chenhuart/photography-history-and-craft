@@ -75,17 +75,13 @@ note: '一张 1878–80 年间的蛋白印相照片：「Ali Keyl，Pewar Kotal�
   看这张照片先找路：隘路在两山之间如何蜿蜒，村落挂在什么高度——山口影像的看点是「通道的形状」；再看山体的岩层走向，它决定了道路只能走哪一条。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的蛋白印相文献《Ali Keyl, Pewar Kotal》，作者或署名为John Burke，年代著录为1878–80。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An albumen print from 1878–80: "Ali Keyl, Pewar Kotal" - Ali Keyl and Pewar Kotal. Record signed as John
-  Burke (Irish, 1845–1915), Source Cleveland Museum of Art, Collection No. 2024.6.zz, Open CC0 1.0. The source station is
-  recorded in a simplified form, and the pictures are described in accordance with the title and the conventions of this batch
-  of images.
-
-  Most of these photos are records of the march of the British Indian Army in the northwest frontier between 1878 and 1880:
-  Pewar is an important pass west of the Khyber Pass, connecting the passage to Kabul; Ali Keyl is the name of a local'
-why_here_zh: 《Ali Keyl, Pewar Kotal》（John Burke，1878–80）为跨地域序列提供一件蛋白印相样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Ali Keyl, Pewar Kotal (John Burke, 1878–80) adds a 蛋白印相 sample to the 跨地域 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: Ali Keyl, Pewar Kotal（John Burke，1878–80）为跨地域的蛋白印相作品，题材属战火，与同序列的世事主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: Ali Keyl, Pewar Kotal, made by John Burke in 1878–80, is from a transregional context, in albumen print, on
+  the war theme. It sits within human affairs and the transregional sequence, to be read beside works of the same region and
+  of other periods; details follow the source page.
+why_here_zh: 在跨地域序列中，Ali Keyl, Pewar Kotal（John Burke，1878–80）被当作蛋白印相与战火题材的样本使用；同地区与跨地域条目都可与它对照，摄影传统在不同年代的变化由此显形。
+why_here_en: Ali Keyl, Pewar Kotal (John Burke, 1878–80) is in the transregional sequence because it turns the war theme into
+  an albumen print image; read with other entries, differences of period and medium come to the fore.
 story_routes:
 - fresco-mosaic-manuscript
 technique_tags:
@@ -107,14 +103,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 蛋白印相 sample to the 跨地域 sequence, dated 1878–80, for comparison with related works across periods.
+purpose_en: Ali Keyl, Pewar Kotal (John Burke, 1878–80) takes an albumen print spot in the transregional sequence, linking
+  works of the same region across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件蛋白印相样本，年代著录为1878–80，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 跨地域序列又多了一件蛋白印相：Ali Keyl, Pewar Kotal（John Burke，1878–80），可与战火题材的其他作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Ali Keyl, Pewar Kotal](https://photo19c.chenhua.net/photos/1870s/cle-5b37c87c-80e5af20.jpg)

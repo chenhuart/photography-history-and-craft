@@ -80,17 +80,13 @@ note: '一件 1945 年 2 月 13 日的纸品实物：一封 V-Mail 航空信纸�
   看这件实物先找 V-Mail 的版式特征——缩微标记与印刷体；一张纸片，是战争通讯技术的终点，也是无数家庭通信的起点。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纸品实物文献《一封 V-Mail 航空信纸》，作者或署名为作者不详（源站未著录），年代著录为1945-02-13。它来自史密森尼 国家邮政博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An actual paper artifact from February 13, 1945: a V-Mail airmail letter. Image from the Smithsonian''s National
-  Postal Museum, released under CC0; no credit is given. V-Mail (Victory Mail) was the military mail microfilm system during
-  World War II: letters from home were photographed on film, transported by plane to the front or rear, and then enlarged
-  and sealed upon arrival at the shore.
-
-  This physical object is preserved in the form of paper: the layout and text of the letter paper and the unique microfilm
-  mark of V-Mail form the main body; the original note reads: In order to save transport'
-why_here_zh: 《一封 V-Mail 航空信纸》（作者不详（源站未著录），1945-02-13）为跨地域序列提供一件纸品实物样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 一封 V-Mail 航空信纸 (作者不详（源站未著录）, 1945-02-13) adds a 纸品实物 sample to the 跨地域 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: 跨地域的世事主题下收有战火题材的纸品实物作品一封 V-Mail 航空信纸（佚名，1945-02-13）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: The transregional work 一封 V-Mail 航空信纸 (an unknown maker, 1945-02-13) is made in paper object. Note the arrangement
+  of the subject, the setting behind it, and the grain and marks particular to the paper object.
+why_here_zh: 一封 V-Mail 航空信纸（佚名，1945-02-13）之所以在跨地域序列里，是因为它把战火题材做成了纸品实物的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: 'Two things secure 一封 V-Mail 航空信纸 (an unknown maker, 1945-02-13) its place in the transregional sequence: its
+  paper object medium and its comparability on the war theme; set with works from elsewhere, photography traditions can be
+  seen in flux.'
 story_routes:
 - war-disaster-witness
 technique_tags:
@@ -112,14 +108,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纸品实物 sample to the 跨地域 sequence, dated 1945-02-13, for comparison with related works across periods.
+purpose_en: 一封 V-Mail 航空信纸 (an unknown maker, 1945-02-13) joins the transregional sequence as a paper object point of reference
+  on the war theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纸品实物样本，年代著录为1945-02-13，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 跨地域序列的纸品实物一栏里添上一封 V-Mail 航空信纸（佚名，1945-02-13），供同题材作品交错参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![一封 V-Mail 航空信纸](https://photo20c.chenhua.net/photos/1940s/1945-vmail-785d7dd6.jpg)

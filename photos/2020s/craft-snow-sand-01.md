@@ -70,17 +70,14 @@ note: '一张 2026 年 1 月 15 日上午拍摄的照片：波兰塔特拉山冬
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: cc74e64a022e1b2b4fad1fb2fe4138d34682fe16cb871bfda4e4e352764ae6a9
-description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《塔特拉山冬景》，作者或署名为Radek Kucharski，年代著录为Taken on 15 January 2026, 09:47:22。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo taken on the morning of January 15, 2026: Winter scenery in the Tatra Mountains of Poland, photographed
-  by Radek Kucharski, licensed under CC BY 4.0; the title of the source site is "Winter in the Tatra Mountains of Poland".
-
-  The original note reads "Snow Exposure Compensation": The large area of ​​reflection tricks the light meter into "middle
-  gray", so exposure compensation must be added when shooting in snow. Large areas of reflection will trick the light meter
-  into "middle gray": the reflectivity of snow and beach is much higher than that of medium gray, and the camera''s metering
-  wi'
-why_here_zh: 《塔特拉山冬景》（Radek Kucharski，Taken on 15 January 2026, 09:47:22）为欧洲序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Winter in Tatry Mountains - Poland.jpg (Radek Kucharski, Taken on 15 January 2026, 09:47:22) adds a 彩色照片 sample
-  to the 欧洲 sequence for comparison across periods, media and visual conventions.
+description_zh: Winter in Tatry Mountains - Poland.jpg（Radek Kucharski，Taken on 15 January 2026, 09:47:22）是一件欧洲彩色照片作品，题材为风景。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: Winter in Tatry Mountains - Poland.jpg (Radek Kucharski, Taken on 15 January 2026, 09:47:22) comes from Europe
+  and is made in colour photograph. It belongs to the landscape theme under craft; read with other entries for differences
+  in composition, light and material.
+why_here_zh: 在欧洲序列里，Winter in Tatry Mountains - Poland.jpg（Radek Kucharski，Taken on 15 January 2026, 09:47:22）是彩色照片与风景题材的一件样本；与同地区及跨地域的作品对读，可看出欧洲摄影在年代与媒介上的延续。
+why_here_en: Placed in the Europe sequence, Winter in Tatry Mountains - Poland.jpg (Radek Kucharski, Taken on 15 January 2026,
+  09:47:22) adds a colour photograph sample and a reference point for the landscape theme; read with works from the same region
+  and beyond, the thread becomes fuller.
 story_routes:
 - orientalism-countergaze
 technique_tags:
@@ -102,8 +99,8 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated Taken on 15 January 2026, 09:47:22, for comparison with related works
-  across periods.
+purpose_en: Winter in Tatry Mountains - Poland.jpg (Radek Kucharski, Taken on 15 January 2026, 09:47:22) takes a colour photograph
+  spot in the Europe sequence, linking works of the same region across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -114,10 +111,12 @@ image_bytes: 293391
 image_original_sha256: f96fc5d33c9b15e1d6706e56eebcc2b9fc761356c6ed3864d1eccdaf0e724aac
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件彩色照片样本，年代著录为Taken on 15 January 2026, 09:47:22，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 欧洲序列的一件彩色照片样本：Winter in Tatry Mountains - Poland.jpg，Taken on 15 January 2026, 09:47:22，可与同地区及跨时段的风景题材作品对照。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

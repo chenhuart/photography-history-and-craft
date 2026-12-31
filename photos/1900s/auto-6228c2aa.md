@@ -82,18 +82,14 @@ note: '一张约 1900 年的黑白纪实照片：耶路撒冷大马士革门（D
   看这张照片先找门洞与门外道路的关系：北侧门外是通往撒马利亚与海边雅法的下坡路——一座城门的姿态，是由它面对的方向决定的；南北两张合看，才是完整的城门。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于西亚·北非图像序列的纪实照片文献《Damascus Gate and environs. Damascus Gate from the north LOC matpc.00029》，作者或署名为Matson
-  Collection，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A black and white documentary photograph of the northern facade of the Damascus Gate in Jerusalem, circa
-  1900, matpc.00029. Attribution of record to G. Eric and Edith Matson (Matson Collection), Library of Congress, glass negative,
-  public domain. The source website description indicates that the carrier is a negative.
-
-  The Damascus Gate is the main gate on the northern wall of the Old City of Jerusalem. Outside the gate is the road leading
-  to Samaria and Jaffa. At the turn of the century, the square in front of the gate was a market and transportation hub, where
-  caravans and donkey teams gather'
-why_here_zh: 《Damascus Gate and environs. Damascus Gate from the》（Matson Collection，1900）为西亚·北非序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Damascus Gate and environs. Damascus Gate from the north LOC matpc.000 (Matson Collection, 1900) adds a 纪实照片
-  sample to the 西亚·北非 sequence for comparison across periods, media and visual conventions.
+description_zh: Damascus Gate and environs. Damascus Gate from the north LOC matpc.00029（Matson Collection，1900）收在人间主题之下，西亚·北非，纪实照片，街巷题材。它可与同地区及跨年代的街巷题材作品对照，看同一种题材怎样被不同的纪实照片处理。
+description_en: 'Damascus Gate and environs. Damascus Gate from the north LOC matpc.00029 (Matson Collection, 1900) is executed
+  in documentary photograph and belongs to the streets theme of West Asia and North Africa. There is much to compare: the
+  placing of the subject, the handling of empty space and the texture of the material.'
+why_here_zh: Matson Collection的Damascus Gate and environs. Damascus Gate from the north LOC matpc.00029（1900）出现在西亚·北非序列，凭的是纪实照片的质地与街巷的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。
+why_here_en: The West Asia and North Africa sequence keeps Damascus Gate and environs. Damascus Gate from the north LOC matpc.00029
+  (Matson Collection, 1900) for its documentary photograph handling of the streets theme; set beside neighbouring periods
+  in the same sequence, both change and continuity come into view.
 story_routes:
 - sky-sea-mountain-sublime
 technique_tags:
@@ -115,14 +111,17 @@ related:
 - aic-ibsamboul-colosse-medial-enfoui-du-speos-d-1849
 - aic-karnak-propylone-du-temple-de-khons-thebes-1849
 - aic-le-sphynx-vu-de-face-egypte-moyenne-plate-1849
-purpose_en: Adds a 纪实照片 sample to the 西亚·北非 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Adds Matson Collection's Damascus Gate and environs. Damascus Gate from the north LOC matpc.00029 (1900) to the
+  West Asia and North Africa sequence as a further documentary photograph sample to read alongside related works.
 collection_tier: core
-purpose_zh: 为西亚·北非图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Damascus Gate and environs. Damascus Gate from the north LOC matpc.00029（Matson Collection，1900）收入西亚·北非序列，让纪实照片在这一段年代里有了可比对的一件。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Damascus Gate and environs. Damascus G](https://photo20c.chenhua.net/photos/1900s/auto-6228c2aa-705ae093.jpg)

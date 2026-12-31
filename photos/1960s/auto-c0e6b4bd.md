@@ -84,17 +84,13 @@ note: '一张 1969 年的航天影像：阿波罗 11 号登月舱「鹰」支架
   看这张影像先看舱腿与奥尔德林：支架的比例、月面的颗粒——第一次登月的完整版画面，比流传的裁切版多出整个月平线；完整版保留了更多原始构图信息，梯子与月面都在其中。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《Buzz Aldrin by Neil Armstrong》，作者或署名为Neil Armstrong，年代著录为1969。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1969 space image: Astronaut Buzz Aldrin stands on the lunar surface next to the Eagle bracket of the Apollo
-  11 lunar module - taken by mission commander Neil Armstrong with a 70mm lunar surface camera; other versions of this famous
-  photo often cropped the edges, but the complete version retains more details of the lunar surface and module legs. Credited
-  to Neil Armstrong, image is in the public domain via Wikimedia Commons.
-
-  After landing at Tranquility Base in the Eagle, Armstrong and Aldrin spent about two hours on the lunar surface. This image
-  next to the module leg is one of the most famo'
-why_here_zh: 《Buzz Aldrin by Neil Armstrong》（Neil Armstrong，1969）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Buzz Aldrin by Neil Armstrong (Neil Armstrong, 1969) adds a 航天影像 sample to the 太空 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: Buzz Aldrin by Neil Armstrong（Neil Armstrong，1969）是太空的一件航天影像作品，题材属远方，归在天地主题之下。看的时候可留意它怎样安排画面主体、如何处理航天影像的表面与层次；题名、作者与年代均依来源页著录。
+description_en: Buzz Aldrin by Neil Armstrong (Neil Armstrong, 1969) is a work from space in spaceflight image on the distance
+  theme. Composition, light and the handling of the material all reward a close look; catalogue details follow the source
+  page.
+why_here_zh: Neil Armstrong的Buzz Aldrin by Neil Armstrong（1969）出现在太空序列，凭的是航天影像的质地与远方的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。
+why_here_en: Placed in the space sequence, Buzz Aldrin by Neil Armstrong (Neil Armstrong, 1969) adds a spaceflight image sample
+  and a reference point for the distance theme; read with works from the same region and beyond, the thread becomes fuller.
 story_routes:
 - gold-screen-decoration
 technique_tags:
@@ -116,14 +112,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1969, for comparison with related works across periods.
+purpose_en: Adds a spaceflight image work to the space sequence — Buzz Aldrin by Neil Armstrong (Neil Armstrong, 1969) — for
+  comparison with related entries.
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1969，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 太空序列的航天影像一栏里添上Buzz Aldrin by Neil Armstrong（Neil Armstrong，1969），供同题材作品交错参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Buzz Aldrin by Neil Armstrong](https://photo20c.chenhua.net/photos/1960s/auto-c0e6b4bd-29459050.jpg)

@@ -66,16 +66,15 @@ note: '一张 2017 年 5 月 7 日由 Tinh tế Photo 拍摄的索尼 NP-FZ100 �
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: f5afda857a02b370e6b92f8e27a2ad370b3873b4597e2efed892487871781ea6
-description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《索尼 NP-FZ100 电池与充电器》，作者或署名为Tinh tế Photo，年代著录为2017-05-07 19:09。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo of the Sony NP-FZ100 battery and BC-QZ1 charger taken by Tinh tế Photo on May 7, 2017: Record source
-  Wikimedia Commons, CC0. The picture shows the NP-FZ100 battery and BC-QZ1 charger - mirrorless cameras consume a lot of
-  power, and the amount of backup power and charging schedule are basic skills for outdoor shooting; the mirrorless optical
-  viewfinder and continuous shooting motor are both power hungry, and the capacity of a battery determines how long you can
-  shoot in a day. Power management starts "before you go out". The battery is a consumable part of the photography system:
-  it los'
-why_here_zh: 《索尼 NP-FZ100 电池与充电器》（Tinh tế Photo，2017-05-07 19:09）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Sony NP-FZ100 camera battery pack with BC-QZ1 battery charger (3451400 (Tinh tế Photo, 2017-05-07 19:09) adds
-  a 彩色照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: Sony NP-FZ100 camera battery pack with BC-QZ1 battery charger (34514009901).jpg（Tinh tế Photo，2017-05-07 19:09）出自Tinh
+  tế Photo之手，跨地域，彩色照片。它属于技艺题材，归在技艺主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: A colour photograph work from a transregional context, Sony NP-FZ100 camera battery pack with BC-QZ1 battery
+  charger (34514009901).jpg (Tinh tế Photo, 2017-05-07 19:09) presents the 技艺 theme under craft. Find where the eye settles
+  first, then see how the colour photograph surface changes the pace of looking.
+why_here_zh: Sony NP-FZ100 camera battery pack with BC-QZ1 battery charger (34514009901).jpg（Tinh tế Photo，2017-05-07 19:09）在跨地域序列中的位置由两点决定：彩色照片的媒材身份，以及技艺题材上的可比性；与跨地区作品并置，可见摄影传统的流变。
+why_here_en: 'Sony NP-FZ100 camera battery pack with BC-QZ1 battery charger (34514009901).jpg (Tinh tế Photo, 2017-05-07 19:09)
+  joins the transregional sequence because it pairs colour photograph with the 技艺 theme: it can be read against entries from
+  other periods and other regions alike.'
 story_routes:
 - faith
 technique_tags:
@@ -97,7 +96,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2017-05-07 19:09, for comparison with related works across periods.
+purpose_en: Adds a colour photograph work to the transregional sequence — Sony NP-FZ100 camera battery pack with BC-QZ1 battery
+  charger (34514009901).jpg (Tinh tế Photo, 2017-05-07 19:09) — for comparison with related entries.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -108,10 +108,13 @@ image_bytes: 567422
 image_original_sha256: f466303ee37c296c86c63d69497241f1b5f20668c4d0379c173e20c7380a367d
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2017-05-07 19:09，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 跨地域序列的彩色照片一栏里添上Sony NP-FZ100 camera battery pack with BC-QZ1 battery charger (34514009901).jpg（Tinh tế Photo，2017-05-07
+  19:09），供同题材作品交错参照。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

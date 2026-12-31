@@ -75,17 +75,14 @@ note: '一张约 1855 年的照片：题名「比利牛斯山温泉峡谷」（G
   看这张照片先找峡谷的纵深与光线方向：岩壁的明暗交界在哪里——山地摄影的看点永远是光如何切开空间；这张峡谷记录也提醒我们，比利牛斯的疗养路线在 1850 年代已被镜头系统走过一遍。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Gorge at Eaux Chaudes, Pyrenees》，作者或署名为Jean-Jacques Heilmann，年代著录为c. 1855。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo from about 1855: titled "Gorge at Eaux Chaudes, Pyrenees", the subject of the picture is the canyon
-  landscape of the French Pyrenees. Attribution to Jean-Jacques Heilmann (1822–1859), French photographer, Cleveland Museum
-  of Art, no. 1995.27, open CC0.
-
-  The gorges around the town of Eaux-Chaudes were part of the health tourism circuit in the mid-19th century, and mountain
-  roads and bridges were built in response to the increase in tourists. The Pyrenees have been included in the "landscape"
-  shelf since the early days of photography: mountains and valleys represent the "sublime" and are'
-why_here_zh: 《Gorge at Eaux Chaudes, Pyrenees》（Jean-Jacques Heilmann，c. 1855）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Gorge at Eaux Chaudes, Pyrenees (Jean-Jacques Heilmann, c. 1855) adds a 纪实照片 sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Gorge at Eaux Chaudes, Pyrenees由Jean-Jacques Heilmann作于c. 1855，跨地域，纪实照片，街巷题材。它被放进人间主题与跨地域序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: Gorge at Eaux Chaudes, Pyrenees (Jean-Jacques Heilmann, c. 1855) is a documentary photograph work from a transregional
+  context on the streets theme, set with the human world works of the sequence. Begin with the overall layout, then move to
+  local detail and surface.
+why_here_zh: 在跨地域序列中，Gorge at Eaux Chaudes, Pyrenees（Jean-Jacques Heilmann，c. 1855）被当作纪实照片与街巷题材的样本使用；同地区与跨地域条目都可与它对照，摄影传统在不同年代的变化由此显形。
+why_here_en: In the transregional sequence, Gorge at Eaux Chaudes, Pyrenees (Jean-Jacques Heilmann, c. 1855) serves as an
+  example of documentary photograph and streets imagery; set against works from the same region and elsewhere, it shows how
+  photography conventions carried on and changed over time.
 story_routes:
 - fresco-mosaic-manuscript
 technique_tags:
@@ -107,14 +104,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated c. 1855, for comparison with related works across periods.
+purpose_en: Gorge at Eaux Chaudes, Pyrenees (Jean-Jacques Heilmann, c. 1855) takes a documentary photograph spot in the transregional
+  sequence, linking works of the same region across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为c. 1855，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Gorge at Eaux Chaudes, Pyrenees（Jean-Jacques Heilmann，c. 1855）收入跨地域序列，让纪实照片在这一段年代里有了可比对的一件。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Gorge at Eaux Chaudes, Pyrenees](https://photo19c.chenhua.net/photos/1850s/cle-ea3586ca-b1f27d22.jpg)

@@ -80,17 +80,14 @@ note: '一张 1900 年的纪实照片：奥克兰的第四新西兰 contingent �
   布尔战争（1899–1902）期间，新西兰等殖民地自发组织 contingent 赴南非助战，这类影像多随军或就地拍摄。这张照片的价值在于记录出发前的营地状态：驻营、集结与整装，是战争影像链条里常被忽略的一段。这类营地影像多由随军记者或本地摄影师拍摄，记录的是普通人面对战争时的集体时刻。看这张照片先数人数与马匹的分布——营地的组织程度往往就体现在这些细节里；再对照图注提到的营地名，确认拍摄地点与部队序列。战争影像的价值恰在它的非英雄时刻：没有冲锋与硝烟，只有一群普通人在营地里的等待与整装。这类照片在维基共享资源上多经图书馆与档案馆馆藏数字化而来，公有领域意味着可以随意引用、翻印与再编辑。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于大洋洲图像序列的纪实照片文献《Auckland members of Fourth New Zealand》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photograph from 1900: members of the 4th New Zealand contingent at camp in Auckland. The source
-  site records retain the original text of the caption - "The Fourth New Zealand contingent Auckland rough riders in Porters
-  Paddock camp". The picture records the camp situation of this group of volunteers before heading to South Africa: their
-  fourth New Zealand contingent and the third division known as the rough riders assembled in Auckland and subsequently participated
-  in the Second Boer War. Record attribution unknown, source Wikimedia Commons, public domain.
-
-  During the Boer War (18'
-why_here_zh: 《Auckland members of Fourth New Zealand》（作者不详（源站未著录），1900）为大洋洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Auckland members of Fourth New Zealand (作者不详（源站未著录）, 1900) adds a 纪实照片 sample to the 大洋洲 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Auckland members of Fourth New Zealand（佚名，1900）收在世事主题之下，大洋洲，纪实照片，战火题材。它可与同地区及跨年代的战火题材作品对照，看同一种题材怎样被不同的纪实照片处理。
+description_en: Auckland members of Fourth New Zealand (an unknown maker, 1900) — documentary photograph from Oceania, war
+  theme, listed under human affairs. Composition, light and material can all serve as entry points for comparison with other
+  works in the sequence.
+why_here_zh: 在大洋洲序列里，Auckland members of Fourth New Zealand（佚名，1900）是纪实照片与战火题材的一件样本；与同地区及跨地域的作品对读，可看出大洋洲摄影在年代与媒介上的延续。
+why_here_en: 'Two things secure Auckland members of Fourth New Zealand (an unknown maker, 1900) its place in the Oceania sequence:
+  its documentary photograph medium and its comparability on the war theme; set with works from elsewhere, photography traditions
+  can be seen in flux.'
 story_routes:
 - light
 technique_tags:
@@ -112,14 +109,17 @@ related:
 - curated-oce-1850-young-girl-with-portrait-of-geor-fd6bb5
 - curated-oce-1867-2405-clifton-suspension-bridge-a-05d8b6
 - curated-oce-1871-american-photographic-company-au-852c55
-purpose_en: Adds a 纪实照片 sample to the 大洋洲 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Brings Auckland members of Fourth New Zealand (an unknown maker, 1900) into the Oceania sequence as a documentary
+  photograph reference point for the war theme.
 collection_tier: core
-purpose_zh: 为大洋洲图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 大洋洲序列的一件纪实照片样本：Auckland members of Fourth New Zealand，1900，可与同地区及跨时段的战火题材作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Auckland members of Fourth New Zealand](https://photo20c.chenhua.net/photos/1900s/auto-9f21e83e-9dd96490.jpg)

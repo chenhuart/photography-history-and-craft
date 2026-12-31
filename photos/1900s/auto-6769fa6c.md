@@ -84,16 +84,14 @@ note: '一张约 1900 年的黑白纪实照片：荷属东印度（今印度尼�
   看这张照片先找入口的门廊与招牌：殖民城市的酒店门面，就是它接待谁、如何接待的全部声明。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于东南亚图像序列的纪实照片文献《Ingang van Hotel des Indes in Batavia, RP-F-F01149-FZ》，作者或署名为Rijksmuseum，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A black and white documentary photo from about 1900: the entrance to the Hotel des Indes in Batavia (now
-  Jakarta) in the Dutch East Indies (now Indonesia), No. RP-F-F01149-FZ, unknown author (source description "fotograaf: anoniem"),
-  from the collection of the National Library in Amsterdam, open to CC0. The source directory states: This photo belongs to
-  a travel album covering activities and attractions in Sumatra and Java, as well as trips to and from the Dutch East Indies.
-
-  The India Hotel in Batavia was one of the most important European-style hotels in the Dutch East Indies at the turn of t'
-why_here_zh: 《Ingang van Hotel des Indes in Batavia, RP-F-F01149》（Rijksmuseum，1900）为东南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Ingang van Hotel des Indes in Batavia, RP-F-F01149-FZ (Rijksmuseum, 1900) adds a 纪实照片 sample to the 东南亚 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Rijksmuseum的Ingang van Hotel des Indes in Batavia, RP-F-F01149-FZ（1900）以纪实照片呈现街巷题材，属于东南亚的人间一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: Ingang van Hotel des Indes in Batavia, RP-F-F01149-FZ (Rijksmuseum, 1900) — documentary photograph from Southeast
+  Asia, streets theme, listed under the human world. Composition, light and material can all serve as entry points for comparison
+  with other works in the sequence.
+why_here_zh: Ingang van Hotel des Indes in Batavia, RP-F-F01149-FZ（Rijksmuseum，1900）在东南亚序列中的位置由两点决定：纪实照片的媒材身份，以及街巷题材上的可比性；与跨地区作品并置，可见摄影传统的流变。
+why_here_en: In the Southeast Asia sequence, Ingang van Hotel des Indes in Batavia, RP-F-F01149-FZ (Rijksmuseum, 1900) is
+  used as a documentary photograph sample of the streets theme; entries from the same region and from elsewhere can be set
+  against it, making shifts in photography tradition visible.
 story_routes:
 - who-paints-anonymous-women
 technique_tags:
@@ -115,14 +113,17 @@ related:
 - curated-sea-1860-samurai-with-sword-e86821
 - curated-sea-1890-burmese-paddy-boat-photograph-by-980b33
 - curated-sea-1895-burmese-man-fbe393
-purpose_en: Adds a 纪实照片 sample to the 东南亚 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Adds a documentary photograph work to the Southeast Asia sequence — Ingang van Hotel des Indes in Batavia, RP-F-F01149-FZ
+  (Rijksmuseum, 1900) — for comparison with related entries.
 collection_tier: core
-purpose_zh: 为东南亚图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Ingang van Hotel des Indes in Batavia, RP-F-F01149-FZ（Rijksmuseum，1900）补入东南亚序列，用来观察纪实照片在同一地区不同年代的变化。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Ingang van Hotel des Indes in Batavia, RP-F-F01149-FZ](https://photo20c.chenhua.net/photos/1900s/auto-6769fa6c-0f4e2952.jpg)

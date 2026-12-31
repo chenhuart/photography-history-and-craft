@@ -80,17 +80,14 @@ note: '一张 1965 年 6 月 3 日的航天档案影像：卡纳维拉尔角 19 
   看这张影像先找飞船与发射台：GT-4 舱体的位置、竖立架的状态——发射前最后一道工序，就拍在这一帧里；拆除竖立架意味着发射窗口进入倒计时，这是发射前最后一张标准存档，S65 系列编号说明它出自约翰逊航天中心的编目，S65 编号即任务年份加序列。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《GEMINI LAUNCH VEHICLE (GLV) - GEMINI-TITAN (GT)-4 (ON PAD) - CAPE (S65-29600)》，作者或署名为NASA，年代著录为1965-06-03。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An aerospace archive image on June 3, 1965: Cape Canaveral Launch Pad 19, the Gemini-Titan 4 spacecraft is
-  standing on the launch pad, and the erector is being dismantled in preparation for launch. Image number S65-29600, recorded
-  attribution NASA, available via Wikimedia Commons, public domain.
-
-  Gemini 4 was the fourth manned mission of NASA''s Gemini program. It was launched at 10:16 a.m. on June 3, 1965. Commander
-  McDivitt and pilot White performed a four-day orbital flight, during which White completed the first U.S. spacewalk. This
-  photo was taken a few hours before launch: the spacecraft i'
-why_here_zh: 《GEMINI LAUNCH VEHICLE (GLV) - GEMINI-TITAN (GT)-4 》（NASA，1965-06-03）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: GEMINI LAUNCH VEHICLE (GLV) - GEMINI-TITAN (GT)-4 (ON PAD) - CAPE (S65 (NASA, 1965-06-03) adds a 航天影像 sample
-  to the 太空 sequence for comparison across periods, media and visual conventions.
+description_zh: GEMINI LAUNCH VEHICLE (GLV) - GEMINI-TITAN (GT)-4 (ON PAD) - CAPE (S65-29600)（NASA，1965-06-03）是一件太空航天影像作品，题材为远方。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: GEMINI LAUNCH VEHICLE (GLV) - GEMINI-TITAN (GT)-4 (ON PAD) - CAPE (S65-29600) (NASA, 1965-06-03) — spaceflight
+  image from space, distance theme, listed under the cosmos. Composition, light and material can all serve as entry points
+  for comparison with other works in the sequence.
+why_here_zh: 在太空的远方题材条目之间，GEMINI LAUNCH VEHICLE (GLV) - GEMINI-TITAN (GT)-4 (ON PAD) - CAPE (S65-29600)（NASA，1965-06-03）以航天影像的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: 'Two things secure GEMINI LAUNCH VEHICLE (GLV) - GEMINI-TITAN (GT)-4 (ON PAD) - CAPE (S65-29600) (NASA, 1965-06-03)
+  its place in the space sequence: its spaceflight image medium and its comparability on the distance theme; set with works
+  from elsewhere, photography traditions can be seen in flux.'
 story_routes:
 - sky-sea-mountain-sublime
 technique_tags:
@@ -112,14 +109,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1965-06-03, for comparison with related works across periods.
+purpose_en: 'A spaceflight image entry for the space sequence: GEMINI LAUNCH VEHICLE (GLV) - GEMINI-TITAN (GT)-4 (ON PAD)
+  - CAPE (S65-29600) (NASA, 1965-06-03), set beside works of the same region and period.'
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1965-06-03，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为太空序列添一件航天影像：GEMINI LAUNCH VEHICLE (GLV) - GEMINI-TITAN (GT)-4 (ON PAD) - CAPE (S65-29600)，NASA，1965-06-03——可与跨年代条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![GEMINI LAUNCH VEHICLE (GLV) - GEMINI-TITAN (GT)-4 (ON PAD) - CAPE (S65-29600)](https://photo20c.chenhua.net/photos/1960s/auto-0e4e648c-f8779c5c.jpg)

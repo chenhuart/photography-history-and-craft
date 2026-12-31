@@ -84,17 +84,13 @@ note: '一帧 2016 年的影像：好奇号火星车在「纳米布沙丘」（N
   看这帧影像先找自拍里的机械臂：一台机器人给自己拍照——这张照片的「作者」是一台相机与一条手臂。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《Curiosity rover selfie at Namib Dune Sol 1128》，作者或署名为semeion.photo，年代著录为2016。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An image from 2016: a selfie taken by the Curiosity rover at the Namib Dune. The source recording shows the
-  prominent slopes of Mount Sharp on the right in the background; the MAHLI source image was color-processed to approximate
-  what the human eye would see. The sky is stretched in Photoshop. Record attribution NASA/JPL-Caltech/Malvern Space Science
-  System, public domain.
-
-  Taking selfies is a routine operation of the Mars rover: the MAHLI camera at the end of the robotic arm takes pictures in
-  frames and stitches them together into a "self" photo - for purposes including status inspection and p'
-why_here_zh: 《Curiosity rover selfie at Namib Dune Sol 1128》（semeion.photo，2016）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Curiosity rover selfie at Namib Dune Sol 1128 (semeion.photo, 2016) adds a 航天影像 sample to the 太空 sequence for
-  comparison across periods, media and visual conventions.
+description_zh: Curiosity rover selfie at Namib Dune Sol 1128（semeion.photo，2016）出自semeion.photo之手，太空，航天影像。它属于远方题材，归在天地主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: Under the cosmos comes the spaceflight image work Curiosity rover selfie at Namib Dune Sol 1128 (semeion.photo,
+  2016) from space, on the distance theme. Watch how the eye is led, how light and dark are spread, and how the surface of
+  the material reads.
+why_here_zh: Curiosity rover selfie at Namib Dune Sol 1128（semeion.photo，2016）之所以在太空序列里，是因为它把远方题材做成了航天影像的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: 'Adding Curiosity rover selfie at Namib Dune Sol 1128 (semeion.photo, 2016) to the space sequence has to do with
+  spaceflight image and distance: it gives this thread one more comparable work and gives transregional comparison a foothold.'
 story_routes:
 - city-streets
 technique_tags:
@@ -116,14 +112,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 2016, for comparison with related works across periods.
+purpose_en: Adds a spaceflight image work to the space sequence — Curiosity rover selfie at Namib Dune Sol 1128 (semeion.photo,
+  2016) — for comparison with related entries.
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为2016，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Curiosity rover selfie at Namib Dune Sol 1128为太空序列的航天影像注脚：semeion.photo，2016，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Curiosity rover selfie at Namib Dune S](https://photo21c.chenhua.net/photos/2010s/auto-938fd1ad-8c0b2c7a.jpg)

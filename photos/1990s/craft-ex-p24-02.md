@@ -7,7 +7,7 @@ review_status: clean
 title: Franklinton Area Commission Profile Notebook - DPLA - edf7210d01a840ed3aacd4c32611f98f (page 12).jpg
 title_zh: 社区档案笔记本
 year: 1996
-date_label: September 1996 date QS:P571,+1996-09-00T00:00:00Z/10
+date_label: 1996-09
 era: 20世纪
 kind: 历史影像
 theme: 历史
@@ -67,16 +67,18 @@ note: '一张 1996 年 9 月哥伦布市弗兰克林顿社区委员会档案笔�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: e44664d9ce70d060565b463398f000ed22d98cc1bc585a09384ba94100788370
-description_zh: 本页是一件收录于北美图像序列的彩色照片文献《社区档案笔记本》，作者或署名为Adam, Kristi L; Franklinton Area Commiss，年代著录为September 1996 date QS:P571,+1996-09-00T。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo of a September 1996 Columbus Franklinton Area Commission archival notebook (page 12): Attribution
-  Adam, Kristi L, and Franklinton Area Commission, made public domain via Wikimedia Commons via Digital Public Library (DPLA).
-  The screen shows handwritten timetables and lists - the notebook contains plans for community activities: who is responsible,
-  when meetings will be held, and what needs to be done; a sample of the era of paper plans is this kind of handwritten file:
-  it is not perfect, with erasures and page additions, but "how it was decided at the time" is all in it, and the honesty'
-why_here_zh: 《社区档案笔记本》（Adam, Kristi L; Franklinton ，September 1996 date QS:P571,+1996-09-00T00:00:00Z/10）为北美序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Franklinton Area Commission Profile Notebook - DPLA - edf7210d01a840ed (Adam, Kristi L; Franklinton Area Co,
-  September 1996 date QS:P571,+1996-09-00T00:00:00Z/10) adds a 彩色照片 sample to the 北美 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: 北美的历史题材作品Franklinton Area Commission Profile Notebook - DPLA - edf7210d01a840ed3aacd4c32611f98f (page 12).jpg（Adam,
+  Kristi L; Franklinton Area Commission (Columbus, Ohio)，1996）以彩色照片完成。读这张图时不妨留意主体的安排、背景的衬托，以及彩色照片特有的质感与痕迹。
+description_en: 'Franklinton Area Commission Profile Notebook - DPLA - edf7210d01a840ed3aacd4c32611f98f (page 12).jpg (Adam,
+  Kristi L; Franklinton Area Commission (Columbus, Ohio), 1996) sits under history: North America, colour photograph, history
+  theme. It can be set against works on the history theme from other periods to see how a different colour photograph treats
+  the same subject.'
+why_here_zh: Franklinton Area Commission Profile Notebook - DPLA - edf7210d01a840ed3aacd4c32611f98f (page 12).jpg（Adam, Kristi
+  L; Franklinton Area Commission (Columbus, Ohio)，1996）被收进北美序列，看重的是它的彩色照片质地与历史题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: In the North America sequence, Franklinton Area Commission Profile Notebook - DPLA - edf7210d01a840ed3aacd4c32611f98f
+  (page 12).jpg (Adam, Kristi L; Franklinton Area Commission (Columbus, Ohio), 1996) serves as an example of colour photograph
+  and history imagery; set against works from the same region and elsewhere, it shows how photography conventions carried
+  on and changed over time.
 story_routes:
 - myth-epic-fable
 technique_tags:
@@ -98,8 +100,9 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 北美 sequence, dated September 1996 date QS:P571,+1996-09-00T00:00:00Z/10, for comparison
-  with related works across periods.
+purpose_en: Within the North America sequence, Franklinton Area Commission Profile Notebook - DPLA - edf7210d01a840ed3aacd4c32611f98f
+  (page 12).jpg (Adam, Kristi L; Franklinton Area Commission (Columbus, Ohio), 1996) provides a colour photograph point of
+  comparison on the history theme.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 20century
@@ -110,10 +113,14 @@ image_bytes: 323985
 image_original_sha256: 09e4c27339accb4dde3f1118505f75491be74e1435d4c8eb3ccd8e4978cf0f92
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件彩色照片样本，年代著录为September 1996 date QS:P571,+1996-09-00T00:00:00Z/10，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 在北美历史线索里加入Franklinton Area Commission Profile Notebook - DPLA - edf7210d01a840ed3aacd4c32611f98f (page 12).jpg（Adam,
+  Kristi L; Franklinton Area Commission (Columbus, Ohio)，1996），作为彩色照片的一例与同序列作品互证。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+date_label_en: 1996-09
 ---
 
 ![社区档案笔记本](https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Franklinton_Area_Commission_Profile_Notebook_-_DPLA_-_edf7210d01a840ed3aacd4c32611f98f_%28page_12%29.jpg/1920px-Franklinton_Area_Commission_Profile_Notebook_-_DPLA_-_edf7210d01a840ed3aacd4c32611f98f_%28page_12%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)

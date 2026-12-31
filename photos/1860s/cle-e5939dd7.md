@@ -74,17 +74,14 @@ note: '一张 1863 至 1870 年间拍摄的南亚纪实照片：西姆拉（Shim
   看这张照片先看建筑与山势的关系：别墅如何借坡就势、门窗朝哪个方向；再看花园与道路——住宅照片里的环境，往往比住宅本身更能说明时代。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Shimla. Sir Hugh Rose's Bungalow at Mahasso》，作者或署名为Samuel Bourne，年代著录为1863–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photograph of South Asia taken between 1863 and 1870: Sir Hugh Rose''s villa at Mahasso, Shimla.
-  Attributed to British photographer Samuel Bourne (1834–1912), now in the collection of the Cleveland Museum of Art (No.
-  2024.5.8), open under CC0.
-
-  Bourne’s images of Shimla are dominated by photographs of residences: summer villas were the stage of colonial society,
-  and photographing residences is equivalent to recording the living style of a class. Mahaso is the name of a place near
-  Shimla, and Hugh Ross is a British official. The photo is of his villa, which is also a sample of the l'
-why_here_zh: 《Shimla. Sir Hugh Rose's Bungalow at Mahasso》（Samuel Bourne，1863–70）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Shimla. Sir Hugh Rose's Bungalow at Mahasso (Samuel Bourne, 1863–70) adds a 纪实照片 sample to the 南亚 sequence for
-  comparison across periods, media and visual conventions.
+description_zh: Shimla. Sir Hugh Rose's Bungalow at Mahasso（Samuel Bourne，1863–70）收在人间主题之下，南亚，纪实照片，街巷题材。它可与同地区及跨年代的街巷题材作品对照，看同一种题材怎样被不同的纪实照片处理。
+description_en: Under the human world comes the documentary photograph work Shimla. Sir Hugh Rose's Bungalow at Mahasso (Samuel
+  Bourne, 1863–70) from South Asia, on the streets theme. Watch how the eye is led, how light and dark are spread, and how
+  the surface of the material reads.
+why_here_zh: 把Shimla. Sir Hugh Rose's Bungalow at Mahasso（Samuel Bourne，1863–70）放进南亚序列，既补纪实照片样本，也给街巷题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: Samuel Bourne's Shimla. Sir Hugh Rose's Bungalow at Mahasso (1863–70) appears in the South Asia sequence for
+  the texture of its documentary photograph and its handling of the streets theme; placed with works from other periods, lines
+  of continuity and break become clearer.
 story_routes:
 - garden-still-life-seasons
 technique_tags:
@@ -106,14 +103,17 @@ related:
 - aic-darjeeling-india-1860
 - cma-bullock-cart-delhi-1863
 - cma-shimla-and-the-taj-mahal-1860
-purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated 1863–70, for comparison with related works across periods.
+purpose_en: Brings Shimla. Sir Hugh Rose's Bungalow at Mahasso (Samuel Bourne, 1863–70) into the South Asia sequence as a
+  documentary photograph reference point for the streets theme.
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为1863–70，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看南亚纪实照片在这一时期的样子，可以把Shimla. Sir Hugh Rose's Bungalow at Mahasso（Samuel Bourne，1863–70）与同序列作品对照着读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Shimla. Sir Hugh Rose's Bungalow at Mahasso](https://photo19c.chenhua.net/photos/1860s/cle-e5939dd7-e541e681.jpg)

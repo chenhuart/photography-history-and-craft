@@ -71,17 +71,14 @@ note: '一张约 1882 至 1887 年间的纪实照片：占西象兵队军官合�
   世纪英属印度以大象驮运重炮的编制早已没落，这类影像因此是军事史的活化石。19 世纪英属印度以大象驮运重炮的编制早已没落，这类影像因此是军事史的活化石。看这张照片先比较军官帧与同页士兵帧的差异：排场、队列与姿态的等级感，在这组影像里格外分明——等级不是写在制服上，而是写在站位上。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Officers of Elephant Battery, Jhansi (recto)》，作者或署名为Raja Deen Dayal，年代著录为c. 1882–87。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photograph, circa 1882-1887, of officers of the Jhansi Elephant Corps, front. Recorded as Raja
-  Deen Dayal (1844–1905), now in the collection of the Cleveland Museum of Art (No. 2023.121.8.2), open to CC0.
-
-  Images of officers and soldiers of the Elephant Corps appear in groups in Deen Dayal''s Jhansi photo album: officer frames,
-  soldier frames, and marching frames each have their own division of labor, forming a complete record of this special force
-  - an image file of a force, shot separately according to rank and occasion; the system of elephants carrying heavy artillery
-  in British'
-why_here_zh: 《Officers of Elephant Battery, Jhansi (recto)》（Raja Deen Dayal，c. 1882–87）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Officers of Elephant Battery, Jhansi (recto) (Raja Deen Dayal, c. 1882–87) adds a 纪实照片 sample to the 南亚 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Officers of Elephant Battery, Jhansi (recto)（Raja Deen Dayal，c. 1882–87）以纪实照片完成，属于南亚的劳作题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: Officers of Elephant Battery, Jhansi (recto), made by Raja Deen Dayal in c. 1882–87, is from South Asia, in
+  documentary photograph, on the labour theme. It sits within the human world and the South Asia sequence, to be read beside
+  works of the same region and of other periods; details follow the source page.
+why_here_zh: Officers of Elephant Battery, Jhansi (recto)归入南亚序列，着眼点在纪实照片与劳作两个面向：c. 1882–87的这件作品可与同序列跨时段条目对照，也让南亚摄影的脉络多一个坐标。
+why_here_en: In the South Asia sequence, Officers of Elephant Battery, Jhansi (recto) (Raja Deen Dayal, c. 1882–87) is used
+  as a documentary photograph sample of the labour theme; entries from the same region and from elsewhere can be set against
+  it, making shifts in photography tradition visible.
 story_routes:
 - children-mothers-family
 technique_tags:
@@ -103,14 +100,17 @@ related:
 - aic-darjeeling-india-1860
 - cma-bullock-cart-delhi-1863
 - cma-shimla-and-the-taj-mahal-1860
-purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated c. 1882–87, for comparison with related works across periods.
+purpose_en: 'A documentary photograph entry for the South Asia sequence: Officers of Elephant Battery, Jhansi (recto) (Raja
+  Deen Dayal, c. 1882–87), set beside works of the same region and period.'
 collection_tier: core
-purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为c. 1882–87，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 南亚序列又多了一件纪实照片：Officers of Elephant Battery, Jhansi (recto)（Raja Deen Dayal，c. 1882–87），可与劳作题材的其他作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Officers of Elephant Battery, Jhansi (recto)](https://photo19c.chenhua.net/photos/1880s/cle-9acb554d-f4aab226.jpg)

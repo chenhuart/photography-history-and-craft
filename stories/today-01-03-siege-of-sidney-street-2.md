@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Britain_Before_the_First_World_War_Q81835.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Sidney_street_detectives.jpg
 chapters:
 - title: 缘起
   text: 此次围攻标志着伦敦警方首次请求军队协助处理武装对峙，也是英国首场被（百代新闻社）摄像机记录下的围攻。部分镜头出现了时任内政大臣温斯顿·丘吉尔的图像。他在事件中的参与程度引发了政治纠纷。1911年5月，沟渠街珠宝店枪击案被捕人士受审，所有被告被判无罪，唯一一项罪名日后在上诉中被推翻。事件被拍成虚构电影《擒凶记》（1934）《西德尼街之围》（1960），还被写成小说。
@@ -42,9 +44,10 @@ chapters:
     caption: 围攻西德尼街 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 83
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 悉尼街之围（英语：Siege of Sidney Street），亦称斯特普尼之战（英语：Battle of Stepney），是指1911年1月3日英国伦敦警方和军队与两名拉脱维亚抢匪在伦敦东区爆发的枪战。枪战源于两名东欧抢匪于1910年12月企图抢劫伦敦沟渠街一间珠宝店，结果导致三名警察殉职，另外两名警察和拉脱维亚黑帮头目乔治·加尔斯坦负伤。 伦敦市警察部队和警察厅的调查确认了加尔斯坦的同伙，他们均在两个星期内被一网打尽。警方获悉帮派剩下两名成员藏匿在斯特普尼西德尼街100号。1911年1月3日早上，警方疏散附近的当地居民，随即展开交火。由于配备的武器装备不足以应付，警方寻求军队的救助。围攻大约持续了六个小时。在对峙快接近尾声时，大楼起火，但其原因尚未确认。火势得到控制时，大楼内一名闹事者被击毙。伦敦消防队给废墟灭火时，找到两具尸体，但大楼坍塌造成消防员总监查尔斯·皮尔逊身亡。

@@ -74,17 +74,12 @@ note: '一张约 1855 至 1860 年的照片：题名「年轻女子像」（Port
   看这张照片先找背景与光：无名肖像的价值不在「像谁」，而在「怎么拍」——发型、衣领与布的柔光，是 1850 年代所有女性肖像共享的语法。摄影师佚名、姓名不存，这张无名女子的像因此成为「无数无名者」的代表——档案里最庞大的一个群体。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Portrait of a Young Woman》，作者或署名为作者不详（源站未著录），年代著录为c. 1855–60。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph from about 1855 to 1860: titled "Portrait of a Young Woman", the subject of the picture is a
-  young woman. Recorded without authorship, now in the collection of the Cleveland Museum of Art, numbered 2022.12, open to
-  CC0; the source site is not attached.
-
-  A large number of female portraits in the 1850s were produced in the studio: hairstyles, collars, shawls and gloves were
-  standard settings, and postures were disciplined by exposure time into "static elegance." There are a huge number of images
-  of unknown women in the archives - they are named "Mrs. So" and "Ms. So", and their real'
-why_here_zh: 《Portrait of a Young Woman》（作者不详（源站未著录），c. 1855–60）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Portrait of a Young Woman (作者不详（源站未著录）, c. 1855–60) adds a 纪实照片 sample to the 跨地域 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: Portrait of a Young Woman（佚名，c. 1855–60）收在人间主题之下，跨地域，纪实照片，面孔题材。它可与同地区及跨年代的面孔题材作品对照，看同一种题材怎样被不同的纪实照片处理。
+description_en: The transregional work Portrait of a Young Woman (an unknown maker, c. 1855–60) is made in documentary photograph.
+  Note the arrangement of the subject, the setting behind it, and the grain and marks particular to the documentary photograph.
+why_here_zh: 把Portrait of a Young Woman（佚名，c. 1855–60）放进跨地域序列，既补纪实照片样本，也给面孔题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: 'Portrait of a Young Woman (an unknown maker, c. 1855–60) joins the transregional sequence because it pairs documentary
+  photograph with the faces theme: it can be read against entries from other periods and other regions alike.'
 story_routes:
 - who-paints-anonymous-women
 technique_tags:
@@ -106,14 +101,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated c. 1855–60, for comparison with related works across periods.
+purpose_en: Adds a documentary photograph work to the transregional sequence — Portrait of a Young Woman (an unknown maker,
+  c. 1855–60) — for comparison with related entries.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为c. 1855–60，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Portrait of a Young Woman（佚名，c. 1855–60）在跨地域序列中占一个纪实照片的位置，便于比较同题材作品的构图与材料。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Portrait of a Young Woman](https://photo19c.chenhua.net/photos/1850s/cle-f70ea4bf-2d195168.jpg)

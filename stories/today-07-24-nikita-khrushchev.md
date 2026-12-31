@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:20111110-OC-AMW-0013_-_Flickr_-_USDAgov.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:AhmedMestiri-NikitaKhrushchev-1961.jpg
 chapters:
 - title: 缘起
   text: 同时，赫鲁晓夫积极推行经济改革，在工业上增强地方对企业的管理权限和经营自主权，加强物质刺激；在农业上改革收购制度，推广农业机械化，主张广种玉米等。赫鲁晓夫改革使苏联的民生经济得到改善。在冷战中，赫鲁晓夫领导苏联与美国和西欧等资本主义国家对峙，曾多次访问美国。1962年，他策划的古巴导弹危机一度使苏联和美国站在核战争的边缘，但最终危机得以平息。1960年代，赫鲁晓夫与毛泽东交恶，因苏联与中华人民共和国关系恶化，撤销对中华人民共和国的援助计划。
@@ -41,9 +43,10 @@ chapters:
     caption: 尼基塔·赫鲁晓夫 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 80
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 尼基塔·谢尔盖耶维奇·赫鲁晓夫（俄语：Никита Сергеевич Хрущёв，罗马化：Nikita Sergeyevich Khrushchyov，发音：[nʲɪˈkʲitə sʲɪˈrgʲejɪvʲɪtɕ xruˈɕːof] ；1894年4月15日—1971年9月11日），曾任苏联最高领导人、苏共最高领导人、苏联共产党中央委员会第一书记及苏联部长会议主席（政府首脑）等重要职务。 赫鲁晓夫于1956年的苏联共产党第二十次代表大会中发表“秘密报告”，对苏联前领导人约瑟夫·斯大林展开全面否定，披露了斯大林时期的统治问题，引起东欧动荡与1956年匈牙利事件。任期内，他实施去斯大林化政策，为大清洗中的受害者平反，强调集体领导在政治建设中的作用。由此，苏联的各领域均为活化，尤其文艺获得解冻。

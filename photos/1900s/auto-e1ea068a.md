@@ -84,17 +84,14 @@ note: '一张 1906 年的纪实照片：旧金山大地震后的火灾景象。�
   看这张照片先找火光的方位：从马林县看旧金山，烟柱的位置对应城市不同街区的燃烧状态；再看金门大桥的缺席——它 1937 年才建成，1906 年的金门海峡只有渡轮。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Fire damage after San Francisco earthquake 1906》，作者或署名为George R. Lawrence，年代著录为1906。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo from 1906 showing the aftermath of the San Francisco Earthquake. Record signed George
-  R. Lawrence, source Wikimedia Commons, public domain; the source site notes: San Francisco fire after the 1906 earthquake,
-  looking from the direction of Golden Gate Park on the Marin County side of California, image preserved by the United States
-  Geological Survey (USGS).
-
-  In the early morning of April 18, 1906, San Francisco was hit by an earthquake with a moment magnitude of about 7.9. The
-  fire in the city burned for three days and nights, leaving about 50,000 people homeless. The photo r'
-why_here_zh: 《Fire damage after San Francisco earthquake 1906》（George R. Lawrence，1906）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Fire damage after San Francisco earthquake 1906 (George R. Lawrence, 1906) adds a 纪实照片 sample to the 北美 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: 作为北美的一件纪实照片，Fire damage after San Francisco earthquake 1906（George R. Lawrence，1906）把灾变题材放在世事主题里呈现。看画面时可先找到视线落点，再看纪实照片的材质怎样改变观看的节奏。
+description_en: The North America work Fire damage after San Francisco earthquake 1906 (George R. Lawrence, 1906) is made
+  in documentary photograph. Note the arrangement of the subject, the setting behind it, and the grain and marks particular
+  to the documentary photograph.
+why_here_zh: Fire damage after San Francisco earthquake 1906（George R. Lawrence，1906）进入北美序列，补的是纪实照片与灾变题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: Fire damage after San Francisco earthquake 1906 was chosen to give the North America sequence a documentary photograph
+  work on the disasters theme (George R. Lawrence, 1906); it reads well against entries from the same region and from other
+  periods.
 story_routes:
 - landscape-empire-survey
 technique_tags:
@@ -116,14 +113,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1906, for comparison with related works across periods.
+purpose_en: Fire damage after San Francisco earthquake 1906 (George R. Lawrence, 1906) is added to the North America sequence
+  for its documentary photograph treatment of the disasters theme.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1906，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Fire damage after San Francisco earthquake 1906（George R. Lawrence，1906）收入北美序列，让纪实照片在这一段年代里有了可比对的一件。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Fire damage after San Francisco earthq](https://photo20c.chenhua.net/photos/1900s/auto-e1ea068a-1f6b41bb.jpg)

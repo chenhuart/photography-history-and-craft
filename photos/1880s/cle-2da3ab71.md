@@ -71,17 +71,14 @@ note: '一张约 1880 年代末的美国风景照片「Hell’s Half Acre, Prism
   1880 年代黄石已被视为国家奇迹，Haynes 的摄影车与工作室在公园周边经营，向游客出售风景照；他后来更成为首个获得官方授权的公园摄影师，其影像定义了公众眼中的黄石。彩泉因藻类沉积出同心色环，「地狱半英亩」则是间歇泉泥沼区——两者都是当时旅游手册上的必看点。看这张照片先找地面的色环与泉口：天然景观被镜头「认证」的那一刻，美国国家公园的图像史才真正开始——风景照片塑造了人们对自然的想象。风景照片塑造了公众对自然的想象——黄石的色环与泥沼，从此有了图像。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Hell's Half Acre, Prismatic Springs》，作者或署名为Frank Jay Haynes，年代著录为c. late 1880s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An American landscape photo from around the late 1880s, “Hell’s Half Acre, Prismatic Springs”: Landscape
-  of “Hell’s Half Acre” and Prismatic Springs in the Yellowstone region. Attribution to Frank Jay Haynes (1853–1921), one
-  of America’s most famous national park photographers, now in the collection of the Cleveland Museum of Art (no. 1992.242),
-  open to CC0.
-
-  By the 1880s, Yellowstone was considered a national wonder, and Haynes operated a camera car and studio around the park,
-  selling landscape photos to tourists; he would later become the first officially licensed park photographer, and his i'
-why_here_zh: 《Hell's Half Acre, Prismatic Springs》（Frank Jay Haynes，c. late 1880s）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Hell's Half Acre, Prismatic Springs (Frank Jay Haynes, c. late 1880s) adds a 纪实照片 sample to the 跨地域 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Hell's Half Acre, Prismatic Springs由Frank Jay Haynes作于c. late 1880s，跨地域，纪实照片，街巷题材。它被放进人间主题与跨地域序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: Frank Jay Haynes's Hell's Half Acre, Prismatic Springs (c. late 1880s) renders the streets theme in documentary
+  photograph, within the human world line of transregional. Note how the view is framed, what is kept and what is left out,
+  and the marks the material leaves.
+why_here_zh: Hell's Half Acre, Prismatic Springs（Frank Jay Haynes，c. late 1880s）在跨地域序列中的位置由两点决定：纪实照片的媒材身份，以及街巷题材上的可比性；与跨地区作品并置，可见摄影传统的流变。
+why_here_en: Placed in the transregional sequence, Hell's Half Acre, Prismatic Springs (Frank Jay Haynes, c. late 1880s) adds
+  a documentary photograph sample and a reference point for the streets theme; read with works from the same region and beyond,
+  the thread becomes fuller.
 story_routes:
 - garden-still-life-seasons
 technique_tags:
@@ -103,14 +100,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated c. late 1880s, for comparison with related works across periods.
+purpose_en: Adds Frank Jay Haynes's Hell's Half Acre, Prismatic Springs (c. late 1880s) to the transregional sequence as a
+  further documentary photograph sample to read alongside related works.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为c. late 1880s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Hell's Half Acre, Prismatic Springs（Frank Jay Haynes，c. late 1880s）收入跨地域序列，让纪实照片在这一段年代里有了可比对的一件。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Hell's Half Acre, Prismatic Springs](https://photo19c.chenhua.net/photos/1880s/cle-2da3ab71-284344ac.jpg)

@@ -84,16 +84,14 @@ note: '一张约 1890 年的玻璃幻灯正片：地球与月球的尺寸对比�
   看这张幻灯先找两个天体的圆与比例：地月直径的实际比例在图上如何呈现；再看手写标注的笔迹与内容——那是科普的「数据层」；最后找胶带遮住的原始标题，它被盖住的部分恰恰是这张幻灯的「身份证」。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的纪实照片文献《Comparative dimensions of the Earth and Moon》，作者或署名为Clement Lindley Wragge，年代著录为1890。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A glass slide print, circa 1890: size comparison of the Earth and Moon. Record from the collection of New
-  Zealand meteorologist Clement Lindley Wragge, Auckland War Memorial Museum, public domain via Wikimedia Commons. Description
-  of the source station description: The left is the size comparison of the Earth and the right is the Moon; there is tape
-  around the picture, with a handwritten note on the diameter comparison of the Earth and the Moon and the "relative water
-  density" of the Sun, the Earth and the Moon; the tape covers the original title "Comparative dimensions of the Earth and
-  Moon"'
-why_here_zh: 《Comparative dimensions of the Earth and Moon》（Clement Lindley Wragge，1890）为太空序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Comparative dimensions of the Earth and Moon (Clement Lindley Wragge, 1890) adds a 纪实照片 sample to the 太空 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: 太空的天地主题下收有远方题材的纪实照片作品Comparative dimensions of the Earth and Moon（Clement Lindley Wragge，1890）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: Comparative dimensions of the Earth and Moon (Clement Lindley Wragge, 1890) — documentary photograph from
+  space, distance theme, listed under the cosmos. Composition, light and material can all serve as entry points for comparison
+  with other works in the sequence.
+why_here_zh: 太空序列收下Comparative dimensions of the Earth and Moon（Clement Lindley Wragge，1890），看的是它以纪实照片处理远方题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: 'Adding Comparative dimensions of the Earth and Moon (Clement Lindley Wragge, 1890) to the space sequence has
+  to do with documentary photograph and distance: it gives this thread one more comparable work and gives transregional comparison
+  a foothold.'
 story_routes:
 - body
 technique_tags:
@@ -115,14 +113,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 太空 sequence, dated 1890, for comparison with related works across periods.
+purpose_en: Comparative dimensions of the Earth and Moon (Clement Lindley Wragge, 1890) joins the space sequence as a documentary
+  photograph point of reference on the distance theme.
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件纪实照片样本，年代著录为1890，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Comparative dimensions of the Earth and Moon为太空序列的纪实照片注脚：Clement Lindley Wragge，1890，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Comparative dimensions of the Earth an](https://photo19c.chenhua.net/photos/1890s/auto-6c4aadaa-4a766520.jpg)

@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:USS_Enterprise_(CV-6)_under_attack_and_burning_during_the_Battle_of_the_Eastern_Solomons_on_24_August_1942_(NH_97778).jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:Clifton_B._Cates_and_battalion_commanders,_1st_Marine_Regiment_on_Guadalcanal,_1942.jpg
 chapters:
 - title: 缘起
   text: 瓜达尔卡纳尔岛战役是中途岛海战之后日军在太平洋战场的又一次战略性的巨大失败，也是日军从战略优势走向劣势的转折点，从世界范围来看，1942年底盟军在瓜岛的反攻和胜利，与同时期的斯大林格勒战役、第二次阿拉曼战役成为同盟国进入战略反攻阶段的开始。
@@ -40,9 +42,10 @@ chapters:
     caption: 瓜达尔卡纳尔岛战役 · 影像 5
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 80
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 瓜达尔卡纳尔岛战役（日语：ガダルカナル岛の戦い，英语：Guadalcanal campaign），简称瓜岛战役，美军代号瞭望台行动（英语：Operation Watchtower），是第二次世界大战太平洋战区同盟国部队于1942年8月7日至1943年2月9日期间在瓜达尔卡纳尔岛及其周围岛屿进行的战役。这是盟军战略计画的一部分，目标是保护美国、澳大利亚和新西兰之间的运输航线，也是盟军在太平洋战争中开始进行战略反攻的转折点。同时也是在科科达小径战役实施数个月后，盟军对大日本帝国实施的第二次主要攻势。 瓜达尔卡纳尔岛战役以美军对瓜岛的小型登陆作战开始，随后日军为夺回岛屿而逐次增兵，并在海洋、陆地和空中展开了空前的争夺，从而演化成了日军与美军的一次决战。经过历时半年多的争夺，双方均损耗了大量的战舰与飞机，但日军的伤亡却远超美军。日本因无力继续进行消耗作战，而最终选择了撤军。在此之后，美军得以完全占据瓜岛，而后夺取了所罗门群岛，最终是整个南太平洋的制海权，美军由此开始进行战略反攻。

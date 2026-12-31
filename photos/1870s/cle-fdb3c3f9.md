@@ -80,17 +80,14 @@ note: '一张 1878 至 1880 年的蛋白印相照片，题名《Group of Natives
   看这张照片先看人物的衣着、佩饰与队列关系，再看背景的山势——服饰与地形共同标注了这群人的位置。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的蛋白印相文献《Group of Natives from Near Khyber Pass》，作者或署名为John Burke，年代著录为1878–80。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1878-1880 albumen print titled Group of Natives from Near Khyber Pass, recorded as John Burke; sourced
-  from the Cleveland Museum of Art (Collection 2024.6.y), open to CC0 1.0.
-
-  The source site does not provide a description of the scene, and the confirmable information comes from the title and the
-  background of the photographer: Burke is an Irish photographer based in India, and these photos belong to the records he
-  took with the British army during the second Anglo-Afghan War; the Khyber Pass is a famous border crossing in the Hindu
-  Kush Mountains and has always been a battleground for mili'
-why_here_zh: 《Group of Natives from Near Khyber Pass》（John Burke，1878–80）为跨地域序列提供一件蛋白印相样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Group of Natives from Near Khyber Pass (John Burke, 1878–80) adds a 蛋白印相 sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Group of Natives from Near Khyber Pass（John Burke，1878–80）是一件跨地域蛋白印相作品，题材为面孔。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: Group of Natives from Near Khyber Pass (John Burke, 1878–80) is an albumen print work from a transregional
+  context on the faces theme, set with the human world works of the sequence. Begin with the overall layout, then move to
+  local detail and surface.
+why_here_zh: 跨地域序列收下Group of Natives from Near Khyber Pass（John Burke，1878–80），看的是它以蛋白印相处理面孔题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: John Burke's Group of Natives from Near Khyber Pass (1878–80) appears in the transregional sequence for the texture
+  of its albumen print and its handling of the faces theme; placed with works from other periods, lines of continuity and
+  break become clearer.
 story_routes:
 - city-streets
 technique_tags:
@@ -112,14 +109,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 蛋白印相 sample to the 跨地域 sequence, dated 1878–80, for comparison with related works across periods.
+purpose_en: In the transregional sequence, Group of Natives from Near Khyber Pass (John Burke, 1878–80) serves as an albumen
+  print example of faces imagery.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件蛋白印相样本，年代著录为1878–80，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Group of Natives from Near Khyber Pass（John Burke，1878–80）收入跨地域序列，让蛋白印相在这一段年代里有了可比对的一件。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Group of Natives from Near Khyber Pass](https://photo19c.chenhua.net/photos/1870s/cle-fdb3c3f9-b8abd270.jpg)

@@ -87,17 +87,14 @@ note: '一张 1936 年的纪实照片：得克萨斯狭地的尘暴中，一辆 
   看这张照片先找汽车与尘云的比例——孤车在尘暴里的尺度；一张照片里的车，是生态灾难中普通人的移动史。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Dust bowl, Texas Panhandle, TX fsa.8b27276 edit》，作者或署名为Arthur Rothstein，年代著录为1936。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1936 documentary photo of an unidentified car driving on a road in the Texas Panhandle Dust Bowl as the
-  sky fills with thick dust clouds - a typical phenomenon of the Dust Bowl. Photograph by Arthur Rothstein, Farm Security
-  Administration (FSA), image number fsa.8b27276, Library of Congress. Open domain via Wikimedia Commons.
-
-  The main body of the picture is cars and dust clouds: the road, the lone car, and the overwhelming dust storm constitute
-  the scene; the scale contrast of the car in the dust storm is the core of the composition of this photo - the insignificance
-  of man-made objects in f'
-why_here_zh: 《Dust bowl, Texas Panhandle, TX fsa.8b27276 edit》（Arthur Rothstein，1936）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Dust bowl, Texas Panhandle, TX fsa.8b27276 edit (Arthur Rothstein, 1936) adds a 纪实照片 sample to the 北美 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: 北美的街巷题材作品Dust bowl, Texas Panhandle, TX fsa.8b27276 edit（Arthur Rothstein，1936）以纪实照片完成。读这张图时不妨留意主体的安排、背景的衬托，以及纪实照片特有的质感与痕迹。
+description_en: 'Dust bowl, Texas Panhandle, TX fsa.8b27276 edit (Arthur Rothstein, 1936) sits under the human world: North
+  America, documentary photograph, streets theme. It can be set against works on the streets theme from other periods to see
+  how a different documentary photograph treats the same subject.'
+why_here_zh: 在北美的街巷题材条目之间，Dust bowl, Texas Panhandle, TX fsa.8b27276 edit（Arthur Rothstein，1936）以纪实照片的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: Placed in the North America sequence, Dust bowl, Texas Panhandle, TX fsa.8b27276 edit (Arthur Rothstein, 1936)
+  adds a documentary photograph sample and a reference point for the streets theme; read with works from the same region and
+  beyond, the thread becomes fuller.
 story_routes:
 - gold-screen-decoration
 technique_tags:
@@ -119,14 +116,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1936, for comparison with related works across periods.
+purpose_en: Dust bowl, Texas Panhandle, TX fsa.8b27276 edit (Arthur Rothstein, 1936) is added to the North America sequence
+  for its documentary photograph treatment of the streets theme.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1936，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 北美序列又多了一件纪实照片：Dust bowl, Texas Panhandle, TX fsa.8b27276 edit（Arthur Rothstein，1936），可与街巷题材的其他作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Dust bowl, Texas Panhandle, TX fsa.8b2](https://photo20c.chenhua.net/photos/1930s/auto-5a69c32f-28729109.jpg)

@@ -7,7 +7,7 @@ review_status: clean
 title: A Jicarilla Man, 1904, Edward S. Curtis (sepia restored).jpg
 title_zh: Jicarilla 男子棕调肖像
 year: 1904
-date_label: circa 1904 date QS:P571,+1904-00-00T00:00:00Z/9,P1480,Q57279
+date_label: 约1904
 era: 20世纪
 kind: 历史影像
 theme: 历史
@@ -69,15 +69,14 @@ note: '一张 Edward S. Curtis 约 1904 年拍摄的 Jicarilla（希卡里拉）
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 32cea88f281ad73cd7c9480f3b6f8fc7c6067407994a005b95a8b041205d1125
-description_zh: 本页是一件收录于北美图像序列的摄影文献《Jicarilla 男子棕调肖像》，作者或署名为Edward S. Curtis，年代著录为circa 1904 date QS:P571,+1904-00-00T00:0。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A portrait of a man from Jicarilla, circa 1904, by Edward S. Curtis: restored in sepia, credited to Wikimedia
-  Commons, public domain. The man in the picture is captured with traditional ornaments and facial patterns - Curtis'' "North
-  American Indians" catalog is famous for its portraits of hundreds of people of all ethnic groups. These photos are both
-  anthropological archives and portraits of the times; sepia tone is the most common toning process for photo printing: converting
-  silver shadow into a more durable tone, both slowing down the slowdown and changing the temperament. The lifespan of t'
-why_here_zh: 《Jicarilla 男子棕调肖像》（Edward S. Curtis，circa 1904 date QS:P571,+1904-00-00T00:00:00Z/9,P1480,Q57279）为北美序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: A Jicarilla Man, 1904, Edward S. Curtis (sepia restored).jpg (Edward S. Curtis, circa 1904 date QS:P571,+1904-00-00T00:00:00Z/9,P1480,Q57279)
-  adds a 摄影 sample to the 北美 sequence for comparison across periods, media and visual conventions.
+description_zh: 作为北美的一件摄影，A Jicarilla Man, 1904, Edward S. Curtis (sepia restored).jpg（Edward S. Curtis，1904）把面孔题材放在历史主题里呈现。看画面时可先找到视线落点，再看摄影的材质怎样改变观看的节奏。
+description_en: The North America work A Jicarilla Man, 1904, Edward S. Curtis (sepia restored).jpg (Edward S. Curtis, 1904)
+  is made in photography. Note the arrangement of the subject, the setting behind it, and the grain and marks particular to
+  the photography.
+why_here_zh: A Jicarilla Man, 1904, Edward S. Curtis (sepia restored).jpg（Edward S. Curtis，1904）被收进北美序列，看重的是它的摄影质地与面孔题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: The North America sequence keeps A Jicarilla Man, 1904, Edward S. Curtis (sepia restored).jpg (Edward S. Curtis,
+  1904) for its photography handling of the faces theme; set beside neighbouring periods in the same sequence, both change
+  and continuity come into view.
 story_routes:
 - death-afterlife-dream
 technique_tags:
@@ -99,8 +98,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 摄影 sample to the 北美 sequence, dated circa 1904 date QS:P571,+1904-00-00T00:00:00Z/9,P1480,Q57279, for comparison
-  with related works across periods.
+purpose_en: A Jicarilla Man, 1904, Edward S. Curtis (sepia restored).jpg (Edward S. Curtis, 1904) takes a photography spot
+  in the North America sequence, linking works of the same region across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 20century
@@ -111,10 +110,13 @@ image_bytes: 218507
 image_original_sha256: 6aecc4214118ffdfbbe01cd8d881c21889cb8424680a57b9d7beb3950ec6b5f9
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件摄影样本，年代著录为circa 1904 date QS:P571,+1904-00-00T00:00:00Z/9,P1480,Q57279，便于与同地区及跨时段条目对照阅读。
+purpose_zh: A Jicarilla Man, 1904, Edward S. Curtis (sepia restored).jpg（Edward S. Curtis，1904）在北美序列中占一个摄影的位置，便于比较同题材作品的构图与材料。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+date_label_en: 约1904
 ---
 
 

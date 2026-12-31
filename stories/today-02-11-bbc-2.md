@@ -15,12 +15,15 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:BBC_Big_Band_-_Town_Hall_Birmingham_-_May_2012.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:BBC_Birmingham_1928.png
 chapters:
 - title: 缘起
   text: BBC的部分收入来自其商业子公司BBC工作室（前身为BBC商业分支），该公司在国际上销售BBC的节目和服务，并分销由BBC Global News Ltd提供的BBC国际24小时英语新闻服务BBC新闻频道以及BBC.com。 自1922年成立以来，BBC在英国人的生活与文化中一直扮演着重要角色。它有时被非正式地称为“Beeb”或“Auntie”。1923年，它创办了第一本广播节目预告杂志《广播时报》（Radio
     Times，副标题为“BBC的官方刊物”）；该杂志1988年圣诞版售出1100万份，是英国历史上销量最高的一期杂志。 1922年，为避免过多无线电信号广播干扰通信，负责颁发电台广播牌照的英国邮政总局提议，向一家由领先的无线电器材制造商组成的财团共同拥有的公司发放单一的广播许可证，10月18日，“英国广播有限公司”（British
     Broadcasting Company Ltd，简称BBC）正式成立，股东包括马可尼（Marconi）、英国通用电气公司（GEC）、英国汤姆森-休斯敦（British Thomson-Houston）等，11月14日，BBC的第一个电台“2LO”以中波从伦敦牛津街的塞尔福里奇百货公司（Selfridges
-    Department Store）的屋顶开始广播。次日，“5IT”从伯明翰开始了广播，“2ZY”从曼彻斯特也开始了广播。
+    Department Store）的屋顶开始广播。次日，“5IT”从伯明翰开始了广播，“2ZY”从曼彻斯特也开始了广播。英国广播公司（BBC）1922年由多家无线电公司合资成立，1927年获得皇家特许状，成为公共广播机构，经费主要来自电视执照费。它在全球拥有国际频道与BBC
+    Studios等机构；1936年，BBC开始了世界上首个定期电视广播服务。BBC的电视与广播覆盖英国全国，其国际新闻由独立部门制作，它在多个国家设有记者站。
   items:
   - id: today-02-11-img1
     caption: 英国广播公司 · 影像 1
@@ -45,9 +48,10 @@ chapters:
     caption: 英国广播公司 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 76
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 英国广播公司（英语：British Broadcasting Corporation），简称及通称BBC，是英国主要的公共媒体机构。此外，BBC的前身为1922年成立的英国广播有限公司（英语：British Broadcasting Company Limited，通称：British Broadcasting Company，简称：BBC），并于1927年获取皇家特许状而改组成立；另外，BBC是世界第一家由国家成立的广播机构，也是全球最大的媒体（按照雇员人数）。身为英国的法定法人机构之一，现今受传媒主管大臣的监管。其营运资金主要来自于英国国民所缴纳的电视牌照费。 BBC成立初始仅提供电台服务，至1936年开始提供电视服务，是世界上第一家电视台。1967年，BBC首次采用彩色信号播报温布尔登网球锦标赛，从而开启了彩色电视时代。今日的BBC是在全球拥有高知名度及广泛信誉的传媒机构，还经营着其他业务，包括书籍出版、报刊、英语教学、交响乐团、互联网新闻等。

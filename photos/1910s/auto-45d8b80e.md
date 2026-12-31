@@ -77,15 +77,14 @@ note: 一张 1911 年拍摄的纪实照片：宾夕法尼亚Coal公司六号矿�
   年前后，海因受国家儿童劳工委员会委托，深入工厂、矿井与玻璃厂拍摄童工与恶劣的工作条件，这些照片直接推动了美国儿童劳工立法；六号矿井的照片记录了男孩矿工在井下的日常——黑暗、狭窄、高危，而他们的年龄往往只有十几岁。海因的摄影方法是先取得信任再拍摄，画面因此具有现场感而非猎奇。看这张照片先找矿井通道的尺度与支撑结构，再注意人物在画面中的位置与劳动姿态——那是童工劳动的实物证据，也是纪实摄影改变立法的起点。
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Inside workers shaft -6 Pennsylvania Coal Company,. LOC nclc.01144》，作者或署名为Lewis Hine，年代著录为1911。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo taken in 1911: Inside the Coal Company''s No. 6 Mine in Pennsylvania, recording the working
-  scene underground. The author is Lewis Hine, a pioneer of American social documentary photography. The photo is from the
-  archives of the National Council on Child Labor, No. nclc.01144, from the Library of Congress, and is in the public domain
-  via Wikimedia Commons. Around 1911, Hine was commissioned by the National Child Labor Committee to go deep into factories,
-  mines, and glass factories to photograph child labor and poor working conditions. These photos directly promoted child lab'
-why_here_zh: 《Inside workers shaft -6 Pennsylvania Coal Company,》（Lewis Hine，1911）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Inside workers shaft -6 Pennsylvania Coal Company,. LOC nclc.01144 (Lewis Hine, 1911) adds a 纪实照片 sample to the
-  北美 sequence for comparison across periods, media and visual conventions.
+description_zh: Inside workers shaft -6 Pennsylvania Coal Company,. LOC nclc.01144（Lewis Hine，1911）是一件北美纪实照片作品，题材为劳作。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: Inside workers shaft -6 Pennsylvania Coal Company,. LOC nclc.01144, made by Lewis Hine in 1911, is from North
+  America, in documentary photograph, on the labour theme. It sits within the human world and the North America sequence,
+  to be read beside works of the same region and of other periods; details follow the source page.
+why_here_zh: Lewis Hine的Inside workers shaft -6 Pennsylvania Coal Company,. LOC nclc.01144（1911）出现在北美序列，凭的是纪实照片的质地与劳作的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。
+why_here_en: 'Adding Inside workers shaft -6 Pennsylvania Coal Company,. LOC nclc.01144 (Lewis Hine, 1911) to the North America
+  sequence has to do with documentary photograph and labour: it gives this thread one more comparable work and gives transregional
+  comparison a foothold.'
 story_routes:
 - faith-visualized
 technique_tags:
@@ -107,14 +106,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1911, for comparison with related works across periods.
+purpose_en: Adds Lewis Hine's Inside workers shaft -6 Pennsylvania Coal Company,. LOC nclc.01144 (1911) to the North America
+  sequence as a further documentary photograph sample to read alongside related works.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1911，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Lewis Hine的Inside workers shaft -6 Pennsylvania Coal Company,. LOC nclc.01144（1911）为北美序列补上一件纪实照片，可与同代及后世的同类作品对看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Inside workers shaft -6 Pennsylvania C](https://photo20c.chenhua.net/photos/1910s/auto-45d8b80e-6593051a.jpg)

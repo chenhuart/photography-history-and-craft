@@ -84,18 +84,16 @@ note: '一张 1950 年 2 月 14 日的纪实照片：歌手欧内斯廷·安德�
   看这张照片先看舞台：歌手的位置、俱乐部的陈设——一场 1950 年的军营演出，就是战后美军娱乐生活的切片；劳特顿堡后来成为西雅图的公园，俱乐部早已不在；情人节日期由档案清单注明，演出属于陆军慰问体系，军营俱乐部是驻军的客厅。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Ernestine Anderson singing at Fort Lawton service club, February 14, 1950 - DPLA》，作者或署名为U.S.
-  Army，年代著录为1950。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo from February 14, 1950: Singer Ernestine Anderson performs at the Service Club No. 2
-  in Fort Lawton, Washington. The record is signed to the United States Army. The photographer is Sgt William L. Logan. No.
-  9779-123-3/AM. The image is transferred from the Digital Public Library (DPLA) and is open to the public domain through
-  Wikimedia Commons.
-
-  In 1950, Fort Lauterton was located in Seattle (today''s Discovery Park area). The Soldiers'' Club provided entertainment
-  for the garrison; the Valentine''s Day performance list read "Miss Ernestine Anderson singing" - Anderson was an ac'
-why_here_zh: 《Ernestine Anderson singing at Fort Lawton service 》（U.S. Army，1950）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Ernestine Anderson singing at Fort Lawton service club, February 14, 1 (U.S. Army, 1950) adds a 纪实照片 sample to
-  the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: Ernestine Anderson singing at Fort Lawton service club, February 14, 1950 - DPLA - 0a87fdfd90ebb44edd835db26cefd2b5（U.S.
+  Army，1950）——跨地域的纪实照片，街巷题材，列在人间主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: Under the human world comes the documentary photograph work Ernestine Anderson singing at Fort Lawton service
+  club, February 14, 1950 - DPLA - 0a87fdfd90ebb44edd835db26cefd2b5 (U.S. Army, 1950) from a transregional context, on the
+  streets theme. Watch how the eye is led, how light and dark are spread, and how the surface of the material reads.
+why_here_zh: 选入Ernestine Anderson singing at Fort Lawton service club, February 14, 1950 - DPLA - 0a87fdfd90ebb44edd835db26cefd2b5，是为了给跨地域序列的街巷题材补一件纪实照片（U.S.
+  Army，1950）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: 'Adding Ernestine Anderson singing at Fort Lawton service club, February 14, 1950 - DPLA - 0a87fdfd90ebb44edd835db26cefd2b5
+  (U.S. Army, 1950) to the transregional sequence has to do with documentary photograph and streets: it gives this thread
+  one more comparable work and gives transregional comparison a foothold.'
 story_routes:
 - sky-sea-mountain-sublime
 technique_tags:
@@ -117,14 +115,19 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1950, for comparison with related works across periods.
+purpose_en: Ernestine Anderson singing at Fort Lawton service club, February 14, 1950 - DPLA - 0a87fdfd90ebb44edd835db26cefd2b5
+  (U.S. Army, 1950) fills a documentary photograph place in the transregional sequence, allowing comparison of composition
+  and materials.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1950，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看跨地域纪实照片在这一时期的样子，可以把Ernestine Anderson singing at Fort Lawton service club, February 14, 1950 - DPLA - 0a87fdfd90ebb44edd835db26cefd2b5（U.S.
+  Army，1950）与同序列作品对照着读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Ernestine Anderson singing at Fort Law](https://photo20c.chenhua.net/photos/1950s/auto-f43b787e-64dd2b90.jpg)

@@ -80,17 +80,14 @@ note: '一张 1879 年的摄影影像，馆藏题名为《Untitled (Portrait of 
   看这张照片先看人物的姿态、衣着与背景处理——Carjat 的功力就在「像谁」与「像什么」之间；再想这类肖像在当时的流通方式：album 相簿里的一张。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Untitled (Portrait of a Man)》，作者或署名为Etienne Carjat，年代著录为1879。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1879 photographic image, titled Untitled (Portrait of a Man), recorded as Étienne Carjat (French, 1828–1906);
-  sourced from the Cleveland Museum of Art (Acquisition No. 2017.8.1), open to CC0 1.0.
-
-  The source website does not provide a description of the scene, but the confirmable information comes from the title and
-  author: Carjat is a famous Parisian photographer, famous for his portraits of figures in literature and art - many of the
-  classic images of Victor Hugo, Berlioz and others were created by him. He created his own studio set and posture design,
-  and made the portraits into "characte'
-why_here_zh: 《Untitled (Portrait of a Man)》（Etienne Carjat，1879）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Untitled (Portrait of a Man) (Etienne Carjat, 1879) adds a 纪实照片 sample to the 跨地域 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: Untitled (Portrait of a Man)（Etienne Carjat，1879）为跨地域的纪实照片作品，题材属面孔，与同序列的人间主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: Untitled (Portrait of a Man) (Etienne Carjat, 1879) is a documentary photograph work from a transregional
+  context, belonging to the faces theme under the human world. Look first at how the subject is arranged and how the surface
+  of the documentary photograph is handled; title, maker and date follow the source record.
+why_here_zh: 选入Untitled (Portrait of a Man)，是为了给跨地域序列的面孔题材补一件纪实照片（Etienne Carjat，1879）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: 'Two things secure Untitled (Portrait of a Man) (Etienne Carjat, 1879) its place in the transregional sequence:
+  its documentary photograph medium and its comparability on the faces theme; set with works from elsewhere, photography traditions
+  can be seen in flux.'
 story_routes:
 - pilgrimage-trade-colonization
 technique_tags:
@@ -112,14 +109,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1879, for comparison with related works across periods.
+purpose_en: In the transregional sequence, Untitled (Portrait of a Man) (Etienne Carjat, 1879) serves as a documentary photograph
+  example of faces imagery.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1879，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Untitled (Portrait of a Man)（Etienne Carjat，1879）收入跨地域序列，让纪实照片在这一段年代里有了可比对的一件。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Untitled (Portrait of a Man)](https://photo19c.chenhua.net/photos/1870s/cle-f8db429d-3817c345.jpg)

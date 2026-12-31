@@ -74,15 +74,14 @@ image_processing: long-edge-1600-q82
 note: 一张约 1910 年发行的明信片：关塔那摩湾美国海军基地的一场拳击比赛，机械照相印相明信片，分背式。作者为 H.H. 斯特拉顿，来源为维基共享资源，公有领域。关塔那摩湾是古巴东南部的海军基地，1903 年起美国在此获得租地权并建立海军站；这张明信片把基地内的体育活动印成图像，属于当时海军生活记录的常见题材。分背式明信片是二十世纪初的标准形制：正面图像、背面分两栏，左侧写地址、右侧写留言，廉价而普及。这类明信片多为照相石印或影印工艺，画面影调偏硬但细节尚存。看这张明信片先看正面的图像：拳击台的布局与观众围法，那是二十世纪初体育娱乐的日常形态，也是海军基地内部生活的记录；再看背面的分栏线——那是这张卡片的身份标识。
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的明信片文献《Guantanamo Bay - Boxing match, U.S. Naval Station》，作者或署名为H. H. Stratton，年代著录为1910。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A circa 1910 postcard of a boxing match at the U.S. Naval Base at Guantánamo Bay, mechanically printed postcard,
-  split-back style. Author: H.H. Stratton, Source: Wikimedia Commons, Public Domain. Guantánamo Bay is a naval base in southeastern
-  Cuba. The United States has leased land and established a naval station here since 1903. This postcard depicts the sports
-  activities at the base and is a common theme for records of naval life at the time. Split-back postcards were the standard
-  format of the early 20th century: an image on the front and two columns on the back, with an address on the left'
-why_here_zh: 《Guantanamo Bay - Boxing match, U.S. Naval Station》（H. H. Stratton，1910）为跨地域序列提供一件明信片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Guantanamo Bay - Boxing match, U.S. Naval Station (H. H. Stratton, 1910) adds a 明信片 sample to the 跨地域 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Guantanamo Bay - Boxing match, U.S. Naval Station由H. H. Stratton作于1910，跨地域，明信片，街巷题材。它被放进人间主题与跨地域序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: 'Guantanamo Bay - Boxing match, U.S. Naval Station (H. H. Stratton, 1910) sits under the human world: transregional,
+  postcard, streets theme. It can be set against works on the streets theme from other periods to see how a different postcard
+  treats the same subject.'
+why_here_zh: 跨地域序列用Guantanamo Bay - Boxing match, U.S. Naval Station（H. H. Stratton，1910）来代表明信片在街巷题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: Guantanamo Bay - Boxing match, U.S. Naval Station (H. H. Stratton, 1910) is in the transregional sequence because
+  it turns the streets theme into a postcard image; read with other entries, differences of period and medium come to the
+  fore.
 story_routes:
 - body
 technique_tags:
@@ -104,14 +103,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 明信片 sample to the 跨地域 sequence, dated 1910, for comparison with related works across periods.
+purpose_en: Adds Guantanamo Bay - Boxing match, U.S. Naval Station (H. H. Stratton, 1910) to the transregional sequence as
+  a postcard sample for comparison across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件明信片样本，年代著录为1910，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看跨地域明信片在这一时期的样子，可以把Guantanamo Bay - Boxing match, U.S. Naval Station（H. H. Stratton，1910）与同序列作品对照着读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Guantanamo Bay - Boxing match, U.S. Na](https://photo20c.chenhua.net/photos/1910s/auto-68cbc6ac-9ec86979.jpg)

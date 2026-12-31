@@ -77,17 +77,13 @@ note: '一帧约摄于 1860 年代末的工业题材照片：霍利街磨坊（H
   看这张照片先找烟囱与厂房的体量关系：工业建筑的高度如何改变天际线；再看建筑周边——磨坊从来不只是厂房，它围绕着一整套劳工与运输的生活。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Holy Street Mill》，作者或署名为Francis Bedford，年代著录为late 1860s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An industrial photo of the Holy Street Mill, circa the late 1860s. The record is signed by Francis Bedford
-  (1816–1894, British) - one of the earliest British travel photographers, famous for his images of the Alps and the Near
-  East, and also photographed a large number of British industrial and archaeological sites. Currently in the collection of
-  the Cleveland Museum of Art, accession number 1993.26, available under CC0.
-
-  The source site does not include a separate description of the scene; from the title, we can tell that the scene is a mill
-  building: industrial-era factory buildings, chimneys'
-why_here_zh: 《Holy Street Mill》（Francis Bedford，late 1860s）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Holy Street Mill (Francis Bedford, late 1860s) adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: Holy Street Mill由Francis Bedford作于late 1860s，跨地域，纪实照片，劳作题材。它被放进人间主题与跨地域序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: Under the human world comes the documentary photograph work Holy Street Mill (Francis Bedford, late 1860s)
+  from a transregional context, on the labour theme. Watch how the eye is led, how light and dark are spread, and how the
+  surface of the material reads.
+why_here_zh: 在跨地域序列里，Holy Street Mill（Francis Bedford，late 1860s）是纪实照片与劳作题材的一件样本；与同地区及跨地域的作品对读，可看出跨地域摄影在年代与媒介上的延续。
+why_here_en: 'Holy Street Mill (Francis Bedford, late 1860s) joins the transregional sequence because it pairs documentary
+  photograph with the labour theme: it can be read against entries from other periods and other regions alike.'
 story_routes:
 - fresco-mosaic-manuscript
 technique_tags:
@@ -109,14 +105,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated late 1860s, for comparison with related works across periods.
+purpose_en: Adds a documentary photograph work to the transregional sequence — Holy Street Mill (Francis Bedford, late 1860s)
+  — for comparison with related entries.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为late 1860s，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Holy Street Mill（late 1860s）放在跨地域人间主题下，作为纪实照片样本与同序列作品互参。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Holy Street Mill](https://photo19c.chenhua.net/photos/1860s/cle-808e6c5f-fd95495b.jpg)

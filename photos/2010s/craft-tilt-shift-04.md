@@ -71,17 +71,13 @@ note: '一张 2011 年 4 月 26 日拍摄的英国建筑照片：布里斯托大
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 0cb1e384f8da4983c2511073b55acebe72688f8f162e9519bdddc417e287a84c
-description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《布里斯托大教堂西立面 shift》，作者或署名为NotFromUtrecht，年代著录为2011-04-26。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A British architectural photo taken on April 26, 2011: the west facade of Bristol Cathedral, shot with upward
-  shift - photo by NotFromUtrecht, licensed under CC BY-SA 3.0; the title of the source site is "Bristol Cathedral west facade,
-  upward perspective".
-
-  The reading of the original note is "When shooting a vertical facade, the vertical lines do not converge": The west facade
-  of the cathedral is a towering vertical facade, and a normal camera position from above will inevitably cause the vertical
-  lines to converge; when shooting with an upward shift, the camera remains horizontal and the lens'
-why_here_zh: 《布里斯托大教堂西立面 shift》（NotFromUtrecht，2011-04-26）为欧洲序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: West front of Bristol Cathedral tilted up view.jpg (NotFromUtrecht, 2011-04-26) adds a 彩色照片 sample to the 欧洲
-  sequence for comparison across periods, media and visual conventions.
+description_zh: West front of Bristol Cathedral tilted up view.jpg（NotFromUtrecht，2011-04-26）以彩色照片完成，属于欧洲的痕迹题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: 'West front of Bristol Cathedral tilted up view.jpg (NotFromUtrecht, 2011-04-26) sits under craft: Europe,
+  colour photograph, traces theme. It can be set against works on the traces theme from other periods to see how a different
+  colour photograph treats the same subject.'
+why_here_zh: West front of Bristol Cathedral tilted up view.jpg（NotFromUtrecht，2011-04-26）进入欧洲序列，补的是彩色照片与痕迹题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: 'West front of Bristol Cathedral tilted up view.jpg (NotFromUtrecht, 2011-04-26) joins the Europe sequence because
+  it pairs colour photograph with the traces theme: it can be read against entries from other periods and other regions alike.'
 story_routes:
 - workshop-workshop-collector
 technique_tags:
@@ -103,7 +99,8 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated 2011-04-26, for comparison with related works across periods.
+purpose_en: Adds West front of Bristol Cathedral tilted up view.jpg (NotFromUtrecht, 2011-04-26) to the Europe sequence as
+  a colour photograph sample for comparison across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -114,10 +111,12 @@ image_bytes: 501819
 image_original_sha256: f2fb82c7fa6d7567215613096685cb61ef752e4fe389500849772d94a069e683
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件彩色照片样本，年代著录为2011-04-26，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 作为欧洲的彩色照片例证，West front of Bristol Cathedral tilted up view.jpg（2011-04-26）可与本序列技艺主题下的作品并读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

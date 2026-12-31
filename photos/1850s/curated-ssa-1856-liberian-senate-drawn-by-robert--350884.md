@@ -64,19 +64,21 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Liberian senate) - drawn by Robert K. Griffin, Monrovia LCCN96521350.jpg；Public domain；数字复制件。
-description_zh: 《Liberian senate) - drawn by Robert K. Griffin, Monrovia LCCN96521350》（Griffin, Robert K., 1836?-, artist，约1856年）以银版摄影创作，属于撒哈拉以南非洲的日常题材。它可作为理解撒哈拉以南非洲历史摄影的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
-description_en: 'Created around 1856 by Griffin, Robert K., 1836?-, artist, Liberian senate) - drawn by Robert K. Griffin,
-  Monrovia LCCN96521350 belongs to the visual tradition of Sub-Saharan Africa and is rendered in Daguerreotype. It can be
-  read as a everyday life image within Historical photography of Sub-Saharan Africa: begin with composition, light and surface,
-  then check the source page for cataloguing and rights.'
-note: 《Liberian senate) - drawn by Robert K. Griffin, Monrovia LCCN96521350》（Griffin, Robert K., 1836?-, artist，约1856年）以银版摄影创作，属于撒哈拉以南非洲的日常题材。它可作为理解撒哈拉以南非洲历史摄影的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
-purpose_zh: 为撒哈拉以南非洲序列补充一件银版摄影样本，扩展该地区在1856年前后的图像脉络，并与相关作品形成对读。
-purpose_en: Adds a Daguerreotype sample to the Sub-Saharan Africa sequence, broadening the region's visual record around 1856
-  and supporting comparison with related works.
-why_here_zh: 《Liberian senate) - drawn by Robert K. Griffin, Monrovia LCCN》（Griffin, Robert K., 1836?-, ar，约1856年）纳入撒哈拉以南非洲图像序列，作为银版摄影与日常题材的补充样本，可与同地区及跨地区的作品对读，帮助读者观察撒哈拉以南非洲历史摄影在不同年代与媒介条件下的延续与变化。
-why_here_en: In the Sub-Saharan Africa sequence, Liberian senate) - drawn by Robert K. Griffin, Monrovia LCCN96521350 (Griffin,
-  Robert K., 1836?-, artist, 1856) serves as a Daguerreotype example of everyday life imagery and a point of comparison with
-  related works from the same region and across regions.
+description_zh: 作为撒哈拉以南非洲的一件银版摄影，《Liberian senate) - drawn by Robert K. Griffin, Monrovia LCCN96521350》（Griffin, Robert K.,
+  1836?-, artist，1856）把日常题材放在人间主题里呈现。看画面时可先找到视线落点，再看银版摄影的材质怎样改变观看的节奏。
+description_en: The sub-Saharan Africa work Liberian senate) - drawn by Robert K. Griffin, Monrovia LCCN96521350 (Griffin,
+  Robert K., 1836?-, artist, 1856) is made in daguerreotype. Note the arrangement of the subject, the setting behind it, and
+  the grain and marks particular to the daguerreotype.
+note: 作为撒哈拉以南非洲的一件银版摄影，《Liberian senate) - drawn by Robert K. Griffin, Monrovia LCCN96521350》（Griffin, Robert K., 1836?-,
+  artist，1856）把日常题材放在人间主题里呈现。看画面时可先找到视线落点，再看银版摄影的材质怎样改变观看的节奏。
+purpose_zh: 撒哈拉以南非洲序列的银版摄影一栏里添上《Liberian senate) - drawn by Robert K. Griffin, Monrovia LCCN96521350》（Griffin, Robert K.,
+  1836?-, artist，1856），供同题材作品交错参照。
+purpose_en: Within the sub-Saharan Africa sequence, Liberian senate) - drawn by Robert K. Griffin, Monrovia LCCN96521350 (Griffin,
+  Robert K., 1836?-, artist, 1856) provides a daguerreotype point of comparison on the daily life theme.
+why_here_zh: Griffin, Robert K., 1836?-, artist的《Liberian senate) - drawn by Robert K. Griffin, Monrovia LCCN96521350》（1856）出现在撒哈拉以南非洲序列，凭的是银版摄影的质地与日常的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。
+why_here_en: The sub-Saharan Africa sequence keeps Liberian senate) - drawn by Robert K. Griffin, Monrovia LCCN96521350 (Griffin,
+  Robert K., 1836?-, artist, 1856) for its daguerreotype handling of the daily life theme; set beside neighbouring periods
+  in the same sequence, both change and continuity come into view.
 story_routes:
 - landscape-empire-survey
 - social-documentary
@@ -153,26 +155,31 @@ commons_verification:
   object_name: Liberian senate) - drawn by Robert K. Griffin, Monrovia LCCN96521350
   description: 'Title: Liberian senate] / drawn by Robert K. Griffin, Monrovia Abstract/medium: 1 drawing : watercolor, ink,
     and graphite ; 39.4 x 49.2 cm (sheet)'
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+year_audit_round: 45
+year_audit_class: matched_creation_year
+year_audit_note: 年份与 Commons 文件页著的 1856 一致。
 ---
 
 ## 中文
 
 ![《Liberian senate) - drawn by Robert K. Griffin, Monrovia LCCN96521350》](https://photo19c.chenhua.net/photos/1850s/curated-ssa-1856-liberian-senate-drawn-by-robert--350884-cd0abcfa.jpg)
 
-《Liberian senate) - drawn by Robert K. Griffin, Monrovia LCCN96521350》（Griffin, Robert K., 1836?-, artist，约1856年）以银版摄影创作，属于撒哈拉以南非洲的日常题材。它可作为理解撒哈拉以南非洲历史摄影的一扇窗口：先观察构图、光线与材质处理，再把作品放回当时的观看习惯、赞助环境与跨区域交流中，并留意来源页的著录差异。
+作为撒哈拉以南非洲的一件银版摄影，《Liberian senate) - drawn by Robert K. Griffin, Monrovia LCCN96521350》（Griffin, Robert K., 1836?-, artist，1856）把日常题材放在人间主题里呈现。看画面时可先找到视线落点，再看银版摄影的材质怎样改变观看的节奏。
 
 撒哈拉以南非洲的图像历史跨越多种媒介、语言与政治共同体。银版摄影作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
 撒哈拉以南非洲跨越高原、草原、森林与海港，图像传统包括岩画、埃塞俄比亚基督教手抄本与木板圣像、南非殖民风景以及大量近现代摄影。观看时既要避免把非洲当作单一整体，也要追问外来收藏、殖民记录与本地创作者之间的权力关系。
 
-本条目为尘画馆藏精选区域补强批次（2026-12-29）新增记录，目的是补入撒哈拉以南非洲的银版摄影样本，用于扩展该地区在1856年前后图像脉络中的覆盖。 条目依据维基共享资源文件页及其许可元数据整理；图像与基础元数据核对日期为2026-12-29，图中原作版权状态以来源页标注为准。本页不主张对公版或CC0原作的新版权，也不把该图像作为真伪、断代或归属的最终鉴定。观看时先看取景、人物姿态、服饰与环境细节，再核对来源页所记摄影者、年代、工艺与收藏信息，并注意摄影者与被摄者之间的观看关系。
+本条目的资料来自维基共享资源文件页及其许可元数据（2026-12-29 核对），图像与著录信息以该页为准，原作版权状态依来源页标注。本页不主张对公版或开放许可原作的新版权，也不把图像作为真伪、断代或归属的最终鉴定。
 
 ## English
 
 ![Liberian senate) - drawn by Robert K. Griffin, Monrovia LCCN96521350](https://photo19c.chenhua.net/photos/1850s/curated-ssa-1856-liberian-senate-drawn-by-robert--350884-cd0abcfa.jpg)
 
-Created around 1856 by Griffin, Robert K., 1836?-, artist, Liberian senate) - drawn by Robert K. Griffin, Monrovia LCCN96521350 belongs to the visual tradition of Sub-Saharan Africa and is rendered in Daguerreotype. It can be read as a everyday life image within Historical photography of Sub-Saharan Africa: begin with composition, light and surface, then check the source page for cataloguing and rights.
+The sub-Saharan Africa work Liberian senate) - drawn by Robert K. Griffin, Monrovia LCCN96521350 (Griffin, Robert K., 1836?-, artist, 1856) is made in daguerreotype. Note the arrangement of the subject, the setting behind it, and the grain and marks particular to the daguerreotype.
 
 The visual history of Sub-Saharan Africa spans many media, languages and political communities. Daguerreotype works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 
-The record was added in the 29 December 2026 curated regional-top-up batch to address the relative absence of 撒哈拉以南非洲 in recent museum selections. It is compiled from the Wikimedia Commons file page and its license metadata (checked 29 December 2026); image rights follow the source page's public-domain/CC0 marking. The record does not claim a new copyright in the underlying public-domain work and is not a final attribution or dating judgement. Look first at framing, pose, dress and setting, then verify photographer, date, process and collection on the source page, attending to the relation between photographer and sitter.
+Compiled from the Wikimedia Commons file page and its licence metadata (checked 29 December 2026). Catalogue details follow that page; the underlying work's rights status is as marked at the source. This page claims no new copyright in the public-domain or openly licensed work and offers no final attribution or dating judgement.

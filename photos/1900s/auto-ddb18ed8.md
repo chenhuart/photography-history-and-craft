@@ -85,17 +85,14 @@ note: '一张约 1900 至 1905 年的明信片：阿根廷布宜诺斯艾利斯�
   看这张明信片先找大道的消失部分：七月大道在后来的改造中消失于地图，照片成为它唯一的证词之一；再看滨海的视线——这条大道的价值就在向水的一面。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于中南美图像序列的明信片文献《Buenos Aires Paseo de Julio c. 1900-1905》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A postcard, circa 1900-1905: Paseo de Julio - today Leandro N. Alem Avenue - at the turn of the century in
-  Buenos Aires, Argentina. Author of record unknown, source Wikimedia Commons, public domain; the source site notes that this
-  postcard was sent in 1908.
-
-  The Avenue of July was the most important coastal boulevard in Buenos Aires at the time. It stretched along the Rio de la
-  Plata and was a place for the city''s upper class to walk, socialize and sightsee. At the turn of the century, Buenos Aires
-  was one of the fastest-growing cities in South America. European immigrants and capital shaped it'
-why_here_zh: 《Buenos Aires Paseo de Julio c. 1900-1905》（作者不详（源站未著录），1900）为中南美序列提供一件明信片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Buenos Aires Paseo de Julio c. 1900-1905 (作者不详（源站未著录）, 1900) adds a 明信片 sample to the 中南美 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: 中南美的人间主题下收有街巷题材的明信片作品Buenos Aires Paseo de Julio c. 1900-1905（佚名，1900）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: an unknown maker's Buenos Aires Paseo de Julio c. 1900-1905 (1900) renders the streets theme in postcard,
+  within the human world line of Central and South America. Note how the view is framed, what is kept and what is left out,
+  and the marks the material leaves.
+why_here_zh: 在中南美序列中，Buenos Aires Paseo de Julio c. 1900-1905（佚名，1900）被当作明信片与街巷题材的样本使用；同地区与跨地域条目都可与它对照，摄影传统在不同年代的变化由此显形。
+why_here_en: Placed in the Central and South America sequence, Buenos Aires Paseo de Julio c. 1900-1905 (an unknown maker,
+  1900) adds a postcard sample and a reference point for the streets theme; read with works from the same region and beyond,
+  the thread becomes fuller.
 story_routes:
 - continuous-narrative
 technique_tags:
@@ -117,14 +114,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 明信片 sample to the 中南美 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Buenos Aires Paseo de Julio c. 1900-1905 (an unknown maker, 1900) takes a postcard spot in the Central and South
+  America sequence, linking works of the same region across periods.
 collection_tier: core
-purpose_zh: 为中南美图像序列补充一件明信片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看中南美明信片在这一时期的样子，可以把Buenos Aires Paseo de Julio c. 1900-1905（佚名，1900）与同序列作品对照着读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Buenos Aires Paseo de Julio c. 1900-19](https://photo20c.chenhua.net/photos/1900s/auto-ddb18ed8-db604eab.jpg)

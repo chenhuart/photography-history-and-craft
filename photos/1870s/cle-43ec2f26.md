@@ -75,17 +75,14 @@ note: '一张 1878–80 年间的蛋白印相照片：「Birds Eye View of Jella
   看这张照片先读格局：城镇、河流与营地在俯瞰里如何各占一块——鸟瞰照的看点是「关系的压缩」：把地形、聚落与驻军压进一帧；再看拍摄点的高度感：泉水高地的位置决定了画面的倾斜角。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的蛋白印相文献《Birds Eye View of Jellalabad, from the Springs》，作者或署名为John Burke，年代著录为1878–80。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An albumen print from 1878–80: "Birds Eye View of Jellalabad, from the Springs" - a panoramic view of Jellalabad
-  from the springs. Recorded signed as John Burke (Irish, 1845–1915), from Cleveland Museum of Art, Collection No. 2024.6.jj,
-  open CC0 1.0. The source station is recorded in a simplified form, and the pictures are described in accordance with the
-  title and the conventions of this batch of images.
-
-  Most of these photos are records of the march of the British Indian Army in the northwest frontier between 1878 and 1880:
-  Jalalabad is a town and military location in eastern Afghanistan. Mos'
-why_here_zh: 《Birds Eye View of Jellalabad, from the Springs》（John Burke，1878–80）为跨地域序列提供一件蛋白印相样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Birds Eye View of Jellalabad, from the Springs (John Burke, 1878–80) adds a 蛋白印相 sample to the 跨地域 sequence for
-  comparison across periods, media and visual conventions.
+description_zh: Birds Eye View of Jellalabad, from the Springs由John Burke作于1878–80，跨地域，蛋白印相，风景题材。它被放进天地主题与跨地域序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: Birds Eye View of Jellalabad, from the Springs (John Burke, 1878–80) — albumen print from a transregional
+  context, landscape theme, listed under the cosmos. Composition, light and material can all serve as entry points for comparison
+  with other works in the sequence.
+why_here_zh: Birds Eye View of Jellalabad, from the Springs（John Burke，1878–80）之所以在跨地域序列里，是因为它把风景题材做成了蛋白印相的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: Birds Eye View of Jellalabad, from the Springs (John Burke, 1878–80) is in the transregional sequence because
+  it turns the landscape theme into an albumen print image; read with other entries, differences of period and medium come
+  to the fore.
 story_routes:
 - war-disaster-witness
 technique_tags:
@@ -107,14 +104,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 蛋白印相 sample to the 跨地域 sequence, dated 1878–80, for comparison with related works across periods.
+purpose_en: Brings Birds Eye View of Jellalabad, from the Springs (John Burke, 1878–80) into the transregional sequence as
+  an albumen print reference point for the landscape theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件蛋白印相样本，年代著录为1878–80，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Birds Eye View of Jellalabad, from the Springs为跨地域序列的蛋白印相注脚：John Burke，1878–80，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Birds Eye View of Jellalabad, from the Springs](https://photo19c.chenhua.net/photos/1870s/cle-43ec2f26-6c5b523b.jpg)

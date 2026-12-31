@@ -85,17 +85,14 @@ note: '一张 1906 年的纪实照片：旧金山大地震后的唐人街。记�
   看这张照片先找砖柱与床架：居住空间的残骸就是灾难的证词；再看废墟的层次——瓦砾的厚度暗示建筑的高度。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Chinatown after San Francisco Earthquake 1906》，作者或署名为Edith Irvine，年代著录为1906。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1906 documentary photo of Chinatown after the Great Earthquake in San Francisco. Record signed by Edith
-  Irvine, source Wikimedia Commons, public domain; the source website record completely records the scene: there are bed frames
-  and several sections of brick columns on the left and right sides of the scene, surrounded by the ruins and rubble of collapsed
-  houses, and a large destroyed building on the right.
-
-  Edith Irvine was an early practitioner of female photography, and this photo is one of the images she recorded of the 1906
-  San Francisco disaster: the compound destruction of earthquake a'
-why_here_zh: 《Chinatown after San Francisco Earthquake 1906》（Edith Irvine，1906）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Chinatown after San Francisco Earthquake 1906 (Edith Irvine, 1906) adds a 纪实照片 sample to the 北美 sequence for
-  comparison across periods, media and visual conventions.
+description_zh: Chinatown after San Francisco Earthquake 1906（Edith Irvine，1906）是北美的一件纪实照片作品，题材属灾变，归在世事主题之下。看的时候可留意它怎样安排画面主体、如何处理纪实照片的表面与层次；题名、作者与年代均依来源页著录。
+description_en: Under human affairs comes the documentary photograph work Chinatown after San Francisco Earthquake 1906 (Edith
+  Irvine, 1906) from North America, on the disasters theme. Watch how the eye is led, how light and dark are spread, and how
+  the surface of the material reads.
+why_here_zh: Chinatown after San Francisco Earthquake 1906归入北美序列，着眼点在纪实照片与灾变两个面向：1906的这件作品可与同序列跨时段条目对照，也让北美摄影的脉络多一个坐标。
+why_here_en: Edith Irvine's Chinatown after San Francisco Earthquake 1906 (1906) appears in the North America sequence for
+  the texture of its documentary photograph and its handling of the disasters theme; placed with works from other periods,
+  lines of continuity and break become clearer.
 story_routes:
 - baroque-global
 technique_tags:
@@ -117,14 +114,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1906, for comparison with related works across periods.
+purpose_en: Adds Edith Irvine's Chinatown after San Francisco Earthquake 1906 (1906) to the North America sequence as a further
+  documentary photograph sample to read alongside related works.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1906，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 在北美灾变线索里加入Chinatown after San Francisco Earthquake 1906（Edith Irvine，1906），作为纪实照片的一例与同序列作品互证。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Chinatown after San Francisco Earthqua](https://photo20c.chenhua.net/photos/1900s/auto-f9c5c3c6-b47aa103.jpg)

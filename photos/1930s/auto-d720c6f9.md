@@ -84,18 +84,14 @@ note: '一张 1937 年 3 月 19 日的纪实照片：西弗吉尼亚州 斯科�
   的镜头始终对准劳动的尊严。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Scott's Run, West Virginia. (Unemployed miner.) - NARA - 518414》，作者或署名为Lewis Hine，年代著录为1937。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A March 19, 1937 documentary photo of unemployed miners in Scotts Run, West Virginia. Photography by Lewis
-  Hine; image from the U.S. National Archives (NARA 518414). Unattributed record, released via Wikimedia Commons, public domain.
-
-  The main subject of the picture is unemployed miners: the miners'' images, possible tools and environment constitute the
-  scene; Lewis Hine is famous for documenting child labor and labor, and this photo continues his tradition of labor photography
-  - the faces of unemployed miners are microscopic evidence of the Great Depression.
-
-  Scotts Run was a mining town in 1937'
-why_here_zh: 《Scott's Run, West Virginia. (Unemployed miner.) - 》（Lewis Hine，1937）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Scott's Run, West Virginia. (Unemployed miner.) - NARA - 518414 (Lewis Hine, 1937) adds a 纪实照片 sample to the
-  北美 sequence for comparison across periods, media and visual conventions.
+description_zh: Scott's Run, West Virginia. (Unemployed miner.) - NARA - 518414（Lewis Hine，1937）是一件北美纪实照片作品，题材为劳作。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: Scott's Run, West Virginia. (Unemployed miner.) - NARA - 518414, made by Lewis Hine in 1937, is from North
+  America, in documentary photograph, on the labour theme. It sits within the human world and the North America sequence,
+  to be read beside works of the same region and of other periods; details follow the source page.
+why_here_zh: 在北美的劳作题材条目之间，Scott's Run, West Virginia. (Unemployed miner.) - NARA - 518414（Lewis Hine，1937）以纪实照片的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: In the North America sequence, Scott's Run, West Virginia. (Unemployed miner.) - NARA - 518414 (Lewis Hine, 1937)
+  serves as an example of documentary photograph and labour imagery; set against works from the same region and elsewhere,
+  it shows how photography conventions carried on and changed over time.
 story_routes:
 - city-architecture
 technique_tags:
@@ -117,14 +113,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1937, for comparison with related works across periods.
+purpose_en: Within the North America sequence, Scott's Run, West Virginia. (Unemployed miner.) - NARA - 518414 (Lewis Hine,
+  1937) provides a documentary photograph point of comparison on the labour theme.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1937，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Scott's Run, West Virginia. (Unemployed miner.) - NARA - 518414（Lewis Hine，1937）在北美序列中占一个纪实照片的位置，便于比较同题材作品的构图与材料。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Scott's Run, West Virginia. (Unemployed miner.) - NARA - 518414](https://photo20c.chenhua.net/photos/1930s/auto-d720c6f9-f43da6ef.jpg)

@@ -71,17 +71,14 @@ note: '一张 2023 年 1 月 3 日拍摄的 ICM 照片：挪威 Myrstigen 步道
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: ae3cc62ba9bceb2839320c38cd7c836257e1c0959f2907762dfd90a12a6206f8
-description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《ICM 有意相机移动》，作者或署名为W.carter，年代著录为2023-01-03 14:05:12。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An ICM photo taken on January 3, 2023: Intentional Camera Movement (ICM) on the Myrstigen Trail in Norway,
-  photographed by W.carter, licensed under CC BY-SA 4.0; the source site title is "ICM Tree on the Myrstigen Trail 2".
-
-  The original note reads "a minimalist form of in-camera synthesis": moving the camera in slow motion to superimpose sharpness
-  and blur into the same frame. Double exposure and intentional camera movement (ICM) are two methods of "single exposure,
-  multiple recordings": the former uses a Splitzer half-masked multi-exposure, and the latter moves the camera in a slow shutter
-  to'
-why_here_zh: 《ICM 有意相机移动》（W.carter，2023-01-03 14:05:12）为欧洲序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Trees in ICM on Myrstigen hiking trail, Brastad 2.jpg (W.carter, 2023-01-03 14:05:12) adds a 彩色照片 sample to the
-  欧洲 sequence for comparison across periods, media and visual conventions.
+description_zh: 欧洲的技艺主题下收有风景题材的彩色照片作品Trees in ICM on Myrstigen hiking trail, Brastad 2.jpg（W.carter，2023-01-03 14:05:12）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: A colour photograph work from Europe, Trees in ICM on Myrstigen hiking trail, Brastad 2.jpg (W.carter, 2023-01-03
+  14:05:12) presents the landscape theme under craft. Find where the eye settles first, then see how the colour photograph
+  surface changes the pace of looking.
+why_here_zh: W.carter的Trees in ICM on Myrstigen hiking trail, Brastad 2.jpg（2023-01-03 14:05:12）出现在欧洲序列，凭的是彩色照片的质地与风景的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。
+why_here_en: W.carter's Trees in ICM on Myrstigen hiking trail, Brastad 2.jpg (2023-01-03 14:05:12) appears in the Europe
+  sequence for the texture of its colour photograph and its handling of the landscape theme; placed with works from other
+  periods, lines of continuity and break become clearer.
 story_routes:
 - pilgrimage-trade-court
 technique_tags:
@@ -103,7 +100,8 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated 2023-01-03 14:05:12, for comparison with related works across periods.
+purpose_en: Trees in ICM on Myrstigen hiking trail, Brastad 2.jpg (W.carter, 2023-01-03 14:05:12) joins the Europe sequence
+  as a colour photograph point of reference on the landscape theme.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -114,10 +112,12 @@ image_bytes: 298054
 image_original_sha256: a52b27767df1fc9b0362eafffdd3bfc0a1405c00713233ea6704f86a7ce7bf25
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件彩色照片样本，年代著录为2023-01-03 14:05:12，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 欧洲序列的一件彩色照片样本：Trees in ICM on Myrstigen hiking trail, Brastad 2.jpg，2023-01-03 14:05:12，可与同地区及跨时段的风景题材作品对照。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

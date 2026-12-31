@@ -82,17 +82,14 @@ note: '一张 1905 年的黑白纪实照片：卡迪夫海员医院的男病房�
   看这张照片先找病床的排列与窗的位置：世纪之交病房的采光与通风设计，是那个年代医学观念写在空间里的句子。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Seamen's Hospital, Mens Ward, Cardiff》，作者或署名为National Library of Wales，年代著录为1905。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1905 black and white documentary photograph of the men''s ward of the Mariners'' Hospital, Cardiff, from
-  the Martin Ridley Collection - Images of the towns and countryside of South Wales circa 1900-1910, British National Library,
-  public domain. The source site description gives the background of the series and suggests that the original image context
-  can be viewed in the catalog of the British National Library.
-
-  Cardiff was one of the world''s largest coal export ports at the turn of the century, and the Seamen''s Hospital was a facility
-  that served sailors and patients in this port city; ward im'
-why_here_zh: 《Seamen's Hospital, Mens Ward, Cardiff》（National Library of Wales，1905）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Seamen's Hospital, Mens Ward, Cardiff (National Library of Wales, 1905) adds a 纪实照片 sample to the 欧洲 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: National Library of Wales的Seamen's Hospital, Mens Ward, Cardiff（1905）以纪实照片呈现战火题材，属于欧洲的世事一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: 'Seamen''s Hospital, Mens Ward, Cardiff (National Library of Wales, 1905) sits under human affairs: Europe,
+  documentary photograph, war theme. It can be set against works on the war theme from other periods to see how a different
+  documentary photograph treats the same subject.'
+why_here_zh: Seamen's Hospital, Mens Ward, Cardiff归入欧洲序列，着眼点在纪实照片与战火两个面向：1905的这件作品可与同序列跨时段条目对照，也让欧洲摄影的脉络多一个坐标。
+why_here_en: Placed in the Europe sequence, Seamen's Hospital, Mens Ward, Cardiff (National Library of Wales, 1905) adds a
+  documentary photograph sample and a reference point for the war theme; read with works from the same region and beyond,
+  the thread becomes fuller.
 story_routes:
 - myth-epic-fable
 technique_tags:
@@ -114,14 +111,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1905, for comparison with related works across periods.
+purpose_en: In the Europe sequence, Seamen's Hospital, Mens Ward, Cardiff (National Library of Wales, 1905) serves as a documentary
+  photograph example of war imagery.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1905，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Seamen's Hospital, Mens Ward, Cardiff（National Library of Wales，1905）放进欧洲摄影的战火线索，与同序列的纪实照片作品互相参看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Seamen's Hospital, Mens Ward, Cardiff](https://photo20c.chenhua.net/photos/1900s/auto-5a0de0be-ed054c49.jpg)

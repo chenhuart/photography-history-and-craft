@@ -74,17 +74,14 @@ note: '一张约 1850 年的照片：题名「卢瓦尔河谷的狩猎队伍，�
   看这张照片先找犬、马与猎物的队形：狩猎影像的「乱」是摆出来的秩序——构图里的每个位置都有身份，这正是它与真正的围猎现场最大的不同。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Hunting Party with Badger, Loire Valley, France》，作者或署名为作者不详（源站未著录），年代著录为c. 1850。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph from about 1850: titled "Hunting Party with Badger, Loire Valley, France", the subject of the
-  picture is a hunting scene in the Loire Valley, including a badger among the prey. No author is recorded, now in the collection
-  of the Cleveland Museum of Art, No. 2021.52, open to CC0; the source site is not attached.
-
-  Hunting was a status symbol of the European aristocracy and bourgeoisie in the 19th century, and the Loire Valley castle
-  area was the traditional stage of the hunting season: dogs, horses, hunting attire and prey formed a complete "hunting landscape."
-  After photography was'
-why_here_zh: 《Hunting Party with Badger, Loire Valley, France》（作者不详（源站未著录），c. 1850）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Hunting Party with Badger, Loire Valley, France (作者不详（源站未著录）, c. 1850) adds a 纪实照片 sample to the 欧洲 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Hunting Party with Badger, Loire Valley, France（佚名，c. 1850）出自佚名之手，欧洲，纪实照片。它属于风景题材，归在天地主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: Hunting Party with Badger, Loire Valley, France (an unknown maker, c. 1850) is a work from Europe in documentary
+  photograph on the landscape theme. Composition, light and the handling of the material all reward a close look; catalogue
+  details follow the source page.
+why_here_zh: 在欧洲序列里，Hunting Party with Badger, Loire Valley, France（佚名，c. 1850）是纪实照片与风景题材的一件样本；与同地区及跨地域的作品对读，可看出欧洲摄影在年代与媒介上的延续。
+why_here_en: an unknown maker's Hunting Party with Badger, Loire Valley, France (c. 1850) appears in the Europe sequence for
+  the texture of its documentary photograph and its handling of the landscape theme; placed with works from other periods,
+  lines of continuity and break become clearer.
 story_routes:
 - baroque-global
 technique_tags:
@@ -106,14 +103,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated c. 1850, for comparison with related works across periods.
+purpose_en: Hunting Party with Badger, Loire Valley, France (an unknown maker, c. 1850) takes a documentary photograph spot
+  in the Europe sequence, linking works of the same region across periods.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为c. 1850，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Hunting Party with Badger, Loire Valley, France为欧洲序列的纪实照片注脚：佚名，c. 1850，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Hunting Party with Badger, Loire Valley, France](https://photo19c.chenhua.net/photos/1850s/cle-f490b9d0-ae2c1ee3.jpg)

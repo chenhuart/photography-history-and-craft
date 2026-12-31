@@ -71,17 +71,14 @@ note: '一张 1886 年的纪实照片「Maharaja of Rewa and Classmates」：雷
   19 世纪末的印度王公阶层流行接受西式教育，雷瓦王公亦有留学与西式学校的经历；「王公与同窗」的合影因此是那个年代王公现代化的视觉记录——与传统朝臣合影构成两个侧面，一个面向过去，一个面向未来。1886 年 Deen Dayal 为雷瓦宫廷的成组拍摄里，这帧与同学合影同册并存。看这张照片先比较王公与同学的服装：西式教育与本土王权身份同框，衣装的差异就是两条时间线的并置；再看队列中谁的位置被让了出来——同学之间的平等与王权的等级并存。衣装的差异就是两条时间线的并置——王权的等级与同学间的平等同框共存。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Maharaja of Rewa and Classmates》，作者或署名为Raja Deen Dayal，年代著录为1886。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo "Maharaja of Rewa and Classmates" from 1886: a photo of the prince of Rewa with his classmates
-  (classmates). Recorded as Raja Deen Dayal (1844–1905), now in the collection of the Cleveland Museum of Art (No. 2016.266.19),
-  open to CC0.
-
-  At the end of the 19th century, it was popular for the Indian princes to receive Western education, and the Rewa princes
-  also had experience studying abroad and attending Western schools. The photo of "the prince and his classmates" is therefore
-  a visual record of the modernization of the princes of that era - the photo with the traditional co'
-why_here_zh: 《Maharaja of Rewa and Classmates》（Raja Deen Dayal，1886）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Maharaja of Rewa and Classmates (Raja Deen Dayal, 1886) adds a 纪实照片 sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: 作为跨地域的一件纪实照片，Maharaja of Rewa and Classmates（Raja Deen Dayal，1886）把街巷题材放在人间主题里呈现。看画面时可先找到视线落点，再看纪实照片的材质怎样改变观看的节奏。
+description_en: Maharaja of Rewa and Classmates (Raja Deen Dayal, 1886) is a documentary photograph work from a transregional
+  context, belonging to the streets theme under the human world. Look first at how the subject is arranged and how the surface
+  of the documentary photograph is handled; title, maker and date follow the source record.
+why_here_zh: Maharaja of Rewa and Classmates归入跨地域序列，着眼点在纪实照片与街巷两个面向：1886的这件作品可与同序列跨时段条目对照，也让跨地域摄影的脉络多一个坐标。
+why_here_en: Maharaja of Rewa and Classmates (Raja Deen Dayal, 1886) is in the transregional sequence because it turns the
+  streets theme into a documentary photograph image; read with other entries, differences of period and medium come to the
+  fore.
 story_routes:
 - pilgrimage-trade-court
 technique_tags:
@@ -103,14 +100,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1886, for comparison with related works across periods.
+purpose_en: Adds Raja Deen Dayal's Maharaja of Rewa and Classmates (1886) to the transregional sequence as a further documentary
+  photograph sample to read alongside related works.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1886，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进跨地域序列的纪实照片：Maharaja of Rewa and Classmates（Raja Deen Dayal，1886），与同一脉络的其他条目互相参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Maharaja of Rewa and Classmates](https://photo19c.chenhua.net/photos/1880s/cle-421f9f9b-3955aa69.jpg)

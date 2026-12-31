@@ -82,16 +82,18 @@ note: 一张 1918 年拍摄的纪实照片，为国会图书馆藏版的裁剪�
   年流感大流行期间，红十字会救护站是培训与演练的中心，这类照片记录了救护动作的标准化过程。看这张裁剪版先注意画面边缘的切割方式——裁掉了什么、保留了什么，那是图像被重新编辑的痕迹，也是理解这张照片流传史的一层。
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Demonstration at the Red Cross Emergency Ambulance Station in Washington, D.C., 》，作者或署名为National
-  Photo Company Collection，年代著录为1918。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photograph taken in 1918, cropped from the Library of Congress edition: A Demonstration During
-  an Influenza Pandemic at the Red Cross Ambulance Station in Washington, D.C., glass dry plate negative, 4 × 5 inches or
-  smaller. Author: National Photo Company, Source: Library of Congress, LCCN2016844533, Public Domain via Wikimedia Commons.
-  This cropped version is from the same negative as the full-frame photo. The cropping changes the center of gravity of the
-  picture and focuses the viewer''s attention on the subject of the demonstration. This is a common operation in image circulatio'
-why_here_zh: 《Demonstration at the Red Cross Emergency Ambulance》（National Photo Company Colle，1918）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Demonstration at the Red Cross Emergency Ambulance Station in Washingt (National Photo Company Collection, 1918)
-  adds a 纪实照片 sample to the 北美 sequence for comparison across periods, media and visual conventions.
+description_zh: Demonstration at the Red Cross Emergency Ambulance Station in Washington, D.C., during the influenza pandemic
+  of 1918 LCCN2016844533 (cropped)（National Photo Company Collection，1918）为北美的纪实照片作品，题材属灾变，与同序列的世事主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: Demonstration at the Red Cross Emergency Ambulance Station in Washington, D.C., during the influenza pandemic
+  of 1918 LCCN2016844533 (cropped), made by National Photo Company Collection in 1918, is from North America, in documentary
+  photograph, on the disasters theme. It sits within human affairs and the North America sequence, to be read beside works
+  of the same region and of other periods; details follow the source page.
+why_here_zh: Demonstration at the Red Cross Emergency Ambulance Station in Washington, D.C., during the influenza pandemic
+  of 1918 LCCN2016844533 (cropped)（National Photo Company Collection，1918）在北美序列中的位置由两点决定：纪实照片的媒材身份，以及灾变题材上的可比性；与跨地区作品并置，可见摄影传统的流变。
+why_here_en: In the North America sequence, Demonstration at the Red Cross Emergency Ambulance Station in Washington, D.C.,
+  during the influenza pandemic of 1918 LCCN2016844533 (cropped) (National Photo Company Collection, 1918) is used as a documentary
+  photograph sample of the disasters theme; entries from the same region and from elsewhere can be set against it, making
+  shifts in photography tradition visible.
 story_routes:
 - faith-visualized
 technique_tags:
@@ -113,14 +115,19 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1918, for comparison with related works across periods.
+purpose_en: 'A documentary photograph entry for the North America sequence: Demonstration at the Red Cross Emergency Ambulance
+  Station in Washington, D.C., during the influenza pandemic of 1918 LCCN2016844533 (cropped) (National Photo Company Collection,
+  1918), set beside works of the same region and period.'
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1918，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Demonstration at the Red Cross Emergency Ambulance Station in Washington, D.C., during the influenza pandemic
+  of 1918 LCCN2016844533 (cropped)（National Photo Company Collection，1918）是北美序列新收的纪实照片样本，可与世事主题下的其他作品互看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Demonstration at the Red Cross Emergen](https://photo20c.chenhua.net/photos/1910s/auto-2d84a7b0-1f63d00d.jpg)

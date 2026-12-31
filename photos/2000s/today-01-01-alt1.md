@@ -54,19 +54,13 @@ event_group_topic: 亞當航空574號班機空難
 event_group_size: 6
 event_audit_review_status: ai_heuristic
 image_sha256: 9a5b608aef9e7aaf3293d6472ebc0499b31fd5cf3b842668095cf99e9ff02294
-description_zh: 本页是一件收录于世界图像序列的摄影文献《亞當航空574號班機空難 · 影像 1》，作者或署名为ERRORHUNT at English Wikipedia，年代著录为2007-01-01。它来自Commons，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Historical images related to the Adam Air Flight 574 crash. Source: Wikimedia Commons. Second theme: Another
-  historical clue from the same day.
-
-  This is a related historical image on the subject of the "Adam Air Flight 574 crash" on January 1, 2007, but the image itself
-  is not the scene of the accident: from the file name, it can be inferred that it is a parking scene of an Adam Air passenger
-  plane - an image of the same type of fleet operated by the airline to which the accident occurred. Record Attribution ERRORHUNT
-  (English Wikipedia), Source Wikimedia Commons, Public Domain.
-
-  Adam Air Flight'
-why_here_zh: 《亞當航空574號班機空難 · 影像 1》（ERRORHUNT at English Wikiped，2007-01-01）为世界序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 亞當航空574號班機空難 · 影像 1 (ERRORHUNT at English Wikipedia, 2007-01-01) adds a 摄影 sample to the 世界 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: 亞當航空574號班機空難 · 影像 1（ERRORHUNT at English Wikipedia，2007-01-01）——世界的摄影，事件题材，列在历史主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: Under history comes the photography work 亞當航空574號班機空難 · 影像 1 (ERRORHUNT at English Wikipedia, 2007-01-01)
+  from around the world, on the events theme. Watch how the eye is led, how light and dark are spread, and how the surface
+  of the material reads.
+why_here_zh: 在世界的事件题材条目之间，亞當航空574號班機空難 · 影像 1（ERRORHUNT at English Wikipedia，2007-01-01）以摄影的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: '亞當航空574號班機空難 · 影像 1 (ERRORHUNT at English Wikipedia, 2007-01-01) joins the worldwide sequence because it pairs
+  photography with the events theme: it can be read against entries from other periods and other regions alike.'
 story_routes:
 - death-afterlife-dream
 technique_tags:
@@ -88,7 +82,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 摄影 sample to the 世界 sequence, dated 2007-01-01, for comparison with related works across periods.
+purpose_en: In the worldwide sequence, 亞當航空574號班機空難 · 影像 1 (ERRORHUNT at English Wikipedia, 2007-01-01) serves as a photography
+  example of events imagery.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -99,10 +94,12 @@ image_bytes: 66158
 image_original_sha256: 9c2b14c81829a292d65d75035d13b6825ad7c6ea65ce78da304632b6525e3b4e
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为世界图像序列补充一件摄影样本，年代著录为2007-01-01，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 世界序列的摄影一栏里添上亞當航空574號班機空難 · 影像 1（ERRORHUNT at English Wikipedia，2007-01-01），供同题材作品交错参照。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 与「亞當航空574號班機空難」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。

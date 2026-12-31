@@ -82,17 +82,14 @@ note: '一张约 1900 年的照片：罗切斯特光学公司（Rochester Optica
   看这张照片先看木腿与金属件的结合方式，再想一件器物背后的整个工艺链条：罗切斯特的光学工业，正是从这类基础器材起步的。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Camera Tripod by Rochester Optical Co》，作者或署名为Rochester Optical Co，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph circa 1900 of a wooden camera tripod made by the Rochester Optical Co. Wooden body with metal
-  stand and felt-covered platform. From the collection of the Missouri History Museum. Public domain via Wikimedia Commons.
-  Rochester Optical Company is a long-established optical instrument manufacturer in Rochester, New York, directly related
-  to the rise of the American photographic equipment industry at the turn of the century.
-
-  A tripod was a standard feature of early photography: in the wet and dry plate eras, exposure times were long and handheld
-  shooting was almost impossible. The cam'
-why_here_zh: 《Camera Tripod by Rochester Optical Co》（Rochester Optical Co，1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Camera Tripod by Rochester Optical Co (Rochester Optical Co, 1900) adds a 纪实照片 sample to the 跨地域 sequence for
-  comparison across periods, media and visual conventions.
+description_zh: Camera Tripod by Rochester Optical Co（Rochester Optical Co，1900）以纪实照片完成，属于跨地域的痕迹题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: Camera Tripod by Rochester Optical Co (Rochester Optical Co, 1900) — documentary photograph from a transregional
+  context, traces theme, listed under craft. Composition, light and material can all serve as entry points for comparison
+  with other works in the sequence.
+why_here_zh: 跨地域序列用Camera Tripod by Rochester Optical Co（Rochester Optical Co，1900）来代表纪实照片在痕迹题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: 'Camera Tripod by Rochester Optical Co (Rochester Optical Co, 1900) joins the transregional sequence because
+  it pairs documentary photograph with the traces theme: it can be read against entries from other periods and other regions
+  alike.'
 story_routes:
 - pilgrimage-trade-court
 technique_tags:
@@ -114,14 +111,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: Adds a documentary photograph work to the transregional sequence — Camera Tripod by Rochester Optical Co (Rochester
+  Optical Co, 1900) — for comparison with related entries.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Camera Tripod by Rochester Optical Co（1900）放在跨地域技艺主题下，作为纪实照片样本与同序列作品互参。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Camera Tripod by Rochester Optical Co](https://photo20c.chenhua.net/photos/1900s/auto-7e56d6fd-8e9e82b3.jpg)

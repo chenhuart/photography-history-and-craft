@@ -83,18 +83,15 @@ note: '一张 1944 年的诺曼底纪实照片：与原始底片同题的修版�
   看这张照片先对比两版差异：影调、细节与构图有无改动——修版前后的对照，就是摄影作为「制作」的证据。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《The Invasion of Normandy 1944 B5258 retouched》，作者或署名为Midgley , No 5 Army Film & Photographic
-  ，年代著录为1944。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo of Normandy in 1944: a redacted version with the same title as the original negative
-  - a Sherman tank emerging from a landing craft onto Gold Beach on June 7, 1944. Record signed by Sgt Midgley, 5th Army Film
-  and Photography Unit, British Army. Image is in the collection of the Imperial War Museum (No. B 5258) and is in the public
-  domain via Wikimedia Commons.
-
-  The coexistence of "original" and "revised" versions of the same negative is itself evidence of the production process of
-  battlefield images: after the original negative is developed and reviewed, it is often revised'
-why_here_zh: 《The Invasion of Normandy 1944 B5258 retouched》（Midgley , No 5 Army Film & P，1944）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The Invasion of Normandy 1944 B5258 retouched (Midgley , No 5 Army Film & Photogra, 1944) adds a 纪实照片 sample
-  to the 欧洲 sequence for comparison across periods, media and visual conventions.
+description_zh: 欧洲的世事主题下收有战火题材的纪实照片作品The Invasion of Normandy 1944 B5258 retouched（Midgley , No 5 Army Film & Photographic
+  Unit，1944）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: The Invasion of Normandy 1944 B5258 retouched (Midgley , No 5 Army Film & Photographic Unit, 1944) is a documentary
+  photograph work from Europe, belonging to the war theme under human affairs. Look first at how the subject is arranged and
+  how the surface of the documentary photograph is handled; title, maker and date follow the source record.
+why_here_zh: 在欧洲的战火题材条目之间，The Invasion of Normandy 1944 B5258 retouched（Midgley , No 5 Army Film & Photographic Unit，1944）以纪实照片的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: Midgley , No 5 Army Film & Photographic Unit's The Invasion of Normandy 1944 B5258 retouched (1944) appears in
+  the Europe sequence for the texture of its documentary photograph and its handling of the war theme; placed with works from
+  other periods, lines of continuity and break become clearer.
 story_routes:
 - workshop-workshop-collector
 technique_tags:
@@ -116,14 +113,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1944, for comparison with related works across periods.
+purpose_en: The Invasion of Normandy 1944 B5258 retouched (Midgley , No 5 Army Film & Photographic Unit, 1944) joins the Europe
+  sequence as a documentary photograph point of reference on the war theme.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1944，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进欧洲序列的纪实照片：The Invasion of Normandy 1944 B5258 retouched（Midgley , No 5 Army Film & Photographic Unit，1944），与同一脉络的其他条目互相参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![The Invasion of Normandy 1944 B5258 re](https://photo20c.chenhua.net/photos/1940s/auto-8df6958a-c46095ba.jpg)

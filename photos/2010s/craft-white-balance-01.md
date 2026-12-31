@@ -71,17 +71,14 @@ note: '一张 2014 年 10 月 26 日早晨拍摄的色卡照片：X-Rite ColorCh
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: e2e47985589d75c6d1c54c7a0174ff75c7613544fbc4c1f4b42238fa957d3796
-description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《X-Rite ColorChecker Passport》，作者或署名为MrDerrik，年代著录为2014-10-26 08:21:18。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A color card photo taken on the morning of October 26, 2014: X-Rite ColorChecker Passport actual shot, photographed
-  by MrDerrik, licensed under CC BY-SA 4.0; the title of the source site is "X-Rite ColorChecker Passport".
-
-  The original note reads "the physical anchor point of white balance": grayscale and standard color blocks are the physical
-  benchmarks of white balance - define "white" against it, so that other colors will not be biased. White balance is the benchmark
-  for color reproduction: white balance without a benchmark just "doesn''t look blue". Only with a benchmark can the color
-  cast b'
-why_here_zh: 《X-Rite ColorChecker Passport》（MrDerrik，2014-10-26 08:21:18）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: X-rite ColorChecker Passport.jpg (MrDerrik, 2014-10-26 08:21:18) adds a 彩色照片 sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: X-rite ColorChecker Passport.jpg由MrDerrik作于2014-10-26 08:21:18，跨地域，彩色照片，技艺题材。它被放进技艺主题与跨地域序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: X-rite ColorChecker Passport.jpg, made by MrDerrik in 2014-10-26 08:21:18, is from a transregional context,
+  in colour photograph, on the 技艺 theme. It sits within craft and the transregional sequence, to be read beside works of the
+  same region and of other periods; details follow the source page.
+why_here_zh: X-rite ColorChecker Passport.jpg（MrDerrik，2014-10-26 08:21:18）进入跨地域序列，补的是彩色照片与技艺题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: In the transregional sequence, X-rite ColorChecker Passport.jpg (MrDerrik, 2014-10-26 08:21:18) is used as a
+  colour photograph sample of the 技艺 theme; entries from the same region and from elsewhere can be set against it, making
+  shifts in photography tradition visible.
 story_routes:
 - city-streets
 technique_tags:
@@ -103,7 +100,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2014-10-26 08:21:18, for comparison with related works across periods.
+purpose_en: X-rite ColorChecker Passport.jpg (MrDerrik, 2014-10-26 08:21:18) enters the transregional sequence as a colour
+  photograph specimen for comparison across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -114,10 +112,12 @@ image_bytes: 197259
 image_original_sha256: 8b5acc65ba1c14f53a434662a241236147ee09821091062f9bc0dd13d655a31c
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2014-10-26 08:21:18，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 跨地域序列的彩色照片一栏里添上X-rite ColorChecker Passport.jpg（MrDerrik，2014-10-26 08:21:18），供同题材作品交错参照。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

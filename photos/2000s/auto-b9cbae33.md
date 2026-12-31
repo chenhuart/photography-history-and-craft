@@ -81,17 +81,12 @@ note: '一帧 2000 年 9 月的航天影像：STS-106 任务中「亚特兰蒂�
   看这帧影像先找四个舱段的名字：曙光、星辰、统一、进步——一张照片里挤着四个国家的航天史。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《Unity-Zarya-Zvezda STS-106 (2)》，作者或署名为NASA，年代著录为2000-09-18。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A frame of aerospace images from September 2000: a panoramic view of the space station taken when "Atlantis"
-  approached the International Space Station during the STS-106 mission. The source station record states: The top is the
-  Progress cargo spacecraft docked with the Russian service module "Zvezda", which is connected to the Russian functional
-  cargo module "Zaya", and the bottom is the American Node 1 "Unity". The record is signed NASA, public domain.
-
-  This image captures the "nascent growth" of the space station: the four compartments are already in place, and the cargo
-  spacecraft is leanin'
-why_here_zh: 《Unity-Zarya-Zvezda STS-106 (2)》（NASA，2000-09-18）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Unity-Zarya-Zvezda STS-106 (2) (NASA, 2000-09-18) adds a 航天影像 sample to the 太空 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: Unity-Zarya-Zvezda STS-106 (2)由NASA作于2000-09-18，太空，航天影像，远方题材。它被放进天地主题与太空序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: Under the cosmos comes the spaceflight image work Unity-Zarya-Zvezda STS-106 (2) (NASA, 2000-09-18) from space,
+  on the distance theme. Watch how the eye is led, how light and dark are spread, and how the surface of the material reads.
+why_here_zh: Unity-Zarya-Zvezda STS-106 (2)（NASA，2000-09-18）之所以在太空序列里，是因为它把远方题材做成了航天影像的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: Unity-Zarya-Zvezda STS-106 (2) (NASA, 2000-09-18) is in the space sequence because it turns the distance theme
+  into a spaceflight image image; read with other entries, differences of period and medium come to the fore.
 story_routes:
 - light
 technique_tags:
@@ -113,14 +108,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 2000-09-18, for comparison with related works across periods.
+purpose_en: 'A spaceflight image entry for the space sequence: Unity-Zarya-Zvezda STS-106 (2) (NASA, 2000-09-18), set beside
+  works of the same region and period.'
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为2000-09-18，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Unity-Zarya-Zvezda STS-106 (2)（NASA，2000-09-18）是太空序列新收的航天影像样本，可与天地主题下的其他作品互看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Unity-Zarya-Zvezda STS-106 (2)](https://photo21c.chenhua.net/photos/2000s/auto-b9cbae33-75c130ed.jpg)

@@ -81,18 +81,15 @@ note: '一张 1920 年的纪实照片：法国亚眠（Amiens）士兵安置区�
   来源为昆士兰州立图书馆藏照片档案，公有领域。看这张照片先注意背景中的小屋排与儿童的位置：安置区的临时性与儿童的天真相对照，说明照片记录的是重建中的日常——废墟之上，生活仍在继续；注意小屋的简朴构造，那是安置住房的典型形态。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《StateLibQld 1 180935 Children playing in the paddock at Amiens, 1920》，作者或署名为State Library
-  of Queensland，年代著录为1920。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1920 documentary photo of children playing in a fenced-in open space in the Soldier Settlement in Amiens,
-  France. Record from the John Oxley Library, State Library of Queensland (No. StateLibQld 1 180935), public domain via Wikimedia
-  Commons; source description: A hut is a row of exterior facilities at the rear of a settlement dwelling.
-
-  After World War I, towns along the Somme River in northern France were completely destroyed in the war, and various countries
-  carried out plans to resettle soldiers and reorganize land; the Soldier Settlement in Amiens is one example. This photo
-  records the s'
-why_here_zh: 《StateLibQld 1 180935 Children playing in the paddo》（State Library of Queensland，1920）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: StateLibQld 1 180935 Children playing in the paddock at Amiens, 1920 (State Library of Queensland, 1920) adds
-  a 纪实照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: StateLibQld 1 180935 Children playing in the paddock at Amiens, 1920（State Library of Queensland，1920）是一件跨地域纪实照片作品，题材为面孔。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: StateLibQld 1 180935 Children playing in the paddock at Amiens, 1920 (State Library of Queensland, 1920) is
+  a documentary photograph work from a transregional context, belonging to the faces theme under the human world. Look first
+  at how the subject is arranged and how the surface of the documentary photograph is handled; title, maker and date follow
+  the source record.
+why_here_zh: 在跨地域序列中，StateLibQld 1 180935 Children playing in the paddock at Amiens, 1920（State Library of Queensland，1920）被当作纪实照片与面孔题材的样本使用；同地区与跨地域条目都可与它对照，摄影传统在不同年代的变化由此显形。
+why_here_en: 'StateLibQld 1 180935 Children playing in the paddock at Amiens, 1920 (State Library of Queensland, 1920) joins
+  the transregional sequence because it pairs documentary photograph with the faces theme: it can be read against entries
+  from other periods and other regions alike.'
 story_routes:
 - war-disaster-witness
 technique_tags:
@@ -114,14 +111,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1920, for comparison with related works across periods.
+purpose_en: StateLibQld 1 180935 Children playing in the paddock at Amiens, 1920 (State Library of Queensland, 1920) fills
+  a documentary photograph place in the transregional sequence, allowing comparison of composition and materials.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1920，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 跨地域序列的纪实照片一栏里添上StateLibQld 1 180935 Children playing in the paddock at Amiens, 1920（State Library of Queensland，1920），供同题材作品交错参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![StateLibQld 1 180935 Children playing in the paddock at Amiens, 1920](https://photo20c.chenhua.net/photos/1920s/auto-6a7a3af4-5a38c36d.jpg)

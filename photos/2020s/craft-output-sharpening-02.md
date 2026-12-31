@@ -70,17 +70,14 @@ note: '一张 2025 年 12 月 8 日拍摄的微距照片：印度花苞上觅食
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 9fa82e1efffc21d2efc338d2bfdc15042d8eb46de4dc165c1a1722e2837034f6
-description_zh: 本页是一件收录于亚洲图像序列的彩色照片文献《花苞上的蚂蚁微距》，作者或署名为AswinMaheswaran，年代著录为2025-12-08。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A macro photo taken on December 8, 2025: ants foraging on flower buds in India, photographed by AswinMaheswaran,
-  licensed under CC BY-SA 4.0; the title of the source site is "Macro of ants foraging on flower buds".
-
-  The reading of the original note is "sharpening according to size": the antennae and compound eyes are displayed in detail
-  - the enlarged details are simultaneously amplified and under-sharpened and over-sharpened, and must be sharpened according
-  to size before output. Output sharpening is the last step: screen sharpness is not equal to printing sharpness, inkjet will
-  eat away some'
-why_here_zh: 《花苞上的蚂蚁微距》（AswinMaheswaran，2025-12-08）为亚洲序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Macro photograph of an ant foraging on a flower bud.jpg (AswinMaheswaran, 2025-12-08) adds a 彩色照片 sample to the
-  亚洲 sequence for comparison across periods, media and visual conventions.
+description_zh: Macro photograph of an ant foraging on a flower bud.jpg（AswinMaheswaran，2025-12-08）为亚洲的彩色照片作品，题材属技艺，与同序列的技艺主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: 'Macro photograph of an ant foraging on a flower bud.jpg (AswinMaheswaran, 2025-12-08) is executed in colour
+  photograph and belongs to the 技艺 theme of Asia. There is much to compare: the placing of the subject, the handling of empty
+  space and the texture of the material.'
+why_here_zh: Macro photograph of an ant foraging on a flower bud.jpg（AswinMaheswaran，2025-12-08）进入亚洲序列，补的是彩色照片与技艺题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: Macro photograph of an ant foraging on a flower bud.jpg (AswinMaheswaran, 2025-12-08) is in the Asia sequence
+  because it turns the 技艺 theme into a colour photograph image; read with other entries, differences of period and medium
+  come to the fore.
 story_routes:
 - myth-epic-fable
 technique_tags:
@@ -102,7 +99,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 亚洲 sequence, dated 2025-12-08, for comparison with related works across periods.
+purpose_en: Macro photograph of an ant foraging on a flower bud.jpg (AswinMaheswaran, 2025-12-08) fills a colour photograph
+  place in the Asia sequence, allowing comparison of composition and materials.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -113,10 +111,12 @@ image_bytes: 366059
 image_original_sha256: b4af14dcb436ede8b4d259e60f1ff01f92d8b2c2acb397317f9a08a7190b8dea
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为亚洲图像序列补充一件彩色照片样本，年代著录为2025-12-08，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以Macro photograph of an ant foraging on a flower bud.jpg（AswinMaheswaran，2025-12-08）补入亚洲序列，用来观察彩色照片在同一地区不同年代的变化。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

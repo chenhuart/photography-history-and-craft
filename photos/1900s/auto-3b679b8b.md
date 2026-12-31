@@ -81,17 +81,14 @@ note: '一张约 1905 年的明信片影像：古巴哈瓦那港（Havana harbor
   看这张明信片先读两艘军舰的轮廓：桅楼、烟囱与炮塔的布局——前无畏舰时代的标准像；再想港口的背景：哈瓦那湾的水面上，记忆与新舰并排停泊。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的明信片文献《Havana - The USS Maine and Kentucky in Havana harbor》，作者或署名为作者不详（源站未著录），年代著录为1905。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A postcard image of the USS Maine and Kentucky in Havana harbor, Cuba, circa 1905. Records of undocumented
-  photographers, mechanically printed postcard (photo printing), Undivided back, No. 3, open to the public domain via Wikimedia
-  Commons.
-
-  The Maine exploded and sank in Havana Harbor in 1898, becoming the origin of the Spanish-American War and the slogan "Remember
-  the Maine"; by 1905, it was part of historical memory. This postcard records the same frame of warships in the harbor: the
-  Kentucky is one of the sister ships of the Indiana-class battleship "Maine" and served in the Atlantic Fleet'
-why_here_zh: 《Havana - The USS Maine and Kentucky in Havana harb》（作者不详（源站未著录），1905）为北美序列提供一件明信片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Havana - The USS Maine and Kentucky in Havana harbor (作者不详（源站未著录）, 1905) adds a 明信片 sample to the 北美 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: Havana - The USS Maine and Kentucky in Havana harbor（佚名，1905）——北美的明信片，街巷题材，列在人间主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: an unknown maker's Havana - The USS Maine and Kentucky in Havana harbor (1905) renders the streets theme in
+  postcard, within the human world line of North America. Note how the view is framed, what is kept and what is left out,
+  and the marks the material leaves.
+why_here_zh: Havana - The USS Maine and Kentucky in Havana harbor（佚名，1905）被收进北美序列，看重的是它的明信片质地与街巷题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: 'Two things secure Havana - The USS Maine and Kentucky in Havana harbor (an unknown maker, 1905) its place in
+  the North America sequence: its postcard medium and its comparability on the streets theme; set with works from elsewhere,
+  photography traditions can be seen in flux.'
 story_routes:
 - pilgrimage-trade-colonization
 technique_tags:
@@ -113,14 +110,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 明信片 sample to the 北美 sequence, dated 1905, for comparison with related works across periods.
+purpose_en: Havana - The USS Maine and Kentucky in Havana harbor (an unknown maker, 1905) enters the North America sequence
+  as a postcard specimen for comparison across periods.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件明信片样本，年代著录为1905，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 把Havana - The USS Maine and Kentucky in Havana harbor（佚名，1905）放进北美摄影的街巷线索，与同序列的明信片作品互相参看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Havana - The USS Maine and Kentucky in Havana harbor](https://photo20c.chenhua.net/photos/1900s/auto-3b679b8b-3b22243f.jpg)

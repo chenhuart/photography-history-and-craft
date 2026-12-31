@@ -74,17 +74,14 @@ note: '一张约 1858 年的照片：题名「孔孟布」（Kom Ombo），画�
   Frith 后来把尼罗河影像做成商业出版，「看见埃及」从此成为一门生意。看这张照片先找神庙立面的双份结构：孔孟布是「一庙两神」，柱廊与壁龛的对称里藏着两套崇拜——镜头替你把这重秩序收进一帧。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Kom Ombo》，作者或署名为Francis Frith，年代著录为c. 1858。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo circa 1858: titled "Kom Ombo" (Kom Ombo), the main subject of the picture is the Temple of Kom Ombo
-  on the east bank of the Nile River in Egypt. Attribution to Francis Frith (1822–1898), British photographer, Cleveland Museum
-  of Art, no. 1986.193, open CC0.
-
-  Kongmenbu is a twin temple remaining from the Ptolemaic era, dedicated to Sobek, the crocodile god, and Horus, the falcon
-  god. It is located on the Nile River between Aswan and Luxor. Frith''s photographic journal of the Nile was one of the most
-  important photographic publications of the 19th century: he made many expeditions to Nubi'
-why_here_zh: 《Kom Ombo》（Francis Frith，c. 1858）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Kom Ombo (Francis Frith, c. 1858) adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods, media
-  and visual conventions.
+description_zh: Kom Ombo（Francis Frith，c. 1858）收在人间主题之下，跨地域，纪实照片，街巷题材。它可与同地区及跨年代的街巷题材作品对照，看同一种题材怎样被不同的纪实照片处理。
+description_en: 'Kom Ombo (Francis Frith, c. 1858) is executed in documentary photograph and belongs to the streets theme
+  of transregional. There is much to compare: the placing of the subject, the handling of empty space and the texture of the
+  material.'
+why_here_zh: 跨地域序列用Kom Ombo（Francis Frith，c. 1858）来代表纪实照片在街巷题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: In the transregional sequence, Kom Ombo (Francis Frith, c. 1858) serves as an example of documentary photograph
+  and streets imagery; set against works from the same region and elsewhere, it shows how photography conventions carried
+  on and changed over time.
 story_routes:
 - material
 technique_tags:
@@ -106,14 +103,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated c. 1858, for comparison with related works across periods.
+purpose_en: Kom Ombo (Francis Frith, c. 1858) is added to the transregional sequence for its documentary photograph treatment
+  of the streets theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为c. 1858，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Kom Ombo（Francis Frith，c. 1858）收入跨地域序列，让纪实照片在这一段年代里有了可比对的一件。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Kom Ombo](https://photo19c.chenhua.net/photos/1850s/cle-d7f53ee6-0e92e563.jpg)

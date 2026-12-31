@@ -83,17 +83,13 @@ note: '一张 1888 年的官方档案照片：埃菲尔铁塔施工中的状态�
   看这张照片先找脚手架与塔身钢架的交错，再想施工照片的用途：它们是工程的日志，也是 1889 年博览会的预告。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的官方档案文献《铁塔长到一半的时候》，作者或署名为Louis-Emile Durandelle，年代著录为1888。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An official archival photo from 1888 of the Eiffel Tower under construction, attributed to Louis-Emile Durandelle,
-  from Wikimedia Commons, public domain.
-
-  Durandelle is a project documentation photographer in Paris, and was commissioned by the company to leave a series of photos
-  of the tower construction site - this one belongs to that group: the steel is just a skeleton built up layer by layer, the
-  tower has not yet taken shape, and Paris is living as usual under its feet. The source station account explains the background:
-  The 1889 Universal Exposition was organized by the French government t'
-why_here_zh: 《铁塔长到一半的时候》（Louis-Emile Durandelle，1888）为欧洲序列提供一件官方档案样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 铁塔长到一半的时候 (Louis-Emile Durandelle, 1888) adds a 官方档案 sample to the 欧洲 sequence for comparison across periods,
-  media and visual conventions.
+description_zh: 铁塔长到一半的时候（Louis-Emile Durandelle，1888）以官方档案完成，属于欧洲的劳作题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: 铁塔长到一半的时候 (Louis-Emile Durandelle, 1888) — official record from Europe, labour theme, listed under the human
+  world. Composition, light and material can all serve as entry points for comparison with other works in the sequence.
+why_here_zh: 在欧洲序列里，铁塔长到一半的时候（Louis-Emile Durandelle，1888）是官方档案与劳作题材的一件样本；与同地区及跨地域的作品对读，可看出欧洲摄影在年代与媒介上的延续。
+why_here_en: In the Europe sequence, 铁塔长到一半的时候 (Louis-Emile Durandelle, 1888) serves as an example of official record and
+  labour imagery; set against works from the same region and elsewhere, it shows how photography conventions carried on and
+  changed over time.
 story_routes:
 - orientalism-countergaze
 technique_tags:
@@ -115,14 +111,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 官方档案 sample to the 欧洲 sequence, dated 1888, for comparison with related works across periods.
+purpose_en: Brings 铁塔长到一半的时候 (Louis-Emile Durandelle, 1888) into the Europe sequence as an official record reference point
+  for the labour theme.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件官方档案样本，年代著录为1888，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以铁塔长到一半的时候为欧洲序列的官方档案注脚：Louis-Emile Durandelle，1888，可与同地区及跨地域条目并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![铁塔长到一半的时候](https://photo19c.chenhua.net/photos/1880s/1888-eiffel-construction-7bc167a0.jpg)

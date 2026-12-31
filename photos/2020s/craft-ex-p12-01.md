@@ -70,16 +70,14 @@ note: '一张 2021 年 6 月 15 日傍晚拍摄的静物照片：玻璃碗盛草
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 4801a6951e876ac7c434148d51beed3d678e2c3eef42dc2593a2aeaf7056b8a1
-description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《玻璃碗里的草莓》，作者或署名为W.carter，年代著录为2021-06-15 18:13:04。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A still life photo taken on the evening of June 15, 2021: a still life of strawberries in a glass bowl, photographed
-  by W.carter, licensed under CC BY-SA 4.0; the title of the source site is "Still Life of Strawberries in a Crystal Bowl".
-
-  The reading of the original note is "The crystal bowl is the most difficult test of lighting": a single light on the side,
-  a reflector to fill in the darkness - the transparency and reflection of the crystal bowl are the most difficult questions
-  in the still life lighting practice. A single lamp on the side and a reflector to fill in the darkness are the mini'
-why_here_zh: 《玻璃碗里的草莓》（W.carter，2021-06-15 18:13:04）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Still life with strawberries in a crystal bowl.jpg (W.carter, 2021-06-15 18:13:04) adds a 彩色照片 sample to the
-  跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: Still life with strawberries in a crystal bowl.jpg（W.carter，2021-06-15 18:13:04）是跨地域的一件彩色照片作品，题材属技艺，归在技艺主题之下。看的时候可留意它怎样安排画面主体、如何处理彩色照片的表面与层次；题名、作者与年代均依来源页著录。
+description_en: 'Still life with strawberries in a crystal bowl.jpg (W.carter, 2021-06-15 18:13:04) sits under craft: transregional,
+  colour photograph, 技艺 theme. It can be set against works on the 技艺 theme from other periods to see how a different colour
+  photograph treats the same subject.'
+why_here_zh: 跨地域序列用Still life with strawberries in a crystal bowl.jpg（W.carter，2021-06-15 18:13:04）来代表彩色照片在技艺题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: Placed in the transregional sequence, Still life with strawberries in a crystal bowl.jpg (W.carter, 2021-06-15
+  18:13:04) adds a colour photograph sample and a reference point for the 技艺 theme; read with works from the same region and
+  beyond, the thread becomes fuller.
 story_routes:
 - children-mothers-family
 technique_tags:
@@ -101,7 +99,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2021-06-15 18:13:04, for comparison with related works across periods.
+purpose_en: Within the transregional sequence, Still life with strawberries in a crystal bowl.jpg (W.carter, 2021-06-15 18:13:04)
+  provides a colour photograph point of comparison on the 技艺 theme.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -112,10 +111,12 @@ image_bytes: 560611
 image_original_sha256: bad793f780c6c95709b3c0bdaa3c47ba2bac6dad0480f43b2cdcd59be2c7ecdf
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2021-06-15 18:13:04，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为跨地域序列添一件彩色照片：Still life with strawberries in a crystal bowl.jpg，W.carter，2021-06-15 18:13:04——可与跨年代条目对照阅读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

@@ -75,17 +75,14 @@ note: '一张 1872 年的纪实照片：「Looking South into the Grand Canyon, 
   看这张照片先找河：科罗拉多河在峡谷深处如何成为一条细线——从崖顶看下去，河流被压缩成刻度；再看崖壁的层理，每一层都是被拍摄下来的地质年代。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Looking South into the Grand Canyon, Colorado River, Sheavwitz》，作者或署名为William H. Bell，年代著录为1872。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1872 documentary photo: "Looking South into the Grand Canyon, Colorado River, Sheavwitz" - Looking south
-  into the Grand Canyon, Colorado River, Sheavwitz. Recorded as William H. Bell (American, 1830–1910), from Cleveland Museum
-  of Art, Collection No. 2002.48, open CC0 1.0. The source station is recorded in a simplified form, and the pictures are
-  described in accordance with the title and the conventions of this batch of photos.
-
-  William H. Bell and John K. Hill were photographers who took images of the Grand Canyon area for the Union Pacific Railroad
-  Survey in 1871–72. These photos were amon'
-why_here_zh: 《Looking South into the Grand Canyon, Colorado Rive》（William H. Bell，1872）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Looking South into the Grand Canyon, Colorado River, Sheavwitz (William H. Bell, 1872) adds a 纪实照片 sample to
-  the 北美 sequence for comparison across periods, media and visual conventions.
+description_zh: Looking South into the Grand Canyon, Colorado River, Sheavwitz（William H. Bell，1872）是北美的一件纪实照片作品，题材属风景，归在天地主题之下。看的时候可留意它怎样安排画面主体、如何处理纪实照片的表面与层次；题名、作者与年代均依来源页著录。
+description_en: A documentary photograph work from North America, Looking South into the Grand Canyon, Colorado River, Sheavwitz
+  (William H. Bell, 1872) presents the landscape theme under the cosmos. Find where the eye settles first, then see how the
+  documentary photograph surface changes the pace of looking.
+why_here_zh: 在北美序列中，Looking South into the Grand Canyon, Colorado River, Sheavwitz（William H. Bell，1872）被当作纪实照片与风景题材的样本使用；同地区与跨地域条目都可与它对照，摄影传统在不同年代的变化由此显形。
+why_here_en: In the North America sequence, Looking South into the Grand Canyon, Colorado River, Sheavwitz (William H. Bell,
+  1872) serves as an example of documentary photograph and landscape imagery; set against works from the same region and elsewhere,
+  it shows how photography conventions carried on and changed over time.
 story_routes:
 - workshop-workshop-collector
 technique_tags:
@@ -107,14 +104,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1872, for comparison with related works across periods.
+purpose_en: Adds Looking South into the Grand Canyon, Colorado River, Sheavwitz (William H. Bell, 1872) to the North America
+  sequence as a documentary photograph sample for comparison across periods.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1872，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进北美序列的纪实照片：Looking South into the Grand Canyon, Colorado River, Sheavwitz（William H. Bell，1872），与同一脉络的其他条目互相参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Looking South into the Grand Canyon, Colorado River, Sheavwitz](https://photo19c.chenhua.net/photos/1870s/cle-2fcc8f9c-281a6d8d.jpg)

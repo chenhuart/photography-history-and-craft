@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Directors_of_Global_Smallpox_Eradication_Program.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:MPOWER.png
 chapters:
 - title: 缘起
   text: 截至2026年，世界卫生组织共有192个会员国。除了列支敦士登、美国和阿根廷外，其他190个联合国会员国都加入了世界卫生组织，此外纽埃及库克群岛也是世卫组织成员国。世界卫生组织的成员国会派代表团参加世界卫生大会，是世界卫生组织的最高决策机构。所有联合国的成员都有资格加入世界卫生组织，只要批准世界卫生组织宪法条约即为有完整权利的会员国，依世界卫生组织的章程：“其他国家只要提出申请，在世界卫生大会中过半数通过，即可成为世界卫生组织的会员国。”
@@ -42,9 +44,10 @@ chapters:
     caption: 世界卫生组织 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 83
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 世界卫生组织（英语：World Health Organization，缩写为WHO），中文简称为世卫组织或世卫，是联合国专门机构之一，为世界最大的政府间公共卫生组织，总部设于瑞士日内瓦。根据《世界卫生组织组织法》，世界卫生组织的宗旨是“使世界各地的人们尽可能获得高水平的健康”。该组织对健康的定义为“身体、精神及社会生活中的完美状态”。世界卫生组织的主要职能包括：促进流行病和地方病的防治；提供和改进公共卫生，疾病医疗和有关事项的教学与训练；推动确定生物制品的国际标准。截至2026年，世界卫生组织共有192个成员国。 世界卫生组织是联合国可持续发展集团中的一员，其前身为隶属国际联盟的卫生组织（英语：The Health Organization）。

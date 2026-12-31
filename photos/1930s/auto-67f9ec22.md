@@ -84,17 +84,13 @@ note: '一张 1940 年的伦敦纪实照片：伦敦大轰炸（The London Blitz
   看这张照片先找教堂与雕像的构图——战时地标的象征摄影；一张照片里的废墟与地标，是战争宣传的视觉语法。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《THE LONDON BLITZ, 1940 HU112280》，作者或署名为Cecil Beaton，年代著录为1939。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo of London in 1940: Westminster Abbey and the bronze statue of Richard I during The London
-  Blitz. Photography by Cecil Beaton; image from the Imperial War Museum Collection (no. HU 112280). Records circa 1939–1945,
-  public domain via Wikimedia Commons.
-
-  The main part of the picture is churches and statues: the facade of Westminster Abbey, the bronze statue of Richard I and
-  the possible wartime environment; Beaton''s photo records the war in the state of landmarks under bombing - religious symbols
-  and symbols of royal power are in the same frame, and the image of wartime propaga'
-why_here_zh: 《THE LONDON BLITZ, 1940 HU112280》（Cecil Beaton，1939）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: THE LONDON BLITZ, 1940 HU112280 (Cecil Beaton, 1939) adds a 纪实照片 sample to the 欧洲 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: THE LONDON BLITZ, 1940 HU112280由Cecil Beaton作于1939，欧洲，纪实照片，战火题材。它被放进世事主题与欧洲序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: THE LONDON BLITZ, 1940 HU112280 (Cecil Beaton, 1939) is a documentary photograph work from Europe on the war
+  theme, set with the human affairs works of the sequence. Begin with the overall layout, then move to local detail and surface.
+why_here_zh: 在欧洲序列中，THE LONDON BLITZ, 1940 HU112280（Cecil Beaton，1939）被当作纪实照片与战火题材的样本使用；同地区与跨地域条目都可与它对照，摄影传统在不同年代的变化由此显形。
+why_here_en: In the Europe sequence, THE LONDON BLITZ, 1940 HU112280 (Cecil Beaton, 1939) is used as a documentary photograph
+  sample of the war theme; entries from the same region and from elsewhere can be set against it, making shifts in photography
+  tradition visible.
 story_routes:
 - war-disaster-witness
 technique_tags:
@@ -116,14 +112,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1939, for comparison with related works across periods.
+purpose_en: Adds Cecil Beaton's THE LONDON BLITZ, 1940 HU112280 (1939) to the Europe sequence as a further documentary photograph
+  sample to read alongside related works.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1939，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 欧洲序列的一件纪实照片样本：THE LONDON BLITZ, 1940 HU112280，1939，可与同地区及跨时段的战火题材作品对照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![THE LONDON BLITZ, 1940 HU112280](https://photo20c.chenhua.net/photos/1930s/auto-67f9ec22-388d08b1.jpg)

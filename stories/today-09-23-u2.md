@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Bush_and_Bono.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:U2_(1987_Island_Records_Publicity_Photo).jpg
 chapters:
 - title: 缘起
   text: 原名保罗·戴维·休森（Paul David Hewson），是U2的主唱兼节奏吉他手，他的绰号源自于都柏林当地一家助听器卖店“Bono Vox”（在拉丁文中意指“好嗓音”）。除了以U2乐队的团长而知名之外，Bono本身也具有非常高的个人知名度，是著名的社会活动家，并曾多次被诺贝尔和平奖提名。1960年5月10日出生于爱尔兰都柏林。
@@ -44,9 +46,10 @@ chapters:
     caption: U2乐团 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 83
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 U2是一支在1976年成立于都柏林的爱尔兰四人制摇滚乐乐团，自1980年代窜起走红之后，一直到了21世纪的今天，仍活跃于全球流行乐坛。音乐风格上，除了传统的流行硬式摇滚之外，U2在1990年代也曾尝试过一阵子较为实验性的电子音乐作品。U2在创作内容方面涉猎非常广泛，尤其不避讳政治性的话题，人权问题就是U2常常着墨的一种主题。由于其广泛知名度与良好形象，U2成为爱尔兰重要的国家象征之一。 U2目前全球至少卖出超过1亿4500万张的专辑，并且荣获22项格莱美奖殊荣，是当今的乐团纪录保持人。滚石杂志名列U2为“百年百大音乐家”中的第22位。除了在乐坛有所成就外，U2的团员也是著名的社会活动家，关怀人权、社会问题、非洲饥荒、艾滋等议题。2005年获得国际特赦组织良心大使奖。

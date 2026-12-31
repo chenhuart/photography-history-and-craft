@@ -72,17 +72,14 @@ note: '一张 2010 年 9 月 10 日夜间上传的照片：现代对 1860 年代
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 3addbc5f48f7be28ab2bf1938a7464679d1f45724cc2c7fab10552b4d15d3670
-description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《现代复刻湿版玻璃干版》，作者或署名为whatsthatpicture，年代著录为2010-09-10 21:17:17。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo uploaded on the night of September 10, 2010: a modern reproduction of the wet-plate collodion process
-  of the early 1860s - a glass plate portrait, recorded with the signature whatsthatpicture, licensed under CC BY 2.0; the
-  title of the source site is "Early 1860s Wet-plate Collodion Lady Portrait 2".
-
-  The original note reads "a tribute to texture": wet plate collodion was a mainstream process from the 1850s to the 1900s.
-  The entire process from casting, exposure to development had to be completed before the plate dried (about ten minutes),
-  so it was called "wet plate". The glass dry pla'
-why_here_zh: 《现代复刻湿版玻璃干版》（whatsthatpicture，2010-09-10 21:17:17）为欧洲序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Beautiful early 1860s wet plate collodion portrait of lady 2.jpg (whatsthatpicture, 2010-09-10 21:17:17) adds
-  a 彩色照片 sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+description_zh: Beautiful early 1860s wet plate collodion portrait of lady 2.jpg由whatsthatpicture作于2010-09-10 21:17:17，欧洲，彩色照片，面孔题材。它被放进技艺主题与欧洲序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: Under craft comes the colour photograph work Beautiful early 1860s wet plate collodion portrait of lady 2.jpg
+  (whatsthatpicture, 2010-09-10 21:17:17) from Europe, on the faces theme. Watch how the eye is led, how light and dark are
+  spread, and how the surface of the material reads.
+why_here_zh: Beautiful early 1860s wet plate collodion portrait of lady 2.jpg（whatsthatpicture，2010-09-10 21:17:17）之所以在欧洲序列里，是因为它把面孔题材做成了彩色照片的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: 'Beautiful early 1860s wet plate collodion portrait of lady 2.jpg (whatsthatpicture, 2010-09-10 21:17:17) joins
+  the Europe sequence because it pairs colour photograph with the faces theme: it can be read against entries from other periods
+  and other regions alike.'
 story_routes:
 - myth-epic-fable
 technique_tags:
@@ -104,7 +101,8 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated 2010-09-10 21:17:17, for comparison with related works across periods.
+purpose_en: Adds Beautiful early 1860s wet plate collodion portrait of lady 2.jpg (whatsthatpicture, 2010-09-10 21:17:17)
+  to the Europe sequence as a colour photograph sample for comparison across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -115,10 +113,12 @@ image_bytes: 369726
 image_original_sha256: b342dfac7c41cc26f4aeb60bb1c8e2150653fd83e406716d37bc7a8145e59d93
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件彩色照片样本，年代著录为2010-09-10 21:17:17，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 欧洲序列又多了一件彩色照片：Beautiful early 1860s wet plate collodion portrait of lady 2.jpg（whatsthatpicture，2010-09-10 21:17:17），可与面孔题材的其他作品对照。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 

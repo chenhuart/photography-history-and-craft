@@ -76,17 +76,13 @@ note: '一张 1875 年的摄影影像，题名《Queen of the May》，作者为
   看这张照片先看光与柔焦——卡梅隆的标志性处理让画面更像一幅画；再找画面里的少女与可能的花冠、长袍，五月节庆的仪式感多半藏在这些细节里。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Queen of the May》，作者或署名为Julia Margaret Cameron，年代著录为1875。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photographic image from 1875, titled "Queen of the May", by the British photographer Julia Margaret Cameron
-  (1815–1879); the record is cross-regional and is currently in the collection of the Cleveland Museum of Art (collection
-  number 1984.166), open to CC0 1.0.
-
-  The source website does not provide a description of the scene. The confirmable information comes from the title and author:
-  "The May Queen" refers to the girl selected in the British May Day tradition. Since the late 1860s, Cameron has photographed
-  a large number of allegorical themes - mythology, literature and seasonal scenes feat'
-why_here_zh: 《Queen of the May》（Julia Margaret Cameron，1875）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Queen of the May (Julia Margaret Cameron, 1875) adds a 纪实照片 sample to the 跨地域 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: Queen of the May（Julia Margaret Cameron，1875）是一件跨地域纪实照片作品，题材为街巷。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: Queen of the May, made by Julia Margaret Cameron in 1875, is from a transregional context, in documentary
+  photograph, on the streets theme. It sits within the human world and the transregional sequence, to be read beside works
+  of the same region and of other periods; details follow the source page.
+why_here_zh: Queen of the May（Julia Margaret Cameron，1875）被收进跨地域序列，看重的是它的纪实照片质地与街巷题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: Queen of the May (Julia Margaret Cameron, 1875) is in the transregional sequence because it turns the streets
+  theme into a documentary photograph image; read with other entries, differences of period and medium come to the fore.
 story_routes:
 - mountains-landscape
 technique_tags:
@@ -108,14 +104,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1875, for comparison with related works across periods.
+purpose_en: Queen of the May (Julia Margaret Cameron, 1875) fills a documentary photograph place in the transregional sequence,
+  allowing comparison of composition and materials.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1875，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为跨地域序列添一件纪实照片：Queen of the May，Julia Margaret Cameron，1875——可与跨年代条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Queen of the May](https://photo19c.chenhua.net/photos/1870s/cle-b2a7a767-0464ac49.jpg)

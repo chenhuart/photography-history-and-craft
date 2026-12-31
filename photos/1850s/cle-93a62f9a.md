@@ -75,17 +75,14 @@ note: '一张 1857 至 1858 年的肖像照片：题名「约翰·D. 洛克菲�
   看这张肖像先找眼神与衣领：一张后来的巨富像拍于发迹之前，表情里有没有预示——当然不保证有；但衣着的规整与镜头的郑重，已经是那个年代对「体面」的全部定义。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Portrait of John D. Rockefeller》，作者或署名为William C. North，年代著录为1857–58。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A portrait photo from 1857 to 1858: titled "Portrait of John D. Rockefeller", the person in the painting
-  is the future founder of Standard Oil. He was only about 27 years old at the time and had not yet ascended to the oil throne.
-  Recorded as William C. North (1814–1890), Ohio photographer, now in the collection of the Cleveland Museum of Art, no. 2023.130,
-  open to CC0.
-
-  Here''s a rare time capsule: Rockefeller''s oil empire didn''t begin until 1863, and he was still a commission merchant
-  and early investor in Cleveland in 1857—the photo precedes the legend. It became popular among Ohio photograph'
-why_here_zh: 《Portrait of John D. Rockefeller》（William C. North，1857–58）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Portrait of John D. Rockefeller (William C. North, 1857–58) adds a 纪实照片 sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: Portrait of John D. Rockefeller（William C. North，1857–58）是跨地域的一件纪实照片作品，题材属面孔，归在人间主题之下。看的时候可留意它怎样安排画面主体、如何处理纪实照片的表面与层次；题名、作者与年代均依来源页著录。
+description_en: A documentary photograph work from a transregional context, Portrait of John D. Rockefeller (William C. North,
+  1857–58) presents the faces theme under the human world. Find where the eye settles first, then see how the documentary
+  photograph surface changes the pace of looking.
+why_here_zh: Portrait of John D. Rockefeller（William C. North，1857–58）进入跨地域序列，补的是纪实照片与面孔题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: William C. North's Portrait of John D. Rockefeller (1857–58) appears in the transregional sequence for the texture
+  of its documentary photograph and its handling of the faces theme; placed with works from other periods, lines of continuity
+  and break become clearer.
 story_routes:
 - landscape-empire-survey
 technique_tags:
@@ -107,14 +104,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1857–58, for comparison with related works across periods.
+purpose_en: Within the transregional sequence, Portrait of John D. Rockefeller (William C. North, 1857–58) provides a documentary
+  photograph point of comparison on the faces theme.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1857–58，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Portrait of John D. Rockefeller（William C. North，1857–58）在跨地域序列中占一个纪实照片的位置，便于比较同题材作品的构图与材料。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Portrait of John D. Rockefeller](https://photo19c.chenhua.net/photos/1850s/cle-93a62f9a-3250425a.jpg)

@@ -83,17 +83,14 @@ note: '一张约 1895 至 1905 年的照片：加州临近收获季的葡萄园�
   看这张照片先找葡萄藤的排列：行距与支架是判断种植规模的证据；再看远山的轮廓——那是加州谷地农业的天然背景；最后找画面里有没有人：收获季的劳动痕迹是判断拍摄时机的线索。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Vineyard near harvest, southern California, ca.1900 (CHS-2041)》，作者或署名为作者不详（源站未著录），年代著录为1895。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo circa 1895-1905 of a California vineyard near harvest. Author unknown (undocumented on the source
-  site), public domain via Wikimedia Commons; numbered CHS-2041, from the collection of the California Historical Society.
-  Source site description: The vineyard is located in Los Angeles County or Riverside County, with mountains visible in the
-  background.
-
-  At the end of the 19th century, California was in the midst of a wave of agricultural capitalization: after the completion
-  of the railroad, citrus, grape and vegetable cultivation moved from river valleys to the mountains, and irrigation p'
-why_here_zh: 《Vineyard near harvest, southern California, ca.190》（作者不详（源站未著录），1895）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Vineyard near harvest, southern California, ca.1900 (CHS-2041) (作者不详（源站未著录）, 1895) adds a 纪实照片 sample to the
-  北美 sequence for comparison across periods, media and visual conventions.
+description_zh: Vineyard near harvest, southern California, ca.1900 (CHS-2041)（佚名，1895）是北美的一件纪实照片作品，题材属劳作，归在人间主题之下。看的时候可留意它怎样安排画面主体、如何处理纪实照片的表面与层次；题名、作者与年代均依来源页著录。
+description_en: 'Vineyard near harvest, southern California, ca.1900 (CHS-2041) (an unknown maker, 1895) sits under the human
+  world: North America, documentary photograph, labour theme. It can be set against works on the labour theme from other periods
+  to see how a different documentary photograph treats the same subject.'
+why_here_zh: 北美序列用Vineyard near harvest, southern California, ca.1900 (CHS-2041)（佚名，1895）来代表纪实照片在劳作题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: Vineyard near harvest, southern California, ca.1900 (CHS-2041) (an unknown maker, 1895) is in the North America
+  sequence because it turns the labour theme into a documentary photograph image; read with other entries, differences of
+  period and medium come to the fore.
 story_routes:
 - africa-latinamerica-oceania
 technique_tags:
@@ -115,14 +112,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1895, for comparison with related works across periods.
+purpose_en: 'A documentary photograph entry for the North America sequence: Vineyard near harvest, southern California, ca.1900
+  (CHS-2041) (an unknown maker, 1895), set beside works of the same region and period.'
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1895，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 在北美劳作线索里加入Vineyard near harvest, southern California, ca.1900 (CHS-2041)（佚名，1895），作为纪实照片的一例与同序列作品互证。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Vineyard near harvest, southern Califo](https://photo19c.chenhua.net/photos/1890s/auto-5371cf6c-74fef31e.jpg)

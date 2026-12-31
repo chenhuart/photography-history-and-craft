@@ -85,17 +85,14 @@ note: '一张约 1900 年的纪实照片：加利福尼亚州圣费尔南多谷�
   看这张照片先找树行的透视汇聚点，再看右侧那个人——果园的尺度感，就靠人与树的比例来建立。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Pear tree orchard, ca.1900 (CHS-986)》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A circa 1900 documentary photograph of the Anderson pear orchard in Toluca (today''s North Hollywood) in
-  California''s San Fernando Valley. CHS-986. Unknown author. Image is in the public domain via Wikimedia Commons. Source
-  station description: The perspective extends downwards along the open space between two rows of long trees. A man (?) is
-  standing on the right side, and the silhouette of the mountains can be seen in the distance.
-
-  Pears are an important crop in the orchard economy of Southern California, and the San Fernando Valley was famous for its
-  orchards in the late 19th and early 20th'
-why_here_zh: 《Pear tree orchard, ca.1900 (CHS-986)》（作者不详（源站未著录），1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Pear tree orchard, ca.1900 (CHS-986) (作者不详（源站未著录）, 1900) adds a 纪实照片 sample to the 跨地域 sequence for comparison
-  across periods, media and visual conventions.
+description_zh: 跨地域的街巷题材作品Pear tree orchard, ca.1900 (CHS-986)（佚名，1900）以纪实照片完成。读这张图时不妨留意主体的安排、背景的衬托，以及纪实照片特有的质感与痕迹。
+description_en: Pear tree orchard, ca.1900 (CHS-986), made by an unknown maker in 1900, is from a transregional context, in
+  documentary photograph, on the streets theme. It sits within the human world and the transregional sequence, to be read
+  beside works of the same region and of other periods; details follow the source page.
+why_here_zh: 跨地域序列用Pear tree orchard, ca.1900 (CHS-986)（佚名，1900）来代表纪实照片在街巷题材上的一种做法；和同地区、跨年代的条目比一比，风格与材料的线索就出来了。
+why_here_en: 'Adding Pear tree orchard, ca.1900 (CHS-986) (an unknown maker, 1900) to the transregional sequence has to do
+  with documentary photograph and streets: it gives this thread one more comparable work and gives transregional comparison
+  a foothold.'
 story_routes:
 - faith
 technique_tags:
@@ -117,14 +114,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: In the transregional sequence, Pear tree orchard, ca.1900 (CHS-986) (an unknown maker, 1900) serves as a documentary
+  photograph example of streets imagery.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 收进跨地域序列的纪实照片：Pear tree orchard, ca.1900 (CHS-986)（佚名，1900），与同一脉络的其他条目互相参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Pear tree orchard, ca.1900 (CHS-986)](https://photo20c.chenhua.net/photos/1900s/auto-8ccc790c-fb91b28b.jpg)

@@ -84,17 +84,14 @@ note: '一张约 1900 年的纪实照片：德属巴格达铁路（German Baghda
   看这张照片先找营地帐篷与材料堆，再想地图上的那条线——一条铁路在纸上是计划，在照片里是成千上万人的劳动现场。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于西亚·北非图像序列的纪实照片文献《German Baghdad Railway, 190 . Railroad》，作者或署名为Matson Collection，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photograph of a railroad construction camp on the German Baghdad Railway, circa 1900, from
-  the G. Eric and Edith Matson Photograph Collection, Library of Congress, no. matpc.04666, glass negative, open to the public
-  domain via Wikimedia Commons. The source site records date from the 1900s.
-
-  The Baghdad Railway is a strategic railway plan promoted by the German Empire in the Near East, with the intention of connecting
-  Berlin and the Persian Gulf. It has been surveyed and mapped in sections since 1899. It was a focus project in the geopolitics
-  of the Near East at the turn of the cen'
-why_here_zh: 《German Baghdad Railway, 190 . Railroad》（Matson Collection，1900）为西亚·北非序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: German Baghdad Railway, 190 . Railroad (Matson Collection, 1900) adds a 纪实照片 sample to the 西亚·北非 sequence for
-  comparison across periods, media and visual conventions.
+description_zh: German Baghdad Railway, 190 . Railroad（Matson Collection，1900）以纪实照片完成，属于西亚·北非的劳作题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: 'German Baghdad Railway, 190 . Railroad (Matson Collection, 1900) sits under the human world: West Asia and
+  North Africa, documentary photograph, labour theme. It can be set against works on the labour theme from other periods to
+  see how a different documentary photograph treats the same subject.'
+why_here_zh: 把German Baghdad Railway, 190 . Railroad（Matson Collection，1900）放进西亚·北非序列，既补纪实照片样本，也给劳作题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: 'German Baghdad Railway, 190 . Railroad (Matson Collection, 1900) joins the West Asia and North Africa sequence
+  because it pairs documentary photograph with the labour theme: it can be read against entries from other periods and other
+  regions alike.'
 story_routes:
 - baroque-global
 technique_tags:
@@ -116,14 +113,17 @@ related:
 - aic-ibsamboul-colosse-medial-enfoui-du-speos-d-1849
 - aic-karnak-propylone-du-temple-de-khons-thebes-1849
 - aic-le-sphynx-vu-de-face-egypte-moyenne-plate-1849
-purpose_en: Adds a 纪实照片 sample to the 西亚·北非 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: German Baghdad Railway, 190 . Railroad (Matson Collection, 1900) fills a documentary photograph place in the West
+  Asia and North Africa sequence, allowing comparison of composition and materials.
 collection_tier: core
-purpose_zh: 为西亚·北非图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 作为西亚·北非的纪实照片例证，German Baghdad Railway, 190 . Railroad（1900）可与本序列人间主题下的作品并读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![German Baghdad Railway, 190 . Railroad](https://photo20c.chenhua.net/photos/1900s/auto-820be21c-35d1e0d6.jpg)

@@ -83,17 +83,13 @@ note: '一张 1944 年 6 月的诺曼底纪实照片： USS LST-543 成为第一
   看这张照片先找码头结构：浮箱码头如何拼在海上、LST 靠泊的姿态——一座人造港口的诞生，就在这张照片里——没有码头，登陆再多兵也得堆在滩头。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《80-G-285176- Normandy Invasion, Mulberries, June 1944》，作者或署名为U.S. Navy，年代著录为1944。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo of Normandy in June 1944: USS LST-543 became the first landing ship to unload at the
-  Loebnitz dock on the coast of Normandy, a component of the American "Mulberry" artificial harbor. Record from Official U.S.
-  Navy Photography (No. 80-G-285176), public domain via Wikimedia Commons.
-
-  There was no large port in Normandy for direct use, so the Allies built two "mulberry" artificial ports: concrete breakwaters
-  and pontoon piers (Phoenix components) assembled on the seabed, allowing ships to unload directly on the prefabricated piers.
-  Loebnitz Marina is one such unit. The record s'
-why_here_zh: 《80-G-285176- Normandy Invasion, Mulberries, June 1》（U.S. Navy，1944）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: 80-G-285176- Normandy Invasion, Mulberries, June 1944 (U.S. Navy, 1944) adds a 纪实照片 sample to the 欧洲 sequence
-  for comparison across periods, media and visual conventions.
+description_zh: 80-G-285176- Normandy Invasion, Mulberries, June 1944（U.S. Navy，1944）收在人间主题之下，欧洲，纪实照片，街巷题材。它可与同地区及跨年代的街巷题材作品对照，看同一种题材怎样被不同的纪实照片处理。
+description_en: 80-G-285176- Normandy Invasion, Mulberries, June 1944 (U.S. Navy, 1944) is a work from Europe in documentary
+  photograph on the streets theme. Composition, light and the handling of the material all reward a close look; catalogue
+  details follow the source page.
+why_here_zh: 80-G-285176- Normandy Invasion, Mulberries, June 1944（U.S. Navy，1944）进入欧洲序列，补的是纪实照片与街巷题材交叉处的位置；它可与同序列的相邻年代作品相互印证。
+why_here_en: 80-G-285176- Normandy Invasion, Mulberries, June 1944 was chosen to give the Europe sequence a documentary photograph
+  work on the streets theme (U.S. Navy, 1944); it reads well against entries from the same region and from other periods.
 story_routes:
 - city-streets
 technique_tags:
@@ -115,14 +111,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1944, for comparison with related works across periods.
+purpose_en: 80-G-285176- Normandy Invasion, Mulberries, June 1944 (U.S. Navy, 1944) takes a documentary photograph spot in
+  the Europe sequence, linking works of the same region across periods.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1944，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 80-G-285176- Normandy Invasion, Mulberries, June 1944（U.S. Navy，1944）在欧洲序列中占一个纪实照片的位置，便于比较同题材作品的构图与材料。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![80-G-285176- Normandy Invasion, Mulber](https://photo20c.chenhua.net/photos/1940s/auto-41669dcf-032a8948.png)

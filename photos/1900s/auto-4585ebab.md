@@ -86,17 +86,14 @@ note: '一张 1900 年的彩色照相（photochrom）印刷影像：芝加哥河
   看这张照片先找电梯群的轮廓与色彩——谷物贸易的天际线；再想河道的命运：1900 年的这一湾河水，二十七年后被填进城市骨架。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的彩色印刷文献《South Branch of the Chicago River at 14th Street 1900 photochrom》，作者或署名为Detroit Publishing
-  Co，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A 1900 photochrom print of the South Branch of the Chicago River looking north along 14th Street. Record
-  from Detroit Publishing Co., color print, held in the Library of Congress, open to the public domain via Wikimedia Commons.
-  The source standing record highlights elements of the scene: the Iowa and the two grain elevator towers of Rock Island A
-  and Rock Island B are visible; this section of the river was later filled in during the river straightening project of 1927–29.
-
-  Coloro chrom (photochrom) was the most exquisite color printing process at the turn of the century: color separation with'
-why_here_zh: 《South Branch of the Chicago River at 14th Street 1》（Detroit Publishing Co，1900）为北美序列提供一件彩色印刷样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: South Branch of the Chicago River at 14th Street 1900 photochrom (Detroit Publishing Co, 1900) adds a 彩色印刷 sample
-  to the 北美 sequence for comparison across periods, media and visual conventions.
+description_zh: South Branch of the Chicago River at 14th Street 1900 photochrom（Detroit Publishing Co，1900）为北美的彩色印刷作品，题材属街巷，与同序列的人间主题作品并置。可先看整体布局，再看局部细节与材料质感。
+description_en: South Branch of the Chicago River at 14th Street 1900 photochrom (Detroit Publishing Co, 1900) comes from
+  North America and is made in colour print. It belongs to the streets theme under the human world; read with other entries
+  for differences in composition, light and material.
+why_here_zh: 北美序列收下South Branch of the Chicago River at 14th Street 1900 photochrom（Detroit Publishing Co，1900），看的是它以彩色印刷处理街巷题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: The North America sequence keeps South Branch of the Chicago River at 14th Street 1900 photochrom (Detroit Publishing
+  Co, 1900) for its colour print handling of the streets theme; set beside neighbouring periods in the same sequence, both
+  change and continuity come into view.
 story_routes:
 - renaissance-world
 technique_tags:
@@ -118,14 +115,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色印刷 sample to the 北美 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: In the North America sequence, South Branch of the Chicago River at 14th Street 1900 photochrom (Detroit Publishing
+  Co, 1900) serves as a colour print example of streets imagery.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件彩色印刷样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Detroit Publishing Co的South Branch of the Chicago River at 14th Street 1900 photochrom（1900）为北美序列补上一件彩色印刷，可与同代及后世的同类作品对看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![South Branch of the Chicago River at 1](https://photo20c.chenhua.net/photos/1900s/auto-4585ebab-53c0fc70.jpg)

@@ -15,6 +15,8 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Maat_Mons_on_Venus.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:1972_CPA_4166.jpg
 chapters:
 - title: 缘起
   text: 金星7号是1970年8月17日发射的，包含行星际火箭和登陆车。在向金星飞行的过程中有两次发现偏航并使用火箭上的引擎来相应地进行修正。 Venera 7 （页面存档备份，存于互联网档案馆） NASA NSSDC Master Catalog
@@ -47,9 +49,10 @@ chapters:
     caption: 金星7号 · 影像 5
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: B
-quality_score: 74
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 45
 ---
 
 金星7号（俄语：Венера-7）主要用以研究金星大气与其他金星的现象。1970年12月15日降落于金星，将金星胶囊释放，并利用空气阻力刹车。前35分钟传回一些科学数据，之后的25分钟传回微弱讯号。成为第一台着陆于其他行星表面的人造探测器。 登陆车的设计理念重点强调了耐压（180兆帕斯卡）和耐热（580°C）能力。这种设计远远超过了当时预料的环境条件要求，但是考虑到温度和气压方面的未知数和比较大的误差范围，登陆车的设计师们选择了较为保守的方案。然而，多加的防压和隔热材料大大增加了登陆车的重量，也相应地限制了行星际火箭和登陆车能装载的传感器。

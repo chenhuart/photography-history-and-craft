@@ -86,18 +86,16 @@ note: '一张约 1947 年 2 月的爵士乐肖像照：歌手比莉·霍利迪�
   看这张肖像先看人物的姿态与眼神：霍利迪的神情、画面裁切后的构图——爵士歌手肖像的魔力，全在她的表情里——那是 1947 年的霍利迪，也是爵士史的定格。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Portrait of Billie Holiday and Mister, Downbeat, New York, N.Y., ca. Feb. 1947 (》，作者或署名为William
-  P. Gottlieb，年代著录为1947。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A jazz portrait circa February 1947: singer Billie Holiday poses with a "Mister" at the Downbeat Club in
-  New York. The record is attributed to the Library of Congress and belongs to the Photography Collection of Sir William P.
-  Gottlieb. The negative is black and white, 2¼ × 2¼ inches, and is open to the public domain through Wikimedia Commons.
-
-  Billie Holliday was one of the most influential American singers of the 1940s, and the Downbeat was one of her regular venues
-  in New York; Gottlieb''s club portrait series freezes moments on stage as archives, and these negatives later became the
-  core col'
-why_here_zh: 《Portrait of Billie Holiday and Mister, Downbeat, N》（William P. Gottlieb，1947）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Portrait of Billie Holiday and Mister, Downbeat, New York, N.Y., ca. F (William P. Gottlieb, 1947) adds a 纪实照片
-  sample to the 北美 sequence for comparison across periods, media and visual conventions.
+description_zh: 北美的面孔题材作品Portrait of Billie Holiday and Mister, Downbeat, New York, N.Y., ca. Feb. 1947 (LOC, 5020400274,
+  cropped)（William P. Gottlieb，1947）以纪实照片完成。读这张图时不妨留意主体的安排、背景的衬托，以及纪实照片特有的质感与痕迹。
+description_en: Portrait of Billie Holiday and Mister, Downbeat, New York, N.Y., ca. Feb. 1947 (LOC, 5020400274, cropped)
+  (William P. Gottlieb, 1947) comes from North America and is made in documentary photograph. It belongs to the faces theme
+  under the human world; read with other entries for differences in composition, light and material.
+why_here_zh: Portrait of Billie Holiday and Mister, Downbeat, New York, N.Y., ca. Feb. 1947 (LOC, 5020400274, cropped)（William
+  P. Gottlieb，1947）之所以在北美序列里，是因为它把面孔题材做成了纪实照片的样子；与同序列的其他条目并读，可看出年代与媒介造成的差异。
+why_here_en: Placed in the North America sequence, Portrait of Billie Holiday and Mister, Downbeat, New York, N.Y., ca. Feb.
+  1947 (LOC, 5020400274, cropped) (William P. Gottlieb, 1947) adds a documentary photograph sample and a reference point for
+  the faces theme; read with works from the same region and beyond, the thread becomes fuller.
 story_routes:
 - fresco-mosaic-manuscript
 technique_tags:
@@ -119,14 +117,18 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1947, for comparison with related works across periods.
+purpose_en: In the North America sequence, Portrait of Billie Holiday and Mister, Downbeat, New York, N.Y., ca. Feb. 1947
+  (LOC, 5020400274, cropped) (William P. Gottlieb, 1947) serves as a documentary photograph example of faces imagery.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1947，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 北美序列的纪实照片一栏里添上Portrait of Billie Holiday and Mister, Downbeat, New York, N.Y., ca. Feb. 1947 (LOC, 5020400274,
+  cropped)（William P. Gottlieb，1947），供同题材作品交错参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Portrait of Billie Holiday and Mister, Downbeat, New York, N.Y., ca. Feb. 1947 (LOC, 5020400274, cropped)](https://photo20c.chenhua.net/photos/1940s/auto-5cac422d-6791d572.jpg)

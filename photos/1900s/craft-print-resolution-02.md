@@ -7,7 +7,7 @@ review_status: clean
 title: Gov't. Printing Office, postal card printing machine LOC hec.14451.jpg
 title_zh: 明信片印刷机
 year: 1905
-date_label: between 1905 and 1945 date QS:P,+1950-00-00T00:00:00Z/7,P131
+date_label: 1905–1945
 era: 20世纪
 kind: 历史影像
 theme: 历史
@@ -68,16 +68,14 @@ note: '一张 1905 至 1915 年间由政府印刷局明信片印刷机的工作�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 487502d970ff646d3d3fe580bcbd1a98efce471ef374a4f0114c15564d6c93f3
-description_zh: 本页是一件收录于北美图像序列的摄影文献《明信片印刷机》，作者或署名为Harris & Ewing Collection，年代著录为between 1905 and 1945 date QS:P,+1950-00。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph of the work of the Government Printing Office postcard printing press, 1905-1915: Harris & Ewing
-  Photography Collection, Library of Congress (LOC hec. 14451), public domain. The picture shows the scene of the assembly
-  line operation of the printing press - the Government Printing Bureau is responsible for official printing of stamps, banknotes
-  and postcards. Postcards are one of the earliest popular printed products; the machine prints the finished product at an
-  astonishing speed, and the printing speed and accuracy are pushed to the limit at the same time on the assembly line. Th'
-why_here_zh: 《明信片印刷机》（Harris & Ewing Collection，between 1905 and 1945 date QS:P,+1950-00-00T00:00:00Z/7,P131）为北美序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Gov't. Printing Office, postal card printing machine LOC hec.14451.jpg (Harris & Ewing Collection, between 1905
-  and 1945 date QS:P,+1950-00-00T00:00:00Z/7,P131) adds a 摄影 sample to the 北美 sequence for comparison across periods, media
-  and visual conventions.
+description_zh: Harris & Ewing Collection的Gov't. Printing Office, postal card printing machine LOC hec.14451.jpg（1905）以摄影呈现历史题材，属于北美的历史一脉。看的时候可留意画面如何取景、如何取舍细节，以及材料留下的痕迹。
+description_en: 'Gov''t. Printing Office, postal card printing machine LOC hec.14451.jpg (Harris & Ewing Collection, 1905)
+  sits under history: North America, photography, history theme. It can be set against works on the history theme from other
+  periods to see how a different photography treats the same subject.'
+why_here_zh: Gov't. Printing Office, postal card printing machine LOC hec.14451.jpg（Harris & Ewing Collection，1905）被收进北美序列，看重的是它的摄影质地与历史题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: Placed in the North America sequence, Gov't. Printing Office, postal card printing machine LOC hec.14451.jpg
+  (Harris & Ewing Collection, 1905) adds a photography sample and a reference point for the history theme; read with works
+  from the same region and beyond, the thread becomes fuller.
 story_routes:
 - renaissance-world
 technique_tags:
@@ -99,8 +97,8 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 摄影 sample to the 北美 sequence, dated between 1905 and 1945 date QS:P,+1950-00-00T00:00:00Z/7,P131, for comparison
-  with related works across periods.
+purpose_en: In the North America sequence, Gov't. Printing Office, postal card printing machine LOC hec.14451.jpg (Harris
+  & Ewing Collection, 1905) serves as a photography example of history imagery.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 20century
@@ -111,10 +109,13 @@ image_bytes: 398993
 image_original_sha256: 869666f4ec1eb39d0c3484608fb45f3318999c0d428906763588a15b712239c8
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件摄影样本，年代著录为between 1905 and 1945 date QS:P,+1950-00-00T00:00:00Z/7,P131，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看北美摄影在这一时期的样子，可以把Gov't. Printing Office, postal card printing machine LOC hec.14451.jpg（Harris & Ewing Collection，1905）与同序列作品对照着读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
+date_label_en: 1905–1945
 ---
 
 

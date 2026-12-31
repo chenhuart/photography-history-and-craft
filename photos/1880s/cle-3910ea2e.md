@@ -72,17 +72,13 @@ note: '一张 1886 年的照片「The Village of Horning」：霍宁（Horning�
   Emerson 的标志性语言，村庄的日常被拍成了「如画」的风景；他镜头里的村落，是劳动与居住的地方，不是景点。镜头里的村落是劳动与居住的地方，不是景点——自然主义摄影的乡村观由此立起。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《The Village of Horning》，作者或署名为Peter Henry Emerson，年代著录为1886。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An 1886 photograph, "The Village of Horning": a rural landscape in the village of Horning. Record signature:
-  Peter Henry Emerson (1856–1936), British-American photographer, a core figure in the "naturalistic photography" movement
-  in the 1880s; now in the collection of the Cleveland Museum of Art (No. 2019.99), open to CC0.
-
-  The British countryside in the 1880s was at the intersection of art and photography: Ruskin''s view of nature and painterly
-  photography both advocated "seeing as it really is." Emerson even advocated in "The Naturalism of Photography" that photographers
-  should choose focus an'
-why_here_zh: 《The Village of Horning》（Peter Henry Emerson，1886）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The Village of Horning (Peter Henry Emerson, 1886) adds a 纪实照片 sample to the 跨地域 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: 跨地域的街巷题材作品The Village of Horning（Peter Henry Emerson，1886）以纪实照片完成。读这张图时不妨留意主体的安排、背景的衬托，以及纪实照片特有的质感与痕迹。
+description_en: The Village of Horning (Peter Henry Emerson, 1886) comes from a transregional context and is made in documentary
+  photograph. It belongs to the streets theme under the human world; read with other entries for differences in composition,
+  light and material.
+why_here_zh: 给跨地域序列添上The Village of Horning（Peter Henry Emerson，1886），理由与纪实照片和街巷有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: The Village of Horning (Peter Henry Emerson, 1886) is in the transregional sequence because it turns the streets
+  theme into a documentary photograph image; read with other entries, differences of period and medium come to the fore.
 story_routes:
 - feast-chess-market
 technique_tags:
@@ -104,14 +100,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1886, for comparison with related works across periods.
+purpose_en: 'A documentary photograph entry for the transregional sequence: The Village of Horning (Peter Henry Emerson, 1886),
+  set beside works of the same region and period.'
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1886，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Peter Henry Emerson的The Village of Horning（1886）为跨地域序列补上一件纪实照片，可与同代及后世的同类作品对看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![The Village of Horning](https://photo19c.chenhua.net/photos/1880s/cle-3910ea2e-0f7e51b1.jpg)

@@ -69,16 +69,16 @@ note: '一张 1951 年 4 月 18 日朝鲜战地印相水洗的照片：记录署
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: e56019d0a4609a2378537923393e538a9629b55af466ad77caf231bbea0763fa
-description_zh: 本页是一件收录于东亚图像序列的纪实照片文献《战地河水漂片》，作者或署名为US Army Signal Corps/ US Army Military H，年代著录为1951-04-18。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A printed and washed photograph of the battlefield in Korea on April 18, 1951: Attributed to US Army Signal
-  Corps. U.S. Army Institute of Military History. Source: Wikimedia Commons, public domain. The picture shows a laboratory
-  technician of the 4th Signal Battalion using river water to rinse photos on the Korean battlefield - printing under wartime
-  conditions: without running water and darkroom equipment, the technicians used river water on the spot to rinse and fix
-  the photos. Insufficient rinsing after fixation will leave residual silver, which will turn the photo yellow in the future
-  - wa'
-why_here_zh: 《战地河水漂片》（US Army Signal Corps/ US Arm，1951-04-18）为东亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Army lab tech washing prints in Korean river army.mil-2008-06-16-12023 (US Army Signal Corps/ US Army Milit,
-  1951-04-18) adds a 纪实照片 sample to the 东亚 sequence for comparison across periods, media and visual conventions.
+description_zh: Army lab tech washing prints in Korean river army.mil-2008-06-16-120235.jpg（US Army Signal Corps/ US Army
+  Military History Institute / Photo Courtesy of U.S. Army.，1951-04-18）是一件东亚纪实照片作品，题材为劳作。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: Army lab tech washing prints in Korean river army.mil-2008-06-16-120235.jpg (US Army Signal Corps/ US Army
+  Military History Institute / Photo Courtesy of U.S. Army., 1951-04-18) — documentary photograph from East Asia, labour theme,
+  listed under history. Composition, light and material can all serve as entry points for comparison with other works in the
+  sequence.
+why_here_zh: Army lab tech washing prints in Korean river army.mil-2008-06-16-120235.jpg归入东亚序列，着眼点在纪实照片与劳作两个面向：1951-04-18的这件作品可与同序列跨时段条目对照，也让东亚摄影的脉络多一个坐标。
+why_here_en: Army lab tech washing prints in Korean river army.mil-2008-06-16-120235.jpg (US Army Signal Corps/ US Army Military
+  History Institute / Photo Courtesy of U.S. Army., 1951-04-18) is in the East Asia sequence because it turns the labour theme
+  into a documentary photograph image; read with other entries, differences of period and medium come to the fore.
 story_routes:
 - pilgrimage-trade-colonization
 technique_tags:
@@ -100,7 +100,9 @@ related:
 - aic-articles-of-china-1843
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
-purpose_en: Adds a 纪实照片 sample to the 东亚 sequence, dated 1951-04-18, for comparison with related works across periods.
+purpose_en: Adds Army lab tech washing prints in Korean river army.mil-2008-06-16-120235.jpg (US Army Signal Corps/ US Army
+  Military History Institute / Photo Courtesy of U.S. Army., 1951-04-18) to the East Asia sequence as a documentary photograph
+  sample for comparison across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 20century
@@ -111,10 +113,13 @@ image_bytes: 158505
 image_original_sha256: afee2857d18fd2792d5d0acde5ffd91b989ae3036dcc42d9ceeb3d9f03430c41
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为东亚图像序列补充一件纪实照片样本，年代著录为1951-04-18，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 为东亚序列添一件纪实照片：Army lab tech washing prints in Korean river army.mil-2008-06-16-120235.jpg，US Army Signal Corps/
+  US Army Military History Institute / Photo Courtesy of U.S. Army.，1951-04-18——可与跨年代条目对照阅读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![战地河水漂片](https://upload.wikimedia.org/wikipedia/commons/3/30/Army_lab_tech_washing_prints_in_Korean_river_army.mil-2008-06-16-120235.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)

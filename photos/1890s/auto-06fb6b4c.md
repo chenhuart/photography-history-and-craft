@@ -83,18 +83,14 @@ note: '一幅约 1890 至 1900 年的 Photochrom（石印彩色）印刷品：�
   看这幅印刷品先找色彩的分层：Photochrom 的色由套印网点构成，近看有细密的纹理；再看雪线的高度——1900 年前后的冰川形态与今天不同，山脊的裸露岩石与冰川覆盖都是气候记录。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的彩色印刷文献《Bernese Alps, from Stanserhorn, Bernese Oberland, Switzerland》，作者或署名为Photochrom Print
-  Collection，年代著录为1890。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Photochrom print circa 1890-1900: Alpine view of the Bernese Oberland from the Stanserhorn in Switzerland.
-  Record from Photochrom Print Collection, No. 16989, Library of Congress; negatives and prints cataloged by Detroit Publishing
-  Co., 1905, now in the public domain via Wikimedia Commons.
-
-  Photochrom was the most sensational color printing process in the 1890s: color separation plates were made from black and
-  white negatives, and overprinted landscapes that were close to watercolors. The cost was much lower than hand-painted color
-  lithographs, and each piece could be sold for a few cents. Swi'
-why_here_zh: 《Bernese Alps, from Stanserhorn, Bernese Oberland, 》（Photochrom Print Collection，1890）为欧洲序列提供一件彩色印刷样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Bernese Alps, from Stanserhorn, Bernese Oberland, Switzerland (Photochrom Print Collection, 1890) adds a 彩色印刷
-  sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+description_zh: Bernese Alps, from Stanserhorn, Bernese Oberland, Switzerland（Photochrom Print Collection，1890）收在人间主题之下，欧洲，彩色印刷，街巷题材。它可与同地区及跨年代的街巷题材作品对照，看同一种题材怎样被不同的彩色印刷处理。
+description_en: 'Bernese Alps, from Stanserhorn, Bernese Oberland, Switzerland (Photochrom Print Collection, 1890) sits under
+  the human world: Europe, colour print, streets theme. It can be set against works on the streets theme from other periods
+  to see how a different colour print treats the same subject.'
+why_here_zh: 给欧洲序列添上Bernese Alps, from Stanserhorn, Bernese Oberland, Switzerland（Photochrom Print Collection，1890），理由与彩色印刷和街巷有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: Bernese Alps, from Stanserhorn, Bernese Oberland, Switzerland was chosen to give the Europe sequence a colour
+  print work on the streets theme (Photochrom Print Collection, 1890); it reads well against entries from the same region
+  and from other periods.
 story_routes:
 - material
 technique_tags:
@@ -116,14 +112,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 彩色印刷 sample to the 欧洲 sequence, dated 1890, for comparison with related works across periods.
+purpose_en: Bernese Alps, from Stanserhorn, Bernese Oberland, Switzerland (Photochrom Print Collection, 1890) fills a colour
+  print place in the Europe sequence, allowing comparison of composition and materials.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件彩色印刷样本，年代著录为1890，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 在欧洲街巷线索里加入Bernese Alps, from Stanserhorn, Bernese Oberland, Switzerland（Photochrom Print Collection，1890），作为彩色印刷的一例与同序列作品互证。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Bernese Alps, from Stanserhorn, Bernes](https://photo19c.chenhua.net/photos/1890s/auto-06fb6b4c-e32cb190.jpg)

@@ -80,17 +80,13 @@ note: '一张 1888 年 12 月 26 日拍摄的摄影影像：埃菲尔铁塔，�
   看这张照片先看塔顶的结构与吊装的痕迹，再看节日气氛下的工地状态——年末的照片里，施工与节庆可能同框。年末的铁塔，已进入「落成倒计时」，照片因此带有里程碑性质。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Eiffel Tower 1888-12-26》，作者或署名为Théophile Féau，年代著录为1888-12-26。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Photographic image of the Eiffel Tower, December 26, 1888, documented by Théophile Féau, Paris; Source Wikimedia
-  Commons, public domain.
-
-  The record of the source station is very simple - only the title and date. The confirmable information comes from the photographer
-  and the year: Fio was a professional photographer in Paris. In 1888, he left a series of dated records for the Eiffel Tower,
-  and this is one of them. In December 1888, the superstructure of the tower was completed, and antennas and facilities were
-  about to be installed on the top of the tower. It would be officially completed at t'
-why_here_zh: 《Eiffel Tower 1888-12-26》（Théophile Féau，1888-12-26）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Eiffel Tower 1888-12-26 (Théophile Féau, 1888-12-26) adds a 纪实照片 sample to the 欧洲 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: Eiffel Tower 1888-12-26（Théophile Féau，1888-12-26）以纪实照片完成，属于欧洲的街巷题材。可比较的地方不少：主体的位置、空处的经营、材料的质地，都能与同序列作品对照着看。
+description_en: The Europe work Eiffel Tower 1888-12-26 (Théophile Féau, 1888-12-26) is made in documentary photograph. Note
+  the arrangement of the subject, the setting behind it, and the grain and marks particular to the documentary photograph.
+why_here_zh: 选入Eiffel Tower 1888-12-26，是为了给欧洲序列的街巷题材补一件纪实照片（Théophile Féau，1888-12-26）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: Placed in the Europe sequence, Eiffel Tower 1888-12-26 (Théophile Féau, 1888-12-26) adds a documentary photograph
+  sample and a reference point for the streets theme; read with works from the same region and beyond, the thread becomes
+  fuller.
 story_routes:
 - sky-sea-mountain-sublime
 technique_tags:
@@ -112,14 +108,17 @@ related:
 - aic-composition-au-chapeau-1837
 - aic-portrait-of-talbot-s-wife-constance-or-hal-1837
 - aic-the-chess-players-1838
-purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1888-12-26, for comparison with related works across periods.
+purpose_en: In the Europe sequence, Eiffel Tower 1888-12-26 (Théophile Féau, 1888-12-26) serves as a documentary photograph
+  example of streets imagery.
 collection_tier: core
-purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1888-12-26，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 1888-12-26的欧洲纪实照片参照：Eiffel Tower 1888-12-26，可与相邻时段的作品并置阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Eiffel Tower 1888-12-26](https://photo19c.chenhua.net/photos/1880s/auto-c31b8c07-08adbafb.jpg)

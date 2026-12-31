@@ -82,18 +82,16 @@ note: '一张 1948 年的纪实照片：马歇尔计划下的玉米饲料进口�
   看这张照片先看玉米与装卸场面：袋装粮料的堆积、码头的作业——一船玉米的重量，就是一个冬天的口粮。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于太空图像序列的航天影像文献《Corn Shipment) - (Corn Feed Imported Under the Marshall Plan - DPLA - 2256fac5e3》，作者或署名为U.S.
-  Department of State，年代著录为1948。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A documentary photo from 1948: Corn feed imports under the Marshall Plan - U.S. corn arriving in Europe as
-  aid. Record attributed to the U.S. Department of State, image transferred from the U.S. National Archives (digitized through
-  the Digital Public Library DPLA Collaboration), public domain via Wikimedia Commons.
-
-  In 1948, Europe faced severe food and feed shortages: the shortage of livestock meant the shortage of meat and dairy products,
-  which directly threatened people''s livelihood; the Marshall Plan listed food and feed as the focus of aid, and American
-  corn and wheat were imported to Euro'
-why_here_zh: 《Corn Shipment) - (Corn Feed Imported Under the Mar》（U.S. Department of State，1948）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Corn Shipment) - (Corn Feed Imported Under the Marshall Plan - DPLA -  (U.S. Department of State, 1948) adds
-  a 航天影像 sample to the 太空 sequence for comparison across periods, media and visual conventions.
+description_zh: 太空的天地主题下收有远方题材的航天影像作品Corn Shipment) - (Corn Feed Imported Under the Marshall Plan - DPLA - 2256fac5e306cf09debe9667ce457298（U.S.
+  Department of State，1948）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: 'Corn Shipment) - (Corn Feed Imported Under the Marshall Plan - DPLA - 2256fac5e306cf09debe9667ce457298 (U.S.
+  Department of State, 1948) is executed in spaceflight image and belongs to the distance theme of space. There is much to
+  compare: the placing of the subject, the handling of empty space and the texture of the material.'
+why_here_zh: 在太空序列里，Corn Shipment) - (Corn Feed Imported Under the Marshall Plan - DPLA - 2256fac5e306cf09debe9667ce457298（U.S.
+  Department of State，1948）是航天影像与远方题材的一件样本；与同地区及跨地域的作品对读，可看出太空摄影在年代与媒介上的延续。
+why_here_en: Corn Shipment) - (Corn Feed Imported Under the Marshall Plan - DPLA - 2256fac5e306cf09debe9667ce457298 was chosen
+  to give the space sequence a spaceflight image work on the distance theme (U.S. Department of State, 1948); it reads well
+  against entries from the same region and from other periods.
 story_routes:
 - workshop-workshop-collector
 technique_tags:
@@ -115,14 +113,18 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1948, for comparison with related works across periods.
+purpose_en: Corn Shipment) - (Corn Feed Imported Under the Marshall Plan - DPLA - 2256fac5e306cf09debe9667ce457298 (U.S. Department
+  of State, 1948) is added to the space sequence for its spaceflight image treatment of the distance theme.
 collection_tier: core
-purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1948，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Corn Shipment) - (Corn Feed Imported Under the Marshall Plan - DPLA - 2256fac5e306cf09debe9667ce457298（U.S. Department
+  of State，1948）是太空序列新收的航天影像样本，可与天地主题下的其他作品互看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Corn Shipment) - (Corn Feed Imported U](https://photo20c.chenhua.net/photos/1940s/auto-a8e7b564-430e6a7a.jpg)

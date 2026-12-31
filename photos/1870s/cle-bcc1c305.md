@@ -80,17 +80,13 @@ note: '一张约 1870 年的摄影影像，题名《Heavenly Peace Street in Gua
   看这张照片先找街面上的招牌、幌子与行人衣着，再留意建筑样式——华人摄影师镜头下的同城街景，是当时城市生活最直接的图像证据。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于中国图像序列的纪实照片文献《Heavenly Peace Street in Guanzhou》，作者或署名为A Chan，年代著录为c. 1870。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photographic image from about 1870, titled "Heavenly Peace Street in Guanzhou", recorded and signed by
-  A Chan (a Chinese photographer, active in the 1870s and 1880s, documented or described as Ya Zhen); source is the Cleveland
-  Museum of Art (collection number 2026.74), CC0 1.0 open.
-
-  The source site does not provide a description of the scene. The confirmable information comes from the title and author:
-  Guanzhou in the title is the English translation of the place name, and Heavenly Peace Street is the English translation
-  of the street name - which city and street it corresponds to. The sourc'
-why_here_zh: 《Heavenly Peace Street in Guanzhou》（A Chan，c. 1870）为中国序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Heavenly Peace Street in Guanzhou (A Chan, c. 1870) adds a 纪实照片 sample to the 中国 sequence for comparison across
-  periods, media and visual conventions.
+description_zh: 中国的人间主题下收有街巷题材的纪实照片作品Heavenly Peace Street in Guanzhou（A Chan，c. 1870）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: Heavenly Peace Street in Guanzhou, made by A Chan in c. 1870, is from China, in documentary photograph, on
+  the streets theme. It sits within the human world and the China sequence, to be read beside works of the same region and
+  of other periods; details follow the source page.
+why_here_zh: 给中国序列添上Heavenly Peace Street in Guanzhou（A Chan，c. 1870），理由与纪实照片和街巷有关：它让这一脉络在同一题材上多一件可比作品，也让跨地区的对照有了落点。
+why_here_en: The China sequence keeps Heavenly Peace Street in Guanzhou (A Chan, c. 1870) for its documentary photograph handling
+  of the streets theme; set beside neighbouring periods in the same sequence, both change and continuity come into view.
 story_routes:
 - war-disaster-witness
 technique_tags:
@@ -112,14 +108,17 @@ related:
 - curated-chn-1900-a-cantonese-boat-girl-john-thoms-649d5c
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
-purpose_en: Adds a 纪实照片 sample to the 中国 sequence, dated c. 1870, for comparison with related works across periods.
+purpose_en: Heavenly Peace Street in Guanzhou (A Chan, c. 1870) joins the China sequence as a documentary photograph point
+  of reference on the streets theme.
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件纪实照片样本，年代著录为c. 1870，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 看中国纪实照片在这一时期的样子，可以把Heavenly Peace Street in Guanzhou（A Chan，c. 1870）与同序列作品对照着读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Heavenly Peace Street in Guanzhou](https://photo19c.chenhua.net/photos/1870s/cle-bcc1c305-c7a83287.jpg)

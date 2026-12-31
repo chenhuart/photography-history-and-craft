@@ -77,18 +77,16 @@ note: '一帧摄于 1865 至 1868 年间、并于 1869 至 1870 年出版的印�
   看这张照片先找石阶的层叠与水面的交界：河坛如何把信仰组织成空间；再看岸上的人物活动——沐浴、祭祀或等待，河坛照片的灵魂是人与河的仪式关系。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《The Ghat of Dasaswa Medh, Bénarès》，作者或署名为Louis-Théophile Marie Rousselet，年代著录为1865–68,
-  published 1869–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph of an Indian religious landscape: The Ghat of Dasaswa Medh, Bénarès, taken between 1865 and
-  1868 and published in 1869 and 1870. The record is signed Louis-Théophile Marie Rousselet (1845–1929, French). Currently
-  in the collection of the Cleveland Museum of Art, accession number 2022.58.34, open under CC0.
-
-  The source site does not attach a separate description of the scene; from the title, it can be known that the scene is a
-  stone step of the Ganges Ghat: a ghat is a stepped platform on the bank of the Ganges, used for bathing, worship and cremation,
-  and is a standard landscape in'
-why_here_zh: 《The Ghat of Dasaswa Medh, Bénarès》（Louis-Théophile Marie Rousse，1865–68, published 1869–70）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The Ghat of Dasaswa Medh, Bénarès (Louis-Théophile Marie Rousselet, 1865–68, published 1869–70) adds a 纪实照片 sample
-  to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: 作为跨地域的一件纪实照片，The Ghat of Dasaswa Medh, Bénarès（Louis-Théophile Marie Rousselet，1865–68, published 1869–70）把街巷题材放在人间主题里呈现。看画面时可先找到视线落点，再看纪实照片的材质怎样改变观看的节奏。
+description_en: The Ghat of Dasaswa Medh, Bénarès (Louis-Théophile Marie Rousselet, 1865–68, published 1869–70) is a documentary
+  photograph work from a transregional context, belonging to the streets theme under the human world. Look first at how the
+  subject is arranged and how the surface of the documentary photograph is handled; title, maker and date follow the source
+  record.
+why_here_zh: 选入The Ghat of Dasaswa Medh, Bénarès，是为了给跨地域序列的街巷题材补一件纪实照片（Louis-Théophile Marie Rousselet，1865–68, published
+  1869–70）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: In the transregional sequence, The Ghat of Dasaswa Medh, Bénarès (Louis-Théophile Marie Rousselet, 1865–68, published
+  1869–70) is used as a documentary photograph sample of the streets theme; entries from the same region and from elsewhere
+  can be set against it, making shifts in photography tradition visible.
 story_routes:
 - garden-still-life-seasons
 technique_tags:
@@ -110,15 +108,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1865–68, published 1869–70, for comparison with related works across
-  periods.
+purpose_en: Adds The Ghat of Dasaswa Medh, Bénarès (Louis-Théophile Marie Rousselet, 1865–68, published 1869–70) to the transregional
+  sequence as a documentary photograph sample for comparison across periods.
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1865–68, published 1869–70，便于与同地区及跨时段条目对照阅读。
+purpose_zh: The Ghat of Dasaswa Medh, Bénarès（Louis-Théophile Marie Rousselet，1865–68, published 1869–70）在跨地域序列中占一个纪实照片的位置，便于比较同题材作品的构图与材料。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![The Ghat of Dasaswa Medh, Bénarès](https://photo19c.chenhua.net/photos/1860s/cle-abaabcd6-cc28c243.jpg)

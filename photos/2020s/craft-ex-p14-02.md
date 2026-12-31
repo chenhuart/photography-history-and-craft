@@ -75,17 +75,18 @@ note: '一张 2024 年 11 月 19 日深夜拍摄的照片：夜里发红的酒�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 5cc9453821232e440a104cadbdc8ab0da68b34a61fef8e0ec2b52139714c9f36
-description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《红色酒吧门面的夜巷》，作者或署名为PattayaPatrol，年代著录为2024-11-19 22:37:01。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photo taken late at night on November 19, 2024: a bar facade that glows red at night, photographed by PattayaPatrol,
-  licensed under CC BY-SA 4.0; complete title description of the source site: a small bar with red lights on the dim sidewalk,
-  customers sitting at the bar, and colored lights and flags hanging under the awning.
-
-  The original note reads "White balance determines which side is seen first": Warm light pours out from the door, and the
-  cold blue of the street catches it - white balance determines which side the audience sees first. In a street scene at night,
-  the warm red light of th'
-why_here_zh: 《红色酒吧门面的夜巷》（PattayaPatrol，2024-11-19 22:37:01）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: DSC 7686 A dimly lit sidewalk at night with a small bar glowing red pa (PattayaPatrol, 2024-11-19 22:37:01) adds
-  a 彩色照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+description_zh: DSC 7686 A dimly lit sidewalk at night with a small bar glowing red patrons seated at the counter and colorful
+  lights and flags hanging from the awning.jpg由PattayaPatrol作于2024-11-19 22:37:01，跨地域，彩色照片，街巷题材。它被放进技艺主题与跨地域序列，适合与同地区及跨年代的作品并读；作品信息以来源页为准。
+description_en: DSC 7686 A dimly lit sidewalk at night with a small bar glowing red patrons seated at the counter and colorful
+  lights and flags hanging from the awning.jpg (PattayaPatrol, 2024-11-19 22:37:01) is a work from a transregional context
+  in colour photograph on the streets theme. Composition, light and the handling of the material all reward a close look;
+  catalogue details follow the source page.
+why_here_zh: 在跨地域的街巷题材条目之间，DSC 7686 A dimly lit sidewalk at night with a small bar glowing red patrons seated at the counter
+  and colorful lights and flags hanging from the awning.jpg（PattayaPatrol，2024-11-19 22:37:01）以彩色照片的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: DSC 7686 A dimly lit sidewalk at night with a small bar glowing red patrons seated at the counter and colorful
+  lights and flags hanging from the awning.jpg (PattayaPatrol, 2024-11-19 22:37:01) is in the transregional sequence because
+  it turns the streets theme into a colour photograph image; read with other entries, differences of period and medium come
+  to the fore.
 story_routes:
 - death-afterlife-dream
 technique_tags:
@@ -107,7 +108,9 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2024-11-19 22:37:01, for comparison with related works across periods.
+purpose_en: Adds a colour photograph work to the transregional sequence — DSC 7686 A dimly lit sidewalk at night with a small
+  bar glowing red patrons seated at the counter and colorful lights and flags hanging from the awning.jpg (PattayaPatrol,
+  2024-11-19 22:37:01) — for comparison with related entries.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 image_century: 21century
@@ -118,10 +121,13 @@ image_bytes: 276957
 image_original_sha256: 6118360b9f06fef6c77261ed54d51254d55ff0183fb582c083e42ad67132660c
 image_processing: long-edge-1600-q85
 collection_tier: core
-purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2024-11-19 22:37:01，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 以DSC 7686 A dimly lit sidewalk at night with a small bar glowing red patrons seated at the counter and colorful
+  lights and flags hanging from the awning.jpg为跨地域序列的彩色照片注脚：PattayaPatrol，2024-11-19 22:37:01，可与同地区及跨地域条目并读。
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![红色酒吧门面的夜巷](https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/DSC_7686_A_dimly_lit_sidewalk_at_night_with_a_small_bar_glowing_red_patrons_seated_at_the_counter_and_colorful_lights_and_flags_hanging_from_the_awning.jpg/1920px-DSC_7686_A_dimly_lit_sidewalk_at_night_with_a_small_bar_glowing_red_patrons_seated_at_the_counter_and_colorful_lights_and_flags_hanging_from_the_awning.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)

@@ -82,16 +82,14 @@ note: '一张约 1900 年的黑白纪实照片：加拿大安大略州 Wroxeter 
   看这张照片先找桥与磨坊的位置关系：一座乡村磨坊的生命线，就是河上的那座桥——水路与陆路在这里交汇。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Photograph of the Old Bridge & Oat Meal Mill in Wroxeter, Ontario, Canada, ca.19》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A circa 1900 black and white documentary photo of the Old Bridge and Oat Meal Mill in Wroxeter, Ontario,
-  Canada, unknown author, quoted from the local Facebook page "All Things Howick - Wroxeter, Gorrie, Fordwich & More", public
-  domain. The source station record states: The old bridge was a steel/iron structure and was destroyed in the 1929 flood.
-
-  Wroxeter is a small town in Huron County, Ontario, Canada. The old bridge and flour mill are the core landmarks of the town:
-  the iron bridge spans the river, and the oat flour mill is built along the river. In rural Ontario at the turn of the century'
-why_here_zh: 《Photograph of the Old Bridge & Oat Meal Mill in Wr》（作者不详（源站未著录），1900）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: Photograph of the Old Bridge & Oat Meal Mill in Wroxeter, Ontario, Can (作者不详（源站未著录）, 1900) adds a 纪实照片 sample
-  to the 北美 sequence for comparison across periods, media and visual conventions.
+description_zh: Photograph of the Old Bridge & Oat Meal Mill in Wroxeter, Ontario, Canada, ca.1900's（佚名，1900）是一件北美纪实照片作品，题材为劳作。画面信息不少，构图的轻重、明暗的分布与材料的处理都值得细看；著录信息以来源页为准。
+description_en: Photograph of the Old Bridge & Oat Meal Mill in Wroxeter, Ontario, Canada, ca.1900's (an unknown maker, 1900)
+  comes from North America and is made in documentary photograph. It belongs to the labour theme under the human world; read
+  with other entries for differences in composition, light and material.
+why_here_zh: Photograph of the Old Bridge & Oat Meal Mill in Wroxeter, Ontario, Canada, ca.1900's（佚名，1900）被收进北美序列，看重的是它的纪实照片质地与劳作题材的可比性；与同序列作品对照，能看出年代与媒介留下的差别。
+why_here_en: In the North America sequence, Photograph of the Old Bridge & Oat Meal Mill in Wroxeter, Ontario, Canada, ca.1900's
+  (an unknown maker, 1900) is used as a documentary photograph sample of the labour theme; entries from the same region and
+  from elsewhere can be set against it, making shifts in photography tradition visible.
 story_routes:
 - material
 technique_tags:
@@ -113,14 +111,17 @@ related:
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
 - curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
-purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1900, for comparison with related works across periods.
+purpose_en: In the North America sequence, Photograph of the Old Bridge & Oat Meal Mill in Wroxeter, Ontario, Canada, ca.1900's
+  (an unknown maker, 1900) serves as a documentary photograph example of labour imagery.
 collection_tier: core
-purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+purpose_zh: 北美序列的纪实照片一栏里添上Photograph of the Old Bridge & Oat Meal Mill in Wroxeter, Ontario, Canada, ca.1900's（佚名，1900），供同题材作品交错参照。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![Photograph of the Old Bridge & Oat Mea](https://photo20c.chenhua.net/photos/1900s/auto-6b2fdf14-0f58b273.jpg)

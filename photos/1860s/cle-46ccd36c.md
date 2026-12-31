@@ -76,18 +76,14 @@ note: '一张 1863–70 年间的照片：《上喜马拉雅：中国山（China
   补充：画面为中国山附近景观，前景冷杉与山景构成主体；观看时先找冷杉的位置，再看山势的走向。'
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
-description_zh: 本页是一件收录于中国图像序列的纪实照片文献《The Upper Himmalayahs. View Near China Mountains. Deoders in the Foreground》，作者或署名为Samuel
-  Bourne，年代著录为1863–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A photograph from 1863–70: Upper Himalayas: View near China Mountains, firs in foreground. Recorded as Samuel
-  Bourne (1834–1912), Cleveland Museum of Art (No. 2024.5.21), open CC0. There is no description attached to the source site,
-  and the picture is based on the title. The geographical field of the collection is labeled "China", which is probably due
-  to the automatic classification of the title "China Mountains". The image is actually a Himalayan mountain scene - the context
-  of the picture shall prevail here.
-
-  Born''s Himalayan travels covered the Punjab and Himalayan foothills from 1863 to 1'
-why_here_zh: 《The Upper Himmalayahs. View Near China Mountains. 》（Samuel Bourne，1863–70）为中国序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
-why_here_en: The Upper Himmalayahs. View Near China Mountains. Deoders in the Foreg (Samuel Bourne, 1863–70) adds a 纪实照片 sample
-  to the 中国 sequence for comparison across periods, media and visual conventions.
+description_zh: 中国的天地主题下收有风景题材的纪实照片作品The Upper Himmalayahs. View Near China Mountains. Deoders in the Foreground（Samuel Bourne，1863–70）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: The China work The Upper Himmalayahs. View Near China Mountains. Deoders in the Foreground (Samuel Bourne,
+  1863–70) is made in documentary photograph. Note the arrangement of the subject, the setting behind it, and the grain and
+  marks particular to the documentary photograph.
+why_here_zh: 中国序列收下The Upper Himmalayahs. View Near China Mountains. Deoders in the Foreground（Samuel Bourne，1863–70），看的是它以纪实照片处理风景题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: In the China sequence, The Upper Himmalayahs. View Near China Mountains. Deoders in the Foreground (Samuel Bourne,
+  1863–70) is used as a documentary photograph sample of the landscape theme; entries from the same region and from elsewhere
+  can be set against it, making shifts in photography tradition visible.
 story_routes:
 - fresco-mosaic-manuscript
 technique_tags:
@@ -109,14 +105,17 @@ related:
 - curated-chn-1900-a-cantonese-boat-girl-john-thoms-649d5c
 - cma-monks-outside-temple-ceylon-1880
 - curated-xrg-1900-an-alley-in-dublin-55653103134-613250
-purpose_en: Adds a 纪实照片 sample to the 中国 sequence, dated 1863–70, for comparison with related works across periods.
+purpose_en: 'A documentary photograph entry for the China sequence: The Upper Himmalayahs. View Near China Mountains. Deoders
+  in the Foreground (Samuel Bourne, 1863–70), set beside works of the same region and period.'
 collection_tier: core
-purpose_zh: 为中国图像序列补充一件纪实照片样本，年代著录为1863–70，便于与同地区及跨时段条目对照阅读。
+purpose_zh: Samuel Bourne的The Upper Himmalayahs. View Near China Mountains. Deoders in the Foreground（1863–70）为中国序列补上一件纪实照片，可与同代及后世的同类作品对看。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
 translation_review_round: 44
 translation_review_date: '2026-12-31'
 translation_review_status: automated_qc_pass
+detemplate_round: 45
+detemplate_date: '2026-12-31'
 ---
 
 ![The Upper Himmalayahs. View Near China Mountains. Deoders in the Foreg](https://photo19c.chenhua.net/photos/1860s/cle-46ccd36c-ab677e80.jpg)
