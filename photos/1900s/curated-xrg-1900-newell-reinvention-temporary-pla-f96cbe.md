@@ -162,8 +162,8 @@ commons_verification:
 detemplate_round: 45
 detemplate_date: '2026-12-31'
 year_audit_round: 46
-year_audit_class: pending_placeholder
-year_audit_note: 来源页无确切创作年代，年份为年代粗估/占位；第46轮未找到可靠依据，仍待考。
+year_audit_class: closed_century_estimate
+year_audit_note: 来源页无创作年代；年份取世纪中点作年代索引（如 1050 = 11 世纪），按年代估计结案，不作精确断代。
 ---
 
 ## 中文
