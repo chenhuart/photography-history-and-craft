@@ -8,11 +8,11 @@ title: 《State Housing, New Zealand (9721745436)》
 title_en: State Housing, New Zealand (9721745436)
 title_original: State Housing, New Zealand (9721745436)
 title_note: 中文题名为编者译名；英文题名依维基共享资源文件页。
-year: 2013
-date_label: '2013'
-date_label_en: '2013'
-era: 21世纪
-period: 2010s
+year: 1940
+date_label: '1940'
+date_label_en: '1940'
+era: 20世纪
+period: 1940s
 kind: 尘世
 theme: 人间
 topic: 日常
@@ -45,35 +45,35 @@ tier: L0
 curation_tier: commons_curated
 rights_status: CC BY 2.0
 commercial_ok: true
-image: https://photo21c.chenhua.net/photos/2010s/curated-oce-2013-state-housing-new-zealand-972174-69cd6f-cb6add0d.jpg
+image: https://photo20c.chenhua.net/photos/1940s/curated-oce-2013-state-housing-new-zealand-972174-69cd6f-cb6add0d.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/d/dd/State_Housing%2C_New_Zealand_%289721745436%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 image_sha256: cb6add0d2b4761433f3f7ec3c0d88dff58d3d27558179854af3f964f30a37a48
 image_width: 1280
 image_height: 941
 image_bytes: 278155
-image_century: 21century
-image_repo: 21century
+image_century: 20century
+image_repo: 20century
 image_original_sha256: 4f475f6da7657a264f6448e2e6ebd24ae134321b393c5dc175b9fb9c374bf631
 image_processing: long-edge-1600-q82
-image_alt_zh: 《State Housing, New Zealand (9721745436)》（Archives New Zealand from New Zealand，2013）
-image_alt_en: State Housing, New Zealand (9721745436) (Archives New Zealand from New Zealand, 2013)
+image_alt_zh: 《State Housing, New Zealand (9721745436)》（Archives New Zealand from New Zealand，1940）
+image_alt_en: State Housing, New Zealand (9721745436) (Archives New Zealand from New Zealand, 1940)
 image_credit: 维基共享资源，CC BY 2.0；原作：Archives New Zealand from New Zealand；文件页核对 2026-12-29
 image_credit_en: 'Wikimedia Commons, CC BY 2.0; maker: Archives New Zealand from New Zealand; file page checked 2026-12-29'
-year_basis: public_record
+year_basis: commons_creation_date
 object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:State Housing, New Zealand (9721745436).jpg；CC BY 2.0；数字复制件。
-description_zh: 《State Housing, New Zealand (9721745436)》（Archives New Zealand from New Zealand，2013）——大洋洲的湿版摄影，日常题材，列在人间主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
-description_en: 'State Housing, New Zealand (9721745436) (Archives New Zealand from New Zealand, 2013) is executed in wet-collodion
+description_zh: 《State Housing, New Zealand (9721745436)》（Archives New Zealand from New Zealand，1940）——大洋洲的湿版摄影，日常题材，列在人间主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+description_en: 'State Housing, New Zealand (9721745436) (Archives New Zealand from New Zealand, 1940) is executed in wet-collodion
   photograph and belongs to the daily life theme of Oceania. There is much to compare: the placing of the subject, the handling
   of empty space and the texture of the material.'
-note: 《State Housing, New Zealand (9721745436)》（Archives New Zealand from New Zealand，2013）——大洋洲的湿版摄影，日常题材，列在人间主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
-purpose_zh: 大洋洲序列又多了一件湿版摄影：《State Housing, New Zealand (9721745436)》（Archives New Zealand from New Zealand，2013），可与日常题材的其他作品对照。
-purpose_en: Adds State Housing, New Zealand (9721745436) (Archives New Zealand from New Zealand, 2013) to the Oceania sequence
+note: 《State Housing, New Zealand (9721745436)》（Archives New Zealand from New Zealand，1940）——大洋洲的湿版摄影，日常题材，列在人间主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+purpose_zh: 大洋洲序列又多了一件湿版摄影：《State Housing, New Zealand (9721745436)》（Archives New Zealand from New Zealand，1940），可与日常题材的其他作品对照。
+purpose_en: Adds State Housing, New Zealand (9721745436) (Archives New Zealand from New Zealand, 1940) to the Oceania sequence
   as a wet-collodion photograph sample for comparison across periods.
-why_here_zh: 在大洋洲的日常题材条目之间，《State Housing, New Zealand (9721745436)》（Archives New Zealand from New Zealand，2013）以湿版摄影的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
-why_here_en: State Housing, New Zealand (9721745436) (Archives New Zealand from New Zealand, 2013) is in the Oceania sequence
+why_here_zh: 在大洋洲的日常题材条目之间，《State Housing, New Zealand (9721745436)》（Archives New Zealand from New Zealand，1940）以湿版摄影的面貌占了一席；同地区与跨地域的作品都可以拿来与它并读。
+why_here_en: State Housing, New Zealand (9721745436) (Archives New Zealand from New Zealand, 1940) is in the Oceania sequence
   because it turns the daily life theme into a wet-collodion photograph image; read with other entries, differences of period
   and medium come to the fore.
 story_routes:
@@ -86,12 +86,12 @@ collection_tier: core
 record_class: photograph
 key_facts_zh:
 - 作者/地域：Archives New Zealand from New Zealand（大洋洲）
-- 年代：2013；媒材：湿版摄影
+- 年代：1940；媒材：湿版摄影
 - 收藏：来源馆藏（见维基共享资源文件页）
 - 许可/来源：CC BY 2.0；维基共享资源文件页（2026-12-29核）
 key_facts_en:
 - 'Maker/region: Archives New Zealand from New Zealand (大洋洲)'
-- 'Date: 2013; medium: Wet collodion'
+- 'Date: 1940; medium: Wet collodion'
 - 'Holding: Source collection (see Wikimedia Commons file page)'
 - 'License/source: CC BY 2.0; Wikimedia Commons file page (checked 2026-12-29)'
 sources_extra:
@@ -122,11 +122,11 @@ license_snapshot:
     It was built by the 1935 Labour Government and occupied by David and Mary McGregor (pictured here: www.nzhistory.net.nz/media/photo/the-first-state-house1978
     ). The opening was an iconic affair. Labour politicians and a crowd of 300 were present, as well as the local policeman,
     who “enter'
-  date_original: '2013'
+  date_original: '1940'
   source_ref: File:State Housing, New Zealand (9721745436).jpg
   file_or_record: File:State Housing, New Zealand (9721745436).jpg
 evidence:
-  claim: 'State Housing, New Zealand (9721745436) (2013), Archives New Zealand from New Zealand; Source collection (see Wikimedia
+  claim: 'State Housing, New Zealand (9721745436) (1940), Archives New Zealand from New Zealand; Source collection (see Wikimedia
     Commons file page); source: Wikimedia Commons file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
   catalog_id: File:State Housing, New Zealand (9721745436).jpg
@@ -155,16 +155,22 @@ commons_verification:
     It was built by the 1935 Labour Government and occupied by David and Mary McGregor (pictured here: www.nzhistory.net.nz/media/pho'
 detemplate_round: 45
 detemplate_date: '2026-12-31'
-year_audit_round: 45
-year_audit_class: matched_with_time
-year_audit_note: Commons DateTimeOriginal 为带时分的拍摄/上传时间（2013-09-05 14:24），记录年份 2013 疑取自该日期；创作年代待核。
+year_audit_round: 46
+year_audit_class: resolved_round46
+year_audit_note: 第46轮依 手工复核 desc:phrase 修订：2013 → 1940（原年份取自拍摄/上传时间或世纪占位）。
+year_previous: 2013
+year_revision:
+  date: '2026-12-31'
+  from: 2013
+  to: 1940
+  basis: Round 46：手工复核 desc:phrase（desc:phrase）
 ---
 
 ## 中文
 
 ![《State Housing, New Zealand (9721745436)》](https://photo21c.chenhua.net/photos/2010s/curated-oce-2013-state-housing-new-zealand-972174-69cd6f-cb6add0d.jpg)
 
-《State Housing, New Zealand (9721745436)》（Archives New Zealand from New Zealand，2013）——大洋洲的湿版摄影，日常题材，列在人间主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
+《State Housing, New Zealand (9721745436)》（Archives New Zealand from New Zealand，1940）——大洋洲的湿版摄影，日常题材，列在人间主题之下。构图、光线与材质处理都可以作为与同序列作品比较的入口。
 
 大洋洲的图像历史跨越多种媒介、语言与政治共同体。湿版摄影作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
@@ -176,7 +182,7 @@ year_audit_note: Commons DateTimeOriginal 为带时分的拍摄/上传时间（2
 
 ![State Housing, New Zealand (9721745436)](https://photo21c.chenhua.net/photos/2010s/curated-oce-2013-state-housing-new-zealand-972174-69cd6f-cb6add0d.jpg)
 
-State Housing, New Zealand (9721745436) (Archives New Zealand from New Zealand, 2013) is executed in wet-collodion photograph and belongs to the daily life theme of Oceania. There is much to compare: the placing of the subject, the handling of empty space and the texture of the material.
+State Housing, New Zealand (9721745436) (Archives New Zealand from New Zealand, 1940) is executed in wet-collodion photograph and belongs to the daily life theme of Oceania. There is much to compare: the placing of the subject, the handling of empty space and the texture of the material.
 
 The visual history of Oceania spans many media, languages and political communities. Wet collodion works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 

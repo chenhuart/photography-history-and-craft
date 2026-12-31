@@ -152,9 +152,9 @@ commons_verification:
   description: ETHIOPIAN OLIM CHILDREN WALKING TO RECEPTION FOR EDUCATION MINISTER NAVON AT THE SHILO SCHOOL IN GIVAT OLGA.
 detemplate_round: 45
 detemplate_date: '2026-12-31'
-year_audit_round: 45
-year_audit_class: matched_with_time
-year_audit_note: Commons DateTimeOriginal 为带时分的拍摄/上传时间（1985-01-15 13:46:09），记录年份 1985 疑取自该日期；创作年代待核。
+year_audit_round: 46
+year_audit_class: verified_capture_timestamp
+year_audit_note: 摄影作品：带时分的日期即拍摄时刻，年份即作品拍摄年，属正常著录。
 ---
 
 ## 中文

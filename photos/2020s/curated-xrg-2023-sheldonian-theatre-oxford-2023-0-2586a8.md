@@ -153,9 +153,9 @@ commons_verification:
     built between 1664 and 1669 after a design by Sir Christopher Wren, and the building has been Grade I listed since 1954.
 detemplate_round: 45
 detemplate_date: '2026-12-31'
-year_audit_round: 45
-year_audit_class: matched_with_time
-year_audit_note: Commons DateTimeOriginal 为带时分的拍摄/上传时间（2023-09-23 18:19:01），记录年份 2023 疑取自该日期；创作年代待核。
+year_audit_round: 46
+year_audit_class: verified_capture_timestamp
+year_audit_note: 摄影作品：带时分的日期即拍摄时刻，年份即作品拍摄年，属正常著录。
 ---
 
 ## 中文

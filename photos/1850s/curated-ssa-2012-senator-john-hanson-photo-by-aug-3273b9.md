@@ -8,11 +8,11 @@ title: 《Senator John Hanson (photo by Augustus Washington, ca. 1856) (cropped)
 title_en: Senator John Hanson (photo by Augustus Washington, ca. 1856) (cropped)
 title_original: Senator John Hanson (photo by Augustus Washington, ca. 1856) (cropped)
 title_note: 中文题名为编者译名；英文题名依维基共享资源文件页。
-year: 2012
-date_label: '2012'
-date_label_en: '2012'
-era: 21世纪
-period: 2010s
+year: 1856
+date_label: '1856'
+date_label_en: '1856'
+era: 19世纪
+period: 1850s
 kind: 尘世
 theme: 人间
 topic: 日常
@@ -45,45 +45,45 @@ tier: L0
 curation_tier: commons_curated
 rights_status: PD
 commercial_ok: true
-image: https://photo21c.chenhua.net/photos/2010s/curated-ssa-2012-senator-john-hanson-photo-by-aug-3273b9-e890e15c.jpg
+image: https://photo19c.chenhua.net/photos/1850s/curated-ssa-2012-senator-john-hanson-photo-by-aug-3273b9-e890e15c.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/6/63/Senator_John_Hanson_%28photo_by_Augustus_Washington%2C_ca._1856%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 image_sha256: e890e15c5d7d2125ce883c29e6a6cca419cdf43b95abdf123a9d826874c491da
 image_width: 1258
 image_height: 1600
 image_bytes: 228261
-image_century: 21century
-image_repo: 21century
+image_century: 19century
+image_repo: 19century
 image_original_sha256: 0aa1af625f6a0f2040acf69b692a265f67d13a6f9b55b91ea8b56ca8375dd8cb
 image_processing: long-edge-1600-q82
 image_alt_zh: '《Senator John Hanson (photo by Augustus Washington, ca. 1856) (cropped)》（Senator John Hanson (photo by Augustus
-  Washington, ca. 1856).jpg : Augustus Wash，2012）'
+  Washington, ca. 1856).jpg : Augustus Wash，1856）'
 image_alt_en: 'Senator John Hanson (photo by Augustus Washington, ca. 1856) (cropped) (Senator John Hanson (photo by Augustus
-  Washington, ca. 1856).jpg : Augustus Wash, 2012)'
+  Washington, ca. 1856).jpg : Augustus Wash, 1856)'
 image_credit: '维基共享资源，Public domain；原作：Senator John Hanson (photo by Augustus Washington, ca. 1856).jpg : Augustus Wash；文件页核对
   2026-12-29'
 image_credit_en: 'Wikimedia Commons, Public domain; maker: Senator John Hanson (photo by Augustus Washington, ca. 1856).jpg
   : Augustus Wash; file page checked 2026-12-29'
-year_basis: public_record
+year_basis: commons_creation_date
 object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Senator John Hanson (photo by Augustus Washington, ca. 1856) (cropped).jpg；Public domain；数字复制件。
 description_zh: '作为撒哈拉以南非洲的一件银版摄影，《Senator John Hanson (photo by Augustus Washington, ca. 1856) (cropped)》（Senator John Hanson
-  (photo by Augustus Washington, ca. 1856).jpg : Augustus Wash，2012）把日常题材放在人间主题里呈现。看画面时可先找到视线落点，再看银版摄影的材质怎样改变观看的节奏。'
+  (photo by Augustus Washington, ca. 1856).jpg : Augustus Wash，1856）把日常题材放在人间主题里呈现。看画面时可先找到视线落点，再看银版摄影的材质怎样改变观看的节奏。'
 description_en: 'Senator John Hanson (photo by Augustus Washington, ca. 1856) (cropped) (Senator John Hanson (photo by Augustus
-  Washington, ca. 1856).jpg : Augustus Wash, 2012) sits under the human world: sub-Saharan Africa, daguerreotype, daily life
+  Washington, ca. 1856).jpg : Augustus Wash, 1856) sits under the human world: sub-Saharan Africa, daguerreotype, daily life
   theme. It can be set against works on the daily life theme from other periods to see how a different daguerreotype treats
   the same subject.'
 note: '作为撒哈拉以南非洲的一件银版摄影，《Senator John Hanson (photo by Augustus Washington, ca. 1856) (cropped)》（Senator John Hanson (photo
-  by Augustus Washington, ca. 1856).jpg : Augustus Wash，2012）把日常题材放在人间主题里呈现。看画面时可先找到视线落点，再看银版摄影的材质怎样改变观看的节奏。'
-purpose_zh: 作为撒哈拉以南非洲的银版摄影例证，《Senator John Hanson (photo by Augustus Washington, ca. 1856) (cropped)》（2012）可与本序列人间主题下的作品并读。
+  by Augustus Washington, ca. 1856).jpg : Augustus Wash，1856）把日常题材放在人间主题里呈现。看画面时可先找到视线落点，再看银版摄影的材质怎样改变观看的节奏。'
+purpose_zh: 作为撒哈拉以南非洲的银版摄影例证，《Senator John Hanson (photo by Augustus Washington, ca. 1856) (cropped)》（1856）可与本序列人间主题下的作品并读。
 purpose_en: 'Senator John Hanson (photo by Augustus Washington, ca. 1856) (cropped) (Senator John Hanson (photo by Augustus
-  Washington, ca. 1856).jpg : Augustus Wash, 2012) is added to the sub-Saharan Africa sequence for its daguerreotype treatment
+  Washington, ca. 1856).jpg : Augustus Wash, 1856) is added to the sub-Saharan Africa sequence for its daguerreotype treatment
   of the daily life theme.'
 why_here_zh: '撒哈拉以南非洲序列收下《Senator John Hanson (photo by Augustus Washington, ca. 1856) (cropped)》（Senator John Hanson (photo
-  by Augustus Washington, ca. 1856).jpg : Augustus Wash，2012），看的是它以银版摄影处理日常题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。'
+  by Augustus Washington, ca. 1856).jpg : Augustus Wash，1856），看的是它以银版摄影处理日常题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。'
 why_here_en: 'Senator John Hanson (photo by Augustus Washington, ca. 1856).jpg : Augustus Wash''s Senator John Hanson (photo
-  by Augustus Washington, ca. 1856) (cropped) (2012) appears in the sub-Saharan Africa sequence for the texture of its daguerreotype
+  by Augustus Washington, ca. 1856) (cropped) (1856) appears in the sub-Saharan Africa sequence for the texture of its daguerreotype
   and its handling of the daily life theme; placed with works from other periods, lines of continuity and break become clearer.'
 story_routes:
 - landscape-empire-survey
@@ -95,12 +95,12 @@ collection_tier: core
 record_class: photograph
 key_facts_zh:
 - '作者/地域：Senator John Hanson (photo by Augustus Washington, ca. 1856).jpg : Augustus Wash（撒哈拉以南非洲）'
-- 年代：2012；媒材：银版摄影
+- 年代：1856；媒材：银版摄影
 - 收藏：来源馆藏（见维基共享资源文件页）
 - 许可/来源：Public domain；维基共享资源文件页（2026-12-29核）
 key_facts_en:
 - 'Maker/region: Senator John Hanson (photo by Augustus Washington, ca. 1856).jpg : Augustus Wash (撒哈拉以南非洲)'
-- 'Date: 2012; medium: Daguerreotype'
+- 'Date: 1856; medium: Daguerreotype'
 - 'Holding: Source collection (see Wikimedia Commons file page)'
 - 'License/source: Public domain; Wikimedia Commons file page (checked 2026-12-29)'
 sources_extra:
@@ -128,11 +128,11 @@ license_snapshot:
   raw_license: Public domain
   credit: 'This file was derived from:   Senator John Hanson (photo by Augustus Washington, ca. 1856).jpg :'
   description: John Hanson , three-quarter length portrait, three-quarters view, wearing glasses, seated at desk
-  date_original: '2012'
+  date_original: '1856'
   source_ref: File:Senator John Hanson (photo by Augustus Washington, ca. 1856) (cropped).jpg
   file_or_record: File:Senator John Hanson (photo by Augustus Washington, ca. 1856) (cropped).jpg
 evidence:
-  claim: 'Senator John Hanson (photo by Augustus Washington, ca. 1856) (cropped) (2012), Senator John Hanson (photo by Augustus
+  claim: 'Senator John Hanson (photo by Augustus Washington, ca. 1856) (cropped) (1856), Senator John Hanson (photo by Augustus
     Washington, ca. 1856).jpg : Augustus Wash; Source collection (see Wikimedia Commons file page); source: Wikimedia Commons
     file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
@@ -162,16 +162,22 @@ commons_verification:
   description: John Hanson , three-quarter length portrait, three-quarters view, wearing glasses, seated at desk
 detemplate_round: 45
 detemplate_date: '2026-12-31'
-year_audit_round: 45
-year_audit_class: matched_with_time
-year_audit_note: Commons DateTimeOriginal 为带时分的拍摄/上传时间（2012-02-16 04:15），记录年份 2012 疑取自该日期；创作年代待核。
+year_audit_round: 46
+year_audit_class: resolved_round46
+year_audit_note: 第46轮依 Commons 文件标题 ca./c. 纪年 修订：2012 → 1856（原年份取自拍摄/上传时间或世纪占位）。
+year_previous: 2012
+year_revision:
+  date: '2026-12-31'
+  from: 2012
+  to: 1856
+  basis: Round 46：Commons 文件标题 ca./c. 纪年（title:ca）
 ---
 
 ## 中文
 
 ![《Senator John Hanson (photo by Augustus Washington, ca. 1856) (cropped)》](https://photo21c.chenhua.net/photos/2010s/curated-ssa-2012-senator-john-hanson-photo-by-aug-3273b9-e890e15c.jpg)
 
-作为撒哈拉以南非洲的一件银版摄影，《Senator John Hanson (photo by Augustus Washington, ca. 1856) (cropped)》（Senator John Hanson (photo by Augustus Washington, ca. 1856).jpg : Augustus Wash，2012）把日常题材放在人间主题里呈现。看画面时可先找到视线落点，再看银版摄影的材质怎样改变观看的节奏。
+作为撒哈拉以南非洲的一件银版摄影，《Senator John Hanson (photo by Augustus Washington, ca. 1856) (cropped)》（Senator John Hanson (photo by Augustus Washington, ca. 1856).jpg : Augustus Wash，1856）把日常题材放在人间主题里呈现。看画面时可先找到视线落点，再看银版摄影的材质怎样改变观看的节奏。
 
 撒哈拉以南非洲的图像历史跨越多种媒介、语言与政治共同体。银版摄影作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
@@ -183,7 +189,7 @@ year_audit_note: Commons DateTimeOriginal 为带时分的拍摄/上传时间（2
 
 ![Senator John Hanson (photo by Augustus Washington, ca. 1856) (cropped)](https://photo21c.chenhua.net/photos/2010s/curated-ssa-2012-senator-john-hanson-photo-by-aug-3273b9-e890e15c.jpg)
 
-Senator John Hanson (photo by Augustus Washington, ca. 1856) (cropped) (Senator John Hanson (photo by Augustus Washington, ca. 1856).jpg : Augustus Wash, 2012) sits under the human world: sub-Saharan Africa, daguerreotype, daily life theme. It can be set against works on the daily life theme from other periods to see how a different daguerreotype treats the same subject.
+Senator John Hanson (photo by Augustus Washington, ca. 1856) (cropped) (Senator John Hanson (photo by Augustus Washington, ca. 1856).jpg : Augustus Wash, 1856) sits under the human world: sub-Saharan Africa, daguerreotype, daily life theme. It can be set against works on the daily life theme from other periods to see how a different daguerreotype treats the same subject.
 
 The visual history of Sub-Saharan Africa spans many media, languages and political communities. Daguerreotype works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 

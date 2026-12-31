@@ -161,9 +161,9 @@ commons_verification:
   description: China City is a Chinese take-away located on Station Road in Suffield park within the town of Cromer Norfolk.
 detemplate_round: 45
 detemplate_date: '2026-12-31'
-year_audit_round: 45
-year_audit_class: matched_creation_year
-year_audit_note: 年份与 Commons 文件页著的 tirada a 09 de Junho de 2020 一致。
+year_audit_round: 46
+year_audit_class: verified_plain
+year_audit_note: 年份与来源著录的创作年份一致。
 ---
 
 ## 中文

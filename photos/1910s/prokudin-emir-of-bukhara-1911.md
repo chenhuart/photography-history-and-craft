@@ -151,9 +151,9 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
-year_audit_round: 45
-year_audit_class: matched_creation_year
-year_audit_note: 年份与 Commons 文件页著的 1911 一致。
+year_audit_round: 46
+year_audit_class: verified_plain
+year_audit_note: 年份与来源著录的创作年份一致。
 ---
 
 ## 中文

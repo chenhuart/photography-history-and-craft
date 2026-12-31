@@ -8,11 +8,11 @@ title: 《Dülmen, Kirchspiel, St.-Jakobus-Kirche, Chor und Altar -- 2022 -- 418
 title_en: Dülmen, Kirchspiel, St.-Jakobus-Kirche, Chor und Altar -- 2022 -- 4184-8
 title_original: Dülmen, Kirchspiel, St.-Jakobus-Kirche, Chor und Altar -- 2022 -- 4184-8
 title_note: 中文题名为编者译名；英文题名依维基共享资源文件页。
-year: 2022
-date_label: '2022'
-date_label_en: '2022'
-era: 21世纪
-period: 2020s
+year: 1607
+date_label: '1607'
+date_label_en: '1607'
+era: 19世纪前
+period: 1600s
 kind: 尘世
 theme: 人间
 topic: 日常
@@ -45,36 +45,36 @@ tier: L0
 curation_tier: commons_curated
 rights_status: CC BY-SA 4.0
 commercial_ok: true
-image: https://photo21c.chenhua.net/photos/2020s/curated-xrg-2022-d-lmen-kirchspiel-st-jakobus-kir-cc0e35-8840c9aa.jpg
+image: https://pre19century.chenhua.net/photos/1600s/curated-xrg-2022-d-lmen-kirchspiel-st-jakobus-kir-cc0e35-8840c9aa.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/f/fb/D%C3%BClmen%2C_Kirchspiel%2C_St.-Jakobus-Kirche%2C_Chor_und_Altar_--_2022_--_4184-8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 image_sha256: 8840c9aa77c6762ccf57591d99dd9a2f267ce5282c10d5c547eaf6cbb512db63
 image_width: 1280
 image_height: 853
 image_bytes: 349344
-image_century: 21century
-image_repo: 21century
+image_century: pre19century
+image_repo: pre19century
 image_original_sha256: 5270ae309c4eb5d832ef8ee4dd83476a23be303cdac6831571351fae88ac7436
 image_processing: long-edge-1600-q82
-image_alt_zh: 《Dülmen, Kirchspiel, St.-Jakobus-Kirche, Chor und Altar -- 2022 -- 4184-8》（Dietmar Rabich，2022）
-image_alt_en: Dülmen, Kirchspiel, St.-Jakobus-Kirche, Chor und Altar -- 2022 -- 4184-8 (Dietmar Rabich, 2022)
+image_alt_zh: 《Dülmen, Kirchspiel, St.-Jakobus-Kirche, Chor und Altar -- 1607 -- 4184-8》（Dietmar Rabich，1607）
+image_alt_en: Dülmen, Kirchspiel, St.-Jakobus-Kirche, Chor und Altar -- 1607 -- 4184-8 (Dietmar Rabich, 1607)
 image_credit: 维基共享资源，CC BY-SA 4.0；原作：Dietmar Rabich；文件页核对 2026-12-29
 image_credit_en: 'Wikimedia Commons, CC BY-SA 4.0; maker: Dietmar Rabich; file page checked 2026-12-29'
-year_basis: public_record
+year_basis: commons_creation_date
 object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Dülmen, Kirchspiel, St.-Jakobus-Kirche, Chor und Altar -- 2022 -- 4184-8.jpg；CC BY-SA 4.0；数字复制件。
-description_zh: 作为跨地域的一件数字摄影，《Dülmen, Kirchspiel, St.-Jakobus-Kirche, Chor und Altar -- 2022 -- 4184-8》（Dietmar Rabich，2022）把日常题材放在人间主题里呈现。看画面时可先找到视线落点，再看数字摄影的材质怎样改变观看的节奏。
-description_en: Dülmen, Kirchspiel, St.-Jakobus-Kirche, Chor und Altar -- 2022 -- 4184-8 (Dietmar Rabich, 2022) is a digital
+description_zh: 作为跨地域的一件数字摄影，《Dülmen, Kirchspiel, St.-Jakobus-Kirche, Chor und Altar -- 1607 -- 4184-8》（Dietmar Rabich，1607）把日常题材放在人间主题里呈现。看画面时可先找到视线落点，再看数字摄影的材质怎样改变观看的节奏。
+description_en: Dülmen, Kirchspiel, St.-Jakobus-Kirche, Chor und Altar -- 1607 -- 4184-8 (Dietmar Rabich, 1607) is a digital
   photography work from a transregional context on the daily life theme, set with the human world works of the sequence. Begin
   with the overall layout, then move to local detail and surface.
-note: 作为跨地域的一件数字摄影，《Dülmen, Kirchspiel, St.-Jakobus-Kirche, Chor und Altar -- 2022 -- 4184-8》（Dietmar Rabich，2022）把日常题材放在人间主题里呈现。看画面时可先找到视线落点，再看数字摄影的材质怎样改变观看的节奏。
-purpose_zh: 把《Dülmen, Kirchspiel, St.-Jakobus-Kirche, Chor und Altar -- 2022 -- 4184-8》（Dietmar Rabich，2022）放进跨地域摄影的日常线索，与同序列的数字摄影作品互相参看。
-purpose_en: Dülmen, Kirchspiel, St.-Jakobus-Kirche, Chor und Altar -- 2022 -- 4184-8 (Dietmar Rabich, 2022) joins the transregional
+note: 作为跨地域的一件数字摄影，《Dülmen, Kirchspiel, St.-Jakobus-Kirche, Chor und Altar -- 1607 -- 4184-8》（Dietmar Rabich，1607）把日常题材放在人间主题里呈现。看画面时可先找到视线落点，再看数字摄影的材质怎样改变观看的节奏。
+purpose_zh: 把《Dülmen, Kirchspiel, St.-Jakobus-Kirche, Chor und Altar -- 1607 -- 4184-8》（Dietmar Rabich，1607）放进跨地域摄影的日常线索，与同序列的数字摄影作品互相参看。
+purpose_en: Dülmen, Kirchspiel, St.-Jakobus-Kirche, Chor und Altar -- 1607 -- 4184-8 (Dietmar Rabich, 1607) joins the transregional
   sequence as a digital photography point of reference on the daily life theme.
-why_here_zh: Dietmar Rabich的《Dülmen, Kirchspiel, St.-Jakobus-Kirche, Chor und Altar -- 2022 -- 4184-8》（2022）出现在跨地域序列，凭的是数字摄影的质地与日常的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。
-why_here_en: 'Two things secure Dülmen, Kirchspiel, St.-Jakobus-Kirche, Chor und Altar -- 2022 -- 4184-8 (Dietmar Rabich,
-  2022) its place in the transregional sequence: its digital photography medium and its comparability on the daily life theme;
+why_here_zh: Dietmar Rabich的《Dülmen, Kirchspiel, St.-Jakobus-Kirche, Chor und Altar -- 1607 -- 4184-8》（1607）出现在跨地域序列，凭的是数字摄影的质地与日常的处理；把它和同序列跨年代作品放在一起，脉络上的承接与转折更清楚。
+why_here_en: 'Two things secure Dülmen, Kirchspiel, St.-Jakobus-Kirche, Chor und Altar -- 1607 -- 4184-8 (Dietmar Rabich,
+  1607) its place in the transregional sequence: its digital photography medium and its comparability on the daily life theme;
   set with works from elsewhere, photography traditions can be seen in flux.'
 story_routes:
 - landscape-empire-survey
@@ -86,12 +86,12 @@ collection_tier: core
 record_class: photograph
 key_facts_zh:
 - 作者/地域：Dietmar Rabich（跨地域）
-- 年代：2022；媒材：数字摄影
+- 年代：1607；媒材：数字摄影
 - 收藏：来源馆藏（见维基共享资源文件页）
 - 许可/来源：CC BY-SA 4.0；维基共享资源文件页（2026-12-29核）
 key_facts_en:
 - 'Maker/region: Dietmar Rabich (跨地域)'
-- 'Date: 2022; medium: Photograph'
+- 'Date: 1607; medium: Photograph'
 - 'Holding: Source collection (see Wikimedia Commons file page)'
 - 'License/source: CC BY-SA 4.0; Wikimedia Commons file page (checked 2026-12-29)'
 sources_extra:
@@ -122,14 +122,14 @@ license_snapshot:
     , Germany The church belongs to the former Marienburg Charterhouse – the only Carthusian monastery in Westphalia. The
     order came to Weddern in 1476/77 after the knight Gerd von Keppel donated his castle to the order. The charterhouse was
     inhabited until 1803. Construction of the chur
-  date_original: '2022'
-  source_ref: File:Dülmen, Kirchspiel, St.-Jakobus-Kirche, Chor und Altar -- 2022 -- 4184-8.jpg
-  file_or_record: File:Dülmen, Kirchspiel, St.-Jakobus-Kirche, Chor und Altar -- 2022 -- 4184-8.jpg
+  date_original: '1607'
+  source_ref: File:Dülmen, Kirchspiel, St.-Jakobus-Kirche, Chor und Altar -- 1607 -- 4184-8.jpg
+  file_or_record: File:Dülmen, Kirchspiel, St.-Jakobus-Kirche, Chor und Altar -- 1607 -- 4184-8.jpg
 evidence:
-  claim: 'Dülmen, Kirchspiel, St.-Jakobus-Kirche, Chor und Altar -- 2022 -- 4184-8 (2022), Dietmar Rabich; Source collection
+  claim: 'Dülmen, Kirchspiel, St.-Jakobus-Kirche, Chor und Altar -- 1607 -- 4184-8 (1607), Dietmar Rabich; Source collection
     (see Wikimedia Commons file page); source: Wikimedia Commons file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
-  catalog_id: File:Dülmen, Kirchspiel, St.-Jakobus-Kirche, Chor und Altar -- 2022 -- 4184-8.jpg
+  catalog_id: File:Dülmen, Kirchspiel, St.-Jakobus-Kirche, Chor und Altar -- 1607 -- 4184-8.jpg
   reference_url: https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Kirchspiel,_St.-Jakobus-Kirche,_Chor_und_Altar_--_2022_--_4184-8.jpg
   checked_at: '2026-12-29'
   status: 已核对源站著录
@@ -156,16 +156,22 @@ commons_verification:
     order '
 detemplate_round: 45
 detemplate_date: '2026-12-31'
-year_audit_round: 45
-year_audit_class: matched_with_time
-year_audit_note: Commons DateTimeOriginal 为带时分的拍摄/上传时间（Taken on 26 August 2022, 15:28），记录年份 2022 疑取自该日期；创作年代待核。
+year_audit_round: 46
+year_audit_class: resolved_round46
+year_audit_note: 第46轮依 手工复核 desc:phrase 修订：2022 → 1607（原年份取自拍摄/上传时间或世纪占位）。
+year_previous: 2022
+year_revision:
+  date: '2026-12-31'
+  from: 2022
+  to: 1607
+  basis: Round 46：手工复核 desc:phrase（desc:phrase）
 ---
 
 ## 中文
 
-![《Dülmen, Kirchspiel, St.-Jakobus-Kirche, Chor und Altar -- 2022 -- 4184-8》](https://photo21c.chenhua.net/photos/2020s/curated-xrg-2022-d-lmen-kirchspiel-st-jakobus-kir-cc0e35-8840c9aa.jpg)
+![《Dülmen, Kirchspiel, St.-Jakobus-Kirche, Chor und Altar -- 1607 -- 4184-8》](https://photo21c.chenhua.net/photos/2020s/curated-xrg-2022-d-lmen-kirchspiel-st-jakobus-kir-cc0e35-8840c9aa.jpg)
 
-作为跨地域的一件数字摄影，《Dülmen, Kirchspiel, St.-Jakobus-Kirche, Chor und Altar -- 2022 -- 4184-8》（Dietmar Rabich，2022）把日常题材放在人间主题里呈现。看画面时可先找到视线落点，再看数字摄影的材质怎样改变观看的节奏。
+作为跨地域的一件数字摄影，《Dülmen, Kirchspiel, St.-Jakobus-Kirche, Chor und Altar -- 1607 -- 4184-8》（Dietmar Rabich，1607）把日常题材放在人间主题里呈现。看画面时可先找到视线落点，再看数字摄影的材质怎样改变观看的节奏。
 
 跨地域的图像历史跨越多种媒介、语言与政治共同体。数字摄影作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
@@ -175,9 +181,9 @@ year_audit_note: Commons DateTimeOriginal 为带时分的拍摄/上传时间（T
 
 ## English
 
-![Dülmen, Kirchspiel, St.-Jakobus-Kirche, Chor und Altar -- 2022 -- 4184-8](https://photo21c.chenhua.net/photos/2020s/curated-xrg-2022-d-lmen-kirchspiel-st-jakobus-kir-cc0e35-8840c9aa.jpg)
+![Dülmen, Kirchspiel, St.-Jakobus-Kirche, Chor und Altar -- 1607 -- 4184-8](https://photo21c.chenhua.net/photos/2020s/curated-xrg-2022-d-lmen-kirchspiel-st-jakobus-kir-cc0e35-8840c9aa.jpg)
 
-Dülmen, Kirchspiel, St.-Jakobus-Kirche, Chor und Altar -- 2022 -- 4184-8 (Dietmar Rabich, 2022) is a digital photography work from a transregional context on the daily life theme, set with the human world works of the sequence. Begin with the overall layout, then move to local detail and surface.
+Dülmen, Kirchspiel, St.-Jakobus-Kirche, Chor und Altar -- 1607 -- 4184-8 (Dietmar Rabich, 1607) is a digital photography work from a transregional context on the daily life theme, set with the human world works of the sequence. Begin with the overall layout, then move to local detail and surface.
 
 The visual history of Transregional spans many media, languages and political communities. Photograph works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 

@@ -153,9 +153,9 @@ commons_verification:
   description: 'TMS ID: 23811 TMS Object Number: 018259-C Universal Unique Identifier (UUID): 4130c340-8d02-0136-5e78-139ee5b1ca68'
 detemplate_round: 45
 detemplate_date: '2026-12-31'
-year_audit_round: 45
-year_audit_class: matched_creation_year
-year_audit_note: 年份与 Commons 文件页著的 1938-06 一致。
+year_audit_round: 46
+year_audit_class: verified_plain
+year_audit_note: 年份与来源著录的创作年份一致。
 ---
 
 ## 中文

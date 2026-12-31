@@ -165,9 +165,9 @@ commons_verification:
     Library Digi'
 detemplate_round: 45
 detemplate_date: '2026-12-31'
-year_audit_round: 45
-year_audit_class: matched_creation_year
-year_audit_note: 年份与 Commons 文件页著的 1914 一致。
+year_audit_round: 46
+year_audit_class: verified_plain
+year_audit_note: 年份与来源著录的创作年份一致。
 ---
 
 ## 中文

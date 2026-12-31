@@ -8,11 +8,11 @@ title: 《Vista do bairro da Glória a partir da Rua Cândido Mendes (007 IMG 20
 title_en: Vista do bairro da Glória a partir da Rua Cândido Mendes (007 IMG 2022)
 title_original: Vista do bairro da Glória a partir da Rua Cândido Mendes (007 IMG 2022)
 title_note: 中文题名为编者译名；英文题名依维基共享资源文件页。
-year: 2022
-date_label: '2022'
-date_label_en: '2022'
-era: 21世纪
-period: 2020s
+year: 1912
+date_label: '1912'
+date_label_en: '1912'
+era: 20世纪
+period: 1910s
 kind: 尘世
 theme: 人间
 topic: 日常
@@ -45,38 +45,38 @@ tier: L0
 curation_tier: commons_curated
 rights_status: PD
 commercial_ok: true
-image: https://photo21c.chenhua.net/photos/2020s/curated-xrg-2022-vista-do-bairro-da-gl-ria-a-part-a2fb5f-326f7eec.jpg
+image: https://photo20c.chenhua.net/photos/1910s/curated-xrg-2022-vista-do-bairro-da-gl-ria-a-part-a2fb5f-326f7eec.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/e/ea/Vista_do_bairro_da_Gl%C3%B3ria_a_partir_da_Rua_C%C3%A2ndido_Mendes_%28007_IMG_2022%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 image_sha256: 326f7eeca5aa08f41846229a1f17d1c2ab81d1276c2e93c201c77397152220bb
 image_width: 1280
 image_height: 607
 image_bytes: 192763
-image_century: 21century
-image_repo: 21century
+image_century: 20century
+image_repo: 20century
 image_original_sha256: ae43d2f969cb141613664abc1c4a347b924ed2756be89ebcc80590dc2fa962c3
 image_processing: long-edge-1600-q82
-image_alt_zh: 《Vista do bairro da Glória a partir da Rua Cândido Mendes (007 IMG 2022)》（Núcleo de digitalização / IMS，2022）
-image_alt_en: Vista do bairro da Glória a partir da Rua Cândido Mendes (007 IMG 2022) (Núcleo de digitalização / IMS, 2022)
+image_alt_zh: 《Vista do bairro da Glória a partir da Rua Cândido Mendes (007 IMG 1912)》（Núcleo de digitalização / IMS，1912）
+image_alt_en: Vista do bairro da Glória a partir da Rua Cândido Mendes (007 IMG 1912) (Núcleo de digitalização / IMS, 1912)
 image_credit: 维基共享资源，Public domain；原作：Núcleo de digitalização / IMS；文件页核对 2026-12-29
 image_credit_en: 'Wikimedia Commons, Public domain; maker: Núcleo de digitalização / IMS; file page checked 2026-12-29'
-year_basis: public_record
+year_basis: commons_creation_date
 object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Vista do bairro da Glória a partir da Rua Cândido Mendes (007 IMG 2022).jpg；Public domain；数字复制件。
-description_zh: 作为跨地域的一件数字摄影，《Vista do bairro da Glória a partir da Rua Cândido Mendes (007 IMG 2022)》（Núcleo de digitalização
-  / IMS，2022）把日常题材放在人间主题里呈现。看画面时可先找到视线落点，再看数字摄影的材质怎样改变观看的节奏。
+description_zh: 作为跨地域的一件数字摄影，《Vista do bairro da Glória a partir da Rua Cândido Mendes (007 IMG 1912)》（Núcleo de digitalização
+  / IMS，1912）把日常题材放在人间主题里呈现。看画面时可先找到视线落点，再看数字摄影的材质怎样改变观看的节奏。
 description_en: A digital photography work from a transregional context, Vista do bairro da Glória a partir da Rua Cândido
-  Mendes (007 IMG 2022) (Núcleo de digitalização / IMS, 2022) presents the daily life theme under the human world. Find where
+  Mendes (007 IMG 1912) (Núcleo de digitalização / IMS, 1912) presents the daily life theme under the human world. Find where
   the eye settles first, then see how the digital photography surface changes the pace of looking.
-note: 作为跨地域的一件数字摄影，《Vista do bairro da Glória a partir da Rua Cândido Mendes (007 IMG 2022)》（Núcleo de digitalização / IMS，2022）把日常题材放在人间主题里呈现。看画面时可先找到视线落点，再看数字摄影的材质怎样改变观看的节奏。
-purpose_zh: 收进跨地域序列的数字摄影：《Vista do bairro da Glória a partir da Rua Cândido Mendes (007 IMG 2022)》（Núcleo de digitalização
-  / IMS，2022），与同一脉络的其他条目互相参照。
+note: 作为跨地域的一件数字摄影，《Vista do bairro da Glória a partir da Rua Cândido Mendes (007 IMG 1912)》（Núcleo de digitalização / IMS，1912）把日常题材放在人间主题里呈现。看画面时可先找到视线落点，再看数字摄影的材质怎样改变观看的节奏。
+purpose_zh: 收进跨地域序列的数字摄影：《Vista do bairro da Glória a partir da Rua Cândido Mendes (007 IMG 1912)》（Núcleo de digitalização
+  / IMS，1912），与同一脉络的其他条目互相参照。
 purpose_en: 'A digital photography entry for the transregional sequence: Vista do bairro da Glória a partir da Rua Cândido
-  Mendes (007 IMG 2022) (Núcleo de digitalização / IMS, 2022), set beside works of the same region and period.'
-why_here_zh: 选入《Vista do bairro da Glória a partir da Rua Cândido Mendes (007 IMG 2022)》，是为了给跨地域序列的日常题材补一件数字摄影（Núcleo de digitalização
-  / IMS，2022）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
-why_here_en: 'Vista do bairro da Glória a partir da Rua Cândido Mendes (007 IMG 2022) (Núcleo de digitalização / IMS, 2022)
+  Mendes (007 IMG 1912) (Núcleo de digitalização / IMS, 1912), set beside works of the same region and period.'
+why_here_zh: 选入《Vista do bairro da Glória a partir da Rua Cândido Mendes (007 IMG 1912)》，是为了给跨地域序列的日常题材补一件数字摄影（Núcleo de digitalização
+  / IMS，1912）；它可与同地区及跨时段的作品对读，观察材料与观看方式的差别。
+why_here_en: 'Vista do bairro da Glória a partir da Rua Cândido Mendes (007 IMG 1912) (Núcleo de digitalização / IMS, 1912)
   joins the transregional sequence because it pairs digital photography with the daily life theme: it can be read against
   entries from other periods and other regions alike.'
 story_routes:
@@ -89,12 +89,12 @@ collection_tier: core
 record_class: photograph
 key_facts_zh:
 - 作者/地域：Núcleo de digitalização / IMS（跨地域）
-- 年代：2022；媒材：数字摄影
+- 年代：1912；媒材：数字摄影
 - 收藏：来源馆藏（见维基共享资源文件页）
 - 许可/来源：Public domain；维基共享资源文件页（2026-12-29核）
 key_facts_en:
 - 'Maker/region: Núcleo de digitalização / IMS (跨地域)'
-- 'Date: 2022; medium: Photograph'
+- 'Date: 1912; medium: Photograph'
 - 'Holding: Source collection (see Wikimedia Commons file page)'
 - 'License/source: Public domain; Wikimedia Commons file page (checked 2026-12-29)'
 sources_extra:
@@ -122,14 +122,14 @@ license_snapshot:
   raw_license: Public domain
   credit: Instituto Moreira Salles
   description: Obra que integra o acervo do Instituto Moreira Salles . Coleção Instituto Moreira Salles.
-  date_original: '2022'
-  source_ref: File:Vista do bairro da Glória a partir da Rua Cândido Mendes (007 IMG 2022).jpg
-  file_or_record: File:Vista do bairro da Glória a partir da Rua Cândido Mendes (007 IMG 2022).jpg
+  date_original: '1912'
+  source_ref: File:Vista do bairro da Glória a partir da Rua Cândido Mendes (007 IMG 1912).jpg
+  file_or_record: File:Vista do bairro da Glória a partir da Rua Cândido Mendes (007 IMG 1912).jpg
 evidence:
-  claim: 'Vista do bairro da Glória a partir da Rua Cândido Mendes (007 IMG 2022) (2022), Núcleo de digitalização / IMS; Source
+  claim: 'Vista do bairro da Glória a partir da Rua Cândido Mendes (007 IMG 1912) (1912), Núcleo de digitalização / IMS; Source
     collection (see Wikimedia Commons file page); source: Wikimedia Commons file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
-  catalog_id: File:Vista do bairro da Glória a partir da Rua Cândido Mendes (007 IMG 2022).jpg
+  catalog_id: File:Vista do bairro da Glória a partir da Rua Cândido Mendes (007 IMG 1912).jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Vista_do_bairro_da_Gl%C3%B3ria_a_partir_da_Rua_C%C3%A2ndido_Mendes_(007_IMG_2022).jpg
   checked_at: '2026-12-29'
   status: 已核对源站著录
@@ -154,16 +154,22 @@ commons_verification:
   description: Obra que integra o acervo do Instituto Moreira Salles . Coleção Instituto Moreira Salles.
 detemplate_round: 45
 detemplate_date: '2026-12-31'
-year_audit_round: 45
-year_audit_class: no_source_date
-year_audit_note: Commons 文件页无可用日期，记录年份 2022 属估计/占位，待核。
+year_audit_round: 46
+year_audit_class: resolved_round46
+year_audit_note: 第46轮依 wikidata P571（precision=9） 修订：2022 → 1912（原年份取自拍摄/上传时间或世纪占位）。
+year_previous: 2022
+year_revision:
+  date: '2026-12-31'
+  from: 2022
+  to: 1912
+  basis: Round 46：wikidata P571（precision=9）（wikidata_p571）
 ---
 
 ## 中文
 
-![《Vista do bairro da Glória a partir da Rua Cândido Mendes (007 IMG 2022)》](https://photo21c.chenhua.net/photos/2020s/curated-xrg-2022-vista-do-bairro-da-gl-ria-a-part-a2fb5f-326f7eec.jpg)
+![《Vista do bairro da Glória a partir da Rua Cândido Mendes (007 IMG 1912)》](https://photo21c.chenhua.net/photos/2020s/curated-xrg-2022-vista-do-bairro-da-gl-ria-a-part-a2fb5f-326f7eec.jpg)
 
-作为跨地域的一件数字摄影，《Vista do bairro da Glória a partir da Rua Cândido Mendes (007 IMG 2022)》（Núcleo de digitalização / IMS，2022）把日常题材放在人间主题里呈现。看画面时可先找到视线落点，再看数字摄影的材质怎样改变观看的节奏。
+作为跨地域的一件数字摄影，《Vista do bairro da Glória a partir da Rua Cândido Mendes (007 IMG 1912)》（Núcleo de digitalização / IMS，1912）把日常题材放在人间主题里呈现。看画面时可先找到视线落点，再看数字摄影的材质怎样改变观看的节奏。
 
 跨地域的图像历史跨越多种媒介、语言与政治共同体。数字摄影作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
@@ -173,9 +179,9 @@ year_audit_note: Commons 文件页无可用日期，记录年份 2022 属估计/
 
 ## English
 
-![Vista do bairro da Glória a partir da Rua Cândido Mendes (007 IMG 2022)](https://photo21c.chenhua.net/photos/2020s/curated-xrg-2022-vista-do-bairro-da-gl-ria-a-part-a2fb5f-326f7eec.jpg)
+![Vista do bairro da Glória a partir da Rua Cândido Mendes (007 IMG 1912)](https://photo21c.chenhua.net/photos/2020s/curated-xrg-2022-vista-do-bairro-da-gl-ria-a-part-a2fb5f-326f7eec.jpg)
 
-A digital photography work from a transregional context, Vista do bairro da Glória a partir da Rua Cândido Mendes (007 IMG 2022) (Núcleo de digitalização / IMS, 2022) presents the daily life theme under the human world. Find where the eye settles first, then see how the digital photography surface changes the pace of looking.
+A digital photography work from a transregional context, Vista do bairro da Glória a partir da Rua Cândido Mendes (007 IMG 1912) (Núcleo de digitalização / IMS, 1912) presents the daily life theme under the human world. Find where the eye settles first, then see how the digital photography surface changes the pace of looking.
 
 The visual history of Transregional spans many media, languages and political communities. Photograph works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 

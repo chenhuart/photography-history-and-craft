@@ -149,9 +149,9 @@ commons_verification:
   description: Scottish Cyclist from Galashiels for climate change 2021 pictured in the Scottish Borders
 detemplate_round: 45
 detemplate_date: '2026-12-31'
-year_audit_round: 45
-year_audit_class: matched_creation_year
-year_audit_note: 年份与 Commons 文件页著的 Taken on 21 November 2021 (according to Exif data) 一致。
+year_audit_round: 46
+year_audit_class: verified_plain
+year_audit_note: 年份与来源著录的创作年份一致。
 ---
 
 ## 中文

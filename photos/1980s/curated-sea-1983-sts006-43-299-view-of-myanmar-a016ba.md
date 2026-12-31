@@ -152,10 +152,9 @@ commons_verification:
   description: View of Myanmar taken during STS-6.
 detemplate_round: 45
 detemplate_date: '2026-12-31'
-year_audit_round: 45
-year_audit_class: matched_with_time
-year_audit_note: Commons DateTimeOriginal 为带时分的拍摄/上传时间（between 4 April 1983 and 9 April 1983date QS:P,+1983-04-00T00:00:00Z/10,P1319,+1），记录年份
-  1983 疑取自该日期；创作年代待核。
+year_audit_round: 46
+year_audit_class: verified_qs_date
+year_audit_note: Commons 日期为结构化日期（Wikidata P571，精确到年），不带时分，年份可信。
 ---
 
 ## 中文

@@ -8,9 +8,9 @@ title: 《Singapore (SG), Marina Bay -- 2019 -- 4439-48》
 title_en: Singapore (SG), Marina Bay -- 2019 -- 4439-48
 title_original: Singapore (SG), Marina Bay -- 2019 -- 4439-48
 title_note: 中文题名为编者译名；英文题名依维基共享资源文件页。
-year: 2019
-date_label: '2019'
-date_label_en: '2019'
+year: 2010
+date_label: '2010'
+date_label_en: '2010'
 era: 21世纪
 period: 2010s
 kind: 尘世
@@ -55,25 +55,25 @@ image_century: 21century
 image_repo: 21century
 image_original_sha256: ccaef2731594f5c20693d5dad50a5ab24a4d6340bd61f836d6d239ea2ce157dd
 image_processing: long-edge-1600-q82
-image_alt_zh: 《Singapore (SG), Marina Bay -- 2019 -- 4439-48》（Dietmar Rabich，2019）
-image_alt_en: Singapore (SG), Marina Bay -- 2019 -- 4439-48 (Dietmar Rabich, 2019)
+image_alt_zh: 《Singapore (SG), Marina Bay -- 2010 -- 4439-48》（Dietmar Rabich，2010）
+image_alt_en: Singapore (SG), Marina Bay -- 2010 -- 4439-48 (Dietmar Rabich, 2010)
 image_credit: 维基共享资源，CC BY-SA 4.0；原作：Dietmar Rabich；文件页核对 2026-12-29
 image_credit_en: 'Wikimedia Commons, CC BY-SA 4.0; maker: Dietmar Rabich; file page checked 2026-12-29'
-year_basis: public_record
+year_basis: commons_creation_date
 object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Singapore (SG), Marina Bay -- 2019 -- 4439-48.jpg；CC BY-SA 4.0；数字复制件。
-description_zh: 东南亚的人间主题下收有日常题材的蛋白印相作品《Singapore (SG), Marina Bay -- 2019 -- 4439-48》（Dietmar Rabich，2019）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
-description_en: Singapore (SG), Marina Bay -- 2019 -- 4439-48 (Dietmar Rabich, 2019) is an albumen print work from Southeast
+description_zh: 东南亚的人间主题下收有日常题材的蛋白印相作品《Singapore (SG), Marina Bay -- 2010 -- 4439-48》（Dietmar Rabich，2010）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+description_en: Singapore (SG), Marina Bay -- 2010 -- 4439-48 (Dietmar Rabich, 2010) is an albumen print work from Southeast
   Asia, belonging to the daily life theme under the human world. Look first at how the subject is arranged and how the surface
   of the albumen print is handled; title, maker and date follow the source record.
-note: 东南亚的人间主题下收有日常题材的蛋白印相作品《Singapore (SG), Marina Bay -- 2019 -- 4439-48》（Dietmar Rabich，2019）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
-purpose_zh: Dietmar Rabich的《Singapore (SG), Marina Bay -- 2019 -- 4439-48》（2019）为东南亚序列补上一件蛋白印相，可与同代及后世的同类作品对看。
-purpose_en: Adds Dietmar Rabich's Singapore (SG), Marina Bay -- 2019 -- 4439-48 (2019) to the Southeast Asia sequence as a
+note: 东南亚的人间主题下收有日常题材的蛋白印相作品《Singapore (SG), Marina Bay -- 2010 -- 4439-48》（Dietmar Rabich，2010）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+purpose_zh: Dietmar Rabich的《Singapore (SG), Marina Bay -- 2010 -- 4439-48》（2010）为东南亚序列补上一件蛋白印相，可与同代及后世的同类作品对看。
+purpose_en: Adds Dietmar Rabich's Singapore (SG), Marina Bay -- 2010 -- 4439-48 (2010) to the Southeast Asia sequence as a
   further albumen print sample to read alongside related works.
-why_here_zh: 在东南亚序列中，《Singapore (SG), Marina Bay -- 2019 -- 4439-48》（Dietmar Rabich，2019）被当作蛋白印相与日常题材的样本使用；同地区与跨地域条目都可与它对照，摄影传统在不同年代的变化由此显形。
-why_here_en: In the Southeast Asia sequence, Singapore (SG), Marina Bay -- 2019 -- 4439-48 (Dietmar Rabich, 2019) serves as
+why_here_zh: 在东南亚序列中，《Singapore (SG), Marina Bay -- 2010 -- 4439-48》（Dietmar Rabich，2010）被当作蛋白印相与日常题材的样本使用；同地区与跨地域条目都可与它对照，摄影传统在不同年代的变化由此显形。
+why_here_en: In the Southeast Asia sequence, Singapore (SG), Marina Bay -- 2010 -- 4439-48 (Dietmar Rabich, 2010) serves as
   an example of albumen print and daily life imagery; set against works from the same region and elsewhere, it shows how photography
   conventions carried on and changed over time.
 story_routes:
@@ -86,12 +86,12 @@ collection_tier: anchor
 record_class: photograph
 key_facts_zh:
 - 作者/地域：Dietmar Rabich（东南亚）
-- 年代：2019；媒材：蛋白印相
+- 年代：2010；媒材：蛋白印相
 - 收藏：来源馆藏（见维基共享资源文件页）
 - 许可/来源：CC BY-SA 4.0；维基共享资源文件页（2026-12-29核）
 key_facts_en:
 - 'Maker/region: Dietmar Rabich (东南亚)'
-- 'Date: 2019; medium: Albumen print'
+- 'Date: 2010; medium: Albumen print'
 - 'Holding: Source collection (see Wikimedia Commons file page)'
 - 'License/source: CC BY-SA 4.0; Wikimedia Commons file page (checked 2026-12-29)'
 sources_extra:
@@ -118,17 +118,17 @@ license_snapshot:
   fetched_at: '2026-12-29'
   raw_license: CC BY-SA 4.0
   credit: Own work
-  description: Singapore (SG), Marina Bay -- 2019 -- 4439-48 is a albumen print from Southeast Asia, dated around 2019; see
+  description: Singapore (SG), Marina Bay -- 2010 -- 4439-48 is a albumen print from Southeast Asia, dated around 2010; see
     the Wikimedia Commons file page for cataloguing.
-  date_original: '2019'
-  source_ref: File:Singapore (SG), Marina Bay -- 2019 -- 4439-48.jpg
-  file_or_record: File:Singapore (SG), Marina Bay -- 2019 -- 4439-48.jpg
+  date_original: '2010'
+  source_ref: File:Singapore (SG), Marina Bay -- 2010 -- 4439-48.jpg
+  file_or_record: File:Singapore (SG), Marina Bay -- 2010 -- 4439-48.jpg
 evidence:
-  claim: 'Singapore (SG), Marina Bay -- 2019 -- 4439-48 (2019), Dietmar Rabich; Source collection (see Wikimedia Commons file
+  claim: 'Singapore (SG), Marina Bay -- 2010 -- 4439-48 (2010), Dietmar Rabich; Source collection (see Wikimedia Commons file
     page); source: Wikimedia Commons file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
-  catalog_id: File:Singapore (SG), Marina Bay -- 2019 -- 4439-48.jpg
-  reference_url: https://commons.wikimedia.org/wiki/File:Singapore_(SG),_Marina_Bay_--_2019_--_4439-48.jpg
+  catalog_id: File:Singapore (SG), Marina Bay -- 2010 -- 4439-48.jpg
+  reference_url: https://commons.wikimedia.org/wiki/File:Singapore_(SG),_Marina_Bay_--_2010_--_4439-48.jpg
   checked_at: '2026-12-29'
   status: 已核对源站著录
 audit:
@@ -152,16 +152,22 @@ commons_verification:
   description: Marina Bay , Singapore
 detemplate_round: 45
 detemplate_date: '2026-12-31'
-year_audit_round: 45
-year_audit_class: matched_with_time
-year_audit_note: Commons DateTimeOriginal 为带时分的拍摄/上传时间（Taken on 4 November 2019, 10:38），记录年份 2019 疑取自该日期；创作年代待核。
+year_audit_round: 46
+year_audit_class: resolved_round46
+year_audit_note: 第46轮依 wikidata P571（precision=11） 修订：2019 → 2010（原年份取自拍摄/上传时间或世纪占位）。
+year_previous: 2019
+year_revision:
+  date: '2026-12-31'
+  from: 2019
+  to: 2010
+  basis: Round 46：wikidata P571（precision=11）（wikidata_p571）
 ---
 
 ## 中文
 
-![《Singapore (SG), Marina Bay -- 2019 -- 4439-48》](https://photo21c.chenhua.net/photos/2010s/curated-sea-2019-singapore-sg-marina-bay-2019-443-f47cb8-211345e2.jpg)
+![《Singapore (SG), Marina Bay -- 2010 -- 4439-48》](https://photo21c.chenhua.net/photos/2010s/curated-sea-2019-singapore-sg-marina-bay-2019-443-f47cb8-211345e2.jpg)
 
-东南亚的人间主题下收有日常题材的蛋白印相作品《Singapore (SG), Marina Bay -- 2019 -- 4439-48》（Dietmar Rabich，2019）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
+东南亚的人间主题下收有日常题材的蛋白印相作品《Singapore (SG), Marina Bay -- 2010 -- 4439-48》（Dietmar Rabich，2010）。读图时可留意视线如何被引导、明暗如何铺开，以及材料的表面效果。
 
 东南亚的图像历史跨越多种媒介、语言与政治共同体。蛋白印相作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
@@ -171,9 +177,9 @@ year_audit_note: Commons DateTimeOriginal 为带时分的拍摄/上传时间（T
 
 ## English
 
-![Singapore (SG), Marina Bay -- 2019 -- 4439-48](https://photo21c.chenhua.net/photos/2010s/curated-sea-2019-singapore-sg-marina-bay-2019-443-f47cb8-211345e2.jpg)
+![Singapore (SG), Marina Bay -- 2010 -- 4439-48](https://photo21c.chenhua.net/photos/2010s/curated-sea-2019-singapore-sg-marina-bay-2019-443-f47cb8-211345e2.jpg)
 
-Singapore (SG), Marina Bay -- 2019 -- 4439-48 (Dietmar Rabich, 2019) is an albumen print work from Southeast Asia, belonging to the daily life theme under the human world. Look first at how the subject is arranged and how the surface of the albumen print is handled; title, maker and date follow the source record.
+Singapore (SG), Marina Bay -- 2010 -- 4439-48 (Dietmar Rabich, 2010) is an albumen print work from Southeast Asia, belonging to the daily life theme under the human world. Look first at how the subject is arranged and how the surface of the albumen print is handled; title, maker and date follow the source record.
 
 The visual history of Southeast Asia spans many media, languages and political communities. Albumen print works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 

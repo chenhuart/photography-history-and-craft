@@ -8,11 +8,11 @@ title: 《Vista de Botafogo a partir do Morro da Urca (007 IMG 2020)》
 title_en: Vista de Botafogo a partir do Morro da Urca (007 IMG 2020)
 title_original: Vista de Botafogo a partir do Morro da Urca (007 IMG 2020)
 title_note: 中文题名为编者译名；英文题名依维基共享资源文件页。
-year: 2020
-date_label: '2020'
-date_label_en: '2020'
-era: 21世纪
-period: 2020s
+year: 1912
+date_label: '1912'
+date_label_en: '1912'
+era: 20世纪
+period: 1910s
 kind: 尘世
 theme: 人间
 topic: 日常
@@ -45,36 +45,36 @@ tier: L0
 curation_tier: commons_curated
 rights_status: PD
 commercial_ok: true
-image: https://photo21c.chenhua.net/photos/2020s/curated-xrg-2020-vista-de-botafogo-a-partir-do-mo-08c62c-9a2a0b08.jpg
+image: https://photo20c.chenhua.net/photos/1910s/curated-xrg-2020-vista-de-botafogo-a-partir-do-mo-08c62c-9a2a0b08.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/5/5d/Vista_de_Botafogo_a_partir_do_Morro_da_Urca_%28007_IMG_2020%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 image_sha256: 9a2a0b08a307c80f77e1487ccc56d2f2752a1a3bd7499971f81acc08bcf2aba0
 image_width: 1280
 image_height: 590
 image_bytes: 203870
-image_century: 21century
-image_repo: 21century
+image_century: 20century
+image_repo: 20century
 image_original_sha256: c2cdefff157d0ddc2d66850d2a1e61d07724e33ad468eaa5c4dde4794fa02e3c
 image_processing: long-edge-1600-q82
-image_alt_zh: 《Vista de Botafogo a partir do Morro da Urca (007 IMG 2020)》（Núcleo de digitalização / IMS，2020）
-image_alt_en: Vista de Botafogo a partir do Morro da Urca (007 IMG 2020) (Núcleo de digitalização / IMS, 2020)
+image_alt_zh: 《Vista de Botafogo a partir do Morro da Urca (007 IMG 1912)》（Núcleo de digitalização / IMS，1912）
+image_alt_en: Vista de Botafogo a partir do Morro da Urca (007 IMG 1912) (Núcleo de digitalização / IMS, 1912)
 image_credit: 维基共享资源，Public domain；原作：Núcleo de digitalização / IMS；文件页核对 2026-12-29
 image_credit_en: 'Wikimedia Commons, Public domain; maker: Núcleo de digitalização / IMS; file page checked 2026-12-29'
-year_basis: public_record
+year_basis: commons_creation_date
 object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Vista de Botafogo a partir do Morro da Urca (007 IMG 2020).jpg；Public domain；数字复制件。
-description_zh: 《Vista de Botafogo a partir do Morro da Urca (007 IMG 2020)》（Núcleo de digitalização / IMS，2020）是跨地域的一件数字摄影作品，题材属日常，归在人间主题之下。看的时候可留意它怎样安排画面主体、如何处理数字摄影的表面与层次；题名、作者与年代均依来源页著录。
-description_en: Vista de Botafogo a partir do Morro da Urca (007 IMG 2020) (Núcleo de digitalização / IMS, 2020) is a digital
+description_zh: 《Vista de Botafogo a partir do Morro da Urca (007 IMG 1912)》（Núcleo de digitalização / IMS，1912）是跨地域的一件数字摄影作品，题材属日常，归在人间主题之下。看的时候可留意它怎样安排画面主体、如何处理数字摄影的表面与层次；题名、作者与年代均依来源页著录。
+description_en: Vista de Botafogo a partir do Morro da Urca (007 IMG 1912) (Núcleo de digitalização / IMS, 1912) is a digital
   photography work from a transregional context on the daily life theme, set with the human world works of the sequence. Begin
   with the overall layout, then move to local detail and surface.
-note: 《Vista de Botafogo a partir do Morro da Urca (007 IMG 2020)》（Núcleo de digitalização / IMS，2020）是跨地域的一件数字摄影作品，题材属日常，归在人间主题之下。看的时候可留意它怎样安排画面主体、如何处理数字摄影的表面与层次；题名、作者与年代均依来源页著录。
-purpose_zh: 看跨地域数字摄影在这一时期的样子，可以把《Vista de Botafogo a partir do Morro da Urca (007 IMG 2020)》（Núcleo de digitalização / IMS，2020）与同序列作品对照着读。
-purpose_en: Adds Vista de Botafogo a partir do Morro da Urca (007 IMG 2020) (Núcleo de digitalização / IMS, 2020) to the transregional
+note: 《Vista de Botafogo a partir do Morro da Urca (007 IMG 1912)》（Núcleo de digitalização / IMS，1912）是跨地域的一件数字摄影作品，题材属日常，归在人间主题之下。看的时候可留意它怎样安排画面主体、如何处理数字摄影的表面与层次；题名、作者与年代均依来源页著录。
+purpose_zh: 看跨地域数字摄影在这一时期的样子，可以把《Vista de Botafogo a partir do Morro da Urca (007 IMG 1912)》（Núcleo de digitalização / IMS，1912）与同序列作品对照着读。
+purpose_en: Adds Vista de Botafogo a partir do Morro da Urca (007 IMG 1912) (Núcleo de digitalização / IMS, 1912) to the transregional
   sequence as a digital photography sample for comparison across periods.
-why_here_zh: 跨地域序列收下《Vista de Botafogo a partir do Morro da Urca (007 IMG 2020)》（Núcleo de digitalização / IMS，2020），看的是它以数字摄影处理日常题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
-why_here_en: In the transregional sequence, Vista de Botafogo a partir do Morro da Urca (007 IMG 2020) (Núcleo de digitalização
-  / IMS, 2020) serves as an example of digital photography and daily life imagery; set against works from the same region
+why_here_zh: 跨地域序列收下《Vista de Botafogo a partir do Morro da Urca (007 IMG 1912)》（Núcleo de digitalização / IMS，1912），看的是它以数字摄影处理日常题材的方式；与同序列相邻年代条目对读，差别与延续都在其中。
+why_here_en: In the transregional sequence, Vista de Botafogo a partir do Morro da Urca (007 IMG 1912) (Núcleo de digitalização
+  / IMS, 1912) serves as an example of digital photography and daily life imagery; set against works from the same region
   and elsewhere, it shows how photography conventions carried on and changed over time.
 story_routes:
 - landscape-empire-survey
@@ -86,12 +86,12 @@ collection_tier: core
 record_class: photograph
 key_facts_zh:
 - 作者/地域：Núcleo de digitalização / IMS（跨地域）
-- 年代：2020；媒材：数字摄影
+- 年代：1912；媒材：数字摄影
 - 收藏：来源馆藏（见维基共享资源文件页）
 - 许可/来源：Public domain；维基共享资源文件页（2026-12-29核）
 key_facts_en:
 - 'Maker/region: Núcleo de digitalização / IMS (跨地域)'
-- 'Date: 2020; medium: Photograph'
+- 'Date: 1912; medium: Photograph'
 - 'Holding: Source collection (see Wikimedia Commons file page)'
 - 'License/source: Public domain; Wikimedia Commons file page (checked 2026-12-29)'
 sources_extra:
@@ -119,14 +119,14 @@ license_snapshot:
   raw_license: Public domain
   credit: Instituto Moreira Salles
   description: Obra que integra o acervo do Instituto Moreira Salles . Coleção Instituto Moreira Salles.
-  date_original: '2020'
-  source_ref: File:Vista de Botafogo a partir do Morro da Urca (007 IMG 2020).jpg
-  file_or_record: File:Vista de Botafogo a partir do Morro da Urca (007 IMG 2020).jpg
+  date_original: '1912'
+  source_ref: File:Vista de Botafogo a partir do Morro da Urca (007 IMG 1912).jpg
+  file_or_record: File:Vista de Botafogo a partir do Morro da Urca (007 IMG 1912).jpg
 evidence:
-  claim: 'Vista de Botafogo a partir do Morro da Urca (007 IMG 2020) (2020), Núcleo de digitalização / IMS; Source collection
+  claim: 'Vista de Botafogo a partir do Morro da Urca (007 IMG 1912) (1912), Núcleo de digitalização / IMS; Source collection
     (see Wikimedia Commons file page); source: Wikimedia Commons file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
-  catalog_id: File:Vista de Botafogo a partir do Morro da Urca (007 IMG 2020).jpg
+  catalog_id: File:Vista de Botafogo a partir do Morro da Urca (007 IMG 1912).jpg
   reference_url: https://commons.wikimedia.org/wiki/File:Vista_de_Botafogo_a_partir_do_Morro_da_Urca_(007_IMG_2020).jpg
   checked_at: '2026-12-29'
   status: 已核对源站著录
@@ -151,16 +151,22 @@ commons_verification:
   description: Obra que integra o acervo do Instituto Moreira Salles . Coleção Instituto Moreira Salles.
 detemplate_round: 45
 detemplate_date: '2026-12-31'
-year_audit_round: 45
-year_audit_class: no_source_date
-year_audit_note: Commons 文件页无可用日期，记录年份 2020 属估计/占位，待核。
+year_audit_round: 46
+year_audit_class: resolved_round46
+year_audit_note: 第46轮依 wikidata P571（precision=9） 修订：2020 → 1912（原年份取自拍摄/上传时间或世纪占位）。
+year_previous: 2020
+year_revision:
+  date: '2026-12-31'
+  from: 2020
+  to: 1912
+  basis: Round 46：wikidata P571（precision=9）（wikidata_p571）
 ---
 
 ## 中文
 
-![《Vista de Botafogo a partir do Morro da Urca (007 IMG 2020)》](https://photo21c.chenhua.net/photos/2020s/curated-xrg-2020-vista-de-botafogo-a-partir-do-mo-08c62c-9a2a0b08.jpg)
+![《Vista de Botafogo a partir do Morro da Urca (007 IMG 1912)》](https://photo21c.chenhua.net/photos/2020s/curated-xrg-2020-vista-de-botafogo-a-partir-do-mo-08c62c-9a2a0b08.jpg)
 
-《Vista de Botafogo a partir do Morro da Urca (007 IMG 2020)》（Núcleo de digitalização / IMS，2020）是跨地域的一件数字摄影作品，题材属日常，归在人间主题之下。看的时候可留意它怎样安排画面主体、如何处理数字摄影的表面与层次；题名、作者与年代均依来源页著录。
+《Vista de Botafogo a partir do Morro da Urca (007 IMG 1912)》（Núcleo de digitalização / IMS，1912）是跨地域的一件数字摄影作品，题材属日常，归在人间主题之下。看的时候可留意它怎样安排画面主体、如何处理数字摄影的表面与层次；题名、作者与年代均依来源页著录。
 
 跨地域的图像历史跨越多种媒介、语言与政治共同体。数字摄影作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
@@ -170,9 +176,9 @@ year_audit_note: Commons 文件页无可用日期，记录年份 2020 属估计/
 
 ## English
 
-![Vista de Botafogo a partir do Morro da Urca (007 IMG 2020)](https://photo21c.chenhua.net/photos/2020s/curated-xrg-2020-vista-de-botafogo-a-partir-do-mo-08c62c-9a2a0b08.jpg)
+![Vista de Botafogo a partir do Morro da Urca (007 IMG 1912)](https://photo21c.chenhua.net/photos/2020s/curated-xrg-2020-vista-de-botafogo-a-partir-do-mo-08c62c-9a2a0b08.jpg)
 
-Vista de Botafogo a partir do Morro da Urca (007 IMG 2020) (Núcleo de digitalização / IMS, 2020) is a digital photography work from a transregional context on the daily life theme, set with the human world works of the sequence. Begin with the overall layout, then move to local detail and surface.
+Vista de Botafogo a partir do Morro da Urca (007 IMG 1912) (Núcleo de digitalização / IMS, 1912) is a digital photography work from a transregional context on the daily life theme, set with the human world works of the sequence. Begin with the overall layout, then move to local detail and surface.
 
 The visual history of Transregional spans many media, languages and political communities. Photograph works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 

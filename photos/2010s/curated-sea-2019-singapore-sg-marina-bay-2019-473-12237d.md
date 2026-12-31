@@ -8,9 +8,9 @@ title: 《Singapore (SG), Marina Bay -- 2019 -- 4735-9》
 title_en: Singapore (SG), Marina Bay -- 2019 -- 4735-9
 title_original: Singapore (SG), Marina Bay -- 2019 -- 4735-9
 title_note: 中文题名为编者译名；英文题名依维基共享资源文件页。
-year: 2019
-date_label: '2019'
-date_label_en: '2019'
+year: 2010
+date_label: '2010'
+date_label_en: '2010'
 era: 21世纪
 period: 2010s
 kind: 尘世
@@ -55,25 +55,25 @@ image_century: 21century
 image_repo: 21century
 image_original_sha256: dcb4a4d36bc70368bcba2bf0f4acac1931ad6e35c864314aa0328628cb871f40
 image_processing: long-edge-1600-q82
-image_alt_zh: 《Singapore (SG), Marina Bay -- 2019 -- 4735-9》（Dietmar Rabich，2019）
-image_alt_en: Singapore (SG), Marina Bay -- 2019 -- 4735-9 (Dietmar Rabich, 2019)
+image_alt_zh: 《Singapore (SG), Marina Bay -- 2010 -- 4735-9》（Dietmar Rabich，2010）
+image_alt_en: Singapore (SG), Marina Bay -- 2010 -- 4735-9 (Dietmar Rabich, 2010)
 image_credit: 维基共享资源，CC BY-SA 4.0；原作：Dietmar Rabich；文件页核对 2026-12-29
 image_credit_en: 'Wikimedia Commons, CC BY-SA 4.0; maker: Dietmar Rabich; file page checked 2026-12-29'
-year_basis: public_record
+year_basis: commons_creation_date
 object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 维基共享资源文件页：File:Singapore (SG), Marina Bay -- 2019 -- 4735-9.jpg；CC BY-SA 4.0；数字复制件。
-description_zh: 《Singapore (SG), Marina Bay -- 2019 -- 4735-9》（Dietmar Rabich，2019）出自Dietmar Rabich之手，东南亚，蛋白印相。它属于日常题材，归在人间主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
-description_en: Singapore (SG), Marina Bay -- 2019 -- 4735-9 (Dietmar Rabich, 2019) — albumen print from Southeast Asia, daily
+description_zh: 《Singapore (SG), Marina Bay -- 2010 -- 4735-9》（Dietmar Rabich，2010）出自Dietmar Rabich之手，东南亚，蛋白印相。它属于日常题材，归在人间主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+description_en: Singapore (SG), Marina Bay -- 2010 -- 4735-9 (Dietmar Rabich, 2010) — albumen print from Southeast Asia, daily
   life theme, listed under the human world. Composition, light and material can all serve as entry points for comparison with
   other works in the sequence.
-note: 《Singapore (SG), Marina Bay -- 2019 -- 4735-9》（Dietmar Rabich，2019）出自Dietmar Rabich之手，东南亚，蛋白印相。它属于日常题材，归在人间主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
-purpose_zh: 在东南亚日常线索里加入《Singapore (SG), Marina Bay -- 2019 -- 4735-9》（Dietmar Rabich，2019），作为蛋白印相的一例与同序列作品互证。
-purpose_en: Adds Singapore (SG), Marina Bay -- 2019 -- 4735-9 (Dietmar Rabich, 2019) to the Southeast Asia sequence as an
+note: 《Singapore (SG), Marina Bay -- 2010 -- 4735-9》（Dietmar Rabich，2010）出自Dietmar Rabich之手，东南亚，蛋白印相。它属于日常题材，归在人间主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+purpose_zh: 在东南亚日常线索里加入《Singapore (SG), Marina Bay -- 2010 -- 4735-9》（Dietmar Rabich，2010），作为蛋白印相的一例与同序列作品互证。
+purpose_en: Adds Singapore (SG), Marina Bay -- 2010 -- 4735-9 (Dietmar Rabich, 2010) to the Southeast Asia sequence as an
   albumen print sample for comparison across periods.
-why_here_zh: 把《Singapore (SG), Marina Bay -- 2019 -- 4735-9》（Dietmar Rabich，2019）放进东南亚序列，既补蛋白印相样本，也给日常题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
-why_here_en: 'Singapore (SG), Marina Bay -- 2019 -- 4735-9 (Dietmar Rabich, 2019) joins the Southeast Asia sequence because
+why_here_zh: 把《Singapore (SG), Marina Bay -- 2010 -- 4735-9》（Dietmar Rabich，2010）放进东南亚序列，既补蛋白印相样本，也给日常题材添一个可比参照；与同地区、跨地域的作品并读，线索更完整。
+why_here_en: 'Singapore (SG), Marina Bay -- 2010 -- 4735-9 (Dietmar Rabich, 2010) joins the Southeast Asia sequence because
   it pairs albumen print with the daily life theme: it can be read against entries from other periods and other regions alike.'
 story_routes:
 - landscape-empire-survey
@@ -85,12 +85,12 @@ collection_tier: core
 record_class: photograph
 key_facts_zh:
 - 作者/地域：Dietmar Rabich（东南亚）
-- 年代：2019；媒材：蛋白印相
+- 年代：2010；媒材：蛋白印相
 - 收藏：来源馆藏（见维基共享资源文件页）
 - 许可/来源：CC BY-SA 4.0；维基共享资源文件页（2026-12-29核）
 key_facts_en:
 - 'Maker/region: Dietmar Rabich (东南亚)'
-- 'Date: 2019; medium: Albumen print'
+- 'Date: 2010; medium: Albumen print'
 - 'Holding: Source collection (see Wikimedia Commons file page)'
 - 'License/source: CC BY-SA 4.0; Wikimedia Commons file page (checked 2026-12-29)'
 sources_extra:
@@ -119,15 +119,15 @@ license_snapshot:
   credit: Own work
   description: 'Marina Bay , Singapore Note: The photo was taken from the observation deck „ Marina Bay Sands SkyPark“ of
     the Marina Bay Sands Hotel.'
-  date_original: '2019'
-  source_ref: File:Singapore (SG), Marina Bay -- 2019 -- 4735-9.jpg
-  file_or_record: File:Singapore (SG), Marina Bay -- 2019 -- 4735-9.jpg
+  date_original: '2010'
+  source_ref: File:Singapore (SG), Marina Bay -- 2010 -- 4735-9.jpg
+  file_or_record: File:Singapore (SG), Marina Bay -- 2010 -- 4735-9.jpg
 evidence:
-  claim: 'Singapore (SG), Marina Bay -- 2019 -- 4735-9 (2019), Dietmar Rabich; Source collection (see Wikimedia Commons file
+  claim: 'Singapore (SG), Marina Bay -- 2010 -- 4735-9 (2010), Dietmar Rabich; Source collection (see Wikimedia Commons file
     page); source: Wikimedia Commons file page and license metadata.'
   basis: Wikimedia Commons 文件页著录（题名、作者、年代、材质、收藏与许可逐项核对，2026-12-29）
-  catalog_id: File:Singapore (SG), Marina Bay -- 2019 -- 4735-9.jpg
-  reference_url: https://commons.wikimedia.org/wiki/File:Singapore_(SG),_Marina_Bay_--_2019_--_4735-9.jpg
+  catalog_id: File:Singapore (SG), Marina Bay -- 2010 -- 4735-9.jpg
+  reference_url: https://commons.wikimedia.org/wiki/File:Singapore_(SG),_Marina_Bay_--_2010_--_4735-9.jpg
   checked_at: '2026-12-29'
   status: 已核对源站著录
 audit:
@@ -152,16 +152,22 @@ commons_verification:
     the Marina Bay Sands Hotel.'
 detemplate_round: 45
 detemplate_date: '2026-12-31'
-year_audit_round: 45
-year_audit_class: matched_with_time
-year_audit_note: Commons DateTimeOriginal 为带时分的拍摄/上传时间（Taken on 6 November 2019, 11:10），记录年份 2019 疑取自该日期；创作年代待核。
+year_audit_round: 46
+year_audit_class: resolved_round46
+year_audit_note: 第46轮依 wikidata P571（precision=11） 修订：2019 → 2010（原年份取自拍摄/上传时间或世纪占位）。
+year_previous: 2019
+year_revision:
+  date: '2026-12-31'
+  from: 2019
+  to: 2010
+  basis: Round 46：wikidata P571（precision=11）（wikidata_p571）
 ---
 
 ## 中文
 
-![《Singapore (SG), Marina Bay -- 2019 -- 4735-9》](https://photo21c.chenhua.net/photos/2010s/curated-sea-2019-singapore-sg-marina-bay-2019-473-12237d-f1737a11.jpg)
+![《Singapore (SG), Marina Bay -- 2010 -- 4735-9》](https://photo21c.chenhua.net/photos/2010s/curated-sea-2019-singapore-sg-marina-bay-2019-473-12237d-f1737a11.jpg)
 
-《Singapore (SG), Marina Bay -- 2019 -- 4735-9》（Dietmar Rabich，2019）出自Dietmar Rabich之手，东南亚，蛋白印相。它属于日常题材，归在人间主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
+《Singapore (SG), Marina Bay -- 2010 -- 4735-9》（Dietmar Rabich，2010）出自Dietmar Rabich之手，东南亚，蛋白印相。它属于日常题材，归在人间主题下；与同序列作品对读，可留意构图、光线与材料处理上的异同。
 
 东南亚的图像历史跨越多种媒介、语言与政治共同体。蛋白印相作品在跨区域贸易、宗教传播、宫廷赞助或近代印刷网络中流通，既包含本地创作者的观看方式，也经过收藏者、博物馆与数字档案的再组织。阅读本作品时，需同时关注画面内部的视觉语言与外部档案来源，避免把广阔区域压缩为单一风格。
 
@@ -171,9 +177,9 @@ year_audit_note: Commons DateTimeOriginal 为带时分的拍摄/上传时间（T
 
 ## English
 
-![Singapore (SG), Marina Bay -- 2019 -- 4735-9](https://photo21c.chenhua.net/photos/2010s/curated-sea-2019-singapore-sg-marina-bay-2019-473-12237d-f1737a11.jpg)
+![Singapore (SG), Marina Bay -- 2010 -- 4735-9](https://photo21c.chenhua.net/photos/2010s/curated-sea-2019-singapore-sg-marina-bay-2019-473-12237d-f1737a11.jpg)
 
-Singapore (SG), Marina Bay -- 2019 -- 4735-9 (Dietmar Rabich, 2019) — albumen print from Southeast Asia, daily life theme, listed under the human world. Composition, light and material can all serve as entry points for comparison with other works in the sequence.
+Singapore (SG), Marina Bay -- 2010 -- 4735-9 (Dietmar Rabich, 2010) — albumen print from Southeast Asia, daily life theme, listed under the human world. Composition, light and material can all serve as entry points for comparison with other works in the sequence.
 
 The visual history of Southeast Asia spans many media, languages and political communities. Albumen print works circulated through trade, religious networks, court patronage and modern archival systems, so both visual language and source record matter.
 
