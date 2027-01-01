@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -44,8 +42,4 @@ sources:
 
 ## English
 
-
-
 Focus stacking merges several exposures taken at different focus distances into one fully sharp image, a standard technique in macro, product and landscape work. Keep the camera fixed and move focus manually in steps smaller than the depth of field, with about thirty per cent overlap. Use a moderate aperture such as f/5.6 rather than f/16, because diffraction ruins every frame; stacking many sharp files beats one soft one. Software aligns and blends the series, but edges can fail, so inspect and repair them by hand. Moving subjects are unsuitable, since they ghost between frames. Wind moves foliage, so shoot indoors when possible, use a remote release, disable stabilisation, keep to RAW, and check each frame's focus before blending.
-
-<!-- auto-expanded-20261217 -->

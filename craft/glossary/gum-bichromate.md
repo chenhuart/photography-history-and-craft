@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -44,8 +42,4 @@ sources:
 
 ## English
 
-
-
 Carbon printing coats paper with gelatin pigmented by a dichromate sensitizer: exposure hardens the gelatin in proportion to light, and washing away the unhardened layers reveals the image. It allows layering and hand-application, giving a watercolour-like surface. Dichromates are toxic, so work with nitrile gloves and ventilation, never in a kitchen, and collect waste for proper disposal. Apply each layer thinly, since thick coats crack; underexposure washes away, overexposure blocks. Build colours from light to dark, recording every formula and drying time. Pre-shrink the paper so registration holds across layers, use distilled water, dry slowly and flatten before the next pass. Small tests before the full print remain essential, because every layer and exposure step shifts the final colour.
-
-<!-- auto-expanded-20261217 -->

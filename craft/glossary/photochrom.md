@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -38,8 +36,4 @@ sources:
 
 ## English
 
-
-
 Collotype and photo-lithographic colour prints, common from the late nineteenth century, transferred black-and-white negatives onto multiple stones or plates for hand-coloured registration. Colours were separated manually rather than optically true, so prints run warm and saturated. Such postcards carried landscape imagery into mass circulation. Examine originals for dot patterns, registration and paper edges, and do not mistake them for colour photographs. Scan to retain paper texture and tone. Swiss firms such as Photoglob produced the largest volumes across Europe and the Middle East, and one negative could yield several colourways. Authenticate by printing dots, title fonts and verso formats. Do not de-yellow uniformly in conservation; keep period colour. Label digital reproductions clearly with the printing process used.
-
-<!-- auto-expanded-20261217 -->

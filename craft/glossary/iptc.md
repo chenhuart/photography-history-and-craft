@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -42,8 +40,4 @@ sources:
 
 ## English
 
-
-
 IPTC is the metadata standard for news photography, carrying headline, author, copyright, location, subject and editing notes in a file header so libraries and media can search and route images. Support varies between applications, so check that exports preserve the fields. Clear sensitive information before publishing, and keep copyright fields precise. IPTC is not a copyright registration and cannot replace a contract. Before batch writing, define a field policy: spell names consistently, give locations down to city and country, and prevent old headlines from leaking through templates. Platforms often rewrite metadata on upload, so read fields back afterwards. Never put identifiable information about sensitive subjects into public fields, keep backups, and remember that metadata documents rights rather than creating them.
-
-<!-- auto-expanded-20261217 -->

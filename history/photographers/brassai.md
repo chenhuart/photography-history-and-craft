@@ -97,8 +97,6 @@ era: 1880-1914
 
 布拉塞原名 Gyula Halász，生于匈牙利，1930 年代在巴黎为杂志拍摄夜生活。他用长时间曝光和小光圈把黑暗拍出层次，1933 年出版《巴黎之夜》，让“夜”成为现代城市的独立题材。
 
-页末另附 5 张同期影像，只作年代参照，不是这位作者的作品。
-
 ### 夜的技术
 
 没有高速胶片，他只能让快门开上几十秒，或靠路灯与车灯补光。行人因此变成影子，街道显得比白天更空。
@@ -118,10 +116,6 @@ era: 1880-1914
 {{figure:auto-0e0b6607}}
 
 {{figure:auto-1217b869}}
-
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-这些图版不是作品的“精选”，而是站内记录目前能支持的全部。看的时候不妨留意重复：一个人反复拍同一类对象，往往说明那是他的生计所在，而不是偶然的兴趣；相反，题材忽然散开，常常是委托变了。
 
 **代表作品**
 
@@ -163,12 +157,7 @@ era: 1880-1914
 
 ## English
 
-
-
-
 Born Gyula Halász in Hungary, Brassaï photographed Paris nightlife for magazines in the 1930s. Long exposures and small apertures gave darkness its layers; Paris by Night appeared in 1933 and made night a subject of the modern city in its own right.
-
-The last 5 plates are period reference images, not works by the subject.
 
 ### Technique of night
 
@@ -190,8 +179,6 @@ He later photographed graffiti, carvings and Paris stone, calling them conversat
 
 {{figure:auto-1217b869}}
 
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
-
 These plates are not a selection of the work but everything the site's records can currently support. While looking, notice the repetitions: when one person photographs the same kind of object again and again, that is usually where their living came from, not a casual interest. When the subjects suddenly scatter, the commission has usually changed.
 
 **Representative works**
@@ -209,5 +196,3 @@ Brassai was born Gyula Halasz in Hungary and in the 1930s photographed Paris nig
 - Records of the Paris by Night album
 - Brassai biography and research literature
 - General histories of French photography
-
-<!-- auto-expanded-20261217 -->

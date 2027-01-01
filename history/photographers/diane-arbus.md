@@ -100,8 +100,6 @@ era: 1914-1945
 
 阿勃丝原做时尚摄影，1950 年代末转向街头与边缘人群：侏儒、双胞胎、变装者、智障者、裸体营。她用方形画幅和正面闪光，让被拍者直视镜头，1971 年自杀。
 
-页末另附 5 张同期影像，只作年代参照，不是这位作者的作品。
-
 ### 同意
 
 她花很长时间与被拍者相处，取得信任后才举相机。照片里的直视不是偷拍，而是一种共谋：双方都知道这张照片会被看。
@@ -121,10 +119,6 @@ era: 1914-1945
 {{figure:today-05-16-img4}}
 
 {{figure:today-05-16-img5}}
-
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-如果只打算细看一张，挑画面里有人物、且人物没有看镜头的那张。早期摄影的许多信息不在构图上，而在被拍者站着、等着、准备离开的那几秒里；姿势的僵硬，往往正是曝光时间留下的痕迹。
 
 **代表作品**
 
@@ -164,12 +158,7 @@ era: 1914-1945
 
 ## English
 
-
-
-
 Arbus began in fashion and turned in the late 1950s to the street and the marginal: dwarfs, twins, cross-dressers, people with disabilities, nudists. Her square format and direct flash make sitters face the lens; she killed herself in 1971.
-
-The last 5 plates are period reference images, not works by the subject.
 
 ### Consent
 
@@ -191,10 +180,6 @@ Some say she turned the vulnerable into spectacle, others that she gave them the
 
 {{figure:today-05-16-img5}}
 
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
-
-If you plan to look closely at only one, choose the one with a person who is not looking at the lens. Much of the information in early photography lies not in the composition but in the few seconds when the sitter stands, waits and prepares to leave; the stiffness of a pose is often the trace left by the exposure time.
-
 **Representative works**
 
 **Nudist colonies** series (late 1960s-70s, various collections): square format and direct flash, making sitters face the lens.
@@ -210,5 +195,3 @@ Arbus began in fashion photography and turned in the late 1950s to the street an
 - Arbus collection studies (such as Museum of Modern Art records)
 - Studies on the ethics of photographing marginal people
 - General histories of contemporary photography
-
-<!-- auto-expanded-20261217 -->

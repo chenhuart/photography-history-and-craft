@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -40,8 +38,4 @@ sources:
 
 ## English
 
-
-
 The enlarger easel holds photosensitive paper flat under the projected image, with adjustable blades for borders and cropping. It keeps the print plane parallel to the lens, ensures even exposure and produces clean margins. Press too hard and the emulsion scratches; leave it loose and stray light leaks under the blades. Measure borders with a ruler rather than the eye, and press the paper down from one corner to the opposite corner to avoid wrinkles. Tape and scratches on the carrier leak light, so replace them regularly. Record positions when making repeat prints, keep the cutting knife sharp and cut off the board, and flatten damp paper before exposure. Clean the glass before every session and check the corners for light leaks.
-
-<!-- auto-expanded-20261217 -->

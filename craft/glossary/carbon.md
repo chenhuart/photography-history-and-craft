@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -46,8 +44,4 @@ sources:
 
 ## English
 
-
-
 Printing with carbon black or pigment mixed into gelatin, coated on paper as a carbon tissue, exposed, then transferred to a final support. It is continuous tone, deep in black and highly lightfast, once used for high-quality reproduction before fine-art inkjet. The process is complex: sensitize, expose, transfer, develop, and water temperature affects every step. Soak the tissue in sensitizer, dry, expose, then press tissue and final support together; higher water temperature transfers more easily but smears more easily. Carbon is lightfast and deep in tone; the process is long. Make a test first, record water temperature, use distilled water, and dry slowly. Carbon printing was developed in the mid nineteenth century by Swan and others, valued for lightfastness and tone, later displaced by industrial processes and now revived.
-
-<!-- auto-expanded-20261217 -->

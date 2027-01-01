@@ -100,8 +100,6 @@ era: 1880-1914
 
 斯特兰德在施蒂格利茨的 291 看到欧洲现代主义，随后拍出《盲妇人》和纽约街头的影子。他拒绝柔焦与手工修版，主张用相机的机械性直接看世界，后来转向电影与墨西哥、意大利的乡村。
 
-页末另附 5 张同期影像，只作年代参照，不是这位作者的作品。
-
 ### 清晰
 
 当时的画意摄影靠柔焦抹掉细节，斯特兰德反其道而行：大画幅、小光圈、直接印相。清晰不是冷酷，而是让被拍者无法被轻易美化。
@@ -121,10 +119,6 @@ era: 1880-1914
 {{figure:auto-5173df5b}}
 
 {{figure:auto-6efbda06}}
-
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-如果只打算细看一张，挑画面里有人物、且人物没有看镜头的那张。早期摄影的许多信息不在构图上，而在被拍者站着、等着、准备离开的那几秒里；姿势的僵硬，往往正是曝光时间留下的痕迹。
 
 **小传**
 斯特兰德 1890 年 10 月 14 日生于费城，1910 年代在纽约学习摄影与化学，1914 年前后成为职业摄影师，先在 291 画廊的圈子活动，1920 年代起长期在《巴扎尔》《纽约客》等杂志供稿。1936 年他加入农业调整署农场安全管理局，与大萧条时期的农村合作，1946 年成为麻省理工学院副教授。1976 年 3 月 31 日，他卒于新罕布什尔州法明顿。
@@ -165,12 +159,7 @@ era: 1880-1914
 
 ## English
 
-
-
-
 Strand saw European modernism at Stieglitz's 291 and went on to make Blind Woman and shadows on New York streets. Rejecting soft focus and handwork, he argued for the camera's mechanical way of seeing, later moving into film and rural Mexico and Italy.
-
-The last 5 plates are period reference images, not works by the subject.
 
 ### Sharpness
 
@@ -191,8 +180,6 @@ He later felt still photographs were not enough, moved into documentary film, an
 {{figure:auto-5173df5b}}
 
 {{figure:auto-6efbda06}}
-
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
 
 **Biography**
 
@@ -217,5 +204,3 @@ When viewing Blind Woman, note that he added no explanation and turned no one in
 Collection records of the Museum of Modern Art.
 American Photographs and Photo-Secession literature.
 Studies of Agricultural Adjustment Administration archives.
-
-<!-- auto-expanded-20261217 -->

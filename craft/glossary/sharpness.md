@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -33,10 +31,6 @@ sources:
 
 ## English
 
-
-
 **Definition**
 
 Sharpness is the perceived edge clarity, affected by lens, focus, camera shake, diffraction, compression and output size. It is not the same as resolution or contrast. Sharpening boosts edge contrast; overdoing it creates halos and noise. Get focus and stability in camera first, then sharpen for output size. High-resolution sensors expose shake more, so handhold faster; the safe-shutter rule is not absolute. Shoot RAW and disable in-camera sharpening. Do capture and output sharpening; judge at 100% and in print, not thumbnails. Resolution is measurable; sharpness is subjective, shaped by contrast, viewing distance and output size. Stopping down two stops is often sharpest. Shoot several frames at different sharpening levels and compare at full size. Sharpen one frame at three levels, and judge at full size rather than on the thumbnail grid.
-
-<!-- auto-expanded-20261217 -->

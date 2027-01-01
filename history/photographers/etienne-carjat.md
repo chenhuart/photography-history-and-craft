@@ -94,8 +94,6 @@ era: 1800-1860
 
 卡尔雅是法国漫画家、作家和摄影师。1860 年代他经营照相馆，为文艺界人物拍肖像，包括诗人、评论家和演员。他的照片多用深色背景、侧光和半身构图，人物不看镜头，像在思考或刚停下说话。
 
-页末另附 1 张同期影像，只作年代参照，不是这位作者的作品。
-
 ### 漫画家的眼睛
 
 画漫画要先抓住一个人的特征，再夸张。卡尔雅拍肖像时反过来：先保留特征，再让表情放松。鼻子、额头和胡子的形状仍然清楚，但不再被变形。这种“减法”让照片比漫画更耐看。
@@ -115,10 +113,6 @@ era: 1800-1860
 {{figure:cle-f8db429d}}
 
 {{figure:cle-35c7b966}}
-
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-照片的年代多由馆藏著录推定，同一作者前后期可能相差几十年；遇到风格突然变化的页面，先查图注年代，再判断这是不是同一个人、同一种用途。著录本身也会出错，图注只能当线索，不能当结论。
 
 **小传**
 卡尔雅（本名阿尔弗雷德·艾蒂安·朱尔·卡耶阿特）1835 年生于巴黎南郊科隆布，早年在美术学校学画，漫画发表于《漫画生活》等报刊，与库尔贝等画家往还甚密。1860 年代他在巴黎经营照相馆，为文艺界人物拍肖像：诗人、评论家、演员与画家都在他的名单上。他同时是小说家与漫画家，1880 年代以后逐渐淡出摄影，作品后来由巴黎国立图书馆等机构收藏。
@@ -155,12 +149,7 @@ era: 1800-1860
 
 ## English
 
-
-
-
 Carjat was a French caricaturist, writer and photographer. In the 1860s he ran a studio and portrayed figures from literary and artistic life, including poets, critics and actors. His pictures usually use a dark ground, side light and a half-length frame; the sitter looks away, as if thinking or just interrupted.
-
-The last 1 plates are period reference images, not works by the subject.
 
 ### A caricaturist's eye
 
@@ -181,8 +170,6 @@ His sitters later became the standard images of French literary history: a poet 
 {{figure:cle-f8db429d}}
 
 {{figure:cle-35c7b966}}
-
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
 
 **Biography**
 
@@ -207,5 +194,3 @@ When viewing his photographs, look at the hands first: holding a cigarette, rest
 Photograph collections of the Bibliothèque nationale de France.
 Research literature on nineteenth-century French literature and photography.
 Caricatures and novels published by Carjat himself.
-
-<!-- auto-expanded-20261217 -->

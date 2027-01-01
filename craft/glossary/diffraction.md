@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -42,8 +40,4 @@ sources:
 
 ## English
 
-
-
 Diffraction is the bending of light at small apertures: stop down too far and the Airy disc grows beyond the pixel pitch, softening the whole frame. On full frame, degradation usually becomes visible around f/16, earlier on APS-C and much earlier at macro distances. Higher pixel densities show diffraction sooner, so high-resolution bodies need care. When deep focus is required, focus stacking beats stopping down to f/22: shoot each frame at the lens's sweet spot, around f/5.6 to f/8, with steps smaller than the depth of field and about thirty per cent overlap. Handheld stacks may misalign, so use a rail or focus ring and align before blending. The best way to judge a lens is to shoot one scene aperture by aperture and magnify to find where detail starts to fall off.
-
-<!-- auto-expanded-20261217 -->

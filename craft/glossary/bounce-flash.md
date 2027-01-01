@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -46,8 +44,4 @@ sources:
 
 ## English
 
-
-
 Turning the flash head toward a ceiling or wall so light bounces before reaching the subject. It is softer than direct flash with natural shadows, but affected by surface colour: yellow walls warm the light, dark ceilings absorb most of it. Keep enough distance and add exposure compensation; when the ceiling is too high, a softbox works better than bouncing. White walls and ceilings work best; coloured walls tint the subject. Compute reflection distance as flash-to-wall plus wall-to-subject. Tilt the head slightly forward to keep catchlights. Add a diffuser panel, never bounce off mirrors, and test three frames to check shadows. Bounce flash became a standard technique with the spread of on-camera flash and remains a common solution for small indoor spaces.
-
-<!-- auto-expanded-20261217 -->

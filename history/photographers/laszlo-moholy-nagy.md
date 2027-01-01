@@ -93,8 +93,6 @@ era: 1880-1914
 
 莫霍利-纳吉在包豪斯教基础课，把摄影、排版、电影和设计放在同一张桌上。他拍物影、俯拍、极端角度，也写理论，主张用技术扩展人的知觉而不是模仿绘画。
 
-页末另附 5 张同期影像，只作年代参照，不是这位作者的作品。
-
 ### 新视觉
 
 俯拍、仰拍、对角线，他故意破坏人眼习惯的透视。相机不是用来把世界拍正的，而是用来制造一种肉眼看不到的秩序。
@@ -114,10 +112,6 @@ era: 1880-1914
 {{figure:auto-0eb053e8}}
 
 {{figure:auto-28475497}}
-
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-照片的年代多由馆藏著录推定，同一作者前后期可能相差几十年；遇到风格突然变化的页面，先查图注年代，再判断这是不是同一个人、同一种用途。著录本身也会出错，图注只能当线索，不能当结论。
 
 **小传**
 莫霍利-纳吉 1895 年 2 月 20 日生于匈牙利佩奇（今译拜雷尼），早年在布达佩斯学画，第一次世界大战中被俄军俘虏期间开始拍照，1920 年代在魏玛德国与包豪斯共事，1928 年起主持包豪斯金属工艺与摄影课程。包豪斯解散后他辗转伦敦、纽约，1946 年 12 月 1 日卒于芝加哥。
@@ -158,12 +152,7 @@ era: 1880-1914
 
 ## English
 
-
-
-
 Moholy-Nagy taught the Bauhaus foundation course, putting photography, typography, film and design on one table. He made photograms, bird's-eye views and extreme angles, and wrote theory arguing that technology should extend perception rather than imitate painting.
-
-The last 5 plates are period reference images, not works by the subject.
 
 ### New vision
 
@@ -184,8 +173,6 @@ He wrote photography into design education: students had to understand lens, lig
 {{figure:auto-0eb053e8}}
 
 {{figure:auto-28475497}}
-
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
 
 **Biography**
 
@@ -210,5 +197,3 @@ When viewing his photographs, first look for the wrongness of angle. Bird's-eye,
 Bauhaus archive and New Vision publications.
 Collection records at the Art Institute of Chicago and other institutions.
 Studies of modernist photography and education.
-
-<!-- auto-expanded-20261217 -->

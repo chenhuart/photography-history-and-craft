@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -33,10 +31,6 @@ sources:
 
 ## English
 
-
-
 **Definition**
 
 A prime lens has a fixed focal length and no zoom. It usually offers a wider aperture, simpler optics, better quality and smaller size. Use 35mm for street work, 85mm for portraits, 24mm for landscape. Compose by walking, which sharpens attention. Drawbacks are lens changes and dust on the sensor. Primes generally show less breathing and distortion, suit video, and have long focus throws for manual work. Check wide-open sharpness and bokeh before buying. The prime is the oldest and most mature lens form; after zooms spread, it returned on the strength of aperture and quality. Practice one focal length for a month; use your feet instead of a zoom, compare perspective at different distances, and then decide what to add. Compare the same street at two distances with the same lens to feel how perspective changes with position.
-
-<!-- auto-expanded-20261217 -->

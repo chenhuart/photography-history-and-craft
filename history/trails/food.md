@@ -106,7 +106,6 @@ review_status: ai_pre_review
 updated: '2026-12-17'
 ---
 
-
 ## 中文
 
 市场、面包房、厨房、餐馆、杂货铺，食物是十九世纪照片里最日常也最容易被摆拍的主题。摊位的排列、秤的位置、食物的堆法，都是价格与规矩的线索。
@@ -136,10 +135,6 @@ updated: '2026-12-17'
 {{figure:auto-0fd59fdf}}
 
 {{figure:auto-b520dc80}}
-
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在本栏目所讨论的对象名下。全页共 8 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-看这类作者页，可以按三步：先扫图注里的年代与馆藏，判断照片当时的用途；再读正文，看设备与曝光条件怎样限制画面；最后对照同栏目其他作者，比较同一时期不同的取景习惯。走完三步，单张照片才会落回具体的工作现场，而不只是“一张老照片”。
 
 ### 导言
 
@@ -195,9 +190,6 @@ Bakery pictures put the finished goods first: baguettes, round loaves, rye. Colo
 
 {{figure:auto-b520dc80}}
 
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
-### Introduction
-
 This trail follows Food across the span 1860–1950. It trains looking through related works: describe the image, then examine shooting conditions, circulation and context, and compare different photographers.
 
 ### Looking sequence
@@ -205,8 +197,6 @@ This trail follows Food across the span 1860–1950. It trains looking through r
 For each work along Food, keep three notes: visible detail; date, maker, process and collection; and one question about intention, ethics or reception. Separating description from interpretation avoids projecting later judgements onto the maker.
 
 ### Clues
-
-Three clues structure the route: form (framing, light, depth, timing); institution (press, exhibition, book or network); and power (who is shown, who owns the image, who interprets). Compare conclusions drawn from each.
 
 ### Further debate
 
@@ -219,6 +209,3 @@ For Food, return to the linked images, figures and institutions and compare them
 ### Further reading (2)
 
 For Food, return to the linked images, figures and institutions and compare them with the photographer, work, movement and course entries.
-
-
-<!-- guide-expanded-20261217 -->

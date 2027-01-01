@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -40,8 +38,4 @@ sources:
 
 ## English
 
-
-
 Grain is the random texture formed by silver halide crystals in film emulsion. Fast films carry larger grains, and high developer temperature or vigorous agitation increases its visibility; scanning and sharpening amplify it further. Digital noise differs from grain, being signal error rather than physical structure. Judge grain with a loupe on the original rather than on a screen, and remember that output size changes its apparent scale: small prints suppress it, large prints reveal it. Add simulated grain sparingly and check a paper proof, not the display. Black-and-white film shows grain more than colour, and pushing increases it, so control temperature and agitation, fix thoroughly and wash well before blaming the emulsion. Grain is texture, not a defect.
-
-<!-- auto-expanded-20261217 -->

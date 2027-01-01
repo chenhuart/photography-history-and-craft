@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -40,8 +38,4 @@ sources:
 
 ## English
 
-
-
 Filters are optical plates mounted before the lens to alter colour, cut light, polarize reflections or protect the front element. UV filters mainly guard the glass, while polarizers suppress reflections and deepen skies, ND filters lengthen exposures, and graduated ND filters balance sky and ground. Cheap glass reduces sharpness and invites flare, and stacking makes both worse. Square systems handle grads and ND well, but their holders leak light on long exposures, so shield them. Rotate a polarizer until reflections are weakest rather than chasing blue. Use slim rings on wide angles to avoid vignetting, keep stacks to two plates, and clean with a blower and lens tissue before shooting. Remove unnecessary filters in strong backlight, and store each filter in its case so coatings stay intact.
-
-<!-- auto-expanded-20261217 -->

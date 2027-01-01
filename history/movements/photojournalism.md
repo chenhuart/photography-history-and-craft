@@ -112,12 +112,7 @@ updated: '2026-12-01'
 class: 类型
 ---
 
-
-
-
 ## 中文
-
-（本条目为摄影类型条目，属于「流派与实践」集合中的类型实践，并非全部为艺术流派；请与摄影家、名作及技术条目交叉阅读。）
 
 小型相机、快速胶片和画报让新闻摄影在 1920–30 年代成型。记者必须在现场、在截止时间前发出可读的图；照片后来成为杂志、报纸和通讯社的核心产品，也成为战争与灾难的公共记忆。成型的技术条件是 1920 年代徕卡等 35 毫米小型相机上市：安静、手持、便携，记者第一次可以像观众一样站在现场，而不是像布景师一样安排现场。
 
@@ -159,11 +154,6 @@ class: 类型
 
 {{figure:auto-1dc35f40}}
 
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；图版按图注著录，未标“同期图版（非本页作者作品）”者为本页主题的站内记录，不必然等同于同一作者的亲笔原作。全页共 8 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-把图版当作证据之前，先看它们的用途：委托、展览、杂志还是 family album。用途不同，同一时代也会长出完全不同的照片。
-
-
 ### 进一步说明
 
 围绕「新闻摄影」的分类与代表实践，读者应注意：摄影史的集合名称常把艺术流派、工艺、媒介与题材类型放在一起，但它们的形成机制并不相同。类型条目关注的是方法、材料、传播形式或使用场景，而不是统一的艺术纲领；把它与同时代的摄影家、名作、技术器材和通史讲次并读，可以避免把复杂的历史实践压缩成单一标签。
@@ -177,8 +167,6 @@ class: 类型
 此外，「新闻摄影」的命名本身也值得考察：名称可能来自当时的评论、展览、广告或后世教科书，参与者未必认同。引用本页时应区分原始材料、当时评论与后世研究，并核对相关年代、人物与作品归属；如遇不同说法，保留来源与差异比给出单一结论更为可靠。
 
 ## English
-
-(This entry is classified as ; read it together with photographer, work and technology entries.)
 
 The small camera, fast film and the picture magazines made photojournalism in the 1920s and 1930s. The reporter had to be on site and to send a readable picture before deadline. Photographs later became the core product of magazines, newspapers and wire services, and the public memory of war and disaster. The technical conditions that made this possible arrived in the 1920s with the appearance of the 35 mm cameras such as the Leica: quiet, hand-held and portable. For the first time a reporter could stand at a scene like a spectator, instead of arranging the scene like a set designer.
 
@@ -205,7 +193,6 @@ First, a news photograph is not unprocessed fact: every step from scene to page 
 ### Influence and legacy
 
 Photojournalism built the modern institution of the image as public evidence: wire services, picture magazines, picture editing and copyright. It also left an ethical legacy: who has the right to be photographed, for whom the photograph serves, how impact can be abused. Today's investigative reporting and war imagery still deal with the same set of questions.
-
 
 For the classification of Photojournalism, distinguish art movements from processes, media and genres: they arise from different conditions and are best read alongside photographers, works, technology and lectures.
 

@@ -139,10 +139,6 @@ era: 1800-1860
 
 {{figure:cle-83224cf6}}
 
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 8 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-如果只打算细看一张，挑画面里有人物、且人物没有看镜头的那张。早期摄影的许多信息不在构图上，而在被拍者站着、等着、准备离开的那几秒里；姿势的僵硬，往往正是曝光时间留下的痕迹。
-
 **小传**
 阿杰 1857 年 1 月 6 日生于巴黎，当过水手、演员与店员，四十岁前后才在朋友的鼓励下拿起相机。他从 1884 年起系统拍摄巴黎老街区：门牌、店铺、庭院、铁艺与拆墙前的立面，按编号登记，卖给画家、建筑师与档案机构。1927 年 7 月 3 日，他在巴黎附近的医院去世，身后留下数万张底片几乎无人问津。
 
@@ -182,9 +178,6 @@ era: 1800-1860
 
 ## English
 
-
-
-
 Atget was a sailor and an actor before he took up photography seriously in his forties. He sold images to painters, stage designers and archives, photographing old streets, courtyards, ironwork and shopfronts that were about to disappear. His equipment was heavy and exposures long, so people in the street often vanished, leaving the building alone.
 
 ### The cart and the old city
@@ -213,8 +206,6 @@ After his death Berenice Abbott organized the photographs and brought them to Ne
 
 {{figure:cle-83224cf6}}
 
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
-
 **Biography**
 
 Atget was born in Paris on 6 January 1857 and worked as a sailor, actor and shopkeeper before taking up the camera around forty, encouraged by friends. From 1884 he systematically photographed the old quarters of Paris: house numbers, shops, courtyards, ironwork and facades before demolition, registering them by number and selling them to painters, architects and archival institutions. He died on 3 July 1927 in a hospital near Paris, leaving tens of thousands of negatives almost entirely unnoticed.
@@ -238,5 +229,3 @@ His street scenes mostly used the wet plate and long exposures; pedestrians were
 Atget collections and catalogues at the Metropolitan Museum of Art, New York.
 Berenice Abbott's 1970s curation and exhibition literature at the Museum of Modern Art.
 Biographical and research books on Atget.
-
-<!-- auto-expanded-20261217 -->

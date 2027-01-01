@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -44,8 +42,4 @@ sources:
 
 ## English
 
-
-
 An enlarger projects a negative onto photosensitive paper and consists of a light source, a condenser or diffusion system, a lens, a negative carrier and a column. Lens focal length should suit the negative format, and the larger the enlargement, the longer the exposure. Focus by magnifying grain with a loupe, not by judging outlines. Keep the column vertical and the lens board parallel to the negative, or corners will soften; check with a level. Set the aperture at the lens's sweet spot, typically f/8 to f/11, and pre-warm the lamp for long exposures, since heat drift changes density. Clean the lens and carrier regularly, check for light leaks, and replace ageing lamps, whose colour temperature shifts with age and ruins colour prints.
-
-<!-- auto-expanded-20261217 -->

@@ -105,7 +105,6 @@ review_status: ai_pre_review
 updated: '2026-12-17'
 ---
 
-
 ## 中文
 
 马、骆驼、狗、鸟、象，动物在十九世纪照片里承担三种角色：动力、财富、陪伴。拍动物比拍人难——它不听指令，也不懂曝光。因此动物照总能暴露摄影师的耐心和技术。
@@ -135,10 +134,6 @@ updated: '2026-12-17'
 {{figure:cle-e46d123b}}
 
 {{figure:cle-43ec2f26}}
-
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在本栏目所讨论的对象名下。全页共 8 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-这些图版不是作品的“精选”，而是站内记录目前能支持的全部。看的时候不妨留意重复：一个人反复拍同一类对象，往往说明那是他的生计所在，而不是偶然的兴趣；相反，题材忽然散开，常常是委托变了。
 
 ### 导言
 
@@ -194,9 +189,6 @@ A dog in a family group usually means surplus food. Pet portraits mirror human o
 
 {{figure:cle-43ec2f26}}
 
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
-### Introduction
-
 This trail follows Animals across the span 1850–1940. It trains looking through related works: describe the image, then examine shooting conditions, circulation and context, and compare different photographers.
 
 ### Looking sequence
@@ -204,8 +196,6 @@ This trail follows Animals across the span 1850–1940. It trains looking throug
 For each work along Animals, keep three notes: visible detail; date, maker, process and collection; and one question about intention, ethics or reception. Separating description from interpretation avoids projecting later judgements onto the maker.
 
 ### Clues
-
-Three clues structure the route: form (framing, light, depth, timing); institution (press, exhibition, book or network); and power (who is shown, who owns the image, who interprets). Compare conclusions drawn from each.
 
 ### Further debate
 
@@ -218,6 +208,3 @@ For Animals, return to the linked images, figures and institutions and compare t
 ### Further reading (2)
 
 For Animals, return to the linked images, figures and institutions and compare them with the photographer, work, movement and course entries.
-
-
-<!-- guide-expanded-20261217 -->

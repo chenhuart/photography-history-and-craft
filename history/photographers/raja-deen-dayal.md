@@ -143,10 +143,6 @@ era: 1800-1860
 
 {{figure:cle-17cdb015}}
 
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 8 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-如果只打算细看一张，挑画面里有人物、且人物没有看镜头的那张。早期摄影的许多信息不在构图上，而在被拍者站着、等着、准备离开的那几秒里；姿势的僵硬，往往正是曝光时间留下的痕迹。
-
 **小传**
 达亚尔 1859 年 8 月 13 日生于印度（旁遮普一带），是 19 世纪印度最重要的摄影师之一。他早年在公共工程部门任绘图员，后专职摄影，为大君、英国官员和土邦宫廷工作，拍肖像、建筑、铁路工程和仪式。1880 年代他在海得拉巴开设照相馆，客户包括王公、官员与游客。1926 年前后他去世。
 
@@ -186,9 +182,6 @@ era: 1800-1860
 
 ## English
 
-
-
-
 Deen Dayal was among the most important nineteenth-century Indian photographers. He trained as a draughtsman in the public works department before working full time in photography. He served princes, British officials and princely courts, photographing portraits, architecture, railways and ceremonies, and opened a studio in Hyderabad in the 1880s.
 
 ### Court portraits
@@ -217,8 +210,6 @@ In the 1890s he was commissioned to photograph famine relief camps, where people
 
 {{figure:cle-17cdb015}}
 
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
-
 **Biography**
 
 Deen Dayal was born on 13 August 1859 in India, around Punjab, and is one of the most important Indian photographers of the nineteenth century. He trained young as a draughtsman in the public works department and later worked full time in photography, serving princes, British officials and princely courts, photographing portraits, architecture, railway works and ceremonies. He opened a studio in Hyderabad in the 1880s, with clients including princes, officials and travellers. He died around 1926.
@@ -242,5 +233,3 @@ When viewing his photographs, note two tones side by side. The frontality and fu
 Collection records at the British Library and the Victoria and Albert Museum.
 Archives related to the Hyderabad state.
 Studies of photography history in colonial India.
-
-<!-- auto-expanded-20261217 -->

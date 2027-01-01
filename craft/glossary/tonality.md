@@ -42,8 +42,6 @@ review_status: ai_pre_review
 updated: '2026-12-10'
 ---
 
-
-
 ## 中文
 
 影调（tonality）是照片里从白到黑的亮度分布，以及这种分布给出的性格。一张照片可以影调平坦（级差小、灰阶多、气氛安静），也可以级差大（黑是黑、白是白、冲击力强）。黑白摄影把影调当成主要语言：颜色退场，剩下的就是明暗块面的组织。Ansel Adams 的区域系统（Zone System）把它做成可计算的工艺：把影调分成 0（纯黑）到 X（纯白）共 11 级，测光时决定"把重要部分放在第几级"，显影时决定"整体往上还是往下推"。
@@ -72,7 +70,4 @@ updated: '2026-12-10'
 
 ## English
 
-
 The distribution of tone from white to black, and the character it gives a photograph. A picture can be low in contrast - small steps, many greys, a quiet mood - or high, black black and white white with impact. Black-and-white photography treats tone as its main language; with colour gone, what remains is the organisation of light and dark planes. Ansel Adams's Zone System made it calculable: eleven zones from Zone 0 pure black to Zone X pure white, metering decides where the important parts fall, development decides the push or pull. Squint to see the tonal structure - large midtones with one small anchor of brightest or darkest read well; grey upon grey without an anchor does not. Errors: studying details and ignoring the large arrangement; equating good tonality with high contrast, when moderate contrast works too; and pushing curves in post without having thought about tone while exposing, which drags out noise and banding together.
-
-<!-- auto-expanded-20261217 -->

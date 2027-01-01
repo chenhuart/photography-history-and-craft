@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -35,10 +33,6 @@ sources:
 
 ## English
 
-
-
 **Definition**
 
 Replenisher restores working strength and level lost to developer exhaustion and oxidation; add it per processed area or sheet count, not by simply adding water. Over-replenishment accumulates by-products; under-replenishment weakens the bath. Record amounts and dates, and replace the working solution regularly. Colour chemistry uses separate starter and replenisher; bleach and fixer have their own too. Use float lids to reduce oxidation and keep temperature stable. The system comes from continuous production: developers are consumed while reducing silver halides, so equal-volume replenishing keeps the bath steady. Test step-wedge density; record everything and change baths on schedule. Keep a chemistry log of amounts, temperatures and areas, and check density drift regularly. Log the volume of replenisher added per hundred sheets, and watch the density stay steady.
-
-<!-- auto-expanded-20261217 -->

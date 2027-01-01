@@ -86,7 +86,6 @@ review_status: ai_pre_review
 updated: '2026-12-17'
 ---
 
-
 ## 中文
 
 风景摄影在十九世纪常与勘察、铁路和定居计划合作。摄影师选一个制高点，把山谷、河流和远山收进同一个框；这个框看起来自然，其实决定了谁的土地被看见、谁的被遮住。
@@ -110,10 +109,6 @@ updated: '2026-12-17'
 {{figure:cle-1cc45b11}}
 
 {{figure:cle-8e2890bd}}
-
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；图版按图注著录，未标“同期图版（非本页作者作品）”者为本页主题的站内记录，不必然等同于同一作者的亲笔原作。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-照片的年代多由馆藏著录推定，同一作者前后期可能相差几十年；遇到风格突然变化的页面，先查图注年代，再判断这是不是同一个人、同一种用途。著录本身也会出错，图注只能当线索，不能当结论。
 
 ### 策展概念
 
@@ -147,14 +142,6 @@ Landscape pictures often exclude Indigenous people, herders and miners, or place
 
 {{figure:cle-8e2890bd}}
 
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Plates are described as catalogued: unless marked as a period reference, a plate is a record relevant to the subject, not necessarily an autograph work by the same author. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
-### Curatorial concept
-
 Land and Claim is a thematic curated essay covering 1849–1868, not a historical exhibition record. Read it as a curatorial outline: how is the theme framed, how do works contrast, and what is included or excluded?
 
 ### Visual clues
-
-Follow three lines: how images construct the theme, what distance and position the photographer takes, and how sequence or publication changes meaning. Compare photographers, movements, works and technologies.
-
-
-<!-- guide-expanded-20261217 -->

@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -44,8 +42,4 @@ sources:
 
 ## English
 
-
-
 A gamut is the range of colours a device or colour space can represent. sRGB is the smallest and most universal, Adobe RGB extends green and cyan for print, and ProPhoto RGB is larger still but prone to overflow. Wide-gamut files look washed out on ordinary screens, so convert to sRGB before web delivery. Watch the gamut warning rather than chasing the largest space blindly. Print gamuts are set by paper and inks, so soft-proof against the printer profile and accept that saturated colours will dull. Do not trust an uncalibrated display, and never embed Adobe RGB in web images. The screen is a poor judge of output; a small test print remains the most reliable check of what the final piece will look like.
-
-<!-- auto-expanded-20261217 -->

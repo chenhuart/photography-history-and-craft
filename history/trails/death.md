@@ -108,7 +108,6 @@ review_status: ai_pre_review
 updated: '2026-12-17'
 ---
 
-
 ## 中文
 
 送葬、墓园、墓碑、悼念，死亡是十九世纪摄影最早的社会题材之一。它同时属于家庭纪念与公共仪式：既有死者肖像，也有队伍与墓地的全景。照片在这里承担了“记住”的功能。
@@ -138,10 +137,6 @@ updated: '2026-12-17'
 {{figure:auto-97f4e719}}
 
 {{figure:auto-a4674552}}
-
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在本栏目所讨论的对象名下。全页共 8 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-照片的年代多由馆藏著录推定，同一作者前后期可能相差几十年；遇到风格突然变化的页面，先查图注年代，再判断这是不是同一个人、同一种用途。著录本身也会出错，图注只能当线索，不能当结论。
 
 ### 导言
 
@@ -197,9 +192,6 @@ Cemetery pictures are mostly long views: crosses, stones, trees, paths. Symmetry
 
 {{figure:auto-a4674552}}
 
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
-### Introduction
-
 This trail follows Mourning across the span 1860–1950. It trains looking through related works: describe the image, then examine shooting conditions, circulation and context, and compare different photographers.
 
 ### Looking sequence
@@ -207,8 +199,6 @@ This trail follows Mourning across the span 1860–1950. It trains looking throu
 For each work along Mourning, keep three notes: visible detail; date, maker, process and collection; and one question about intention, ethics or reception. Separating description from interpretation avoids projecting later judgements onto the maker.
 
 ### Clues
-
-Three clues structure the route: form (framing, light, depth, timing); institution (press, exhibition, book or network); and power (who is shown, who owns the image, who interprets). Compare conclusions drawn from each.
 
 ### Further debate
 
@@ -221,6 +211,3 @@ For Mourning, return to the linked images, figures and institutions and compare 
 ### Further reading (2)
 
 For Mourning, return to the linked images, figures and institutions and compare them with the photographer, work, movement and course entries.
-
-
-<!-- guide-expanded-20261217 -->

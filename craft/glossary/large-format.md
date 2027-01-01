@@ -9,7 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
 ## 中文
 
 **定义**
@@ -43,8 +42,4 @@ sources:
 
 ## English
 
-
-
 Large format refers to cameras using sheet film of four by five inches or larger, most often on single or double rails. The design supports movements, including shift, tilt and swing, which control perspective and focus distribution, while the large negative delivers exceptional detail. Operation is slow, suiting architecture, landscape and studio work. Lens image circles must cover the movements, and the bellows should be checked for light leaks. Load sheet film with the emulsion facing the lens, keep holders clean, and focus under a dark cloth with a magnifier. Recompute exposure after movements and bellows extension. Scan at twelve hundred to twenty-four hundred ppi, which is ample, number and record holders, and carry spare film and a shutter check before leaving.
-
-<!-- auto-expanded-20261217 -->

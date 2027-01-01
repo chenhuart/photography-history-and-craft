@@ -42,8 +42,6 @@ stage: Stage 7
 7. `today-06-15-img2` — 以《埃德沃德·迈布里奇 · 影像 2》为入口，观察干版、胶卷、柯达布朗尼与轻便相机如何把摄影从在不同材料与制度中的具体形态。
 8. `today-06-15-img3` — 以《埃德沃德·迈布里奇 · 影像 3》为入口，观察干版、胶卷、柯达布朗尼与轻便相机如何把摄影从在不同材料与制度中的具体形态。
 
-
-
 **为什么是这些作品**
 
 本条路线以 8 件作品组成一个可步行的图像序列。它们分布在不同的年代与区域，既有被视为经典锚点的作品，也包含跨区域、跨媒介的对照样本。干版、胶卷、柯达布朗尼与轻便相机如何把摄影从专业作坊带进街头、家庭与旅行。 因此不只是一句抽象宣言，而是在具体作品的形式选择、材料限制与制度条件中被反复检验。阅读时，建议把相邻作品成对比较：先看题材与构图，再看光线、颜色、尺度与边框，最后回到作者、赞助人与观看者的位置。
@@ -77,11 +75,7 @@ stage: Stage 7
 7. `today-06-15-img2` — Use 埃德沃德·迈布里奇 · 影像 2 as an entry point for seeing how this theme takes concrete form across materials and institutions.
 8. `today-06-15-img3` — Use 埃德沃德·迈布里奇 · 影像 3 as an entry point for seeing how this theme takes concrete form across materials and institutions.
 
-
-
 **Why these works**
-
-The 8 works form a walkable sequence across periods and regions, combining recognised anchors with cross-regional and cross-media examples. The theme is not an abstract slogan but something tested in formal choices, material limits and institutional settings. Read adjacent works in pairs: compare subject and composition, then light, colour, scale and frame, and finally the positions of maker, patron and viewer.
 
 **Introduction**
 
@@ -94,7 +88,5 @@ Three layers can guide the route. First, form: how does the image organise sight
 **Conclusion**
 
 'Dry Plate, Film and Snapshot: Photography Goes Public' is not a closed canon but a route that can keep growing. By placing 一张妇女选举权明信片, Postcard, photographic print (BM Am,B59.60).jpg, Agfa, logo on photographic paper used for postcards.jpg, Gov't. Printing Office, postal card printing machine LOC hec.14451.jpg in mutual illumination, it invites readers to continue along form, material, institution and cross-cultural circulation. New records will join the same theme as the archive expands; return to the site indexes to follow how images change across periods and regions.
-
-**Further reading and sources**
 
 Read alongside the directions suggested in the outline (George Eastman Museum；Smithsonian；Library of Congress；《Camera Lucida》) and the source links on each record page. This page offers a route introduction and viewing framework only; attribution, dating, holding and licences follow the individual records. Open-archive metadata varies, and corrections are welcome through the site feedback channel.

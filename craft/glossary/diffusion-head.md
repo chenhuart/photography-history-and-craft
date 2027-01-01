@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -44,8 +42,4 @@ sources:
 
 ## English
 
-
-
 A diffusion enlarger head uses a frosted glass or integrating chamber to scatter light before it crosses the negative. The softer illumination reduces contrast and hides dust, scratches and grain, suiting thin negatives and gentle tonality, while a condenser head stays sharper and harder. Because the two heads deliver different light levels and contrast, switching heads requires a new test strip. Yellowed diffusion glass warms the whole print, which is obvious in colour work, and the lamp must match the reflector for even illumination. Run a blank-negative test strip to check the corners for falloff before printing, and keep the mixing chamber free of dust; a blocked fan can overheat the negative carrier. Clean panels gently and record every test.
-
-<!-- auto-expanded-20261217 -->

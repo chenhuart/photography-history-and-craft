@@ -97,8 +97,6 @@ era: 1880-1914
 
 郎静山是中国最早的摄影记者之一，后来专注“集锦摄影”：把不同时间、地点拍的山、树、云、鹤叠放、遮挡、拼合，做成符合传统画理的构图。他在国际上获奖，也让摄影进入中国文人画的审美框架。
 
-页末另附 5 张同期影像，只作年代参照，不是这位作者的作品。
-
 ### 集锦
 
 他先拍素材，再在暗房里遮挡、叠放、修版，把不同地点合成一座理想的山。照片因此不是一次曝光，而是一次绘画式的编排。
@@ -118,10 +116,6 @@ era: 1880-1914
 {{figure:auto-0e0b6607}}
 
 {{figure:auto-1217b869}}
-
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-这些图版不是作品的“精选”，而是站内记录目前能支持的全部。看的时候不妨留意重复：一个人反复拍同一类对象，往往说明那是他的生计所在，而不是偶然的兴趣；相反，题材忽然散开，常常是委托变了。
 
 **小传**
 郎静山 1892 年生于江苏淮安，长于上海，是中国最早的摄影记者之一，后来专注「集锦摄影」：把不同时间、地点拍的山、树、云、鹤叠放、遮挡、拼合，做成符合传统画理的构图。他在国际上多次获奖，晚年移居海外，1995 年卒于台北。
@@ -162,12 +156,7 @@ era: 1880-1914
 
 ## English
 
-
-
-
 One of China's earliest photojournalists, Lang later concentrated on composite photography: mountains, trees, clouds and cranes shot at different times and places were superimposed, masked and combined into compositions following literati painting. He won international prizes and brought photography into the aesthetic frame of Chinese literati art.
-
-The last 5 plates are period reference images, not works by the subject.
 
 ### Composite
 
@@ -188,8 +177,6 @@ Some see a pioneer who raised photography to art; others say he stripped photogr
 {{figure:auto-0e0b6607}}
 
 {{figure:auto-1217b869}}
-
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
 
 **Biography**
 
@@ -214,5 +201,3 @@ When viewing his photographs, first confirm that they are composites. Mountains,
 Lang Jingshan photobooks and exhibition literature.
 Studies of Chinese photography history.
 Historical materials of international salon photography.
-
-<!-- auto-expanded-20261217 -->

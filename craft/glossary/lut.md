@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -42,8 +40,4 @@ sources:
 
 ## English
 
-
-
 A lookup table maps input colours to output colours, used in film grading, camera monitoring and print preview. A LUT is not a filter and cannot restore detail that was never recorded; before applying one, confirm that colour spaces and log formats match. Technical LUTs perform conversions, creative LUTs add style, and strength should be adjustable rather than applied at full. Check skin tones and highlights before output. Applying LUTs to eight-bit footage causes banding, so work in sixteen bits or RAW. A monitoring LUT affects only the screen, not the RAW file, and editing software distinguishes input from output LUTs. Archive LUTs with the project, since switching software later will not reproduce the results without the same tables.
-
-<!-- auto-expanded-20261217 -->

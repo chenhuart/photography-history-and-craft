@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -44,8 +42,4 @@ sources:
 
 ## English
 
-
-
 Bringing the colour of a display, printer or scanner back to a known state with standard tools. Displays are measured with a colorimeter for white point, gamma and gamut; printers are profiled with a spectrophotometer. Calibration is not one-off: displays should be recalibrated monthly, and printers after every paper or ink change. Without a calibrated screen, colour grading is guesswork. After calibrating, compare against a print under standard light before deciding to adjust; screen white and paper white differ. Every new paper needs a new profile; scanners need calibration too; color charts do not replace them. Record dates, keep ambient light stable, and never grade by a window. Device calibration grew with desktop printing and digital photography, becoming routine with colorimeters and spectrophotometers in the late twentieth century.
-
-<!-- auto-expanded-20261217 -->

@@ -9,7 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
 ## 中文
 
 **定义**
@@ -43,8 +42,4 @@ sources:
 
 ## English
 
-
-
 The key light shapes the subject and sets the direction of shadow. It is usually the strongest and nearest source, with fill light merely lifting shadows and background or hair lights added last. Angle transforms the face: frontal is flat, side lighting sculpts, backlight draws an outline. Fix the key first, then balance fill and background; never let a secondary source cast a second set of shadows or steal the drama. Position matters more than power, so walk around the subject watching the nose shadow and catchlight. On overcast days a reflector can serve as key, silver for hardness, white for softness. Indoors, place the face toward a window and meter for the skin, holding detail rather than clipping highlights. Test several positions before deciding.
-
-<!-- auto-expanded-20261217 -->

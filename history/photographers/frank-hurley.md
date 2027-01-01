@@ -95,8 +95,6 @@ era: 1880-1914
 
 赫尔利是澳大利亚摄影师，1911 年随南极探险队出发，船被困、压碎后，他抢救出底片并拍下全过程。一战期间他作为官方摄影师在西线工作，常把多张底片合成一张，以表现战场的全貌，因此与上级发生争执。
 
-页末另附 2 张同期影像，只作年代参照，不是这位作者的作品。
-
 ### 沉船
 
 船被冰压碎时，他跳上冰面抢救底片，用玻璃版和相机记录船体下沉。照片里桅杆倾斜，冰面反光，人在远处很小。这些图像后来成了探险摄影的模板：壮丽，也危险。
@@ -116,10 +114,6 @@ era: 1880-1914
 {{figure:auto-11b56c44}}
 
 {{figure:auto-2901fe40}}
-
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-看这类作者页，可以按三步：先扫图注里的年代与馆藏，判断照片当时的用途；再读正文，看设备与曝光条件怎样限制画面；最后对照同栏目其他作者，比较同一时期不同的取景习惯。走完三步，单张照片才会落回具体的工作现场，而不只是“一张老照片”。
 
 **小传**
 赫尔利 1885 年 2 月 10 日生于伦敦，少年时随母亲移居澳大利亚，先学摄影，后入新闻界。1907 年他加入沙克尔顿的帝国跨南极探险队任官方摄影师；1915 至 1918 年第一次世界大战期间，他在西线任官方摄影师，以多张底片合成战场的做法与上级争执。1941 年 8 月 11 日，他卒于伦敦。
@@ -158,12 +152,7 @@ era: 1880-1914
 
 ## English
 
-
-
-
 Hurley was an Australian photographer who joined an Antarctic expedition in 1911. When the ship was trapped and crushed, he salvaged the negatives and recorded the whole sequence. In the First World War he worked as an official photographer on the Western Front, often combining several negatives into one image to convey the scale of battle, which brought him into conflict with his superiors.
-
-The last 2 plates are period reference images, not works by the subject.
 
 ### The wreck
 
@@ -184,8 +173,6 @@ After the war he worked in commercial, travel and documentary film, in a more po
 {{figure:auto-11b56c44}}
 
 {{figure:auto-2901fe40}}
-
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
 
 **Biography**
 
@@ -210,5 +197,3 @@ When viewing his war photographs, first notice the traces of overprinting: two s
 Collection records at the UK National Archives and National Museums Scotland.
 Archives and publications related to the Imperial Trans-Antarctic Expedition.
 First World War official photography archives.
-
-<!-- auto-expanded-20261217 -->

@@ -42,8 +42,6 @@ stage: Stage 7
 7. `1860-taku` — 以《大沽炮台，法军攻入的那一角》为入口，观察从卫星遥感、街景、手机摄影到算法图像与 AI在不同材料与制度中的具体形态。
 8. `1860s-tintype` — 以《安迪·威尔逊的锡版照》为入口，观察从卫星遥感、街景、手机摄影到算法图像与 AI在不同材料与制度中的具体形态。
 
-
-
 **为什么是这些作品**
 
 本条路线以 8 件作品组成一个可步行的图像序列。它们分布在不同的年代与区域，既有被视为经典锚点的作品，也包含跨区域、跨媒介的对照样本。从卫星遥感、街景、手机摄影到算法图像与 AI 生成，追问“拍摄”与“观看”的定义如何改变。 因此不只是一句抽象宣言，而是在具体作品的形式选择、材料限制与制度条件中被反复检验。阅读时，建议把相邻作品成对比较：先看题材与构图，再看光线、颜色、尺度与边框，最后回到作者、赞助人与观看者的位置。
@@ -77,11 +75,7 @@ stage: Stage 7
 7. `1860-taku` — Use 大沽炮台，法军攻入的那一角 as an entry point for seeing how this theme takes concrete form across materials and institutions.
 8. `1860s-tintype` — Use 安迪·威尔逊的锡版照 as an entry point for seeing how this theme takes concrete form across materials and institutions.
 
-
-
 **Why these works**
-
-The 8 works form a walkable sequence across periods and regions, combining recognised anchors with cross-regional and cross-media examples. The theme is not an abstract slogan but something tested in formal choices, material limits and institutional settings. Read adjacent works in pairs: compare subject and composition, then light, colour, scale and frame, and finally the positions of maker, patron and viewer.
 
 **Introduction**
 
@@ -94,7 +88,5 @@ Three layers can guide the route. First, form: how does the image organise sight
 **Conclusion**
 
 'Digital and Satellite: Twenty-first-century Ways of Seeing' is not a closed canon but a route that can keep growing. By placing Person holds a modern camera while preparing to capture moments in a cozy indoor setting.jpg, Photographing Goldi shaman on the Amur River, north of Khabarovsk LCCN2004708128.jpg, FMIB 42287 Photograph of adace in the act of spawning The female is in the upright position The male has either not com…, 一位神父的银版肖像 in mutual illumination, it invites readers to continue along form, material, institution and cross-cultural circulation. New records will join the same theme as the archive expands; return to the site indexes to follow how images change across periods and regions.
-
-**Further reading and sources**
 
 Read alongside the directions suggested in the outline (NASA Earth Observatory；George Eastman Museum；Met；《The Photography Reader》) and the source links on each record page. This page offers a route introduction and viewing framework only; attribution, dating, holding and licences follow the individual records. Open-archive metadata varies, and corrections are welcome through the site feedback channel.

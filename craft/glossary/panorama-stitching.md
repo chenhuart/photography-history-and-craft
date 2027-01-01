@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -40,8 +38,4 @@ sources:
 
 ## English
 
-
-
 Panorama stitching merges overlapping photographs into a wide or high-resolution image. Key requirements are a fixed camera, manual exposure, sufficient overlap and parallax control. Software aligns, blends and projects the frames, though edges can stretch. Shoot left to right, record the count, and test a low-resolution merge first. Remove moving subjects in post. The rotation point is the lens's optical node, not the tripod screw, and near foregrounds magnify errors. Keep RAW for adjustment latitude, unify white balance and lens corrections before merging, and trim irregular edges on output. Block very large images rather than opening dozens at once. Inspect seams carefully, watch moving objects, retain originals, and output slowly rather than rushing the merge at the end of a long session.
-
-<!-- auto-expanded-20261217 -->

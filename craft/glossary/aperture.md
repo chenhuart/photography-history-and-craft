@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -44,8 +42,4 @@ sources:
 
 ## English
 
-
-
 The size of the lens opening, expressed as an f-number. The smaller the number, the larger the opening: more light enters and depth of field becomes shallower; the larger the number, the deeper the depth of field, though stopping down too far softens the image through diffraction. Full stops run 1.4, 2, 2.8, 4, 5.6, 8, 11, 16, each halving the light. Portraits often use wide apertures, landscapes f/8 to f/11. Depth of field also depends on distance and format: closer and larger formats are shallower, so the number alone is not enough. For group shots keep every pair of eyes sharp before thinking about blur; two stops down is usually steadier than stopping to the minimum. The f-number system lets lenses of different focal lengths be compared and remains the common entry point for exposure and depth-of-field control.
-
-<!-- auto-expanded-20261217 -->

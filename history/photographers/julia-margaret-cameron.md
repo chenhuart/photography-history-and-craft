@@ -94,8 +94,6 @@ era: 1800-1860
 
 卡梅伦在 48 岁生日收到女儿送的一台相机，此后十几年拍了几百张照片。她的方法在今天看来几乎“不专业”：镜头不对无穷远，玻璃版常有划痕，曝光时间长到被拍者必须一动不动。但她要的不是工艺完美，而是把一个人从日常里抽出来，放大成某种原型——母亲、圣女、诗里的角色。
 
-页末另附 2 张同期影像，只作年代参照，不是这位作者的作品。
-
 ### 近，再近一点
 
 她的肖像常常只留头肩，甚至只有脸。额头的皱纹、散下来的头发、闭着的眼睛都留在画面里。她不让被拍者摆出社交表情，而是让他们“进入状态”，在长时间曝光里慢慢安静下来。那种安静今天仍能感到：人物像在听什么，而不是在看镜头。
@@ -115,10 +113,6 @@ era: 1800-1860
 {{figure:auto-69e67b76}}
 
 {{figure:cle-16a553ab}}
-
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-如果只打算细看一张，挑画面里有人物、且人物没有看镜头的那张。早期摄影的许多信息不在构图上，而在被拍者站着、等着、准备离开的那几秒里；姿势的僵硬，往往正是曝光时间留下的痕迹。
 
 ### 延伸讲解
 
@@ -144,12 +138,7 @@ era: 1800-1860
 
 ## English
 
-
-
-
 Cameron received a camera as a birthday present at forty-eight and went on to make several hundred photographs over the following decade. Her method looks almost unprofessional by later standards: the lens was not focused at infinity, glass plates were often scratched, and exposures were long enough that sitters had to hold still. She was not after technical perfection. She wanted to pull a person out of the everyday and enlarge them into an archetype: mother, saint, figure from a poem.
-
-The last 2 plates are period reference images, not works by the subject.
 
 ### Closer, and closer
 
@@ -170,7 +159,3 @@ She had friends, servants and family pose as the Virgin, angels or figures from 
 {{figure:auto-69e67b76}}
 
 {{figure:cle-16a553ab}}
-
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
-
-<!-- auto-expanded-20261217 -->

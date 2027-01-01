@@ -94,8 +94,6 @@ era: 1800-1860
 
 罗贝尔是法国塞夫勒瓷厂的画师和管理者，也是早期摄影的重要实验者。他拍瓷器的釉面、工厂建筑、同事与家人，作品多为纸负片和盐纸。因为工作关系，他对表面、反光和材料变化特别敏感。
 
-页末另附 1 张同期影像，只作年代参照，不是这位作者的作品。
-
 ### 釉与光
 
 拍瓷器最难的是反光：太亮会白，太暗会黑。他通过调整角度和背景，让釉色留在中间调。照片因此像一份材料样本，而不是静物画。
@@ -115,10 +113,6 @@ era: 1800-1860
 {{figure:cle-6bf78a4c}}
 
 {{figure:cle-b62f7334}}
-
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-这些图版不是作品的“精选”，而是站内记录目前能支持的全部。看的时候不妨留意重复：一个人反复拍同一类对象，往往说明那是他的生计所在，而不是偶然的兴趣；相反，题材忽然散开，常常是委托变了。
 
 **小传**
 罗贝尔 1812 年生于法国，1831 年前后移居巴西，1840 年代在巴黎与勒·塞克、肖瓦萨涅等摄影先驱往来，是最早采用纸负片的人之一；晚年返回塞夫勒瓷厂工作，担任管理者。他拍瓷器的釉面、工厂建筑、同事与家人，作品多为纸负片和盐纸。因为工作关系，他对表面、反光和材料变化特别敏感。1890 年，他卒于塞夫勒。
@@ -157,12 +151,7 @@ era: 1800-1860
 
 ## English
 
-
-
-
 Robert was a painter and administrator at the Sèvres porcelain factory and an important early experimenter in photography. He photographed glazes, factory buildings, colleagues and family, mostly on paper negatives and salt prints. His work gave him a special sensitivity to surface, reflection and the behaviour of materials.
-
-The last 1 plates are period reference images, not works by the subject.
 
 ### Glaze and light
 
@@ -183,8 +172,6 @@ He also photographed his wife, children and himself, testing exposure and printi
 {{figure:cle-6bf78a4c}}
 
 {{figure:cle-b62f7334}}
-
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
 
 **Biography**
 
@@ -209,5 +196,3 @@ When viewing his photographs, note two things. How reflection is controlled. Tha
 Bibliothèque nationale de France and Sèvres porcelain factory archives.
 Studies of paper-negative technique history.
 Literature on nineteenth-century French photography history.
-
-<!-- auto-expanded-20261217 -->

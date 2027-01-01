@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -44,8 +42,4 @@ sources:
 
 ## English
 
-
-
 A grey card is a eighteen per cent neutral reference used for metering and white balance. Because camera meters assume a mid-grey scene, fill the frame with the card, read the exposure, then remove it before shooting. For white balance, the grey card is steadier than a white card, which can clip. Place it facing the light, never reflecting it, and re-shoot the reference whenever the lighting changes. Under mixed sources, meter each light separately before choosing a correction. Keep the card clean and flat, since dirt and folds shift its colour; replace it when it yellows, and never substitute printed paper. Photographers who carry a card also record the readings, comparing several frames in the same scene before trusting the result.
-
-<!-- auto-expanded-20261217 -->

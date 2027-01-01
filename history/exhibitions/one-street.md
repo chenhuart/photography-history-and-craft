@@ -83,7 +83,6 @@ review_status: ai_pre_review
 updated: '2026-12-17'
 ---
 
-
 ## 中文
 
 街道是摄影最容易进入、也最难拍好的地方：它太长、太亮、太吵，行人不会为你停下。十九世纪的摄影师用长曝光、三脚架和事先清场，把街道变成一条可以阅读的线：店面、招牌、路面、远处的地标。
@@ -107,10 +106,6 @@ updated: '2026-12-17'
 {{figure:cle-62a7a7c2}}
 
 {{figure:cle-0399160d}}
-
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；图版按图注著录，未标“同期图版（非本页作者作品）”者为本页主题的站内记录，不必然等同于同一作者的亲笔原作。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-照片的年代多由馆藏著录推定，同一作者前后期可能相差几十年；遇到风格突然变化的页面，先查图注年代，再判断这是不是同一个人、同一种用途。著录本身也会出错，图注只能当线索，不能当结论。
 
 ### 策展概念
 
@@ -144,14 +139,6 @@ The people in street photographs are 'passers-by' more than residents. They walk
 
 {{figure:cle-0399160d}}
 
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Plates are described as catalogued: unless marked as a period reference, a plate is a record relevant to the subject, not necessarily an autograph work by the same author. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
-### Curatorial concept
-
 One Street is a thematic curated essay covering 1854–1865, not a historical exhibition record. Read it as a curatorial outline: how is the theme framed, how do works contrast, and what is included or excluded?
 
 ### Visual clues
-
-Follow three lines: how images construct the theme, what distance and position the photographer takes, and how sequence or publication changes meaning. Compare photographers, movements, works and technologies.
-
-
-<!-- guide-expanded-20261217 -->

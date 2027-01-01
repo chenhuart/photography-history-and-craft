@@ -96,8 +96,6 @@ era: 1880-1914
 
 兰格在纽约学摄影，后在旧金山开肖像工作室。1930 年代经济危机让她走上街头，拍失业者、流动工人和受灾农户。她后来为政府农业机构工作，照片被用于报告和报纸。《移民母亲》成为那个时代最广为人知的图像之一，也让她一生都在解释这张照片是怎么拍到的。
 
-页末另附 1 张同期影像，只作年代参照，不是这位作者的作品。
-
 ### 街头与面包队
 
 她早期代表作《白使面包队》拍的是旧金山一条领救济的队伍：一个男人背对镜头，手插口袋，围栏斜切画面。她没有拍脸，因为那种姿势比表情更能说明“等待”。这也定下了她后来的方法：先找身体，再找故事。
@@ -117,10 +115,6 @@ era: 1880-1914
 {{figure:auto-a7ed8682}}
 
 {{figure:auto-016d6fdc}}
-
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-照片的年代多由馆藏著录推定，同一作者前后期可能相差几十年；遇到风格突然变化的页面，先查图注年代，再判断这是不是同一个人、同一种用途。著录本身也会出错，图注只能当线索，不能当结论。
 
 **代表作品**
 
@@ -154,12 +148,7 @@ era: 1880-1914
 
 ## English
 
-
-
-
 Lange trained in New York and later ran a portrait studio in San Francisco. The Depression sent her into the streets to photograph the unemployed, migrant workers and farm families. She later worked for a government agricultural agency, and her pictures appeared in reports and newspapers. Migrant Mother became one of the most widely reproduced images of the era and left her explaining for the rest of her life how it was made.
-
-The last 1 plates are period reference images, not works by the subject.
 
 ### Streets and breadlines
 
@@ -181,10 +170,6 @@ Working for government meant pictures had to persuade: poverty had to be visible
 
 {{figure:auto-016d6fdc}}
 
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
-
-Dates in the captions are usually inferred from collection records, and the early and late work of one author can differ by decades. When a page changes style abruptly, check the dates in the captions first and then judge whether this is the same person and the same use. Records themselves can be wrong: a caption is a clue, not a conclusion.
-
 **Representative works**
 
 **Migrant Mother** (1936, Farm Security Administration files): at a pea-picking camp in California she met a mother and several children, exposed six frames, and chose the one with the mother's hand at her cheek and two children leaning on her shoulders.
@@ -200,5 +185,3 @@ Lange trained in New York and later ran a portrait studio in San Francisco. The 
 - Farm Security Administration photograph files (Library of Congress)
 - Lange biography and research literature
 - General histories of American documentary photography
-
-<!-- auto-expanded-20261217 -->

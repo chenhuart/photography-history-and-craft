@@ -104,9 +104,6 @@ updated: '2026-12-01'
 class: 工艺
 ---
 
-
-
-
 ## 中文
 
 （本条目为摄影工艺条目，属于「流派与实践」集合中的工艺实践，并非全部为艺术流派；请与摄影家、名作及技术条目交叉阅读。）
@@ -151,11 +148,6 @@ class: 工艺
 
 {{figure:cle-b2a7a767}}
 
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；图版按图注著录，未标“同期图版（非本页作者作品）”者为本页主题的站内记录，不必然等同于同一作者的亲笔原作。全页共 8 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-流派不是统一风格，而是一群人在某个时刻共享的敌人。看页面时不妨问：他们反对的是什么？谁被排除在这个名字之外？
-
-
 ### 进一步说明
 
 围绕「盐纸/卡罗法」的分类与代表实践，读者应注意：摄影史的集合名称常把艺术流派、工艺、媒介与题材类型放在一起，但它们的形成机制并不相同。工艺条目关注的是方法、材料、传播形式或使用场景，而不是统一的艺术纲领；把它与同时代的摄影家、名作、技术器材和通史讲次并读，可以避免把复杂的历史实践压缩成单一标签。
@@ -169,8 +161,6 @@ class: 工艺
 此外，「盐纸/卡罗法」的命名本身也值得考察：名称可能来自当时的评论、展览、广告或后世教科书，参与者未必认同。引用本页时应区分原始材料、当时评论与后世研究，并核对相关年代、人物与作品归属；如遇不同说法，保留来源与差异比给出单一结论更为可靠。
 
 ## English
-
-(This entry is classified as ; read it together with photographer, work and technology entries.)
 
 The calotype exposed iodized silver paper to make a paper negative, then contact-printed it onto salt paper. Paper fibres soften edges and blur detail, yet suit portraits and terrain; Talbot's patent limited its spread in Britain, while Hill and Adamson's Scottish portraits left its most moving body of work. It was invented almost at the same time as the daguerreotype: Talbot experimented from 1835, took out a British patent in 1841, and wrote the process up in The Pencil of Nature, published in fascicles from 1844 to 1846, the first book published with photographic illustrations.
 
@@ -197,7 +187,6 @@ First, the calotype is not a blurred daguerreotype: the two are different chemic
 ### Influence and legacy
 
 The calotype established the negative-to-positive workflow, the basic logic of all photographic industry since; the paper-based road leads directly to today's photographic papers and inkjet media. The practice of Hill and Adamson proves that softness and restraint can also carry human dignity, and the moral position of the documentary portrait begins to grow from these sheets of paper.
-
 
 For the classification of Calotype / Salt Print, distinguish art movements from processes, media and genres: they arise from different conditions and are best read alongside photographers, works, technology and lectures.
 

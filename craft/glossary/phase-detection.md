@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -40,8 +38,4 @@ sources:
 
 ## English
 
-
-
 Phase-detection autofocus compares two light beams, split optically or by dedicated sensor pixels, to compute focus offset and direction directly. It is faster than contrast detection and suits motion, but fails in low light and on low-contrast subjects. Mirrorless cameras use on-sensor phase points, with coverage varying by model. Focus calibration may be needed, and video tracking depends on subject recognition. Phase points do not image, and obstruction or horizontal bands can confuse them. For action, use continuous focus with area tracking, locking half-press before bursting. In video, watch breathing and switches. Keep lens and body firmware matched rather than blaming the camera. Test in real conditions, watch bursts, and decide by actual results, not by specification sheets alone.
-
-<!-- auto-expanded-20261217 -->

@@ -94,8 +94,6 @@ era: 1800-1860
 
 默里是苏格兰医生，1840 年代在印度服役，后转向摄影。他拍泰姬陵、德里和阿格拉的建筑，也拍喜马拉雅山一带。作品以纸负片为主，层次柔，构图克制，是19世纪印度建筑摄影的重要一环。
 
-页末另附 1 张同期影像，只作年代参照，不是这位作者的作品。
-
 ### 等光
 
 他会在同一地点待上几天，等云、等水面、等石头的颜色变暖。照片里的泰姬陵常显得安静，因为人少、风小、光平。这种耐心是医生式的：不催，等到合适。
@@ -115,10 +113,6 @@ era: 1800-1860
 {{figure:cle-bf98d746}}
 
 {{figure:cle-6dfde0ae}}
-
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-看这类作者页，可以按三步：先扫图注里的年代与馆藏，判断照片当时的用途；再读正文，看设备与曝光条件怎样限制画面；最后对照同栏目其他作者，比较同一时期不同的取景习惯。走完三步，单张照片才会落回具体的工作现场，而不只是“一张老照片”。
 
 **小传**
 默里是苏格兰医生，1840 年代在印度服役，后转向摄影。他拍泰姬陵、德里和阿格拉的建筑，也拍喜马拉雅山一带。作品以纸负片为主，层次柔，构图克制，是 19 世纪印度建筑摄影的重要一环。关于他的详细生平，公开文献记载有限，其作品多见于欧洲与印度的收藏机构。
@@ -157,12 +151,7 @@ era: 1800-1860
 
 ## English
 
-
-
-
 Murray was a Scottish doctor who served in India in the 1840s and later turned to photography. He photographed the Taj Mahal, buildings in Delhi and Agra, and the Himalayan region. Working mainly on paper negatives, he produced soft-toned, restrained compositions that are central to nineteenth-century architectural photography in India.
-
-The last 1 plates are period reference images, not works by the subject.
 
 ### Waiting for light
 
@@ -183,8 +172,6 @@ He wrote medical reports and photographic notes, both valuing observation and re
 {{figure:cle-bf98d746}}
 
 {{figure:cle-6dfde0ae}}
-
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
 
 **Biography**
 
@@ -209,5 +196,3 @@ When viewing his photographs, note the light. When the tree canopy is dark and t
 Collection records at the British Library and the Victoria and Albert Museum.
 Studies of nineteenth-century Indian architectural photography.
 Literature on the history of paper-negative technique.
-
-<!-- auto-expanded-20261217 -->

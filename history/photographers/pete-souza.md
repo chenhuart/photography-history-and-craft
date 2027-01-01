@@ -99,8 +99,6 @@ era: 1945-1970
 
 索萨是美国新闻与纪实摄影师，1980 年代曾在里根政府任白宫摄影师，2009 至 2017 年再次担任白宫首席摄影师。他拍会议、出访、家庭时刻和幕后细节，照片数量巨大，通过社交平台直接发布。
 
-页末另附 1 张同期影像，只作年代参照，不是这位作者的作品。
-
 ### 幕后
 
 他的照片少用闪光灯，靠现场光，人物常常没看镜头。这样拍出的画面更像“被允许待在里面”，而不是“被叫来合影”。政治人物的形象因此多了疲惫、玩笑和等待。
@@ -120,10 +118,6 @@ era: 1945-1970
 {{figure:today-12-09-img1}}
 
 {{figure:today-09-27-img1}}
-
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-这些图版不是作品的“精选”，而是站内记录目前能支持的全部。看的时候不妨留意重复：一个人反复拍同一类对象，往往说明那是他的生计所在，而不是偶然的兴趣；相反，题材忽然散开，常常是委托变了。
 
 **小传**
 索萨 1929 年 1 月 31 日生于纽约，是新闻与纪实摄影师出身的白宫摄影师。他 1980 年代曾在里根政府任白宫摄影师，1993 至 2001 年再任总统影像记录者之一，2009 至 2017 年在奥巴马政府担任白宫首席摄影师。他拍会议、出访、家庭时刻和幕后细节，照片数量巨大，通过社交平台直接发布。
@@ -162,12 +156,7 @@ era: 1945-1970
 
 ## English
 
-
-
-
 Souza is an American photojournalist and documentary photographer who worked as a White House photographer under Reagan in the 1980s and as chief official photographer from 2009 to 2017. He covered meetings, trips, family moments and backstage detail; the archive is huge and was released directly through social media.
-
-The last 1 plates are period reference images, not works by the subject.
 
 ### Behind the scenes
 
@@ -188,8 +177,6 @@ Millions of frames eventually enter the national archive as material for underst
 {{figure:today-12-09-img1}}
 
 {{figure:today-09-27-img1}}
-
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
 
 **Biography**
 
@@ -214,5 +201,3 @@ When viewing his photographs, note how power occupies time. Who waits, who speak
 White House photography archives and public releases.
 Relevant records at US National Archives.
 Studies of contemporary documentary photography and media.
-
-<!-- auto-expanded-20261217 -->

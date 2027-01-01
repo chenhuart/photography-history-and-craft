@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -46,8 +44,4 @@ sources:
 
 ## English
 
-
-
 A catalog built for a collection, library or exhibition, recording number, title, author, date, material, size, source and condition. It is not just a list; it needs consistent fields and a retrieval method. A digitized catalog must keep original numbers and never rename arbitrarily; images and records must correspond. Define fields before recording; number, title, author, date, material, size, source and condition are all required. File names should match numbers, copyright should be clear, and backups kept. Export CSV for migration; use hyphens rather than spaces and write notes so the catalog stays searchable. Library catalogs grew from paper card systems into database systems in the late twentieth century, and remain the infrastructure for searchable, licensable, traceable image assets. A catalog without stable numbering cannot support retrieval or licensing.
-
-<!-- auto-expanded-20261217 -->

@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -33,10 +31,6 @@ sources:
 
 ## English
 
-
-
 **Definition**
 
 The shutter is the mechanical or electronic device that times exposure. Mechanical shutters use curtains or leaves; electronic shutters switch the sensor. Check speed range, sync speed and rated life. Use Bulb for long exposures, high speed for action. Faults show as underexposure, banding or stuck curtains; service regularly. Electronic first curtain reduces camera shake but limits high speed and flash; global shutter removes jelly effects. The mechanism evolved from weights and pneumatic curtains to focal-plane curtains and then electronic shutters, mirroring the medium's history. The difference: one has physical curtains and a rated life, the other has none but brings jelly effects and sync limits. For video use shutter angle; 180 degrees looks most natural. Listen to the shutter at high speed, and check for banding before an important event.
-
-<!-- auto-expanded-20261217 -->

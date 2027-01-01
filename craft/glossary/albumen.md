@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -44,8 +42,4 @@ sources:
 
 ## English
 
-
-
 Printing-out paper coated with egg white, salt and sensitized silver salts, the commonest portrait medium between roughly 1850 and 1900. It has a glossy surface, fine detail and a warm brown to purple-brown tone. The albumen layer shrinks with humidity, so prints crack and yellow, and acids in the paper base attack from behind. When examining old prints, check whether highlights have yellowed and whether a fine crackle has formed. The warm tone comes from albumen and silver aging together, not from later additions; highlights yellow before shadows. Store away from humidity swings, avoid frequent opening, scan with cold light, and never press prints under glass. It is the basic reference for identifying nineteenth-century photographs and a favourite of modern alternative-process printers.
-
-<!-- auto-expanded-20261217 -->

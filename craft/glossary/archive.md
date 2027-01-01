@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -44,8 +42,4 @@ sources:
 
 ## English
 
-
-
 A body of records collected, organized and kept under consistent rules. It can be a national archive, a newspaper photo library, or a family box of negatives. The core of an archive is not age but traceability: who shot it, when, where, and how it entered the collection. After digitization the original numbering and hierarchy must be kept; a pile of renamed files is not an archive. Archive numbering should never change, and digitized files should carry the same number, because a rename breaks every citation. Choose resolution by use, 300 to 400 ppi for the master and a compressed copy for access; keep two backups, separate catalog from images, and check them yearly. Archives grew from nineteenth-century picture libraries and newspaper morgues into today's digital asset systems, but traceability remains the point.
-
-<!-- auto-expanded-20261217 -->

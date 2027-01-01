@@ -94,8 +94,6 @@ era: 1880-1914
 
 范·韦克滕早年是音乐与戏剧评论家，后来写小说，1920 年代成为哈莱姆文艺复兴最重要的白人支持者之一。他给作家、舞者、演员和音乐家拍肖像，数量惊人，大多在自家客厅或后台完成。他的照片不是“纪实”，更像一种社交档案：谁来过，谁正在成名。
 
-页末另附 1 张同期影像，只作年代参照，不是这位作者的作品。
-
 ### 客厅里的肖像
 
 他常用一面素墙、一把椅子、一扇窗，构图几乎不变。变化的是人：作家坐得直，舞者会把腿伸开，演员知道镜头在哪里。固定的布景反而让每个人的身体语言更清楚。
@@ -115,10 +113,6 @@ postwar 时期他大量使用彩色胶片，颜色艳，对比强，衣服和背
 {{figure:today-07-01-img4}}
 
 {{figure:auto-0d876268}}
-
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-照片的年代多由馆藏著录推定，同一作者前后期可能相差几十年；遇到风格突然变化的页面，先查图注年代，再判断这是不是同一个人、同一种用途。著录本身也会出错，图注只能当线索，不能当结论。
 
 **代表作品**
 
@@ -156,12 +150,7 @@ postwar 时期他大量使用彩色胶片，颜色艳，对比强，衣服和背
 
 ## English
 
-
-
-
 Van Vechten began as a music and drama critic, then wrote novels, and in the 1920s became one of the most important white patrons of the Harlem Renaissance. He made portraits of writers, dancers, actors and musicians in extraordinary numbers, mostly in his living room or backstage. They are less documentary than social records: who came, who was becoming famous.
-
-The last 1 plates are period reference images, not works by the subject.
 
 ### Portraits in the living room
 
@@ -183,10 +172,6 @@ In the postwar years he used colour film heavily, with saturated hues and strong
 
 {{figure:auto-0d876268}}
 
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
-
-Dates in the captions are usually inferred from collection records, and the early and late work of one author can differ by decades. When a page changes style abruptly, check the dates in the captions first and then judge whether this is the same person and the same use. Records themselves can be wrong: a caption is a clue, not a conclusion.
-
 **Representative works**
 
 **Portrait of Langston Hughes** (1920s, various collections): the writer sitting upright, body language amplified by the plain wall.
@@ -202,5 +187,3 @@ Van Vechten began as a music and drama critic, later wrote novels, and in the 19
 - Harlem Renaissance archives and Van Vechten collection studies
 - Relevant chronological research literature
 - General histories of African American photography
-
-<!-- auto-expanded-20261217 -->

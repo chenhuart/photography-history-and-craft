@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -33,10 +31,6 @@ sources:
 
 ## English
 
-
-
 **Definition**
 
 The punctum is a concept from Roland Barthes' Camera Lucida: a detail in a photograph that pierces the viewer like an arrow, carrying private and chance meaning. It differs from the studium, the culturally readable general interest. The punctum is personal and cannot be universalized. When looking, first describe the whole, then find the detail that stops you. It is often peripheral: a pair of shoes, a collar, a glance. Barthes used a photograph of his mother to show that the punctum concerns memory and loss. The term comes from Camera Lucida, published in 1980, and remains one of the most debated in photography theory. The punctum depends on the viewer's experience and is not an objective property of the print. Compare your punctum with a friend's on the same photograph, and note how private the difference is.
-
-<!-- auto-expanded-20261217 -->

@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -40,8 +38,4 @@ sources:
 
 ## English
 
-
-
 New Objectivity, or Neue Sachlichkeit, emerged in Germany in the 1920s across photography and painting, demanding clear, cool and precise viewing of everyday objects and the industrial world. It rejected romantic soft focus and pictorialism, favouring large format, hard light and frontal composition. Key figures include Albert Renger-Patzsch, August Sander and Karl Blossfeldt. Their work is not neutral documentation but a made strangeness through selection and ordering: machine parts, plants and buildings become types. It overlaps with the Bauhaus and New Photography, yet stresses materiality. Study the publication context and titles, not only the form, and read images as sequences rather than isolated frames, since the series itself carries the argument and the typological thinking behind each group of pictures.
-
-<!-- auto-expanded-20261217 -->

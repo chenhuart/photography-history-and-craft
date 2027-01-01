@@ -47,8 +47,6 @@ review_status: ai_pre_review
 updated: '2026-12-10'
 ---
 
-
-
 ## 中文
 
 伞是影室最便宜的控光工具，一把几十到几百块，用法却有三类：白伞透射（光从伞面穿出，柔而略散）、银伞反射（光打到伞内面再反射，硬而集中）、深色伞射伞（灯头朝后，光打向天花板或背景做环境光）。它比柔光箱轻得多、收得快，外拍人像的首选附件；代价是控光散——光会洒到不该去的地方，要靠灯距和角度收。
@@ -77,7 +75,4 @@ updated: '2026-12-10'
 
 ## English
 
-
 The cheapest studio modifier, in three uses: a white umbrella transmits light through the canopy, soft and scattered; a silver one reflects it, hard and concentrated; and a shoot-through aims the head backward at ceiling or background for ambient wrap. Lighter and faster to pack than a softbox, it is the first choice for location portraiture; the price is spill control - light lands where you did not aim it, so distance and angle do the restraining. Put the head into the centre of the umbrella; the closer to centre, the flatter the light. Angles set shadow direction: umbrella high throws shadows down, low throws them up. Errors: the cone falls off fast at the edges, so keep the face in the centre; shoot-through aimed at a white background drowns the subject in ambient; silver reflection flatters nothing without diffusion - pores and shine expand, so add a diffuser or step back. One head, one umbrella, one stand: passable portrait light.
-
-<!-- auto-expanded-20261217 -->

@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -46,8 +44,4 @@ sources:
 
 ## English
 
-
-
 An acid-free paperboard storage box for photographs, negatives and documents. It contains no lignin, has a near-neutral pH, and some carry a buffer that absorbs acidic gases. Boxes should be closed-fitting and light-tight; ordinary shoe boxes and PVC bags must not be used because they release plasticizers. Separate prints with acid-free paper and do not pack them tight. Leave a finger's width of space, store prints upright rather than stacked, and keep negatives and prints in different boxes. Labels go outside; never use rubber bands. Air the collection periodically and keep it out of sunlight. Acid-free storage emerged from twentieth-century archival science, and today acid-free, PVC-free materials are the default. Common mistakes are storing prints in shoe boxes, tying them with rubber bands, or stacking them flat; check the box, spacing and separation regularly.
-
-<!-- auto-expanded-20261217 -->

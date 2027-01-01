@@ -97,8 +97,6 @@ era: 1880-1914
 
 葛西虎二郎是19世纪末的日本摄影师，具体生平资料不多。他留下1900年前后北京城的街景、城墙和人物照片，也为日本皇室婚礼拍摄记录。作品横跨新闻报道与官方纪念，说明早期摄影师的活路很杂。
 
-页末另附 2 张同期影像，只作年代参照，不是这位作者的作品。
-
 ### 北京城
 
 他拍城墙、牌楼、街道和行人，画面多从地面取景，视线与路人接近。照片没有把城市拍成奇观，更像一份“到这里看过”的记录。
@@ -115,13 +113,7 @@ era: 1880-1914
 
 {{figure:commons-1900-beijing}}
 
-{{figure:1888-eiffel-construction}}
-
 {{figure:auto-12c0c20c}}
-
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-看这类作者页，可以按三步：先扫图注里的年代与馆藏，判断照片当时的用途；再读正文，看设备与曝光条件怎样限制画面；最后对照同栏目其他作者，比较同一时期不同的取景习惯。走完三步，单张照片才会落回具体的工作现场，而不只是“一张老照片”。
 
 **小传**
 葛西虎二郎是 19 世纪末的日本摄影师，具体生平资料不多，约在东京活动。他留下 1900 年前后北京城的街景、城墙和人物照片，也为日本皇室婚礼拍摄记录。作品横跨新闻报道与官方纪念，说明早期摄影师的活路很杂。他的照片在当时的中日报道摄影中都有流通。
@@ -160,12 +152,7 @@ era: 1880-1914
 
 ## English
 
-
-
-
 Kasai Torajirō was a Japanese photographer of the late nineteenth century about whom little is recorded. He left views of Beijing's streets, walls and people around 1900 and also photographed a Japanese imperial wedding. His work spans news and official commemoration, showing how varied an early photographer's commissions could be.
-
-The last 2 plates are period reference images, not works by the subject.
 
 ### Beijing
 
@@ -183,11 +170,7 @@ Written records about him are scarce while the pictures still circulate. The asy
 
 {{figure:commons-1900-beijing}}
 
-{{figure:1888-eiffel-construction}}
-
 {{figure:auto-12c0c20c}}
-
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
 
 **Biography**
 
@@ -212,5 +195,3 @@ When viewing his photographs, note the coexistence of two power structures. The 
 Records of collecting institutions in Japan and Beijing.
 Research literature on Beijing imagery around 1900.
 Comparison material with contemporary reportage photography.
-
-<!-- auto-expanded-20261217 -->

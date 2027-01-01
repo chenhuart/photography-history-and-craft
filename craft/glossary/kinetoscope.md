@@ -9,7 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
 ## 中文
 
 **定义**
@@ -43,8 +42,4 @@ sources:
 
 ## English
 
-
-
 The Kinetoscope, introduced by Edison in the 1890s, was a peep-hole viewing cabinet in which film moved continuously past a single viewer, unlike the Lumière projectors that screened to audiences. Study the running length, perforations, frame rate and cabinet construction when examining surviors. Early film is flammable and fragile, so store it in stable humidity and darkness and avoid casual projection. The viewer needs a steady light source and correct speed, while damaged perforations cause jumping; prolonged running lets lamp heat warp the film. Digitise frame by frame, retaining original frames and colour references. Early films carry no sound track, and speed is often inferred, so record the projection rate used. Never run early stock through a modern projector, which will damage it.
-
-<!-- auto-expanded-20261217 -->

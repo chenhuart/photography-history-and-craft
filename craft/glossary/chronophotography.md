@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -46,8 +44,4 @@ sources:
 
 ## English
 
-
-
 Successive movements recorded as separate frames, then juxtaposed or superimposed. Muybridge photographed a galloping horse with a row of cameras; Marey used a photographic gun and continuous film to study bird flight. It is both scientific record and the prehistory of cinema; when viewing, note time intervals, background scale and how movement is decomposed. Muybridge's tripwire cameras and Marey's stacking produce completely different spatial feelings. Chronophotography cuts time into frames, and cinema joins them again. Look at background scale and intervals, distinguish juxtaposition from superimposition, find the original version, and read the label. Chronophotography was key to late nineteenth-century science and the cinema's prehistory: Muybridge studied horse gait, Marey flight and movement, experiments that directly inspired motion pictures and animated sequence work.
-
-<!-- auto-expanded-20261217 -->

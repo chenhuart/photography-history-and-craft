@@ -94,8 +94,6 @@ era: 1800-1860
 
 布拉凯在巴黎经营照相馆，主要靠肖像和裸体研究维生。1871 年巴黎公社期间，他带着相机走上街头，拍下被摧毁的街垒、广场和建筑。这组照片是公社时期少见的现场影像，也让他后来惹上麻烦——拍过起义者，并不等于站在他们一边，但在清算时很难说清。
 
-页末另附 2 张同期影像，只作年代参照，不是这位作者的作品。
-
 ### 街垒
 
 他拍街垒时站得很近，砖石、翻倒的马车和散落的家具都看得清。画面里通常没有人，只有人刚离开的痕迹。这种空场比尸体更难受：它让观看者自己补上声音和气味。
@@ -115,10 +113,6 @@ era: 1800-1860
 {{figure:cle-a2c10c34}}
 
 {{figure:cle-b8adefa9}}
-
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-看这类作者页，可以按三步：先扫图注里的年代与馆藏，判断照片当时的用途；再读正文，看设备与曝光条件怎样限制画面；最后对照同栏目其他作者，比较同一时期不同的取景习惯。走完三步，单张照片才会落回具体的工作现场，而不只是“一张老照片”。
 
 **代表作品**
 
@@ -155,12 +149,7 @@ era: 1800-1860
 
 ## English
 
-
-
-
 Braquehais ran a portrait studio in Paris, making his living mainly from portraits and nude studies. During the Paris Commune of 1871 he took his camera into the streets and photographed ruined barricades, squares and buildings. The series is one of the few on-the-spot records of the Commune, and it later caused him trouble: having photographed the insurgents did not mean taking their side, but in the aftermath that was hard to explain.
-
-The last 2 plates are period reference images, not works by the subject.
 
 ### The barricades
 
@@ -182,10 +171,6 @@ After the Commune fell, his photographs became evidence and possibly a burden. H
 
 {{figure:cle-b8adefa9}}
 
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
-
-Pages of this kind can be read in three steps. First scan the dates and holdings in the captions to judge what the photographs were used for at the time. Then read the text to see how equipment and exposure conditions limited the frame. Finally compare with other authors in the same section to see different framing habits in the same period. Only after these three steps does a single photograph return to a concrete working site, instead of being just an old picture.
-
 **Representative works**
 
 **Paris Commune barricades** series (1871, multiple collections): destroyed barricades, squares and buildings, rare on-the-spot images of the Commune period.
@@ -201,5 +186,3 @@ Braquehais's Commune images, together with other contemporary records, became vi
 - Paris Commune image studies (the Braquehais catalogue, etc.)
 - Commercial history of the nineteenth-century studio
 - General histories of French photography
-
-<!-- auto-expanded-20261217 -->

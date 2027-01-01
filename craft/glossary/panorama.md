@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -40,8 +38,4 @@ sources:
 
 ## English
 
-
-
 A panorama is a wide image, made by cropping, stitching or a rotating head. Stitching requires a fixed node, exposure and white balance, with twenty-five to thirty per cent overlap. For landscape, keep sky and foreground; for interiors, avoid close parallax. After merging, check seams, moving subjects and perspective, and do not force straight lines that were curved. Ensure output resolution is adequate. Phone panoramas need steady rotation along the guide, and walking subjects split in two. A pano head sets the node, and wide lenses should avoid their edges. For HDR panoramas, merge exposures first, then stitch. Repair seams with masks rather than global warping. Lock settings, keep overlap, shoot a set, and back up originals before any editing begins.
-
-<!-- auto-expanded-20261217 -->

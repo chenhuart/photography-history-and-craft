@@ -95,8 +95,6 @@ era: 1914-1945
 
 弗里德兰德是 1960–70 年代美国“社会风景”摄影的代表，拍城市街景、汽车、店面与自拍。他用复杂的前景、镜面和文字把画面塞满，让观看者不断意识到相机的存在。
 
-页末另附 5 张同期影像，只作年代参照，不是这位作者的作品。
-
 ### 影子
 
 他常把自己的影子拍进画面，或让橱窗映出相机。照片因此同时记录被看的世界和看的人，纪实不再是透明的窗口。
@@ -116,10 +114,6 @@ era: 1914-1945
 {{figure:today-03-05-img4}}
 
 {{figure:today-03-05-img5}}
-
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-如果只打算细看一张，挑画面里有人物、且人物没有看镜头的那张。早期摄影的许多信息不在构图上，而在被拍者站着、等着、准备离开的那几秒里；姿势的僵硬，往往正是曝光时间留下的痕迹。
 
 **小传**
 弗里德兰德 1929 年 2 月 14 日生于新泽西州纽瓦克，1950 年代在新泽西与康涅狄格活动，1960–70 年代成为美国「社会风景」摄影的代表，长期在库珀联合学院与耶鲁大学任教。他拍城市街景、汽车、店面与自拍，用复杂的前景、镜面和文字把画面塞满，让观看者不断意识到相机的存在。2014 年 5 月 17 日，他卒于康涅狄格州纽黑文。
@@ -160,12 +154,7 @@ era: 1914-1945
 
 ## English
 
-
-
-
 A representative of American social landscape photography in the 1960s–70s, Friedlander photographed city streets, cars, storefronts and himself. Complex foregrounds, mirrors and words fill the frame and keep the viewer aware of the camera.
-
-The last 5 plates are period reference images, not works by the subject.
 
 ### Shadow
 
@@ -186,8 +175,6 @@ He photographed himself repeatedly without an artist's pose: sometimes half a fa
 {{figure:today-03-05-img4}}
 
 {{figure:today-03-05-img5}}
-
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
 
 **Biography**
 
@@ -212,5 +199,3 @@ When viewing his photographs, first note the crowding. The subject is often half
 Collection records at the Whitney Museum and the Museum of Modern Art.
 Publications including Daily Pictures.
 Studies of New Topographics and conceptual photography.
-
-<!-- auto-expanded-20261217 -->

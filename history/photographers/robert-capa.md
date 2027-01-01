@@ -99,8 +99,6 @@ era: 1880-1914
 
 卡帕原名 Endre Friedmann，匈牙利人，在巴黎以“Robert Capa”这个虚构的美国摄影师身份出道。他拍西班牙内战、诺曼底登陆和印度支那战争，1954 年在越南北部踩雷身亡。
 
-页末另附 5 张同期影像，只作年代参照，不是这位作者的作品。
-
 ### 近距离
 
 他的照片常失焦、倾斜、颗粒粗，因为拍摄时人正在跑或趴下。技术瑕疵反而成为战争现场的证据：摄影师也在这里，也会怕。
@@ -120,10 +118,6 @@ era: 1880-1914
 {{figure:auto-48d4bc0c}}
 
 {{figure:auto-51212dc0}}
-
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-看这类作者页，可以按三步：先扫图注里的年代与馆藏，判断照片当时的用途；再读正文，看设备与曝光条件怎样限制画面；最后对照同栏目其他作者，比较同一时期不同的取景习惯。走完三步，单张照片才会落回具体的工作现场，而不只是“一张老照片”。
 
 **小传**
 卡帕原名 Endre Friedmann，1913 年生于布达佩斯，后因纳粹 rise 移居柏林，1933 年流亡巴黎，以「Robert Capa」这个虚构的美国摄影师身份出道，拍西班牙内战、中国抗战与二战。1947 年他与布列松等人共同创办玛格南图片社。1954 年 5 月 25 日，他在越南北部踩雷身亡。
@@ -164,12 +158,7 @@ era: 1880-1914
 
 ## English
 
-
-
-
 Born Endre Friedmann in Hungary, he invented the American photographer Robert Capa in Paris. He covered the Spanish Civil War, D-Day and the Indochina War, and was killed by a landmine in northern Vietnam in 1954.
-
-The last 5 plates are period reference images, not works by the subject.
 
 ### Closeness
 
@@ -190,8 +179,6 @@ He spent hours on Omaha Beach on D-Day, and a processing accident destroyed most
 {{figure:auto-48d4bc0c}}
 
 {{figure:auto-51212dc0}}
-
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
 
 **Biography**
 
@@ -216,5 +203,3 @@ When viewing his photographs, first accept the lack of sharpness. Blur, tilt and
 Magnum photos archive.
 Capa biography and letters research.
 Source materials on the Spanish Civil War and Second World War photography.
-
-<!-- auto-expanded-20261217 -->

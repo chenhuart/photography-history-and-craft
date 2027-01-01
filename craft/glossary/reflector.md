@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -33,10 +31,6 @@ sources:
 
 ## English
 
-
-
 **Definition**
 
 A reflector bounces existing light into shadows to reduce contrast. White is soft, silver bright and hard, gold warm, black absorbs. Position and angle matter more than size; close gives softness. For portraits place it on the shadow side to add catchlights; for products control the reflection shape. Reflector surfaces carry ambient colour, so watch coloured walls. Outdoors use a stand against wind. Substitute white walls, foam board or newsprint, but keep the colour neutral. The reflector is the oldest and cheapest light-control tool, dating back to studio white drapes, and remains standard on outdoor portrait jobs. It changes only the ratio, never adds a source. Check shadows, adjust distance, avoid overexposure, and use flags to control spill. Practice with white, silver and gold surfaces on one face, and compare the catchlights they make.
-
-<!-- auto-expanded-20261217 -->

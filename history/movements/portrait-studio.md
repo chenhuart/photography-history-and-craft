@@ -104,12 +104,7 @@ updated: '2026-12-01'
 class: 类型
 ---
 
-
-
-
 ## 中文
-
-（本条目为摄影类型条目，属于「流派与实践」集合中的类型实践，并非全部为艺术流派；请与摄影家、名作及技术条目交叉阅读。）
 
 十九世纪肖像工作室提供服装、背景、道具和修版，让中产和上层客户得到一张体面的自己。名片照让肖像可以交换和收藏；相机前的姿势因此成为社会身份的表演。工作室摄影在 1840 至 1900 年间是中产肖像的唯一正规渠道：银版、湿版与干版工艺都需要固定场地与设备，肖像因此成为「服务」，客户付费购买的不只是照片，还有布景、姿势与修版构成的整套身份表演。
 
@@ -151,11 +146,6 @@ class: 类型
 
 {{figure:cle-275ae049}}
 
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；图版按图注著录，未标“同期图版（非本页作者作品）”者为本页主题的站内记录，不必然等同于同一作者的亲笔原作。全页共 8 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-流派不是统一风格，而是一群人在某个时刻共享的敌人。看页面时不妨问：他们反对的是什么？谁被排除在这个名字之外？
-
-
 ### 进一步说明
 
 围绕「工作室肖像」的分类与代表实践，读者应注意：摄影史的集合名称常把艺术流派、工艺、媒介与题材类型放在一起，但它们的形成机制并不相同。类型条目关注的是方法、材料、传播形式或使用场景，而不是统一的艺术纲领；把它与同时代的摄影家、名作、技术器材和通史讲次并读，可以避免把复杂的历史实践压缩成单一标签。
@@ -169,8 +159,6 @@ class: 类型
 此外，「工作室肖像」的命名本身也值得考察：名称可能来自当时的评论、展览、广告或后世教科书，参与者未必认同。引用本页时应区分原始材料、当时评论与后世研究，并核对相关年代、人物与作品归属；如遇不同说法，保留来源与差异比给出单一结论更为可靠。
 
 ## English
-
-(This entry is classified as ; read it together with photographer, work and technology entries.)
 
 Nineteenth-century portrait studios offered costumes, backdrops, props and retouching, giving middle-class and upper-class clients a respectable version of themselves. The carte de visite made portraits exchangeable and collectable; the pose in front of the camera thus became a performance of social identity. Studio photography between 1840 and 1900 was the only regular channel for middle-class portraiture: the daguerreotype, wet collodion and dry plate processes all required a fixed site and equipment, so the portrait became a service. What the client paid for was not only the photograph but a whole performance of identity composed of set, pose and retouching.
 
@@ -197,7 +185,6 @@ First, the studio portrait is not an objective record: set, pose and retouching 
 ### Influence and legacy
 
 The studio portrait founded the tradition of the portrait as performance of identity. From the carte de visite of the nineteenth century to the avatar and social persona of today, the logic of pose, set and retouching runs through; it also left the early question of image ethics: who decides what a decent self looks like.
-
 
 For the classification of Studio Portrait, distinguish art movements from processes, media and genres: they arise from different conditions and are best read alongside photographers, works, technology and lectures.
 

@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -40,8 +38,4 @@ sources:
 
 ## English
 
-
-
 Metadata describes an image: EXIF capture data, IPTC editorial fields, XMP extensions, file size, colour space and rights. It makes pictures searchable, licensable and traceable, but it can also leak location and devices, so keep only the fields a use needs and strip the rest before publishing. Export a CSV for archives rather than relying on file headers alone. Software often rewrites metadata, so read fields back after transfers. Scanned material should record source, collection number and licence, not just the scan date. Batch renaming cannot replace metadata, since names get lost; use checksums to find duplicates and version numbers to track retouches. Standardise fields across a team before ingestion, because exchange depends on shared conventions and consistent spelling across tools.
-
-<!-- auto-expanded-20261217 -->

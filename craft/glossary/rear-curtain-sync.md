@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -35,10 +33,6 @@ sources:
 
 ## English
 
-
-
 **Definition**
 
 Rear-curtain sync fires the flash just before the second curtain closes, so motion trails fall behind the frozen subject — suited to night portraits and traffic. Front-curtain sync places trails in front of the subject. Use a tripod and keep the subject steady. Select rear sync in the camera menu; the speedlight must support it. Weddings often use rear sync for dance floors. Flash duration freezes the subject; ambient light draws the trails. Meter the background first, then adjust flash power. The distinction comes from focal-plane shutter history: a pre-flash leaves trails ahead of the moving subject, which reads unnaturally, while rear sync gathers the trail behind it. Tripod, shutter release, test shots, and compare trail direction under both modes. Shoot the same waving subject with front and rear sync, and compare where the trail falls.
-
-<!-- auto-expanded-20261217 -->

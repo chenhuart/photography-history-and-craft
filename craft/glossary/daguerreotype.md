@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -44,8 +42,4 @@ sources:
 
 ## English
 
-
-
 The daguerreotype is a direct positive made on a silvered copper plate sensitized in iodine vapour, developed with mercury vapour and fixed with hypo. Like a mirror, the image appears only when the plate is tilted, and the surface is extremely fragile, never to be wiped. Plates are housed under glass in a case to protect them from fingerprints and moisture. Study the plate format, seal, maker's mark and case construction for dating; thinner plates became common from the 1860s. Mercury residues are toxic, so restoration belongs to professional labs, never to polishing or waxing. When photographing a plate, use soft light angled away from the specular reflection, or the frame will show only the camera. Do not scan with harsh direct light.
-
-<!-- auto-expanded-20261217 -->

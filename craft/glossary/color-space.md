@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -44,8 +42,4 @@ sources:
 
 ## English
 
-
-
 A colour space is a mathematical model that defines the range of colours a device or file can represent, such as sRGB, Adobe RGB or ProPhoto RGB. A wider gamut can hold more highly saturated colours, but converting between spaces always clips or shifts values that fall outside the target. sRGB is the safest choice for web delivery because nearly every screen and browser assumes it; for print, follow the ICC profile supplied by the output provider. Embed the profile, soft-proof before printing, watch the gamut warning, and keep the original file before any conversion. Do not leave space conversion to the last step, and never convert repeatedly without retaining a copy, because each pass loses values that the destination space cannot reproduce.
-
-<!-- auto-expanded-20261217 -->

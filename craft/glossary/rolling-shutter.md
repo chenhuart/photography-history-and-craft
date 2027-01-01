@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -33,10 +31,6 @@ sources:
 
 ## English
 
-
-
 **Definition**
 
 The rolling shutter exposes sensor rows sequentially, so fast motion or flash causes skew, jelly effect or partial exposure. Electronic shutters are common; global shutters avoid the problem at higher cost. Use mechanical or global shutter for fast motion; watch banding with LEDs and flash. Post-correction helps but crops the frame. The effect shows most with propellers, strings and fast pans; handheld shake worsens it. In video, fast pans tilt buildings; slow the shutter or the motion. Check readout speed before buying. The cause is sequential readout in CMOS sensors, and it became a common complaint as electronic shutters spread. Shoot a fast-moving edge object to observe the skew, then compare mechanical shutter and video mode. Film a fast pan across a building edge, and watch how the verticals lean before you correct anything.
-
-<!-- auto-expanded-20261217 -->

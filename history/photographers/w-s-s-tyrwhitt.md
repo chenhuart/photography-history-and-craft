@@ -119,10 +119,6 @@ era: 1880-1914
 
 {{figure:auto-fc8d9c3d}}
 
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-如果只打算细看一张，挑画面里有人物、且人物没有看镜头的那张。早期摄影的许多信息不在构图上，而在被拍者站着、等着、准备离开的那几秒里；姿势的僵硬，往往正是曝光时间留下的痕迹。
-
 **小传**
 蒂尔惠特是 19 世纪英国军官与业余摄影师，曾在印度和缅甸服役，拍摄建筑、营地与风景，活跃于 19 世纪中后期。他的照片多为蛋白印相，构图规整，常作为报告和私人相册的一部分。关于其生卒年与详细经历，公开文献记载有限，作品多存于英国与南亚的档案机构。
 
@@ -162,9 +158,6 @@ era: 1880-1914
 
 ## English
 
-
-
-
 Tyrwhitt was a nineteenth-century British officer and amateur photographer who served in India and Burma, photographing buildings, camps and landscape. His albumen prints are orderly in composition and usually belonged to reports or private albums.
 
 ### Inventory framing
@@ -186,8 +179,6 @@ He was not a professional and his photographing was limited by posting and itine
 {{figure:auto-d2a54468}}
 
 {{figure:auto-fc8d9c3d}}
-
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
 
 **Biography**
 
@@ -212,5 +203,3 @@ When viewing his photographs, first note the inventory logic. Centred compositio
 Collection records at the British Library and the Victoria and Albert Museum.
 British India military archives.
 Studies of colonial photography and ethnography.
-
-<!-- auto-expanded-20261217 -->

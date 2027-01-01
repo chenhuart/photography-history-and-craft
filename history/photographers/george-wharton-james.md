@@ -96,8 +96,6 @@ era: 1800-1860
 
 詹姆斯是作家、讲师和摄影师，长期在美国西南活动。他出版多部关于加州传教站、科罗拉多河和原住民的书，照片既是插图也是证据。他的写作带有明显的推广色彩，但也保存了20世纪初的地方面貌。
 
-页末另附 2 张同期影像，只作年代参照，不是这位作者的作品。
-
 ### 峡谷与河流
 
 他拍科罗拉多河时，常让小船或人物进入画面，以显出岩壁的高度。照片没有后来国家公园宣传照那么干净，却更有“到达”的痕迹：绳索、木船、临时营地。
@@ -114,13 +112,7 @@ era: 1800-1860
 
 {{figure:auto-cf17fb46}}
 
-{{figure:1888-eiffel-construction}}
-
 {{figure:auto-12c0c20c}}
-
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-照片的年代多由馆藏著录推定，同一作者前后期可能相差几十年；遇到风格突然变化的页面，先查图注年代，再判断这是不是同一个人、同一种用途。著录本身也会出错，图注只能当线索，不能当结论。
 
 **小传**
 詹姆斯 1864 年 1 月 18 日生于英国兰开夏，少年时随家移居美国，先在内华达的牧场与工厂做工，后在加州成为诗人、讲师与摄影爱好者。1880 年代起他系统拍摄西南部的传教站、峡谷与原住民，与摄影师合作出版多部图文著作，晚年任南加州大学与斯坦福东方系列丛书的编辑。1945 年 11 月 3 日，他卒于加利福尼亚州卡梅尔。
@@ -159,12 +151,7 @@ era: 1800-1860
 
 ## English
 
-
-
-
 James was a writer, lecturer and photographer active in the American Southwest. He published several books on California missions, the Colorado River and Native communities, using photographs as both illustration and evidence. His writing is promotional, yet it preserves the look of the region in the early twentieth century.
-
-The last 2 plates are period reference images, not works by the subject.
 
 ### Canyons and rivers
 
@@ -182,11 +169,7 @@ He photographed Native dwellings, weaving and ceremony. His text is often sympat
 
 {{figure:auto-cf17fb46}}
 
-{{figure:1888-eiffel-construction}}
-
 {{figure:auto-12c0c20c}}
-
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
 
 **Biography**
 
@@ -211,5 +194,3 @@ When viewing his canyon photographs, look for ropes, wooden boats and temporary 
 Collection records at the Huntington Library and the University of Southern California.
 Illustrated books published by James himself.
 Research literature on the photography history of the American Southwest.
-
-<!-- auto-expanded-20261217 -->

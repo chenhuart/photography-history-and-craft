@@ -114,12 +114,7 @@ updated: '2026-12-01'
 class: 媒介
 ---
 
-
-
-
 ## 中文
-
-（本条目为摄影媒介条目，属于「流派与实践」集合中的媒介实践，并非全部为艺术流派；请与摄影家、名作及技术条目交叉阅读。）
 
 两台镜头、两个视角、一张可以对着看的双联照片，配上手持或立式观片器，画面就有了深度。1850 年代起，立体照片成为中产家庭的日常娱乐，也是最早的大规模影像出版业。立体照片的发明早于摄影术本身：1838 年惠斯通（Charles Wheatstone）发明反射立体镜，证明双目视差产生深度感；1850 年代摄影版立体镜出现，双镜头相机（如纽约的 Brewster 式）把左右两张照片压在同一张卡片上，观片器从「光学玩具」变成「家庭影院」。
 
@@ -161,11 +156,6 @@ class: 媒介
 
 {{figure:auto-8946f96e}}
 
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在本栏目所讨论的对象名下。全页共 8 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-看这类作者页，可以按三步：先扫图注里的年代与馆藏，判断照片当时的用途；再读正文，看设备与曝光条件怎样限制画面；最后对照同栏目其他作者，比较同一时期不同的取景习惯。走完三步，单张照片才会落回具体的工作现场，而不只是“一张老照片”。
-
-
 ### 进一步说明
 
 围绕「立体照片」的分类与代表实践，读者应注意：摄影史的集合名称常把艺术流派、工艺、媒介与题材类型放在一起，但它们的形成机制并不相同。媒介条目关注的是方法、材料、传播形式或使用场景，而不是统一的艺术纲领；把它与同时代的摄影家、名作、技术器材和通史讲次并读，可以避免把复杂的历史实践压缩成单一标签。
@@ -179,8 +169,6 @@ class: 媒介
 此外，「立体照片」的命名本身也值得考察：名称可能来自当时的评论、展览、广告或后世教科书，参与者未必认同。引用本页时应区分原始材料、当时评论与后世研究，并核对相关年代、人物与作品归属；如遇不同说法，保留来源与差异比给出单一结论更为可靠。
 
 ## English
-
-(This entry is classified as ; read it together with photographer, work and technology entries.)
 
 Two lenses, two viewpoints, one diptych photograph to be viewed against a hand-held or standing viewer, and the picture gains depth. From the 1850s stereographs became the everyday entertainment of middle-class households and the earliest large-scale image publishing industry. The invention of the stereoscope preceded photography itself: in 1838 Charles Wheatstone invented the reflective stereoscope, proving that binocular parallax produces the sense of depth. Photographic stereoscopes appeared in the 1850s, and twin-lens cameras, as in the New York Brewster type, pressed the left and right photographs onto one card; the viewer turned from an optical toy into a home cinema.
 
@@ -207,7 +195,6 @@ First, the stereograph is not a three-dimensional photograph: depth is synthesiz
 ### Influence and legacy
 
 The stereograph was the first large-scale image publishing industry and established the model of the image as commodity: series, catalogue, collecting. Its logic of safe viewing and remote experience leads directly to later cinema, television and the screen age. Today's VR and 3D imaging are technological upgrades of the same principle.
-
 
 For the classification of Stereographs, distinguish art movements from processes, media and genres: they arise from different conditions and are best read alongside photographers, works, technology and lectures.
 

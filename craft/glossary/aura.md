@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -44,8 +42,4 @@ sources:
 
 ## English
 
-
-
 A concept used by Walter Benjamin in The Work of Art in the Age of Mechanical Reproduction: the here-and-now, the unique existence of an original in a specific time and place. A copy can approach the image infinitely yet lacks the original's history and presence. It is not a visible halo on the photograph but a relationship of viewing. When looking at old photographs, the original, the edition and the chain of ownership change its aura. As reproduction technology advances, the presence of the original is all the more emphasized; yet aura is not a price tag for authentication but the historical relationship between viewer and work. Exhibition lighting, cases and crowds also manufacture aura. The concept comes from Benjamin's writing of the 1930s, responding to the mass reproduction of images by photography and film.
-
-<!-- auto-expanded-20261217 -->

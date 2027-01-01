@@ -97,8 +97,6 @@ era: 1914-1945
 
 细江英公是战后日本摄影的重要人物，与舞踏创始人土方巽合作《镰鼬》，把身体、乡村与传说放进同一画面。他也拍三岛由纪夫《蔷薇刑》，以巴洛克式的身体构图闻名。
 
-页末另附 5 张同期影像，只作年代参照，不是这位作者的作品。
-
 ### 身体
 
 他让舞者的身体在稻田、雪地和村路上扭曲，像传说中的妖怪。身体不是被记录的对象，而是故事的载体。
@@ -118,10 +116,6 @@ era: 1914-1945
 {{figure:auto-e8710e77}}
 
 {{figure:auto-e99378ce}}
-
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-如果只打算细看一张，挑画面里有人物、且人物没有看镜头的那张。早期摄影的许多信息不在构图上，而在被拍者站着、等着、准备离开的那几秒里；姿势的僵硬，往往正是曝光时间留下的痕迹。
 
 **小传**
 细江英公 1933 年生于日本山形县，早年学习油画，1956 年进入日本影像艺术学校夜校，受日本「青年们」团体的直接影响，1959 年在东京银座举办首次个展《男人们》，与东松照明、江村裕等同期，是战后日本独立摄影的关键人物。他与土方巽合作的《镰鼬》于 1968 年在巴黎现代艺术博物馆展出，此后长期在日法两地办展，并长期主持「太阳奖」，发掘后辈。
@@ -162,12 +156,7 @@ era: 1914-1945
 
 ## English
 
-
-
-
 A key postwar Japanese photographer, Hosoe collaborated with butoh founder Tatsumi Hijikata on Kamaitachi, placing body, countryside and legend in one frame. He also photographed Yukio Mishima for Ordeal by Roses, known for baroque body compositions.
-
-The last 5 plates are period reference images, not works by the subject.
 
 ### Body
 
@@ -188,8 +177,6 @@ Ordeal by Roses bound the writer among roses, hoses and dark ground, the body po
 {{figure:auto-e8710e77}}
 
 {{figure:auto-e99378ce}}
-
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
 
 **Biography**
 
@@ -214,5 +201,3 @@ When viewing his photographs, first notice the available light and high-contrast
 The Kamaitachi photobook (1968) and later editions.
 Exhibition catalogues related to the Musée des Arts Décoratifs, Paris.
 General histories of Japanese photography and Sun Award archives.
-
-<!-- auto-expanded-20261217 -->

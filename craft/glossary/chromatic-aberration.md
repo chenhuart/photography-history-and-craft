@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -46,8 +44,4 @@ sources:
 
 ## English
 
-
-
 Colour fringing caused by different wavelengths refracting differently: lateral chromatic aberration shows at frame edges as purple-green or red-cyan fringes, longitudinal aberration in out-of-focus highlights. Stopping down, low-dispersion glass, or post-processing correction all reduce it. Before treating purple fringing as atmosphere, check whether it breaks outlines. It appears most at high-contrast edges such as branches against sky; one stop down or low-dispersion glass helps markedly. Post-removal damages colour, so keep it light in-camera. Avoid cheap teleconverters, avoid full aperture against backlight, check corners, shoot test charts, and record lens behaviour. Chromatic aberration is as old as lens design itself; achromatic and low-dispersion elements gradually tamed it, and wide apertures with high pixel counts have made it a focus of lens evaluation again.
-
-<!-- auto-expanded-20261217 -->

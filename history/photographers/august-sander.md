@@ -94,8 +94,6 @@ era: 1860-1880
 
 桑德在科隆开肖像工作室，1920 年代开始《二十世纪的人》计划：农民、工人、职员、艺术家、失业者，各按类型并置。纳粹上台后计划受阻，部分底片在战火中损失。
 
-页末另附 1 张同期影像，只作年代参照，不是这位作者的作品。
-
 ### 类型
 
 他让被拍者站在自家门口、拿着工具、穿着工作服，用环境说明身份。类型不是抽象标签，而是一整套姿势、物件和空间的组合。
@@ -115,10 +113,6 @@ era: 1860-1880
 {{figure:today-07-26-img6}}
 
 {{figure:auto-025a2047}}
-
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-如果只打算细看一张，挑画面里有人物、且人物没有看镜头的那张。早期摄影的许多信息不在构图上，而在被拍者站着、等着、准备离开的那几秒里；姿势的僵硬，往往正是曝光时间留下的痕迹。
 
 **代表作品**
 
@@ -158,12 +152,7 @@ era: 1860-1880
 
 ## English
 
-
-
-
 Sander kept a portrait studio in Cologne and in the 1920s began People of the 20th Century: farmers, workers, clerks, artists and the unemployed placed side by side by type. The Nazis blocked the project and some negatives were lost in the war.
-
-The last 1 plates are period reference images, not works by the subject.
 
 ### Type
 
@@ -185,10 +174,6 @@ The Nazis disliked this mixed version of Germany and stopped publication. Sander
 
 {{figure:auto-025a2047}}
 
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
-
-If you plan to look closely at only one, choose the one with a person who is not looking at the lens. Much of the information in early photography lies not in the composition but in the few seconds when the sitter stands, waits and prepares to leave; the stiffness of a pose is often the trace left by the exposure time.
-
 **Representative works**
 
 **People of the 20th Century** (**People of the 20th Century**, from 1929, various collections): farmers, workers, clerks, artists and the unemployed, juxtaposed by type.
@@ -204,5 +189,3 @@ Sander kept a portrait studio in Cologne and began the People of the 20th Centur
 - People of the 20th Century publication archives and holdings
 - Sander biography and research literature
 - General histories of German photography
-
-<!-- auto-expanded-20261217 -->

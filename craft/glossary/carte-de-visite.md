@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -46,8 +44,4 @@ sources:
 
 ## English
 
-
-
 Small albumen photographs of about 2.5 by 4 inches, mounted on calling-card-sized card. They swept the period 1850 to 1870 and were used for portraits, celebrities and family albums. The card back often carries the photographer's studio name and address, key evidence for dating. Examine card corners, printed typefaces and the albumen sheen. The back often prints the photographer's name, studio address and medals, which are decisive for dating and edition. One negative could print many copies, so versions multiply. Do not treat fading as style; store in acid-free albums. Carte-de-visite was a signature product of early commercial photography: small, cheap, printable in batches, bringing portraits into ordinary families, and an important source for the social portrait culture of the nineteenth century.
-
-<!-- auto-expanded-20261217 -->

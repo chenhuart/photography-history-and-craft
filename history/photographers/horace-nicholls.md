@@ -93,8 +93,6 @@ era: 1860-1880
 
 尼科尔斯是英国摄影师，早期拍肖像和新闻，一战期间为政府拍摄工业与后方。他记录造船、军需、医院和妇女劳动，照片用于展览和宣传。他也拍战后的失业与日常生活，语气比官方宣传更复杂。
 
-页末另附 1 张同期影像，只作年代参照，不是这位作者的作品。
-
 ### 船厂
 
 他拍巨大的船体、脚手架和起重设备，人物常站在阴影里。画面强调工程的规模，也强调危险：铁板、绳索、没有护栏的高处。宣传与实况在同一条线上。
@@ -114,10 +112,6 @@ era: 1860-1880
 {{figure:auto-bfef1847}}
 
 {{figure:cle-41548604}}
-
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-如果只打算细看一张，挑画面里有人物、且人物没有看镜头的那张。早期摄影的许多信息不在构图上，而在被拍者站着、等着、准备离开的那几秒里；姿势的僵硬，往往正是曝光时间留下的痕迹。
 
 **小传**
 尼科尔斯是英国摄影师，早期拍肖像与新闻照片，第一次世界大战期间为政府拍摄工业与后方，记录造船、军需、医院与妇女劳动，照片用于展览与宣传。战后他继续记录社会生活，直到 1930 年代前后。关于他的生平细节，公开文献记载有限，其作品多存于英国官方与工业档案。
@@ -158,12 +152,7 @@ era: 1860-1880
 
 ## English
 
-
-
-
 A British photographer who began with portraits and news, Nicholls worked for the government during the First World War, photographing industry and the home front. He recorded shipbuilding, munitions, hospitals and women's labour; the pictures were used in exhibitions and propaganda. He also photographed postwar unemployment and daily life with a tone more complicated than official messaging.
-
-The last 1 plates are period reference images, not works by the subject.
 
 ### The shipyard
 
@@ -184,8 +173,6 @@ In the 1920s he photographed the unemployed, street sellers and veterans. The st
 {{figure:auto-bfef1847}}
 
 {{figure:cle-41548604}}
-
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
 
 **Biography**
 
@@ -210,5 +197,3 @@ When viewing his shipyard photographs, note that propaganda and actuality lie on
 Imperial War Museum and official archives, UK.
 Research literature on First World War industrial mobilization.
 British social photography source materials.
-
-<!-- auto-expanded-20261217 -->

@@ -98,8 +98,6 @@ era: 1880-1914
 
 伯克-怀特是《Life》创刊摄影师之一，早期以工业摄影闻名，拍钢炉、桥梁与苏联工厂。二战中她随军拍北非、意大利，1945 年进入布痕瓦尔德，留下最早的集中营影像之一。
 
-页末另附 5 张同期影像，只作年代参照，不是这位作者的作品。
-
 ### 工业
 
 她敢爬进钢炉旁边，用强光把机器拍得像教堂。工业摄影在她手里不是产品目录，而是把现代生产的规模感翻译成可看的图像。
@@ -119,10 +117,6 @@ era: 1880-1914
 {{figure:auto-0e0b6607}}
 
 {{figure:auto-1217b869}}
-
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-照片的年代多由馆藏著录推定，同一作者前后期可能相差几十年；遇到风格突然变化的页面，先查图注年代，再判断这是不是同一个人、同一种用途。著录本身也会出错，图注只能当线索，不能当结论。
 
 **小传**
 伯克-怀特 1904 年 5 月 16 日生于纽约，父亲是银行家，她受过舞蹈与戏剧训练，后转向摄影。1929 年前后她为《财富》《生活》等杂志拍工业照片，1935 年成为《生活》创刊摄影师之一。二战期间她随军拍北非、意大利与集中营，1945 年进入布痕瓦尔德，留下最早的集中营影像之一；战后继续拍印度分治与南非矿工。1971 年 12 月 13 日，她卒于东汉普顿。
@@ -163,12 +157,7 @@ era: 1880-1914
 
 ## English
 
-
-
-
 One of Life magazine's founding photographers, Bourke-White first became known for industry: blast furnaces, bridges and Soviet factories. In WWII she covered North Africa and Italy, and in 1945 entered Buchenwald, leaving some of the earliest photographs of the camp.
-
-The last 5 plates are period reference images, not works by the subject.
 
 ### Industry
 
@@ -189,8 +178,6 @@ After the camps she continued with Partition in India and South African miners, 
 {{figure:auto-0e0b6607}}
 
 {{figure:auto-1217b869}}
-
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
 
 **Biography**
 
@@ -215,5 +202,3 @@ When viewing her industrial photographs, note that machines are photographed as 
 Collection records at the Metropolitan Museum of Art and the Museum of Modern Art.
 Early Life magazine archives.
 Studies of Second World War photography history.
-
-<!-- auto-expanded-20261217 -->

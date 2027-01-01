@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -40,8 +38,4 @@ sources:
 
 ## English
 
-
-
 A grain focuser is a magnifier used at the enlarger to judge focus by the sharpness of grain in the negative, which is more reliable than watching outlines, especially at low magnification. Place it against the paper close to the eye and adjust until the grain is crisp. Different films have different grain, so focus wide open first, then stop down and lock the mechanism. The magnifier's focal length should suit your eyes; if you wear glasses, adjust the dioptre. A fogged or dirty lens misleads judgement, so clean with a blower, never clothing. Practice with a scrap negative, check edges at low magnification and the centre at high, and once focused, touch nothing on the head until the exposure is done.
-
-<!-- auto-expanded-20261217 -->

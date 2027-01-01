@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -35,10 +33,6 @@ sources:
 
 ## English
 
-
-
 **Definition**
 
 A darkroom safelight illuminates at wavelengths that do not fog the material. Black-and-white papers use amber or red; colour papers can hardly be lit at all. Bulb wattage, distance and filter determine safety; brighter is not safer. Test every new light with a fog test: leave paper under the light, develop normally, and check for fog. Filters age and leak; keep the lamp away from the enlarger and chemicals. Papers differ in sensitivity, so retest when changing paper. The history of safelights runs with darkroom practice, from amber-red glass to modern LEDs, all avoiding the material's spectral response. Use the specified wattage; seal light leaks. Run a fog test each quarter — paper corners under the lamp, then develop — before continuing work. Keep a dated log of every fog test, because filters age quietly and leak light over time.
-
-<!-- auto-expanded-20261217 -->

@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -42,8 +40,4 @@ sources:
 
 ## English
 
-
-
 Flare is stray light reflecting inside the lens, producing veiling haze, spots or lost contrast. Backlight, dirty glass and poor filters all aggravate it. A hood blocks oblique rays, and stopping down changes the shape of flare spots. Sometimes flare is a deliberate creative choice, but commercial work usually controls it. A quick test: shield the lens with your hand and watch whether contrast instantly improves. Match the hood to the focal length of zooms, since short hoods are useless and long ones vignette. Point sources at night create ghosting; removing filters, stopping down one stop or changing angle often fixes it more naturally than retouching. Internal dust scatters light too, so clean with a blower, never a dirty cloth.
-
-<!-- auto-expanded-20261217 -->

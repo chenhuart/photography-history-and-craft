@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -33,10 +31,6 @@ sources:
 
 ## English
 
-
-
 **Definition**
 
 Objects placed directly on light-sensitive paper or film and exposed without a camera. The result depends on the process: a negative or a positive form, printed by contact with cyanotype, silver salts or colour paper. Photograms suit the study of shape, transparency and texture. Press objects flat; edges keep their outline. Record the light source, time and materials. Man Ray and Moholy-Nagy turned the form into a modernist language; it is neither painting nor ordinary photography. In the wider history, the photogram is the origin of image-making without a camera, and early demonstrations of shadow imaging date from the 1840s. Scan originals in reflected light, keep prints flat, and handle them with gloves. A common mistake is blaming soft edges on underexposure; in fact they come from the object's height above the paper, and stacking layers darkens the whole image. As a study exercise, try one layer, then stacked, then raised objects, and compare the resulting edges.
-
-<!-- auto-expanded-20261217 -->

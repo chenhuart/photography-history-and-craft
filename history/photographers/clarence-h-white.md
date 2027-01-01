@@ -92,8 +92,6 @@ era: 1860-1880
 
 怀特是画意摄影在美国的代表人物。他原本在俄亥俄州做账，业余拍照，作品被杂志发表后进入纽约圈。与欧洲画意摄影不同，他很少拍古装或寓言，更常拍自家人、邻居和窗前的光。1900 年后他投入教学，影响了一整代商业与艺术摄影师。
 
-页末另附 1 张同期影像，只作年代参照，不是这位作者的作品。
-
 ### 窗边的光
 
 他最喜欢的光不是舞台光，而是室内自然光：从侧后照进来，把人分成亮部和暗部。人物常低头做事，不朝镜头笑。《窗边》里，女人的侧脸几乎融进窗帘，只有手和领口是清楚的。
@@ -113,10 +111,6 @@ era: 1860-1880
 {{figure:cle-41548604}}
 
 {{figure:auto-0d3092e4}}
-
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-看这类作者页，可以按三步：先扫图注里的年代与馆藏，判断照片当时的用途；再读正文，看设备与曝光条件怎样限制画面；最后对照同栏目其他作者，比较同一时期不同的取景习惯。走完三步，单张照片才会落回具体的工作现场，而不只是“一张老照片”。
 
 **代表作品**
 
@@ -154,12 +148,7 @@ era: 1860-1880
 
 ## English
 
-
-
-
 White was a leading American pictorialist. He worked as a bookkeeper in Ohio, photographed in his spare time and entered New York circles after his pictures were published. Unlike European pictorialists, he rarely staged costume or allegory, preferring his own family, neighbours and window light. After 1900 he devoted himself to teaching and shaped a generation of commercial and art photographers.
-
-The last 1 plates are period reference images, not works by the subject.
 
 ### Light at the window
 
@@ -181,10 +170,6 @@ He taught at Columbia and at his own school, with courses in composition, darkro
 
 {{figure:auto-0d3092e4}}
 
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
-
-Pages of this kind can be read in three steps. First scan the dates and holdings in the captions to judge what the photographs were used for at the time. Then read the text to see how equipment and exposure conditions limited the frame. Finally compare with other authors in the same section to see different framing habits in the same period. Only after these three steps does a single photograph return to a concrete working site, instead of being just an old picture.
-
 **Representative works**
 
 **At the Window** series (around the 1900s): a woman's profile almost merging into the curtain, only hands and collar distinct.
@@ -200,5 +185,3 @@ White was the American representative of pictorialism. He originally kept books 
 - White collection and teaching archive studies
 - General histories of American pictorialist photography
 - New York photography circle literature
-
-<!-- auto-expanded-20261217 -->

@@ -142,10 +142,6 @@ era: 1800-1860
 
 {{figure:auto-7f45ffe9}}
 
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 8 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-看这类作者页，可以按三步：先扫图注里的年代与馆藏，判断照片当时的用途；再读正文，看设备与曝光条件怎样限制画面；最后对照同栏目其他作者，比较同一时期不同的取景习惯。走完三步，单张照片才会落回具体的工作现场，而不只是“一张老照片”。
-
 **小传**
 贝亚托 1834 年生于意大利米兰附近，先在都灵学习，1855 年前后移居伦敦，1863 年入英国籍。他先拍英格兰与苏格兰的风景与建筑，后随《伦敦新闻画报》报道克里米亚战争，又远征印度与波斯。1866 年起他定居日本，先在横滨经营照相馆，后随军队记录中日甲午战争前后的日本。1919 年他在法国里维埃拉去世。
 
@@ -183,9 +179,6 @@ era: 1800-1860
 
 ## English
 
-
-
-
 Born in Italy and later a British subject, Beato was among the best-known war photographers of the nineteenth century. He worked in the Crimea, India, China and Japan, and ran a studio in Yokohama making portraits, craft studies and views for travellers and expatriates. His war pictures are often said to involve arrangement, yet their composition and sense of place are powerful.
 
 ### The war scene
@@ -214,8 +207,6 @@ His albums were arranged by region, photographs mounted beside handwritten capti
 
 {{figure:auto-7f45ffe9}}
 
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
-
 **Biography**
 
 Beato was born in 1834 near Milan, Italy, first studied in Turin, moved to London around 1855 and took British nationality in 1863. He first photographed the landscapes and architecture of England and Scotland, then reported the Crimean War for the Illustrated London News, and later expeditioned to India and Persia. From 1866 he settled in Japan, first running a studio in Yokohama, then following the army to record Japan around the First Sino-Japanese War. He died on the French Riviera in 1919.
@@ -239,5 +230,3 @@ When viewing his war photographs, first ask why the composition is so complete. 
 Collection records of the British Museum and the Imperial War Museum.
 Relevant publications in the Illustrated London News.
 Research literature on nineteenth-century war photography and the history of Japanese photography.
-
-<!-- auto-expanded-20261217 -->

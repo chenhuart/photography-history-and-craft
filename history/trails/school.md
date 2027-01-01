@@ -110,7 +110,6 @@ review_status: ai_pre_review
 updated: '2026-12-17'
 ---
 
-
 ## 中文
 
 学校照的标准构图是横向排列：老师站边，学生坐中间，黑板或地图做背景。它记录的不只是教育，还有纪律、阶级与身体姿态的规范化。操场合影则暴露了另一件事：孩子很难被排齐。
@@ -140,10 +139,6 @@ updated: '2026-12-17'
 {{figure:auto-24ab33db}}
 
 {{figure:auto-64741525}}
-
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在本栏目所讨论的对象名下。全页共 8 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-看这类作者页，可以按三步：先扫图注里的年代与馆藏，判断照片当时的用途；再读正文，看设备与曝光条件怎样限制画面；最后对照同栏目其他作者，比较同一时期不同的取景习惯。走完三步，单张照片才会落回具体的工作现场，而不只是“一张老照片”。
 
 ### 导言
 
@@ -199,9 +194,6 @@ Playground pictures are looser than classroom ones: ragged lines, someone blinki
 
 {{figure:auto-64741525}}
 
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
-### Introduction
-
 This trail follows Schools across the span 1860–1950. It trains looking through related works: describe the image, then examine shooting conditions, circulation and context, and compare different photographers.
 
 ### Looking sequence
@@ -209,8 +201,6 @@ This trail follows Schools across the span 1860–1950. It trains looking throug
 For each work along Schools, keep three notes: visible detail; date, maker, process and collection; and one question about intention, ethics or reception. Separating description from interpretation avoids projecting later judgements onto the maker.
 
 ### Clues
-
-Three clues structure the route: form (framing, light, depth, timing); institution (press, exhibition, book or network); and power (who is shown, who owns the image, who interprets). Compare conclusions drawn from each.
 
 ### Further debate
 
@@ -223,6 +213,3 @@ For Schools, return to the linked images, figures and institutions and compare t
 ### Further reading (2)
 
 For Schools, return to the linked images, figures and institutions and compare them with the photographer, work, movement and course entries.
-
-
-<!-- guide-expanded-20261217 -->

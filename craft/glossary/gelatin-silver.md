@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -44,8 +42,4 @@ sources:
 
 ## English
 
-
-
 Gelatin silver prints use paper coated with silver halides suspended in gelatin, the dominant black-and-white medium of the twentieth century. Exposure creates a latent image, development turns it into metallic silver, and fixing removes the remaining halides. The process offers rich tonality and good permanence, though the paper base and gelatin age over time. Fibre-based papers outlast resin-coated ones, whose polyethylene layers can crack and delaminate, so archival choices depend on the full process. Under-washed prints yellow, so inspect the edges of old photographs before buying. Store at thirty to fifty per cent humidity, away from kitchens and bathrooms, never sealed in plastic, and mount fibre prints with acid-free mats for long-term keeping.
-
-<!-- auto-expanded-20261217 -->

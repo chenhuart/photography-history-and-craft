@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -44,8 +42,4 @@ sources:
 
 ## English
 
-
-
 Dry plates are glass plates coated with gelatin silver emulsion, introduced in the 1870s and quickly replacing the wet collodion process because they could be prepared in advance and used at any moment. This convenience drove snapshot photography and news image-making. Dry plates fear scratches and mould, so store them upright, emulsion side inward, in dry and dark conditions; humidity around forty to fifty per cent is safe. When scanning, read both the emulsion and glass sides and do not mistake reflections for information. Old emulsions may be thin and brittle: never apply tape, clean with a soft brush and blower, and photograph damaged plates for documentation before any treatment. Keep box, batch and storage records with the collection.
-
-<!-- auto-expanded-20261217 -->

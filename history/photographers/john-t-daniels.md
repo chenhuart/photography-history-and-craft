@@ -139,10 +139,6 @@ era: 1860-1880
 
 {{figure:auto-fa4d1be1}}
 
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 8 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-这些图版不是作品的“精选”，而是站内记录目前能支持的全部。看的时候不妨留意重复：一个人反复拍同一类对象，往往说明那是他的生计所在，而不是偶然的兴趣；相反，题材忽然散开，常常是委托变了。
-
 **小传**
 丹尼尔斯 1881 年 1 月 17 日生于北卡罗来纳州纳特赫，是美国海岸救生队成员，负责北卡罗来纳外滩群岛的救生站。1903 年 12 月 17 日清晨，他在基蒂霍克被莱特兄弟叫去操作相机，按下了那张著名的照片：飞机刚离地，一人在下面跑。他一生没有把自己当摄影师，继续留在救生队工作，1962 年 2 月 17 日卒于俄亥俄州代顿。
 
@@ -180,9 +176,6 @@ era: 1860-1880
 
 ## English
 
-
-
-
 Daniels worked at a United States lifesaving station. On 17 December 1903 at Kitty Hawk the Wright brothers asked him to operate their camera. He exposed the famous plate: the aircraft just off the ground, a man running below. He never considered himself a photographer, yet that negative shaped the visual memory of aviation.
 
 ### One operation
@@ -211,8 +204,6 @@ He stayed with the lifesaving service and was occasionally asked about the photo
 
 {{figure:auto-fa4d1be1}}
 
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
-
 **Biography**
 
 Daniels was born in Nags Head, North Carolina on 17 January 1881 and served in the United States Life-Saving Service, responsible for the lifesaving stations of the Outer Banks. On the morning of 17 December 1903, at Kitty Hawk he was called by the Wright brothers to operate the camera and pressed that famous photograph: the aircraft just off the ground, a man running below. He never considered himself a photographer, stayed in the life-saving service, and died in Dayton, Ohio on 17 February 1962.
@@ -236,5 +227,3 @@ When viewing that photograph, note the emptiness in the frame. The aircraft on t
 Collection records of the Smithsonian National Air and Space Museum.
 Wright brothers archives and related research.
 United States Life-Saving Service historical records.
-
-<!-- auto-expanded-20261217 -->

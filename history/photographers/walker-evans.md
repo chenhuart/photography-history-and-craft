@@ -99,8 +99,6 @@ era: 1880-1914
 
 埃文斯为大萧条时期的农场安全管理局拍南方佃农，也拍工厂、教堂与街景。他反对煽情，主张正面、清晰、近乎冷淡的记录；《美国照片》1938 年出版，成为纪实摄影的基准。
 
-页末另附 5 张同期影像，只作年代参照，不是这位作者的作品。
-
 ### 正面
 
 他常让被拍者正对镜头，不笑、不做事，背景是木墙或门框。这种“证件照”式的构图去掉了故事，却让阶级与地域留在衣服和脸上。
@@ -120,10 +118,6 @@ era: 1880-1914
 {{figure:auto-72271429}}
 
 {{figure:auto-7792a971}}
-
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-看这类作者页，可以按三步：先扫图注里的年代与馆藏，判断照片当时的用途；再读正文，看设备与曝光条件怎样限制画面；最后对照同栏目其他作者，比较同一时期不同的取景习惯。走完三步，单张照片才会落回具体的工作现场，而不只是“一张老照片”。
 
 **小传**
 埃文斯 1903 年 11 月 30 日生于密苏里州圣路易斯，先后在费城与纽约学习摄影，1930 年代为《财富》杂志拍工业照片，1935 年起受农业调整署农场安全管理局委托，与大萧条时期的南方合作，拍摄佃农、工厂、教堂与街景。他反对煽情，主张正面、清晰、近乎冷淡的记录；《美国照片》1938 年出版，成为纪实摄影的基准。1975 年 10 月 10 日，他卒于纽约。
@@ -164,12 +158,7 @@ era: 1880-1914
 
 ## English
 
-
-
-
 Evans photographed Southern sharecroppers for the New Deal's Farm Security Administration, as well as factories, churches and streets. Against sentimentality he insisted on frontal, clear, almost cool recording; American Photographs appeared in 1938 and became a benchmark of documentary.
-
-The last 5 plates are period reference images, not works by the subject.
 
 ### Frontal
 
@@ -190,8 +179,6 @@ He refused to speak for the poor or explain them. The restraint was criticized a
 {{figure:auto-72271429}}
 
 {{figure:auto-7792a971}}
-
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
 
 **Biography**
 
@@ -216,5 +203,3 @@ When viewing his photographs, first note the equality brought by frontality. Sit
 Collection records of the Museum of Modern Art.
 Publication literature of American Photographs.
 Studies of Farm Security Administration archives.
-
-<!-- auto-expanded-20261217 -->

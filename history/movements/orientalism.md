@@ -112,12 +112,7 @@ updated: '2026-12-01'
 class: 类型
 ---
 
-
-
-
 ## 中文
-
-（本条目为摄影类型条目，属于「流派与实践」集合中的类型实践，并非全部为艺术流派；请与摄影家、名作及技术条目交叉阅读。）
 
 从开罗的街市到京都的艺伎，19 世纪的摄影棚把“异国”做成了可复制的商品。布景、服装、姿势都按买家期待安排，本地人则被请来扮演自己。这套影像同时服务于旅游、殖民行政和人类学分类，三者共用同一批底片。19 世纪中后期，摄影术随殖民扩张进入中东、北非与东亚，摄影棚与「实景明信片」把「东方」变成欧洲家庭的客厅藏品；20 世纪初，这类影像仍是东方主义想象的物质基础。
 
@@ -159,11 +154,6 @@ class: 类型
 
 {{figure:cle-2e4f1ddc}}
 
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在本栏目所讨论的对象名下。全页共 8 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-如果只打算细看一张，挑画面里有人物、且人物没有看镜头的那张。早期摄影的许多信息不在构图上，而在被拍者站着、等着、准备离开的那几秒里；姿势的僵硬，往往正是曝光时间留下的痕迹。
-
-
 ### 进一步说明
 
 围绕「东方主义摄影」的分类与代表实践，读者应注意：摄影史的集合名称常把艺术流派、工艺、媒介与题材类型放在一起，但它们的形成机制并不相同。类型条目关注的是方法、材料、传播形式或使用场景，而不是统一的艺术纲领；把它与同时代的摄影家、名作、技术器材和通史讲次并读，可以避免把复杂的历史实践压缩成单一标签。
@@ -177,8 +167,6 @@ class: 类型
 此外，「东方主义摄影」的命名本身也值得考察：名称可能来自当时的评论、展览、广告或后世教科书，参与者未必认同。引用本页时应区分原始材料、当时评论与后世研究，并核对相关年代、人物与作品归属；如遇不同说法，保留来源与差异比给出单一结论更为可靠。
 
 ## English
-
-(This entry is classified as ; read it together with photographer, work and technology entries.)
 
 From the markets of Cairo to the geisha of Kyoto, nineteenth-century studios turned the exotic into a reproducible commodity. Backdrops, costumes and poses were arranged to match buyer expectations, and local people were hired to play themselves. These images served tourism, colonial administration and anthropological classification at once, drawing on the same batch of negatives. Photography travelled to the Middle East, North Africa and East Asia with colonial expansion in the mid-to-late nineteenth century; studios and real-view postcards made the East a living-room collection for European families, and into the early twentieth century such images remained the material base of Orientalist imagination.
 
@@ -205,7 +193,6 @@ First, Orientalist photographs are not local documentary: backdrops, costumes an
 ### Influence and legacy
 
 Orientalist photography shaped the Western visual imagination of the East, an influence that continues in Hollywood film, tourism promotion and museum display today. Its critical studies, in the Said tradition, remind us that images do not only reflect reality; they also help manufacture the Other.
-
 
 For the classification of Orientalist Photography, distinguish art movements from processes, media and genres: they arise from different conditions and are best read alongside photographers, works, technology and lectures.
 

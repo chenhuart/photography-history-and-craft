@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -46,8 +44,4 @@ sources:
 
 ## English
 
-
-
 Shooting several frames of the same composition at different exposures, for HDR compositing or selecting the best exposure. Change the shutter manually or use the camera's auto-bracketing. Turn off stabilization on a tripod to avoid inter-frame displacement; bracketing does not suit moving subjects. It was also a safety measure in the film era to guarantee at least one correct exposure. Bracket the shutter only, keeping aperture and depth of field constant; this is safest for landscapes. Fix the tripod, disable stabilization and use a cable release before HDR compositing. For moving scenes, use burst instead. RAW has more latitude; after compositing, check edges and avoid overdoing it. In the film era bracketing was insurance; with the spread of HDR it became routine for high-contrast scenes.
-
-<!-- auto-expanded-20261217 -->

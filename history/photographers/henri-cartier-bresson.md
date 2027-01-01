@@ -96,8 +96,6 @@ era: 1880-1914
 
 布列松原学绘画，1930 年代转向摄影，二战后与卡帕等人创办玛格南。他用手里的徕卡在街头快速取景，提出“决定性瞬间”，也拍过印度、中国与苏联的重大历史现场。
 
-页末另附 5 张同期影像，只作年代参照，不是这位作者的作品。
-
 ### 瞬间
 
 他说的不是最快的手指，而是形式与意义同时到位的极短时刻：一个人的脚离开地面，另一人的目光刚好接上。等，是为了那一刻。
@@ -117,10 +115,6 @@ era: 1880-1914
 {{figure:today-08-02-img2}}
 
 {{figure:today-08-02-img3}}
-
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-照片的年代多由馆藏著录推定，同一作者前后期可能相差几十年；遇到风格突然变化的页面，先查图注年代，再判断这是不是同一个人、同一种用途。著录本身也会出错，图注只能当线索，不能当结论。
 
 **小传**
 布列松 1908 年 8 月 22 日生于巴黎附近的肖莱，少年时学绘画，1930 年起以摄影为业。1932 年他举办首次个展，1935 年前后提出「决定性瞬间」的表述；二战期间流亡美国，战后与卡帕等人于 1947 年共同创办玛格南图片社。他一生拍摄印度、中国、苏联与美国，1990 年代重新拿起画笔，2004 年 8 月 2 日卒于巴黎。
@@ -161,12 +155,7 @@ era: 1880-1914
 
 ## English
 
-
-
-
 Originally a painter, Cartier-Bresson turned to photography in the 1930s and co-founded Magnum after WWII. With a Leica he framed quickly in the street, proposed the decisive moment, and also photographed major historical scenes in India, China and the USSR.
-
-The last 5 plates are period reference images, not works by the subject.
 
 ### The instant
 
@@ -187,8 +176,6 @@ He insisted on no cropping and no staging, yet admitted photography simplifies c
 {{figure:today-08-02-img2}}
 
 {{figure:today-08-02-img3}}
-
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
 
 **Biography**
 
@@ -213,5 +200,3 @@ When viewing his photographs, first look for the structure: who divides the spac
 Henri Cartier-Bresson Foundation archive.
 The original Decisive Moment and exhibition catalogues.
 Magnum photos historical materials.
-
-<!-- auto-expanded-20261217 -->

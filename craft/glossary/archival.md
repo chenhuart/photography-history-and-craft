@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -46,8 +44,4 @@ sources:
 
 ## English
 
-
-
 Describing materials and conditions that support long-term preservation, not permanence. Archival paper, acid-free boxes, inert plastics and stable temperature and humidity all belong to this layer. Photographs fear light, heat, moisture and acid; even approved boxes fail in a damp basement. Judge whether a material is truly archival by standards, test reports and the actual environment, not by marketing. The standard system grew with twentieth-century archival and museum conservation. Home storage easily overlooks copy paper, newspapers and tape, all of which are acidic; keep them away from photographs, use acid-free matting, and never let the image touch the glass. Keep cabinets off walls, dehumidify in wet seasons, and avoid attics. The point is management of conditions, not a magic material.
-
-<!-- auto-expanded-20261217 -->

@@ -100,8 +100,6 @@ era: 1945-1970
 
 古尔斯基在杜塞尔多夫学派受贝歇夫妇影响，用大画幅和数字拼接拍全球化空间：交易所、工厂、公寓、景观。他的照片尺幅巨大，细节密集，常让个体缩成图案。
 
-页末另附 5 张同期影像，只作年代参照，不是这位作者的作品。
-
 ### 尺度
 
 他的照片常有两米多高，观众站在前面会被细节包围。尺度不是炫耀，而是让人感到系统比身体大得多，无法一次看完。
@@ -121,10 +119,6 @@ era: 1945-1970
 {{figure:auto-413b012e}}
 
 {{figure:auto-577c8b37}}
-
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-看这类作者页，可以按三步：先扫图注里的年代与馆藏，判断照片当时的用途；再读正文，看设备与曝光条件怎样限制画面；最后对照同栏目其他作者，比较同一时期不同的取景习惯。走完三步，单张照片才会落回具体的工作现场，而不只是“一张老照片”。
 
 **代表作品**
 
@@ -164,12 +158,7 @@ era: 1945-1970
 
 ## English
 
-
-
-
 Trained in the Düsseldorf school under the Bechers, Gursky uses large format and digital stitching to photograph global spaces: exchanges, factories, housing, landscapes. The prints are huge and dense, often reducing individuals to pattern.
-
-The last 5 plates are period reference images, not works by the subject.
 
 ### Scale
 
@@ -191,10 +180,6 @@ In exchanges and factories people become dots, lines and colour blocks. Gursky n
 
 {{figure:auto-577c8b37}}
 
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
-
-Pages of this kind can be read in three steps. First scan the dates and holdings in the captions to judge what the photographs were used for at the time. Then read the text to see how equipment and exposure conditions limited the frame. Finally compare with other authors in the same section to see different framing habits in the same period. Only after these three steps does a single photograph return to a concrete working site, instead of being just an old picture.
-
 **Representative works**
 
 **Rhine II** (**Rhine II**, 1999, Düsseldorf and other collections): a river landscape over two metres high, dense with detail.
@@ -210,5 +195,3 @@ Trained in the Düsseldorf school under the Bechers, Gursky uses large format an
 - Gursky portfolio and exhibition archives
 - Düsseldorf school studies (the Bechers' legacy)
 - General histories of contemporary photography
-
-<!-- auto-expanded-20261217 -->

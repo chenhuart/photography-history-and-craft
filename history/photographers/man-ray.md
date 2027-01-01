@@ -93,8 +93,6 @@ era: 1880-1914
 
 曼·雷是美国达达与超现实主义的核心人物，1921 年移居巴黎。他发展“物影照片”（rayograph），也拍时装、肖像与实验电影，把摄影变成观念游戏而不是记录工具。
 
-页末另附 5 张同期影像，只作年代参照，不是这位作者的作品。
-
 ### 物影
 
 他把钉子、钥匙、手放在相纸上曝光，得到没有镜头的影子。物体失去了体积，只剩轮廓与透明度；摄影在这里第一次彻底离开“看什么”。
@@ -114,10 +112,6 @@ era: 1880-1914
 {{figure:auto-0eb053e8}}
 
 {{figure:auto-28475497}}
-
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-这些图版不是作品的“精选”，而是站内记录目前能支持的全部。看的时候不妨留意重复：一个人反复拍同一类对象，往往说明那是他的生计所在，而不是偶然的兴趣；相反，题材忽然散开，常常是委托变了。
 
 **小传**
 曼·雷 1890 年 9 月 27 日生于费城，原名伊曼努尔·拉迪斯基，早年在纽约学工程，后转学画。1921 年移居巴黎，先与杜尚合作，后专事摄影，发展「物影照片」（他称之为 rayograph），也拍时装、肖像与实验电影。他是达达与超现实主义的核心人物，1976 年 9 月 18 日卒于巴黎。
@@ -160,12 +154,7 @@ era: 1880-1914
 
 ## English
 
-
-
-
 Man Ray was central to Dada and Surrealism in the US and moved to Paris in 1921. He developed the rayograph, and also made fashion, portraits and experimental films, turning photography into conceptual play rather than record.
-
-The last 5 plates are period reference images, not works by the subject.
 
 ### The photogram
 
@@ -186,8 +175,6 @@ Man Ray blurred original and reproduction, art and advertising. His lightness is
 {{figure:auto-0eb053e8}}
 
 {{figure:auto-28475497}}
-
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
 
 **Biography**
 
@@ -212,5 +199,3 @@ When viewing his photograms, note the rhythm of transparency and overlay. That i
 Man Ray archive (Paris and Philadelphia).
 Surrealist exhibition catalogues.
 Studies of Dada and conceptual photography.
-
-<!-- auto-expanded-20261217 -->

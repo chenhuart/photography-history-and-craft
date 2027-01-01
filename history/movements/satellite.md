@@ -114,12 +114,7 @@ updated: '2026-12-01'
 class: 媒介
 ---
 
-
-
-
 ## 中文
-
-（本条目为摄影媒介条目，属于「流派与实践」集合中的媒介实践，并非全部为艺术流派；请与摄影家、名作及技术条目交叉阅读。）
 
 1972 年 Landsat 1 开始持续拍摄地球，卫星影像从军事侦察进入民用环境监测。多光谱传感器能看见肉眼看不到的波段；地图不再只画边界，也画温度、湿度和植被变化。Landsat 的前身是 1960 年代的试验卫星与气象卫星，1972 年首颗 Landsat（原名 ERTS-1）入轨，开启连续对地观测；1970 至 1980 年代，军事侦察影像（如 Corona 计划）与民用遥感并行发展，卫星影像第一次覆盖全球。
 
@@ -163,11 +158,6 @@ class: 媒介
 
 {{figure:sat-pixel}}
 
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；图版按图注著录，未标“同期图版（非本页作者作品）”者为本页主题的站内记录，不必然等同于同一作者的亲笔原作。全页共 8 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-流派不是统一风格，而是一群人在某个时刻共享的敌人。看页面时不妨问：他们反对的是什么？谁被排除在这个名字之外？
-
-
 ### 进一步说明
 
 围绕「卫星遥感」的分类与代表实践，读者应注意：摄影史的集合名称常把艺术流派、工艺、媒介与题材类型放在一起，但它们的形成机制并不相同。媒介条目关注的是方法、材料、传播形式或使用场景，而不是统一的艺术纲领；把它与同时代的摄影家、名作、技术器材和通史讲次并读，可以避免把复杂的历史实践压缩成单一标签。
@@ -181,8 +171,6 @@ class: 媒介
 此外，「卫星遥感」的命名本身也值得考察：名称可能来自当时的评论、展览、广告或后世教科书，参与者未必认同。引用本页时应区分原始材料、当时评论与后世研究，并核对相关年代、人物与作品归属；如遇不同说法，保留来源与差异比给出单一结论更为可靠。
 
 ## English
-
-(This entry is classified as ; read it together with photographer, work and technology entries.)
 
 In 1972 Landsat 1 began to photograph the Earth continuously, and satellite imagery moved from military reconnaissance into civilian environmental monitoring. Multispectral sensors see bands invisible to the naked eye; maps no longer draw only boundaries but also temperature, humidity and change in vegetation. The forerunners of Landsat were the experimental and meteorological satellites of the 1960s; the first Landsat, originally named ERTS-1, entered orbit in 1972, opening continuous observation of the Earth. From the 1970s through the 1980s, military reconnaissance imagery, as in the Corona programme, and civilian remote sensing developed in parallel, and satellite imagery for the first time covered the whole globe.
 
@@ -211,7 +199,6 @@ First, satellite imagery is not aerial photography: satellite imagery is mostly 
 ### Influence and legacy
 
 Satellite remote sensing turned the Earth into a measurable object; environmental science, disaster response and urban planning all rest on sequences of images. The governance questions it leaves are image sovereignty and data justice: who is qualified to see, and who is seen.
-
 
 For the classification of Satellite Remote Sensing, distinguish art movements from processes, media and genres: they arise from different conditions and are best read alongside photographers, works, technology and lectures.
 

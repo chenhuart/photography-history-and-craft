@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -42,8 +40,4 @@ sources:
 
 ## English
 
-
-
 The curves tool maps input brightness to output, allowing midtones to be lifted without touching the endpoints, or skies to be held down. Moving the RGB channels together changes luminance; adjusting a single channel introduces a colour cast. An S-curve adds contrast and its inverse reduces it, while the black point should sit at the start of the histogram to avoid blocked shadows. Use several small points rather than steep segments, keep node counts low to prevent banding, and work in 16-bit where possible. Set black and white points first, then shape skin tones with the midpoint. Presets assume similar input, so do not reuse them blindly across different cameras. Output to paper blocks shadows more easily than screens, so soft-proof before printing, check paper white and ink limits, and leave detail at both ends of the tone scale.
-
-<!-- auto-expanded-20261217 -->

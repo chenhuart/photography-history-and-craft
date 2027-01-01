@@ -138,10 +138,6 @@ era: 1914-1945
 
 {{figure:auto-fb033607}}
 
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 8 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-如果只打算细看一张，挑画面里有人物、且人物没有看镜头的那张。早期摄影的许多信息不在构图上，而在被拍者站着、等着、准备离开的那几秒里；姿势的僵硬，往往正是曝光时间留下的痕迹。
-
 **代表作品**
 
 - 《沙尘暴与佃农》系列（1935–36，农业安全局档案）：黑云压到地面，栅栏只剩一条线——那不是「风景」，而是正在失去土地的人看到的天气。
@@ -176,9 +172,6 @@ era: 1914-1945
 
 ## English
 
-
-
-
 Rothstein was one of the youngest photographers in the Farm Security Administration project. Sent to the Midwest in 1936 to record dust storms and tenant farmers, he made pictures with firm composition, steady subjects and clear light. That was both a strength and a problem: the more they looked like good photographs, the more easily they could be accused of advertising the government's case.
 
 ### The dust bowl
@@ -207,10 +200,6 @@ After the FSA he worked for the army, magazines and universities, photographing 
 
 {{figure:auto-fb033607}}
 
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
-
-If you plan to look closely at only one, choose the one with a person who is not looking at the lens. Much of the information in early photography lies not in the composition but in the few seconds when the sitter stands, waits and prepares to leave; the stiffness of a pose is often the trace left by the exposure time.
-
 **Representative works**
 
 **Dust storm and tenant farmers** series (1935-36, Farm Security Administration files): a black cloud pressing to the ground, a fence reduced to a line. That is not landscape but weather as seen by people losing their land.
@@ -226,5 +215,3 @@ Rothstein was one of the youngest members of the Farm Security Administration ph
 - Farm Security Administration photograph files (Library of Congress)
 - Rothstein biography and research literature
 - General histories of American documentary photography
-
-<!-- auto-expanded-20261217 -->

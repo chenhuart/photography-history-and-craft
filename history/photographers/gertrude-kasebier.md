@@ -119,10 +119,6 @@ era: 1800-1860
 
 {{figure:auto-5aabd50c}}
 
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-这些图版不是作品的“精选”，而是站内记录目前能支持的全部。看的时候不妨留意重复：一个人反复拍同一类对象，往往说明那是他的生计所在，而不是偶然的兴趣；相反，题材忽然散开，常常是委托变了。
-
 **小传**
 卡塞比尔 1852 年 3 月 19 日生于纽约，父亲是牙医，她早年在库珀联合学院读书，1893 年与爱德华·兰珀特合作在纽约第五大道开设照相馆，靠上流社会与家庭肖像维持家计。她四十岁前后开始认真拍照，先学绘画，后被施蒂格利茨拉进摄影分离派，1902 年成为该团体最活跃的成员之一。1934 年 11 月 27 日，她卒于纽约。
 
@@ -162,9 +158,6 @@ era: 1800-1860
 
 ## English
 
-
-
-
 Käsebier only trained seriously in photography at forty, opened a New York studio and supported her family on portraits. Stieglitz brought her into Photo-Secession, yet she kept family, motherhood and Native American portraits more specific than any label.
 
 The last 4 plates are period reference images, not works by the subject.
@@ -189,8 +182,6 @@ When photographing Native Americans she insisted on names and nations rather tha
 
 {{figure:auto-5aabd50c}}
 
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
-
 **Biography**
 
 Käsebier was born in New York on 19 March 1852; her father was a dentist. She studied young at Cooper Union, and in 1893 opened a studio on Fifth Avenue in New York with Edward Lambert, supporting the family with society and family portraits. She began photographing seriously around forty, first studying painting, then was drawn by Stieglitz into the Photo-Secession, becoming in 1902 one of its most active members. She died in New York on 27 November 1934.
@@ -214,5 +205,3 @@ When viewing her photographs, look at the hands and the folds of clothing first.
 Collection records at the Metropolitan Museum of Art and the Museum of Modern Art.
 Photo-Secession exhibition literature.
 Studies of early American professional photography.
-
-<!-- auto-expanded-20261217 -->

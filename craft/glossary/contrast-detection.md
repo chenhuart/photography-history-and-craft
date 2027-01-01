@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -44,8 +42,4 @@ sources:
 
 ## English
 
-
-
 Contrast-detect autofocus works by driving the lens back and forth, measuring local contrast in the frame, and stopping where contrast peaks. Because it must probe repeatedly, it hunts in low light, on low-contrast subjects, and on repeating patterns, behaviour known as focus hunting, which is especially noticeable in video. Early mirrorless cameras relied on it alone; modern systems mix it with phase detection for speed. Against a plain wall or repetitive texture there is no contrast to find, so manual focus is more reliable. Use a small focus area, aim at a vertical edge, lock focus then recompose, and for stills magnify to confirm the focus point. Do not trust the beep alone, and when light fails, add an auxiliary lamp or switch to manual rather than waiting for the lens to hunt.
-
-<!-- auto-expanded-20261217 -->

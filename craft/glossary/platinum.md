@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -35,10 +33,6 @@ sources:
 
 ## English
 
-
-
 **Definition**
 
 Platinum printing uses platinum and iron salts to make images with long tonal scale and warm-black to grey tones, noted for permanence. It is a contact process, so the negative must match the paper size, and costs are high. Paper surface decides texture; cotton rag is common. Look for matte surface and hand-feeled edges. Platinum and palladium are often mixed, affecting tone and cost; digital negatives revived the process. Because the image sits inside the paper fibres, prints never fade, and the process was popular in European and American circles from the mid-nineteenth century. Control humidity, sizing and developer temperature; avoid folds and oil; check provenance before buying. Start with small test samples to fix density, and record each coating recipe and exposure time. Keep a small notebook of each coating recipe and exposure time, because the process rewards repeatable records.
-
-<!-- auto-expanded-20261217 -->

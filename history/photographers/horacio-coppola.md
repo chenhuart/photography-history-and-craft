@@ -95,8 +95,6 @@ era: 1880-1914
 
 科波拉是阿根廷摄影师，1920–30 年代在欧洲学习，受包豪斯和现代主义影响。回国后他系统拍摄布宜诺斯艾利斯，1936 年出版影集《布宜诺斯艾利斯》，被视为拉美现代摄影的里程碑。他也拍电影和广告。
 
-页末另附 2 张同期影像，只作年代参照，不是这位作者的作品。
-
 ### 斜线
 
 他喜欢从高处或转角拍街，让道路斜穿画面，建筑像积木。人物常是背影或剪影，城市比人更重要。这种构图让布宜诺斯艾利斯看起来年轻、快速、正在建设。
@@ -116,10 +114,6 @@ era: 1880-1914
 {{figure:auto-21d2b671}}
 
 {{figure:auto-2264ae53}}
-
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-看这类作者页，可以按三步：先扫图注里的年代与馆藏，判断照片当时的用途；再读正文，看设备与曝光条件怎样限制画面；最后对照同栏目其他作者，比较同一时期不同的取景习惯。走完三步，单张照片才会落回具体的工作现场，而不只是“一张老照片”。
 
 **小传**
 科波拉 1893 年 9 月 3 日生于阿根廷布宜诺斯艾利斯，1920–30 年代在欧洲活动，受包豪斯与现代主义影响，回国后以布宜诺斯艾利斯为题系统拍摄，1936 年出版影集《布宜诺斯艾利斯》，被视为拉美现代摄影的里程碑。他也拍电影与广告。1954 年 1 月 25 日，他卒于布宜诺斯艾利斯。
@@ -158,12 +152,7 @@ era: 1880-1914
 
 ## English
 
-
-
-
 An Argentine photographer, Coppola studied in Europe in the 1920s and 1930s and was shaped by the Bauhaus and modernism. Back home he systematically photographed Buenos Aires and published the book Buenos Aires in 1936, now seen as a landmark of Latin American modern photography. He also worked in film and advertising.
-
-The last 2 plates are period reference images, not works by the subject.
 
 ### Diagonal lines
 
@@ -184,8 +173,6 @@ Buenos Aires is not a pile of photographs but a sequence: morning to night, cent
 {{figure:auto-21d2b671}}
 
 {{figure:auto-2264ae53}}
-
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
 
 **Biography**
 
@@ -210,5 +197,3 @@ When viewing his photographs, first note the diagonals. Roads cut across the fra
 Latin American photography research literature and Buenos Aires art museums.
 Reprints of the Buenos Aires album.
 Studies of Bauhaus-Latin American modernist exchange.
-
-<!-- auto-expanded-20261217 -->

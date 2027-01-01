@@ -52,6 +52,8 @@ related:
 - type: movements
   id: movement-021
   title: 私摄影（日本私写真）
+en_source: google_translate_gtx_2027-01-01
+
 ---
 
 ## 中文
@@ -78,22 +80,22 @@ related:
 
 ## English
 
-Tilt-Shift Lens is a photographic technology or piece of equipment whose history explains how certain kinds of images became possible. A technical entry is not a product manual but an account of materials, optics, mechanics or electronics in use.
+移轴镜头（Tilt-Shift Lens）属于B 镜头与光学，出现或流行于1960 年代以后。一句话概括：调整像平面与透视，用于建筑和微缩效果。 Technical items are not instructions for equipment, but the basis for understanding how photography is possible: it changes the way you expose, carry, frame, copy, and see, which in turn affects what photographers can take, how they take it, and how their pictures circulate.
 
-The device or process answered a physical, chemical or operational problem, developed by scientists, craftspeople and photographers amid failure, patents and commercial competition before standardisation.
+原理与历史：移轴镜头之所以出现，是为了解决特定的物理、化学或操作问题。它在调整像平面与透视，用于建筑和微缩效果方面的能力，来自材料、光学、机械或电子结构的配合。 Early experiments were often completed by scientists, craftsmen and photographers, and the improvement process was accompanied by failures, patent disputes and commercial competition; later it was gradually standardized and became a routine configuration for industry and amateur photography.
 
-Key stages run from prototype to product, from professional tool to mass use, and from mechanical to electronic or software control. Each advance brought limits of cost, size, image quality, energy or complexity, deciding who adopted it first.
+Iterative nodes: Around the development of tilt-shift lenses, several key stages can be listed - from laboratory prototype to commercialization, from professional tools to mass popularization, from mechanical structure to electronic and software control. Each improvement comes with new constraints, such as cost, size, image quality, energy consumption, compatibility, or learning curve; these constraints determine who adopts it first and how it enters journalistic, commercial, household, or artistic practice.
 
-Technical change reshapes the body, speed and judgement of the photographer. Exposure time, weight, viewing and procedure determine whether snapping, tripods, low light or motion are possible; lower cost and simpler operation widen who can photograph.
+对拍摄方式的影响：移轴镜头改变了拍摄者的身体姿势、速度与判断。 Exposure time, body weight, framing methods and operating procedures determine whether the photographer can capture photos, whether a tripod is needed, and whether the photographer can work in low light or in motion. The convenience of tools will also change the subject matter: when costs drop and operations are simplified, photography that was originally monopolized by professionals will enter the lives of ordinary people.
 
-Use is tied to professions and genres such as news, portrait, landscape, science or family photography. Adoption varies by region, price and infrastructure, while advertising and manuals attach ideas of modernity, expertise or democracy.
+Who's using it and who's represented: Tilt-shift lenses are often associated with specific professions, institutions, or genres of photography, such as journalism, portraits, landscapes, documentary, fashion, science, or family photography. Adoption rates vary across regions, with price, imports, training and infrastructure affecting adoption. Through advertisements, brochures, publications and exhibitions, technology is also given a modern, professional or democratic imagination.
 
-Later technology may replace it, preserve it in specialist circles or turn it into a deliberate aesthetic choice. Old processes survive in art, repair and teaching, and help researchers date and analyse earlier photographs.
+后来怎样：随着新技术出现，移轴镜头可能被取代、被专业圈保留，或转化为复古/艺术选择。 But the old technology has not disappeared. It is still used in specific creations, restorations and teachings, and helps researchers determine the age, craftsmanship and production methods of old photos. The history of technology is thus one of superposition rather than single-line substitution.
 
-Avoid a simple progress narrative. Ask what problem it solved, what new problems it created and who bore the costs. Check museum and industry archives for inventors, dates and disputes.
+Reading tip: When evaluating tilt-shift lenses, avoid the “newer is better” narrative of progress. What it solved at the time, what new problems it brought, and who bore the cost are more meaningful than looking at the parameters alone; when the inventor, year or patent is involved, museum and industry archives should be checked, and the dispute should be noted.
 
-Technology also shapes aesthetics and ethics. It makes some moments visible while excluding others, widens who can photograph, may displace craft and division of labour, and raises questions of privacy, surveillance and environmental cost. Put it back into social history to understand its consequences.
+进一步说，移轴镜头并非只属于工程师或器材爱好者，它也深刻影响照片的美学与伦理。 Technology makes certain moments visible and excludes other experiences; while it expands the scope of photographers, it may weaken traditional skills, change the division of labor, and bring about new issues of privacy, surveillance, and environmental resources. Only by putting technology back into social history can we understand its consequences.
 
-Preservation depends on understanding the process: museums examine support, coating, screen pattern, tone and chemical residues when dating early photographs; manuals and archives record prices and use. Digital age adds file formats, colour profiles and metadata, without which images lose readability in migration.
+保存与修复同样依赖对移轴镜头的理解。 When museums identify early photographs, they look at carriers, coatings, textures, tones and chemical residues; photography books and archives record advertisements, prices and instructions for use. The digital age also requires preservation of original files, color profiles and metadata, otherwise images may lose readability during migration. The history of technology thus connects materials, institutions and memory.
 
-Read this page alongside lectures, representative works and movements, separating principle, invention story and advertising. Claims to be “first” or to name the sole inventor often reflect national and patent rivalries; mark disputes and sources rather than repeat a single heroic narrative.
+阅读本页时，建议把移轴镜头与通史讲次、代表作和流派页互相参照，并区分原理、发明叙事与商业宣传。 Many claims of "first" or "inventor" are overtones of national and patent competition, and academic circles often come to different conclusions; indicating the source of controversy and evidence is closer to history than giving a single heroic narrative.

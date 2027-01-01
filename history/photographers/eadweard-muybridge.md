@@ -138,10 +138,6 @@ era: 1800-1860
 
 {{figure:today-06-15-img6}}
 
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 8 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-照片的年代多由馆藏著录推定，同一作者前后期可能相差几十年；遇到风格突然变化的页面，先查图注年代，再判断这是不是同一个人、同一种用途。著录本身也会出错，图注只能当线索，不能当结论。
-
 **代表作品**
 
 - 《马的运动》系列（1870年代，多地收藏）：多台相机沿跑道排开，用绊线触发快门，得到连续的瞬间。
@@ -178,9 +174,6 @@ era: 1800-1860
 
 ## English
 
-
-
-
 Born in Britain and later based in the United States, Muybridge began as a landscape photographer. In the 1870s he was commissioned to settle whether a galloping horse ever has all four hooves off the ground. He lined cameras along a track and triggered them with tripwires, producing consecutive instants. He went on to photograph people, birds and animals, invented a device for projecting the sequences and influenced the coming cinema.
 
 ### A row of cameras
@@ -209,10 +202,6 @@ He drew the sequences on discs and projected them with a spinning device so a ho
 
 {{figure:today-06-15-img6}}
 
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
-
-Dates in the captions are usually inferred from collection records, and the early and late work of one author can differ by decades. When a page changes style abruptly, check the dates in the captions first and then judge whether this is the same person and the same use. Records themselves can be wrong: a caption is a clue, not a conclusion.
-
 **Representative works**
 
 **The Horse in Motion** series (1870s, multiple collections): cameras lined along a track, triggered by tripwires, producing consecutive instants.
@@ -228,5 +217,3 @@ Muybridge was born in Britain and later based in the United States. He began wit
 - Muybridge animal locomotion research archives (University of Pennsylvania, etc.)
 - General histories of cinema's prehistory
 - Studies in motion photography
-
-<!-- auto-expanded-20261217 -->

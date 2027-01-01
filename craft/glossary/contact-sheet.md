@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -44,8 +42,4 @@ sources:
 
 ## English
 
-
-
 A contact sheet prints a whole roll of negatives at actual size in one layout, letting a photographer scan quickly and choose frames. It keeps the perforations, frame numbers and shooting order intact, which makes it an important research document: marker circles and crop marks reveal which images were selected and which were abandoned. Never trim away the edge numbers, since they tie each frame to its negative. Scan the entire sheet rather than only the chosen frames, record the roll number and date, and store the sheet away from light and moisture without folding it. Contact sheets are also a practical selection tool today, used to compare lighting and timing across a sequence before committing to enlargements or retouching, and archived sheets let researchers study how a photographer worked.
-
-<!-- auto-expanded-20261217 -->

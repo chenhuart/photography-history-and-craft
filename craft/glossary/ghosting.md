@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -42,8 +40,4 @@ HDR 拍运动场景，合成后出现拖影；长曝光不用快门线，机身�
 
 ## English
 
-
-
 Ghosting is the semi-transparent double image that appears when the same scene is recorded at slightly different moments. Causes include movement during long exposures, displacement between bracketed frames merged into HDR, mixing of flash and ambient light, and frame blending in video. Use a tripod and remote release for long exposures; shoot HDR only on static scenes, and treat moving subjects with single frames or masks. Median stacking across several frames can remove passers-by and traffic, though water and foliage still leave trails. Video ghosting is best checked against shutter angle and flicker settings. Use the deghost option in HDR software, fall back to a single frame when motion is large, and remember that deghosting costs sharpness, so control movement before capture rather than after.
-
-<!-- auto-expanded-20261217 -->

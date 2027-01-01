@@ -145,10 +145,6 @@ era: 1800-1860
 
 {{figure:cle-ec870056}}
 
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 8 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-看这类作者页，可以按三步：先扫图注里的年代与馆藏，判断照片当时的用途；再读正文，看设备与曝光条件怎样限制画面；最后对照同栏目其他作者，比较同一时期不同的取景习惯。走完三步，单张照片才会落回具体的工作现场，而不只是“一张老照片”。
-
 **小传**
 特里普 1824 年 8 月 16 日生于诺里奇，是英国军官与摄影师，曾在印度和缅甸服役。1850 年代他在印度南部与缅甸拍摄寺庙、宫殿与铭文，使用纸负片，照片层次柔，但比例和细节准确。他的工作受政府支持，目的是记录殖民地的建筑与文物。1871 年前后他退休回英国，1898 年前后去世。
 
@@ -186,9 +182,6 @@ era: 1800-1860
 
 ## English
 
-
-
-
 Tripe was a British officer and photographer who in the 1850s photographed temples, palaces and inscriptions in southern India and Burma. He worked on paper negatives; the prints are soft in tone but accurate in proportion and detail. His work was government-supported, intended to record colonial architecture and antiquities.
 
 ### A photograph to measure
@@ -217,8 +210,6 @@ His work was supported by the East India Company and used in reports, exhibition
 
 {{figure:cle-ec870056}}
 
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
-
 **Biography**
 
 Tripe was born in Norwich on 16 August 1824, a British officer and photographer who served in India and Burma. In the 1850s he photographed temples, palaces and inscriptions in southern India and Burma, using paper negatives. The prints are soft in tone but accurate in proportion and detail. His work was government-supported, intended to record colonial architecture and antiquities. He retired to Britain around 1871 and died around 1898.
@@ -242,5 +233,3 @@ When viewing his photographs, first note the softness of the paper negative. Sto
 Collection records at the British Library and the Victoria and Albert Museum.
 Archives related to the East India Company.
 Studies of colonial surveying and photography history.
-
-<!-- auto-expanded-20261217 -->

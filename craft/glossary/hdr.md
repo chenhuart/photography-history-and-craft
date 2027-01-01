@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -44,8 +42,4 @@ HDR 合成在世纪之交随数码摄影普及，早期靠专业软件，今天�
 
 ## English
 
-
-
 High dynamic range imaging merges several bracketed exposures into one file that keeps highlight and shadow detail. Shoot on a tripod with the aperture fixed, changing only shutter speed, so frames align and moving subjects do not ghost. Three to five frames at one-stop intervals cover most scenes; take a normal exposure first and read the histogram. Blend software then aligns and merges, but local control remains necessary: masks prevent plastic skies and preserve noise in lifted shadows. Handheld HDR needs auto-alignment and unsuitable motion. Single RAW files can be pushed, but only so far; bracketing is not a substitute for exposure judgement, and over-merging turns a scene into grey fog rather than a believable wide-range view.
-
-<!-- auto-expanded-20261217 -->

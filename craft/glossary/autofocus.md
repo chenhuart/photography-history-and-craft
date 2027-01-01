@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -46,8 +44,4 @@ sources:
 
 ## English
 
-
-
 The camera focusing the lens itself. Contrast detection finds the point of maximum sharpness; phase detection measures distance by split light paths; modern mirrorless cameras mostly use hybrid or dual-pixel systems. Low light, low contrast and repetitive texture make focusing hesitate. Use continuous focus for moving subjects and single-shot for static ones; never leave full-area AF on all the time, or the camera will pick the wrong face. For portraits put the focus point on the eye and confirm which eye is locked; in low light focus on a contrasty spot first, then recompose. Check the result at full magnification after shooting. Autofocus entered cameras in the 1970s and spread through SLRs in the 1980s; in the mirrorless era it has combined with phase points, eye control and subject recognition.
-
-<!-- auto-expanded-20261217 -->

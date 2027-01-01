@@ -96,8 +96,6 @@ era: 1800-1860
 
 纳亚原籍意大利北部，在威尼斯经营照相馆，专做城市景观与建筑细部。19 世纪中叶，欧洲游客开始把照片当作旅行纪念，纳亚的生意正好赶上这波需求。他拍圣马可、运河、宫殿，也拍月夜——后者需要长时间曝光和后期处理，是技术也是生意。
 
-页末另附 2 张同期影像，只作年代参照，不是这位作者的作品。
-
 ### 外景的秩序
 
 他的威尼斯很少拥挤：贡多拉停在固定位置，行人被等到走开，水面平得像布。这不是造假，而是当时长曝光和商业趣味共同要求的结果。看他的照片，可以先找“被等掉的人”——空荡的广场其实花了很多时间。
@@ -117,10 +115,6 @@ era: 1800-1860
 {{figure:cle-1b4794c0}}
 
 {{figure:cle-1bb5c57f}}
-
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-如果只打算细看一张，挑画面里有人物、且人物没有看镜头的那张。早期摄影的许多信息不在构图上，而在被拍者站着、等着、准备离开的那几秒里；姿势的僵硬，往往正是曝光时间留下的痕迹。
 
 **代表作品**
 
@@ -157,12 +151,7 @@ era: 1800-1860
 
 ## English
 
-
-
-
 Born in northern Italy, Naya ran a studio in Venice specializing in city views and architectural details. In the mid-nineteenth century European travellers began buying photographs as souvenirs, and his business caught that demand. He photographed St Mark's, the canals and palaces, and also moonlit scenes, which required long exposures and finishing: technique as much as commerce.
-
-The last 2 plates are period reference images, not works by the subject.
 
 ### Order in the view
 
@@ -184,10 +173,6 @@ Naya's catalogues numbered the sights so travellers could tick them off. The sys
 
 {{figure:cle-1bb5c57f}}
 
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
-
-If you plan to look closely at only one, choose the one with a person who is not looking at the lens. Much of the information in early photography lies not in the composition but in the few seconds when the sitter stands, waits and prepares to leave; the stiffness of a pose is often the trace left by the exposure time.
-
 **Representative works**
 
 **Venice in Moonlight** series (mid-nineteenth century): heavy darkroom and negative work. Some combine daylight architecture with a night sky; others brighten windows by hand.
@@ -203,5 +188,3 @@ Naya's albums became one of the standards of nineteenth-century Venetian tourist
 - Naya album and Venice archive records
 - Studies in nineteenth-century tourist photography
 - General histories of Venice local history
-
-<!-- auto-expanded-20261217 -->

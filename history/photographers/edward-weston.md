@@ -105,8 +105,6 @@ era: 1880-1914
 
 韦斯顿是 Group f/64 的核心人物，主张全焦、直接印相、不做暗房花招。他拍青椒、贝壳、沙丘和裸体，用极近的取景和精确的明暗把日常物变成形式。
 
-页末另附 5 张同期影像，只作年代参照，不是这位作者的作品。
-
 ### 近
 
 他把青椒放进铁罐，用长时间曝光和极小的光圈，让每一道反光都清楚。物体被放大到失去用途，观众只能看它的形。
@@ -126,10 +124,6 @@ era: 1880-1914
 {{figure:auto-768d5a68}}
 
 {{figure:auto-8946f96e}}
-
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-看这类作者页，可以按三步：先扫图注里的年代与馆藏，判断照片当时的用途；再读正文，看设备与曝光条件怎样限制画面；最后对照同栏目其他作者，比较同一时期不同的取景习惯。走完三步，单张照片才会落回具体的工作现场，而不只是“一张老照片”。
 
 **小传**
 韦斯顿 1886 年 3 月 24 日生于芝加哥，早年在商业学校学习，做过会计与棒球手，三十一岁才拿起相机。1937 年他与坎宁安等人创办团体 f/64，主张「纯粹摄影」：全焦、直接印相、不做暗房花招。他长期在加州沿海与墨西哥沙漠拍摄，1946 至 1948 年受《新约》委托拍摄圣地，1948 至 1950 年在纽约新社会研究学院任教，1958 年卒于加利福尼亚州圣莫尼卡。
@@ -168,12 +162,7 @@ era: 1880-1914
 
 ## English
 
-
-
-
 A central figure of Group f/64, Weston insisted on full focus, contact printing and no darkroom tricks. He photographed peppers, shells, dunes and nudes, using extreme closeness and precise tone to turn ordinary things into form.
-
-The last 5 plates are period reference images, not works by the subject.
 
 ### Closeness
 
@@ -194,8 +183,6 @@ He said the camera should reveal the thing itself, yet admitted that choosing an
 {{figure:auto-768d5a68}}
 
 {{figure:auto-8946f96e}}
-
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
 
 **Biography**
 
@@ -220,5 +207,3 @@ Note two things when viewing: he mostly used large format and small apertures, s
 Edward Weston: The Complete Portrait, edited by Nathaniel Weston.
 Group f/64 exhibition catalogues and literature.
 Collection records of the Museum of Modern Art (MoMA) and the San Francisco Museum of Modern Art.
-
-<!-- auto-expanded-20261217 -->

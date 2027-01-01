@@ -144,10 +144,6 @@ era: 1880-1914
 
 {{figure:auto-d726a370}}
 
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 8 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-照片的年代多由馆藏著录推定，同一作者前后期可能相差几十年；遇到风格突然变化的页面，先查图注年代，再判断这是不是同一个人、同一种用途。著录本身也会出错，图注只能当线索，不能当结论。
-
 **代表作品**
 
 - 《航天飞机发射》系列（1980年代–2011年，美国航空航天局（NASA）档案）：发射台上几秒钟内完成的动作，靠遥控相机和极短曝光。
@@ -183,9 +179,6 @@ era: 1880-1914
 
 ## English
 
-
-
-
 Ingalls has long worked for NASA and is among the most important space photographers of the present. His pictures sit at two extremes: actions completed in seconds on a launch pad, and hardware assembly that advances over years. The first depends on remote cameras and very short exposures; the second on patience, lighting and permission to enter a clean room.
 
 ### The launch pad
@@ -214,10 +207,6 @@ Space photography has a particular function: when a mission fails or slips, imag
 
 {{figure:auto-d726a370}}
 
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
-
-Dates in the captions are usually inferred from collection records, and the early and late work of one author can differ by decades. When a page changes style abruptly, check the dates in the captions first and then judge whether this is the same person and the same use. Records themselves can be wrong: a caption is a clue, not a conclusion.
-
 **Representative works**
 
 **Space shuttle launches** series (1980s-2011, NASA files): actions completed in seconds on the launch pad, with remote cameras and very short exposures.
@@ -233,5 +222,3 @@ Ingalls's photographs are held in NASA's archives and also enter news, textbooks
 - NASA imagery archives and Ingalls interviews
 - General histories of space photography
 - Launch-site photographic technique literature
-
-<!-- auto-expanded-20261217 -->

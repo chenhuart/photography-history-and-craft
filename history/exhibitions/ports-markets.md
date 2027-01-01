@@ -85,7 +85,6 @@ review_status: ai_pre_review
 updated: '2026-12-17'
 ---
 
-
 ## 中文
 
 港口是十九世纪摄影最国际化的题材之一。摄影师在码头等船，在货栈前取景，在市场里拍人和货；照片随后随船、随报纸、随相册流向别处。港口的图像因此不只是地方记录，也是全球贸易的视觉账本。
@@ -109,10 +108,6 @@ updated: '2026-12-17'
 {{figure:auto-db5ba509}}
 
 {{figure:cle-65febf73}}
-
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；图版按图注著录，未标“同期图版（非本页作者作品）”者为本页主题的站内记录，不必然等同于同一作者的亲笔原作。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-看这类作者页，可以按三步：先扫图注里的年代与馆藏，判断照片当时的用途；再读正文，看设备与曝光条件怎样限制画面；最后对照同栏目其他作者，比较同一时期不同的取景习惯。走完三步，单张照片才会落回具体的工作现场，而不只是“一张老照片”。
 
 ### 策展概念
 
@@ -146,14 +141,6 @@ Market pictures are closer to people than wharf views: vendors, porters, custome
 
 {{figure:cle-65febf73}}
 
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Plates are described as catalogued: unless marked as a period reference, a plate is a record relevant to the subject, not necessarily an autograph work by the same author. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
-### Curatorial concept
-
 Ports and Markets is a thematic curated essay covering 1855–1870, not a historical exhibition record. Read it as a curatorial outline: how is the theme framed, how do works contrast, and what is included or excluded?
 
 ### Visual clues
-
-Follow three lines: how images construct the theme, what distance and position the photographer takes, and how sequence or publication changes meaning. Compare photographers, movements, works and technologies.
-
-
-<!-- guide-expanded-20261217 -->

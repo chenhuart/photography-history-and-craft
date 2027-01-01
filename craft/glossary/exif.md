@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -44,8 +42,4 @@ EXIF 随数码相机在世纪之交普及，成为行业通行的拍摄参数标
 
 ## English
 
-
-
 EXIF is the metadata block a camera writes into a photograph, recording shutter speed, aperture, ISO, lens, date and, on some bodies, GPS coordinates. It is useful for filing and forensics, but it can also reveal location and identity, so clear sensitive fields before publishing while keeping the original file as evidence. Do not casually rewrite EXIF, since edits damage credibility, and check whether software strips metadata when saving. EXIF became an industry standard as digital cameras spread, and together with IPTC and XMP forms the backbone of image metadata. For archives, export EXIF into a CSV and index by date, lens and place instead of relying on folders alone. Phone photos may carry GPS accurate to a few metres, so think before sharing; screenshots and forwarded files also retain metadata and should be cleaned first.
-
-<!-- auto-expanded-20261217 -->

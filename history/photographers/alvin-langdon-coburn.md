@@ -101,8 +101,6 @@ era: 1880-1914
 
 科伯恩少年成名，被施蒂格利茨视为同代人里最有天赋的一个。他后期用三面镜子做“涡影”，把相机从记录工具变成几何实验的仪器，随后逐渐淡出摄影。
 
-页末另附 5 张同期影像，只作年代参照，不是这位作者的作品。
-
 ### 雾与城
 
 他拍伦敦时专挑低照度、反光的天气，让建筑像从雾里浮出来。这种把城市拍成平面图案的眼光，来自他对日本浮世绘的长期兴趣。
@@ -122,10 +120,6 @@ era: 1880-1914
 {{figure:auto-5a0de0be}}
 
 {{figure:auto-c974d109}}
-
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-看这类作者页，可以按三步：先扫图注里的年代与馆藏，判断照片当时的用途；再读正文，看设备与曝光条件怎样限制画面；最后对照同栏目其他作者，比较同一时期不同的取景习惯。走完三步，单张照片才会落回具体的工作现场，而不只是“一张老照片”。
 
 **代表作品**
 
@@ -165,12 +159,7 @@ era: 1880-1914
 
 ## English
 
-
-
-
 Coburn was famous young and was treated by Stieglitz as the most gifted of his generation. Later he used three mirrors to make Vortographs, turning the camera from recorder into a geometry instrument, then gradually withdrew from photography.
-
-The last 5 plates are period reference images, not works by the subject.
 
 ### Fog and city
 
@@ -192,10 +181,6 @@ He later turned to religion and the occult and photographed far less. That a man
 
 {{figure:auto-c974d109}}
 
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
-
-Pages of this kind can be read in three steps. First scan the dates and holdings in the captions to judge what the photographs were used for at the time. Then read the text to see how equipment and exposure conditions limited the frame. Finally compare with other authors in the same section to see different framing habits in the same period. Only after these three steps does a single photograph return to a concrete working site, instead of being just an old picture.
-
 **Representative works**
 
 **Vortographs** series (around 1917, multiple collections): three mirrors fitted into a kaleidoscope, photographing paper and light to produce fragments with no real-world referent.
@@ -211,5 +196,3 @@ Coburn was famous young and Stieglitz regarded him as the most gifted of his gen
 - Stieglitz archives and Coburn research literature
 - Vortograph records (such as the Metropolitan Museum and the Whitney)
 - General histories of modernist photography
-
-<!-- auto-expanded-20261217 -->

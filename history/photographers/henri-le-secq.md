@@ -95,8 +95,6 @@ era: 1800-1860
 
 勒·塞克是法国摄影师，1840 年代跟随画家保罗·德拉罗什学习，后参加1851年历史建筑摄影使命，拍摄斯特拉斯堡、兰斯、亚眠等地的教堂。他也拍废墟、塑像和日常物件，作品以纸负片和盐纸为主。
 
-页末另附 2 张同期影像，只作年代参照，不是这位作者的作品。
-
 ### 石头的时间
 
 他拍教堂立面时不追求全景，而是贴近雕刻，让风化、缺口和修补都进入画面。建筑因此不是“样式”，而是一块被时间处理过的材料。
@@ -116,10 +114,6 @@ era: 1800-1860
 {{figure:cle-b62f7334}}
 
 {{figure:turner-slave-ship-1840}}
-
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-这些图版不是作品的“精选”，而是站内记录目前能支持的全部。看的时候不妨留意重复：一个人反复拍同一类对象，往往说明那是他的生计所在，而不是偶然的兴趣；相反，题材忽然散开，常常是委托变了。
 
 **小传**
 勒·塞克 1814 年 9 月 26 日生于巴黎，早年是建筑师与画家，曾随保罗·德拉罗什学画，1850 年代以摄影家的身份参与政府的历史建筑记录使命，拍摄斯特拉斯堡、兰斯、亚眠等地的教堂。他也拍废墟、塑像与日常物件，作品以纸负片和盐纸为主。1878 年，他卒于巴黎。
@@ -160,12 +154,7 @@ era: 1800-1860
 
 ## English
 
-
-
-
 A French photographer, Le Secq studied with the painter Paul Delaroche in the 1840s and joined the 1851 mission to photograph historic buildings, working in Strasbourg, Reims and Amiens. He also photographed ruins, sculpture and everyday objects, mainly on paper negatives and salt prints.
-
-The last 2 plates are period reference images, not works by the subject.
 
 ### Time in stone
 
@@ -186,8 +175,6 @@ After the 1850s he gradually gave up photography for painting and collecting. Hi
 {{figure:cle-b62f7334}}
 
 {{figure:turner-slave-ship-1840}}
-
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
 
 **Biography**
 
@@ -212,5 +199,3 @@ When viewing his church photographs, first note the closeness of the framing. He
 Collection records at the Bibliothèque nationale de France and heritage institutions.
 Archives of the 1851 historic buildings mission.
 Research literature on nineteenth-century French photography history.
-
-<!-- auto-expanded-20261217 -->

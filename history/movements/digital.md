@@ -109,12 +109,7 @@ updated: '2026-12-01'
 class: 媒介
 ---
 
-
-
-
 ## 中文
-
-（本条目为摄影媒介条目，属于「流派与实践」集合中的媒介实践，并非全部为艺术流派；请与摄影家、名作及技术条目交叉阅读。）
 
 1990 年代数码相机进入新闻和商业，传感器取代胶片，文件取代负片。拍摄、传输、编辑和发布被压进同一条链路；每张照片都有元数据，也都可以被无痕修改。关键的节点是 1975 年柯达工程师赛尚（Steven Sasson）造出第一台数码相机原型（约一万像素），1990 年代尼康、柯达推出商用机型，2000 年后传感器成本下降，数码相机全面接管新闻、体育与家庭影像。
 
@@ -156,11 +151,6 @@ class: 媒介
 
 {{figure:auto-938fd1ad}}
 
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；图版按图注著录，未标“同期图版（非本页作者作品）”者为本页主题的站内记录，不必然等同于同一作者的亲笔原作。全页共 8 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-把图版当作证据之前，先看它们的用途：委托、展览、杂志还是 family album。用途不同，同一时代也会长出完全不同的照片。
-
-
 ### 进一步说明
 
 围绕「数字摄影」的分类与代表实践，读者应注意：摄影史的集合名称常把艺术流派、工艺、媒介与题材类型放在一起，但它们的形成机制并不相同。媒介条目关注的是方法、材料、传播形式或使用场景，而不是统一的艺术纲领；把它与同时代的摄影家、名作、技术器材和通史讲次并读，可以避免把复杂的历史实践压缩成单一标签。
@@ -174,8 +164,6 @@ class: 媒介
 此外，「数字摄影」的命名本身也值得考察：名称可能来自当时的评论、展览、广告或后世教科书，参与者未必认同。引用本页时应区分原始材料、当时评论与后世研究，并核对相关年代、人物与作品归属；如遇不同说法，保留来源与差异比给出单一结论更为可靠。
 
 ## English
-
-(This entry is classified as ; read it together with photographer, work and technology entries.)
 
 In the 1990s digital cameras entered news and commerce: sensors replaced film and files replaced negatives. Shooting, transmission, editing and publication were compressed into one chain; every photograph carries metadata, and every one can be altered without trace. The key node was 1975, when Kodak engineer Steven Sasson built the first digital camera prototype, about ten thousand pixels; in the 1990s Nikon and Kodak brought commercial models, and after 2000 sensor costs fell and digital fully took over news, sport and family pictures.
 
@@ -202,7 +190,6 @@ First, digital is not real: sensor readings pass through interpolation, noise re
 ### Influence and legacy
 
 Digital photography turned photography from a scarce craft into a daily act; the number of photographs exploded and circulation became instant, amplifying the ethical and archival questions of forgery, deletion and storage. It also rewrote photographic education: the darkroom is no longer a necessary passage, and reading images and building chains have become the new basic skills.
-
 
 For the classification of Digital Photography, distinguish art movements from processes, media and genres: they arise from different conditions and are best read alongside photographers, works, technology and lectures.
 

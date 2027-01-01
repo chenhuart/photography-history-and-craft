@@ -51,8 +51,6 @@ review_status: ai_pre_review
 updated: '2026-12-10'
 ---
 
-
-
 ## 中文
 
 水洗（washing）是定影之后、干燥之前的工序：用流水冲掉相纸里残留的硫代硫酸盐（定影剂）。残留物会慢慢与银影像反应，让照片几个月后发黄、出现色斑——老照片的"黄斑"很多就是水洗不足的后果。传统做法：流动水 30 分钟；没有流水就用"三盆法"，三个盆每盆换水 5 次，共约 20 分钟。Warham 公式能按相纸面积与厚度精确计算时间，档案级冲洗都用它。
@@ -81,7 +79,4 @@ updated: '2026-12-10'
 
 ## English
 
-
 Rinsing out the fixer before drying: after fixing, running water clears residual thiosulfate - the fixer - from the paper. Left behind, it slowly attacks the silver image, and the yellow stains and spots on old photographs are often the result of insufficient washing. Traditional practice: thirty minutes under running water, the print hung or laid flat; with no running water, the three-basin method - three dishes, five changes each, about twenty minutes in all - with an HDR hypo-detecting solution dropped on a corner turning blue to confirm the residue. Warm water is faster, but never above 24 degrees Celsius or the emulsion softens. Errors: drying before washing concentrates residual sulfur and yellows faster; mistaking enough fixing for enough washing - fixing only dissolves unused silver halide, thiosulfate stays in the paper base; and improvising in the field - a 1951 Korean War photo shows soldiers washing prints in river water, poor conditions, unchanged logic. Standards tightened through the century to ISO archival limits. Digital inherits the logic at the file layer: backups, checksums, clean formats - digital washing.
-
-<!-- auto-expanded-20261217 -->

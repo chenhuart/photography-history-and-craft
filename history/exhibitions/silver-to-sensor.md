@@ -83,7 +83,6 @@ review_status: ai_pre_review
 updated: '2026-12-17'
 ---
 
-
 ## 中文
 
 摄影史常被写成“发明—改进—普及”的进步史，但材料的变化并不只是变好。银版唯一、蛋白可复制、银盐敏感、彩色分层、传感器可计算；每一种材料都带来新的限制，也带来新的观看方式。
@@ -107,10 +106,6 @@ updated: '2026-12-17'
 {{figure:auto-13ff8082}}
 
 {{figure:auto-38fb58fe}}
-
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；图版按图注著录，未标“同期图版（非本页作者作品）”者为本页主题的站内记录，不必然等同于同一作者的亲笔原作。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-看这类作者页，可以按三步：先扫图注里的年代与馆藏，判断照片当时的用途；再读正文，看设备与曝光条件怎样限制画面；最后对照同栏目其他作者，比较同一时期不同的取景习惯。走完三步，单张照片才会落回具体的工作现场，而不只是“一张老照片”。
 
 ### 策展概念
 
@@ -144,14 +139,6 @@ Gelatin silver shortened exposure enough for the hand, colour film separated col
 
 {{figure:auto-38fb58fe}}
 
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Plates are described as catalogued: unless marked as a period reference, a plate is a record relevant to the subject, not necessarily an autograph work by the same author. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
-### Curatorial concept
-
 Silver to Sensor is a thematic curated essay covering 1843–1990, not a historical exhibition record. Read it as a curatorial outline: how is the theme framed, how do works contrast, and what is included or excluded?
 
 ### Visual clues
-
-Follow three lines: how images construct the theme, what distance and position the photographer takes, and how sequence or publication changes meaning. Compare photographers, movements, works and technologies.
-
-
-<!-- guide-expanded-20261217 -->

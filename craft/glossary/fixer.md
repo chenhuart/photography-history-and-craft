@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -42,8 +40,4 @@ sources:
 
 ## English
 
-
-
 Fixer dissolves the unexposed silver halides so the image becomes stable and lightfast. Black-and-white processes use sodium or ammonium thiosulphate, while colour work uses a combined bleach-fix. Under-fixing leaves residual halides that yellow and fade within years; over-fixing can also harm the image. Follow the manufacturer's temperature and time tables, agitate well, and stop before fixing to keep developer out of the bath. Wash with running water, at least half an hour for fibre-based paper and less for resin-coated. Never pour waste down the drain, since fixer contains silver; send it for recovery and label containers with dates. Do not mix solutions, and test residuals before long-term storage, since an under-fixed print can yellow years after it leaves the darkroom.
-
-<!-- auto-expanded-20261217 -->

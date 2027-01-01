@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -35,10 +33,6 @@ sources:
 
 ## English
 
-
-
 **Definition**
 
 Polaroid instant photography completes development and transfer inside the camera, yielding a unique positive in minutes. Common formats include SX-70, 600, Spectra and peel-apart film. Temperature affects colour; shield the print while developing and never shake it. Originals are fragile; scan them flat. Expired film shifts colour or leaks. Instant film is not a filter and cannot be copied; each print carries chemical quirks that define its materiality. The instant camera was popularized by its inventor in the mid-twentieth century and became a symbol of mass photography, later revived by a retro wave. Store away from heat and bends; record batch numbers. Keep a note of batch and temperature effects on colour, and compare the latitude of different models. Shoot a few test frames first, because expired stock shifts colour far more than beginners expect.
-
-<!-- auto-expanded-20261217 -->

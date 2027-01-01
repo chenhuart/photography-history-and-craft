@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -40,8 +38,4 @@ sources:
 
 ## English
 
-
-
 Variable contrast papers use yellow and magenta filters to span grades zero to five on a single sheet: yellow lowers contrast, magenta raises it, and combinations fill the range. Filters must stay clean, and exposure time changes with grade, so every switch demands a new test strip. The system is flexible, but paper batches and development still shift the final contrast. Split-grade exposure can lay a low-contrast base first and add high-contrast detail locally; never swap filters without adjusting time. Expired paper prints grey, and low developer temperature yields softness, so store paper away from light and moisture. Digital multigrade presets are not the same process. Record filter settings, test small before enlarging, and avoid mixing batches.
-
-<!-- auto-expanded-20261217 -->

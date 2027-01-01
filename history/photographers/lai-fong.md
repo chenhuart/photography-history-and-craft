@@ -143,10 +143,6 @@ era: 1800-1860
 
 {{figure:cle-ffc39443}}
 
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 8 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-这些图版不是作品的“精选”，而是站内记录目前能支持的全部。看的时候不妨留意重复：一个人反复拍同一类对象，往往说明那是他的生计所在，而不是偶然的兴趣；相反，题材忽然散开，常常是委托变了。
-
 **小传**
 赖阿芳（Lai Fong，音译）是 19 世纪香港的华人摄影师，经营阿芳照相馆，活跃于 1860–90 年代。他拍港口、街道、建筑和人物，也为中外客户拍肖像，作品在构图和用光上兼有中国肖像画习惯与欧洲商业摄影规范。他是早期跨文化视觉实践的代表，其工作室照片在当时的欧美市场也有流通。
 
@@ -184,9 +180,6 @@ era: 1800-1860
 
 ## English
 
-
-
-
 Lai Fong was among the best-known Chinese photographers in nineteenth-century Hong Kong, running the Afong Studio. He photographed the harbour, streets, buildings and people, and made portraits for Chinese and foreign clients. His work combines habits from Chinese portraiture with European commercial practice, an important case of early cross-cultural image-making.
 
 ### Harbour and streets
@@ -215,8 +208,6 @@ Wet plates and long exposures demanded stillness; children and animals were diff
 
 {{figure:cle-ffc39443}}
 
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
-
 **Biography**
 
 Lai Fong was a Chinese photographer of nineteenth-century Hong Kong who ran the Afong Studio and was active in the 1860-90s. He photographed the harbour, streets, buildings and people, and made portraits for Chinese and foreign clients. His work combines the habits of Chinese portrait painting with European commercial norms in composition and lighting. He represents early cross-cultural visual practice, and his studio photographs also circulated in the European and American market of the time.
@@ -240,5 +231,3 @@ When viewing his photographs, first note the mist and exposure. Distant views ar
 Records at the Library of Congress and Asian collecting institutions.
 Studies of Afong Studio captions and numbering.
 Literature on nineteenth-century South China photography history.
-
-<!-- auto-expanded-20261217 -->

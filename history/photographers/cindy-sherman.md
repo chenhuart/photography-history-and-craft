@@ -96,8 +96,6 @@ era: 1945-1970
 
 舍曼在 1977–80 年拍《无题电影剧照》，自己扮演 B 级片里的女性角色，用假发、服装和场景制造“似曾相识”的影像。此后她继续变形，挑战摄影中的身份、性别与作者概念。
 
-页末另附 5 张同期影像，只作年代参照，不是这位作者的作品。
-
 ### 扮演
 
 她不是“变成”角色，而是让观众看见扮演本身：假发太整齐、光线太像电影、姿势太熟悉。破绽就是内容。
@@ -117,10 +115,6 @@ era: 1945-1970
 {{figure:today-01-31-img1}}
 
 {{figure:today-01-31-img2}}
-
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-照片的年代多由馆藏著录推定，同一作者前后期可能相差几十年；遇到风格突然变化的页面，先查图注年代，再判断这是不是同一个人、同一种用途。著录本身也会出错，图注只能当线索，不能当结论。
 
 **代表作品**
 
@@ -160,12 +154,7 @@ era: 1945-1970
 
 ## English
 
-
-
-
 In 1977–80 Sherman made Untitled Film Stills, playing women from B movies with wigs, clothes and sets to produce images that feel remembered. She kept mutating afterwards, challenging identity, gender and authorship in photography.
-
-The last 5 plates are period reference images, not works by the subject.
 
 ### Playing
 
@@ -187,10 +176,6 @@ She later made fashion, horror, clown and social-media-like selfies, changing ma
 
 {{figure:today-01-31-img2}}
 
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
-
-Dates in the captions are usually inferred from collection records, and the early and late work of one author can differ by decades. When a page changes style abruptly, check the dates in the captions first and then judge whether this is the same person and the same use. Records themselves can be wrong: a caption is a clue, not a conclusion.
-
 **Representative works**
 
 **Untitled Film Stills** series (1977-80, various collections): playing women from B movies herself, using wigs, costume and sets to produce images that feel remembered.
@@ -206,5 +191,3 @@ Sherman made Untitled Film Stills in 1977-80, playing women from B movies hersel
 - Sherman portfolios and exhibition archives (such as the Museum of Modern Art)
 - Literature on identity politics and photography
 - General histories of contemporary photography
-
-<!-- auto-expanded-20261217 -->

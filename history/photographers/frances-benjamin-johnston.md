@@ -120,10 +120,6 @@ era: 1860-1880
 
 {{figure:auto-0609da38}}
 
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-如果只打算细看一张，挑画面里有人物、且人物没有看镜头的那张。早期摄影的许多信息不在构图上，而在被拍者站着、等着、准备离开的那几秒里；姿势的僵硬，往往正是曝光时间留下的痕迹。
-
 **小传**
 约翰斯顿 1864 年 7 月 4 日生于弗吉尼亚州埃塞克斯县，父亲内战期间阵亡，家道中落。她 1886 年进入华盛顿的机构做接线员，业余学艺，1890 年代起靠摄影谋生，先拍名人肖像与白宫，1930 年代转拍南方建筑与日常。她一生独身，1952 年 3 月 25 日卒于华盛顿特区，留下约一万张底片。
 
@@ -161,9 +157,6 @@ era: 1860-1880
 
 ## English
 
-
-
-
 Johnston was one of the few women of her era to make an independent living from photography. She photographed the White House, society and schools, left a large record of Southern plantation architecture, and donated her negatives as a key archive of American building.
 
 The last 3 plates are period reference images, not works by the subject.
@@ -188,8 +181,6 @@ She donated negatives and prints to the Library of Congress for public use. A ph
 
 {{figure:auto-0609da38}}
 
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
-
 **Biography**
 
 Johnston was born in Essex County, Virginia on 4 July 1864. Her father was killed in the Civil War and the family fortune declined. In 1886 she entered an institution in Washington as a telephone operator, studying arts in her spare time, and from the 1890s made a living from photography, first with celebrity portraits and the White House, then from the 1930s with Southern architecture and daily life. She remained single all her life, died in Washington, D.C. on 25 March 1952, and left about ten thousand negatives.
@@ -213,5 +204,3 @@ When viewing her architectural photographs, notice how she lets people stand on 
 Johnston collection records at the Library of Congress.
 Research literature on Southern architecture and photography history.
 Relevant agency archives (Agricultural Adjustment Administration).
-
-<!-- auto-expanded-20261217 -->

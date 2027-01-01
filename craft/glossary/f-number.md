@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -44,8 +42,4 @@ f 值是几何比值，不反映实际透光；T 值计入镀膜与镜片吸收�
 
 ## English
 
-
-
 The f-number is the ratio of a lens's focal length to its effective aperture diameter, written as f/2.8. Smaller numbers mean wider openings, more light and shallower depth of field, with each factor of about 1.4 marking one stop. The stated maximum aperture applies at wide angle; zooms often slow down at the long end. Geometric f-values ignore transmission losses through coatings and glass, so cinema lenses use T-stops to keep exposure consistent across lenses. Stopping down about two stops usually yields the sharpest results, before diffraction takes over; wide open, edges soften. Do not judge by numbers alone: test shots, compare bokeh and corners, and confirm the actual maximum aperture at every focal length before relying on it for a shoot, especially when mixing lenses of different speeds.
-
-<!-- auto-expanded-20261217 -->

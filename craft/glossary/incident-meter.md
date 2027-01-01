@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -40,8 +38,4 @@ sources:
 
 ## English
 
-
-
 Incident metering measures the light falling on the subject rather than the light it reflects, so it reads the same for a white wall and a black coat. Place the dome toward the camera, not toward the sun, and shade it in backlight to avoid direct glare. Set the meter for ISO and shutter speed; it outputs the aperture. The technique shines outdoors in strong contrast, where reflected meters fooled by large bright or dark areas fail. For multi-light setups, meter each source separately and compute ratios. Meters drift as batteries weaken, so carry spares and send for calibration periodically. Handle with care in a soft pouch, keep moisture away, and never drop the dome; a reflected meter with a grey card works as an alternative, provided the angle is controlled.
-
-<!-- auto-expanded-20261217 -->

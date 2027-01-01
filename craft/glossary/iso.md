@@ -9,7 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
 ## 中文
 
 **定义**
@@ -43,8 +42,4 @@ sources:
 
 ## English
 
-
-
 ISO sets the sensor's sensitivity to light. Raising it shortens shutter speeds or permits smaller apertures, at the cost of noise and reduced dynamic range. Native ISO is usually the cleanest, while extended settings are digital gain rather than true sensitivity. Do not fear high ISO; a usable frame beats a technically perfect blur, since noise reduction sacrifices detail. Cap automatic ISO and pair it with a minimum shutter speed; in dim light, open the aperture first, then raise ISO. Chroma noise is harder to remove than luma noise, so do not polish away texture. For astro work, use high ISO to shorten exposures and avoid star trails, stack multiple frames for noise, and disable long-exposure noise reduction. Test your own body, since sensors differ.
-
-<!-- auto-expanded-20261217 -->

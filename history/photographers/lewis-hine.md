@@ -142,10 +142,6 @@ era: 1860-1880
 
 {{figure:cle-19f34e5e}}
 
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 8 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-这些图版不是作品的“精选”，而是站内记录目前能支持的全部。看的时候不妨留意重复：一个人反复拍同一类对象，往往说明那是他的生计所在，而不是偶然的兴趣；相反，题材忽然散开，常常是委托变了。
-
 **小传**
 海因 1874 年 9 月 26 日生于费城，原是社会学科教师，先后在美国多所学校教授社会科学。1900 年代起他用相机记录童工，1908 年起为全国童工委员会工作，走遍工厂、矿区和农田；后来拍移民、红十字会、一战后重建与帝国大厦工人。1940 年 11 月 3 日，他卒于纽约。其著作《童工照片集》影响深远。
 
@@ -183,9 +179,6 @@ era: 1860-1880
 
 ## English
 
-
-
-
 Hine taught social science before taking up a camera to document child labour in the 1900s. Working for the National Child Labor Committee, he travelled through mills, mines and farms, recording children's ages, hours and wages. He later photographed immigrants, the Red Cross, postwar reconstruction and the workers building the Empire State Building.
 
 ### Child labour
@@ -214,8 +207,6 @@ Hine never hid his position: he stood with workers. Yet he insisted on noting pl
 
 {{figure:cle-19f34e5e}}
 
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
-
 **Biography**
 
 Hine was born in Philadelphia on 26 September 1874, originally a social science teacher, teaching social science in several American schools. From the 1900s he used the camera to record child labour; from 1908 he worked for the National Child Labor Committee, travelling through factories, mining districts and farms. He later photographed immigrants, the Red Cross, postwar reconstruction and the workers building the Empire State Building. He died in New York on 3 November 1940. His book The Child in America and his child-labour photographs had far-reaching influence.
@@ -239,5 +230,3 @@ When viewing his photographs, note two things side by side. Emotion. Children lo
 The Hine archive at the Library of Congress.
 The child-labour photographs and related books.
 Studies of American labour history and documentary photography.
-
-<!-- auto-expanded-20261217 -->

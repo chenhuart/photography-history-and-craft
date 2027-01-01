@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -33,10 +31,6 @@ RAID 思想在 20 世纪 80 年代提出，此后成为家用与工作室存储�
 
 ## English
 
-
-
 **Definition**
 
 RAID (Redundant Array of Independent Disks) combines multiple drives into one larger, faster or safer storage system. RAID 1 mirrors, RAID 5/6 uses parity, RAID 0 stripes without redundancy. It is not a backup: deleted files and viruses propagate. For photo libraries use RAID 1 or 5 plus offline backups, and check drive health regularly. Never power down during rebuild; large arrays take long, and drives from the same batch may fail together. Use UPS with NAS, monitor SMART warnings, and run restore tests. The idea was proposed in the 1980s and became a standard for home and studio storage. Design a 3-2-1 plan for any photo library — three copies, two media, one off-site — and rehearse a real restore. Rehearse a full restore once a year, because an untested backup is only a hope.
-
-<!-- auto-expanded-20261217 -->

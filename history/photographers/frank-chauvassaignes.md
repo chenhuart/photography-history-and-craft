@@ -93,8 +93,6 @@ era: 1880-1914
 
 肖瓦萨涅是19世纪法国业余摄影师，生平资料很少，作品以盐纸和蛋白照片为主。他拍林间小路、河边岩石和带人物的风景，画面安静，尺度不大。因为存世量少，他常被写进早期风景摄影的边角，而不是主线。
 
-页末另附 2 张同期影像，只作年代参照，不是这位作者的作品。
-
 ### 小风景
 
 他的照片尺寸接近一本书，适合拿在手里看，而不是挂在墙上。构图常把地平线放低，让树和岩石占满画面。人物很小，像不小心走进来的。
@@ -114,10 +112,6 @@ era: 1880-1914
 {{figure:cle-af3c7c10}}
 
 {{figure:cle-3e2bb507}}
-
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-看这类作者页，可以按三步：先扫图注里的年代与馆藏，判断照片当时的用途；再读正文，看设备与曝光条件怎样限制画面；最后对照同栏目其他作者，比较同一时期不同的取景习惯。走完三步，单张照片才会落回具体的工作现场，而不只是“一张老照片”。
 
 **小传**
 肖瓦萨涅是 19 世纪法国的业余摄影师，生平资料很少，生卒年与职业都没有可靠记载。作品以盐纸与蛋白照片为主，拍林间小路、河边岩石和带人物的风景，画面安静，尺度不大。因为存世量少，他常被写进早期风景摄影的边角，而不是主线。
@@ -156,12 +150,7 @@ era: 1880-1914
 
 ## English
 
-
-
-
 Chauvassaignes was a nineteenth-century French amateur photographer about whom little is known; his surviving work is mainly salt and albumen prints. He photographed forest paths, river rocks and landscapes with figures, quiet in mood and modest in scale. Because so little survives, he appears at the edge rather than the centre of early landscape photography.
-
-The last 2 plates are period reference images, not works by the subject.
 
 ### Small landscapes
 
@@ -182,8 +171,6 @@ An amateur did not have to meet orders and could return to the same angle. Chauv
 {{figure:cle-af3c7c10}}
 
 {{figure:cle-3e2bb507}}
-
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
 
 **Biography**
 
@@ -208,5 +195,3 @@ When viewing his photographs, note three things: the horizon set low, the frame 
 Collection records at the Bibliothèque nationale de France and local museums.
 Research literature on nineteenth-century French amateur photography.
 Comparison material from contemporary photographic journals and albums.
-
-<!-- auto-expanded-20261217 -->

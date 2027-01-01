@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -44,8 +42,4 @@ sources:
 
 ## English
 
-
-
 Dye transfer moves dye from a matrix sheet into the receiving paper through gelatin relief, producing vivid, lightfast colour prints. The process demands accurate separation and registration: each colour layer is printed onto a gelatin matrix, soaked, and then pressed onto the receiving paper, so a misaligned layer shows as coloured edges. Dye density and pressing time control the final depth. Finished prints are durable, but the paper yellows and dyes migrate under strong light and heat, so frame with acid-free materials and avoid direct sun. Digital inkjet imitations of dye transfer are only visual simulations, not originals: inspect edges and paper sheen, compare with a reference sample, and label any reproduction clearly. Keep a retained sample with the artwork for future comparison.
-
-<!-- auto-expanded-20261217 -->

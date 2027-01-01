@@ -24,14 +24,9 @@ related:
 - type: glossary
   id: photo-term-079
   title: 航空摄影
+en_source: google_translate_gtx_2027-01-01
+
 ---
-
-
-
-
-
-
-
 
 ## 中文
 
@@ -63,4 +58,28 @@ related:
 
 ## English
 
-Underwater Photography is a photography concept used to make deliberate decisions before and after the shutter is pressed. Its core idea is this:  apply it to clarify the subject, the light and the background rather than as a rule to obey mechanically. In practice, test Underwater Photography in a fixed scene by changing one variable at a time and comparing the results at 100 percent. Record focal length, aperture, shutter speed, ISO and camera position so that success can be repeated. Common mistakes include judging exposure only on the rear screen, overlooking the highlights, confusing shallow depth of field with missed focus, and failing to keep notes. Use it with related composition, lighting and post-processing lessons to build a reliable working method.
+**Term definition**
+
+When shooting underwater ecology and scenes with the assistance of waterproof shells or diving equipment, you need to deal with color casts, visibility and buoyancy.
+
+Entries for photography general courses, used to quickly check concepts, operating points and common misunderstandings.
+
+### Extended explanation
+
+"Underwater Photography" (photo-term-075) is a quick search term for the general photography course. The core of it is not to memorize a definition: use it to clarify the problem to be solved, the clues to be observed and the adjustable settings before shooting; use the same concept to explain the results after shooting, and judge which areas have met expectations and which areas still need to be reshot.
+
+When using "Underwater Photography", first clarify the subject, light and background, and then decide whether to adopt relevant settings; change only one variable at a time, record aperture, shutter, ISO, focal length and camera position, and play back and zoom in to check focus, exposure and edges. Comparing the results with the next shot can turn the entry into a feel.
+
+Common misunderstandings surrounding "underwater photography" include only looking at screen brightness, ignoring highlight warnings, mistaking depth of field or motion blur for out-of-focus, and not recording parameters, resulting in the inability to replay. When judging, the histogram, 100% magnification and shooting scene conditions should be combined. If necessary, take additional comparison pictures instead of arguing about terms.
+
+"Underwater photography" is interrelated with other photography concepts: composition determines the visual focus, exposure and light determine tone, lens and frame affect perspective and depth of field, and later choices are modified to a limited extent. It is recommended to cross-read with relevant course lectures, terminology and exercises to form a complete knowledge network.
+
+The practice of "underwater photography" can be designed as a comparative experiment with a fixed scene: take three pictures of the same subject, change one relevant variable each, and keep the other parameters the same. Compare the differences side by side when you return to the screen, noting which one is closer to the intent and whether the difference is actually from the variable being adjusted.
+
+When judging whether "underwater photography" is valid on the spot, you need to control interference: pay attention to whether the background robs the subject, whether the light changes the shadow level, whether the camera position creates unnecessary perspective, and whether the shutter is sufficient to freeze the action. By eliminating these basic problems first, and then discussing style and post-production, the cause can often be found faster.
+
+The specific steps for diagnosing "underwater photography" are to first look at the whole, and then look at the parts: check whether there is a clear visual center of gravity in the picture, whether the bright parts retain details, whether the dark parts are blurred, and whether the focus falls on key locations. If the core problem is in the early stage, you should adjust the camera position, light or parameters and retake the shot instead of just relying on the later stage.
+
+When recording the practice log of "Underwater Photography", it is recommended to write down the time, location, lens focal length, aperture, shutter, ISO, white balance, light direction and shooting intention, and attach the selected photos and the reasons for elimination. Only by reviewing it for several weeks will you be able to identify your fixed preferences and recurring mistakes.
+
+Equipment conditions will change the way "underwater photography" is applied: sensor size affects noise and depth of field, different focal lengths change compression and perspective, and the automatic processing of mobile phones and cameras is also different. First understand the limitations of the equipment at hand, and then choose the subject matter, distance and lighting conditions within the limitations, rather than blindly comparing equipment.

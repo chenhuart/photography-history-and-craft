@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -46,8 +44,4 @@ sources:
 
 ## English
 
-
-
 A cable or electronic switch that fires the shutter without touching the camera, avoiding shake during long exposures. Mechanical releases use a threaded plug; electronic releases plug into the remote port; older cameras also used pneumatic releases. For nightscapes, macro and stacking, combine it with a tripod and mirror lock-up to reduce blur markedly. Check the camera interface before buying; never force a plug. For long exposures use mirror lock-up and wait two seconds before pressing. Keep the tripod steady, disable stabilization, avoid touching the cable, use a timer, carry enough batteries, and check focus. A cable release is one of the oldest camera accessories, from mechanical threads to pneumatic bulbs to electronic remotes; it remains standard for long exposure, macro and stacking.
-
-<!-- auto-expanded-20261217 -->

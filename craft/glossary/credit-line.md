@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -44,8 +42,4 @@ sources:
 
 ## English
 
-
-
 Attribution is the credit line given when a photograph is published or exhibited, naming the photographer, institution, collection and licence. A standard form reads Photographer: name or institution, year, and rights status. It is both a courtesy and, in many jurisdictions, a legal requirement; writing only source unknown or internet is not acceptable. Historical photographs need extra care, distinguishing the photographer, the printer or publisher, and the holding institution. Place the credit below or beside the image in small but legible type, keep it consistent with the file metadata, and follow every licence requirement. Update credits when images change, and keep drafts of agreements on file. Attribution never replaces a licence; it documents it, and a wrong or missing credit can invalidate an otherwise valid licence agreement.
-
-<!-- auto-expanded-20261217 -->

@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -44,8 +42,4 @@ sources:
 
 ## English
 
-
-
 A tripod head that aims the camera on a ball joint, fixed by a locking knob. It adjusts quickly and suits reportage, travel and macro work, but its load capacity depends on ball diameter and locking structure, so heavy lenses can sag. Choose by maximum load, base diameter, and whether a separate panorama turntable is included. After locking, push the camera gently; there must be no slow sinking. Larger balls are steadier but heavier: 30 to 40 mm for travel, at least 50 mm for telephoto. The quick-release plate must fit the body and its screw be tight, not relying on rubber friction. Level the turntable, re-grease damping periodically, never overload, and carry a spare plate. The ball head spread with portable photography from the mid twentieth century and now coexists with fluid and geared heads.
-
-<!-- auto-expanded-20261217 -->

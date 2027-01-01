@@ -97,8 +97,6 @@ era: 1945-1970
 
 戈尔丁 1970 年代开始拍波士顿和纽约的朋友圈：恋人、变装者、吸毒者、艾滋病患者。1986 年《性依赖的叙事曲》以幻灯片形式展出，后来成书，成为私摄影与酷儿影像的重要文本。
 
-页末另附 5 张同期影像，只作年代参照，不是这位作者的作品。
-
 ### 信任
 
 她拍的是自己人，因此照片里的裸露、争吵和病痛都不是猎奇。被拍者知道照片会被放给谁看，这种共同承担让私摄影不只是偷窥。
@@ -118,10 +116,6 @@ era: 1945-1970
 {{figure:today-01-10-img2}}
 
 {{figure:today-01-10-img3}}
-
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-如果只打算细看一张，挑画面里有人物、且人物没有看镜头的那张。早期摄影的许多信息不在构图上，而在被拍者站着、等着、准备离开的那几秒里；姿势的僵硬，往往正是曝光时间留下的痕迹。
 
 **小传**
 戈尔丁 1953 年 9 月 16 日生于华盛顿特区，少年时期随家人迁居得克萨斯，1970 年代在波士顿学习，1978 年前后移居纽约，以相机记录自己的朋友圈：恋人、变装者、吸毒者与艾滋病患者。1986 年《性依赖的叙事曲》以幻灯片形式展出，后来成书，成为私摄影与酷儿影像的重要文本。她的影像也长期参与药物成瘾与公共健康的倡导。
@@ -162,12 +156,7 @@ era: 1945-1970
 
 ## English
 
-
-
-
 Goldin began photographing her circle in Boston and New York in the 1970s: lovers, drag queens, drug users, people with AIDS. The Ballad of Sexual Dependency was shown as a slide show in 1986 and later published, becoming a key text of diaristic and queer photography.
-
-The last 5 plates are period reference images, not works by the subject.
 
 ### Trust
 
@@ -188,8 +177,6 @@ Many friends died of AIDS or overdose, and the photographs became a memorial lis
 {{figure:today-01-10-img2}}
 
 {{figure:today-01-10-img3}}
-
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
 
 **Biography**
 
@@ -214,5 +201,3 @@ When viewing her photographs, note the visual evidence of trust. Nudity and illn
 Publication literature of The Ballad of Sexual Dependency.
 Exhibition catalogues from the Museum of Modern Art and other institutions.
 Studies of queer images and diaristic photography.
-
-<!-- auto-expanded-20261217 -->

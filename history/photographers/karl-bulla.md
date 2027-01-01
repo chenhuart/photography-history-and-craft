@@ -93,8 +93,6 @@ era: 1800-1860
 
 布拉是俄裔德国人，1870 年代起在圣彼得堡经营照相馆，拍城市景观、工业、军事和市民生活。他的照片数量大、题材广，从涅瓦大街的商店到造船厂下水，都被记录下来。十月革命后他把工作室交给儿子，晚年生活平淡。
 
-页末另附 2 张同期影像，只作年代参照，不是这位作者的作品。
-
 ### 城市日报
 
 他拍街景时会等人和马车进入画面，让街道有流量。商店招牌、路灯、积雪都保留下来。这些照片今天看像城市史的时间切片，一张接一张，能拼出一条街的变化。
@@ -111,13 +109,7 @@ era: 1800-1860
 
 {{figure:today-05-13-img5}}
 
-{{figure:1888-eiffel-construction}}
-
 {{figure:auto-12c0c20c}}
-
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-如果只打算细看一张，挑画面里有人物、且人物没有看镜头的那张。早期摄影的许多信息不在构图上，而在被拍者站着、等着、准备离开的那几秒里；姿势的僵硬，往往正是曝光时间留下的痕迹。
 
 **小传**
 布拉 1848 年 12 月 3 日生于圣彼得堡，俄裔德意志人，1870 年代起在圣彼得堡经营照相馆，拍城市景观、工业、军事和市民生活。他的照片数量大、题材广，从涅瓦大街的商店到造船厂下水都被记录。十月革命后他把工作室交给儿子，1926 年前后去世。关于其生卒年的文献记载存在差异。
@@ -156,12 +148,7 @@ era: 1800-1860
 
 ## English
 
-
-
-
 Bulla was a Russian of German descent who ran a photographic studio in St Petersburg from the 1870s, photographing city views, industry, the military and daily life. His output was large and wide-ranging, from shops on Nevsky Prospect to ship launches. After the revolution he handed the studio to his son and lived quietly.
-
-The last 2 plates are period reference images, not works by the subject.
 
 ### A daily paper
 
@@ -179,11 +166,7 @@ After 1917 his clients and subjects changed. The imperial city in his old photog
 
 {{figure:today-05-13-img5}}
 
-{{figure:1888-eiffel-construction}}
-
 {{figure:auto-12c0c20c}}
-
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
 
 **Biography**
 
@@ -208,5 +191,3 @@ When viewing his photographs, note the traffic. There are always moving people a
 Collection records at Russian state archives and museums.
 Studies of St Petersburg urban history imagery.
 Literature on nineteenth-century Russian photography history.
-
-<!-- auto-expanded-20261217 -->

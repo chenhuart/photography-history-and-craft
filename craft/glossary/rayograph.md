@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -33,10 +31,6 @@ sources:
 
 ## English
 
-
-
 **Definition**
 
 A rayograph is Man Ray's name for his photograms: objects laid directly on paper and exposed without a camera, producing white-ground black shadows or grey tones. It is one kind of photogram, named after its author. Common objects include staples, hands, glass and geometry. Look for edge quality and tonal detail that reproductions lose. Make them in a darkroom with safelight and test strips. Man Ray used salt, movement and multiple exposures to stage chance; the composition is controlled even when the result looks accidental. In photography history he turned the photogram from experimental material into independent creation, claiming parity with painting and influencing later constructivist and design photography. Try one object at three heights above the paper, and record how the edge softens with distance.
-
-<!-- auto-expanded-20261217 -->

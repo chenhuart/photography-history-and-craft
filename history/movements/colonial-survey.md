@@ -107,12 +107,7 @@ updated: '2026-12-01'
 class: 类型
 ---
 
-
-
-
 ## 中文
-
-（本条目为摄影类型条目，属于「流派与实践」集合中的类型实践，并非全部为艺术流派；请与摄影家、名作及技术条目交叉阅读。）
 
 英属印度、锡兰、澳大利亚、阿富汗，摄影随军队、铁路和测量队进入。工程进展、部落类型、古迹状况被系统地拍摄、编号、归档。这些档案今天仍是研究南亚与东南亚视觉史的主要材料。这类影像大多产自 19 世纪中后期：湿版与干版技术让摄影师可以随队携带暗房，铁路与轮船让玻璃板运回欧洲成为可能，测绘局与工程部则提供了经费与清单。
 
@@ -154,11 +149,6 @@ class: 类型
 
 {{figure:cle-09198f5b}}
 
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在本栏目所讨论的对象名下。全页共 8 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-看这类作者页，可以按三步：先扫图注里的年代与馆藏，判断照片当时的用途；再读正文，看设备与曝光条件怎样限制画面；最后对照同栏目其他作者，比较同一时期不同的取景习惯。走完三步，单张照片才会落回具体的工作现场，而不只是“一张老照片”。
-
-
 ### 进一步说明
 
 围绕「殖民测绘与档案」的分类与代表实践，读者应注意：摄影史的集合名称常把艺术流派、工艺、媒介与题材类型放在一起，但它们的形成机制并不相同。类型条目关注的是方法、材料、传播形式或使用场景，而不是统一的艺术纲领；把它与同时代的摄影家、名作、技术器材和通史讲次并读，可以避免把复杂的历史实践压缩成单一标签。
@@ -172,8 +162,6 @@ class: 类型
 此外，「殖民测绘与档案」的命名本身也值得考察：名称可能来自当时的评论、展览、广告或后世教科书，参与者未必认同。引用本页时应区分原始材料、当时评论与后世研究，并核对相关年代、人物与作品归属；如遇不同说法，保留来源与差异比给出单一结论更为可靠。
 
 ## English
-
-(This entry is classified as ; read it together with photographer, work and technology entries.)
 
 British India, Ceylon, Australia, Afghanistan: photography entered with armies, railways and survey parties. Engineering progress, tribal types and the state of monuments were systematically photographed, numbered and archived. These archives remain the main material for the visual history of South and Southeast Asia today. Most of these images were made in the mid-to-late nineteenth century: wet-plate and dry-plate technique let photographers carry a darkroom with the team, railways and steamships made it possible to ship glass plates back to Europe, and survey offices and engineering departments supplied the funds and the lists.
 
@@ -200,7 +188,6 @@ First, colonial survey photographs are not purely objective records: framing, nu
 ### Influence and legacy
 
 These archives laid the foundation of the visual history of South and Southeast Asia, and are also the main objects of today's decolonizing-archive movement: many institutions have added local perspectives and multiple names to new captions. They remind us that the power of images lies not in what was photographed but in who has the right to number, file and cite.
-
 
 For the classification of Colonial Survey and Archive, distinguish art movements from processes, media and genres: they arise from different conditions and are best read alongside photographers, works, technology and lectures.
 

@@ -124,10 +124,6 @@ era: 1880-1914
 
 {{figure:today-11-01-img6}}
 
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 6 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-照片的年代多由馆藏著录推定，同一作者前后期可能相差几十年；遇到风格突然变化的页面，先查图注年代，再判断这是不是同一个人、同一种用途。著录本身也会出错，图注只能当线索，不能当结论。
-
 **代表作品**
 
 - 《约塞米蒂山谷》系列（1940年代–50年代，各地收藏）：岩壁、雪与松林，区域系统的示范。
@@ -162,9 +158,6 @@ era: 1880-1914
 
 ## English
 
-
-
-
 Adams's name is almost synonymous with the American West: the walls of Yosemite, the snow of the Sierra Nevada, the pines of the national parks. His real contribution, though, was not what he photographed but turning exposure and development into a teachable, repeatable method. The zone system he worked out with Fred Archer divided tonal values from black to white into ten zones, so a photographer could know before pressing the shutter roughly where the print would land.
 
 ### From music to mountains
@@ -189,10 +182,6 @@ He photographed national parks and worked on commission for conservation groups;
 
 {{figure:today-11-01-img6}}
 
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
-
-Dates in the captions are usually inferred from collection records, and the early and late work of one author can differ by decades. When a page changes style abruptly, check the dates in the captions first and then judge whether this is the same person and the same use. Records themselves can be wrong: a caption is a clue, not a conclusion.
-
 **Representative works**
 
 **Yosemite Valley** series (1940s-50s, various collections): rock walls, snow and pines, a demonstration of the zone system.
@@ -208,5 +197,3 @@ Adams's name is almost synonymous with the landscape of the American West: the w
 - Zone system books (Camera and Lens, The Negative and prints, etc.)
 - Yosemite and national park archives
 - General histories of American photography
-
-<!-- auto-expanded-20261217 -->

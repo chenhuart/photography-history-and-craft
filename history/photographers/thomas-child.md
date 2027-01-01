@@ -128,10 +128,6 @@ era: 1800-1860
 
 {{figure:auto-972eb46c}}
 
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 6 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-这些图版不是作品的“精选”，而是站内记录目前能支持的全部。看的时候不妨留意重复：一个人反复拍同一类对象，往往说明那是他的生计所在，而不是偶然的兴趣；相反，题材忽然散开，常常是委托变了。
-
 **小传**
 奇尔德 1841 年生于英国，是工程师，1870 年受雇到北京参与海关建筑工作，此后长期居留。他业余拍摄北京的建筑、街道、寺庙和人物，作品在使馆圈和游客中出售，这组照片是 19 世纪北京最完整的影像记录之一。他的生卒年与详细生平记载有限，以作品传世。
 
@@ -171,9 +167,6 @@ era: 1800-1860
 
 ## English
 
-
-
-
 Child was a British engineer who arrived in Beijing in 1870 to work on customs buildings and stayed for years. He photographed architecture, streets, temples and people in his spare time, selling prints among the diplomatic community and visitors. The series is among the fullest photographic records of nineteenth-century Beijing.
 
 ### An engineer's eye
@@ -198,8 +191,6 @@ His negatives and albums were later scattered among archives and private collect
 
 {{figure:auto-972eb46c}}
 
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
-
 **Biography**
 
 Child was born in Britain in 1841, an engineer. In 1870 he was employed in Beijing on customs buildings and stayed for a long time afterwards. In his spare time he photographed Beijing's architecture, streets, temples and people, selling prints among the diplomatic community and visitors. This body of work is one of the fullest photographic records of nineteenth-century Beijing. Records of his birth and death years and detailed life are limited; he is known by his work.
@@ -223,5 +214,3 @@ When viewing his photographs, first note the accuracy. Frontal elevation, detail
 Collection records at the British Library and archives of various countries.
 Studies of nineteenth-century Beijing imagery.
 Studies of the numbering and captions of the Child albums.
-
-<!-- auto-expanded-20261217 -->

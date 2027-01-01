@@ -93,8 +93,6 @@ era: 1945-1970
 
 杉本博司原学经济，后转摄影。他的《影院》用整部电影放映的时间曝光，银幕最后变成一块白光；《海景》拍全球同一水平线；《肖像》拍蜡像馆人物。他关心的是摄影能否拍出“时间本身”。
 
-页末另附 5 张同期影像，只作年代参照，不是这位作者的作品。
-
 ### 时间
 
 电影放映两小时，快门也开两小时。观众席空着，银幕上的故事被时间烧成一片白。照片记录的不是电影，而是“看完一部电影”的长度。
@@ -114,10 +112,6 @@ era: 1945-1970
 {{figure:today-05-18-img4}}
 
 {{figure:today-05-18-img5}}
-
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-照片的年代多由馆藏著录推定，同一作者前后期可能相差几十年；遇到风格突然变化的页面，先查图注年代，再判断这是不是同一个人、同一种用途。著录本身也会出错，图注只能当线索，不能当结论。
 
 **小传**
 杉本博司 1957 年生于日本东京（原姓奥村，后从母姓杉本），少年时代赴美国，1974 年进入新学院大学学习，退学后做过杂志编辑，1970 年代后期以《剧场》系列进入纽约视野。1980 年代起他持续在欧美与日本展出，2001 年前后获得国际重要奖项，并长期经营「杉本博司事务所」，兼事建筑与设计。
@@ -158,12 +152,7 @@ era: 1945-1970
 
 ## English
 
-
-
-
 Sugimoto studied economics before photography. His Theaters expose for the length of a whole film until the screen becomes white light; Seascapes frame the same horizon worldwide; Portraits photograph wax figures. He asks whether photography can picture time itself.
-
-The last 5 plates are period reference images, not works by the subject.
 
 ### Time
 
@@ -184,8 +173,6 @@ He photographs wax figures, and only close up does the skin look too perfect. Th
 {{figure:today-05-18-img4}}
 
 {{figure:today-05-18-img5}}
-
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
 
 **Biography**
 
@@ -210,5 +197,3 @@ When viewing Theaters, note that the exposure length is the length of the work. 
 Sugimoto's photobooks and published catalogues for each series.
 Exhibition literature from museums in New York and Tokyo.
 Studies of postwar Japanese conceptual photography.
-
-<!-- auto-expanded-20261217 -->

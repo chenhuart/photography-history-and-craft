@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -46,8 +44,4 @@ sources:
 
 ## English
 
-
-
 Coating glass with a gelatin dichromate sensitized layer: exposure hardens the gelatin in proportion to light, and the resulting fine wrinkles hold ink. It is continuous tone with extremely fine detail, suited to reproducing paintings and book illustration. The plate is fragile, the edition limited, and each print differs slightly. Under magnification, collotype shows a fine reticulation crackle. Hardened gelatin repels water and ink; the plate cannot be kept long, editions run to a few hundred prints. Colour requires several passes and careful registration. Use acid-free paper, keep dry and dark, never stack wet ink. Collotype was developed in the late nineteenth century and long used to reproduce paintings and albums; in Asia it was heavily used for Chinese paintings and calligraphy.
-
-<!-- auto-expanded-20261217 -->

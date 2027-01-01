@@ -50,6 +50,8 @@ related:
 - type: photographers
   id: photog-135
   title: 中平卓马
+en_source: google_translate_gtx_2027-01-01
+
 ---
 
 ## 中文
@@ -74,22 +76,20 @@ related:
 
 ## English
 
-"Picture Post" is a photographic text—treatise, photobook, catalogue, journal or essay collection—whose importance lies in how it shaped practice, criticism and the writing of photography history.
+"Picture Post" (Picture Post) is a periodical pictorial. The first edition or core publication time is marked as 1938-1957. Its core contributions are: British Pictorial and Wartime Social Documentation. Documentary entries focus on how the text changed the practice and understanding of photography: what concepts it proposed, what debates it responded to, and how it entered the subsequent history of photography through translation, republication, teaching, and citation.
 
-Publishing context: paper, printing, journals and the photo market shaped whether the work appeared as theory, exhibition catalogue, photobook or magazine issue; these conditions explain its argument, image sequence and reach.
+Publishing and context: "Picture Post" appeared in the paper, printing, periodical and photography market conditions around 1938-1957. The author, editor, publisher, and readership determine its form—whether it is a theoretical monograph, an exhibition catalog, a photography album, a magazine issue, or a collection of reviews. Understanding these material and institutional conditions helps explain the text's argumentation, image arrangement, and dissemination scope.
 
-Content: the text proposes concepts, classifications or critiques of visual institutions, or produces meaning through word-image layout. Distinguish explicit claims from examples and period bias, and read it in a reliable edition.
+Content and propositions: The core issues surrounding "Picture Post" include British pictorials and wartime social documentation. It may propose new concepts, establish classifications, criticize existing image systems, or create new viewing experiences through the arrangement of images and text. When reading, you should distinguish between the author's clear claims and examples and the prejudices of the times, and do not reduce the text to a few slogans.
 
-Role in photography history: later exhibitions and teaching cite it as a marker of a turn—legitimising museum photography, reshaping documentary ethics or supplying terms for image power—while language and academic fashion may also marginalise it.
+Its role in the history of photography: "Picture Post" is often cited repeatedly in subsequent exhibitions, courses and criticism, becoming a symbol of a certain turn. It may promote the entry of photography into art museums, change documentary ethics, shape the legitimacy of color and conceptual photography, or provide a vocabulary for analyzing the power of images; at the same time, it may also be rediscovered after being ignored for a long time due to limitations of language, market, and academic system.
 
-Reading advice: identify key concepts and their specific uses, read two or three chapters closely, compare works and critics. For theory, attend to the argument's target; for photobooks, note sequence, format and typography.
+Keywords and reading suggestions: When reading "Picture Post", you can first grasp three to five core concepts, record their specific usage in the book, then select two or three key chapters to read carefully, and compare contemporary works and criticisms of other scholars. If you read a theoretical text, you should pay attention to the argument object and historical context; if you read a photography book, you should pay attention to how the order of images, format, and layout produce meaning.
 
-Limits: later feminist, postcolonial, media-archaeological and global scholarship has revised blind spots. Criticism does not cancel value; it restores the text to the power relations of its production.
+Controversies and Limitations: The views of "Picture Post" are not universally applicable, and later studies on feminism, postcolonialism, media archeology and global photography history often propose revisions to it. Pointing out its blind spots does not mean denying its value, but rather puts it back into the power relations of knowledge production and understands why some issues were seen and others ignored at the time.
 
-Treat the work as a method sample: what questions and evidence does it use, whom does it omit, and how do current debates reopen those questions?
+Looking further, the meaning of "Picture Post" depends not only on the content of the text, but also on who reads it and how it is cited. Academic courses, exhibition catalogues, publisher reprints and online excerpts will select certain passages and turn them into aphoristic slogans; however, the complete arguments and historical context are lost in circulation. Reading the original book or a reliable translation and comparing the introductions and notes of different versions is an important step to avoid misreading.
 
-The meaning of a text also depends on who reads and cites it. Courses, catalogues, reprints and online excerpts select phrases into slogans while argument and context drop out. Read the whole work or a reliable translation and compare introductions and notes across editions.
+When "Picture Post" is read against contemporary images, other theories or photography books, one can see the mutual responses between different media: photography books create narratives through the sequence of images, while theoretical texts place photography into the larger framework of art, media, politics or daily life. Neither is an isolated aesthetic statement, but a struggle for the meaning of photography within the publishing market, exhibition systems and intellectual debates.
 
-Set against contemporary images, other theory or photobooks, it reveals mutual response: photobooks produce narrative through sequence, while theory places photography within art, media, politics or everyday life. Neither is an isolated manifesto; both contest photography's meaning within publishing, exhibitions and scholarship.
-
-Treat the text as a method sample: what questions and evidence does it use, and whom does it omit? How do global, feminist and technical histories reopen those questions today? Critical reading inherits insight without treating the text as unquestioned authority.
+Finally, readers can consider "Picture Post" as a sample of research methods: What questions does it ask, what evidence does it use, and what groups is left out? How are these questions being reasked today in global studies of photography history, feminism, and technology? Reading with a critical consciousness allows you to inherit the insights of the text and avoid treating it as authority that does not need to be tested.

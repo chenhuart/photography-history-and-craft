@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -44,8 +42,4 @@ sources:
 
 ## English
 
-
-
 The decisive moment, a concept associated with Henri Cartier-Bresson, describes the instant when movement, composition and meaning coincide in a single frame. It is not simple snapshotting but anticipation, reading where an event is heading and pressing the shutter near its peak. In practice, find the background and light first, then wait for subjects to enter the relationship; bursts do not replace judgement. Train with a prime lens, a small aperture and preset focus to shorten the time from scene to frame, and afterwards review only the chosen shots, writing down why each was pressed. Respect local law and portrait rights on the street, and cooperate if asked to delete. Study classic frames to see how edges, sightlines and geometry close together.
-
-<!-- auto-expanded-20261217 -->

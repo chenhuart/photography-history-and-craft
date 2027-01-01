@@ -94,8 +94,6 @@ era: 1914-1945
 
 克莱因是纽约出生的画家，在巴黎成名。1956 年《纽约的生活对你有利，但你会被吃掉》以广角、动感模糊和粗野印相打破纪实摄影的规矩；后来拍罗马、莫斯科、东京，也拍时装与电影。
 
-页末另附 5 张同期影像，只作年代参照，不是这位作者的作品。
-
 ### 广角
 
 他贴着人脸拍，让近处的手和远处的高楼同时变形。空间被压扁，城市显得没有退路；这种不适感正是他要的。
@@ -115,10 +113,6 @@ era: 1914-1945
 {{figure:today-09-01-img5}}
 
 {{figure:today-11-03-img5}}
-
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-如果只打算细看一张，挑画面里有人物、且人物没有看镜头的那张。早期摄影的许多信息不在构图上，而在被拍者站着、等着、准备离开的那几秒里；姿势的僵硬，往往正是曝光时间留下的痕迹。
 
 **小传**
 克莱因 1928 年 4 月 19 日生于纽约，少年时学绘画，1950 年代赴巴黎，以巴黎 street 照片成名。1956 年《纽约的生活对你有利，但你会被吃掉》以广角、动感模糊和粗野印相打破纪实摄影的规矩；后来拍罗马、莫斯科、东京，也拍时装与电影。2028 年前后仍活跃于国际展览。他的实践横跨艺术与商业，2022 年去世前长期在多所院校任教。
@@ -159,12 +153,7 @@ era: 1914-1945
 
 ## English
 
-
-
-
 A New York-born painter who made his name in Paris, Klein broke documentary rules in 1956 with Life Is Good & Good for You in New York, using wide angle, motion blur and rough printing. He went on to Rome, Moscow and Tokyo, as well as fashion and film.
-
-The last 5 plates are period reference images, not works by the subject.
 
 ### Wide angle
 
@@ -185,8 +174,6 @@ He shot fashion and the Black Panthers, commerce and politics in one career. Kle
 {{figure:today-09-01-img5}}
 
 {{figure:today-11-03-img5}}
-
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
 
 **Biography**
 
@@ -211,5 +198,3 @@ When viewing his photographs, first note the distortion. Wide angle enlarges han
 Publication literature and reprints of New York.
 Collections at the Museum of Modern Art and other institutions.
 Studies of postwar European and American avant-garde photography.
-
-<!-- auto-expanded-20261217 -->

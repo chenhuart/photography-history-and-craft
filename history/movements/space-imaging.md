@@ -109,12 +109,7 @@ updated: '2026-12-01'
 class: 媒介
 ---
 
-
-
-
 ## 中文
-
-（本条目为摄影媒介条目，属于「流派与实践」集合中的媒介实践，并非全部为艺术流派；请与摄影家、名作及技术条目交叉阅读。）
 
 从 1946 年的火箭相机到 1960 年代的水星、阿波罗，再到哈勃和韦布，太空影像不断把“看不见”变成照片。它既是科学数据，也是公共奇观；蓝色地球、月面脚印和星云图都成为全球图像。太空影像的起点比公众记忆更早：1946 年 10 月，美国第一枚 V-2 火箭搭载相机拍到地球边缘；1957 年斯普特尼克与 1961 年加加林之后，太空影像进入公共视野；阿波罗计划（1969 至 1972 年登月）把「地球全景」变成全球共享的图像。
 
@@ -156,11 +151,6 @@ class: 媒介
 
 {{figure:auto-3d26286d}}
 
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；图版按图注著录，未标“同期图版（非本页作者作品）”者为本页主题的站内记录，不必然等同于同一作者的亲笔原作。全页共 8 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-把图版当作证据之前，先看它们的用途：委托、展览、杂志还是 family album。用途不同，同一时代也会长出完全不同的照片。
-
-
 ### 进一步说明
 
 围绕「太空影像」的分类与代表实践，读者应注意：摄影史的集合名称常把艺术流派、工艺、媒介与题材类型放在一起，但它们的形成机制并不相同。媒介条目关注的是方法、材料、传播形式或使用场景，而不是统一的艺术纲领；把它与同时代的摄影家、名作、技术器材和通史讲次并读，可以避免把复杂的历史实践压缩成单一标签。
@@ -174,8 +164,6 @@ class: 媒介
 此外，「太空影像」的命名本身也值得考察：名称可能来自当时的评论、展览、广告或后世教科书，参与者未必认同。引用本页时应区分原始材料、当时评论与后世研究，并核对相关年代、人物与作品归属；如遇不同说法，保留来源与差异比给出单一结论更为可靠。
 
 ## English
-
-(This entry is classified as ; read it together with photographer, work and technology entries.)
 
 From the rocket camera of 1946 to Mercury and Apollo in the 1960s, and on to Hubble and Webb, space imaging has kept turning the invisible into photographs. It is both scientific data and public spectacle; the blue Earth, the footprints on the Moon and the maps of nebulae have all become global images. The start of space imaging lies earlier than public memory: in October 1946 the first American V-2 rocket carried a camera that photographed the edge of space; after Sputnik in 1957 and Gagarin in 1961, space imagery entered public view; the Apollo programme, with the lunar landings of 1969 to 1972, turned the panorama of Earth into an image shared worldwide.
 
@@ -202,7 +190,6 @@ First, space imaging is not a simple extension of the photograph: multispectral 
 ### Influence and legacy
 
 Space imaging reshaped the human self-image: the wholeness of Earth, the fragility of the planet and the scale of the cosmos all entered public consciousness through it. Its logic of data compositing also leads on to later remote sensing, medical imaging and computational imaging.
-
 
 For the classification of Space Imaging, distinguish art movements from processes, media and genres: they arise from different conditions and are best read alongside photographers, works, technology and lectures.
 

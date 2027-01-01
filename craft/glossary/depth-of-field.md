@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -42,8 +40,4 @@ sources:
 
 ## English
 
-
-
 Depth of field is the range of distance that appears acceptably sharp. It is governed by aperture, focal length, subject distance and the circle of confusion: smaller apertures, shorter focal lengths and greater distance all deepen it. Small sensors, as in phones, give deep depth of field at wide apertures, so phone portraits fake it algorithmically and edges can break down. For group shots, keep the whole row sharp before stopping down further; at macro distances depth becomes razor thin, so focus stacking or careful apertures are needed. Depth-of-field tables assume a circle of confusion around 0.03 mm, which large prints demand more strictly. Focus first, then stop down and check the background; avoid f/22 reflexively, and never stack focus on moving subjects, which will ghost.
-
-<!-- auto-expanded-20261217 -->

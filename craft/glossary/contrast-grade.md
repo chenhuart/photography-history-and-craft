@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -44,8 +42,4 @@ sources:
 
 ## English
 
-
-
 Grade numbers rate the contrast of black-and-white photographic paper, traditionally from grade 0, soft, to grade 5, hard. Variable-contrast papers use colour filters instead: yellow gives lower contrast, magenta higher, and combinations fill the range. Choose the grade from the negative's density range, not by habit: thin negatives with a narrow range need higher grades, dense negatives need lower ones. A wrong grade leaves the print flat or blocked. With variable papers, filters must be clean, and exposure time changes with grade, so every change demands a new test strip. Note the paper batch, because contrast shifts between batches and developers. Do not confuse paper grade with the contrast slider in scanning or digital printing; they are different controls.
-
-<!-- auto-expanded-20261217 -->

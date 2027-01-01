@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -46,8 +44,4 @@ sources:
 
 ## English
 
-
-
 Clipping: pixels whose brightness exceeds what the sensor or file can record become pure white, unrecoverable. A wall at the right end of the histogram means highlight clipping, at the left shadow clipping. RAW keeps more margin, but severe overexposure still cannot be rescued. Better to expose slightly under and keep highlights than let the subject go dead white. Check the histogram at both ends; single-channel clipping shifts colour, for example red dying first. RAW can recover a little, but do not rely on it. Watch zebra patterns, expose to the left, bracket important scenes, pull back in post, check skin tones, and never force dead white. Clipping became prominent with digital sensors: in the film era emulsion and development controlled it, but digital highlight clipping is irreversible, making expose-to-the-left the default principle.
-
-<!-- auto-expanded-20261217 -->

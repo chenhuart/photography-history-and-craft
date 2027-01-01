@@ -108,12 +108,7 @@ updated: '2026-12-01'
 class: 流派
 ---
 
-
-
-
 ## 中文
-
-（本条目为摄影流派条目，属于「流派与实践」集合中的艺术流派，并非全部为艺术流派；请与摄影家、名作及技术条目交叉阅读。）
 
 画意摄影师用柔焦、铂金印相、手工涂布和拼贴，让照片有绘画的肌理和情绪。他们组织沙龙、出版杂志、争取美术馆收藏；但“像画”也让他们长期被质疑：摄影为什么要借绘画的标准？画意摄影（Pictorialism）在 1880 至 1910 年代主导国际沙龙，代表人物包括英国「连环社」的鲁滨逊（Henry Peach Robinson）、美国斯泰肯（Edward Steichen）与「摄影分离派」早期成员。他们主张摄影是艺术，必须借绘画的语言获得承认。
 
@@ -155,11 +150,6 @@ class: 流派
 
 {{figure:auto-d8931f93}}
 
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；图版按图注著录，未标“同期图版（非本页作者作品）”者为本页主题的站内记录，不必然等同于同一作者的亲笔原作。全页共 8 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-读一个流派，先别急着记年份：看它解决了什么技术问题，又得罪了谁。风格往往只是这些争论留在画面上的痕迹。
-
-
 ### 进一步说明
 
 围绕「画意摄影」的分类与代表实践，读者应注意：摄影史的集合名称常把艺术流派、工艺、媒介与题材类型放在一起，但它们的形成机制并不相同。流派条目关注的是方法、材料、传播形式或使用场景，而不是统一的艺术纲领；把它与同时代的摄影家、名作、技术器材和通史讲次并读，可以避免把复杂的历史实践压缩成单一标签。
@@ -173,8 +163,6 @@ class: 流派
 此外，「画意摄影」的命名本身也值得考察：名称可能来自当时的评论、展览、广告或后世教科书，参与者未必认同。引用本页时应区分原始材料、当时评论与后世研究，并核对相关年代、人物与作品归属；如遇不同说法，保留来源与差异比给出单一结论更为可靠。
 
 ## English
-
-(This entry is classified as ; read it together with photographer, work and technology entries.)
 
 Pictorialist photographers used soft focus, platinum printing, hand coating and collage to give photographs the texture and mood of painting. They organised salons, published magazines and fought for museum collections; but looking like painting also kept them under long suspicion: why should photography borrow the standards of painting? Pictorialism dominated the international salons from the 1880s to the 1910s. Its representative figures include Henry Peach Robinson of the British Linkaway and Edward Steichen of the United States, as well as early members of the Photo-Secession. They held that photography is art and must win recognition through the language of painting.
 
@@ -201,7 +189,6 @@ First, pictorialism was not technologically backward: soft focus and hand coatin
 ### Influence and legacy
 
 Pictorialism won for photography artistic status and an institutional system, salons, magazines, collections. Its proposition that photography is expression leads directly to later gallery photography and the expressionist tradition; the today's acceptance of photography as art has its source in this dispute.
-
 
 For the classification of Pictorialism, distinguish art movements from processes, media and genres: they arise from different conditions and are best read alongside photographers, works, technology and lectures.
 

@@ -85,7 +85,6 @@ review_status: ai_pre_review
 updated: '2026-12-17'
 ---
 
-
 ## 中文
 
 帆船、蒸汽船、邮轮、军舰，船照的客户是船厂、航运公司和海军。画面要显示吨位、烟囱、桅杆与船名，因此多在船坞或港口拍摄，配拖船与码头工人作参照。
@@ -113,10 +112,6 @@ updated: '2026-12-17'
 {{figure:auto-db5ba509}}
 
 {{figure:cle-65febf73}}
-
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在本栏目所讨论的对象名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-如果只打算细看一张，挑画面里有人物、且人物没有看镜头的那张。早期摄影的许多信息不在构图上，而在被拍者站着、等着、准备离开的那几秒里；姿势的僵硬，往往正是曝光时间留下的痕迹。
 
 ### 策展概念
 
@@ -158,18 +153,8 @@ Liner publicity favours first-class dining rooms and decks; emigrant ships are p
 
 {{figure:cle-65febf73}}
 
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
-### Curatorial concept
-
 Ships and Harbours is a thematic curated essay covering 1850–1950, not a historical exhibition record. Read it as a curatorial outline: how is the theme framed, how do works contrast, and what is included or excluded?
 
 ### Visual clues
 
-Follow three lines: how images construct the theme, what distance and position the photographer takes, and how sequence or publication changes meaning. Compare photographers, movements, works and technologies.
-
 ### Debate
-
-A thematic essay is not a verdict. Ask who is shown, who interprets and what the selection omits; read the page with the photographer, work, movement libraries and further scholarship.
-
-
-<!-- guide-expanded-20261217 -->

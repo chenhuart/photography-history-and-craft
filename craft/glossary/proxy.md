@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -33,10 +31,6 @@ sources:
 
 ## English
 
-
-
 **Definition**
 
 Proxy files are low-resolution or low-bitrate stand-ins used for editing, later relinked to the original media. They improve playback performance without altering source files. Keep timecode and file names consistent when generating proxies, and verify them on relink. Proxy formats differ between applications; confirm before delivery. Proxies are not deliverables: never treat low bitrate as the master. Back up originals twice. For 4K/8K or multi-cam work, proxies rescue older machines; unify frame rate and colour space first. The workflow arose when media volumes outgrew machine capacity and is now standard on multi-camera jobs. Run one full pass — generate, edit, relink, export — and check transitions and subtitles for drift to form the habit of verifying timecode. Keep the proxy folder beside the originals, and never rename either set during an edit.
-
-<!-- auto-expanded-20261217 -->

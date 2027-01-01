@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -33,10 +31,6 @@ sources:
 
 ## English
 
-
-
 **Definition**
 
 Shutter speed is how long the shutter stays open, typically from 1/1000s to 30s, plus Bulb. It decides motion blur and light intake, and affects flash sync. Fast speeds freeze action; slow speeds blur water; handheld shooting needs speeds above the safe shutter. Compensate aperture or ISO when changing speed. The safe shutter is roughly the reciprocal of focal length, but high resolution and stabilization require reassessment; video uses angle rules. The graded system matured with mechanical shutters, and high speeds found their value in war and sports reporting. Long exposures need tripod and release. Electronic and mechanical speeds may differ; test important work. Shoot one subject at several speeds to feel the motion relation. Shoot one subject at four speeds, and feel how each choice changes the story of the motion.
-
-<!-- auto-expanded-20261217 -->

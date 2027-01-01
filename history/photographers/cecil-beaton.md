@@ -97,8 +97,6 @@ era: 1880-1914
 
 比顿是英国时装、肖像与舞台设计领域的关键人物。1920 年代他为杂志拍时装，喜欢用道具、镜面和夸张服装把人物放进一个虚构场景。二战期间他受雇记录伦敦大轰炸，镜头转向废墟与救火队员，但构图仍然讲究，这让他后来受到“太美”的批评。
 
-页末另附 2 张同期影像，只作年代参照，不是这位作者的作品。
-
 ### 时装与剧场
 
 他相信照片应该“被设计”。背景用绸布、镜子和纸花搭出来，人物像站在舞台上。这种做法的好处是强，坏处是衣服和人经常被布景吃掉。比顿自己并不在意：他要的是一张让人记住的图，而不是一件衣服的说明。
@@ -118,10 +116,6 @@ era: 1880-1914
 {{figure:auto-0213c3fa}}
 
 {{figure:auto-3928550f}}
-
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-照片的年代多由馆藏著录推定，同一作者前后期可能相差几十年；遇到风格突然变化的页面，先查图注年代，再判断这是不是同一个人、同一种用途。著录本身也会出错，图注只能当线索，不能当结论。
 
 **代表作品**
 
@@ -159,12 +153,7 @@ era: 1880-1914
 
 ## English
 
-
-
-
 Beaton was a central figure in British fashion, portraiture and stage design. In the 1920s he photographed fashion for magazines, using props, mirrors and extravagant costume to place sitters inside a fiction. During the Second World War he was employed to record the London Blitz; the lens turned to ruins and fire crews, but the composition stayed deliberate, which later earned him the criticism of being too beautiful.
-
-The last 2 plates are period reference images, not works by the subject.
 
 ### Fashion and theatre
 
@@ -186,10 +175,6 @@ After the war he made official royal portraits and designed costumes for film an
 
 {{figure:auto-3928550f}}
 
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
-
-Dates in the captions are usually inferred from collection records, and the early and late work of one author can differ by decades. When a page changes style abruptly, check the dates in the captions first and then judge whether this is the same person and the same use. Records themselves can be wrong: a caption is a clue, not a conclusion.
-
 **Representative works**
 
 **Fashion designs** series (1920s, Vogue magazine and others): props, mirrors and extravagant costume placing figures inside a fiction.
@@ -205,5 +190,3 @@ Beaton was a key figure in British fashion, portraiture and stage design. In the
 - British Vogue archives and Beaton collection studies
 - Studies of London Blitz imagery
 - General histories of fashion photography
-
-<!-- auto-expanded-20261217 -->

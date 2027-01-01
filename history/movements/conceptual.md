@@ -113,12 +113,7 @@ updated: '2026-12-01'
 class: 流派
 ---
 
-
-
-
 ## 中文
-
-（本条目为摄影流派条目，属于「流派与实践」集合中的艺术流派，并非全部为艺术流派；请与摄影家、名作及技术条目交叉阅读。）
 
 1960 年代以后，艺术家开始用照片记录行为、文字、指令和档案，而不是追求一张好照片。照片可以是证据、备忘录、广告或拒绝图像本身；观念优先，手艺退后，摄影因此进入画廊和艺术学院。它的背景是观念艺术（Conceptual Art）的兴起：1966 年后，索尔·勒维特、约瑟夫·科苏斯、劳伦斯·维纳等人主张艺术的核心是观念而非物件，摄影恰好是记录观念最便宜的工具。
 
@@ -162,11 +157,6 @@ class: 流派
 
 {{figure:cle-a04e11d2}}
 
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；图版按图注著录，未标“同期图版（非本页作者作品）”者为本页主题的站内记录，不必然等同于同一作者的亲笔原作。全页共 8 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-把图版当作证据之前，先看它们的用途：委托、展览、杂志还是 family album。用途不同，同一时代也会长出完全不同的照片。
-
-
 ### 进一步说明
 
 围绕「观念摄影」的分类与代表实践，读者应注意：摄影史的集合名称常把艺术流派、工艺、媒介与题材类型放在一起，但它们的形成机制并不相同。流派条目关注的是方法、材料、传播形式或使用场景，而不是统一的艺术纲领；把它与同时代的摄影家、名作、技术器材和通史讲次并读，可以避免把复杂的历史实践压缩成单一标签。
@@ -180,8 +170,6 @@ class: 流派
 此外，「观念摄影」的命名本身也值得考察：名称可能来自当时的评论、展览、广告或后世教科书，参与者未必认同。引用本页时应区分原始材料、当时评论与后世研究，并核对相关年代、人物与作品归属；如遇不同说法，保留来源与差异比给出单一结论更为可靠。
 
 ## English
-
-(This entry is classified as ; read it together with photographer, work and technology entries.)
 
 After the 1960s artists began to use photographs to record actions, texts, instructions and archives, instead of pursuing a good photograph. A photograph could be evidence, a memorandum, an advertisement or a refusal of images themselves; concept first, craft behind, photography thereby entered galleries and art schools. The background was the rise of Conceptual Art: after 1966 Sol LeWitt, Joseph Kosuth, Lawrence Weiner and others held that the core of art is the idea rather than the object, and photography was precisely the cheapest tool for recording ideas.
 
@@ -210,7 +198,6 @@ First, conceptual photography is not indifferent to technique: craft behind is a
 ### Influence and legacy
 
 Conceptual photography extended photography from the art of seeing to the art of language, and directly shaped today's image-text studies, archive art and image production in the social-media age; its institutional critique also wrote the script in advance. When algorithmic platforms become the new galleries, the conceptual question, who defines value, has only changed its stage.
-
 
 For the classification of Conceptual Photography, distinguish art movements from processes, media and genres: they arise from different conditions and are best read alongside photographers, works, technology and lectures.
 

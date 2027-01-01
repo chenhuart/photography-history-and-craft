@@ -103,9 +103,6 @@ review_status: ai_pre_review
 updated: '2026-12-17'
 ---
 
-
-
-
 ## 中文
 
 水路是十九世纪照片里最容易被忽略的主线。港口、桥头、码头、河滩，人、货、船在同一画面里排队；摄影师只要站定，运输的秩序就自己显影。这条小径从入海口走到上游，八站都靠水吃饭。
@@ -136,10 +133,6 @@ updated: '2026-12-17'
 
 {{figure:cle-4c514387}}
 
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在本栏目所讨论的对象名下。全页共 8 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-如果只打算细看一张，挑画面里有人物、且人物没有看镜头的那张。早期摄影的许多信息不在构图上，而在被拍者站着、等着、准备离开的那几秒里；姿势的僵硬，往往正是曝光时间留下的痕迹。
-
 ### 导言
 
 这是一条围绕「水路」组织的观看路线，时间范围标注为 1840–1950。它不走完整通史，而是用一组相互关联的作品训练观看：先看画面，再追问拍摄条件、发表渠道与历史语境，最后比较不同摄影家的处理方式。路线中的作品与摄影家条目可交叉参照。
@@ -167,10 +160,6 @@ updated: '2026-12-17'
 这一条目把「水路」放回摄影史的具体语境中考察。理解它需要同时关注技术条件、图像的流通方式、拍摄者与被摄者的关系，以及不同地区对同一主题的接受差异。摄影史不是名家与名作的简单串列，而是关于谁能够拍、谁被看见、图像如何被保存和解释的历史；因此分析时应把画面形式与制度、市场和日常生活联系起来。
 
 在图像阅读上，建议先确认拍摄年代、地点、媒介与用途，再观察构图、光线、景深和后期痕迹，最后追问它被刊登、收藏或传播的渠道。同一张照片在展览墙上、报纸版面和社交平台上会获得不同意义，版本、裁切与说明文字都可能改变结论。把「水路」与相邻主题比较，能够看清连续性，也能避免把复杂的地区经验压缩成单一标签。
-
-对创作者与学习者而言，这个主题提供了可操作的观察入口：先做小规模视觉笔记，记录场景、光线与人物关系，再寻找相关摄影书、档案或口述材料进行互证。研究时优先查阅博物馆与图书馆的一手记录，区分事实、推断与评价；引用照片要核对作者、年代、版权与说明来源。若涉及战争、灾难、身体或弱势群体，应遵守同意、最小伤害与文化尊重原则。
-
-最后，评估相关案例时要留出反面证据：哪些照片没有被收入经典、哪些地区的声音依赖翻译与外部策展、技术变化是否改变了拍摄门槛。把这些疑问写进研究笔记，比给出笼统结论更有价值；也能帮助读者在面对新图像时保持方法自觉，而不是被单一叙事带走。
 
 ## English
 
@@ -202,9 +191,6 @@ Beyond the city the river becomes a freight corridor: rafts, barges, water mills
 
 {{figure:cle-4c514387}}
 
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
-### Introduction
-
 This trail follows Waterways across the span 1840–1950. It trains looking through related works: describe the image, then examine shooting conditions, circulation and context, and compare different photographers.
 
 ### Looking sequence
@@ -212,8 +198,6 @@ This trail follows Waterways across the span 1840–1950. It trains looking thro
 For each work along Waterways, keep three notes: visible detail; date, maker, process and collection; and one question about intention, ethics or reception. Separating description from interpretation avoids projecting later judgements onto the maker.
 
 ### Clues
-
-Three clues structure the route: form (framing, light, depth, timing); institution (press, exhibition, book or network); and power (who is shown, who owns the image, who interprets). Compare conclusions drawn from each.
 
 ### Further debate
 
@@ -226,8 +210,5 @@ For Waterways, return to the linked images, figures and institutions and compare
 ### Further reading (2)
 
 For Waterways, return to the linked images, figures and institutions and compare them with the photographer, work, movement and course entries.
-
-
-<!-- guide-expanded-20261217 -->
 
 This topic places Waterways within the concrete conditions of photographic history: technology, circulation, the relation between photographer and subject, and regional differences in reception. Reading images requires checking date, place, medium and use, then examining composition, light, depth and processing alongside the channels of publication, exhibition and archiving. Compare it with neighbouring themes to see continuities without reducing regional experience to a label; for research, consult museum and library records and handle sensitive subjects with consent and care.

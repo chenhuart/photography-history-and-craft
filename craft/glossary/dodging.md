@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -42,8 +40,4 @@ sources:
 
 ## English
 
-
-
 Dodging and burning are darkroom techniques for local exposure control: masking part of the light lets a region print lighter, while extra exposure darkens it. Digital work simulates this with masks and low-flow brushes. Keep the mask moving to avoid hard edges, work from a test strip, and add exposure in small increments; lifting shadows too hard breeds grey fog, and lifting highlights loses separation. Record dodging and burning times so a print can be repeated. In digital practice, darken the whole image with a curve first, then raise the subject through a heavily feathered mask, limiting each pass to about ten per cent and building several masks rather than one. Check highlights for fog after adding light, correct with a black point if needed, and judge results on a print, not the screen alone.
-
-<!-- auto-expanded-20261217 -->

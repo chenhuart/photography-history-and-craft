@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -42,8 +40,4 @@ sources:
 
 ## English
 
-
-
 Meters come in incident and reflected types. An incident meter reads the light falling on the subject and ignores the subject's own tone, while a reflected meter reads light bouncing from it. The built-in camera meter assumes mid-grey, so snow scenes end up underexposed and dark clothing overexposed; a grey card or incident meter fixes this. Compensate according to intent rather than trusting zero EV blindly. In backlight, meter the background first, then decide fill. Lock spot readings and re-measure after recomposing. Use a flash meter for flash and an ordinary meter for continuous light. Selenium cells age and read low, so compare against the camera periodically, record deviations, and carry a backup meter for important shoots instead of relying on experience alone.
-
-<!-- auto-expanded-20261217 -->

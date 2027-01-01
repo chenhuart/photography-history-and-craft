@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -46,8 +44,4 @@ sources:
 
 ## English
 
-
-
 Shooting a rapid series to capture action or a fleeting moment. Burst speed is limited by shutter, buffer and card; after dozens of RAW frames the camera pauses to write. Electronic shutters can be faster but may show rolling-shutter distortion. For moving subjects, prefocus, track the subject with a half press, then fire the burst. Set shutter priority and a minimum shutter speed to avoid a pile of blur; the card must write fast enough. Electronic-shutter bursts avoid mirror shock but distort fast lateral movement. Pre-focus, track, leave buffer room, do not hold the button forever, wait for the cache to finish before powering off, cull before deleting, and back up originals. Burst capability grew with motor drives in film cameras and accelerated with electronic shutters and buffers in the digital era.
-
-<!-- auto-expanded-20261217 -->

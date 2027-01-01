@@ -87,7 +87,6 @@ review_status: ai_pre_review
 updated: '2026-12-17'
 ---
 
-
 ## 中文
 
 演员、布景、灯光，19 世纪的剧院照多为宣传与档案两用：贴在海报上，或存进剧院资料室。曝光时间长，演员必须定格；灯光弱，布景常要补光。舞台照因此总比现场更整齐。
@@ -111,10 +110,6 @@ updated: '2026-12-17'
 {{figure:auto-310f603a}}
 
 {{figure:auto-a9cd905e}}
-
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在本栏目所讨论的对象名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-这些图版不是作品的“精选”，而是站内记录目前能支持的全部。看的时候不妨留意重复：一个人反复拍同一类对象，往往说明那是他的生计所在，而不是偶然的兴趣；相反，题材忽然散开，常常是委托变了。
 
 ### 策展概念
 
@@ -152,18 +147,8 @@ Theatres kept production photographs so that later revivals could restore blocki
 
 {{figure:auto-a9cd905e}}
 
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
-### Curatorial concept
-
 Theatre and Stage is a thematic curated essay covering 1850–1950, not a historical exhibition record. Read it as a curatorial outline: how is the theme framed, how do works contrast, and what is included or excluded?
 
 ### Visual clues
 
-Follow three lines: how images construct the theme, what distance and position the photographer takes, and how sequence or publication changes meaning. Compare photographers, movements, works and technologies.
-
 ### Debate
-
-A thematic essay is not a verdict. Ask who is shown, who interprets and what the selection omits; read the page with the photographer, work, movement libraries and further scholarship.
-
-
-<!-- guide-expanded-20261217 -->

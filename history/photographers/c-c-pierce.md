@@ -145,10 +145,6 @@ era: 1860-1880
 
 {{figure:auto-5a64c2ec}}
 
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 8 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-看这类作者页，可以按三步：先扫图注里的年代与馆藏，判断照片当时的用途；再读正文，看设备与曝光条件怎样限制画面；最后对照同栏目其他作者，比较同一时期不同的取景习惯。走完三步，单张照片才会落回具体的工作现场，而不只是“一张老照片”。
-
 **代表作品**
 
 - 《洛杉矶新街区》系列（19世纪末–20世纪初）：站在路中央，透视把街道拉长，尽头留一栋刚完工的楼。
@@ -187,9 +183,6 @@ era: 1860-1880
 
 ## English
 
-
-
-
 Pierce ran a photographic studio in Los Angeles, working for developers, newspapers and local institutions. He photographed new buildings, land for sale and freshly paved streets, as well as old missions, mining districts and Native communities. Commercial work demanded speed, clarity and reproducibility; that habit turned his negatives into one of the finest ledgers of local history.
 
 ### The city for sale
@@ -218,10 +211,6 @@ He photographed Native people in California and the Southwest, often arranged as
 
 {{figure:auto-5a64c2ec}}
 
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
-
-Pages of this kind can be read in three steps. First scan the dates and holdings in the captions to judge what the photographs were used for at the time. Then read the text to see how equipment and exposure conditions limited the frame. Finally compare with other authors in the same section to see different framing habits in the same period. Only after these three steps does a single photograph return to a concrete working site, instead of being just an old picture.
-
 **Representative works**
 
 **New Los Angeles districts** series (late 19th-early 20th century): standing in the middle of the road, perspective stretching the street, a newly finished building at the end.
@@ -237,5 +226,3 @@ Pierce ran a studio in Los Angeles; his clients included developers, newspapers 
 - Los Angeles local history archives and Pierce negative records
 - Studies in California photographic history
 - General histories of commercial photography and local history
-
-<!-- auto-expanded-20261217 -->

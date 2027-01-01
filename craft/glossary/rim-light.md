@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -33,10 +31,6 @@ sources:
 
 ## English
 
-
-
 **Definition**
 
 Rim light comes from behind or beside-behind the subject, tracing a bright edge that separates it from the background. It emphasizes hair, shoulders and object edges, but too much spills onto the face. Use a grid or flags to control spread, and keep the background dark. Meter for the key light; rim may run one stop hot. For portraits use a bare bulb or small softbox, positioned high enough to avoid the ears. For products, rim light reveals glass and metal edges against black velvet. It is one component of three-point lighting, developed alongside cinema to lift actors from black backgrounds; unlike backlight, it traces only the edge. Fix the key first, then add rim, adjust power, and record the ratios. Add the rim light one step at a time, checking that no spill reaches the cheek.
-
-<!-- auto-expanded-20261217 -->

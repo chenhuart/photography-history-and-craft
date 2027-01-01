@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -44,8 +42,4 @@ sources:
 
 ## English
 
-
-
 The hot shoe is the camera-top mount for flashes and accessories, carrying a central sync contact plus, on many brands, additional data pins for TTL and high-speed sync. Power down before attaching or removing a unit, since hot-plugging can burn the contacts. Contact definitions differ between brands, so mixed use may fire without TTL metering. A loose shoe causes intermittent contact; clean oxidation with electronic cleaner, never scrape. The shoe is a mechanical and electrical interface only, not a load-bearing one, so heavy lights belong on brackets or stands. Protect contacts from salt spray at the coast, confirm TTL and high-speed sync when adapting across brands, and remove batteries during long storage to prevent leakage.
-
-<!-- auto-expanded-20261217 -->

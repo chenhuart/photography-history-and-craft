@@ -9,7 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
 ## 中文
 
 **定义**
@@ -43,8 +42,4 @@ sources:
 
 ## English
 
-
-
 Latitude is the exposure error a material tolerates while still yielding an acceptable result. Negative film is forgiving, surviving an stop or two of overexposure, while reversal film and JPEG are narrow. Digital RAW protects highlights but can lift shadows, though not infinitely. Bracket important scenes and choose later rather than trusting a single reading. Do not confuse latitude with dynamic range: the former is tolerance, the latter is recorded span. Exposure strategy follows the material, metering for shadows on negatives, for highlights on reversal, and protecting highlights on RAW. Colour negative film is safer slightly over, reversal slightly under. Latitude belongs to the material and process, not to camera specifications, so learn your own stock and sensor before relying on margin.
-
-<!-- auto-expanded-20261217 -->

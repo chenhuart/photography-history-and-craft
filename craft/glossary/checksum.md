@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -46,8 +44,4 @@ sources:
 
 ## English
 
-
-
 A fixed-length value computed from file content by an algorithm, used to check whether a file has changed. MD5, SHA-1 and SHA-256 are all common; compute it after copying, migrating and backing up, and the values must match for the content to be intact. A checksum cannot prevent deliberate tampering, but it detects transfer errors and silent corruption. Compare immediately after copying rather than years later; if values differ, copy again rather than repairing the original. Write hashes into a manifest, check periodically, keep copies on different media, verify cloud storage too, and keep logs with dates. Checksum thinking grew with data-integrity checking and became routine with internet storage; in image archives it identifies duplicates and confirms copy integrity. Trust nothing unverified, and log every check.
-
-<!-- auto-expanded-20261217 -->

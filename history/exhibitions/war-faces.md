@@ -83,7 +83,6 @@ review_status: ai_pre_review
 updated: '2026-12-17'
 ---
 
-
 ## 中文
 
 战争摄影从一开始就面对一个矛盾：它要证明发生了什么，又不能让画面太血腥。十九世纪的摄影师拍肖像、营地、战场和尸体；有些照片被摆拍，有些被审查，有些直到很多年后才被公开。
@@ -107,10 +106,6 @@ updated: '2026-12-17'
 {{figure:1860-taku}}
 
 {{figure:auto-70c8121e}}
-
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；图版按图注著录，未标“同期图版（非本页作者作品）”者为本页主题的站内记录，不必然等同于同一作者的亲笔原作。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-这些图版不是作品的“精选”，而是站内记录目前能支持的全部。看的时候不妨留意重复：一个人反复拍同一类对象，往往说明那是他的生计所在，而不是偶然的兴趣；相反，题材忽然散开，常常是委托变了。
 
 ### 策展概念
 
@@ -144,14 +139,6 @@ The 1863 photograph of a dead soldier lays him on his side in a trench, face tow
 
 {{figure:auto-70c8121e}}
 
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Plates are described as catalogued: unless marked as a period reference, a plate is a record relevant to the subject, not necessarily an autograph work by the same author. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
-### Curatorial concept
-
 Faces of War is a thematic curated essay covering 1860–1865, not a historical exhibition record. Read it as a curatorial outline: how is the theme framed, how do works contrast, and what is included or excluded?
 
 ### Visual clues
-
-Follow three lines: how images construct the theme, what distance and position the photographer takes, and how sequence or publication changes meaning. Compare photographers, movements, works and technologies.
-
-
-<!-- guide-expanded-20261217 -->

@@ -94,8 +94,6 @@ era: 1800-1860
 
 弗里斯是英国杂货商，生意成功后转向摄影，1850 年代三次前往埃及和中东。他用大画幅相机拍金字塔、神庙和城市，回国后成立公司，批量印制、发行风景照片和立体照片。他的名字后来成了一个品牌，照片卖了几十年。
 
-页末另附 1 张同期影像，只作年代参照，不是这位作者的作品。
-
 ### 大画幅旅行
 
 他带的玻璃版和化学药品要用骆驼运，曝光前必须现场涂布。因此每张照片都是重活，构图也更慎重。画面里常出现一个本地向导或士兵，既作比例尺，也作“到达”的证明。
@@ -115,10 +113,6 @@ era: 1800-1860
 {{figure:auto-59f4dc25}}
 
 {{figure:1840s-priest}}
-
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-看这类作者页，可以按三步：先扫图注里的年代与馆藏，判断照片当时的用途；再读正文，看设备与曝光条件怎样限制画面；最后对照同栏目其他作者，比较同一时期不同的取景习惯。走完三步，单张照片才会落回具体的工作现场，而不只是“一张老照片”。
 
 **小传**
 弗里斯 1822 年生于伦敦兰贝斯，家业是杂货店。生意成功后，他在 1850 年代三次前往埃及与中东，用科尔特斯式的大画幅相机拍摄金字塔、神庙、尼罗河与城市。回伦敦后他把底片交给公司批量印制，成立弗里斯公司，出版风景照片与立体照片目录，名字后来成了一个延续数十年的品牌。1898 年 1 月 14 日，他卒于萨里。
@@ -157,12 +151,7 @@ era: 1800-1860
 
 ## English
 
-
-
-
 A successful English grocer, Frith turned to photography and travelled three times to Egypt and the Middle East in the 1850s. He used a large-format camera to photograph pyramids, temples and cities, then founded a company that printed and distributed views and stereographs at scale. His name became a brand, and the images sold for decades.
-
-The last 1 plates are period reference images, not works by the subject.
 
 ### Travelling large format
 
@@ -183,8 +172,6 @@ In later years Frith ran the business while employees made photographs. The bran
 {{figure:auto-59f4dc25}}
 
 {{figure:1840s-priest}}
-
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
 
 **Biography**
 
@@ -209,5 +196,3 @@ When viewing his photographs, first look for the local guide or soldier in the f
 Collection records at the Library of Congress and the UK National Archives.
 Albums and stereograph catalogues published by the Frith company.
 Research literature on nineteenth-century tourist photography.
-
-<!-- auto-expanded-20261217 -->

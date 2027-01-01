@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -46,8 +44,4 @@ sources:
 
 ## English
 
-
-
 The circle of confusion: the blur diameter accepted as sharp, which decides depth of field. The smaller the circle, the stricter the standard and the shallower the depth. Depth of field also depends on format, viewing distance and magnification, so phone and full-frame tables cannot be exchanged. The larger the print, the smaller the allowed circle. Full-frame allows about 0.03 mm, APS-C about 0.02 mm, phones less; these are set by standard enlargement and viewing distance. Larger prints demand stricter standards; depth tables are only reference, and close-up work must recalculate. Do not trust phone algorithms; test one frame and record distances. The concept developed with depth-of-field tables and lens design since the nineteenth century and remains the physical basis of depth of field in the digital era.
-
-<!-- auto-expanded-20261217 -->

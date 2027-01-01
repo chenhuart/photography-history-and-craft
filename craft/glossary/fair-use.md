@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -40,8 +38,4 @@ sources:
 
 ## English
 
-
-
 Fair use is a limited exception in United States copyright law allowing the use of other people's works for purposes such as criticism, teaching and news reporting. It weighs four factors: the purpose and character of the use, the nature of the work, the amount used, and the effect on the market. It is not a free pass for non-commercial projects, nor is it global. Proportion is judged against the whole work, and a small take from its heart can still be decisive. Educational use should stay within the classroom rather than being posted publicly. Seek permission first, keep records of the search, and rely on fair use only as a last resort after assessment. Licenses from photo libraries and foundations often impose stricter conditions than the law does.
-
-<!-- auto-expanded-20261217 -->

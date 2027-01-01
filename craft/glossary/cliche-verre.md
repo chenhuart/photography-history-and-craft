@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -46,8 +44,4 @@ sources:
 
 ## English
 
-
-
 Coating a glass plate with an opaque black layer, scratching lines into it with a needle, and printing it onto sensitized paper like a negative. It combines printmaking and photography; Corot and Millet both practiced it in the nineteenth century. The feel of the scratched line and the glass thickness remain in the image; line edges are harder than ordinary photographs. The black layer can be soot, asphalt or special paint; after scratching, light passes through the gaps and the plate is contact-printed like a negative. Corot used it for landscapes with pencil-like lines. Scratched edges are ragged and glass thickness affects sharpness. Use safety glass, wear gloves, scratch slowly, and test-print a strip first. Cliche-verre was a nineteenth-century crossroads of photography and printmaking, later marginalized by standardized printing and revived as an experimental tool.
-
-<!-- auto-expanded-20261217 -->

@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -46,8 +44,4 @@ sources:
 
 ## English
 
-
-
 The character of out-of-focus highlights: the shape of bokeh discs, their edges and transitions. It is decided by aperture blades, lens correction and shooting distance, and does not simply mean a blurred background. A circular aperture, low spherical aberration and suitable distance give soft bokeh; lenses with strong secondary spectra show hard-edged discs. Test samples with points of light and foliage. Hard disc edges indicate over-corrected spherical aberration; concentric rings may come from the mirror or a filter. Stopping down one stop usually rounds the discs; the farther the background, the softer it becomes. Do not confuse sharpness with bokeh; shoot real tests. Bokeh as an aesthetic term spread with fast portrait lenses from the late twentieth century, when manufacturers made its quality an explicit selling point.
-
-<!-- auto-expanded-20261217 -->

@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -35,10 +33,6 @@ sources:
 
 ## English
 
-
-
 **Definition**
 
 Reciprocity failure occurs when film density stops increasing linearly at very long or very short exposures, requiring extra exposure or changed development; colour film also shifts colour. Digital sensors have no reciprocity failure but show long-exposure noise and hot pixels. For astro and night work check the film data sheet and test. It usually begins beyond one second, more strongly in colour negative. Follow the manufacturer's correction factor. Reciprocity failure is an old darkroom fact: exposure equals intensity times time, yet film departs from linearity at the extremes. Record time, aperture, temperature and development. Shoot a step wedge from one second to several minutes, find the compensation pattern, and build your own quick-reference table. Build a small table of correction factors for your own films, and retest whenever the batch changes.
-
-<!-- auto-expanded-20261217 -->

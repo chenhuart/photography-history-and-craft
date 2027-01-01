@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -44,8 +42,4 @@ sources:
 
 ## English
 
-
-
 Contact printing places the negative directly against photosensitive paper and exposes it, producing a print at the same size as the negative. Because nothing is magnified, detail is sharpest, which is why contact prints are used for selecting frames and for platinum, cyanotype and photogram work. The negative, glass and paper must be pressed flat together; any gap softens the edges, and every speck of dust between the layers prints as a white spot. Clean the glass and negative with a blower before exposing. Use acid-free paper, an even light source, a test strip to time the exposure, and record the times. Handle paper with gloves, never fold negatives, and dry and mount prints carefully. A contact print is the truest measure of what a negative actually holds.
-
-<!-- auto-expanded-20261217 -->

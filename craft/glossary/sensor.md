@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -33,10 +31,6 @@ sources:
 
 ## English
 
-
-
 **Definition**
 
 The image sensor turns light into electrical signal; CMOS and CCD are the common types. Size, pixel count, bit depth, dynamic range and low-light performance decide quality — not pixel count alone. Large sensors give shallow depth of field and need larger lenses; small sensors suit compact and telephoto use. Clean with special swabs, never cloth. Back-illuminated and stacked designs improve light capture and readout; global shutter suits high speed. The sensor is the core of digital photography, and its formats inherit the film tradition: full frame keeps the 135 size, medium format continues film formats. Unlike film it responds linearly and previews instantly. Buy by shooting RAW samples, not advertising. Test for dead and hot pixels against a white wall. Shoot a white wall and a small light source, and check for dead pixels before you trust the sensor.
-
-<!-- auto-expanded-20261217 -->

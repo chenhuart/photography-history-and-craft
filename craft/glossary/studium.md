@@ -80,7 +80,4 @@ studium（意趣）是 Roland Barthes 在《明室》（1980）里提出的概�
 
 ## English
 
-
 The culturally readable layer of a photograph, from Roland Barthes's Camera Lucida (1980): everything you can read in it - costume, gesture, street, the photographer's intent and context. An 1880s street scene yields market, robes, carts: the studium is cultural, teachable, an average participation - the state of understanding without being wounded. Barthes set it against the punctum - what pricks you personally, a shoe, a mole, an out-of-season gesture, pinning you to the picture. Read any photo twice: what did I understand, and what detail holds my eye? A good photograph often gives both layers. Skipping the studium misreads most pictures - vernacular snapshots live almost entirely in it. The book was written after Barthes's mother died, around one photograph of her as a girl in winter; studium and punctum are a son's repeated gaze at one picture.
-
-<!-- auto-expanded-20261217 -->

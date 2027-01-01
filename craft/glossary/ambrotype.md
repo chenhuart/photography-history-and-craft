@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -46,8 +44,4 @@ sources:
 
 ## English
 
-
-
 A collodion positive on glass, exposed under-exposed and backed with black lacquer or dark cloth so the negative reads as a positive. It is a unique image that cannot be copied, usually sold in a lidded case during the 1850s. The glass is thin and fragile, and the surface carries a protective varnish; never touch the emulsion. Because there is no negative, digitizing must use transmitted light or a black backing; the image cannot be pressed under glass. Case linings and brass edges are dating evidence and should be kept. Common mistakes are treating it as an ordinary print, using frontal light that only shows reflections, or discarding the case. Store upright, acid-free, dry and handled gently. It stands between the daguerreotype and the carte-de-visite as an economical portrait medium of the wet-plate era.
-
-<!-- auto-expanded-20261217 -->

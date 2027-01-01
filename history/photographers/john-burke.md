@@ -138,10 +138,6 @@ era: 1800-1860
 
 {{figure:cle-22e20c32}}
 
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 8 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-这些图版不是作品的“精选”，而是站内记录目前能支持的全部。看的时候不妨留意重复：一个人反复拍同一类对象，往往说明那是他的生计所在，而不是偶然的兴趣；相反，题材忽然散开，常常是委托变了。
-
 **小传**
 伯克是爱尔兰裔摄影师，长期在印度北部工作，1878 至 1880 年随英军参加第二次阿富汗战争，拍下行军路线、营地与当地人物。他的蛋白照片细节密，构图偏纪实，是研究这场战争与边境地理的重要视觉材料。关于他的生平细节，公开文献记载有限，其作品多存于英国与南亚的档案机构。
 
@@ -181,9 +177,6 @@ era: 1800-1860
 
 ## English
 
-
-
-
 An Irish-born photographer long based in India, Burke accompanied the British army during the Afghan war of 1878–80, photographing the march, camps and local people. His albumen prints are dense in detail and documentary in composition, making them important visual evidence for the war and the frontier landscape.
 
 ### The route
@@ -212,8 +205,6 @@ He portrayed local chiefs, soldiers and traders, usually placed before a tent or
 
 {{figure:cle-22e20c32}}
 
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
-
 **Biography**
 
 Burke was an Irish-born photographer who worked for a long time in northern India. From 1878 to 1880 he accompanied the British army in the Second Anglo-Afghan War, photographing march routes, camps and local people. His albumen prints are dense in detail and documentary in composition, important visual material for studying the war and frontier geography. Public records of his life details are limited; his work is mostly held in British and South Asian archives.
@@ -237,5 +228,3 @@ When viewing his photographs, first note the proportion. The proportion of hills
 British Library and India Office archives.
 Photographic records of the Second Anglo-Afghan War.
 Research literature on South Asian photography history and imperial images.
-
-<!-- auto-expanded-20261217 -->

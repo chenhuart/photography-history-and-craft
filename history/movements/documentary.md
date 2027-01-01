@@ -114,12 +114,7 @@ updated: '2026-12-01'
 class: 类型
 ---
 
-
-
-
 ## 中文
-
-（本条目为摄影类型条目，属于「流派与实践」集合中的类型实践，并非全部为艺术流派；请与摄影家、名作及技术条目交叉阅读。）
 
 社会纪实把镜头对准劳动、贫困、住房和迁徙，常与改革运动、政府项目和画报合作。它既生产同情，也生产政策；被拍的人得到可见性，却不一定得到权力。它的美国谱系很清楚：1905 年刘易斯·海因拍童工，推动州立法；1935 至 1943 年，农业安全局（FSA）雇沃克·埃文斯、多罗西娅·兰格等人为新政档案拍照；1940 年代《生活》画报把纪实图像送进千万家庭。
 
@@ -161,11 +156,6 @@ Hine 拍童工，Lange 拍迁徙母亲，Evans 拍佃农。照片让远方的观
 
 {{figure:auto-83ff94f5}}
 
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；图版按图注著录，未标“同期图版（非本页作者作品）”者为本页主题的站内记录，不必然等同于同一作者的亲笔原作。全页共 8 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-流派不是统一风格，而是一群人在某个时刻共享的敌人。看页面时不妨问：他们反对的是什么？谁被排除在这个名字之外？
-
-
 ### 进一步说明
 
 围绕「社会纪实」的分类与代表实践，读者应注意：摄影史的集合名称常把艺术流派、工艺、媒介与题材类型放在一起，但它们的形成机制并不相同。类型条目关注的是方法、材料、传播形式或使用场景，而不是统一的艺术纲领；把它与同时代的摄影家、名作、技术器材和通史讲次并读，可以避免把复杂的历史实践压缩成单一标签。
@@ -179,8 +169,6 @@ Hine 拍童工，Lange 拍迁徙母亲，Evans 拍佃农。照片让远方的观
 此外，「社会纪实」的命名本身也值得考察：名称可能来自当时的评论、展览、广告或后世教科书，参与者未必认同。引用本页时应区分原始材料、当时评论与后世研究，并核对相关年代、人物与作品归属；如遇不同说法，保留来源与差异比给出单一结论更为可靠。
 
 ## English
-
-(This entry is classified as ; read it together with photographer, work and technology entries.)
 
 Social documentary turned its lens to labour, poverty, housing and migration, often working with reform movements, government projects and picture magazines. It produced sympathy and also policy; the photographed gained visibility but not necessarily power. Its American genealogy is clear: in 1905 Lewis Hine photographed child labour and pushed state legislation; from 1935 to 1943 the Farm Security Administration employed Walker Evans, Dorothea Lange and others for the New Deal archive; in the 1940s Life magazine sent documentary images into tens of millions of homes.
 
@@ -207,7 +195,6 @@ First, documentary is not objective: from framing to cropping every step is edit
 ### Influence and legacy
 
 Social documentary laid the modern system of the photograph as public evidence and also left ethical arguments: who has the right to shoot, for whom, and for whom to show. Today's project documentary, long-term features and investigative reporting still work in this grammar; its lesson is that visibility is a starting point, not an end.
-
 
 For the classification of Social Documentary, distinguish art movements from processes, media and genres: they arise from different conditions and are best read alongside photographers, works, technology and lectures.
 

@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -33,10 +31,6 @@ sources:
 
 ## English
 
-
-
 **Definition**
 
 A photographic movement of the late nineteenth and early twentieth centuries that held photography should express feeling like painting, using soft focus, gum, platinum and hand printing. It opposed mere record and valued atmosphere and composition, later challenged by straight photography and New Objectivity. Look for process, tone and display. Key figures include early Stieglitz, Cameron and Davidson; soft focus alone does not make a Pictorialist — intent and context decide. In the longer arc of the medium, Pictorialism was the bridge from record to art, winning photography a place in museums. Distinguish originals from reprints; albumen reproductions change soft focus. As practice, choose one hand process such as gum printing, work it through, then revisit Pictorialist originals to understand where their techniques came from. When judging a Pictorialist print, ask first whether the softness serves the feeling or hides a weak composition.
-
-<!-- auto-expanded-20261217 -->

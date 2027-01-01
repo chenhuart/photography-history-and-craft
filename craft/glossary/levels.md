@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -38,8 +36,4 @@ sources:
 
 ## English
 
-
-
 The levels tool remaps brightness with three sliders: black point, grey point and white point. Push the black slider to the start of the histogram and the white slider to its end, then use the midpoint for gamma. It is simpler than curves but easy to overdo, producing tonal breaks, so duplicate the layer first and use the eyedropper to set points. Check highlight and shadow detail rather than trusting the screen alone. Scans benefit from a levels pass to remove grey fog before colour correction, but do not substitute levels for curves when local adjustments are needed. Sixteen-bit files tolerate stronger moves; JPEG re-edits band. Decide first whether a frame suffers from exposure or contrast, because pulling up underexposure only amplifies noise, and fix lighting before grading.
-
-<!-- auto-expanded-20261217 -->

@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -33,10 +31,6 @@ sources:
 
 ## English
 
-
-
 **Definition**
 
 Resolution is the amount of detail an image can separate, expressed in pixel dimensions, ppi or line pairs. More pixels do not equal more detail: lens, sensor, diffraction and compression all limit it. Decide print ppi by viewing distance; web images use CSS pixels. Set scan resolution from output size rather than blindly high. Higher magnification lowers effective resolution; focus error and camera shake destroy detail first. Test lenses with resolution targets; sharpen for output size, not on screen. Resolution measures detail; sharpness is the perceived contrast at edges. Keep original pixels; never fake optical detail with interpolation. Shoot a target with the same lens at different apertures, then work backwards from print size to needed pixels. Print one frame at two sizes, and note how much detail survives at the larger output.
-
-<!-- auto-expanded-20261217 -->

@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -44,8 +42,4 @@ sources:
 
 ## English
 
-
-
 Colour temperature describes the warm or cool cast of a light source, measured in kelvin. Roughly 3200K reads warm and yellowish, 5600K is close to daylight, and above 7000K trends blue. White balance pulls such light back to neutral: RAW files can be corrected later, but JPEG needs the right setting decided on location. Under mixed lighting, correct for the key light only, or the other source will stay tinted. The concept comes from blackbody radiation, and film eras handled it with daylight or tungsten-balanced stocks. A grey card is the most reliable reference. Do not strip warmth from every frame to make it neutral; keep the mood, check skin tones, watch the histogram, and remember that colour temperature is a tool, not a rule.
-
-<!-- auto-expanded-20261217 -->

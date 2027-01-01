@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -44,8 +42,4 @@ ND 镜压光不算时间；长曝降噪占一倍时间没算进计划；架子�
 
 ## English
 
-
-
 Long exposure records movement as trails, used for night scenes, star trails, traffic and water. Beyond a few seconds, reciprocity failure matters: film needs compensation, while digital work watches for noise and hot pixels. Use a tripod, remote release and stabilisation off, adding ND filters to control light. For traffic, meter the scene and protect highlights so trails stay clean. Lock bulb exposures, keep batteries full, and remember that noise reduction doubles the time. Star trails are better as stacked short frames, allowing cloud and aircraft frames to be dropped; water needs one to thirty seconds depending on flow. Record settings on site so results can be reproduced, carry spare batteries, and never touch the rig mid-exposure, since a bump ruins the frame.
-
-<!-- auto-expanded-20261217 -->

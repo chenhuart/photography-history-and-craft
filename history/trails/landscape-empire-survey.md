@@ -42,8 +42,6 @@ stage: Stage 7
 7. `auto-30eab1a7` — 以《Menam-rivier in Bangkok met gebouwen en boten, gezien vanaf de Royal Dock Yard Menam River from the Royal Dock Yard, B(..)ok》为入口，观察把 19 世纪风景摄影放回测量、铁路、旅游与在不同材料与制度中的具体形态。
 8. `auto-338942c4` — 以《View of Canton China, circa 1900. (51198220209)》为入口，观察把 19 世纪风景摄影放回测量、铁路、旅游与在不同材料与制度中的具体形态。
 
-
-
 **为什么是这些作品**
 
 本条路线以 8 件作品组成一个可步行的图像序列。它们分布在不同的年代与区域，既有被视为经典锚点的作品，也包含跨区域、跨媒介的对照样本。把 19 世纪风景摄影放回测量、铁路、旅游与殖民扩张，审视“空景”与“发现”的政治。 因此不只是一句抽象宣言，而是在具体作品的形式选择、材料限制与制度条件中被反复检验。阅读时，建议把相邻作品成对比较：先看题材与构图，再看光线、颜色、尺度与边框，最后回到作者、赞助人与观看者的位置。
@@ -77,11 +75,7 @@ stage: Stage 7
 7. `auto-30eab1a7` — Use Menam-rivier in Bangkok met gebouwen en boten, gezien vanaf de Royal Dock Yard Menam River from the Royal Dock Yard, B(..)ok as an entry point for seeing how this theme takes concrete form across materials and institutions.
 8. `auto-338942c4` — Use View of Canton China, circa 1900. (51198220209) as an entry point for seeing how this theme takes concrete form across materials and institutions.
 
-
-
 **Why these works**
-
-The 8 works form a walkable sequence across periods and regions, combining recognised anchors with cross-regional and cross-media examples. The theme is not an abstract slogan but something tested in formal choices, material limits and institutional settings. Read adjacent works in pairs: compare subject and composition, then light, colour, scale and frame, and finally the positions of maker, patron and viewer.
 
 **Introduction**
 
@@ -94,7 +88,5 @@ Three layers can guide the route. First, form: how does the image organise sight
 **Conclusion**
 
 'Landscape, Empire and Survey: The Travelling Eye in the Nineteenth Century' is not a closed canon but a route that can keep growing. By placing 帕拉尔达的桥, Panoramic view of Yosemite Valley and Half Dome in Yosemite National Park, ca.1890-1900 (CHS-1210), Midnight sun, over the Ross Sea, Antarctic, December 1910, Beauty of the island Taiwan, China in mutual illumination, it invites readers to continue along form, material, institution and cross-cultural circulation. New records will join the same theme as the archive expands; return to the site indexes to follow how images change across periods and regions.
-
-**Further reading and sources**
 
 Read alongside the directions suggested in the outline (Library of Congress；Met；Getty Museum；《Landscape and Power》) and the source links on each record page. This page offers a route introduction and viewing framework only; attribution, dating, holding and licences follow the individual records. Open-archive metadata varies, and corrections are welcome through the site feedback channel.

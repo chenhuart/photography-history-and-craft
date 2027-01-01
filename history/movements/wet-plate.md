@@ -105,9 +105,6 @@ updated: '2026-12-01'
 class: 工艺
 ---
 
-
-
-
 ## 中文
 
 （本条目为摄影工艺条目，属于「流派与实践」集合中的工艺实践，并非全部为艺术流派；请与摄影家、名作及技术条目交叉阅读。）
@@ -152,11 +149,6 @@ class: 工艺
 
 {{figure:cle-1210bfd8}}
 
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；图版按图注著录，未标“同期图版（非本页作者作品）”者为本页主题的站内记录，不必然等同于同一作者的亲笔原作。全页共 8 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-读一个流派，先别急着记年份：看它解决了什么技术问题，又得罪了谁。风格往往只是这些争论留在画面上的痕迹。
-
-
 ### 进一步说明
 
 围绕「湿版摄影」的分类与代表实践，读者应注意：摄影史的集合名称常把艺术流派、工艺、媒介与题材类型放在一起，但它们的形成机制并不相同。工艺条目关注的是方法、材料、传播形式或使用场景，而不是统一的艺术纲领；把它与同时代的摄影家、名作、技术器材和通史讲次并读，可以避免把复杂的历史实践压缩成单一标签。
@@ -170,8 +162,6 @@ class: 工艺
 此外，「湿版摄影」的命名本身也值得考察：名称可能来自当时的评论、展览、广告或后世教科书，参与者未必认同。引用本页时应区分原始材料、当时评论与后世研究，并核对相关年代、人物与作品归属；如遇不同说法，保留来源与差异比给出单一结论更为可靠。
 
 ## English
-
-(This entry is classified as ; read it together with photographer, work and technology entries.)
 
 In 1851 Archer published the collodion wet plate process: coating glass, sensitising, exposing and developing all had to be completed within a dozen minutes or so. Photographers went out carrying tents, chemicals and a darkroom; clarity and reproducibility made it rapidly replace the daguerreotype for portraits, landscape and war. The inventor of the wet collodion process was the Englishman Frederick Scott Archer; after its publication in 1851 it spread rapidly. A glass plate was coated with a mixture of collodion and iodide, exposed and developed while the light-sensitive layer was still wet, yielding glass negatives of high clarity from which one negative could print many positives. From the 1850s to the 1880s it was the mainstream photographic process.
 
@@ -198,7 +188,6 @@ First, the wet plate is not a synonym for blur: the clarity of the glass negativ
 ### Influence and legacy
 
 The wet plate established the workflow of glass negative and multiple prints, the technical foundation of photographic industrialisation. Its reproducibility let photographs enter books, archives and homes at scale for the first time. The revival of the wet plate process today is a rediscovery of the materiality of photography.
-
 
 For the classification of Wet Plate, distinguish art movements from processes, media and genres: they arise from different conditions and are best read alongside photographers, works, technology and lectures.
 

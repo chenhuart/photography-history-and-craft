@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -35,10 +33,6 @@ sources:
 
 ## English
 
-
-
 **Definition**
 
 Selenium toning converts part of the silver image to silver selenide, adding warm purple-brown tone and improving permanence. It is common in black-and-white printing; the degree depends on time and dilution. Over-toning turns red and loses detail; under-toning looks uneven. Work with ventilation: selenium salts are toxic. Wash prints thoroughly before toning. Fibre papers respond well; RC papers may tone unevenly. It became widely popular in the mid-twentieth century because silver selenide resists oxidation better than pure silver. Sulphide toning shifts warmer brown, while selenium shifts cooler purple-brown. Test dilution and time first; fixer and hypo residue affect evenness. Recycle waste fluid and wear gloves; keep toning away from highlights. Tone a strip at several dilutions, and pick the point where the purple-brown stays even in the highlights.
-
-<!-- auto-expanded-20261217 -->

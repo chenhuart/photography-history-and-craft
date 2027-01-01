@@ -104,12 +104,7 @@ updated: '2026-12-01'
 class: 流派
 ---
 
-
-
-
 ## 中文
-
-（本条目为摄影流派条目，属于「流派与实践」集合中的艺术流派，并非全部为艺术流派；请与摄影家、名作及技术条目交叉阅读。）
 
 埃默森在 1889 年出版《自然主义摄影》，主张用现有光线、真实环境和选择性焦点拍摄农民与风景，反对画意摄影的拼贴和修饰。他后来部分撤回自己的理论，但“忠于自然”的口号影响了直接摄影。埃默森是英国牧师兼摄影师，1880 年代起在英格兰乡村与湖区拍摄，作品多以即景、未完成感与「快照」姿态出现，与当时主流的画意沙龙风格针锋相对。
 
@@ -151,11 +146,6 @@ class: 流派
 
 {{figure:auto-a84b38d7}}
 
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；图版按图注著录，未标“同期图版（非本页作者作品）”者为本页主题的站内记录，不必然等同于同一作者的亲笔原作。全页共 8 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-把图版当作证据之前，先看它们的用途：委托、展览、杂志还是 family album。用途不同，同一时代也会长出完全不同的照片。
-
-
 ### 进一步说明
 
 围绕「自然主义摄影」的分类与代表实践，读者应注意：摄影史的集合名称常把艺术流派、工艺、媒介与题材类型放在一起，但它们的形成机制并不相同。流派条目关注的是方法、材料、传播形式或使用场景，而不是统一的艺术纲领；把它与同时代的摄影家、名作、技术器材和通史讲次并读，可以避免把复杂的历史实践压缩成单一标签。
@@ -169,8 +159,6 @@ class: 流派
 此外，「自然主义摄影」的命名本身也值得考察：名称可能来自当时的评论、展览、广告或后世教科书，参与者未必认同。引用本页时应区分原始材料、当时评论与后世研究，并核对相关年代、人物与作品归属；如遇不同说法，保留来源与差异比给出单一结论更为可靠。
 
 ## English
-
-(This entry is classified as ; read it together with photographer, work and technology entries.)
 
 Emerson published Naturalistic Photography in 1889, arguing for available light, real settings and selective focus in pictures of peasants and landscape, against pictorial collage and retouching. He later partly withdrew his theory, but the call to nature influenced straight photography. Emerson was a British clergyman and photographer who from the 1880s photographed in the English countryside and the Lake District; his works often appeared as instant scenes, unfinished and in the posture of a snapshot, squarely against the pictorial salon style of the day.
 
@@ -197,7 +185,6 @@ First, naturalism is not realism: it stresses the medium's own way of seeing, no
 ### Influence and legacy
 
 Naturalism pulled photography out of the standards of pictorial painting and posed the question of fidelity to the medium; its available light and unfinished feel rehearsed the snapshot aesthetics and street photography of the twentieth century. Today's discussions of natural-light photography and documentary ethics can still hear Emerson's echo.
-
 
 For the classification of Naturalistic Photography, distinguish art movements from processes, media and genres: they arise from different conditions and are best read alongside photographers, works, technology and lectures.
 

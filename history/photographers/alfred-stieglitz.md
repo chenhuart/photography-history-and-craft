@@ -126,10 +126,6 @@ era: 1860-1880
 
 {{figure:auto-5371cf6c}}
 
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-照片的年代多由馆藏著录推定，同一作者前后期可能相差几十年；遇到风格突然变化的页面，先查图注年代，再判断这是不是同一个人、同一种用途。著录本身也会出错，图注只能当线索，不能当结论。
-
 **代表作品**
 
 - 《等价物》系列（《云》，1920年代–30年代，大都会艺术博物馆等藏）：云没有地名、没有比例尺，观众无法靠「这是哪里」来理解照片。
@@ -166,9 +162,6 @@ era: 1860-1880
 
 ## English
 
-
-
-
 Stieglitz ran the 291 gallery in New York and edited Camera Work, carrying modernism between Europe and America. In his late cloud photographs he called the image an equivalent: form carries feeling first, landscape is only the door.
 
 The last 3 plates are period reference images, not works by the subject.
@@ -193,10 +186,6 @@ He brought European avant-garde photography to America and American photographer
 
 {{figure:auto-5371cf6c}}
 
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
-
-Dates in the captions are usually inferred from collection records, and the early and late work of one author can differ by decades. When a page changes style abruptly, check the dates in the captions first and then judge whether this is the same person and the same use. Records themselves can be wrong: a caption is a clue, not a conclusion.
-
 **Representative works**
 
 **Equivalents** series (**Clouds**, 1920s-30s, Metropolitan Museum of Art and others): clouds have no place name and no scale, so the viewer cannot fall back on where this is.
@@ -212,5 +201,3 @@ Stieglitz ran the 291 gallery in New York and edited Camera Work, carrying moder
 - Metropolitan Museum of Art and Whitney Museum records
 - Facsimiles and studies of Camera Work magazine
 - General histories of modernist photography
-
-<!-- auto-expanded-20261217 -->

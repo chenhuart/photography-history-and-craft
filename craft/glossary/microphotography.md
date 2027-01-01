@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -40,8 +38,4 @@ sources:
 
 ## English
 
-
-
 Microscopy photographs tiny objects through a microscope or microscopic optics, spanning science, medicine, materials and art. Magnification runs from a few times to over a thousand, far beyond macro work. Illumination decides success: transmitted, darkfield, polarized and fluorescence each suit different samples. Preparation matters more than the camera, and depth of field is extremely shallow, so stacking is standard. Scales and magnification must appear in captions. Clean slides and avoid bubbles under the coverslip; living samples need temperature and oxygen control. Match the microscope's image circle to the sensor, since small sensors crop; use electronic shutters to reduce vibration and align stacked frames. Research images must not be over-processed, and original files should always be preserved for later verification.
-
-<!-- auto-expanded-20261217 -->

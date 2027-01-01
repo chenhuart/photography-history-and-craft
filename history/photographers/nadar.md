@@ -121,10 +121,6 @@ era: 1800-1860
 
 {{figure:cle-2a244329}}
 
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 6 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-照片的年代多由馆藏著录推定，同一作者前后期可能相差几十年；遇到风格突然变化的页面，先查图注年代，再判断这是不是同一个人、同一种用途。著录本身也会出错，图注只能当线索，不能当结论。
-
 **小传**
 纳达尔原名费利克斯·图尔纳雄，1820 年 7 月 27 日生于法国雷阿尔城，早年在巴黎学医，后退学当漫画家与记者。1853 年前后他在巴黎卡普西纳大街开设照相馆，拍作家、画家、演员和科学家，被称为「名人照管」的人。1858 年他乘气球升空拍摄巴黎，被认为是早期航空摄影的实践者之一。1910 年 1 月 8 日，他卒于巴黎近郊。
 
@@ -164,9 +160,6 @@ era: 1800-1860
 
 ## English
 
-
-
-
 Born Gaspard-Félix Tournachon, Nadar was a French caricaturist, writer, photographer and ballooning enthusiast. He opened a studio in the 1850s and portrayed writers, painters, actors and scientists. In 1858 he photographed Paris from a balloon, an early experiment in aerial photography.
 
 ### Celebrity portraits
@@ -191,8 +184,6 @@ His studio was a meeting place for literary Paris and chronically unprofitable. 
 
 {{figure:cle-2a244329}}
 
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
-
 **Biography**
 
 Nadar was born Gaspard-Félix Tournachon on 27 July 1820 in Ville neuve-lès-Roye? No. In France. He studied medicine in Paris young, then withdrew to become a caricaturist and journalist. Around 1853 he opened a studio on rue des Capucines? No. In Paris, photographing writers, painters, actors and scientists, and was called the man who takes celebrity photographs. In 1858 he rose by balloon to photograph Paris, considered one of the early practitioners of aerial photography. He died near Paris on 8 January 1910.
@@ -216,5 +207,3 @@ When viewing his portraits, note three things. Ordinary clothes, side light, pla
 The Nadar archive at the Bibliothèque nationale de France.
 Nadar's memoirs and letters.
 Studies of nineteenth-century French photography history.
-
-<!-- auto-expanded-20261217 -->

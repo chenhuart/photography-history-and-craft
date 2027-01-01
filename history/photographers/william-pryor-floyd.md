@@ -96,8 +96,6 @@ era: 1800-1860
 
 弗洛伊德是英国摄影师，1860 年代在香港经营照相馆，后转到上海。他拍港口、建筑、街景和人物肖像，也制作立体照片和相册卖给外国侨民与游客。他的作品是研究早期通商口岸城市形态的重要材料。
 
-页末另附 1 张同期影像，只作年代参照，不是这位作者的作品。
-
 ### 港口
 
 他拍密集的桅杆、码头、仓库和远处的山。船多，说明贸易旺；画面拥挤，说明空间紧。这些照片对城市史研究者来说，比任何文字描述都直观。
@@ -117,10 +115,6 @@ era: 1800-1860
 {{figure:cle-5595cea5}}
 
 {{figure:cle-77dcb5ad}}
-
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-如果只打算细看一张，挑画面里有人物、且人物没有看镜头的那张。早期摄影的许多信息不在构图上，而在被拍者站着、等着、准备离开的那几秒里；姿势的僵硬，往往正是曝光时间留下的痕迹。
 
 **小传**
 弗洛伊德 1838 年前后生于英国，1860 年代在香港经营照相馆，后转到上海，是通商口岸时期最早的商业摄影师之一。他拍港口、建筑、街景和人物肖像，也制作立体照片和相册卖给外国侨民与游客。他的作品是研究早期通商口岸城市形态的重要材料，关于其生平的文献记载有限。
@@ -159,12 +153,7 @@ era: 1800-1860
 
 ## English
 
-
-
-
 Floyd was a British photographer who ran a studio in Hong Kong in the 1860s and later moved to Shanghai. He photographed harbours, buildings, street scenes and portraits, and produced stereographs and albums for foreign residents and visitors. His work is important for studying the form of early treaty-port cities.
-
-The last 1 plates are period reference images, not works by the subject.
 
 ### The harbour
 
@@ -185,8 +174,6 @@ His albums were sold mainly to expatriates and tourists, so the images lean towa
 {{figure:cle-5595cea5}}
 
 {{figure:cle-77dcb5ad}}
-
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
 
 **Biography**
 
@@ -211,5 +198,3 @@ When viewing his photographs, note the evidence of being in use. Waiting for peo
 Records at the British Library and Asian collecting institutions.
 Studies of treaty-port photography history.
 Floyd album and caption materials.
-
-<!-- auto-expanded-20261217 -->

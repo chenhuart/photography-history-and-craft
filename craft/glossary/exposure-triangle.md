@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -40,8 +38,4 @@ sources:
 
 ## English
 
-
-
 The exposure triangle describes how shutter speed, aperture and ISO jointly determine exposure while each also controls an image quality: motion blur, depth of field and noise. Changing one by a stop must be compensated by the others, and no combination is universally correct, only fitted to intent. For action, fix the shutter first; for portraits, fix the aperture; raise ISO only when light demands it. Decide on location what matters most, freezing motion, background blur or low noise, then rank the rest. Cap automatic ISO and set a minimum shutter speed so the camera stays in safe territory. Exposure compensation changes brightness, not aperture or depth of field, and its effect differs by metering mode. Judge results with the histogram rather than the screen alone, and review several frames before trusting any single combination.
-
-<!-- auto-expanded-20261217 -->

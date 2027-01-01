@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -44,8 +42,4 @@ sources:
 
 ## English
 
-
-
 Documentary photography records real events, people and social conditions. It values evidence, context and long observation rather than casual street shooting. Research before shooting, note the time, place and people during the work, and write captions that avoid misleading framings. Staged reconstructions, composites and AI-generated images must never pass as documentation, and sensitive subjects require consent or protection. Long-term projects need shooting logs and release forms, especially involving minors, medical care or conflict. When editing, preserve the original order and the contact sheet instead of submitting only selected frames, so context can be checked later. Captions should state time, place and relationships without speaking for the subjects. In an era of synthetic imagery, trust now depends on a verifiable chain of evidence.
-
-<!-- auto-expanded-20261217 -->

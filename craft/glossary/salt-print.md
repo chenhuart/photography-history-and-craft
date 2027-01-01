@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -35,10 +33,6 @@ sources:
 
 ## English
 
-
-
 **Definition**
 
 Salt printing is one of the earliest photographic processes, from the 1840s: paper sensitized with salt and silver nitrate, exposed in sunlight and fixed. It gives warm brown, matte images with soft tone and visible paper texture. Exposure relies on the sun, needing long times in shadow. Under-fixed images darken; wash thoroughly. Look for paper edges and tonality in originals. Like cyanotype and platinum, salt printing is a contact process, so the negative must match the paper. It was among the first commercial print processes, published the same year as the daguerreotype, and early books and travel albums used it. Test salt purity and sizing with small samples first, and build a process card recording concentration, sizing and exposure time. Record the salt concentration, the sizing and the sunlight hours for each print, and retest on new paper.
-
-<!-- auto-expanded-20261217 -->

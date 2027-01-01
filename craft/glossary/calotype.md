@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -46,8 +44,4 @@ sources:
 
 ## English
 
-
-
 Talbot's paper-negative process, published in 1841 and also called the talbotype. Paper fibres give the image texture; sharpness is lower than a daguerreotype, but one negative can print many positives. Exposed paper was developed, fixed and waxed; the wax made it translucent. When examining originals, paper texture and warm tone are the clearest clues. Because the light-sensitive layer sits in the fibres, detail is softer than glass plates, which also suits pictorial and portrait work. The paper grain prints out and edges are often uneven. Use acid-free framing, keep dry, avoid strong light. Calotype was announced the same year as the daguerreotype and represents photography's other path: the reproducible paper negative, the ancestor of all printed photography today, from contact printing to modern digital files.
-
-<!-- auto-expanded-20261217 -->

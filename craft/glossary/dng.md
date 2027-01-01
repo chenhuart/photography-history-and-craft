@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -48,8 +46,4 @@ DNG 由 Adobe 在 2004 年提出，目标是给 RAW 一个开放、公开的容�
 
 ## English
 
-
-
 DNG is Adobe's open RAW container, introduced in 2004 to give raw files a public, vendor-neutral format. It can hold original mosaic data, a linear DNG, or an embedded preview. Like other RAW files it stays adjustable: white balance and exposure are not baked in as they are in JPEG. Convert with care, keeping the original file rather than only the DNG, because software support for DNG versions varies and vendor opcodes, common in phone DNG, may lose lens corrections in other programs. Before batch conversion, compare highlights and shadows on a few test files to confirm nothing clips. Record the converting software and version for archival purposes, verify integrity with checksums, and try a single file before committing the whole folder.
-
-<!-- auto-expanded-20261217 -->

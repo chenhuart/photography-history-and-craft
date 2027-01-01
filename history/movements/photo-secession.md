@@ -114,12 +114,7 @@ updated: '2026-12-01'
 class: 流派
 ---
 
-
-
-
 ## 中文
-
-（本条目为摄影流派条目，属于「流派与实践」集合中的艺术流派，并非全部为艺术流派；请与摄影家、名作及技术条目交叉阅读。）
 
 1902 年，斯蒂格利茨在纽约组织展览，随后创办《摄影作品》杂志和“291”画廊。他把欧洲与美国的画意摄影、后来的直接摄影都放进同一个展示系统：展览、杂志、销售、评论。摄影第一次有了自己的机构。斯蒂格利茨原是画家，1902 年在纽约安排「美国画意摄影俱乐部」展览，1903 年创办 Camera Work 季刊，1905 年在第五大道租下 291 号作为画廊与办公室，同时推广欧洲现代艺术。
 
@@ -163,11 +158,6 @@ class: 流派
 
 {{figure:auto-3e367596}}
 
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在本栏目所讨论的对象名下。全页共 8 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-如果只打算细看一张，挑画面里有人物、且人物没有看镜头的那张。早期摄影的许多信息不在构图上，而在被拍者站着、等着、准备离开的那几秒里；姿势的僵硬，往往正是曝光时间留下的痕迹。
-
-
 ### 进一步说明
 
 围绕「摄影分离派」的分类与代表实践，读者应注意：摄影史的集合名称常把艺术流派、工艺、媒介与题材类型放在一起，但它们的形成机制并不相同。流派条目关注的是方法、材料、传播形式或使用场景，而不是统一的艺术纲领；把它与同时代的摄影家、名作、技术器材和通史讲次并读，可以避免把复杂的历史实践压缩成单一标签。
@@ -181,8 +171,6 @@ class: 流派
 此外，「摄影分离派」的命名本身也值得考察：名称可能来自当时的评论、展览、广告或后世教科书，参与者未必认同。引用本页时应区分原始材料、当时评论与后世研究，并核对相关年代、人物与作品归属；如遇不同说法，保留来源与差异比给出单一结论更为可靠。
 
 ## English
-
-(This entry is classified as ; read it together with photographer, work and technology entries.)
 
 In 1902 Alfred Stieglitz organised exhibitions in New York and went on to found the magazine Camera Work and the gallery 291. He placed European and American pictorialist photography, and later straight photography, into one system of display: exhibition, magazine, sales and criticism. Photography acquired institutions of its own. Stieglitz was a painter by training: he arranged the exhibition of the Camera Club of New York in 1902, founded the quarterly Camera Work in 1903, leased No. 291 Fifth Avenue as a gallery and office in 1905, and promoted European modern art at the same time.
 
@@ -211,7 +199,6 @@ First, the Secession was not against photography: what it opposed was photograph
 ### Influence and legacy
 
 The Secession built the institutional system of photography, exhibition, magazine, criticism, collecting; every later photography museum and biennial is an enlarged version of this mechanism. Stieglitz's theory of the Equivalents opened the expressionist route of photography and directly influenced twentieth-century gallery photography.
-
 
 For the classification of Photo-Secession, distinguish art movements from processes, media and genres: they arise from different conditions and are best read alongside photographers, works, technology and lectures.
 

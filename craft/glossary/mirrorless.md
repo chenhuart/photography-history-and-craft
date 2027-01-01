@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -40,8 +38,4 @@ sources:
 
 ## English
 
-
-
 Mirrorless cameras remove the reflex mirror, sending light directly to the sensor with electronic viewing. The short body and flange distance ease adaptation of legacy lenses, while autofocus and video performance have advanced quickly. Drawbacks include viewfinder lag, rapid battery drain and the need for spares in extreme cold. Choose a system by its lens lineup and mount rather than body specifications alone. Hybrid phase and contrast detection hesitates in low light, so pick bodies with subject recognition for action. Electronic shutters avoid vibration but can distort fast motion, and flash sync is often limited. Rent a body for a day and shoot your usual subjects before buying; reviews cannot replace your own tests of handling, grip and glass quality.
-
-<!-- auto-expanded-20261217 -->

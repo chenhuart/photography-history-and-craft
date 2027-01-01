@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -42,8 +40,4 @@ sources:
 
 ## English
 
-
-
 Contrast is the gap between the brightest and darkest parts of an image. High contrast means fewer midtones and more impact; low contrast means many grey steps and a softer mood. It is not the same as sharpness or saturation, although raising contrast makes colours appear richer and can clip highlight and shadow detail. Global contrast adjustment darkens shadows and brightens highlights everywhere at once; local contrast, applied with curves and masks around the subject, usually looks more natural. Set black and white points first, then adjust midtones, and keep node counts low to avoid banding. High contrast is not sharpness, and low contrast is not haze. Prints behave differently from screens, so soft-proof before output, watch for blocked highlights, and leave detail at both ends.
-
-<!-- auto-expanded-20261217 -->

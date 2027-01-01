@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -42,8 +40,4 @@ sources:
 
 ## English
 
-
-
 A neutral density filter uniformly reduces light entering the lens, allowing slower shutters or wider apertures. ND8 cuts about three stops, ND1000 about ten. For long exposures, meter without the filter first, then compensate by its density. Cheap glass tints colour and vignettes, and stacking worsens both. Square systems must be shielded against light leaks. Variable NDs suit video, but crosshatching appears at wide angles with large apertures, so fixed NDs are more consistent. Daytime water benefits from six to ten stops, traffic from three to six. Focus before mounting, then avoid touching the focus ring; use a hood for long exposures, add reciprocity compensation when computing phone timings, and review highlights on several test frames before committing to the shoot.
-
-<!-- auto-expanded-20261217 -->

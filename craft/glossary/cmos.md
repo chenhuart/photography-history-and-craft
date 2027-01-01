@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -46,8 +44,4 @@ CMOS 传感器从实验室走向民用，2000 年后在速度与功耗上全面�
 
 ## English
 
-
-
 The complementary metal-oxide-semiconductor sensor: each pixel converts light to voltage and is read out. It is power-efficient and fast, suited to high-speed burst and video, and is the mainstream of modern cameras. Early rolling shutters distorted fast motion, and low-light noise depends on the specific design. CMOS does not mean low-end; high-end medium and large formats use it too. Each pixel has its own amplification and readout; rolling shutters expose row by row and distort fast lateral movement. Global shutter suits motion, back-illuminated designs improve low light, stacked designs read faster. Judge by generation rather than pixel count; the lens matters too, so test in practice. CMOS moved from laboratories to consumer use and fully replaced CCD after 2000 on speed and power; back-illuminated, stacked and global-shutter designs are its extensions.
-
-<!-- auto-expanded-20261217 -->

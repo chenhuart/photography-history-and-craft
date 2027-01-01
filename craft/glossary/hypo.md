@@ -9,7 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
 ## 中文
 
 **定义**
@@ -43,8 +42,4 @@ sources:
 
 ## English
 
-
-
 Hypo is the traditional name for sodium thiosulphate, the classic fixing agent that dissolves unexposed silver halides so that the image becomes permanent. Residual hypo reacts with silver to form silver sulphide, yellowing prints over years, so thorough washing after fixing is essential, and fibre-based paper is harder to wash than resin-coated. Test residuals with a silver nitrate drop test or indicator strips; fully washed material approaches neutral pH. Yellowed photographs are not always hypo damage, since paper acidification and mirror phenomena also cause discolouration, so test before treating. Reuse fixer only with silver-concentration checks, replace when saturated, never acidify it, and store waste in labelled, ventilated containers away from paper stock, prints and other sensitive materials.
-
-<!-- auto-expanded-20261217 -->

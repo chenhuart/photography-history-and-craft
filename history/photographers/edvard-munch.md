@@ -131,8 +131,6 @@ era: 1860-1880
 
 本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 7 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
 
-照片的年代多由馆藏著录推定，同一作者前后期可能相差几十年；遇到风格突然变化的页面，先查图注年代，再判断这是不是同一个人、同一种用途。著录本身也会出错，图注只能当线索，不能当结论。
-
 **代表作品**
 
 - 《自拍》系列（1900年代起）：相机放在桌上或窗台，自己坐在几米外，按下延时或请人帮忙。
@@ -169,9 +167,6 @@ era: 1860-1880
 
 ## English
 
-
-
-
 Munch was a painter; photography was secondary in his practice but lasted for decades. From the 1900s he used a small camera to photograph himself, friends, his studio and his travels, and he experimented with exposure. Many frames are loosely composed and cut at the edges, like a glance noted down. They have become important evidence for the mood of his paintings.
 
 ### Self-portraits
@@ -198,10 +193,6 @@ Sometimes he used photographs as studies for paintings, sometimes only to note c
 
 {{figure:today-02-12-img6}}
 
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
-
-Dates in the captions are usually inferred from collection records, and the early and late work of one author can differ by decades. When a page changes style abruptly, check the dates in the captions first and then judge whether this is the same person and the same use. Records themselves can be wrong: a caption is a clue, not a conclusion.
-
 **Representative works**
 
 **Self-portraits** series (from the 1900s): the camera placed on a table or windowsill, himself sitting a few metres away, a delay fired or help asked for.
@@ -217,5 +208,3 @@ Munch was a painter. Photography held a secondary place in his work but lasted f
 - Munch Museum (Oslo) photograph archive
 - Munch diaries and letters
 - Studies on Expressionism and its relationship with photography
-
-<!-- auto-expanded-20261217 -->

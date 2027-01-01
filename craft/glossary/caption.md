@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -46,8 +44,4 @@ sources:
 
 ## English
 
-
-
 Short text beside a photograph, usually covering who, what, when, where, why and credit. It is not a headline or a description; a good caption adds information from outside the frame without drawing conclusions for the reader. News captions also name the photographer and agency, and historical photographs should note uncertainty in dating. Whether a date is written as approximate or exact depends on the evidence; if uncertain, mark it approximate and never invent. Unify the translation of names and places, be careful with privacy, and state the copyright status. Write facts first, background second, credit last, in short checkable sentences. The caption tradition formed with illustrated newspapers in the nineteenth century and developed into metadata in archives; it is the first line of defence for factual accuracy.
-
-<!-- auto-expanded-20261217 -->

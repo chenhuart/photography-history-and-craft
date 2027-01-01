@@ -96,8 +96,6 @@ era: 1945-1970
 
 鲁夫在杜塞尔多夫师从贝歇，1980 年代拍大幅正面肖像，后来放大星空底片、下载网络图片、处理新闻照片。他不按“原创拍摄”工作，而是研究现成图像怎样被使用和相信。
 
-页末另附 5 张同期影像，只作年代参照，不是这位作者的作品。
-
 ### 肖像
 
 他拍同学和朋友，正面、无表情、均匀光，放大到一米以上。脸上没有职业或情绪线索，观众只能把自己的想象投进去。
@@ -117,10 +115,6 @@ era: 1945-1970
 {{figure:today-01-10-img2}}
 
 {{figure:today-01-10-img3}}
-
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-看这类作者页，可以按三步：先扫图注里的年代与馆藏，判断照片当时的用途；再读正文，看设备与曝光条件怎样限制画面；最后对照同栏目其他作者，比较同一时期不同的取景习惯。走完三步，单张照片才会落回具体的工作现场，而不只是“一张老照片”。
 
 **小传**
 鲁夫 1958 年生于德国蒙斯特，1980 年代在杜塞尔多夫艺术学院师从贝歇夫妇，是「杜塞尔多夫学派」的代表人物之一。他先拍大幅正面肖像，后来放大星空底片、下载网络图片、处理新闻照片，不按「原创拍摄」工作，而是研究现成图像怎样被使用和相信。他长期在北德意志艺术与应用科学大学等地任教。
@@ -161,12 +155,7 @@ era: 1945-1970
 
 ## English
 
-
-
-
 Ruff studied under the Bechers in Düsseldorf and made large frontal portraits in the 1980s, then enlarged star negatives, downloaded web images and manipulated press photographs. He does not work as an original shooter but studies how ready-made images are used and believed.
-
-The last 5 plates are period reference images, not works by the subject.
 
 ### Portraits
 
@@ -187,8 +176,6 @@ In the age of digital processing, the photograph's evidentiary status collapses.
 {{figure:today-01-10-img2}}
 
 {{figure:today-01-10-img3}}
-
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
 
 **Biography**
 
@@ -213,5 +200,3 @@ When viewing his portraits, note the size and the even light. Enlargement turns 
 Düsseldorf school exhibition literature.
 Ruff's publications and exhibition catalogues.
 Studies of digital photography and post-photography.
-
-<!-- auto-expanded-20261217 -->

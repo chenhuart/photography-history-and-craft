@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -44,8 +42,4 @@ sources:
 
 ## English
 
-
-
 Photography taken from balloons, aircraft, helicopters or drones, turning flat maps into oblique views in which roads, fields, sites and urban edges can be read. It requires recording altitude, focal length and overlap; otherwise mosaics drift out of alignment, and orthophotos further need geometric correction. When studying old aerial photographs, first locate shadow direction and landmarks before dating the frame. Only orthorectified imagery, with terrain and lens distortion removed, can be used to measure distances; ordinary aerial photos cannot. Common mistakes are treating oblique photos as measurable base maps, or discarding flight logs, altitude and weather notes so the shot cannot be reproduced. Record altitude, lens, overlap and conditions; archive originals, flight paths and control points. Aerial photography grew from balloon observation and military reconnaissance into surveying, remote sensing and consumer drones.
-
-<!-- auto-expanded-20261217 -->

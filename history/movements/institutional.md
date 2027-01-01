@@ -108,12 +108,7 @@ updated: '2026-12-01'
 class: 类型
 ---
 
-
-
-
 ## 中文
-
-（本条目为摄影类型条目，属于「流派与实践」集合中的类型实践，并非全部为艺术流派；请与摄影家、名作及技术条目交叉阅读。）
 
 殖民政府、博物馆、铁路公司和调查机构雇佣摄影师，按清单拍摄领土、古迹、种族类型和资源。照片被编号、分类、装订，成为可检索的证据；它们既记录对象，也生产“可被管理”的对象。这类影像的规模在 19 世纪后半叶达到顶点：英属印度测量局、各国铁路公司、博物馆民族志部门与地理学会都是主要雇主，摄影师按项目清单工作，照片回国后进入档案系统。
 
@@ -155,11 +150,6 @@ class: 类型
 
 {{figure:cle-16bc1067}}
 
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；图版按图注著录，未标“同期图版（非本页作者作品）”者为本页主题的站内记录，不必然等同于同一作者的亲笔原作。全页共 8 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-读一个流派，先别急着记年份：看它解决了什么技术问题，又得罪了谁。风格往往只是这些争论留在画面上的痕迹。
-
-
 ### 进一步说明
 
 围绕「机构与档案摄影」的分类与代表实践，读者应注意：摄影史的集合名称常把艺术流派、工艺、媒介与题材类型放在一起，但它们的形成机制并不相同。类型条目关注的是方法、材料、传播形式或使用场景，而不是统一的艺术纲领；把它与同时代的摄影家、名作、技术器材和通史讲次并读，可以避免把复杂的历史实践压缩成单一标签。
@@ -173,8 +163,6 @@ class: 类型
 此外，「机构与档案摄影」的命名本身也值得考察：名称可能来自当时的评论、展览、广告或后世教科书，参与者未必认同。引用本页时应区分原始材料、当时评论与后世研究，并核对相关年代、人物与作品归属；如遇不同说法，保留来源与差异比给出单一结论更为可靠。
 
 ## English
-
-(This entry is classified as ; read it together with photographer, work and technology entries.)
 
 Colonial governments, museums, railway companies and survey offices hired photographers to record territory, monuments, racial types and resources according to lists. Images were numbered, classified and bound into retrievable evidence; they recorded objects and produced objects that could be managed. The scale of such imagery peaked in the second half of the nineteenth century: the Great Trigonometrical Survey of British India, railway companies, museum ethnography departments and geographical societies were the main employers; photographers worked from project lists, and photographs entered archive systems when they came home.
 
@@ -201,7 +189,6 @@ First, institutional photography is not neutral recording: lists, numbering and 
 ### Influence and legacy
 
 Institutional and archival photography laid the modern system of the image as evidence of governance and left the fundamental questions of archive study: who produces archives, who owns the right of search, and who is excluded from the catalogue. Today's archive fever, stock-photo licensing and image-provenance research all answer the same question: how is the power of the archive balanced?
-
 
 For the classification of Institutional and Archive Photography, distinguish art movements from processes, media and genres: they arise from different conditions and are best read alongside photographers, works, technology and lectures.
 

@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -33,10 +31,6 @@ sources:
 
 ## English
 
-
-
 **Definition**
 
 A photograph etched into copper so that ink sits in fine wells and prints continuous tone. Gravure served art books and reproductive printing from the late nineteenth century onward. Unlike engraving or etching, the plate is covered with a fine dot structure. Judge prints by impression, ink density and paper. Stieglitz used gravure extensively in Camera Work; paper and printing decide the look. The making involves transfer, carbon tissue and etching, each step risking lost tone. In art history, gravure was a high-end reproductive means whose thick ink lay near the richness of an original. Collect by edition, signature and paper; store flat, away from damp. Never mistake a photogravure print for a hand-engraved plate, and under a magnifier study the ink build-up and dot shape before judging quality. As practice, view a print with a magnifier to study the ink build-up and the shape of the dot structure.
-
-<!-- auto-expanded-20261217 -->

@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -33,10 +31,6 @@ RAW 一词借自录音与影像工业的「原始」概念，数码时代成为�
 
 ## English
 
-
-
 **Definition**
 
 RAW files store the sensor's unprocessed data — no white balance, sharpening or compression — keeping the widest latitude. Formats differ by maker and need software to decode. RAW is not a deliverable image; convert to TIFF or JPEG. Shoot RAW for important scenes, allowing for size and burst space. Bit depth and highlight headroom vary by camera; high ISO dirties shadows. Dual-pixel RAW enables post-focus at larger size; compressed RAW is lossy. The word borrows from audio and video industries for unprocessed material, and in the digital era RAW became the professional default. The difference from JPEG is that white balance and sharpening stay as metadata. Archive originals, keep factory files, back up twice, and verify checksums. Convert one RAW frame to JPEG and compare highlight recovery, to see what the sensor actually kept.
-
-<!-- auto-expanded-20261217 -->

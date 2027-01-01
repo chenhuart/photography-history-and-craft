@@ -151,10 +151,6 @@ era: 1860-1880
 
 {{figure:auto-d6cc09ce}}
 
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 8 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-看这类作者页，可以按三步：先扫图注里的年代与馆藏，判断照片当时的用途；再读正文，看设备与曝光条件怎样限制画面；最后对照同栏目其他作者，比较同一时期不同的取景习惯。走完三步，单张照片才会落回具体的工作现场，而不只是“一张老照片”。
-
 **小传**
 庞廷 1870 年生于伦敦，是英国摄影师，1910 年随斯科特探险队前往南极，是队中唯一的职业摄影师。他用大画幅相机、立体相机和电影机记录营地生活、冰川和极光。探险结束后，他巡回演讲、出版图册，把南极带给了公众。1935 年，他卒于伦敦。
 
@@ -194,9 +190,6 @@ era: 1860-1880
 
 ## English
 
-
-
-
 Ponting was a British photographer who joined Scott's Antarctic expedition in 1910 as its only professional photographer. He used a large-format camera, a stereoscopic camera and a movie camera to record camp life, glaciers and aurora. After the expedition he toured with lectures and published albums, bringing the Antarctic to the public.
 
 ### Lighting ice
@@ -225,8 +218,6 @@ In 1907 he travelled in China, photographing the Great Wall, cities and countrys
 
 {{figure:auto-d6cc09ce}}
 
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
-
 **Biography**
 
 Ponting was born in London in 1870, a British photographer. He sailed with Scott's expedition to Antarctica in 1910 as the only professional photographer on the team. He used a large-format camera, a stereoscopic camera and a movie camera to record camp life, glaciers and aurora. After the expedition he lectured on tour and published albums, bringing the Antarctic to the public. He died in London in 1935.
@@ -250,5 +241,3 @@ When viewing his Antarctic photographs, note the layers of the ice walls and the
 UK Antarctic Heritage and Scott Polar archives.
 Imperial Trans-Antarctic Expedition publications.
 Early studies of polar photography history.
-
-<!-- auto-expanded-20261217 -->

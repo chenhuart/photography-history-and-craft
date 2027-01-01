@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -44,8 +42,4 @@ sources:
 
 ## English
 
-
-
 Cyanotype is an iron-salt process in which ferric ammonium citrate and potassium ferricyanide are coated on paper, exposed under a negative or object, then washed in water. The unexposed chemistry washes away, leaving the characteristic Prussian blue. It relies on ultraviolet light, so overcast days demand longer exposures, and contrast depends on the formula and exposure; overexposure blocks the deep blues. The ratio of chemicals, the sizing of the paper and the substrate all change the result, so make small tests first. Wash with several water changes, optionally deepen with peroxide, and dry out of light without iron clips. Wear gloves, avoid skin contact, and dispose of waste according to local rules. Record formula and exposure times for every sheet.
-
-<!-- auto-expanded-20261217 -->

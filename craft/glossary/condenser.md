@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -44,8 +42,4 @@ sources:
 
 ## English
 
-
-
 A condenser enlarger heads uses lenses to gather light into a directional beam before it passes through the negative. Compared with a diffusion head, it gives higher contrast, sharper detail, and stronger emphasis on dust, scratches and grain, which suits silver gelatin prints and hard-toned images; when the negative is flawed, a diffusion head is more forgiving. Because the beam is directional, any speck on the lens or negative prints directly into the image, so clean with a blower, never fingers. Condenser heads are the older design and remain in use today; many enlargers accept both heads. After switching heads, redo the test strip, because exposure and contrast both change. Keep lenses and reflectors clean, check for light leaks regularly, and compare the two heads on a test print before committing to a final enlargement.
-
-<!-- auto-expanded-20261217 -->

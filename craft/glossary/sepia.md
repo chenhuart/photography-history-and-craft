@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -33,10 +31,6 @@ sources:
 
 ## English
 
-
-
 **Definition**
 
 Sepia tone refers to the warm brown of early photographs from silver aging and sulphur toning; modern digital sepia is a colour preset, not a process. True sulphide toning is chemical and more even. In old photos distinguish natural aging, toning and later hand-colouring. Scan keeping the original tone; do not uniformly bleach. Sulphur toning is toxic, so modern practice prefers selenium or dyes; retro filters crush colour information. In the history of the medium sepia is both process and taste: sulphur toning was a common protection and beautification in the late nineteenth century, and the old-photo look later became a retro symbol. For digital faux-antique, convert to black and white first, then warm the curves — do not just raise saturation. Convert to black and white first, then warm the curves in steps, and compare against a real aged print.
-
-<!-- auto-expanded-20261217 -->

@@ -113,12 +113,7 @@ updated: '2026-12-01'
 class: 媒介
 ---
 
-
-
-
 ## 中文
-
-（本条目为摄影媒介条目，属于「流派与实践」集合中的媒介实践，并非全部为艺术流派；请与摄影家、名作及技术条目交叉阅读。）
 
 彩色摄影在十九世纪已有实验，但直到 1935 年柯达克罗姆、1936 年爱克发彩色等胶片上市，才成为稳定的工业媒介。杂志、广告和战争宣传先大规模使用它；艺术摄影则长期怀疑颜色太甜、太像广告。十九世纪的实验并不少：1861 年麦克斯韦用滤色片拍下第一张彩色照片，1907 年卢米埃尔 Brothers 的路米埃彩色工艺（Autochrome）让彩色照片第一次进入商店，但工艺复杂、感光度低，始终是小众。工业彩色胶片的意义在于把彩色变成随手可得的日常。
 
@@ -162,11 +157,6 @@ class: 媒介
 
 {{figure:auto-2901fe40}}
 
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；图版按图注著录，未标“同期图版（非本页作者作品）”者为本页主题的站内记录，不必然等同于同一作者的亲笔原作。全页共 8 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-读一个流派，先别急着记年份：看它解决了什么技术问题，又得罪了谁。风格往往只是这些争论留在画面上的痕迹。
-
-
 ### 进一步说明
 
 围绕「彩色摄影」的分类与代表实践，读者应注意：摄影史的集合名称常把艺术流派、工艺、媒介与题材类型放在一起，但它们的形成机制并不相同。媒介条目关注的是方法、材料、传播形式或使用场景，而不是统一的艺术纲领；把它与同时代的摄影家、名作、技术器材和通史讲次并读，可以避免把复杂的历史实践压缩成单一标签。
@@ -180,8 +170,6 @@ class: 媒介
 此外，「彩色摄影」的命名本身也值得考察：名称可能来自当时的评论、展览、广告或后世教科书，参与者未必认同。引用本页时应区分原始材料、当时评论与后世研究，并核对相关年代、人物与作品归属；如遇不同说法，保留来源与差异比给出单一结论更为可靠。
 
 ## English
-
-(This entry is classified as ; read it together with photographer, work and technology entries.)
 
 Colour photography was experimented with in the nineteenth century, but only with films such as Kodachrome (1935) and Agfacolor (1936) did it become a stable industrial medium. Magazines, advertising and wartime propaganda used it at scale first; art photography long suspected colour of being too sweet, too much like advertising. The nineteenth-century experiments were not few: in 1861 Maxwell took the first colour photograph with filters, and in 1907 the Lumiere brothers' Autochrome let colour photographs enter shops for the first time, but the process was complex and the sensitivity low, so it stayed a minority. The meaning of industrial colour film was to make colour an everyday thing at hand.
 
@@ -210,7 +198,6 @@ First, colour is not more real: film dyes, processing chemistry and printing ink
 ### Influence and legacy
 
 Colour film reshaped the visual language of news, advertising and family pictures, and forced photography to rethink the definition of evidence; today the Bayer array and colour interpolation of digital sensors continue the same three-layer logic. The turning point of colour taste, from too sweet to natural, reminds us that the acceptance of a medium was never a purely technical question.
-
 
 For the classification of Colour Photography, distinguish art movements from processes, media and genres: they arise from different conditions and are best read alongside photographers, works, technology and lectures.
 

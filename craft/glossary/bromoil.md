@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -46,8 +44,4 @@ sources:
 
 ## English
 
-
-
 Making a silver bromide print first, bleaching it, tanning the gelatin layer, then inking it by hand. It turns photography into a modifiable print whose brushwork and colour are controlled by the maker, so every copy differs. It flourished around 1907 and suits pictorialist work. The difficulty is gelatin moisture: too wet and the image smears, too dry and ink will not take. After bleaching, the gelatin tans in proportion to exposure, so shadows take more ink and highlights stay white; paper texture decides the stroke. Apply ink in small passes, keep the paper damp, never use hot air, and let ink dry before stacking. Bromoil belongs to the pictorialist branch of late nineteenth-century photography, giving prints painterly control; it faded with standardized printing and is revived today.
-
-<!-- auto-expanded-20261217 -->

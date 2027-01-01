@@ -94,8 +94,6 @@ era: 1880-1914
 
 欧文是加州玛丽斯维尔的摄影师，父亲经营照相馆。1906 年 4 月旧金山地震后，她带着相机进入城里，拍下火灾、倒塌的墙和撤离的人群。据说她把底片交给火车上的乘客带出城，以免被火烧掉。这组照片长期被归到别人名下，后来才重新确认。
 
-页末另附 2 张同期影像，只作年代参照，不是这位作者的作品。
-
 ### 进城
 
 她拍的不是远景灾难，而是街面上的细节：歪倒的砖墙、烧剩的门框、被弃置的行李。画面里常有人回头看镜头，说明她与被拍者距离很近。这种近距离让照片不像新闻机构的官方记录，更像一个人的行走笔记。
@@ -115,10 +113,6 @@ era: 1880-1914
 {{figure:auto-ce12ad01}}
 
 {{figure:cezanne-still-life-apples-1894}}
-
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-看这类作者页，可以按三步：先扫图注里的年代与馆藏，判断照片当时的用途；再读正文，看设备与曝光条件怎样限制画面；最后对照同栏目其他作者，比较同一时期不同的取景习惯。走完三步，单张照片才会落回具体的工作现场，而不只是“一张老照片”。
 
 **代表作品**
 
@@ -152,12 +146,7 @@ era: 1880-1914
 
 ## English
 
-
-
-
 Irvine was a photographer in Marysville, California, where her father ran a studio. After the San Francisco earthquake of April 1906 she entered the city with her camera and photographed fires, fallen walls and people leaving. She is said to have handed the negatives to a train passenger to carry out of the city before the fire reached them. The pictures were long attributed to others and only later reidentified.
-
-The last 2 plates are period reference images, not works by the subject.
 
 ### Into the city
 
@@ -179,10 +168,6 @@ For decades the pictures were credited to other photographers because early publ
 
 {{figure:cezanne-still-life-apples-1894}}
 
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
-
-Pages of this kind can be read in three steps. First scan the dates and holdings in the captions to judge what the photographs were used for at the time. Then read the text to see how equipment and exposure conditions limited the frame. Finally compare with other authors in the same section to see different framing habits in the same period. Only after these three steps does a single photograph return to a concrete working site, instead of being just an old picture.
-
 **Representative works**
 
 **The San Francisco earthquake of 1906** series (1906, multiple collections): fires, fallen walls and people leaving; details at street level.
@@ -198,5 +183,3 @@ Irvine was a photographer in Marysville, California, where her father ran a stud
 - San Francisco earthquake photograph records (geometric language and historical studies)
 - Ohio local archives and rediscovery studies
 - General histories of American documentary photography
-
-<!-- auto-expanded-20261217 -->

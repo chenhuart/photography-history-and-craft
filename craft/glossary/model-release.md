@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -40,8 +38,4 @@ sources:
 
 ## English
 
-
-
 A model release grants the photographer permission to use an identifiable person's likeness for specified purposes, territories and terms. It differs from copyright: the image belongs to the photographer, while the right of publicity belongs to the subject. Commercial advertising, stock libraries and promotion usually require written releases, whereas news and artistic uses follow local law. Minors need guardian signatures, and sensitive subjects demand more specific wording. State the media, duration and whether sublicensing is allowed; verbal consent is not enough. Stock agencies require model and property releases as separate documents. Assess privacy and reputational risk before publishing street portraits. Keep originals and contact details, renew before expiry, and revise templates for each project instead of reusing old forms unchanged.
-
-<!-- auto-expanded-20261217 -->

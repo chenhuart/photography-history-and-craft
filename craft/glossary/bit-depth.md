@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -46,8 +44,4 @@ sources:
 
 ## English
 
-
-
 The number of bits used to record brightness in each colour channel. Eight bits give 256 levels per channel, sixteen give 65,536, and 32-bit floating point suits HDR and compositing. Bit depth decides how much adjustment room the file has, not its resolution. Converting an 8-bit file to 16-bit adds no information; it only reduces banding during editing. Sixteen-bit TIFF suits scanning and compositing, 8-bit JPEG delivery. Watch the histogram for banding when adjusting curves, convert at the end, never save JPEG repeatedly, keep the original RAW, and avoid over-sharpening. The concept grew with digital imaging and desktop printing: from early 8-bit scanning to today's 16-bit workflows, bit depth decides the tolerance of curves and composites. Work in 16-bit for editing and export 8-bit only at delivery.
-
-<!-- auto-expanded-20261217 -->

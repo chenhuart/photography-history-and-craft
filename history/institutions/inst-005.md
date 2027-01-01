@@ -48,6 +48,8 @@ related:
 - type: photographers
   id: clarence-h-white
   title: 克拉伦斯·H·怀特
+en_source: google_translate_gtx_2027-01-01
+
 ---
 
 ## 中文
@@ -56,13 +58,9 @@ related:
 
 建立与定位：盖蒂博物馆/研究所的出现与1953/1982 年前后的城市文化、艺术制度、出版市场或新闻业密切相关。创办者、赞助人、馆藏政策与建筑空间共同定义它的方向：是保存档案、推动现代艺术、举办国际交流，还是建立商业展示与奖项体系。
 
-关键转折：机构或展会的发展常经历若干阶段，从小型收藏/首届活动到规模化、专业化与国际巡展。金融危机、战争、政治审查、领导更替或技术转型都可能改变其路线。理解这些转折，能看出它为何在某一时期成为摄影史焦点，以及后来如何调整。
-
 对摄影史的影响：盖蒂博物馆/研究所通过收藏、展览、图录、奖项、工作坊与网络，把分散的摄影实践组织成可讲述的历史。它可能率先承认摄影为艺术、系统保存某类档案、推动新闻摄影职业化，或把非西方与新兴摄影师带入国际视野；同时也可能通过选择与排除建立新的经典标准。
 
 代表内容与案例：围绕盖蒂博物馆/研究所常可列举代表性展览、获奖者、馆藏或成交记录。引用这些事实时应注明具体年份与来源；涉及市场时只陈述已发生的拍卖、销售或机构收购，不做价格预测。对不同版本的展览名称、届次与年份，应核对官方档案。
-
-评价与争议：机构并非中性容器。资金、赞助人、国家形象、殖民收藏、市场利益与评审趣味都会影响其选择；女性、少数族裔与非西方摄影师常长期缺席。今天的摄影史既肯定其推动，也追问其权力，通过档案研究与批判性策展重新审视其遗产。
 
 进一步说，盖蒂博物馆/研究所的历史也折射出摄影制度的地理与政治。艺术中心、战争、革命、殖民遗产、公共财政与企业赞助，都会改变机构与展会的资源、收藏方向和国际影响力；一些老牌中心衰落，新的双年展、摄影节与市场在亚洲、拉美和中东崛起。把机构史放进全球权力关系，才能解释“经典”名单如何形成与变化。
 
@@ -72,22 +70,16 @@ related:
 
 ## English
 
-Getty Museum and Research Institute is a museum, department, exhibition, award, festival or market institution whose history shows how photographs are collected, displayed, judged and traded, and how publics learn to understand photography.
+The Getty Museum and Research Institute belongs to museums and institutions and is dated 1953/1982. The core message is: photography collecting, conservation and art historical research. The Institutions, Exhibitions and Markets entry looks at the ways in which photography is collected, displayed, valued and traded: they determine which photographs are preserved as 'classics', which photographers are given opportunities, and also shape the framework within which photography is understood by the public.
 
-Foundation and mission: its emergence is tied to urban culture, art institutions, publishing or journalism. Founders, patrons, collection policies and architecture defined whether it preserved archives, promoted modern art, hosted international exchange or built commercial awards.
+Establishment and positioning: The emergence of the Getty Museum/Institute is closely related to urban culture, art institutions, publishing markets or journalism around 1953/1982. The founders, patrons, collection policies and architectural space jointly define its direction: whether to preserve archives, promote modern art, organize international exchanges, or establish a system of commercial exhibitions and awards.
 
-Turning points: growth from small collection or first edition to professional, international scale was shaped by war, politics, leadership, economy and technology. These shifts explain why it became a focus of photography history and how it later adjusted.
+Impact on the history of photography: The Getty Museum/Institute organizes dispersed photographic practices into tellable histories through collections, exhibitions, catalogs, awards, workshops, and networks. It may be the first to recognize photography as art, systematically preserve certain types of archives, promote the professionalization of photojournalism, or bring non-Western and emerging photographers into the international horizon; at the same time, it may also establish new classic standards through selection and exclusion.
 
-Impact: through acquisitions, exhibitions, catalogues, prizes, workshops and networks, it organised scattered practices into a narrative. It might legitimise photography as art, preserve archives, professionalise photojournalism or bring non-Western photographers into view—while creating new exclusions.
+Representative content and cases: Representative exhibitions, winners, collections or transaction records can often be listed around the Getty Museum/Institute. When citing these facts, the specific year and source should be indicated; when referring to the market, only auctions, sales or institutional acquisitions that have occurred will be stated, and no price predictions will be made. For different versions of the exhibition title, session and year, the official archives should be checked.
 
-Representative cases: cite specific exhibitions, winners, collections or transactions with years and sources. For markets report only documented sales and acquisitions, never price forecasts; verify edition numbers and dates against official archives.
+Furthermore, the history of the Getty Museum/Institute also reflects the geography and politics of the institution of photography. Art centers, wars, revolutions, colonial legacies, public finances and corporate sponsorships will all change the resources, collection directions and international influence of institutions and exhibitions; some old centers decline, and new biennales, photography festivals and markets emerge in Asia, Latin America and the Middle East. Putting institutional history into global power relations can explain how the “classic” list formed and changed.
 
-Critique: institutions are not neutral containers. Funding, sponsors, national image, collections and juries shape choices; women, minorities and non-Western practitioners were often absent. Today's histories acknowledge their role while investigating their power.
+From an audience and education perspective, the Getty Museum/Institute shapes the public's photographic literacy through exhibition descriptions, catalogues, guided tours, workshops and public programs. Who is invited to look, at what price, and in what space determines whether photography is an elite collection, journalistic testimony, or everyday culture. Digital platforms have expanded accessibility, but also brought about the problems of image overload and algorithm recommendation.
 
-Read institutional records with exhibitions and criticism for reliable facts, and reflect on who was included, excluded and served by the institution's authority.
-
-The institution's history reflects the geography and politics of photography. Art centres, war, revolution, colonial legacies, public funding and corporate sponsorship change resources, collections and international influence, while new biennials, festivals and markets rise in Asia, Latin America and the Middle East.
-
-For audiences and education, catalogues, labels, tours, workshops and public programmes shape photographic literacy. Who is invited to look, at what price and in what space decides whether photography is elite collecting, news testimony or everyday culture; digital platforms widen access but bring overload and algorithmic selection.
-
-Assess both its achievements and exclusions: what did it preserve, whom did it ignore, which practices did it support, and with what political or commercial powers did it align? Read institutional records with exhibitions and criticism for reliable facts and ethical reflection.
+The Getty Museum/Institute should be evaluated both by affirming its promotion and by questioning its mechanisms of exclusion: what it preserves, whom it ignores, which creations it supports, and which political or commercial forces it aligns with. Reading institutional records, exhibition archives, and critical research alongside each other allows entries to provide solid facts while retaining reflections on power and ethics.

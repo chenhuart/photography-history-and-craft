@@ -95,8 +95,6 @@ era: 1880-1914
 
 沙飞原名司徒传，广东人，1930 年代在上海学摄影，抗战爆发后赴晋察冀根据地，成为中共敌后根据地最重要的摄影工作者之一。他拍战斗、生产、识字班和军民关系，也编辑画报、培养摄影员。
 
-页末另附 5 张同期影像，只作年代参照，不是这位作者的作品。
-
 ### 现场
 
 他拍战斗后的废墟、抬担架的农民、树下上课的孩子。条件艰苦，底片珍贵，很多画面必须在事件刚结束时迅速完成。
@@ -116,10 +114,6 @@ era: 1880-1914
 {{figure:auto-105dafe6}}
 
 {{figure:auto-1e01cc77}}
-
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-这些图版不是作品的“精选”，而是站内记录目前能支持的全部。看的时候不妨留意重复：一个人反复拍同一类对象，往往说明那是他的生计所在，而不是偶然的兴趣；相反，题材忽然散开，常常是委托变了。
 
 **小传**
 沙飞 1912 年生于广东，原名司徒传，1930 年代在上海学摄影并参加左翼文化运动，抗战爆发后赴晋察冀根据地，成为中共敌后根据地最重要的摄影工作者之一。他拍战斗、生产、识字班和军民关系，也编辑画报、培养摄影员。1950 年他因精神疾病被处决，1986 年获得平反。
@@ -160,12 +154,7 @@ era: 1880-1914
 
 ## English
 
-
-
-
 Born Situ Chuan in Guangdong, Sha Fei studied photography in Shanghai in the 1930s and joined the Jin-Cha-Ji base after the war with Japan began, becoming one of the Communist base areas' most important photographers. He covered combat, production, literacy classes and army-civilian relations, and edited pictorials and trained photographers.
-
-The last 5 plates are period reference images, not works by the subject.
 
 ### The scene
 
@@ -186,8 +175,6 @@ He was executed in 1950 while mentally ill and rehabilitated in 1986. His images
 {{figure:auto-105dafe6}}
 
 {{figure:auto-1e01cc77}}
-
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
 
 **Biography**
 
@@ -212,5 +199,3 @@ When viewing his photographs, note the traces of organization. The pictures were
 Jin-Cha-Ji Pictorial historical materials and the Sha Fei archive.
 Research literature on the history of Chinese photography.
 Sha Fei memorial and research publications.
-
-<!-- auto-expanded-20261217 -->

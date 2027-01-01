@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -44,8 +42,4 @@ sources:
 
 ## English
 
-
-
 Copyright is the bundle of exclusive rights granted to a creator to copy, distribute, display and adapt a work. It arises automatically when the work is fixed, without registration, although registration helps in enforcement. Protection lasts for a term that varies by country, commonly the author's life plus several decades. Attribution is not copyright: naming an author does not transfer any rights. Buying a physical print buys only the object, not the rights. Copyright can be licensed, inherited or assigned, though moral rights of attribution often remain with the author. Contracts should state purpose, territory and term. A watermark is not a licence, fair use is narrow, and network images are rarely safe to reuse. Keep contracts, invoices and evidence of the licensing chain.
-
-<!-- auto-expanded-20261217 -->

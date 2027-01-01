@@ -146,10 +146,6 @@ era: 1800-1860
 
 {{figure:cle-43af4872}}
 
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 8 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-如果只打算细看一张，挑画面里有人物、且人物没有看镜头的那张。早期摄影的许多信息不在构图上，而在被拍者站着、等着、准备离开的那几秒里；姿势的僵硬，往往正是曝光时间留下的痕迹。
-
 **小传**
 鲁斯莱 1835 年生于法国，是摄影师、作家和旅行家。1865 至 1868 年他在印度旅行，拍摄宫殿、寺庙、市集和工匠，回国后把照片整理成图册，配以旅行文字出版，很受欢迎，并多次在学会演讲。他的作品介于民族志、旅游宣传和艺术摄影之间，是 19 世纪下半叶印度影像的重要流通渠道。
 
@@ -189,9 +185,6 @@ era: 1800-1860
 
 ## English
 
-
-
-
 Rousselet was a French photographer, writer and traveller. Between 1865 and 1868 he travelled in India, photographing palaces, temples, markets and craftsmen. Back in France he turned the images into illustrated travel books, which sold well. His work sits between ethnography, tourism promotion and art photography.
 
 ### Architecture and scale
@@ -220,8 +213,6 @@ Back home he used photographs as sources for engravings, published large travel 
 
 {{figure:cle-43af4872}}
 
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
-
 **Biography**
 
 Rousselet was born in France in 1835, a photographer, writer and traveller. He travelled in India from 1865 to 1868, photographing palaces, temples, markets and craftsmen. Back home he organized the photographs into illustrated travel books with travel text, which were popular, and he lectured to societies many times. His work sits between ethnography, tourism promotion and art photography, and was an important circulation channel for Indian imagery in the second half of the nineteenth century.
@@ -245,5 +236,3 @@ When viewing his photographs, note the difference of media. The original photogr
 Bibliothèque nationale de France and travel publishing archives.
 The Travels in India album and society lecture records.
 Studies of colonial-era imagery.
-
-<!-- auto-expanded-20261217 -->

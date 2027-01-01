@@ -103,8 +103,6 @@ era: 1880-1914
 
 坎宁安是 Group f/64 创始成员中唯一的女性，早年在西雅图开肖像工作室。她拍木兰、莲花、裸体与舞蹈，也拍街上的老人，晚年仍每天工作。
 
-页末另附 5 张同期影像，只作年代参照，不是这位作者的作品。
-
 ### 植物
 
 她拍木兰时把花放在窗光里，让花瓣的厚度和阴影自己形成层次。植物不是被欣赏的对象，而是一座小型建筑。
@@ -124,10 +122,6 @@ era: 1880-1914
 {{figure:auto-768d5a68}}
 
 {{figure:auto-8946f96e}}
-
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-看这类作者页，可以按三步：先扫图注里的年代与馆藏，判断照片当时的用途；再读正文，看设备与曝光条件怎样限制画面；最后对照同栏目其他作者，比较同一时期不同的取景习惯。走完三步，单张照片才会落回具体的工作现场，而不只是“一张老照片”。
 
 **小传**
 坎宁安 1917 年 12 月 27 日生于俄勒冈州波特兰，先后在华盛顿大学与纽约学习摄影与设计，1940 年代在旧金山湾区确立地位，1945 年前后加入团体 f/64，是其中唯一的女性成员。她晚年仍每天工作，2004 年 4 月 17 日卒于加利福尼亚州米尔斯。
@@ -168,12 +162,7 @@ era: 1880-1914
 
 ## English
 
-
-
-
 The only woman among Group f/64's founders, Cunningham ran a portrait studio in Seattle early on. She photographed magnolias, lotuses, nudes and dancers, as well as old people in the street, and worked daily into old age.
-
-The last 5 plates are period reference images, not works by the subject.
 
 ### Plants
 
@@ -194,8 +183,6 @@ Late in life she photographed old people in the street, keeping wrinkles, hands 
 {{figure:auto-768d5a68}}
 
 {{figure:auto-8946f96e}}
-
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
 
 **Biography**
 
@@ -220,5 +207,3 @@ When viewing her plant photographs, note how petal thickness and shadow form lay
 Group f/64 exhibition literature and reissued catalogues.
 Collection records of the Museum of Modern Art and other institutions.
 Edited publications of Cunningham's negatives.
-
-<!-- auto-expanded-20261217 -->

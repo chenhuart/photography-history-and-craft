@@ -9,7 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
 ## 中文
 
 **定义**
@@ -45,8 +44,4 @@ JPEG 由联合图像专家组在二十世纪九十年代初标准化，随数码
 
 ## English
 
-
-
 JPEG is a lossy, eight-bit compression format suited to delivery and the web. Every save re-compresses the image, so repeated editing accumulates artefacts; keep RAW or TIFF masters instead. Quality around ninety is usually sufficient, with higher settings for print. JPEG carries no transparency and normally uses sRGB, so never perform heavy grading on it. Before delivery, convert to sRGB at eight bits and sharpen for the output size rather than the screen. Print shops may recompress, so confirm their parameters first. Use progressive encoding for faster web loading, strip unnecessary metadata for privacy, and treat JPEG strictly as an access copy, never as the archival original of an important work, which deserves a lossless master file kept in the archive.
-
-<!-- auto-expanded-20261217 -->

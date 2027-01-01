@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -40,8 +38,4 @@ sources:
 
 ## English
 
-
-
 New Topographics emerged in American photography in the 1970s, photographing highways, parking lots, mines and suburbs, landscapes reshaped by people. It rejects the sublime, using flat light, frontal views and cool composition for ordinary places. Key names include the Bechers, Stephen Shore and Robert Adams. Influenced by conceptual art and typology, the work is meant to be seen in sequences: single frames read as archival records, while the series reveals repetition and difference across a whole landscape. Record coordinates and dates to avoid romanticising, and remember that exhibition or book order changes meaning. Do not shoot only desolation; study infrastructure, scale and the human footprint before pressing the shutter, since this work values order and evidence over mere scenic beauty.
-
-<!-- auto-expanded-20261217 -->

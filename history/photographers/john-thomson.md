@@ -138,10 +138,6 @@ era: 1800-1860
 
 {{figure:cle-15d67eef}}
 
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 8 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-看这类作者页，可以按三步：先扫图注里的年代与馆藏，判断照片当时的用途；再读正文，看设备与曝光条件怎样限制画面；最后对照同栏目其他作者，比较同一时期不同的取景习惯。走完三步，单张照片才会落回具体的工作现场，而不只是“一张老照片”。
-
 **小传**
 汤姆逊 1837 年生于爱丁堡，早年在伦敦学摄影，1860 年代末受《环球图片新闻》委托远征东亚。1870 年前后他在日本出版《长崎：日本照片集》，随后经中国北方、中部与南方拍摄，1873 年出版《中国与人物照片集》；回伦敦后，他与记者韦斯顿合作《伦敦街头生活》，把照片与访谈并置。1921 年 8 月 23 日，他卒于萨里。
 
@@ -179,9 +175,6 @@ era: 1800-1860
 
 ## English
 
-
-
-
 Thomson was among the first Europeans to photograph East Asia systematically. In the late 1860s and early 1870s he worked in Hong Kong, southern and northern China, using wet-plate negatives to record buildings, streets and people. Back in London he collaborated with a journalist on Street Life in London, setting photographs beside interviews.
 
 ### Wet plate on the road
@@ -210,8 +203,6 @@ In Street Life in London each photograph usually faces a first-person account: e
 
 {{figure:cle-15d67eef}}
 
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
-
 **Biography**
 
 Thomson was born in Edinburgh in 1837, trained in photography in London young, and in the late 1860s was commissioned by the Illustrated Sporting and Dramatic News to expedition to East Asia. Around 1870 he published Nagasaki: Photos of Japan in Japan, then photographed through northern, central and southern China, publishing Photos of China and People in 1873. Back in London he collaborated with the journalist Weston on Street Life in London, setting photographs beside interviews. He died in Surrey on 23 August 1921.
@@ -235,5 +226,3 @@ When viewing his East Asian photographs, first note the traces of being invited 
 Collection records at the Library of Congress and the British Library.
 Thomson's two published photo albums and Street Life in London.
 Studies of nineteenth-century East Asian photography history.
-
-<!-- auto-expanded-20261217 -->

@@ -83,7 +83,6 @@ review_status: ai_pre_review
 updated: '2026-12-17'
 ---
 
-
 ## 中文
 
 太空照片常被当成“证据”或“奇观”，其实两者在同一条链上：相机在舱内或月面按下，胶卷或传感器回到地球，再由机构选片、裁切、配文和发布。宇航员既是拍摄者，也是被拍的对象；NASA 既是作者，也是档案的守门人。
@@ -107,10 +106,6 @@ updated: '2026-12-17'
 {{figure:auto-9faed094}}
 
 {{figure:auto-e51085cd}}
-
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；图版按图注著录，未标“同期图版（非本页作者作品）”者为本页主题的站内记录，不必然等同于同一作者的亲笔原作。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-如果只打算细看一张，挑画面里有人物、且人物没有看镜头的那张。早期摄影的许多信息不在构图上，而在被拍者站着、等着、准备离开的那几秒里；姿势的僵硬，往往正是曝光时间留下的痕迹。
 
 ### 策展概念
 
@@ -144,14 +139,6 @@ After Hubble launched in 1990, space images no longer came only from human eyes.
 
 {{figure:auto-e51085cd}}
 
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Plates are described as catalogued: unless marked as a period reference, a plate is a record relevant to the subject, not necessarily an autograph work by the same author. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
-### Curatorial concept
-
 Above the Moon is a thematic curated essay covering 1968–2014, not a historical exhibition record. Read it as a curatorial outline: how is the theme framed, how do works contrast, and what is included or excluded?
 
 ### Visual clues
-
-Follow three lines: how images construct the theme, what distance and position the photographer takes, and how sequence or publication changes meaning. Compare photographers, movements, works and technologies.
-
-
-<!-- guide-expanded-20261217 -->

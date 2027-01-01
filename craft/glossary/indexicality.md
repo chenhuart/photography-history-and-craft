@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -42,8 +40,4 @@ sources:
 
 ## English
 
-
-
 Indexicality is the causal link between a photograph and what stood before the lens, like footprints pointing to feet. It is what makes a photograph evidence, but not proof of truth: framing, timing, editing and captions all shape meaning. Digital composites weaken the link, and AI-generated images have no referent at all. When discussing photographs, separate what existed from how it is presented. Journalism relies on this evidential quality, so captions, original files and the chain of custody matter; synthetic images must be labelled. Archival research should consult negatives, contact sheets and published versions rather than online reprints alone. AI images cannot serve as records, so state the generation method and retain prompts. The index is the photograph's claim on reality.
-
-<!-- auto-expanded-20261217 -->

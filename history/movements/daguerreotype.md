@@ -105,9 +105,6 @@ updated: '2026-12-01'
 class: 工艺
 ---
 
-
-
-
 ## 中文
 
 （本条目为摄影工艺条目，属于「流派与实践」集合中的工艺实践，并非全部为艺术流派；请与摄影家、名作及技术条目交叉阅读。）
@@ -152,11 +149,6 @@ class: 工艺
 
 {{figure:auto-f1401665}}
 
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；图版按图注著录，未标“同期图版（非本页作者作品）”者为本页主题的站内记录，不必然等同于同一作者的亲笔原作。全页共 8 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-流派不是统一风格，而是一群人在某个时刻共享的敌人。看页面时不妨问：他们反对的是什么？谁被排除在这个名字之外？
-
-
 ### 进一步说明
 
 围绕「银版摄影」的分类与代表实践，读者应注意：摄影史的集合名称常把艺术流派、工艺、媒介与题材类型放在一起，但它们的形成机制并不相同。工艺条目关注的是方法、材料、传播形式或使用场景，而不是统一的艺术纲领；把它与同时代的摄影家、名作、技术器材和通史讲次并读，可以避免把复杂的历史实践压缩成单一标签。
@@ -170,8 +162,6 @@ class: 工艺
 此外，「银版摄影」的命名本身也值得考察：名称可能来自当时的评论、展览、广告或后世教科书，参与者未必认同。引用本页时应区分原始材料、当时评论与后世研究，并核对相关年代、人物与作品归属；如遇不同说法，保留来源与差异比给出单一结论更为可靠。
 
 ## English
-
-(This entry is classified as ; read it together with photographer, work and technology entries.)
 
 In 1839 Daguerre announced the daguerreotype: a copper plate silvered, iodized, exposed and developed with mercury vapour. Every image was a unique positive, extremely fine in detail, but unrepeatable, slow to expose and expensive. It was used first for portraits and also to record cities, wars and distant places. On 19 August 1839 the French Academy of Sciences published, in its Comptes rendus, the joint result of Daguerre and Niepce's heir Isene Daguerre; photography thus entered public time. That same year it was brought to America by Eaton and Morse, and the daguerreotype quickly globalized.
 
@@ -198,7 +188,6 @@ First, a daguerreotype is not a photograph: it is a latent image developed on a 
 ### Influence and legacy
 
 The daguerreotype established the first generation of photographic visual language: frontal portraits, static dignity and physical uniqueness. Its unrepeatable character is revalued today, since in the digital age the daguerreotype has become the symbol of the original. In the collecting market, well-preserved daguerreotype portraits remain a high-end field of the image arts.
-
 
 For the classification of Daguerreotype, distinguish art movements from processes, media and genres: they arise from different conditions and are best read alongside photographers, works, technology and lectures.
 

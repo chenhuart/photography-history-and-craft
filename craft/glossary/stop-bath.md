@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 停显液是定影前用来中止显影的酸性稀溶液，常用 5% 醋酸或专用停显粉配制，浸泡 10–30 秒即可让显影完全停止。它的价值在两个"防止"：防止带显影液的照片直接进入定影液（中和冒烟、药膜斑点），以及防止显影过度——停显后影像密度会轻微下降，这一步让曝光判断更稳。
@@ -33,9 +31,6 @@ sources:
 
 ## English
 
-
 **Definition**
 
 Acid that halts development: a dilute acid - commonly five percent acetic acid or a proprietary stop powder - that ends development in ten to thirty seconds before fixing. It prevents two things: carried-over developer meeting the acid fixer (neutralisation fizzes and spots the print) and overdevelopment, since density drops slightly once development is cut, making exposure judgment steadier. Paper-base prints can be washed out in two changes of water instead; cloth-base must stop. The stop bath spread with Kodak formulas in the 1930s, and the 1950s brought indicating baths that change colour when spent. The digital darkroom sometimes replaces the stop with a water rinse, but the logic is unchanged: development must be cut cleanly before the fixer ever touches the print.
-
-<!-- auto-expanded-20261217 -->

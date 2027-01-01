@@ -9,7 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
 ## 中文
 
 **定义**
@@ -43,8 +42,4 @@ sources:
 
 ## English
 
-
-
 Hyperfocal distance is the focus setting at which everything from half that distance to infinity falls within acceptable sharpness. It depends on focal length, aperture and the circle of confusion: wide lenses at small apertures place it close, long lenses far away. It is not focusing at infinity, which pushes the near limit much closer. For landscape work, focus at the hyperfocal point, but check that nearby foreground elements remain sharp, since the near limit starts at half the distance. Estimate with a depth-of-field table or app, then confirm by magnifying the actual frame. Large prints demand a stricter circle of confusion than the standard assumption, so adjust accordingly and bracket one extra frame when the choice matters.
-
-<!-- auto-expanded-20261217 -->

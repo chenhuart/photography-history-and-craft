@@ -97,8 +97,6 @@ era: 1880-1914
 
 鲍尔斯是英国海军军官，1910 年加入斯科特南极探险队，担任补给与雪橇领队。他随身带相机，记录营地、队员和极地风光。1912 年他与斯科特等人抵达南极点后遭遇暴风雪，全体遇难，底片和日记后来被搜救队发现。
 
-页末另附 1 张同期影像，只作年代参照，不是这位作者的作品。
-
 ### 非职业的眼睛
 
 他的照片没有庞廷那种精致构图，更多是“记一下”：帐篷、锅、冻硬的靴子、队员站在雪坡上。正因为普通，这些画面后来成了理解日常艰苦的关键材料。
@@ -118,10 +116,6 @@ era: 1880-1914
 {{figure:auto-d9eb00a1}}
 
 {{figure:auto-7ea844fe}}
-
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-这些图版不是作品的“精选”，而是站内记录目前能支持的全部。看的时候不妨留意重复：一个人反复拍同一类对象，往往说明那是他的生计所在，而不是偶然的兴趣；相反，题材忽然散开，常常是委托变了。
 
 **小传**
 鲍尔斯 1883 年 11 月 27 日生于伦敦，海军军官出身，1910 年随斯科特第二次南极探险队出发，任补给与雪橇领队。1912 年 1 月他与斯科特、埃文斯、奥茨等人抵达南极点后遭遇暴风雪与补给中断，一行五人在返回途中全部遇难。1912 年 3 月，搜寻队发现了他们的帐篷与随身的底片、日记。
@@ -162,12 +156,7 @@ era: 1880-1914
 
 ## English
 
-
-
-
 Bowers was a Royal Navy officer who joined Scott's Antarctic expedition in 1910 as a stores and sledging officer. He carried a camera and recorded camps, companions and the polar landscape. In 1912 he reached the South Pole with Scott and the others; all died in a blizzard on the return, and the negatives and diaries were found by a search party.
-
-The last 1 plates are period reference images, not works by the subject.
 
 ### An amateur eye
 
@@ -188,8 +177,6 @@ Polar photography meant keeping the camera warm against the body and risking fro
 {{figure:auto-d9eb00a1}}
 
 {{figure:auto-7ea844fe}}
-
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
 
 **Biography**
 
@@ -214,5 +201,3 @@ When viewing his photographs, note the conditions of making: polar photography r
 UK Antarctic Heritage and Scott Polar archives.
 Literature related to Scott's last expedition.
 Exploration records of the Royal Geographical Society.
-
-<!-- auto-expanded-20261217 -->

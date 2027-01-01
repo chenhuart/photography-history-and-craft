@@ -122,10 +122,6 @@ era: 1800-1860
 
 {{figure:today-07-26-img6}}
 
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 6 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-这些图版不是作品的“精选”，而是站内记录目前能支持的全部。看的时候不妨留意重复：一个人反复拍同一类对象，往往说明那是他的生计所在，而不是偶然的兴趣；相反，题材忽然散开，常常是委托变了。
-
 **小传**
 桑德斯 19 世纪中后期在上海经营照相馆，约在 1860 年代开业，是通商口岸时期主要的商业摄影师之一。他拍肖像、街景和按职业分类的人物照，还创作了表现刑罚、婚礼、买卖等场景的摆拍照，配文字说明成套出售。关于其生卒年与详细经历，公开文献记载有限，作品多存于英中两国的收藏机构。
 
@@ -163,9 +159,6 @@ era: 1800-1860
 
 ## English
 
-
-
-
 Saunders was a British photographer who ran a Shanghai studio from the 1860s, making portraits, street views and occupational types. He also staged scenes of punishment, weddings and trade, sold in sets with explanatory captions.
 
 ### Types
@@ -190,8 +183,6 @@ Versos often carry English captions and the studio address in short sentences, c
 
 {{figure:today-07-26-img6}}
 
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
-
 **Biography**
 
 Saunders ran a Shanghai studio in the mid-to-late nineteenth century, opening around the 1860s, one of the main commercial photographers of the treaty-port period. He photographed portraits, street views and occupation-classified figures, and also created staged scenes of punishment, weddings and trade, sold in sets with explanatory captions. Public records of his birth and death years and detailed career are limited; his work is mostly held in collecting institutions in Britain and China.
@@ -215,5 +206,3 @@ When viewing his photographs, note three things. Figures before a backdrop. Occu
 Records at the British Library and Asian collecting institutions.
 Studies of treaty-port commercial photography.
 Saunders album and caption materials.
-
-<!-- auto-expanded-20261217 -->

@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -42,8 +40,4 @@ sources:
 
 ## English
 
-
-
 Dynamic range is the span between the brightest and darkest values a scene contains, or a sensor can record. The human eye adapts across roughly twenty stops; ordinary cameras manage twelve to fourteen, and anything beyond that clips to white or blocks to black. RAW files are more forgiving than JPEG, but once a highlight overflows, the detail is gone for good. Measure a scene by spot-metering the brightest and darkest areas and counting the stops between them. In backlight, protect highlights first and lift shadows later; bracket exposures by changing shutter speed only, and check the merged edges for ghosting. HDR blending should stay natural, since overdone merges turn the frame into grey fog rather than a believable wide-range image.
-
-<!-- auto-expanded-20261217 -->

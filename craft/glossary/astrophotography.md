@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -46,8 +44,4 @@ sources:
 
 ## English
 
-
-
 Photographing stars, the Milky Way, star trails and deep-sky objects. It relies on long exposures and tracking to counter the Earth's rotation, then stacks multiple frames to reduce noise. Light pollution, moonlight and atmospheric seeing all affect results, so check the moon phase and cloud cover first. Star trails can be a single long exposure or many short ones stacked later; the latter is more controllable. An equatorial mount must be polar aligned; wide-field work tolerates simple tracking, while deep-sky work needs guiding and stacking. For trails, continuous short exposures with maximum-value stacking survive clouds and aircraft better. Turn off stabilization, use the electronic shutter, wear a red headlamp, and never touch the tripod. Astrophotography is nearly as old as photography itself, dating to solar and lunar images of the mid nineteenth century.
-
-<!-- auto-expanded-20261217 -->

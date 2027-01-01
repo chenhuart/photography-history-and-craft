@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -33,10 +31,6 @@ sources:
 
 ## English
 
-
-
 **Definition**
 
 Snapshots are quick, casual photographs emphasizing immediacy and the everyday, without refined composition. Their boundary with art photography is blurred; they gain meaning through series and context. The phone made the snapshot the dominant visual language. Respect privacy: consider people and places before publishing. Archive with time and place. The value lies in quantity and continuity: single images may be ordinary, but together they record an era. The concept was revalued in the later twentieth century, when everyday casual photographs entered exhibitions and research as documents of an age. Do not blur deliberately for retro; shoot clearly first. Back up originals; organize albums by time and place, and select what best represents the year. Keep a dated album of one year, and select the ten frames that best hold the year together.
-
-<!-- auto-expanded-20261217 -->

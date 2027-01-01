@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -42,8 +40,4 @@ sources:
 
 ## English
 
-
-
 A flash is a momentary artificial light source, found as on-camera units, studio strobes and portable lights. It freezes motion through its short duration, not through shutter speed; high-speed sync instead fires a rapid train of pulses. Light quality depends on size and distance: the larger and closer the source, the softer the light. Meter with a flash meter or test frames, and avoid harsh direct on-camera light. In the studio, trigger groups with a wireless controller, setting the key first, then fill, then background. Recycle time changes with power, so wait for the ready tone. Batteries drain faster in cold, so carry spares outdoors. High-speed sync costs power, and softboxes should stay close to the subject rather than overloaded.
-
-<!-- auto-expanded-20261217 -->

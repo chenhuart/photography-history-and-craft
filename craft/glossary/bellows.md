@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -46,8 +44,4 @@ sources:
 
 ## English
 
-
-
 The folding light-tight chamber between lens and body, used for focusing and changing image distance. Large-format cameras rely on it for movements and macro work; the longer the bellows, the more light is lost, requiring longer exposures. Old bellows leak easily: check in the dark with a flashlight inside and look for pinholes outside. Exposure must be compensated by the extension factor, and at 1:1 magnification the effective aperture stops down. Before shifting, confirm the image circle is large enough or corners will darken. Repair creases with black tape rather than ordinary tape, store the bellows compressed, keep it dry, avoid hard folds, and extend it periodically. The bellows has been the main light shield and extension part of large-format cameras, determining how far the image distance can be stretched.
-
-<!-- auto-expanded-20261217 -->

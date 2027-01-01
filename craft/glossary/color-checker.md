@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -46,8 +44,4 @@ sources:
 
 ## English
 
-
-
 A reference board of standard colour patches and a grey scale, used to correct white balance, exposure and camera profiles. Shoot it near the subject under the same light; software reads the patches in post to generate a correction for that light and camera. It cannot replace artistic judgment, but gives different devices a common starting point. Keep the chart in the same light as the subject, never in shadow; confirm exposure has not clipped before reading it. A grey card can set white balance; a colour chart cannot change light quality. Shoot one every time the lights change, record angles, avoid reflections with a polarizer, shoot RAW, and archive. Standard charts grew with digital photography and colour management in the late twentieth century, turning colour accuracy into a repeatable workflow.
-
-<!-- auto-expanded-20261217 -->

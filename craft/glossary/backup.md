@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -46,8 +44,4 @@ sources:
 
 ## English
 
-
-
 Extra copies kept against loss. A reliable practice is 3-2-1: at least three copies, two media types, one off-site. Backups must be verified regularly; file presence alone is not enough, because drives fail silently and cloud sync propagates accidental deletions. The most important step is the restore test: a backup never restored is not a backup. Keep a copy in another room or city so fire and theft cannot take everything; cloud sync is not backup. Run a restore test monthly, archive checksums, power old drives periodically, avoid using drives of the same batch, keep at least two offline copies, and date everything. The idea of backup grew with digital storage, from tape and optical discs to today's cloud services, but the principle of off-site copies has never changed.
-
-<!-- auto-expanded-20261217 -->

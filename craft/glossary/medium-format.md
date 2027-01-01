@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -42,8 +40,4 @@ sources:
 
 ## English
 
-
-
 Medium format covers cameras between thirty-five millimetre and large format, using 120 or 220 roll film or larger sensors, with common frames of six by four point five, six by six and six by seven. The larger negative brings detail, tonality and shallower depth of field, at the cost of weight. Scan at twelve hundred to twenty-four hundred ppi, watching for base curvature and dust. Digital medium format is not full frame, since image circles and flange distances differ. Portrait work favours the square six by six, landscape the longer six by seven, and handheld shutter speeds should not fall below one one hundred twenty fifth. Align film with the start mark and tape the backing paper; carry a backup body and back for weddings and commercial jobs, plus extra rolls.
-
-<!-- auto-expanded-20261217 -->

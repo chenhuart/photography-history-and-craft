@@ -137,10 +137,6 @@ era: 1800-1860
 
 {{figure:today-07-02-img5}}
 
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 8 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-这些图版不是作品的“精选”，而是站内记录目前能支持的全部。看的时候不妨留意重复：一个人反复拍同一类对象，往往说明那是他的生计所在，而不是偶然的兴趣；相反，题材忽然散开，常常是委托变了。
-
 **小传**
 布雷迪 1853 年 4 月 15 日生于纽约，早年在纽约学习达盖尔式摄影，1858 年前后在华盛顿开照相馆，拍政治家、演员和军人，连任林肯、约翰逊两届政府的官方摄影人。内战爆发后，他组织摄影师跟随军队，记录营地、战场和人物；许多照片实际由雇员拍摄，但统一以「布雷迪」的名义流传。1896 年 1 月 15 日，他卒于纽约。
 
@@ -177,9 +173,6 @@ era: 1800-1860
 
 ## English
 
-
-
-
 Brady ran a portrait studio in New York, photographing politicians, actors and officers. When the Civil War began he organized photographers to follow the armies and record camps, battlefields and people. Many of the pictures were actually made by his employees but circulated under the name Brady.
 
 ### The studio
@@ -208,8 +201,6 @@ After the war the government did not buy the archive as he had hoped. His busine
 
 {{figure:today-07-02-img5}}
 
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
-
 **Biography**
 
 Brady was born in New York on 15 April 1853. He trained young in daguerreotype photography in New York, opened a studio in Washington around 1858, photographed politicians, actors and officers, and served as official photographer to both the Lincoln and Johnson administrations. After the Civil War broke out he organized photographers to follow the armies, recording camps, battlefields and people. Many photographs were actually made by his employees but circulated under the name Brady. He died in New York on 15 January 1896.
@@ -233,5 +224,3 @@ When viewing his photographs, first separate the Brady studio from Brady himself
 The Brady album at the Library of Congress.
 Complete collections of Civil War photographs and related research.
 Brady studio archives.
-
-<!-- auto-expanded-20261217 -->

@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -35,10 +33,6 @@ sources:
 
 ## English
 
-
-
 **Definition**
 
 Provenance is the documented history of an artwork: authorship, date, exhibitions, publications, owners and sales. It decides authenticity, value and legality, and serves as evidence for art-historical research. Check labels, stamps, invoices and old catalogues. Be cautious with gaps; style alone is not proof. Keep original numbers in digitized records. A break in the chain affects price and legality; Nazi-era looted works have dedicated databases. Connoisseurship asks whether a work is genuine; provenance asks where it has been and whose hands it passed through. Record each transfer with dates and documents; oral tradition does not count. Build an archive card for one photograph — labels, invoices, exhibition records — and check dates and names against each other. Photograph every label and stamp on the back of a print before it is cleaned or remounted.
-
-<!-- auto-expanded-20261217 -->

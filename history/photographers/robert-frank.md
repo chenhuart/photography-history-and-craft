@@ -100,8 +100,6 @@ era: 1914-1945
 
 弗兰克 1955 年拿到古根海姆基金，开车环游美国，拍下种族隔离、汽车文化、酒吧和孤独的家庭。1958 年《美国人》在法国出版，美国版次年问世，初受猛烈批评，后来成为纪实摄影的分水岭。
 
-页末另附 5 张同期影像，只作年代参照，不是这位作者的作品。
-
 ### 外來者
 
 他不是美国人，因此不被爱国叙事说服。照片里的国旗、汽车和教堂总带一点不对劲； outsider 的眼睛看见的是神话的裂缝。
@@ -121,10 +119,6 @@ era: 1914-1945
 {{figure:today-05-16-img2}}
 
 {{figure:today-02-08-img1}}
-
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-这些图版不是作品的“精选”，而是站内记录目前能支持的全部。看的时候不妨留意重复：一个人反复拍同一类对象，往往说明那是他的生计所在，而不是偶然的兴趣；相反，题材忽然散开，常常是委托变了。
 
 **小传**
 弗兰克 1924 年 4 月 9 日生于柏林，父亲自杀、母亲在他幼年去世，1930 年代移居巴黎，1947 年移居纽约。他受过电影与摄影训练，1955 年拿到古根海姆基金，开车环游美国，拍下种族隔离、汽车文化、酒吧和孤独的家庭。1958 年《美国人》在法国出版，美国版次年问世，初受猛烈批评，后来成为纪实摄影的分水岭。1988 年 9 月 9 日，他卒于纽约。
@@ -165,12 +159,7 @@ era: 1914-1945
 
 ## English
 
-
-
-
 With a Guggenheim grant in 1955 Frank drove around the US, photographing segregation, car culture, bars and lonely families. The Americans appeared in France in 1958 and in the US a year later, initially attacked and later a watershed of documentary photography.
-
-The last 5 plates are period reference images, not works by the subject.
 
 ### Outsider
 
@@ -191,8 +180,6 @@ The first edition was called anti-American, ugly and technically careless. It is
 {{figure:today-05-16-img2}}
 
 {{figure:today-02-08-img1}}
-
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
 
 **Biography**
 
@@ -217,5 +204,3 @@ When viewing The Americans, first note the order. From road into city, from driv
 Publication literature and reprints of The Americans.
 Collections at the Museum of Modern Art and other institutions.
 Studies of postwar American documentary photography.
-
-<!-- auto-expanded-20261217 -->

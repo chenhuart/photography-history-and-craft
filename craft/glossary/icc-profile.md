@@ -9,7 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
 ## 中文
 
 **定义**
@@ -43,8 +42,4 @@ ICC 配置文件随世纪之交的桌面印刷色彩管理普及，把显示器�
 
 ## English
 
-
-
 An ICC profile describes how a device maps colour values into a colour space, covering displays, printers and scanners. Embedding the profile lets other software interpret colours correctly, so never strip it casually. When converting, choose perceptual or relative colorimetric intent, and remember that black point compensation affects shadow handling. Display profiles drift with brightness, ambient light and panel ageing, so calibrate monthly; printer profiles must be rebuilt whenever paper changes. Convert to a copy rather than overwriting the original, and never treat profiles as filters to stack. Web images should carry only sRGB, since wide-gamut files shift colour on untagged displays. Convert first, resize last, then sharpen, and keep records of the settings used for each delivery so results can be reproduced.
-
-<!-- auto-expanded-20261217 -->

@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -44,8 +42,4 @@ sources:
 
 ## English
 
-
-
 Developer converts the latent image into visible metallic silver or dye. For black-and-white, combinations of metol, hydroquinone and phenidone determine speed, contrast and grain; colour processes rely on developers such as CD-3 forming dye couplers. Temperature, time, agitation and concentration must stay fixed, or batches will not match. Prepare stock and working solutions separately and label dates; load reels in darkness and stabilise temperature with a water bath. Stop, fix and wash cannot be skipped, and processing notes belong in the negative sleeve for reprinting. Judge exhaustion with a test strip rather than colour, replenish by exposed area, wear gloves, keep ventilation, and recycle waste for silver recovery instead of pouring it down the drain. Record every batch on the negative sleeve.
-
-<!-- auto-expanded-20261217 -->

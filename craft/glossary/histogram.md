@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -44,8 +42,4 @@ sources:
 
 ## English
 
-
-
 A histogram charts the distribution of brightness, with black at the left, white at the right and pixel counts on the vertical axis. Piles against either edge mean clipped shadows or blown highlights, but a centred mountain does not prove correct exposure. Read the RGB channels when shooting RAW to catch clipped colour before it becomes white. Highlight warnings are more direct than the histogram itself. A white subject may legitimately push data to the right; judge by detail, not by shape, and never force the middle down mechanically. Use the eyedropper to inspect specific pixels, check every frame, and remember the display shows a rendered interpretation: the file, not the screen, is the final arbiter of exposure, so trust measured data over what looks pleasing.
-
-<!-- auto-expanded-20261217 -->

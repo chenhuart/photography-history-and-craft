@@ -98,8 +98,6 @@ era: 1914-1945
 
 温诺格兰德是纽约街头摄影的代表，用广角镜头和快速抓拍记录公共空间里的身体、手势与目光。他一生拍得极多，也教课、写笔记，晚年作品因倾斜构图和随意取景引发争议。
 
-页末另附 5 张同期影像，只作年代参照，不是这位作者的作品。
-
 ### 公共
 
 他拍的是陌生人之间的距离：谁看谁、谁让路、谁占住人行道。照片没有故事主角，只有一群人临时形成的秩序。
@@ -119,10 +117,6 @@ era: 1914-1945
 {{figure:auto-e8710e77}}
 
 {{figure:auto-e99378ce}}
-
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-如果只打算细看一张，挑画面里有人物、且人物没有看镜头的那张。早期摄影的许多信息不在构图上，而在被拍者站着、等着、准备离开的那几秒里；姿势的僵硬，往往正是曝光时间留下的痕迹。
 
 **小传**
 温诺格兰德 1928 年 9 月 12 日生于纽约，1950 年代起以街头摄影成名，长期在纽约活动，用广角镜头和快速抓拍记录公共空间里的身体、手势与目光。他一生拍得极多，也教课、写笔记，1984 年 7 月 31 日卒于纽约。
@@ -163,12 +157,7 @@ era: 1914-1945
 
 ## English
 
-
-
-
 A leading New York street photographer, Winogrand used a wide lens and quick shooting to record bodies, gestures and glances in public space. He produced an enormous output, taught and wrote notes, and his late tilted, seemingly casual framing provoked argument.
-
-The last 5 plates are period reference images, not works by the subject.
 
 ### Public
 
@@ -189,8 +178,6 @@ He left a mass of negatives no one had seen, and later curators keep drawing fro
 {{figure:auto-e8710e77}}
 
 {{figure:auto-e99378ce}}
-
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
 
 **Biography**
 
@@ -215,5 +202,3 @@ When viewing his photographs, first notice the slant of the framing: tilted hori
 Garry Winogrand Foundation archive.
 Collections and catalogues of the Museum of Modern Art and other institutions.
 Studies of street photography and postmodern curation.
-
-<!-- auto-expanded-20261217 -->

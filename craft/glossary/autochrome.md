@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -46,8 +44,4 @@ sources:
 
 ## English
 
-
-
 A colour process introduced by the Lumière brothers in 1907: a glass plate coated with potato-starch grains dyed red, green and violet, then covered with a panchromatic emulsion. It is additive, so the plate must be viewed by transmitted light; the colours are soft and the grains resemble pointillism. The originals are fragile, sensitive to light and damp; scanning must use backlighting, not the reflected-light handling of ordinary prints. The random starch grains look like colour noise under magnification; this is the source of the colour, not a scanning defect. Keep originals away from light and humidity, frame with acid-free materials, and never handle them. Autochrome stands beside other early colour processes as a major branch of early colour photography, later displaced by more stable colour negatives.
-
-<!-- auto-expanded-20261217 -->

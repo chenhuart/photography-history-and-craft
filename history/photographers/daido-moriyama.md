@@ -99,8 +99,6 @@ era: 1914-1945
 
 森山大道 1960 年代进入日本摄影圈，参与《Provoke》杂志，以“粗糙、摇晃、模糊”（are-bure-boke）风格拍东京的街头、小巷和消费社会。他大量复制、裁切、重复使用自己的底片，反对精致原作。
 
-页末另附 5 张同期影像，只作年代参照，不是这位作者的作品。
-
 ### 粗
 
 他不用三脚架，常在移动中按下快门，胶片也故意冲得颗粒很重。技术上的失控让城市显得不稳定，而不是被整理好的风景。
@@ -120,10 +118,6 @@ era: 1914-1945
 {{figure:auto-48867d97}}
 
 {{figure:auto-5b84c408}}
-
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-这些图版不是作品的“精选”，而是站内记录目前能支持的全部。看的时候不妨留意重复：一个人反复拍同一类对象，往往说明那是他的生计所在，而不是偶然的兴趣；相反，题材忽然散开，常常是委托变了。
 
 **代表作品**
 
@@ -163,12 +157,7 @@ era: 1914-1945
 
 ## English
 
-
-
-
 Moriyama entered Japanese photography in the 1960s and joined Provoke, photographing Tokyo streets, alleys and consumer culture in the are-bure-boke style—rough, blurred, out of focus. He copied, cropped and reused his own negatives, rejecting the polished original.
-
-The last 5 plates are period reference images, not works by the subject.
 
 ### Rough
 
@@ -190,8 +179,6 @@ His Tokyo is not a postcard but fragments of billboards, alley mouths, legs and 
 
 {{figure:auto-5b84c408}}
 
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
-
 These plates are not a selection of the work but everything the site's records can currently support. While looking, notice the repetitions: when one person photographs the same kind of object again and again, that is usually where their living came from, not a casual interest. When the subjects suddenly scatter, the commission has usually changed.
 
 **Representative works**
@@ -209,5 +196,3 @@ Moriyama entered Japanese photography circles in the 1960s, joined the magazine 
 - Facsimiles and studies of Provoke magazine
 - Moriyama portfolios and exhibition archives
 - General histories of postwar Japanese photography
-
-<!-- auto-expanded-20261217 -->

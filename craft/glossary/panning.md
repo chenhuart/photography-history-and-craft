@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -40,8 +38,4 @@ sources:
 
 ## English
 
-
-
 Panning tracks a moving subject with the camera, using a slower shutter so the background streaks while the subject stays relatively sharp. Choose shutter speed by subject speed and direction, typically between one fifteenth and one one hundred twenty fifth of a second. Stand steadily, pivot at the waist, use continuous focus, and select from a burst. Cluttered backgrounds make streaks clearer, and lateral movement is most reliable. Cars, runners and horses are common subjects; the speed difference between subject and background decides success, so shoot a set. Electronic shutters reduce shake but can distort fast motion, and rear-curtain sync can freeze the subject. Practise smooth tracking before shooting, keep the horizon level, and review subject edges for shake before selecting frames.
-
-<!-- auto-expanded-20261217 -->

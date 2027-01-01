@@ -103,8 +103,6 @@ era: 1880-1914
 
 伦格-帕奇是“新客观主义”的代表，1928 年出版《世界是美丽的》。他反对画意摄影的柔化和戏剧化，用清晰、均衡、近乎目录式的构图拍工业产品与自然物。
 
-页末另附 5 张同期影像，只作年代参照，不是这位作者的作品。
-
 ### 物体
 
 他把相机放低、靠近，让一只齿轮占满画面，背景退成均匀的灰。物体因此脱离用途，先作为形状被看见，再回到它所属的机器。
@@ -124,10 +122,6 @@ era: 1880-1914
 {{figure:auto-768d5a68}}
 
 {{figure:auto-8946f96e}}
-
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-看这类作者页，可以按三步：先扫图注里的年代与馆藏，判断照片当时的用途；再读正文，看设备与曝光条件怎样限制画面；最后对照同栏目其他作者，比较同一时期不同的取景习惯。走完三步，单张照片才会落回具体的工作现场，而不只是“一张老照片”。
 
 **代表作品**
 
@@ -167,12 +161,7 @@ era: 1880-1914
 
 ## English
 
-
-
-
 Renger-Patzsch led the New Objectivity tendency and published The World Is Beautiful in 1928. Against pictorial blur and drama, he used clear, balanced, almost catalogue-like compositions for industrial products and natural forms.
-
-The last 5 plates are period reference images, not works by the subject.
 
 ### The object
 
@@ -194,10 +183,6 @@ His studio was destroyed in WWII and he turned afterwards to industrial ruins an
 
 {{figure:auto-8946f96e}}
 
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
-
-Pages of this kind can be read in three steps. First scan the dates and holdings in the captions to judge what the photographs were used for at the time. Then read the text to see how equipment and exposure conditions limited the frame. Finally compare with other authors in the same section to see different framing habits in the same period. Only after these three steps does a single photograph return to a concrete working site, instead of being just an old picture.
-
 **Representative works**
 
 **The World Is Beautiful** (album published 1928): gears, conveyors and chimneys photographed as catalogue images.
@@ -213,5 +198,3 @@ Renger-Patzsch represented the New Objectivity and published The World Is Beauti
 - Records of The World Is Beautiful album
 - History of New Objectivity photography (studies of Albert Renger-Patzsch)
 - Bauhaus and German photographic education archives
-
-<!-- auto-expanded-20261217 -->

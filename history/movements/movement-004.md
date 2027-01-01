@@ -25,9 +25,9 @@ class: 运动
 period: 1910—1930 年代
 region: 俄国与欧洲
 object_type: 摄影流派与实践
+en_source: google_translate_gtx_2027-01-01
+
 ---
-
-
 
 ## 中文
 
@@ -43,8 +43,6 @@ object_type: 摄影流派与实践
 
 与邻近实践比较：把构成主义摄影放在同期的其他运动和跨地域传统中，可以看见相似的形式选择如何产生不同意义。某些在欧洲被视为先锋的策略，在其他地区可能同时承担反殖民、民族建构或宗教表达；全球摄影史因此不能用单一中心解释所有运动。
 
-今天如何使用这个条目：本页作为“流派/实践”的参照，而非固定本质。阅读具体作品时，应追问它采用了哪些手法、在什么展览或刊物中出现、与哪些摄影师相关，以及后世为何选择这个名字。标签只是入口，作品与制度证据才是判断依据。
-
 进一步看，构成主义摄影的历史也提醒我们注意命名的政治。一个标签可能最初来自嘲讽、评论家的概括、展览标题或后来学者的追认；被归入其中的摄影师未必认同这个名字，甚至彼此对立。研究时应查看原始展览目录、宣言、期刊与访谈，比较参加者自我描述与后世定义之间的差距。
 
 在跨地域传播中，构成主义摄影的策略会被其他地区吸收和改造。当地的材料、政治议题、宗教传统与观众期待，使相似手法产生不同意义；全球摄影史因此需要同时讲清借鉴、抵抗与本土创造，避免把非西方实践仅写成欧洲或美国运动的“回响”。
@@ -53,22 +51,20 @@ object_type: 摄影流派与实践
 
 ## English
 
-Constructivist Photography is a photographic movement, tendency, medium or practice defined by shared visual strategies and by the institutions, publishing networks and debates that named it. Treat the label as an entry point rather than a fixed essence.
+Constructivist Photography is a photography movement/practice that emerged in Russia and Europe from the 1910s to the 1930s. Its core features can be summarized as follows: montage, slashes and dynamic composition serve revolutionary propaganda and modern design. To understand it, we need to distinguish between “photographic movements” and “art schools”: the former describes methods, types, or media practices, while the latter emphasizes common claims, group networks, and art historical nomenclature.
 
-Context: it answered material conditions, institutions and visual habits of its period. Technology, cities, politics and publishing shaped where photographers worked and how work was shown, and also shaped the label later attached to it.
+Definition and context: Constructivist photography did not appear out of thin air, but responded to the material conditions, media systems and visual habits of the time. From the 1910s to the 1930s, Russia and Europe were experiencing technological, urban, political, and publishing changes; the photographer's position in exhibitions, journals, illustrated magazines, academies, or the market determined why this group of works formed an identifiable common tendency, and also determined the way they were named.
 
-Claims and form: framing, light, colour, depth of field, grain, montage or sequencing carry the position. Supporters opposed existing norms such as pictorial softness, academic rules, claims of documentary neutrality or commercial sweetness, yet practitioners under one label often differed.
+Argument and form: From the perspective of the picture, constructivist photography usually conveys the position through specific framing, light, color, depth of field, grain, collage or arrangement. Its supporters often oppose existing norms - such as the soft focus of painting, academic standards, the objective illusion of journalism or the sweetness of commercial images; but practitioners under the same label are not entirely consistent, and the boundaries are often jointly drawn by critics, exhibitions and later textbooks.
 
-Practitioners and institutions: photographers, editors, curators, galleries and journals formed a network. Exhibitions and photobooks gathered works into a movement, criticism supplied its name, and teaching and prizes spread it—while also risking commodification.
+Representing practices and institutions: the network of photographers, editors, curators, galleries and journals surrounding constructivist photography. Exhibitions and photobooks aggregate scattered works into movements, critical articles provide names and guidelines, and teaching and awards expand influence. Without these institutions, it is difficult for style to spread; and institutions may also commercialize and canonize radical experiments, weakening their original critical edge.
 
-Debates: questions of art status, authenticity, politics, gender and commerce follow. Defenders stress new visibility; critics point to formalism, appropriation or market accommodation. Read manifestos, works and later research together, and check how the name arose.
+Controversy and influence: Constructivist photography often sparked debates about artistic identity, authenticity, political stance, gender or commercialization. Supporters emphasize that it opens new horizons and allows marginalized experiences to be seen; critics point to its formalization, appropriation, or catering to the market. When evaluating, one should juxtapose the manifestos and works of the time with later research, looking at both what it changed and what it obscured.
 
-Comparison: similar devices mean different things in other regions. Strategies avant-garde in one centre may carry anti-colonial or religious meaning elsewhere, so global history cannot reduce every movement to one origin.
+Comparison with neighboring practices: Placing constructivist photography within other movements and trans-regional traditions of the same period, one can see how similar formal choices can produce different meanings. Certain strategies considered avant-garde in Europe may simultaneously assume anti-colonial, nation-building, or religious expression elsewhere; the history of global photography therefore cannot explain all movements from a single center.
 
-For learners the category is a question map: what norms did it answer, which technologies and institutions enabled it, what forms became recognisable, and how was it inherited, commodified or opposed?
+Looking further, the history of constructivist photography also reminds us of the politics of naming. A label may originally come from ridicule, a critic's generalization, an exhibition title, or a later recognition by a scholar; the photographers who are included in it may not necessarily agree with the name, and may even be opposed to each other. When researching, you should look at original exhibition catalogues, manifestos, journals and interviews, and compare the gaps between participants’ self-descriptions and subsequent definitions.
 
-The history of the label is also political. A term may begin as mockery, critical shorthand, an exhibition title or later scholarly retrospection; photographers grouped under it may not accept the name or may oppose one another. Check original catalogues, manifestos, journals and interviews against later definitions.
+In the process of cross-regional communication, the strategies of constructivist photography will be absorbed and transformed by other regions. Local materials, political issues, religious traditions and audience expectations make similar techniques have different meanings; the history of global photography therefore needs to explain reference, resistance and local creation at the same time, and avoid writing non-Western practices only as "echoes" of European or American movements.
 
-In transnational circulation, strategies are adapted to local materials, politics, religion and audiences, producing different meanings. Global histories must explain borrowing, resistance and local invention together rather than treating non-Western practice as a mere echo of Europe or the United States.
-
-For learners the category is a question map: what norms did it answer, which technologies and institutions enabled it, what forms became recognisable, and how was it inherited, commodified or opposed? Applied to works, the label becomes a tool for understanding photography's social and artistic role.
+For learners, constructivist photography can serve as a map of issues: what old norms it responded to, what technologies and institutions it relied on, what recognizable forms it formed, and how it was inherited, commodified or rebelled in later generations. By applying these questions to specific works, labels cease to be recited items and become tools for understanding how photography participates in social and artistic change.

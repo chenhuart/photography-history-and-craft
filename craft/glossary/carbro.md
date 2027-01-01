@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -46,8 +44,4 @@ sources:
 
 ## English
 
-
-
 A branch of carbon printing: a silver bromide intermediate is made first, then a pigment gelatin layer is pressed onto it, and the tanning of the silver image controls how much pigment transfers. It can produce colour, rich and heavy, suited to advertising and pictorial work. The process is more complex than monochrome carbon and today serves mainly restoration and collection research. Make the bromide intermediate, press the pigment tissue, and let the degree of tanning decide transfer. Colour carbro requires three transfers and careful registration. Start with monochrome, control pH, keep water temperature stable, be patient, and test several sheets. Carbro was used in early twentieth-century advertising and commercial colour printing; because of its complexity it was displaced and now appears in collection research.
-
-<!-- auto-expanded-20261217 -->

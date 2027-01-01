@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -44,8 +42,4 @@ sources:
 
 ## English
 
-
-
 Holography records interference patterns created by coherent laser light split into an object beam and a reference beam, later reconstructing a three-dimensional image. Because the fringes are extremely fine, vibration during exposure destroys them, so a vibration-isolated table and a dark room are required. White-light holograms can be viewed under ordinary light, though only from limited angles. A hologram is not a ordinary photograph and cannot simply be copied. Keep the optical path fixed and still during exposure, follow the emulsion's developer, bleach and dry instructions, and wash thoroughly or the plate darkens. Display with a point source or white-light lamp at the correct angle, store away from ultraviolet light and heat, never clean with alcohol, and record the setup before experimenting.
-
-<!-- auto-expanded-20261217 -->

@@ -113,10 +113,6 @@ era: 1800-1860
 
 {{figure:today-08-24-img4}}
 
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-这些图版不是作品的“精选”，而是站内记录目前能支持的全部。看的时候不妨留意重复：一个人反复拍同一类对象，往往说明那是他的生计所在，而不是偶然的兴趣；相反，题材忽然散开，常常是委托变了。
-
 **小传**
 勒·格雷 1820 年 10 月 16 日生于巴黎，早年在父亲开设的画材店学艺，后入德拉克洛瓦的画室，1848 年前后转向摄影。他试验蜡纸法、碘化银与蛋白印相，1850 年代拍枫丹白露森林、诺曼底海岸与巴黎建筑，经营照相馆并教授学生。经营失败后他离开法国，1882 年 11 月 21 日卒于开罗。
 
@@ -156,9 +152,6 @@ era: 1800-1860
 
 ## English
 
-
-
-
 Le Gray was a French pioneer, trained as a painter and turned to photography in the 1840s. He experimented with paper negatives, waxed-paper processes and albumen printing, and solved the problem of exposing sky and ground in one frame. In the 1850s he photographed the forest of Fontainebleau, the Normandy coast and Paris buildings, while running a studio and teaching.
 
 ### Two negatives, one print
@@ -180,8 +173,6 @@ His manual Photographie explained materials, exposure and development and was wi
 {{figure:cle-763f9d77}}
 
 {{figure:today-08-24-img4}}
-
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
 
 **Biography**
 
@@ -206,5 +197,3 @@ When viewing his coastal photographs, first look for the seam between sky and se
 Collection records at the Bibliothèque nationale de France.
 Le Gray's manual Photographie, various editions.
 Research literature on nineteenth-century French photography history.
-
-<!-- auto-expanded-20261217 -->

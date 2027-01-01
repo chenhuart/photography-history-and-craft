@@ -139,10 +139,6 @@ era: 1800-1860
 
 {{figure:cle-3900f786}}
 
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 8 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-照片的年代多由馆藏著录推定，同一作者前后期可能相差几十年；遇到风格突然变化的页面，先查图注年代，再判断这是不是同一个人、同一种用途。著录本身也会出错，图注只能当线索，不能当结论。
-
 **代表作品**
 
 - 《阿尔萨斯风景系列》（1850年代，多处收藏）：村庄、葡萄园和山路，对象摆正、分开、逐一刻画，像整理一套标本。
@@ -177,9 +173,6 @@ era: 1800-1860
 
 ## English
 
-
-
-
 Braun trained as a designer of textile patterns and only turned seriously to photography around 1848. That background mattered: he cared less about likeness than about pattern, tonal separation and reproducibility. In the 1850s he used the carbon process to enlarge negatives, turning paintings in the Louvre, the landscapes of Alsace and hundreds of flowers into large plates sold to artists, schools and collectors.
 
 ### From pattern to photograph
@@ -208,10 +201,6 @@ In his later years Braun photographed Alsatian villages, vineyards and mountain 
 
 {{figure:cle-3900f786}}
 
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
-
-Dates in the captions are usually inferred from collection records, and the early and late work of one author can differ by decades. When a page changes style abruptly, check the dates in the captions first and then judge whether this is the same person and the same use. Records themselves can be wrong: a caption is a clue, not a conclusion.
-
 **Representative works**
 
 **Landscape series of Alsace** (1850s, multiple collections): villages, vineyards and mountain roads; the object squared up, separated and described one by one, like arranging a herbarium.
@@ -227,5 +216,3 @@ Braun was trained as a designer of textile patterns and turned seriously to phot
 - Paris photographic source materials and Braun's album records
 - History of nineteenth-century photographic processes (carbon process studies)
 - Alsace local archives
-
-<!-- auto-expanded-20261217 -->

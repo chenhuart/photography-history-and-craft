@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -40,8 +38,4 @@ sources:
 
 ## English
 
-
-
 A macro lens focuses close enough to render small subjects large, with common focal lengths of 50, 100 and 180 millimetres. A one-to-one magnification ratio means the subject matches its size on the sensor. Longer focal lengths give greater working distance, sparing insects from being disturbed, while short macros are cheaper but crowd the subject. Depth of field is razor thin, so stop down, stack or add light. Check samples for edge softness and focus breathing. Macro focus throws are long, and autofocus often hunts, so manual focus with a rail is steadier. Control reflections and dust for product work, using acid-free backgrounds; flash directly at insects startles them, so diffuse it. Beyond one-to-one, extension rings or microscope optics are needed.
-
-<!-- auto-expanded-20261217 -->

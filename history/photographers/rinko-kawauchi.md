@@ -98,8 +98,6 @@ era: 1970-1990
 
 川内伦子 2001 年同时出版《花火》《花子》《假寐》三本摄影集，以淡色彩、小事件和碎片化编排受到关注。她拍日常里的出生、死亡、昆虫与光线，把家庭记忆和自然循环放在同一尺度。
 
-页末另附 5 张同期影像，只作年代参照，不是这位作者的作品。
-
 ### 小
 
 她常拍不起眼的东西：水槽里的光、地上的死虫、孩子的手。照片不解释它们为什么重要，只是把注意力停留得久一点。
@@ -119,10 +117,6 @@ era: 1970-1990
 {{figure:auto-e4984222}}
 
 {{figure:auto-eac1c1e1}}
-
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-这些图版不是作品的“精选”，而是站内记录目前能支持的全部。看的时候不妨留意重复：一个人反复拍同一类对象，往往说明那是他的生计所在，而不是偶然的兴趣；相反，题材忽然散开，常常是委托变了。
 
 **小传**
 川内伦子 1972 年生于日本埼玉县，2000 年代起以《花火》《花子》《假寐》等摄影集受到关注，其淡色彩、小事件和碎片化编排成为一代人的视觉语法。她拍日常里的出生、死亡、昆虫与光线，把家庭记忆和自然循环放在同一尺度，长期在多摩大学等地任教。
@@ -165,12 +159,7 @@ era: 1970-1990
 
 ## English
 
-
-
-
 Kawauchi published three books at once in 2001—Hanabi, Hanako and Utatane—and drew attention for pale colour, small events and fragmentary sequencing. She photographs birth, death, insects and light in daily life, holding family memory and natural cycles at one scale.
-
-The last 5 plates are period reference images, not works by the subject.
 
 ### Small
 
@@ -191,8 +180,6 @@ She photographed her child's birth as well as her grandparents' ageing and dead 
 {{figure:auto-e4984222}}
 
 {{figure:auto-eac1c1e1}}
-
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
 
 **Biography**
 
@@ -217,5 +204,3 @@ When viewing her photographs, note two things. The colour is pale but exact, the
 Kawauchi photobook publication literature.
 Exhibition catalogues from institutions such as the Mori Art Museum.
 Studies of contemporary Japanese photography.
-
-<!-- auto-expanded-20261217 -->

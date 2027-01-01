@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -35,10 +33,6 @@ sources:
 
 ## English
 
-
-
 **Definition**
 
 A polarizing filter blocks light polarized in a chosen direction, darkening skies, removing reflections from water and glass and boosting saturation. It must be rotated to the right angle; wide lenses may vignette, especially with stacked filters. It fails on metal reflections and can erase rainbows. Live view shows the effect best. Circular and linear polarizers suit different systems; modern cameras use circular. Keep some water reflection for texture; do not shoot into the sun. Polarization is hard to fake later, so get it in camera. It is a pre-visual filter distinct from graduated ND: it changes polarization, not overall brightness. As practice, shoot three frames of one scene while rotating the front ring, comparing sky, water and glass, to build the feel. Rotate the front ring while watching the viewfinder, and stop when the sky darkens but the water keeps some shine.
-
-<!-- auto-expanded-20261217 -->

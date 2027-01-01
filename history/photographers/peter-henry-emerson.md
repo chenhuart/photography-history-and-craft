@@ -131,8 +131,6 @@ era: 1800-1860
 
 本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 7 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
 
-这些图版不是作品的“精选”，而是站内记录目前能支持的全部。看的时候不妨留意重复：一个人反复拍同一类对象，往往说明那是他的生计所在，而不是偶然的兴趣；相反，题材忽然散开，常常是委托变了。
-
 **小传**
 埃默森 1856 年 11 月 13 日生于伦敦，早年在伦敦大学学院学医，1879 年前后成为摄影师，1880 年代在东英吉利的沼泽与河汊拍摄农民、渔船和湿地，是「摄影学会」的早期核心人物，写作大量，著作影响了一代摄影师。1907 年 5 月 16 日，他卒于伦敦。
 
@@ -172,9 +170,6 @@ era: 1800-1860
 
 ## English
 
-
-
-
 Emerson was a British physician, photographer and writer who in the 1880s photographed farmers, boats and wetlands in the East Anglian Broads. He argued that photography should follow the physiology of vision, with selective softness of focus, and opposed composite picturesque work. His books influenced a generation.
 
 ### Selective focus
@@ -201,8 +196,6 @@ In the 1890s he publicly withdrew part of his argument, conceding that photograp
 
 {{figure:cle-d278a949}}
 
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
-
 **Biography**
 
 Emerson was born in London on 13 November 1856. He studied medicine young at University College London, became a photographer around 1879, and in the 1880s photographed farmers, boats and wetlands in the East Anglian Broads. He was an early core figure of the Photography Society? No. of the Photoographic Society, wrote heavily, and his books influenced a generation of photographers. He died in London on 16 May 1907.
@@ -226,5 +219,3 @@ When viewing his photographs, note two things. The distribution of focus. Sharp 
 UK National Portrait Gallery and photographic society archives.
 Emerson's photographic writings.
 Studies of Victorian photography history.
-
-<!-- auto-expanded-20261217 -->

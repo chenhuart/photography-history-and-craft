@@ -98,8 +98,6 @@ era: 1880-1914
 
 吴印咸是中国早期电影与摄影教育的重要人物，抗战时期到延安，拍下大量中共领导人与根据地生活照片，也包括《白求恩大夫》等作品。他后来在北京电影学院任教，影响中国摄影教育数十年。
 
-页末另附 5 张同期影像，只作年代参照，不是这位作者的作品。
-
 ### 延安
 
 窑洞、纺车、开荒、会议，他拍根据地的日常生产与政治生活。条件简陋，照片却讲究构图和光线，不像单纯的宣传快照。
@@ -119,10 +117,6 @@ era: 1880-1914
 {{figure:auto-72271429}}
 
 {{figure:auto-7792a971}}
-
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-这些图版不是作品的“精选”，而是站内记录目前能支持的全部。看的时候不妨留意重复：一个人反复拍同一类对象，往往说明那是他的生计所在，而不是偶然的兴趣；相反，题材忽然散开，常常是委托变了。
 
 **小传**
 吴印咸 1900 年 10 月生于江苏沭阳，早年在上海学摄影并从事商业摄影，1930 年代参加左翼电影运动，任摄影顾问，抗战时期到延安，拍下大量中共领导人与根据地生活照片，也包括《白求恩大夫》等作品。他后来在北京电影学院任教并长期主持院务，影响中国摄影教育数十年。1993 年 9 月 7 日，他卒于北京。
@@ -163,12 +157,7 @@ era: 1880-1914
 
 ## English
 
-
-
-
 A key figure in early Chinese film and photography education, Wu Yinxian went to Yan'an during the war and made many photographs of Communist leaders and base-area life, including Dr. Bethune. He later taught at the Beijing Film Academy and shaped Chinese photography education for decades.
-
-The last 5 plates are period reference images, not works by the subject.
 
 ### Yan'an
 
@@ -189,8 +178,6 @@ After the war he brought his experience into the film academy, writing textbooks
 {{figure:auto-72271429}}
 
 {{figure:auto-7792a971}}
-
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
 
 **Biography**
 
@@ -215,5 +202,3 @@ When viewing his photographs, note the concretization. Hands, tools and the proc
 Archives of the China Photographers Association and the Beijing Film Academy.
 Wu Yinxian portfolios and exhibition literature.
 Studies of the history of Chinese documentary photography.
-
-<!-- auto-expanded-20261217 -->

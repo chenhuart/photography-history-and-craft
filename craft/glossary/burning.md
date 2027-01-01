@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -46,8 +44,4 @@ sources:
 
 ## English
 
-
-
 Adding exposure locally during enlarging or retouching so that an area darkens. In the darkroom this is done by moving hands or masks in the light path; digitally, by masks and brushes. Add light in small passes with feathered edges, or obvious spots appear. It pairs with dodging: dodge to lift, burn to hold down, both guiding the eye to the subject. Digitally, a curves layer with a mask is more controllable: feather the mask first, then use a low-flow brush; 5 percent at a time is steadier than 30. In the darkroom keep the hand moving; a fixed hand leaves hard edges. Test strips first, record times, and never over-burn; local contrast changes, so keep detail and err light. Burning and dodging became standard enlarging techniques as the enlarger spread in the late nineteenth century.
-
-<!-- auto-expanded-20261217 -->

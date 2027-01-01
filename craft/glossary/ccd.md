@@ -9,8 +9,6 @@ sources:
 - title: The Photography Book, Phaidon, 1997
 ---
 
-
-
 ## 中文
 
 **定义**
@@ -44,8 +42,4 @@ CCD 由 1960 年代的实验室发明，1990 年代用于早期数码相机和�
 
 ## English
 
-
-
 A charge-coupled device, a sensor that converts light into electrical signals. It was common in early digital cameras and scientific imaging: good uniformity and low noise, but power-hungry, slow to read, and prone to overflow under strong light. Today's cameras mostly use CMOS, though CCD still has a place in astronomy, industry and retro digital collecting. Strong light can overflow along columns as a bright line called blooming, which CMOS generally does not show. Old digital cameras with CCD have distinctive colour but poor high-ISO performance. Shoot at low ISO, use RAW, avoid overexposure, watch the battery, and save originals. CCD was invented in 1960s laboratories, used in early digital cameras and astronomy in the 1990s, and lost ground to CMOS after 2000, though its colour is again fashionable.
-
-<!-- auto-expanded-20261217 -->

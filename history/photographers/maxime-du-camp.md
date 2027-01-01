@@ -94,8 +94,6 @@ era: 1800-1860
 
 杜·康是法国作家、摄影家，1849 至 1851 年与作家福楼拜结伴游历埃及、努比亚和近东。他用纸负片拍神庙、金字塔和当地人物，回国后出版《埃及、努比亚、巴勒斯坦和叙利亚》图册，是最早以照片为主要内容的旅行出版物之一。
 
-页末另附 2 张同期影像，只作年代参照，不是这位作者的作品。
-
 ### 同行者
 
 福楼拜在信里抱怨他拍照太慢，一天只能拍几张。但正是这种慢，让照片的构图稳定、比例准确。旅行写作和旅行摄影在这次同行中第一次紧密缠在一起。
@@ -111,14 +109,6 @@ era: 1800-1860
 {{figure:cle-7cde50d0}}
 
 {{figure:cle-ede88dcd}}
-
-{{figure:ingres-antiochus-stratonice-1838}}
-
-{{figure:turner-fighting-temeraire-1839}}
-
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
-
-这些图版不是作品的“精选”，而是站内记录目前能支持的全部。看的时候不妨留意重复：一个人反复拍同一类对象，往往说明那是他的生计所在，而不是偶然的兴趣；相反，题材忽然散开，常常是委托变了。
 
 **小传**
 杜·康 1815 年生于法国，是作家、摄影家与外交官，1840 年代在埃及活动。1849 至 1851 年他与作家福楼拜结伴游历埃及、努比亚和近东，用纸负片拍神庙、金字塔和当地人物，回国后出版《埃及、努比亚、巴勒斯坦和叙利亚》图册，是最早以照片为主要内容的旅行出版物之一。1893 年前后他去世。
@@ -153,12 +143,7 @@ era: 1800-1860
 
 ## English
 
-
-
-
 Du Camp was a French writer and photographer. From 1849 to 1851 he travelled with Gustave Flaubert through Egypt, Nubia and the Near East, photographing temples, pyramids and people on paper negatives. He later published the album Egypte, Nubie, Palestine et Syrie, one of the earliest travel publications illustrated chiefly with photographs.
-
-The last 2 plates are period reference images, not works by the subject.
 
 ### The companion
 
@@ -175,12 +160,6 @@ The album mounted photographs on printed pages with captions and sold at a high 
 {{figure:cle-7cde50d0}}
 
 {{figure:cle-ede88dcd}}
-
-{{figure:ingres-antiochus-stratonice-1838}}
-
-{{figure:turner-fighting-temeraire-1839}}
-
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
 
 **Biography**
 
@@ -205,5 +184,3 @@ When viewing his photographs, note the arrangement of the album. Photographs mou
 Collection and publishing archives at the Bibliothèque nationale de France.
 Relevant passages in the Flaubert letters.
 Studies of nineteenth-century travel publishing and photography history.
-
-<!-- auto-expanded-20261217 -->
