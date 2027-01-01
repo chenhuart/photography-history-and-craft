@@ -124,6 +124,7 @@ fetched_at: '2026-12-28T23:30:00'
 upstream: clevelandart
 stage: CMA curated 2026-12-28
 title_zh: 《Male Nude》
+sensitive: true
 ---
 
 ## 中文

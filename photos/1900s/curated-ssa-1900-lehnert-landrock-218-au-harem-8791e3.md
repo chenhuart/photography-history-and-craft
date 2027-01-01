@@ -155,6 +155,7 @@ detemplate_date: '2026-12-31'
 year_audit_round: 46
 year_audit_class: verified_qs_date
 year_audit_note: Commons 日期为结构化日期（Wikidata P571，精确到年），不带时分，年份可信。
+sensitive: true
 ---
 
 ## 中文
